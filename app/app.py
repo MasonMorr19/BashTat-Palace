@@ -235,7 +235,7 @@ PALACES = {
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
-TATAR_ONLY = ("Verb Lab", "Lectures & Books")
+TATAR_ONLY = ("Verb Lab", "Lectures & Books", "Tatar Mind TV")
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
 
@@ -289,6 +289,53 @@ def load_verblab():
 def load_media():
     """Lectures, books, poems and images from the Tatar Vault (Tatar Mind)."""
     return _load_json(current_palace(), "media.json", [])
+
+
+def load_channels():
+    """TV channels for this palace's Mind channel (hand-kept: app/data/<palace>/channels.json)."""
+    return _load_json(current_palace(), "channels.json", [])
+
+
+def playlist_m3u(channels) -> str:
+    """An .m3u8 playlist of the channels that have a stream link (VLC, Kodi, IPTV apps)."""
+    lines = ["#EXTM3U"]
+    for c in channels:
+        if c.get("stream"):
+            lines.append(f'#EXTINF:-1 tvg-name="{c["name"]}" tvg-logo="{c.get("logo", "")}" '
+                         f'group-title="{P()["name"]}",{c["name"]}')
+            lines.append(c["stream"])
+    return "\n".join(lines) + "\n"
+
+
+def channel_room():
+    """The palace's Mind channel: channel cards, status, and a playlist to download."""
+    channels = load_channels()
+    live = [c for c in channels if c.get("stream")]
+    st.markdown("<style>.channel-card{padding:15px;border-radius:10px;margin:10px 0;"
+                "border:1px solid rgba(0,102,179,0.3);background:rgba(255,255,255,0.6);}</style>",
+                unsafe_allow_html=True)
+    st.markdown(f"### 📡 {P()['name']} channel")
+    st.caption(f"{len(channels)} channels listed, {len(live)} with a stream link. Streams change often: "
+               "a link that worked yesterday may not today, so each card says where it came from.")
+    for c in channels:
+        st.markdown(f"""
+        <div class="channel-card">
+            <h4 style="color: #00AF66; margin: 0;">{c['name']}</h4>
+            <p style="margin: 5px 0;">{c.get('description', '')}</p>
+            <small>Status: {c.get('status', '')} · Source: {c.get('source', '')}</small>
+        </div>
+        """, unsafe_allow_html=True)
+        cols = st.columns(3)
+        if c.get("stream"):
+            cols[0].markdown(f"[▶ Stream link]({c['stream']})")
+        if c.get("site"):
+            cols[1].markdown(f"[🌐 Website]({c['site']})")
+    if live:
+        st.download_button(f"⬇️ Download the {P()['name']} playlist (.m3u8, open in VLC)",
+                           playlist_m3u(channels), file_name=f"{current_palace()}_mind.m3u8",
+                           mime="audio/x-mpegurl", key=f"m3u_{current_palace()}")
+    st.info("To add a channel, add a card to app/data/" + current_palace() + "/channels.json "
+            "(name, description, site, stream, source, status).")
 
 
 # --- Initialize Session State ---
@@ -781,7 +828,7 @@ pages = [
     "📚 Four Birds",
     "⚔️ Ural-Batyr Epic",
     "🗺️ Geography",
-    "📺 Media",
+    "📺 Bashkort Mind Media",
     "🔤 Alphabet",
     "✍️ Sentence Builder",
     "🔊 Audio Dictionary",
@@ -794,6 +841,7 @@ pages = [
     "📚 The Eleven Pillars",
     "🧩 Verb Lab",
     "🎓 Lectures & Books",
+    "📺 Tatar Mind TV",
     "📱 Offline view",
     "⚙️ Settings"
 ]
@@ -1741,7 +1789,7 @@ elif "Geography" in selected_page:
 
 # === PAGE: MEDIA (TV Guide, Real Russia, Transcription) ===
 elif "Media" in selected_page:
-    st.title("📺 Медиа — Media Center")
+    st.title("📺 Bashkort Mind — Медиа")
     st.markdown("*Watch Bashkir TV, follow Real Russia content, and transcribe audio*")
 
     # Create tabs for different media sections
@@ -1782,45 +1830,10 @@ elif "Media" in selected_page:
         # TV Channels
         st.markdown('<div class="tv-container">', unsafe_allow_html=True)
 
-        tv_channels = [
-            {
-                "name": "БСТ (Bashkir Satellite Television)",
-                "description": "Main Bashkir language broadcaster - news, culture, entertainment",
-                "stream_url": "https://bst.tv/live",
-                "icon": "📡"
-            },
-            {
-                "name": "Курай ТВ (Kuray TV)",
-                "description": "Music and cultural programs featuring traditional Bashkir arts",
-                "stream_url": "https://kuray.tv",
-                "icon": "🎵"
-            },
-            {
-                "name": "Салават Юлаев ТВ",
-                "description": "Sports channel - hockey and regional sports coverage",
-                "stream_url": "#",
-                "icon": "💬"
-            },
-            {
-                "name": "Тамыр (Tamyr)",
-                "description": "Children's programming in Bashkir language",
-                "stream_url": "#",
-                "icon": "👶"
-            }
-        ]
-
         col1, col2 = st.columns([2, 1])
 
         with col1:
-            st.markdown("#### 📺 Available Channels")
-            for channel in tv_channels:
-                st.markdown(f"""
-                <div class="channel-card">
-                    <h4 style="color: #00AF66; margin: 0;">{channel['icon']} {channel['name']}</h4>
-                    <p style="color: #aaa; margin: 5px 0;">{channel['description']}</p>
-                    <small style="color: #666;">Stream: {channel['stream_url']}</small>
-                </div>
-                """, unsafe_allow_html=True)
+            channel_room()
 
         with col2:
             st.markdown("#### 🕐 TV Schedule (Sample)")
@@ -4063,6 +4076,12 @@ elif "Lectures & Books" in selected_page:
                 st.markdown("**Words:** " + " · ".join(m["tatar"]))
             if m.get("url"):
                 st.markdown(f"[Open]({m['url']})")
+
+# === PAGE: TATAR MIND TV ===
+elif "Tatar Mind TV" in selected_page:
+    st.title("📺 Tatar Mind — ТВ")
+    st.markdown("*Tatar television for listening practice. Lectures, books and poems are in the Lectures & Books room.*")
+    channel_room()
 
 # === PAGE: OFFLINE VIEW (the simple Explorer page) ===
 elif "Offline view" in selected_page:
