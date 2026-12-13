@@ -1,0 +1,7 @@
+# Live subtitles (laptop only; not needed by the Streamlit app)
+onnx-asr[cpu,hub]>=0.12,<0.13
+av
+numpy
+soundcard    # only for --loopback (caption what the speakers play)
+# Tatar engine (--tatar), large and slow on CPU:
+# torch transformers
