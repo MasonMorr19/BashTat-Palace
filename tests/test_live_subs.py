@@ -376,5 +376,28 @@ class DeviceAndYoutubeTest(unittest.TestCase):
         self.assertIs(calls[1], True)
 
 
+class PacedTest(unittest.TestCase):
+    def test_no_faster_than_real_time(self):
+        now = [0.0]
+        slept = []
+        def sleep(x):
+            slept.append(x)
+            now[0] += x
+        blocks = [np.zeros(SR // 2, dtype=np.float32)] * 4  # 2 s of audio, read instantly
+        out = list(live_subs.paced(iter(blocks), clock=lambda: now[0], sleep=sleep))
+        self.assertEqual(len(out), 4)
+        self.assertAlmostEqual(now[0], 2.0)  # took as long as the audio lasts
+
+    def test_slow_source_is_not_delayed(self):
+        now = [0.0]
+        def gen():
+            for _ in range(3):
+                now[0] += 1.0  # each half-second block takes a second to arrive
+                yield np.zeros(SR // 2, dtype=np.float32)
+        slept = []
+        list(live_subs.paced(gen(), clock=lambda: now[0], sleep=slept.append))
+        self.assertEqual(slept, [])
+
+
 if __name__ == "__main__":
     unittest.main()

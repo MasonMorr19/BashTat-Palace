@@ -84,6 +84,12 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
   `live_captions/youtube/` (git-ignored) and captions it at CPU speed with exact
   timing. YouTube's terms don't allow downloading; this is for personal study,
   by the user's choice.
+* Stream links and videos are paced to real time, so a YouTube link (read faster
+  than it plays) no longer makes the captioner fall behind and skip pieces.
+* Talk captions well (laptop, 75 s each, streamed): БСТ Bashkir interviews and
+  Азатлык Радиосы came out as clear Bashkir with a few glued words and garbled
+  names; Russian lines were right. Tatar news (ТНВ) is only half right, because
+  the Bashkir engine writes Tatar in Bashkir spelling; `--tatar` would help, slowly.
 * Songs come out as noise (laptop test on 3 @TatBashRu videos, mostly sung):
   the speech models expect talk. Use news, interviews and talk shows; for songs,
   lyrics with a translation teach more.
