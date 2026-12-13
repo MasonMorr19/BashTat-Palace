@@ -1,0 +1,30 @@
+:root { --ink:#1f2328; --soft:#5b616b; --line:#d9dce1; --bg:#fbfaf7; --card:#fff;
+        --ba:#1f6f5c; --tt:#8a3b12; --accent:var(--ba); }
+body.tatar { --accent:var(--tt); }
+* { box-sizing:border-box; }
+body { margin:0; font:20px/1.55 system-ui, "Segoe UI", "Noto Sans", sans-serif; color:var(--ink); background:var(--bg); }
+.top { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line);
+       padding:12px 20px; display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; }
+h1 { margin:0; font-size:1.6rem; } h1 small { font-size:.8rem; color:var(--soft); font-weight:500; margin-left:6px; }
+#switch { display:flex; gap:8px; }
+#switch button, .btn { font:inherit; font-size:1rem; padding:8px 16px; border-radius:10px; border:1px solid var(--line);
+       background:var(--card); color:var(--ink); cursor:pointer; }
+#switch button[aria-pressed=true] { background:var(--accent); color:#fff; border-color:var(--accent); }
+main { max-width:980px; margin:0 auto; padding:20px; }
+.crumbs { color:var(--soft); margin-bottom:12px; } .crumbs a { color:var(--accent); cursor:pointer; text-decoration:underline; }
+.search { width:100%; font:inherit; padding:10px 14px; border:1px solid var(--line); border-radius:10px; margin:8px 0 18px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:14px; }
+.wing, .word, .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+.wing { cursor:pointer; } .wing:hover { border-color:var(--accent); }
+.wing h3 { margin:0 0 4px; font-size:1.15rem; } .wing p { margin:0; color:var(--soft); font-size:.9rem; }
+.lit { color:#c58a00; }
+.word .w { font-size:2rem; font-weight:650; line-height:1.2; }
+.word .beats { font-size:1.35rem; color:var(--accent); letter-spacing:.02em; }
+.word .en { font-size:1.05rem; } .word .meta, .word .note { color:var(--soft); font-size:.9rem; }
+.word .note { margin-top:6px; }
+.play { margin-top:8px; } .play[disabled] { opacity:.45; cursor:default; }
+.panel { margin:14px 0; } .panel h4 { margin:0 0 6px; font-size:1rem; color:var(--soft); text-transform:uppercase; letter-spacing:.05em; }
+.big { font-size:1.4rem; }
+.chips span { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border:1px solid var(--line); border-radius:999px; font-size:1.1rem; }
+.foot { max-width:980px; margin:0 auto; padding:10px 20px 40px; color:var(--soft); display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; }
+body.nobeats .beats { display:none; }
