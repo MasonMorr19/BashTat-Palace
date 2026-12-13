@@ -7,8 +7,16 @@
       "lang": "ba",
       "folder": "palaces/bashkir",
       "sources": [
-        {"repo": "MasonMorr19/Bashkort_Dictionary", "path": "bashkir_memory_palace_enhanced_app", "waits_for": "PR #6 (MMS-bak audio clips)"},
-        {"repo": "MasonMorr19/Basqort", "path": "tools/bashkir_voice, docs", "waits_for": "PR #6 (voice maker, palace plan)"}
+        {
+          "repo": "MasonMorr19/Bashkort_Dictionary",
+          "path": "bashkir_memory_palace_enhanced_app",
+          "waits_for": "PR #6 (MMS-bak audio clips)"
+        },
+        {
+          "repo": "MasonMorr19/Basqort",
+          "path": "tools/bashkir_voice, docs",
+          "waits_for": "PR #6 (voice maker, palace plan)"
+        }
       ],
       "imported": false
     },
@@ -18,9 +26,13 @@
       "lang": "tt",
       "folder": "palaces/tatar",
       "sources": [
-        {"repo": "MasonMorr19/tatar-memory-palace", "path": "Tatar Vault, tools/vault.py, index.html", "waits_for": "PR #1 (Obsidian vault as database)"}
+        {
+          "repo": "MasonMorr19/tatar-memory-palace",
+          "path": "Tatar Vault, tools/vault.py, index.html",
+          "waits_for": "PR #1 (Obsidian vault as database)"
+        }
       ],
-      "imported": false
+      "imported": true
     }
   ]
 }

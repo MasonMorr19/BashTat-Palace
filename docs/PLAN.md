@@ -32,7 +32,7 @@ One example before any rule. "Water" is **һыу** in Bashkir and **су** in Ta
 | # | Step | Waits for | Rough size |
 |---|------|-----------|------------|
 | 1 | Foundation: folders, manifest, this plan, health check, CI | repo created | this PR |
-| 2 | Import the Tatar palace (vault, `vault.py`, `index.html`, tests) | tatar-memory-palace PR #1 merged | ~520 files, small |
+| 2 | Import the Tatar palace (vault, `vault.py`, `index.html`, tests) — **done**, 532 files | tatar-memory-palace PR #1 merged | ~520 files, small |
 | 3 | Import the Bashkir app and its 1,475 MMS clips | Bashkort_Dictionary PR #6 merged | ~1,500 files, ~10 MB |
 | 4 | Import the Bashkir voice maker and palace plan from Basqort | Basqort PR #6 merged | a few files |
 | 5 | Bashkir vault: turn the app's JSON (190 words, 8 loci, epic, Golden Light) into Obsidian notes, with a round-trip script like the Tatar one | step 3 | medium |
@@ -47,7 +47,7 @@ Fine-tuning (drills, exercises, the river spine, twin stations, Bruno statues, t
 - Exactly two palaces, each in its own folder with a README and at least one source repo.
 - Every imported palace has a `PROVENANCE.json`.
 - No broken edges in BashTat Net.
-- No `__pycache__` committed (tatar-memory-palace PR #1 currently adds one; it will be left out on import).
+- No `__pycache__` committed (tatar-memory-palace has two; `import_palace.py` leaves them out).
 
 ## Cultural care
 
