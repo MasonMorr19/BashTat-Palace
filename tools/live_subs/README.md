@@ -54,6 +54,10 @@ py tools/live_subs/live_subs.py --download          # once, about 0.5 GB
 py tools/live_subs/live_subs.py --loopback --prior ba         # caption VLC's sound
 py tools/live_subs/live_subs.py --mic --prior ba              # the microphone hears the speakers
 py tools/live_subs/live_subs.py --tab --prior ba              # a Chrome/Edge tab's sound (YouTube)
+py tools/live_subs/live_subs.py --mic --device "CABLE Output" # all PC sound through VB-Cable
+py tools/live_subs/live_subs.py --devices                     # list sound inputs
+py tools/live_subs/live_subs.py --youtube LINK --prior ba     # a YouTube video, live, nothing saved
+py tools/live_subs/live_subs.py --youtube LINK --ahead        # save its audio, caption all at once
 py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open a channel card's stream
 py tools/live_subs/live_subs.py --playlist my.m3u --pick 3    # an IPTV/VLC playlist entry
 py tools/live_subs/live_subs.py --file clip.mp3               # test on a recording
@@ -70,6 +74,19 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
   Edge (Firefox can't share tab audio). It doesn't need Windows loopback, so it
   works where `--loopback` is refused. The page only accepts sound from itself,
   and the server listens on this computer only.
+* **VB-Cable** (free virtual audio cable from vb-audio.com, installed once, needs
+  admin): set "CABLE Input" as the Windows output (or only VLC's output), and
+  run `--mic --device "CABLE Output"`. Every app's sound then reaches the
+  captioner, VLC included. To keep hearing it, tick "Listen to this device" on
+  CABLE Output in Windows Sound settings.
+* `--youtube LINK` asks yt-dlp (`pip install yt-dlp`) for the video's audio link
+  and captions it live, keeping no file. `--ahead` saves the audio to
+  `live_captions/youtube/` (git-ignored) and captions it at CPU speed with exact
+  timing. YouTube's terms don't allow downloading; this is for personal study,
+  by the user's choice.
+* Songs come out as noise (laptop test on 3 @TatBashRu videos, mostly sung):
+  the speech models expect talk. Use news, interviews and talk shows; for songs,
+  lyrics with a translation teach more.
 * Some audio drivers refuse speaker loopback (the laptop's Synaptics speakers
   give Windows error 0x8889000f, with SteelSeries Sonar running). The window then
   says "Captions stopped" with the reason, and the tool exits. Try a headset as

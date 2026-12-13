@@ -7,6 +7,9 @@ Runs on the laptop CPU, offline once the models are downloaded.
     py tools/live_subs/live_subs.py --loopback --prior ba # caption what the speakers play
     py tools/live_subs/live_subs.py --mic --prior ba      # the microphone hears the speakers
     py tools/live_subs/live_subs.py --tab --prior ba      # a browser tab's sound (YouTube)
+    py tools/live_subs/live_subs.py --mic --device "CABLE Output"   # all PC sound via VB-Cable
+    py tools/live_subs/live_subs.py --youtube URL         # caption a YouTube video live
+    py tools/live_subs/live_subs.py --youtube URL --ahead # save its audio, caption all at once
     py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open the stream itself
     py tools/live_subs/live_subs.py --playlist bashkir.m3u --pick 2
     py tools/live_subs/live_subs.py --file clip.mp3 --no-window   # test on a recording
@@ -120,19 +123,36 @@ LOOPBACK_HINT = ("Windows refused to let a program record the speakers (loopback
                  "again, or use --mic so the microphone hears the speakers.")
 
 
-def sound_blocks(loopback: bool, block_s: float = 0.5):
-    """Blocks from the speakers (loopback) or the default microphone, via soundcard."""
+def find_device(devices, name: str):
+    """The one input whose name contains `name` (case-insensitive), e.g. "CABLE Output" for VB-Cable."""
+    hits = [d for d in devices if name.lower() in str(d.name).lower()]
+    if not hits:
+        raise CaptureError(f"No sound input named like {name!r}. Inputs: " + "; ".join(str(d.name) for d in devices))
+    if len(hits) > 1:
+        exact = [d for d in hits if str(d.name).lower() == name.lower()]
+        if len(exact) == 1:
+            return exact[0]
+        raise CaptureError(f"{name!r} matches several inputs: " + "; ".join(str(d.name) for d in hits))
+    return hits[0]
+
+
+def sound_blocks(loopback: bool, block_s: float = 0.5, device: str | None = None):
+    """Blocks from the speakers (loopback), the default microphone, or a named input, via soundcard."""
     try:
         import soundcard as sc  # noqa: PLC0415
     except ImportError as e:
         raise CaptureError("pip install soundcard (needed for --loopback and --mic)") from e
     try:
-        if loopback:
+        if device:
+            dev = find_device(sc.all_microphones(include_loopback=True), device)
+        elif loopback:
             dev = sc.get_microphone(id=str(sc.default_speaker().name), include_loopback=True)
         else:
             dev = sc.default_microphone()
         rec = dev.recorder(samplerate=SR, channels=1)
         rec.__enter__()
+    except CaptureError:
+        raise
     except Exception as e:  # noqa: BLE001  (soundcard raises plain RuntimeError with a Windows code)
         what = "the speakers" if loopback else "the microphone"
         hint = LOOPBACK_HINT if loopback else "Check that a microphone is connected and allowed in Windows privacy settings."
@@ -148,8 +168,29 @@ def loopback_blocks(block_s: float = 0.5):
     return sound_blocks(True, block_s)
 
 
-def mic_blocks(block_s: float = 0.5):
-    return sound_blocks(False, block_s)
+def mic_blocks(block_s: float = 0.5, device: str | None = None):
+    return sound_blocks(False, block_s, device)
+
+
+def youtube_audio(url: str, out_dir: Path | None = None) -> tuple[str, str]:
+    """A YouTube video's audio via yt-dlp; returns (title, stream URL or saved file).
+
+    Without out_dir nothing is saved: the audio link is played straight into the captioner.
+    With out_dir (--ahead) the audio is saved once to live_captions/youtube/ (git-ignored) and
+    captioned as fast as the CPU allows. YouTube's terms don't allow downloading; the user
+    chose this knowingly, for personal study."""
+    try:
+        import yt_dlp  # noqa: PLC0415
+    except ImportError as e:
+        raise SystemExit("pip install yt-dlp (needed for --youtube)") from e
+    opts = {"format": "bestaudio/best", "noplaylist": True, "quiet": True, "no_warnings": True}
+    if out_dir:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        opts["outtmpl"] = str(out_dir / "%(id)s.%(ext)s")
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(url, download=bool(out_dir))
+        title = info.get("title") or info["id"]
+        return title, (ydl.prepare_filename(info) if out_dir else info["url"])
 
 
 # ---------------------------------------------------------------- outputs
@@ -380,6 +421,10 @@ def main(argv=None):
     src.add_argument("--channel", help="name of a channel card in app/data/*/channels.json")
     src.add_argument("--playlist", help="an .m3u playlist; pick an entry with --pick")
     src.add_argument("--file", help="a recording (no window, runs as fast as it can)")
+    src.add_argument("--youtube", help="a YouTube link: caption it live (nothing saved; add --ahead to save)")
+    ap.add_argument("--ahead", action="store_true", help="with --youtube: save the audio, caption it all at once")
+    src.add_argument("--devices", action="store_true", help="list sound inputs (for --device), then exit")
+    ap.add_argument("--device", help="with --mic: record this input, e.g. \"CABLE Output\" (VB-Cable)")
     ap.add_argument("--pick", type=int, default=1, help="playlist entry number (from 1)")
     ap.add_argument("--prior", help="lean towards a language, e.g. ba or ba=0.5,ru=-0.2")
     ap.add_argument("--tatar", action="store_true", help="load the Tatar engine (slow: 1B params, torch)")
@@ -397,6 +442,19 @@ def main(argv=None):
     cfg = load_models_config()
     if a.download:
         return download(cfg, a.tatar)
+    if a.devices:
+        import soundcard as sc  # noqa: PLC0415
+        for d in sc.all_microphones(include_loopback=True):
+            print(f"  {d.name}{'  (loopback)' if getattr(d, 'isloopback', False) else ''}")
+        return None
+    title = None
+    if a.youtube:
+        title, where = youtube_audio(a.youtube, Path(a.out) / "youtube" if a.ahead else None)
+        print(f"YouTube: {title}" + (f" (audio saved: {where})" if a.ahead else " (live, nothing saved)"))
+        if a.ahead:
+            a.file = where
+        else:
+            a.url = where
     if a.playlist:
         entries = parse_m3u(Path(a.playlist).read_text(encoding="utf-8", errors="replace"))
         for i, (n, _) in enumerate(entries, 1):
@@ -405,11 +463,12 @@ def main(argv=None):
     elif a.channel:
         name, url = a.channel, channel_url(a.channel)
     elif a.url:
-        name, url = "stream", a.url
+        name, url = title or "stream", a.url
     elif a.file:
-        name, url = Path(a.file).stem, a.file
-    elif a.mic:
-        name, url = "mic", None
+        name, url = title or Path(a.file).stem, a.file
+    elif a.mic or a.device:
+        name, url = a.device or "mic", None
+        a.mic = True
     elif a.tab:
         name, url = "tab", None
     else:
@@ -438,7 +497,7 @@ def main(argv=None):
             print(f"Open {tab.url} in Chrome or Edge and press Share a tab.")
             webbrowser.open(tab.url)
         else:
-            blocks = loopback_blocks() if a.loopback else mic_blocks() if a.mic else url_blocks(url)
+            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else url_blocks(url)
         window = None if a.no_window else Window(a.font)
         err = run_live(judge, blocks, log, window, a.delay, sink)
         if tab:

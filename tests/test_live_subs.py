@@ -316,5 +316,65 @@ class TabSourceTest(unittest.TestCase):
         self.assertGreaterEqual(len(self.src.captions), 1)
 
 
+class DeviceAndYoutubeTest(unittest.TestCase):
+    def test_find_device(self):
+        class D:
+            def __init__(self, n):
+                self.name = n
+        devs = [D("Microphone (Realtek)"), D("CABLE Output (VB-Audio Virtual Cable)"), D("Speakers (Synaptics)")]
+        self.assertEqual(live_subs.find_device(devs, "cable output").name, devs[1].name)
+        with self.assertRaises(live_subs.CaptureError) as e:
+            live_subs.find_device(devs, "Stereo Mix")
+        self.assertIn("CABLE Output", str(e.exception))  # lists what exists
+        with self.assertRaises(live_subs.CaptureError):
+            live_subs.find_device(devs, "(")  # ambiguous
+
+    def fake_ytdlp(self, calls):
+        import types
+
+        class YDL:
+            def __init__(self, opts):
+                calls.append(opts)
+                self.opts = opts
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def extract_info(self, url, download):
+                calls.append(download)
+                return {"id": "abc", "title": "Хәбәрләр", "url": "https://media.example/abc.m4a", "ext": "m4a"}
+
+            def prepare_filename(self, info):
+                return self.opts["outtmpl"].replace("%(id)s", info["id"]).replace("%(ext)s", info["ext"])
+
+        return types.SimpleNamespace(YoutubeDL=YDL)
+
+    def test_youtube_live_saves_nothing(self):
+        calls = []
+        sys.modules["yt_dlp"] = self.fake_ytdlp(calls)
+        try:
+            title, where = live_subs.youtube_audio("https://youtu.be/abc")
+        finally:
+            del sys.modules["yt_dlp"]
+        self.assertEqual((title, where), ("Хәбәрләр", "https://media.example/abc.m4a"))
+        self.assertNotIn("outtmpl", calls[0])
+        self.assertIs(calls[1], False)
+
+    def test_youtube_ahead_saves_to_folder(self):
+        calls = []
+        sys.modules["yt_dlp"] = self.fake_ytdlp(calls)
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                title, where = live_subs.youtube_audio("https://youtu.be/abc", Path(d) / "youtube")
+                self.assertTrue((Path(d) / "youtube").is_dir())
+        finally:
+            del sys.modules["yt_dlp"]
+        self.assertTrue(where.endswith("abc.m4a"))
+        self.assertIs(calls[1], True)
+
+
 if __name__ == "__main__":
     unittest.main()
