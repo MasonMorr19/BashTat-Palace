@@ -56,9 +56,12 @@ class Explorer(unittest.TestCase):
                         if x["clip"]:
                             self.assertTrue((ROOT / p["clipBase"] / f'{x["clip"]}.mp3').is_file(), x["w"])
 
-    def test_offline_view_is_the_same_page(self):
-        """Parity: the app's Offline view is index.html with the same three files inside, nothing else."""
-        html = bx.inline_page()
+    def test_web_file_is_the_same_page(self):
+        """Parity: web/bashtat.html (and the app's download) is index.html with the same three files inside."""
+        html = (ROOT / "web" / "bashtat.html").read_text(encoding="utf-8")
+        self.assertEqual(html, bx.inline_page(hosted=False))
+        self.assertIn('window.BASHTAT_CLIPROOT = "";', html)
+        self.assertNotIn("BASHTAT_HOSTED", html.split("window.BASHTAT =")[0])
         for name in ("style.css", "data.js", "app.js"):
             body = (ROOT / "explorer" / name).read_text(encoding="utf-8")
             self.assertIn(body, html, name)
@@ -68,6 +71,25 @@ class Explorer(unittest.TestCase):
             if "style.css" in line or ".js" in line:
                 continue
             self.assertIn(line, html)
+
+    def test_study_zip_has_page_and_every_clip(self):
+        import io
+        import zipfile
+        z = zipfile.ZipFile(io.BytesIO(bx.study_zip()))
+        names = set(z.namelist())
+        self.assertIn("BashTat/bashtat.html", names)
+        for p in data()["palaces"]:
+            for w in p["wings"]:
+                for s in w["stations"]:
+                    for x in s["words"]:
+                        if x["clip"]:
+                            self.assertIn(f'BashTat/{p["clipBase"]}{x["clip"]}.mp3', names, x["w"])
+
+    def test_verblab_and_tv_in_page_data(self):
+        d = data()
+        self.assertGreaterEqual(len(d["verblab"]["verbs"]), 80)
+        self.assertTrue(d["tv"]["bashkir"] and d["tv"]["world"])
+        self.assertEqual(set(d["tv"]["world"][0]), set(bx.TV_KEEP))
 
     def test_both_palaces_present(self):
         ids = [p["id"] for p in data()["palaces"]]
