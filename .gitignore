@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 .streamlit/secrets.toml
 .obsidian/workspace*.json
+app/audio_cache/
