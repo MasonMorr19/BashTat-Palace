@@ -114,6 +114,20 @@ def url_blocks(url: str):
         time.sleep(3)
 
 
+def paced(blocks, clock=time.monotonic, sleep=time.sleep):
+    """Hand blocks on no faster than real time.
+
+    A video file or a YouTube link can be read much faster than it plays; unpaced, the
+    captioner falls behind and skips pieces. Live TV streams arrive in real time anyway."""
+    start, audio_s = clock(), 0.0
+    for block in blocks:
+        audio_s += len(block) / SR
+        ahead = audio_s - (clock() - start)
+        if ahead > 0:
+            sleep(ahead)
+        yield block
+
+
 class CaptureError(RuntimeError):
     """The audio source could not be opened or stopped delivering sound."""
 
@@ -497,7 +511,7 @@ def main(argv=None):
             print(f"Open {tab.url} in Chrome or Edge and press Share a tab.")
             webbrowser.open(tab.url)
         else:
-            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else url_blocks(url)
+            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else paced(url_blocks(url))
         window = None if a.no_window else Window(a.font)
         err = run_live(judge, blocks, log, window, a.delay, sink)
         if tab:
