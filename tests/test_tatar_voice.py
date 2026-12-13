@@ -22,6 +22,21 @@ class TatarVoice(unittest.TestCase):
         for t in ("Рәхмәт!", " мәчет ", "Кол Шәриф"):
             self.assertEqual(m.key(t), bx.clip_key(t))
 
+    def test_russian_voice_for_what_is_not_tatar(self):
+        rus = m.russian_words()
+        self.assertEqual(m.voice_for("ю", rus), "rus")          # a single letter
+        self.assertEqual(m.voice_for("телефон", rus), "rus")    # a listed Russian loan
+        self.assertEqual(m.voice_for("щётка", rus), "rus")      # Russian-only letters
+        self.assertEqual(m.voice_for("юк", rus), "tat")         # short but Tatar
+        self.assertEqual(m.voice_for("табип", rus), "tat")      # Arabic loan Tatar says its own way
+        self.assertEqual(m.voice_for("өй", rus), "tat")         # Tatar letter wins
+
+    def test_crisp_endings(self):
+        self.assertEqual(m.crisp("Рәхмәт!"), "Рәх-мәт.")
+        self.assertEqual(m.crisp("Мин сине сагынам"), "Мин сине сагынам.")
+        # beats are cut on the real spelling, then the swap: ө stays a vowel for the split
+        self.assertEqual(m.speakable(m.crisp("йөрәк"), None), "йμ-рәк.")
+
     def test_collects_tatar_only(self):
         texts = m.collect()
         self.assertGreater(len(texts), 500)
