@@ -1,0 +1,209 @@
+"""Record the Tatar words and lines of Tatar Mind with Meta's MMS Tatar voice (facebook/mms-tts-tat).
+
+Why a letter swap: the stock MMS-tat alphabet lacks ө ң җ һ and silently drops them.
+Its vocabulary has μ њ ђ ћ in their place, so we write those before speaking
+(ө->μ, ң->њ, җ->ђ, һ->ћ; from the Kiraminev model card, checked against vocab.json).
+
+Runs on the PC (CPU, about 2-3 s a line), in CHUNKS, the standing rule for long PC jobs:
+  * a chunk of --chunk clips (default 500), then the index is saved, and with --push
+    the chunk is committed and pushed to the current branch (never main);
+  * put a file named STOP next to the clips (palaces/tatar/audio_tat/STOP) to pause
+    before the next chunk; delete it and run again to go on (clips already made are skipped);
+  * --hours caps the run (default 3).
+
+    py tools/tatar_voice/make_audio_tat.py --list              # count and show texts, record nothing
+    py tools/tatar_voice/make_audio_tat.py --limit 20          # a first small batch to judge by ear
+    py tools/tatar_voice/make_audio_tat.py --chunk 500 --push  # the full run
+    py tools/tatar_voice/make_audio_tat.py --model Kiraminev/mms-tts-tat-tatartts-120m   # the fine-tune
+
+Reads app/data/tatar/*.json (made from the Tatar Vault). Writes palaces/tatar/audio_tat/<key>.mp3,
+index.json and letters.html (a page to check ө ү ә ң җ һ by ear). key = md5 of the tidied text,
+the same key the app uses. Model licence: CC BY-NC 4.0 (study, not selling).
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import time
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "app" / "data" / "tatar"
+OUT = ROOT / "palaces" / "tatar" / "audio_tat"
+MODEL = "facebook/mms-tts-tat"
+CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһ]")
+SWAP = {"ө": "μ", "ң": "њ", "җ": "ђ", "һ": "ћ"}
+SPECIAL = "ә ө ү ң җ һ".split()
+LETTER_NOTES = {
+    "ә": "front a, like 'a' in English 'cat'",
+    "ө": "rounded front vowel, like German ö",
+    "ү": "rounded front vowel, like German ü",
+    "ң": "the 'ng' of English 'sing' (like Tagalog ng in 'ngayon')",
+    "җ": "a soft 'j', as in French 'jour' with a d before it",
+    "һ": "an 'h' sound",
+}
+SKIP_FILES = {"channels.json", "media.json"}
+
+
+def norm(text: str) -> str:
+    return unicodedata.normalize("NFC", " ".join(str(text).split()))
+
+
+def key(text: str) -> str:
+    return hashlib.md5(norm(text).encode("utf-8")).hexdigest()
+
+
+def speakable(text: str, vocab: set[str] | None) -> str:
+    """Lower-case, swap the four letters the voice spells differently, drop what it does not know."""
+    t = norm(text).lower()
+    for a, b in SWAP.items():
+        t = t.replace(a, b)
+    if vocab:
+        t = "".join(c if c in vocab else " " for c in t)
+    return " ".join(t.split())
+
+
+def walk(obj, out):
+    if isinstance(obj, str):
+        s = norm(obj)
+        if CYR.search(s) and len(s) <= 160 and not s.startswith("http"):
+            out.append(s)
+    elif isinstance(obj, dict):
+        for v in obj.values():
+            walk(v, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            walk(v, out)
+
+
+def collect(data: Path = DATA) -> list[str]:
+    """Every Tatar text in Tatar Mind's data: words, verbs, lines, drills, chains, seals."""
+    out: list[str] = []
+    for f in sorted(data.glob("*.json")):
+        if f.name not in SKIP_FILES:
+            walk(json.loads(f.read_text(encoding="utf-8")), out)
+    seen, texts = set(), []
+    for t in out:
+        t = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$", "", t).strip(" -–—:;,")
+        if " – " in t:          # station names "Кол Шәриф – Kul Sharif Mosque": keep the Tatar half
+            t = t.split(" – ")[0].strip()
+        if t and CYR.search(t) and not re.search(r"[A-Za-z]{3}", t) and key(t) not in seen:
+            seen.add(key(t))
+            texts.append(t)
+    return texts
+
+
+def save_index(index):
+    (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
+def letters_page(texts, done):
+    words = [t for t in texts if " " not in t and key(t) in done]
+    rows = []
+    for L in SPECIAL:
+        ex = [w for w in words if L in w.lower()][:4]
+        cells = "".join(f'<div class="w"><b>{w}</b><br><audio controls preload="none" src="{key(w)}.mp3"></audio></div>' for w in ex)
+        rows.append(f'<section><h2>{L.upper()} {L}</h2><p>{LETTER_NOTES[L]}</p><div class="g">{cells or "<i>no word yet</i>"}</div></section>')
+    (OUT / "letters.html").write_text(f"""<!doctype html><meta charset="utf-8"><title>Tatar letters by ear</title>
+<style>body{{font:18px system-ui;max-width:900px;margin:2em auto;padding:0 1em}}h2{{font-size:32px;margin:.2em 0}}
+.g{{display:flex;flex-wrap:wrap;gap:12px}}.w{{border:1px solid #ccc;border-radius:8px;padding:8px}}b{{font-size:22px}}</style>
+<h1>Tatar letters by ear</h1><p>Each word was read by the MMS Tatar voice with the letter swap. Listen for the letter
+in bold; if it sounds wrong, note the word so we can try the fine-tuned voice.</p>{''.join(rows)}""", encoding="utf-8")
+
+
+def push_chunk(n_done: int, total: int):
+    branch = subprocess.run(["git", "rev-parse", "--abbrev-ref", "HEAD"], cwd=ROOT, capture_output=True,
+                            text=True, check=True).stdout.strip()
+    if branch in ("main", "master"):
+        sys.exit("refusing to push clips to main: switch to the project branch first")
+    # the offline page lists which words have clips: rebuild it so the health check stays green
+    subprocess.run([sys.executable, str(ROOT / "tools" / "build_explorer.py")], cwd=ROOT, check=True)
+    subprocess.run(["git", "add", str(OUT), str(ROOT / "explorer" / "data.js")], cwd=ROOT, check=True)
+    subprocess.run(["git", "commit", "-q", "-m", f"Tatar MMS clips: {n_done} of {total}"], cwd=ROOT, check=False)
+    for attempt in range(4):
+        if subprocess.run(["git", "push", "-q", "-u", "origin", branch], cwd=ROOT).returncode == 0:
+            print(f"  pushed {n_done}/{total} to {branch}")
+            return
+        time.sleep(2 ** (attempt + 1))
+    print("  push failed 4 times; clips are safe on disk, push later")
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--chunk", type=int, default=500)
+    ap.add_argument("--hours", type=float, default=3.0)
+    ap.add_argument("--push", action="store_true", help="commit and push each chunk")
+    ap.add_argument("--list", action="store_true")
+    a = ap.parse_args(argv)
+    texts = collect()
+    OUT.mkdir(parents=True, exist_ok=True)
+    idx_f = OUT / "index.json"
+    index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
+    todo = [t for t in texts if not (OUT / f"{key(t)}.mp3").exists()]
+    print(f"{len(texts)} Tatar texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
+    if a.list:
+        for t in texts[:60]:
+            print(" ", t, "->", speakable(t, None))
+        return
+    if a.limit:
+        todo = todo[: a.limit]
+    if not todo:
+        letters_page(texts, {p.stem for p in OUT.glob("*.mp3")})
+        return
+    import av
+    import numpy as np
+    import torch
+    from transformers import AutoTokenizer, VitsModel
+    tok = AutoTokenizer.from_pretrained(a.model)
+    model = VitsModel.from_pretrained(a.model).eval()
+    vocab = set(tok.get_vocab())
+    missing = [b for b in SWAP.values() if b not in vocab]
+    if missing:
+        print(f"note: this model's alphabet lacks {missing}; those sounds will be dropped")
+    rate = model.config.sampling_rate
+    start, made = time.time(), 0
+    for n, t in enumerate(todo, 1):
+        if time.time() - start > a.hours * 3600:
+            print(f"time cap of {a.hours} h reached; run again to go on")
+            break
+        say = speakable(t, vocab)
+        if say:
+            torch.manual_seed(0)  # same text, same clip
+            with torch.no_grad():
+                wav = model(**tok(say, return_tensors="pt")).waveform[0].numpy()
+            pcm = (np.clip(wav, -1, 1) * 32767).astype(np.int16)
+            with av.open(str(OUT / f"{key(t)}.mp3"), "w", format="mp3") as c:
+                s = c.add_stream("mp3", rate=rate)
+                s.layout = "mono"
+                fr = av.AudioFrame.from_ndarray(pcm[None, :], format="s16", layout="mono")
+                fr.sample_rate = rate
+                for p in s.encode(fr):
+                    c.mux(p)
+                for p in s.encode(None):
+                    c.mux(p)
+            index[key(t)] = {"text": t, "said": say, "model": a.model}
+            made += 1
+        if n % 25 == 0:
+            print(f"  {n}/{len(todo)}  {t}")
+        if n % a.chunk == 0 or n == len(todo):
+            save_index(index)
+            letters_page(texts, {p.stem for p in OUT.glob("*.mp3")})
+            print(f"chunk done: {n}/{len(todo)} this run, {made} clips made, {time.time() - start:.0f} s")
+            if a.push:
+                push_chunk(len(index), len(texts))
+            if (OUT / "STOP").exists():
+                print("STOP file found: pausing. Delete it and run again to go on.")
+                break
+    save_index(index)
+    print(f"done: {len(list(OUT.glob('*.mp3')))} clips in {OUT}; check by ear: {OUT / 'letters.html'}")
+
+
+if __name__ == "__main__":
+    main()
