@@ -183,6 +183,10 @@ class PlumbingTest(unittest.TestCase):
         self.assertEqual(live_subs.parse_m3u(text), [("Башкортостан 24", "https://a.example/bst.m3u8"),
                                                     ("ТНВ", "https://b.example/tnv.m3u8")])
 
+    def test_parse_m3u_comma_in_attribute(self):
+        text = '#EXTINF:-1 tvg-name="A, B" group-title="X",A, B\nhttps://e.example/a.m3u8\n'
+        self.assertEqual(live_subs.parse_m3u(text), [("A, B", "https://e.example/a.m3u8")])
+
     def test_channel_url_from_cards(self):
         url = live_subs.channel_url("Башкортостан 24")
         self.assertTrue(url.startswith("https://"))

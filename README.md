@@ -89,6 +89,19 @@ Offline on the laptop CPU (GigaAM Bashkir + Russian models, text language-ID,
 the Kazakh→Bashkir corrector from the Turkic transcription repo as fallback).
 See [tools/live_subs/README.md](tools/live_subs/README.md).
 
+## World TV and playlists
+
+`playlists/*.m3u` hold the channel lists you sent (Russia and Turkic regions,
+Cyprus, Romania, Moldova, Czech Republic, Egypt), each with only the matching
+epgshare01 guide files. They open straight in VLC, and the live-subtitle tool
+reads them (`--playlist playlists/russia-turkic.m3u --pick 1`).
+`tools/build_channels.py` turns them into the cards of the **🌍 World TV**
+room (both palaces); `--check` runs in the health check. On the laptop,
+`python tools/check_streams.py` tries each stream for one second of sound and
+saves `playlists/stream_status.json`; rebuild the cards to show the result.
+A failure means "did not play from this laptop that day" (geo-blocks, VPN,
+headers), not "dead".
+
 ## Tatar voice clips
 
 `tools/tatar_voice/make_audio_tat.py` records every Tatar text in Tatar Mind (957 words, verbs, lines, drills) with Meta's MMS Tatar voice, swapping ө ң җ һ to the letters that voice knows (μ њ ђ ћ). It runs on the PC in chunks of 500, pushes each chunk to the project branch (never `main`) with `--push`, pauses at a `STOP` file in `palaces/tatar/audio_tat/`, and stops after 3 hours. Two rules from you are built in: **Russian voice** (facebook/mms-tts-rus, the received pronunciation) for single letters, Russian loanwords listed in `tools/tatar_voice/russian_voice.txt` (edit it by ear) and texts with ц щ ё ъ; and **crisp endings**: a single word is spoken in beats (рәх-мәт), each line closes with a stop, and every clip gets 0.3 s of silence after it, because MMS voices tend to swallow the last sound. `--no-crisp` and `--no-russian` turn them off for comparison. Clips land in `palaces/tatar/audio_tat/`; the app and the offline page play them as soon as they exist. Check the hard letters by ear on `palaces/tatar/audio_tat/letters.html`.

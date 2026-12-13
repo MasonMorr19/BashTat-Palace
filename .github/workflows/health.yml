@@ -34,6 +34,11 @@ jobs:
           python3 tools/build_tatar_mind.py --check | tee tatarmind.txt
           { echo ""; echo "### Tatar Mind"; echo '```'; cat tatarmind.txt; echo '```'; } >> health.md
 
+      - name: World TV cards match the playlists
+        run: |
+          python3 tools/build_channels.py --check | tee channels.txt
+          { echo ""; echo "### World TV"; echo '```'; cat channels.txt; echo '```'; } >> health.md
+
       - name: Python and JavaScript compile
         run: |
           python3 -m compileall -q tools tests palaces app streamlit_app.py

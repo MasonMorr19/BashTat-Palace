@@ -54,7 +54,8 @@ def parse_m3u(text: str) -> list[tuple[str, str]]:
     for line in text.splitlines():
         line = line.strip()
         if line.startswith("#EXTINF"):
-            name = line.split(",", 1)[1].strip() if "," in line else line
+            bare = re.sub(r'[\w-]+="[^"]*"', "", line)  # commas inside attributes don't count
+            name = bare.split(",", 1)[1].strip() if "," in bare else line
         elif line and not line.startswith("#"):
             out.append((name or line, line))
             name = None

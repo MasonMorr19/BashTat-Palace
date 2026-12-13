@@ -1,0 +1,20 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz"
+# Russia and Turkic regions. Links sent by the user 2026-12-13; names in "?" are guesses from the link and still to confirm by watching.
+#EXTINF:-1 tvg-name="ЮТВ (Уфа)" group-title="Bashkortostan",ЮТВ (Уфа)
+https://strm.yandex.ru/kal/utv/utv0.m3u8
+#EXTINF:-1 tvg-name="Россия 1 Челябинск (Урал)" group-title="Urals",Россия 1 Челябинск (Урал)
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-name="Якутия 24" group-title="Sakha (Yakutia)",Якутия 24
+https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Смотрим: Мелодрама" group-title="Smotrim (VGTRK)",Смотрим: Мелодрама
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Смотрим live 01 ?" group-title="Smotrim (VGTRK)",Смотрим live 01 ?
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Смотрим live 03 ?" group-title="Smotrim (VGTRK)",Смотрим live 03 ?
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Смотрим live 07 ?" group-title="Smotrim (VGTRK)",Смотрим live 07 ?
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Смотрим плеер 52035 ?" group-title="Smotrim (VGTRK)",Смотрим плеер 52035 ?
+https://player.smotrim.ru/iframe/stream/live_id/52035
+#EXTINF:-1 tvg-name="Unnamed IP stream ?" group-title="Russia (unknown)",Unnamed IP stream ?
+http://212.0.211.102:9999/play/a00b/index.m3u8
