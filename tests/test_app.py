@@ -56,6 +56,15 @@ class EveryRoom(unittest.TestCase):
         nav.set_value([r for r in rooms if "Bashkort Mind Media" in r][0]).run()
         self.assertEqual(at.exception, [])
 
+    def test_world_tv_in_both_palaces(self):
+        at = self.open()
+        for palace in ("bashkir", "tatar"):
+            at.radio(key="palace_choice").set_value(palace).run()
+            nav, rooms = self.rooms(at)
+            nav.set_value([r for r in rooms if "World TV" in r][0]).run()
+            self.assertEqual(at.exception, [], palace)
+            self.assertTrue(any("Cyprus" in e.label for e in at.expander), palace)
+
     def test_palace_titles(self):
         at = self.open()
         self.assertIn("Bashkortostan", at.title[0].value)
