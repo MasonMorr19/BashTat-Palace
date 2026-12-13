@@ -1,0 +1,2533 @@
+{
+ "about": "Made by tools/build_verbs.py from vocab.verbs, verbLab.verbs and the worksheet. Do not edit by hand; fix the sources.",
+ "verbs": [
+  {
+   "back": true,
+   "en": "be ill",
+   "id": 1,
+   "inf": "авыру",
+   "note": "irregular present авырый; regular conditional авырса",
+   "pre": "",
+   "pres": "авырый",
+   "src": [
+    "vocab"
+   ],
+   "stem": "авыр",
+   "vstem": "авыр"
+  },
+  {
+   "back": true,
+   "en": "ache, hurt",
+   "id": 2,
+   "inf": "авырту",
+   "note": "башым авырта = my head aches",
+   "pre": "",
+   "pres": "авырта",
+   "src": [
+    "vocab"
+   ],
+   "stem": "авырт",
+   "vstem": "авырт"
+  },
+  {
+   "aux": "алыр",
+   "back": true,
+   "cat": "Core",
+   "en": "take; buy (with сатып)",
+   "id": 3,
+   "inf": "алу",
+   "kw": "ALL",
+   "note": "Сатып алырга кирәк = need to buy.",
+   "pre": "",
+   "pres": "ала",
+   "pron": "al",
+   "sc": "Take it ALL.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "ал",
+   "vstem": "ал"
+  },
+  {
+   "back": true,
+   "en": "grab a bite",
+   "id": 4,
+   "inf": "ашап алу",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + алу (quick, for oneself): 'eating + take'.",
+   "pre": "ашап ",
+   "pres": "ала",
+   "src": [
+    "vocab"
+   ],
+   "stem": "ал",
+   "vstem": "ал"
+  },
+  {
+   "back": true,
+   "en": "buy",
+   "id": 5,
+   "inf": "сатып алу",
+   "kw": "SIT-UP-ALL",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. The classic: 'sell-and-take' = buy. Already met at the Market.",
+   "pre": "сатып ",
+   "pres": "ала",
+   "pron": "satyp al",
+   "sc": "SIT UP, take it ALL — to buy.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "ал",
+   "vstem": "ал"
+  },
+  {
+   "back": true,
+   "en": "get tired",
+   "id": 6,
+   "inf": "ару",
+   "note": "Күзләрең арса = if your eyes get tired. 2sg cond: Арсаң.",
+   "pre": "",
+   "pres": "ара",
+   "src": [
+    "vocab"
+   ],
+   "stem": "ар",
+   "vstem": "ар"
+  },
+  {
+   "aux": "ашар",
+   "back": true,
+   "cat": "Daily life",
+   "en": "eat",
+   "id": 7,
+   "inf": "ашау",
+   "kw": "A-SHA",
+   "note": "Атна-6 homework: Мин ашасам / Без ашасак.",
+   "pre": "",
+   "pres": "ашый",
+   "pron": "asha",
+   "sc": "You devour A SHAwarma — to eat.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "аша",
+   "vstem": "аша"
+  },
+  {
+   "aux": "аңлар",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "understand",
+   "id": 8,
+   "inf": "аңлау",
+   "kw": "ANGLE",
+   "note": "",
+   "pre": "",
+   "pres": "аңлый",
+   "pron": "angla",
+   "sc": "The ANGLE clicks — you get it.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "аңла",
+   "vstem": "аңла"
+  },
+  {
+   "back": true,
+   "en": "explain",
+   "id": 9,
+   "inf": "аңлату",
+   "note": "",
+   "pre": "",
+   "pres": "аңлата",
+   "src": [
+    "vocab"
+   ],
+   "stem": "аңлат",
+   "vstem": "аңлат"
+  },
+  {
+   "aux": "барыр",
+   "back": true,
+   "cat": "Core",
+   "en": "to go / to ride",
+   "id": 10,
+   "inf": "бару",
+   "kw": "BAR",
+   "note": "Bashkir infinitive ends in -ыу (барыу) vs Tatar -у (бару) — a reliable pattern across many verbs. Peg: riding a horse into a BAR.",
+   "pre": "",
+   "pres": "бара",
+   "pron": "bar",
+   "sc": "Stroll into a BAR — to go.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "бар",
+   "vstem": "бар"
+  },
+  {
+   "back": true,
+   "en": "take, carry, lead (there)",
+   "id": 11,
+   "inf": "алып бару",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + бару: 'taking + go'.",
+   "pre": "алып ",
+   "pres": "бара",
+   "src": [
+    "vocab"
+   ],
+   "stem": "бар",
+   "vstem": "бар"
+  },
+  {
+   "aux": "башлар",
+   "back": true,
+   "cat": "Begin · end · stay",
+   "en": "begin, start (something)",
+   "id": 12,
+   "inf": "башлау",
+   "kw": "BASH-la",
+   "note": "баш = head → 'head it' = begin. Contrast башлану (begin by itself, already in the spine): дәрес башлана vs мин дәресне башлыйм.",
+   "pre": "",
+   "pres": "башлый",
+   "pron": "bashla",
+   "sc": "The BASH kicks off — to begin.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "башла",
+   "vstem": "башла"
+  },
+  {
+   "back": true,
+   "en": "begin (intransitive)",
+   "id": 13,
+   "inf": "башлану",
+   "note": "Августта гына башланса да = even if it only starts in August.",
+   "pre": "",
+   "pres": "башлана",
+   "src": [
+    "vocab"
+   ],
+   "stem": "башлан",
+   "vstem": "башлан"
+  },
+  {
+   "aux": "белер",
+   "back": false,
+   "cat": "Speech & mind",
+   "en": "know",
+   "id": 14,
+   "inf": "белү",
+   "kw": "BELL",
+   "note": "Әти-әнием белсә дә = even if my parents find out.",
+   "pre": "",
+   "pres": "белә",
+   "pron": "bel",
+   "sc": "A BELL rings — now you know.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "бел",
+   "vstem": "бел"
+  },
+  {
+   "aux": "бетәр",
+   "back": false,
+   "cat": "Begin · end · stay",
+   "en": "end, run out",
+   "id": 15,
+   "inf": "бетү",
+   "kw": "BET",
+   "note": "Peg: the BET is settled — over. Сөт бетте = the milk ran out.",
+   "pre": "",
+   "pres": "бетә",
+   "pron": "bet",
+   "sc": "The BET is settled, the game is over — to end.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "бет",
+   "vstem": "бет"
+  },
+  {
+   "aux": "бетерер",
+   "back": false,
+   "cat": "Begin · end · stay",
+   "en": "finish (something)",
+   "id": 16,
+   "inf": "бетерү",
+   "kw": "BET-er",
+   "note": "Peg: BETTER finish it. укып бетерү = finish reading.",
+   "pre": "",
+   "pres": "бетерә",
+   "pron": "beter",
+   "sc": "You settle the BET — finished.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "бетер",
+   "vstem": "бетер"
+  },
+  {
+   "back": false,
+   "en": "finish reading",
+   "id": 17,
+   "inf": "укып бетерү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + бетерү (completive): 'reading + finish'.",
+   "pre": "укып ",
+   "pres": "бетерә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "бетер",
+   "vstem": "бетер"
+  },
+  {
+   "back": false,
+   "en": "finish (a job)",
+   "id": 18,
+   "inf": "эшләп бетерү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + бетерү (completive): 'working + finish'.",
+   "pre": "эшләп ",
+   "pres": "бетерә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "бетер",
+   "vstem": "бетер"
+  },
+  {
+   "back": false,
+   "en": "dance",
+   "id": 19,
+   "inf": "бию",
+   "note": "Two-letter stem би-. Сез биисезме? = do you (formal) dance?",
+   "pre": "",
+   "pres": "бии",
+   "src": [
+    "vocab"
+   ],
+   "stem": "би",
+   "vstem": "би"
+  },
+  {
+   "back": false,
+   "en": "to dance",
+   "id": 20,
+   "inf": "биү",
+   "kw": "BEE-ye",
+   "note": "",
+   "pre": "",
+   "pres": "бии",
+   "pron": "biye",
+   "sc": "A BEE dances mid-air.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "бие",
+   "vstem": "бие"
+  },
+  {
+   "aux": "бирер",
+   "back": false,
+   "cat": "Core",
+   "en": "give",
+   "id": 21,
+   "inf": "бирү",
+   "kw": "BEER",
+   "note": "Җавап бир! = Give an answer! (imperative)",
+   "pre": "",
+   "pres": "бирә",
+   "pron": "bir",
+   "sc": "You hand over a BEER — to give.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "бир",
+   "vstem": "бир"
+  },
+  {
+   "back": false,
+   "en": "shake hands; lend a hand",
+   "id": 22,
+   "inf": "кул бирү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + бирү: give a hand.",
+   "pre": "кул ",
+   "pres": "бирә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "бир",
+   "vstem": "бир"
+  },
+  {
+   "back": true,
+   "en": "churn, be stirred; feel nauseous",
+   "id": 23,
+   "inf": "болгану",
+   "note": "Күңел болгансa = if you feel nauseous (lit. the mood churns).",
+   "pre": "",
+   "pres": "болгана",
+   "src": [
+    "vocab"
+   ],
+   "stem": "болган",
+   "vstem": "болган"
+  },
+  {
+   "aux": "булыр",
+   "back": true,
+   "cat": "Core",
+   "en": "be, become",
+   "id": 24,
+   "inf": "булу",
+   "note": "",
+   "pre": "",
+   "pres": "була",
+   "src": [
+    "vocab",
+    "worksheet"
+   ],
+   "stem": "бул",
+   "vstem": "бул"
+  },
+  {
+   "back": true,
+   "en": "manage, pull off",
+   "id": 25,
+   "inf": "булдыру",
+   "note": "",
+   "pre": "",
+   "pres": "булдыра",
+   "src": [
+    "vocab"
+   ],
+   "stem": "булдыр",
+   "vstem": "булдыр"
+  },
+  {
+   "aux": "елар",
+   "back": true,
+   "cat": "Feelings",
+   "en": "cry",
+   "id": 26,
+   "inf": "елау",
+   "kw": "YELL-a",
+   "note": "Peg: a YELL, then tears. елап җибәрү = burst into tears.",
+   "pre": "",
+   "pres": "елый",
+   "pron": "yela",
+   "sc": "You cry out and YELL-a.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "ела",
+   "vstem": "ела"
+  },
+  {
+   "aux": "елмаер",
+   "back": true,
+   "cat": "Feelings",
+   "en": "smile",
+   "id": 27,
+   "inf": "елмаю",
+   "kw": "YELL-MY",
+   "note": "GLIDE STEM: елмай → елмаячакмын (й drops before я). Peg: ела (cry) flips into елмай (smile) — the same tears, curved up.",
+   "pre": "",
+   "pres": "елмая",
+   "pron": "yelmay",
+   "sc": "Smile wide and yell MY!",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "елмай",
+   "vstem": "елмай"
+  },
+  {
+   "back": false,
+   "en": "greet, say hello",
+   "id": 28,
+   "inf": "исәнләшү",
+   "kw": "ИСӘН SWAP",
+   "note": "исән (alive & well) + -ләш = trade 'be-well's — the verb behind Исәнмесез!",
+   "pre": "",
+   "pres": "исәнләшә",
+   "pron": "isänläsh",
+   "sc": "Trading Исәнме!-s at the door — исән (well) + -ләш.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "исәнләш",
+   "vstem": "исәнләш"
+  },
+  {
+   "aux": "итәр",
+   "back": false,
+   "cat": "Core",
+   "en": "do, make (light verb)",
+   "id": 29,
+   "inf": "итү",
+   "note": "рөхсәт итү = permit",
+   "pre": "",
+   "pres": "итә",
+   "src": [
+    "vocab",
+    "worksheet"
+   ],
+   "stem": "ит",
+   "vstem": "ит"
+  },
+  {
+   "back": false,
+   "en": "continue",
+   "id": 30,
+   "inf": "дәвам итү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: дәвам (continuation) + do.",
+   "pre": "дәвам ",
+   "pres": "итә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "ит",
+   "vstem": "ит"
+  },
+  {
+   "back": false,
+   "en": "travel",
+   "id": 31,
+   "inf": "сәяхәт итү",
+   "kw": "SAY-A-HAT",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: сәяхәт (journey) + do.",
+   "pre": "сәяхәт ",
+   "pres": "итә",
+   "pron": "säyaxät it",
+   "sc": "You travel and SAY: a hat!",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "ит",
+   "vstem": "ит"
+  },
+  {
+   "back": false,
+   "en": "translate",
+   "id": 32,
+   "inf": "тәрҗемә итү",
+   "kw": "TARGET-ME",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: тәрҗемә (translation) + do.",
+   "pre": "тәрҗемә ",
+   "pres": "итә",
+   "pron": "tärcemä it",
+   "sc": "TARGET-ME, then translate the line.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "ит",
+   "vstem": "ит"
+  },
+  {
+   "back": false,
+   "en": "rest, take a break",
+   "id": 33,
+   "inf": "ял итү",
+   "kw": "YALL-EAT",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: ял (rest) + do.",
+   "pre": "ял ",
+   "pres": "итә",
+   "pron": "yal it",
+   "sc": "Y'ALL EAT, then rest a while.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "ит",
+   "vstem": "ит"
+  },
+  {
+   "aux": "итәр",
+   "back": false,
+   "cat": "Feelings",
+   "en": "help",
+   "id": 34,
+   "inf": "ярдәм итү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: ярдәм (help) + do. Колинга ярдәм итәм (dative!).",
+   "pre": "ярдәм ",
+   "pres": "итә",
+   "src": [
+    "vocab",
+    "worksheet"
+   ],
+   "stem": "ит",
+   "vstem": "ит"
+  },
+  {
+   "aux": "ишетер",
+   "back": false,
+   "cat": "Perception",
+   "en": "hear",
+   "id": 35,
+   "inf": "ишетү",
+   "kw": "IS-IT",
+   "note": "Peg: everything within EARSHOT — ишет. Voiceless т: ишетте.",
+   "pre": "",
+   "pres": "ишетә",
+   "pron": "ishet",
+   "sc": "IS-IT a sound? — you hear it.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "ишет",
+   "vstem": "ишет"
+  },
+  {
+   "aux": "йоклар",
+   "back": true,
+   "cat": "Daily life",
+   "en": "sleep",
+   "id": 36,
+   "inf": "йоклау",
+   "kw": "YO-CLAW",
+   "note": "Телевизор эшләсә дә, мин йоклыйм = even if the TV is on, I sleep.",
+   "pre": "",
+   "pres": "йоклый",
+   "pron": "yokla",
+   "sc": "You yawn, claw the blanket, sleep.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "йокла",
+   "vstem": "йокла"
+  },
+  {
+   "aux": "йөгерер",
+   "back": false,
+   "cat": "Motion",
+   "en": "run",
+   "id": 37,
+   "inf": "йөгерү",
+   "kw": "YO-GER",
+   "note": "Peg: spill the YOGURT and run.",
+   "pre": "",
+   "pres": "йөгерә",
+   "pron": "yöger",
+   "sc": "A YOGa-er sprints down the track.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "йөгер",
+   "vstem": "йөгер"
+  },
+  {
+   "back": false,
+   "en": "swim",
+   "id": 38,
+   "inf": "йөзү",
+   "kw": "WHOSE",
+   "note": "Peg: йөз also means 100 (and face!) — swim 100 laps.",
+   "pre": "",
+   "pres": "йөзә",
+   "pron": "yöz",
+   "sc": "WHOSE lane is this? — you swim.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "йөз",
+   "vstem": "йөз"
+  },
+  {
+   "aux": "йөрер",
+   "back": false,
+   "cat": "Motion",
+   "en": "walk, go around",
+   "id": 39,
+   "inf": "йөрү",
+   "kw": "YORE",
+   "note": "",
+   "pre": "",
+   "pres": "йөри",
+   "pron": "yör",
+   "sc": "You wander streets of YORE.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "йөр",
+   "vstem": "йөр"
+  },
+  {
+   "back": true,
+   "en": "to repeat",
+   "id": 40,
+   "inf": "кабатлау",
+   "kw": "KEBAB-la",
+   "note": "",
+   "pre": "",
+   "pres": "кабатлый",
+   "pron": "kabatla",
+   "sc": "A KEBAB on loop — repeat, repeat.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "кабатла",
+   "vstem": "кабатла"
+  },
+  {
+   "aux": "кайтыр",
+   "back": true,
+   "cat": "Motion",
+   "en": "return, come back",
+   "id": 41,
+   "inf": "кайту",
+   "kw": "KITE",
+   "note": "Voiceless т: кайтты = he returned. Өйгә кайтам = I head home; эштән кайтам = I come back from work.",
+   "pre": "",
+   "pres": "кайта",
+   "pron": "kayt",
+   "sc": "Bring the KITE back home.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "кайт",
+   "vstem": "кайт"
+  },
+  {
+   "aux": "калыр",
+   "back": true,
+   "cat": "Begin · end · stay",
+   "en": "stay, remain",
+   "id": 42,
+   "inf": "калу",
+   "kw": "CALL",
+   "note": "Seal verb at Söyembikä Tower: Kal-Fuk әби refuses to move. Мин Казанда калдым.",
+   "pre": "",
+   "pres": "кала",
+   "pron": "kal",
+   "sc": "You CALL out: I'll stay!",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "кал",
+   "vstem": "кал"
+  },
+  {
+   "back": true,
+   "en": "leave behind, miss (a thing)",
+   "id": 43,
+   "inf": "калдыру",
+   "note": "",
+   "pre": "",
+   "pres": "калдыра",
+   "src": [
+    "vocab"
+   ],
+   "stem": "калдыр",
+   "vstem": "калдыр"
+  },
+  {
+   "aux": "карар",
+   "back": true,
+   "cat": "Perception",
+   "en": "look, watch",
+   "id": 44,
+   "inf": "карау",
+   "kw": "KARA-te",
+   "note": "Peg: you can't stop looking at the shiny CAR. Телевизор карау = watch TV.",
+   "pre": "",
+   "pres": "карый",
+   "pron": "kara",
+   "sc": "You watch the KARAte match.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "кара",
+   "vstem": "кара"
+  },
+  {
+   "back": true,
+   "en": "be flustered, lose one's footing",
+   "id": 45,
+   "inf": "каушау",
+   "note": "",
+   "pre": "",
+   "pres": "каушый",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кауша",
+   "vstem": "кауша"
+  },
+  {
+   "aux": "керер",
+   "back": false,
+   "cat": "Motion",
+   "en": "enter, go in",
+   "id": 46,
+   "inf": "керү",
+   "kw": "CARE",
+   "note": "Мин Кол Шәрифкә керәм = I enter Kul Sharif (dative of the place entered).",
+   "pre": "",
+   "pres": "керә",
+   "pron": "ker",
+   "sc": "Step in with CARE — to enter.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "кер",
+   "vstem": "кер"
+  },
+  {
+   "back": false,
+   "en": "wear, put on",
+   "id": 47,
+   "inf": "кию",
+   "kw": "KEY",
+   "note": "Peg: you wear a giant KEY on a chain. киену (get dressed) is its reflexive cousin, already in the spine.",
+   "pre": "",
+   "pres": "кия",
+   "pron": "ki",
+   "sc": "You wear a giant KEY on a chain — to wear.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "ки",
+   "vstem": "ки"
+  },
+  {
+   "back": false,
+   "en": "get dressed",
+   "id": 48,
+   "inf": "киену",
+   "note": "Җылы киенсәгез дә = even if you all dress warmly.",
+   "pre": "",
+   "pres": "киенә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "киен",
+   "vstem": "киен"
+  },
+  {
+   "aux": "килер",
+   "back": false,
+   "cat": "Core",
+   "en": "come",
+   "id": 49,
+   "inf": "килү",
+   "kw": "KEEL",
+   "note": "Seal verb at Kul Sharif: KIL → Keel. Кунаклар килде = the guests came.",
+   "pre": "",
+   "pres": "килә",
+   "pron": "kil",
+   "sc": "A boat's KEEL glides ashore — to come.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "кил",
+   "vstem": "кил"
+  },
+  {
+   "back": false,
+   "en": "bring (here)",
+   "id": 50,
+   "inf": "алып килү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + килү: 'taking + come'.",
+   "pre": "алып ",
+   "pres": "килә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кил",
+   "vstem": "кил"
+  },
+  {
+   "back": false,
+   "en": "run an errand (go & come back)",
+   "id": 51,
+   "inf": "барып килү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + килү: 'going + come'.",
+   "pre": "барып ",
+   "pres": "килә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кил",
+   "vstem": "кил"
+  },
+  {
+   "back": false,
+   "en": "drop in, come by",
+   "id": 52,
+   "inf": "кереп килү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + килү: 'entering + come'.",
+   "pre": "кереп ",
+   "pres": "килә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кил",
+   "vstem": "кил"
+  },
+  {
+   "back": false,
+   "en": "to agree / fit",
+   "id": 53,
+   "inf": "килешү",
+   "kw": "KEY-LESH",
+   "note": "",
+   "pre": "",
+   "pres": "килешә",
+   "pron": "kilesh",
+   "sc": "The KEY fits — you agree.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "килеш",
+   "vstem": "килеш"
+  },
+  {
+   "aux": "китәр",
+   "back": false,
+   "cat": "Motion",
+   "en": "leave, depart",
+   "id": 54,
+   "inf": "китү",
+   "kw": "KIT",
+   "note": "Voiceless т: past китте (not китде). Поезд кайчан китә? = when does the train leave?",
+   "pre": "",
+   "pres": "китә",
+   "pron": "kit",
+   "sc": "Grab your KIT and leave.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "кит",
+   "vstem": "кит"
+  },
+  {
+   "back": false,
+   "en": "take away",
+   "id": 55,
+   "inf": "алып китү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'taking + go off'.",
+   "pre": "алып ",
+   "pres": "китә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кит",
+   "vstem": "кит"
+  },
+  {
+   "back": false,
+   "en": "fall asleep",
+   "id": 56,
+   "inf": "йоклап китү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'sleeping + go off'.",
+   "pre": "йоклап ",
+   "pres": "китә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кит",
+   "vstem": "кит"
+  },
+  {
+   "back": false,
+   "en": "wake up (suddenly)",
+   "id": 57,
+   "inf": "уянып китү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'waking + go off'.",
+   "pre": "уянып ",
+   "pres": "китә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кит",
+   "vstem": "кит"
+  },
+  {
+   "back": false,
+   "en": "head out, leave",
+   "id": 58,
+   "inf": "чыгып китү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'exiting + go off'.",
+   "pre": "чыгып ",
+   "pres": "китә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "кит",
+   "vstem": "кит"
+  },
+  {
+   "back": true,
+   "en": "to hug / embrace",
+   "id": 59,
+   "inf": "кочаклау",
+   "kw": "KOACH-la",
+   "note": "",
+   "pre": "",
+   "pres": "кочаклый",
+   "pron": "kochakla",
+   "sc": "Coach-la! — a big warm hug.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "кочакла",
+   "vstem": "кочакла"
+  },
+  {
+   "aux": "куяр",
+   "back": true,
+   "cat": "Daily life",
+   "en": "put, place",
+   "id": 60,
+   "inf": "кую",
+   "kw": "COO-ey",
+   "note": "GLIDE STEM: куй → куячакмын. Peg: you put the KOI in the pond. язып кую = jot down.",
+   "pre": "",
+   "pres": "куя",
+   "pron": "kuy",
+   "sc": "Set the COOing dove down gently.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "куй",
+   "vstem": "куй"
+  },
+  {
+   "back": true,
+   "en": "jot down, note",
+   "id": 61,
+   "inf": "язып кую",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + кую (for later): 'writing + put'. Glide: язып куячакмын.",
+   "pre": "язып ",
+   "pres": "куя",
+   "src": [
+    "vocab"
+   ],
+   "stem": "куй",
+   "vstem": "куй"
+  },
+  {
+   "back": true,
+   "en": "to use",
+   "id": 62,
+   "inf": "куллану",
+   "kw": "COOL-AN",
+   "note": "",
+   "pre": "",
+   "pres": "куллана",
+   "pron": "kullan",
+   "sc": "You use the COOL fAN all summer.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "куллан",
+   "vstem": "куллан"
+  },
+  {
+   "aux": "куркыр",
+   "back": true,
+   "cat": "Feelings",
+   "en": "fear, be afraid",
+   "id": 63,
+   "inf": "курку",
+   "note": "VOICING + SYNCOPE: курык → курка, куркачакмын. Peg: the dog barks 'КУРК!' and you jump.",
+   "pre": "",
+   "pres": "курка",
+   "src": [
+    "vocab",
+    "worksheet"
+   ],
+   "stem": "курык",
+   "vstem": "курк"
+  },
+  {
+   "back": true,
+   "en": "to be interested",
+   "id": 64,
+   "inf": "кызыксыну",
+   "kw": "KIZIK-SIN",
+   "note": "",
+   "pre": "",
+   "pres": "кызыксына",
+   "pron": "kyzyksyn",
+   "sc": "A curious KIZIK draws your interest.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "кызыксын",
+   "vstem": "кызыксын"
+  },
+  {
+   "aux": "күрер",
+   "back": false,
+   "cat": "Perception",
+   "en": "see",
+   "id": 65,
+   "inf": "күрү",
+   "kw": "CURE",
+   "note": "Атна-6 homework: Без күрсәк. Күреп булса (да) = if/even if it's possible to see.",
+   "pre": "",
+   "pres": "күрә",
+   "pron": "kür",
+   "sc": "At last you see the CURE.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "күр",
+   "vstem": "күр"
+  },
+  {
+   "back": false,
+   "en": "move, relocate",
+   "id": 66,
+   "inf": "күчену",
+   "note": "Атна-6 homework negative: Мин күченмәсәм = if I don't move.",
+   "pre": "",
+   "pres": "күченә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "күчен",
+   "vstem": "күчен"
+  },
+  {
+   "aux": "көләр",
+   "back": false,
+   "cat": "Feelings",
+   "en": "laugh",
+   "id": 67,
+   "inf": "көлү",
+   "kw": "COAL",
+   "note": "Peg: you CURL up laughing. көлеп җибәрү = burst out laughing.",
+   "pre": "",
+   "pres": "көлә",
+   "pron": "köl",
+   "sc": "You laugh at the lump of COAL.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "көл",
+   "vstem": "көл"
+  },
+  {
+   "aux": "көтәр",
+   "back": false,
+   "cat": "Feelings",
+   "en": "wait",
+   "id": 68,
+   "inf": "көтү",
+   "kw": "COT",
+   "note": "Peg: waiting at the door in your COAT. көтеп тору = wait around.",
+   "pre": "",
+   "pres": "көтә",
+   "pron": "köt",
+   "sc": "You wait by the COT.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "көт",
+   "vstem": "көт"
+  },
+  {
+   "aux": "менәр",
+   "back": false,
+   "cat": "Motion",
+   "en": "climb, board",
+   "id": 69,
+   "inf": "менү",
+   "kw": "MEN",
+   "note": "Peg: MEN climbing the ladder. Автобуска менү = board the bus (dative!).",
+   "pre": "",
+   "pres": "менә",
+   "pron": "men",
+   "sc": "MEN climbing the ladder — to climb, to board.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "мен",
+   "vstem": "мен"
+  },
+  {
+   "aux": "онытыр",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "forget",
+   "id": 70,
+   "inf": "оныту",
+   "kw": "OH-NOT",
+   "note": "Онытсаң да = even if you forget.",
+   "pre": "",
+   "pres": "оныта",
+   "pron": "onyt",
+   "sc": "OH NOT again — you forgot.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "оныт",
+   "vstem": "оныт"
+  },
+  {
+   "back": true,
+   "en": "fly",
+   "id": 71,
+   "inf": "очу",
+   "kw": "OSTRICH",
+   "note": "Peg: the OSTRICH finally lifts off. очкыч = the flyer = airplane.",
+   "pre": "",
+   "pres": "оча",
+   "pron": "och",
+   "sc": "The OSTRICH finally lifts off — to fly. очкыч = airplane.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "оч",
+   "vstem": "оч"
+  },
+  {
+   "back": true,
+   "en": "to meet up",
+   "id": 72,
+   "inf": "очрашу",
+   "kw": "OACH-RASH",
+   "note": "",
+   "pre": "",
+   "pres": "очраша",
+   "pron": "ochrash",
+   "sc": "You bump into a joyful RASH of friends.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "очраш",
+   "vstem": "очраш"
+  },
+  {
+   "back": false,
+   "en": "cook",
+   "id": 73,
+   "inf": "пешерү",
+   "kw": "PRESSURE",
+   "note": "Peg: the PRESSURE-cooker hisses. аш пешерү = cook a meal.",
+   "pre": "",
+   "pres": "пешерә",
+   "pron": "pesher",
+   "sc": "PRESSURE-cook the stew.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "пешер",
+   "vstem": "пешер"
+  },
+  {
+   "back": false,
+   "en": "cook (a meal)",
+   "id": 74,
+   "inf": "аш пешерү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + пешерү: cook the аш.",
+   "pre": "аш ",
+   "pres": "пешерә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "пешер",
+   "vstem": "пешер"
+  },
+  {
+   "aux": "сагыныр",
+   "back": true,
+   "cat": "Feelings",
+   "en": "miss, long for",
+   "id": 75,
+   "inf": "сагыну",
+   "kw": "SAG-in",
+   "note": "Мин сине сагынам = I miss you (lit. I you miss). Conjugation: сагынам/сагынасың/сагына/сагынабыз/сагынасыз/сагыналар",
+   "pre": "",
+   "pres": "сагына",
+   "pron": "sagyn",
+   "sc": "Your heart SAGs in longing.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "сагын",
+   "vstem": "сагын"
+  },
+  {
+   "aux": "салыр",
+   "back": true,
+   "cat": "Daily life",
+   "en": "to put in / pour",
+   "id": 76,
+   "inf": "салу",
+   "kw": "SALT",
+   "note": "",
+   "pre": "",
+   "pres": "сала",
+   "pron": "sal",
+   "sc": "Put the SALT in the pot.",
+   "src": [
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "сал",
+   "vstem": "сал"
+  },
+  {
+   "back": true,
+   "en": "sell",
+   "id": 77,
+   "inf": "сату",
+   "kw": "SAT",
+   "note": "сатып алу (compound) = to buy, lit. 'sell-and take'.",
+   "pre": "",
+   "pres": "сата",
+   "pron": "sat",
+   "sc": "You SAT and sold the whole lot.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "сат",
+   "vstem": "сат"
+  },
+  {
+   "back": true,
+   "en": "say goodbye",
+   "id": 78,
+   "inf": "саубуллашу",
+   "kw": "САУ БУЛ SWAP",
+   "note": "сау бул (stay healthy) + -лаш = trade goodbyes — the verb behind Сау булыгыз!",
+   "pre": "",
+   "pres": "саубуллаша",
+   "pron": "saubullash",
+   "sc": "Trading Сау бул!-s at the gate — to say goodbye.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "саубуллаш",
+   "vstem": "саубуллаш"
+  },
+  {
+   "back": false,
+   "en": "feel, sense",
+   "id": 79,
+   "inf": "сизү",
+   "kw": "SEIZE",
+   "note": "Peg: a hunch SEIZes you.",
+   "pre": "",
+   "pres": "сизә",
+   "pron": "siz",
+   "sc": "A sudden hunch SEIZes you — to sense.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "сиз",
+   "vstem": "сиз"
+  },
+  {
+   "back": false,
+   "en": "jump",
+   "id": 80,
+   "inf": "сикерү",
+   "kw": "SEEKER",
+   "note": "Peg: the hide-and-SEEKer jumps out.",
+   "pre": "",
+   "pres": "сикерә",
+   "pron": "siker",
+   "sc": "The hide-and-SEEKer leaps out — to jump.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "сикер",
+   "vstem": "сикер"
+  },
+  {
+   "aux": "сорар",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "ask",
+   "id": 81,
+   "inf": "сорау",
+   "kw": "SORRY",
+   "note": "",
+   "pre": "",
+   "pres": "сорый",
+   "pron": "sora",
+   "sc": "SORRY, may I ask a question?",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "сора",
+   "vstem": "сора"
+  },
+  {
+   "back": true,
+   "en": "be late",
+   "id": 82,
+   "inf": "соңару",
+   "note": "автобуска соңару = to miss/be late for the bus",
+   "pre": "",
+   "pres": "соңара",
+   "src": [
+    "vocab"
+   ],
+   "stem": "соңар",
+   "vstem": "соңар"
+  },
+  {
+   "back": true,
+   "en": "ache (dull/chronic pain)",
+   "id": 83,
+   "inf": "сызлау",
+   "note": "Теш сызласа = if a tooth aches.",
+   "pre": "",
+   "pres": "сызлый",
+   "src": [
+    "vocab"
+   ],
+   "stem": "сызла",
+   "vstem": "сызла"
+  },
+  {
+   "back": false,
+   "en": "love (deeply)",
+   "id": 84,
+   "inf": "сөю",
+   "note": "GLIDE STEM: сөй → сөячәкмен. Сөям җаным-тәнем белән — the poetic verb of love; ярату is the everyday one.",
+   "pre": "",
+   "pres": "сөя",
+   "src": [
+    "vocab"
+   ],
+   "stem": "сөй",
+   "vstem": "сөй"
+  },
+  {
+   "aux": "сөйләр",
+   "back": false,
+   "cat": "Speech & mind",
+   "en": "tell, narrate",
+   "id": 85,
+   "inf": "сөйләү",
+   "kw": "SAIL-a",
+   "note": "Peg: the bard drizzles SOY-LA sauce on the tale. Contrast сөйләшү (converse WITH someone, reciprocal -ш).",
+   "pre": "",
+   "pres": "сөйли",
+   "pron": "söylä",
+   "sc": "You SAIL a tale across the room.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "сөйлә",
+   "vstem": "сөйлә"
+  },
+  {
+   "back": false,
+   "en": "talk, converse",
+   "id": 86,
+   "inf": "сөйләшү",
+   "kw": "SAIL-ASH",
+   "note": "Reciprocal -ш- on сөйләү: to talk WITH someone. Татарча сөйләшәм = I speak (in) Tatar.",
+   "pre": "",
+   "pres": "сөйләшә",
+   "pron": "söyläsh",
+   "sc": "Two boats SAIL & chat the day away.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "сөйләш",
+   "vstem": "сөйләш"
+  },
+  {
+   "back": true,
+   "en": "become healthy/clean",
+   "id": 87,
+   "inf": "тазару",
+   "note": "Тазарырга! = Get healthy! (slide imperative).",
+   "pre": "",
+   "pres": "тазара",
+   "src": [
+    "vocab"
+   ],
+   "stem": "тазар",
+   "vstem": "тазар"
+  },
+  {
+   "aux": "таныр",
+   "back": true,
+   "cat": "Perception",
+   "en": "to recognize",
+   "id": 88,
+   "inf": "тану",
+   "note": "",
+   "pre": "",
+   "pres": "таный",
+   "src": [
+    "worksheet"
+   ],
+   "stem": "таны",
+   "vstem": "таны"
+  },
+  {
+   "back": true,
+   "en": "meet, get acquainted",
+   "id": 89,
+   "inf": "танышу",
+   "kw": "TAN-ish",
+   "note": "таны (recognize) + -ш (each other). Takes белән: Ашот белән таныштым. Танышуыбызга шат!",
+   "pre": "",
+   "pres": "таныша",
+   "pron": "tanysh",
+   "sc": "You meet a TANned stranger.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "таныш",
+   "vstem": "таныш"
+  },
+  {
+   "aux": "табар",
+   "back": true,
+   "cat": "Daily life",
+   "en": "find",
+   "id": 90,
+   "inf": "табу",
+   "kw": "TAP",
+   "note": "VOICING: тап → таба, future табачакмын. Peg: TAP the ground — treasure!",
+   "pre": "",
+   "pres": "таба",
+   "pron": "tap",
+   "sc": "You TAP it — found at last!",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "тап",
+   "vstem": "таб"
+  },
+  {
+   "back": true,
+   "en": "figure out, invent",
+   "id": 91,
+   "inf": "уйлап табу",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + табу: 'thinking + find'. Voicing: уйлап табачакмын.",
+   "pre": "уйлап ",
+   "pres": "таба",
+   "src": [
+    "vocab"
+   ],
+   "stem": "тап",
+   "vstem": "таб"
+  },
+  {
+   "aux": "теләр",
+   "back": false,
+   "cat": "Feelings",
+   "en": "want, wish",
+   "id": 92,
+   "inf": "теләү",
+   "kw": "TELL-a",
+   "note": "Теләмәсәк тә = even if we don't want to.",
+   "pre": "",
+   "pres": "тели",
+   "pron": "telä",
+   "sc": "You TELL a wish you want.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "телә",
+   "vstem": "телә"
+  },
+  {
+   "back": false,
+   "en": "touch, strike",
+   "id": 93,
+   "inf": "тию",
+   "note": "салкын тию = catch cold",
+   "pre": "",
+   "pres": "тия",
+   "src": [
+    "vocab"
+   ],
+   "stem": "ти",
+   "vstem": "ти"
+  },
+  {
+   "aux": "торыр",
+   "back": true,
+   "cat": "Daily life",
+   "en": "get up, stand",
+   "id": 94,
+   "inf": "тору",
+   "kw": "TORO",
+   "note": "",
+   "pre": "",
+   "pres": "тора",
+   "pron": "tor",
+   "sc": "The bull TORO rises to its feet.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "тор",
+   "vstem": "тор"
+  },
+  {
+   "back": true,
+   "en": "look on, keep watching",
+   "id": 95,
+   "inf": "карап тору",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + тору (continuous): 'looking + stand'.",
+   "pre": "карап ",
+   "pres": "тора",
+   "src": [
+    "vocab"
+   ],
+   "stem": "тор",
+   "vstem": "тор"
+  },
+  {
+   "back": true,
+   "en": "wait around",
+   "id": 96,
+   "inf": "көтеп тору",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + тору (continuous): 'waiting + stand'.",
+   "pre": "көтеп ",
+   "pres": "тора",
+   "src": [
+    "vocab"
+   ],
+   "stem": "тор",
+   "vstem": "тор"
+  },
+  {
+   "aux": "тотар",
+   "back": true,
+   "cat": "Daily life",
+   "en": "to hold / catch",
+   "id": 97,
+   "inf": "тоту",
+   "note": "",
+   "pre": "",
+   "pres": "тота",
+   "src": [
+    "worksheet"
+   ],
+   "stem": "тот",
+   "vstem": "тот"
+  },
+  {
+   "back": true,
+   "en": "stop (oneself)",
+   "id": 98,
+   "inf": "туктау",
+   "kw": "TUK-TUK",
+   "note": "Peg: the TUK-TUK screeches to a halt.",
+   "pre": "",
+   "pres": "туктый",
+   "pron": "tuqta",
+   "sc": "The TUK-TUK screeches to a halt — to stop.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "тукта",
+   "vstem": "тукта"
+  },
+  {
+   "back": true,
+   "en": "stop (something)",
+   "id": 99,
+   "inf": "туктату",
+   "kw": "TUK-TUK +Т",
+   "note": "тукта + causative -т: you make it stop. Автобусны туктат!",
+   "pre": "",
+   "pres": "туктата",
+   "pron": "tuqtat",
+   "sc": "Wave the TUK-TUK down — causative -т stops something else.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "туктат",
+   "vstem": "туктат"
+  },
+  {
+   "back": true,
+   "en": "try, make an effort",
+   "id": 100,
+   "inf": "тырышу",
+   "kw": "TIRE-ish",
+   "note": "",
+   "pre": "",
+   "pres": "тырыша",
+   "pron": "tyrysh",
+   "sc": "You TIRE yourself trying hard.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "тырыш",
+   "vstem": "тырыш"
+  },
+  {
+   "back": true,
+   "en": "listen (to)",
+   "id": 101,
+   "inf": "тыңлау",
+   "kw": "TONG-la",
+   "note": "",
+   "pre": "",
+   "pres": "тыңлый",
+   "pron": "tyngla",
+   "sc": "Listen close, TONGs to your ear.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "тыңла",
+   "vstem": "тыңла"
+  },
+  {
+   "back": false,
+   "en": "pay",
+   "id": 102,
+   "inf": "түләү",
+   "kw": "TOO-LA",
+   "note": "Market verb: акча түләү = to pay money.",
+   "pre": "",
+   "pres": "түли",
+   "pron": "tülä",
+   "sc": "Pay the TOLL at the booth.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "түлә",
+   "vstem": "түлә"
+  },
+  {
+   "aux": "төшәр",
+   "back": false,
+   "cat": "Motion",
+   "en": "descend, get off",
+   "id": 103,
+   "inf": "төшү",
+   "kw": "TUSH",
+   "note": "Peg: slide down on your TUSH. төш also = dream & noon — three words in one.",
+   "pre": "",
+   "pres": "төшә",
+   "pron": "tösh",
+   "sc": "Slide down the hill on your TUSH — to descend.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "төш",
+   "vstem": "төш"
+  },
+  {
+   "aux": "уйлар",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "think",
+   "id": 104,
+   "inf": "уйлау",
+   "kw": "OIL LAMP",
+   "note": "Peg: an OIL LAmp flicks on over the thinker's head. уйлап табу = figure out.",
+   "pre": "",
+   "pres": "уйлый",
+   "pron": "uyla",
+   "sc": "An OIL LAmp flicks on over the thinker's head — to think.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "уйла",
+   "vstem": "уйла"
+  },
+  {
+   "back": true,
+   "en": "play",
+   "id": 105,
+   "inf": "уйнау",
+   "kw": "OY-na",
+   "note": "Peg: 'Уй-на!' shout the kids in the yard. Теннис уйнау, курайда уйнау.",
+   "pre": "",
+   "pres": "уйный",
+   "pron": "uyna",
+   "sc": "Oy now! the kids play on.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "уйна",
+   "vstem": "уйна"
+  },
+  {
+   "aux": "укыр",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "read; study",
+   "id": 106,
+   "inf": "уку",
+   "kw": "OOH-KEY",
+   "note": "Both 'read' and 'study': университетта укыйм = I study at university; китап укыйм = I read a book.",
+   "pre": "",
+   "pres": "укый",
+   "pron": "uky",
+   "sc": "OOH-KEY, you read aloud.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "укы",
+   "vstem": "укы"
+  },
+  {
+   "aux": "утырыр",
+   "back": true,
+   "cat": "Daily life",
+   "en": "sit, sit down",
+   "id": 107,
+   "inf": "утыру",
+   "kw": "UTTER",
+   "note": "",
+   "pre": "",
+   "pres": "утыра",
+   "pron": "utyr",
+   "sc": "UTTERLY tired, you sit down.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "утыр",
+   "vstem": "утыр"
+  },
+  {
+   "back": true,
+   "en": "sit down to eat",
+   "id": 108,
+   "inf": "ашарга утыру",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ③ infinitive + утыру: sit to-eat.",
+   "pre": "ашарга ",
+   "pres": "утыра",
+   "src": [
+    "vocab"
+   ],
+   "stem": "утыр",
+   "vstem": "утыр"
+  },
+  {
+   "back": true,
+   "en": "be reading (seated)",
+   "id": 109,
+   "inf": "укып утыру",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + утыру (continuous): 'reading + sit'.",
+   "pre": "укып ",
+   "pres": "утыра",
+   "src": [
+    "vocab"
+   ],
+   "stem": "утыр",
+   "vstem": "утыр"
+  },
+  {
+   "back": true,
+   "en": "wake up",
+   "id": 110,
+   "inf": "уяну",
+   "kw": "U-YAWN",
+   "note": "Peg: a giant morning YAWN — уян! уянып китү = wake with a start.",
+   "pre": "",
+   "pres": "уяна",
+   "pron": "uyan",
+   "sc": "A huge YAWN — you wake up.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "уян",
+   "vstem": "уян"
+  },
+  {
+   "aux": "хәтерләр",
+   "back": false,
+   "cat": "Speech & mind",
+   "en": "remember",
+   "id": 111,
+   "inf": "хәтерләү",
+   "kw": "HEAD-er",
+   "note": "хәтер = memory (the palace's own word!) + -лә = verb it. Peg: the HAT-TAILOR sews memories into your hat lining.",
+   "pre": "",
+   "pres": "хәтерли",
+   "pron": "xäterlä",
+   "sc": "A HEADER jogs your memory.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "хәтерлә",
+   "vstem": "хәтерлә"
+  },
+  {
+   "back": true,
+   "en": "invite, call",
+   "id": 112,
+   "inf": "чакыру",
+   "kw": "CHA-KEER",
+   "note": "",
+   "pre": "",
+   "pres": "чакыра",
+   "pron": "chakyr",
+   "sc": "Cha, here! — you invite them in.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "чакыр",
+   "vstem": "чакыр"
+  },
+  {
+   "back": true,
+   "en": "dash, gallop",
+   "id": 113,
+   "inf": "чабу",
+   "note": "VOICING: чап → чаба, чабачакмын. Peg: the horse CHOPs at full gallop.",
+   "pre": "",
+   "pres": "чаба",
+   "src": [
+    "vocab"
+   ],
+   "stem": "чап",
+   "vstem": "чаб"
+  },
+  {
+   "aux": "чыгар",
+   "back": true,
+   "cat": "Motion",
+   "en": "exit, go out",
+   "id": 114,
+   "inf": "чыгу",
+   "kw": "CHICK",
+   "note": "VOICING: чык → чыга, чыгачакмын. Peg: CHECK out and walk out. чыгып китү = head out.",
+   "pre": "",
+   "pres": "чыга",
+   "pron": "chyk",
+   "sc": "A CHICK hatches out of the shell.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "чык",
+   "vstem": "чыг"
+  },
+  {
+   "back": true,
+   "en": "be glad, rejoice",
+   "id": 115,
+   "inf": "шатлану",
+   "kw": "ШАТ = GLAD",
+   "note": "шат = glad (мин бик шат!) + -лан = become glad.",
+   "pre": "",
+   "pres": "шатлана",
+   "pron": "shatlan",
+   "sc": "шат (glad) + -лан = become glad — to rejoice.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "шатлан",
+   "vstem": "шатлан"
+  },
+  {
+   "back": false,
+   "en": "engage in, take up",
+   "id": 116,
+   "inf": "шөгыльләнү",
+   "note": "спорт белән шөгыльләнү = to do sports",
+   "pre": "",
+   "pres": "шөгыльләнә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "шөгыльлән",
+   "vstem": "шөгыльлән"
+  },
+  {
+   "aux": "ышаныр",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "to believe",
+   "id": 117,
+   "inf": "ышану",
+   "note": "",
+   "pre": "",
+   "pres": "ышана",
+   "src": [
+    "worksheet"
+   ],
+   "stem": "ышан",
+   "vstem": "ышан"
+  },
+  {
+   "aux": "эзләр",
+   "back": false,
+   "cat": "Daily life",
+   "en": "search, look for",
+   "id": 118,
+   "inf": "эзләү",
+   "kw": "EASEL-a",
+   "note": "эз = footprint, track → эзлә = follow the footprints.",
+   "pre": "",
+   "pres": "эзли",
+   "pron": "ezlä",
+   "sc": "You search behind the EASEL.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "эзлә",
+   "vstem": "эзлә"
+  },
+  {
+   "aux": "эчәр",
+   "back": false,
+   "cat": "Daily life",
+   "en": "drink",
+   "id": 119,
+   "inf": "эчү",
+   "kw": "ETCH",
+   "note": "Чәй эч! = drink tea. Homonym of эч = belly.",
+   "pre": "",
+   "pres": "эчә",
+   "pron": "ech",
+   "sc": "An icy drink: you gasp ETCH!",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "эч",
+   "vstem": "эч"
+  },
+  {
+   "aux": "эшләр",
+   "back": false,
+   "cat": "Core",
+   "en": "work, do",
+   "id": 120,
+   "inf": "эшләү",
+   "kw": "ASH-LAY",
+   "note": "Эшлисем килә = I want to work (desiderative, -асы/-әсе килә).",
+   "pre": "",
+   "pres": "эшли",
+   "pron": "eshlä",
+   "sc": "You work as ASH LAYs on the forge.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "эшлә",
+   "vstem": "эшлә"
+  },
+  {
+   "back": true,
+   "en": "wash",
+   "id": 121,
+   "inf": "юу",
+   "kw": "YOU",
+   "note": "One-letter verb! Peg: the hose sprays YOU — to wash.",
+   "pre": "",
+   "pres": "юа",
+   "pron": "yu",
+   "sc": "YOU scrub your hands clean — to wash.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "ю",
+   "vstem": "ю"
+  },
+  {
+   "back": true,
+   "en": "lose weight, become thin",
+   "id": 122,
+   "inf": "ябыгу",
+   "note": "Ябыгырга! = Lose weight! (slide imperative).",
+   "pre": "",
+   "pres": "ябыга",
+   "src": [
+    "vocab"
+   ],
+   "stem": "ябыг",
+   "vstem": "ябыг"
+  },
+  {
+   "back": true,
+   "en": "fall (rain/snow)",
+   "id": 123,
+   "inf": "яву",
+   "note": "Impersonal — used with кар/яңгыр as subject: Кар яуса да = even if it snows.",
+   "pre": "",
+   "pres": "ява",
+   "src": [
+    "vocab"
+   ],
+   "stem": "яв",
+   "vstem": "яв"
+  },
+  {
+   "aux": "язар",
+   "back": true,
+   "cat": "Speech & mind",
+   "en": "write",
+   "id": 124,
+   "inf": "язу",
+   "kw": "YAZ",
+   "note": "Peg: a JAZZ pianist scribbling the solo — яз!",
+   "pre": "",
+   "pres": "яза",
+   "pron": "yaz",
+   "sc": "You spray YAZ graffiti on the wall.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "яз",
+   "vstem": "яз"
+  },
+  {
+   "back": true,
+   "en": "be allowed, be fitting",
+   "id": 125,
+   "inf": "ярау",
+   "note": "Negative ярамау = not be allowed: Ярамаса да = even if it's not allowed.",
+   "pre": "",
+   "pres": "ярый",
+   "src": [
+    "vocab"
+   ],
+   "stem": "яра",
+   "vstem": "яра"
+  },
+  {
+   "aux": "яратыр",
+   "back": true,
+   "cat": "Feelings",
+   "en": "love",
+   "id": 126,
+   "inf": "ярату",
+   "kw": "YACHT",
+   "note": "VERB (фигыль) for the feeling; Мин сине яратам = I love you. Contrast the NOUN мәхәббәт.",
+   "pre": "",
+   "pres": "ярата",
+   "pron": "yarat",
+   "sc": "You love your gleaming YACHT.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "ярат",
+   "vstem": "ярат"
+  },
+  {
+   "aux": "ясар",
+   "back": true,
+   "cat": "Daily life",
+   "en": "make, do",
+   "id": 127,
+   "inf": "ясау",
+   "kw": "YA-SAW",
+   "note": "Peg: with a SAW you make a birdhouse — я-SAW.",
+   "pre": "",
+   "pres": "ясый",
+   "pron": "yasa",
+   "sc": "YA, the SAW builds it — to make.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "яса",
+   "vstem": "яса"
+  },
+  {
+   "aux": "ятыр",
+   "back": true,
+   "cat": "Daily life",
+   "en": "lie down",
+   "id": 128,
+   "inf": "яту",
+   "note": "",
+   "pre": "",
+   "pres": "ята",
+   "src": [
+    "vocab",
+    "worksheet"
+   ],
+   "stem": "ят",
+   "vstem": "ят"
+  },
+  {
+   "back": true,
+   "en": "go to bed",
+   "id": 129,
+   "inf": "йокларга яту",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ③ infinitive + яту: lie down to-sleep.",
+   "pre": "йокларга ",
+   "pres": "ята",
+   "src": [
+    "vocab"
+   ],
+   "stem": "ят",
+   "vstem": "ят"
+  },
+  {
+   "back": false,
+   "en": "live, reside",
+   "id": 130,
+   "inf": "яшәү",
+   "kw": "YA-SHA",
+   "note": "Монда яшәп булса да = even if it's possible to live here.",
+   "pre": "",
+   "pres": "яши",
+   "pron": "yäshä",
+   "sc": "You shout \"yeah, sha!\" — living it up.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "яшә",
+   "vstem": "яшә"
+  },
+  {
+   "back": false,
+   "en": "send",
+   "id": 131,
+   "inf": "җибәрү",
+   "kw": "JIBBER",
+   "note": "Peg: you send a JIBBERing voice message. As an auxiliary = suddenness: көлеп җибәрү.",
+   "pre": "",
+   "pres": "җибәрә",
+   "pron": "jibär",
+   "sc": "You send a JIBBERing voice message — to send.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "җибәр",
+   "vstem": "җибәр"
+  },
+  {
+   "back": false,
+   "en": "kick off, start off",
+   "id": 132,
+   "inf": "башлап җибәрү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + җибәрү (sudden): 'starting + send'.",
+   "pre": "башлап ",
+   "pres": "җибәрә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "җибәр",
+   "vstem": "җибәр"
+  },
+  {
+   "back": false,
+   "en": "burst into tears",
+   "id": 133,
+   "inf": "елап җибәрү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + җибәрү (sudden): 'crying + send'.",
+   "pre": "елап ",
+   "pres": "җибәрә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "җибәр",
+   "vstem": "җибәр"
+  },
+  {
+   "back": false,
+   "en": "burst out laughing",
+   "id": 134,
+   "inf": "көлеп җибәрү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + җибәрү (sudden): 'laughing + send'.",
+   "pre": "көлеп ",
+   "pres": "җибәрә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "җибәр",
+   "vstem": "җибәр"
+  },
+  {
+   "aux": "җитәр",
+   "back": false,
+   "cat": "Motion",
+   "en": "to reach / suffice",
+   "id": 135,
+   "inf": "җитү",
+   "note": "",
+   "pre": "",
+   "pres": "җитә",
+   "src": [
+    "worksheet"
+   ],
+   "stem": "җит",
+   "vstem": "җит"
+  },
+  {
+   "back": true,
+   "en": "sing",
+   "id": 136,
+   "inf": "җырлау",
+   "kw": "JEER-la",
+   "note": "җыр (song) + -ла = 'to song'. Син җырлыйсыңмы? = do you sing?",
+   "pre": "",
+   "pres": "җырлый",
+   "pron": "cyrla",
+   "sc": "Belt out JEER-ah — to sing.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "җырла",
+   "vstem": "җырла"
+  },
+  {
+   "back": false,
+   "en": "to kiss",
+   "id": 137,
+   "inf": "үпү",
+   "kw": "OOP",
+   "note": "",
+   "pre": "",
+   "pres": "үбә",
+   "pron": "üp",
+   "sc": "OOP! — a quick kiss on the cheek.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "үп",
+   "vstem": "үб"
+  },
+  {
+   "back": false,
+   "en": "be offended, take umbrage",
+   "id": 138,
+   "inf": "үпкәләү",
+   "note": "",
+   "pre": "",
+   "pres": "үпкәли",
+   "src": [
+    "vocab"
+   ],
+   "stem": "үпкәлә",
+   "vstem": "үпкәлә"
+  },
+  {
+   "aux": "үсәр",
+   "back": false,
+   "cat": "Begin · end · stay",
+   "en": "to grow",
+   "id": 139,
+   "inf": "үсү",
+   "note": "",
+   "pre": "",
+   "pres": "үсә",
+   "src": [
+    "worksheet"
+   ],
+   "stem": "үс",
+   "vstem": "үс"
+  },
+  {
+   "aux": "үтәр",
+   "back": false,
+   "cat": "Motion",
+   "en": "to pass",
+   "id": 140,
+   "inf": "үтү",
+   "note": "",
+   "pre": "",
+   "pres": "үтә",
+   "src": [
+    "worksheet"
+   ],
+   "stem": "үт",
+   "vstem": "үт"
+  },
+  {
+   "back": false,
+   "en": "turn, spin",
+   "id": 141,
+   "inf": "әйләнү",
+   "note": "баш әйләнү = to feel dizzy (lit. the head spinning).",
+   "pre": "",
+   "pres": "әйләнә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "әйлән",
+   "vstem": "әйлән"
+  },
+  {
+   "aux": "әйтер",
+   "back": false,
+   "cat": "Core",
+   "en": "say",
+   "id": 142,
+   "inf": "әйтү",
+   "kw": "EIGHT",
+   "note": "Peg: you shout 'EIGHT!' — the only thing you say. Рәхмәт әйтү = to thank.",
+   "pre": "",
+   "pres": "әйтә",
+   "pron": "äyt",
+   "sc": "You shout EIGHT! — to say.",
+   "src": [
+    "vocab",
+    "verblab",
+    "worksheet"
+   ],
+   "stem": "әйт",
+   "vstem": "әйт"
+  },
+  {
+   "back": false,
+   "en": "thank",
+   "id": 143,
+   "inf": "рәхмәт әйтү",
+   "note": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + әйтү: say a рәхмәт.",
+   "pre": "рәхмәт ",
+   "pres": "әйтә",
+   "src": [
+    "vocab"
+   ],
+   "stem": "әйт",
+   "vstem": "әйт"
+  },
+  {
+   "back": false,
+   "en": "learn, study",
+   "id": 144,
+   "inf": "өйрәнү",
+   "kw": "OY-RUN",
+   "note": "",
+   "pre": "",
+   "pres": "өйрәнә",
+   "pron": "öyrän",
+   "sc": "Oy, you RUN the drills — to learn.",
+   "src": [
+    "vocab",
+    "verblab"
+   ],
+   "stem": "өйрән",
+   "vstem": "өйрән"
+  },
+  {
+   "back": false,
+   "en": "to teach",
+   "id": 145,
+   "inf": "өйрәтү",
+   "kw": "OY-RAT",
+   "note": "",
+   "pre": "",
+   "pres": "өйрәтә",
+   "pron": "öyrät",
+   "sc": "You teach the oy-RAT a new trick.",
+   "src": [
+    "verblab"
+   ],
+   "stem": "өйрәт",
+   "vstem": "өйрәт"
+  }
+ ]
+}

@@ -173,17 +173,140 @@
     recent.push(k); if (recent.length > 2) recent.shift();
   }
 
-  // ---- Verb Lab (Tatar Mind): the masterlist, chains and rules, as written in the vault. ----
-  function viewVerbs() {
+  // ---- Verb Lab (Tatar Mind): chart, drills and the masterlist. Forms come from ONE engine,
+  // explorer/verbs.js (the same rules as tools/tatar_verbs.py, checked by tests). ----
+  var E = window.TatarVerbs, VKEY = "bashtat-verbs-v1";
+  var MODES = [["chart", "📊 Chart"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"],
+               ["spot", "🔍 Spot the mistake"], ["wheel", "🎡 Wheel"], ["list", "📜 Verb list"]];
+  var KIND = { pre: "Fixed word", stem: "Stem", neg: "Not", tense: "Tense", pers: "Person" };
+  function conj() { return (D.verblab && D.verblab.conj) || []; }
+  function vfind(id) { return conj().filter(function (v) { return String(v.id) === String(id); })[0] || conj()[0]; }
+  function rnd(n) { return Math.floor(Math.random() * n); }
+  function pickVerb() { var c = conj(); return c[rnd(c.length)]; }
+  function tname(t) { return E.TENSES.filter(function (x) { return x[0] === t; })[0]; }
+  function personsFor(t) { return t === "imp" ? [1, 4] : [0, 1, 2, 3, 4, 5]; }
+  function vscore() { try { return JSON.parse(localStorage.getItem(VKEY) || "{}"); } catch (e) { return {}; } }
+  function vmark(ok) { var s = vscore(); s.right = (s.right || 0) + (ok ? 1 : 0); s.tries = (s.tries || 0) + 1;
+    try { localStorage.setItem(VKEY, JSON.stringify(s)); } catch (e) { /* private mode */ } }
+  function say(text) {  // no Tatar voice in browsers: Russian reads Tatar letters closest
+    if (!window.speechSynthesis) return;
+    var u = new SpeechSynthesisUtterance(text); u.lang = "ru-RU"; u.rate = 0.85;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }
+  function pieces(r) {
+    return r.parts.map(function (x) { return '<span class="pt ' + x[0] + '" title="' + KIND[x[0]] + '">' + esc(x[1]) + "</span>"; }).join("");
+  }
+  function verbPicker(v) {
+    return '<select id="vpick">' + conj().map(function (x) {
+      return '<option value="' + x.id + '"' + (x.id === v.id ? " selected" : "") + ">" + esc(x.inf) + " · " + esc(x.en) + "</option>";
+    }).join("") + "</select>";
+  }
+  function legend() {
+    return '<p class="legend">' + ["pre", "stem", "neg", "tense", "pers"].map(function (k) {
+      return '<span class="pt ' + k + '">' + KIND[k] + "</span>"; }).join(" ") + "</p>";
+  }
+  function verbHead(v) {
+    return '<div class="big" lang="tt"><b>' + esc(v.inf) + "</b> · " + esc(v.en) + "</div>" +
+      '<div class="meta">stem <b lang="tt">' + esc(v.stem) + "-</b>" + (v.vstem && v.vstem !== v.stem ? " · before a vowel <b lang='tt'>" + esc(v.vstem) + "-</b>" : "") +
+      " · " + (v.back ? "back vowels (а, ы)" : "front vowels (ә, е)") + "</div>" +
+      (v.sc ? '<div class="note">🔑 ' + esc(v.kw || "") + " · " + esc(v.sc) + "</div>" : "");
+  }
+
+  function viewChart() {
+    var v = vfind(state.verb), neg = !!state.neg;
+    var h = '<div class="panel">' + verbPicker(v) + ' <label><input type="checkbox" id="vneg"' + (neg ? " checked" : "") +
+      "> Negative (not)</label>" + verbHead(v) + legend() + "</div>";
+    h += '<div class="chart"><table><tr><th></th>' + E.PERSONS.map(function (p) { return "<th>" + p[0] + "<br><small>" + p[1] + "</small></th>"; }).join("") + "</tr>";
+    E.TENSES.forEach(function (t) {
+      h += "<tr><th>" + t[1] + '<br><small lang="tt">' + t[2] + "</small></th>";
+      for (var p = 0; p < 6; p++) {
+        var r = E.form(v, t[0], p, neg);
+        h += r.form ? '<td><button class="cell" data-say="' + esc(r.form) + '" lang="tt">' + pieces(r) +
+          (r.check ? ' <sup title="One-syllable stem: some take -ар/-әр. Check with a teacher.">?</sup>' : "") + "</button></td>" : "<td>–</td>";
+      }
+      h += "</tr>";
+    });
+    return h + "</table></div><p class='meta'>Tap a form to hear it (Russian voice, close to Tatar). A ? marks a form to check.</p>";
+  }
+
+  function newTask(kind) {
+    var v = pickVerb(), t = E.TENSES[rnd(E.TENSES.length)][0], ps = personsFor(t), p = ps[rnd(ps.length)], n = Math.random() < 0.3;
+    var task = { kind: kind, v: v.id, t: t, p: p, n: n, done: false, got: [] };
+    var r = E.form(v, t, p, n);
+    if (kind === "build") {
+      var tiles = r.parts.map(function (x) { return x[1]; });
+      var twin = E.form(Object.assign({}, v, { back: !v.back }), t, p, n).parts.map(function (x) { return x[1]; })
+        .filter(function (x) { return tiles.indexOf(x) < 0; });
+      if (twin.length) tiles.push(twin[rnd(twin.length)]);
+      task.tiles = tiles.sort(function () { return Math.random() - 0.5; });
+    }
+    if (kind === "spot") {
+      var wrong = [Object.assign({}, v, { vstem: v.stem }), Object.assign({}, v, { back: !v.back, pres: v.pres })]
+        .map(function (w) { return E.form(w, t, p, n).form; })
+        .filter(function (f) { return f && f !== r.form; });
+      if (t === "auxfut" && n && (p === 0 || p === 3)) wrong.push(v.stem + (v.back ? "мас" : "мәс") + (p ? (v.back ? "быз" : "без") : (v.back ? "мын" : "мен")));
+      if (!wrong.length) return newTask(kind);
+      task.opts = [r.form, wrong[rnd(wrong.length)]].sort(function () { return Math.random() - 0.5; });
+    }
+    if (kind === "fill") { task.p = null; task.answers = {}; }
+    return task;
+  }
+  function taskHead(task) {
+    var v = vfind(task.v), t = tname(task.t);
+    return '<div class="big" lang="tt"><b>' + esc(v.inf) + "</b> · " + esc(v.en) + "</div><div>" + t[1] + (task.n ? " · <b>negative</b>" : "") +
+      (task.p == null ? "" : " · <b>" + E.PERSONS[task.p][0] + "</b> (" + E.PERSONS[task.p][1] + ")") + "</div>";
+  }
+  function viewDrill(kind) {
+    if (!state.task || state.task.kind !== kind) state.task = newTask(kind);
+    var task = state.task, v = vfind(task.v), r = task.p == null ? null : E.form(v, task.t, task.p, task.n);
+    var h = '<div class="panel card">' + taskHead(task);
+    if (kind === "build") {
+      h += '<div class="slot" lang="tt">' + (task.got.join("") || "…") + "</div><div>" + task.tiles.map(function (x, i) {
+        return '<button class="tile" data-tile="' + i + '"' + (task.used && task.used[i] ? " disabled" : "") + ' lang="tt">' + esc(x) + "</button>";
+      }).join("") + "</div>";
+      if (task.done) h += feedback(task.ok, r);
+      else h += '<div class="row"><button id="tclear">Start again</button></div>';
+    } else if (kind === "spot") {
+      h += "<p>Which one is right?</p>" + task.opts.map(function (o) {
+        var cls = task.done ? (o === r.form ? " good" : o === task.pick ? " bad" : "") : "";
+        return '<button class="tile big' + cls + '" data-opt="' + esc(o) + '" lang="tt">' + esc(o) + "</button>";
+      }).join(" ");
+      if (task.done) h += feedback(task.ok, r, true);
+    } else if (kind === "fill") {
+      h += '<table class="fill">' + personsFor(task.t).map(function (p) {
+        var want = E.form(v, task.t, p, task.n).form, a = task.answers[p] || "";
+        var mark = task.done ? (a.trim() === want ? " ✅" : ' ❌ <b lang="tt">' + esc(want) + "</b>") : "";
+        return "<tr><th>" + E.PERSONS[p][0] + '</th><td><input data-fill="' + p + '" value="' + esc(a) + '" lang="tt" autocomplete="off"></td><td>' + mark + "</td></tr>";
+      }).join("") + "</table>";
+      h += task.done ? "" : '<div class="row"><button id="fcheck" class="good">Check</button></div>';
+    }
+    var s = vscore();
+    h += '<div class="row"><button id="tnext">Next ➜</button></div></div>';
+    return h + '<p class="meta">' + (s.tries ? (s.right || 0) + " right out of " + s.tries + " tries, all time. No streaks, no rush." : "Take your time.") + "</p>";
+  }
+  function feedback(ok, r, spot) {
+    return '<div class="row">' + (ok ? "✅ Right!" : "❌ Not quite.") + ' <span class="big" lang="tt">' + pieces(r) + "</span> " +
+      '<button data-say="' + esc(r.form) + '">🔊</button></div>' + (spot && !ok ? "<p class='meta'>The wrong one breaks a rule: one stem for all endings, or the wrong vowel harmony.</p>" : "");
+  }
+  function viewWheel() {
+    var w = state.wheel || (state.wheel = { v: pickVerb().id, t: "pres", p: 0, n: false, open: false });
+    var v = vfind(w.v), r = E.form(v, w.t, w.p, w.n);
+    return '<div class="panel card"><p>Spin, say the form out loud, then reveal.</p><div class="wheel">' +
+      '<div><small>Verb</small><div class="big" lang="tt">' + esc(v.inf) + "</div><small>" + esc(v.en) + "</small></div>" +
+      '<div><small>Tense</small><div class="big">' + tname(w.t)[1] + "</div></div>" +
+      '<div><small>Person</small><div class="big">' + E.PERSONS[w.p][0] + "</div><small>" + E.PERSONS[w.p][1] + (w.n ? " · not" : "") + "</small></div></div>" +
+      (w.open ? '<div class="slot" lang="tt">' + pieces(r) + ' <button data-say="' + esc(r.form) + '">🔊</button></div>' : "") +
+      '<div class="row"><button id="wspin">🎡 Spin</button> <button id="wopen" class="good">Reveal</button></div></div>';
+  }
+  function viewList() {
     var v = D.verblab || {}, q = (state.q || "").toLowerCase();
     var h = '<input class="search" id="q" placeholder="Search verbs (Tatar or English)" value="' + esc(state.q) + '">';
-    var verbs = (v.verbs || []).filter(function (x) {
-      return !q || (x.stem + " " + x.en + " " + (x.p3 || "")).toLowerCase().indexOf(q) >= 0;
-    });
-    h += '<div class="grid">' + verbs.map(function (x) {
-      return '<div class="word"><div class="w" lang="tt">' + esc(x.stem) + '-</div><div class="beats">' + esc(x.p3 || "") +
-        ' <small>(he/she/it, now)</small></div><div class="en">' + esc(x.en) + "</div>" +
-        (x.sc ? '<div class="note">🔑 ' + esc(x.kw || "") + " · " + esc(x.sc) + "</div>" : "") + "</div>";
+    var verbs = conj().filter(function (x) { return !q || (x.inf + " " + x.en + " " + x.pres).toLowerCase().indexOf(q) >= 0; });
+    h += "<p>" + verbs.length + " verbs</p><div class='grid'>" + verbs.map(function (x) {
+      return '<div class="word"><div class="w" lang="tt">' + esc(x.inf) + '</div><div class="beats" lang="tt">' + esc(x.pres) +
+        ' <small>(he/she, now)</small></div><div class="en">' + esc(x.en) + "</div>" +
+        (x.sc ? '<div class="note">🔑 ' + esc(x.kw || "") + " · " + esc(x.sc) + "</div>" : "") +
+        '<button class="play" data-verb="' + x.id + '">📊 Chart</button></div>';
     }).join("") + "</div>";
     if (!q) {
       (v.chains || []).forEach(function (c) {
@@ -196,6 +319,41 @@
       });
     }
     return h;
+  }
+  function viewVerbs() {
+    var m = state.vmode || "chart";
+    var h = '<nav class="modes">' + MODES.map(function (x) {
+      return '<button data-vmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
+    return h + (m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "list" ? viewList() : viewDrill(m));
+  }
+  function verbClick(t) {
+    var task = state.task;
+    if (t.dataset.vmode) { state.vmode = t.dataset.vmode; state.task = null; state.q = ""; return true; }
+    if (t.dataset.verb) { state.verb = t.dataset.verb; state.vmode = "chart"; return true; }
+    if (t.dataset.say) { say(t.dataset.say); return false; }
+    if (t.id === "tnext") { state.task = null; return true; }
+    if (t.id === "tclear") { task.got = []; task.used = {}; return true; }
+    if (t.dataset.tile && task && !task.done) {
+      var i = +t.dataset.tile; task.used = task.used || {}; task.used[i] = 1; task.got.push(task.tiles[i]);
+      var r = E.form(vfind(task.v), task.t, task.p, task.n);
+      if (task.got.join("").length >= r.form.length || Object.keys(task.used).length === task.tiles.length) {
+        task.done = true; task.ok = task.got.join("") === r.form; vmark(task.ok);
+      }
+      return true;
+    }
+    if (t.dataset.opt && task && !task.done) {
+      task.pick = t.dataset.opt; task.done = true;
+      task.ok = task.pick === E.form(vfind(task.v), task.t, task.p, task.n).form; vmark(task.ok); return true;
+    }
+    if (t.id === "fcheck" && task) {
+      task.done = true; var v = vfind(task.v);
+      personsFor(task.t).forEach(function (p) { vmark((task.answers[p] || "").trim() === E.form(v, task.t, p, task.n).form); });
+      return true;
+    }
+    if (t.id === "wspin") { var c = pickVerb(), tt = E.TENSES[rnd(E.TENSES.length)][0], ps = personsFor(tt);
+      state.wheel = { v: c.id, t: tt, p: ps[rnd(ps.length)], n: Math.random() < 0.3, open: false }; return true; }
+    if (t.id === "wopen") { state.wheel.open = true; return true; }
+    return null;
   }
 
   // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
@@ -244,8 +402,11 @@
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen");
     if (!t) return;
+    var vc = verbClick(t);
+    if (vc === false) return;
+    if (vc) { render(); return; }
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
     else if (t.id === "flip") { state.flip = true; render(); return; }
@@ -261,7 +422,12 @@
   });
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
+    if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
+  });
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "vpick") { state.verb = e.target.value; render(); }
+    if (e.target.id === "vneg") { state.neg = e.target.checked; render(); }
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   render();
