@@ -50,6 +50,19 @@ Fine-tuning (drills, exercises, the river spine, twin stations, Bruno statues, t
 - No broken edges in BashTat Net.
 - No `__pycache__` committed (tatar-memory-palace has two; `import_palace.py` leaves them out).
 
+## Update 13 December 2026: the enhanced app is the one app
+
+Your choice: BashTat looks and works like the Bashkir enhanced memory palace app, for both palaces, and the light HTML page stays as an offline view.
+
+- `app/` started as a copy of `palaces/bashkir/app` (which stays untouched as the original). It gained the palace switch (Bashkort Mind / Tatar Mind), per-palace progress, the Verb Lab and Lectures & Books rooms, beats on word cards, and fixes for garbled emoji and two crashes (duplicate button keys in Audio Dictionary; Sacred Practice treating the word list as a dictionary).
+- Tatar Mind data: `tools/build_tatar_mind.py` turns `palaces/tatar/tatar_db.json` (from the Tatar Vault) into the app's format. Walk order is kept.
+- In the app's data, the field `bashkir` means "the word in this palace's language" (a name kept from the original app).
+
+Next, in order:
+1. **Media → Bashkort Mind and Tatar Mind channels**: bring the TV/IPTV media guide (bashkir_mind) in as the Media room of each palace.
+2. **Tatar versions of the Bashkir-only rooms**, written from sources (two per fact): Alphabet (Tatar Cyrillic), Sentence Builder (from the Verb Lab builder lists), Geography (Tatarstan), Cultural Context (OCM codes for Tatar words), an epic room (Tatar bayet or dastan, to be chosen with you).
+3. Tatar voice clips (MMS-tat with the letter swap), then BashTat Net and a Twins room.
+
 ## Required checks
 
 `main` takes changes only through pull requests whose **health** and **tests** checks are green. To switch that on in GitHub (one time, by the repo owner): Settings → Branches → Add branch ruleset (or "Add rule") for `main` → tick "Require status checks to pass", search for and add `health` and `tests`, tick "Require branches to be up to date", and save.

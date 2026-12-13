@@ -2,7 +2,27 @@
 
 **BashTat** (БашТат) is one app with two memory palaces: **Bashkir** and **Tatar**. Each palace keeps its own folder, vault and voice. **BashTat Net** links twin words across the two, and **BashTat Explorer** is the app that opens both.
 
-Status: both palaces are in, and **BashTat Explorer v0** opens them both (`explorer/index.html` locally, `streamlit_app.py` on Streamlit: the same page). **Tatar** (`palaces/tatar/`, from tatar-memory-palace at 5388755) and **Bashkir** (`palaces/bashkir/`, from Bashkort_Dictionary at d199e95 and Basqort at fef5fc7). Next: a Bashkir Obsidian vault, then BashTat Net and the Explorer. The full plan, terms and steps are in [docs/PLAN.md](docs/PLAN.md).
+## The app: Bashkort Mind and Tatar Mind
+
+**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind** or **🕌 Tatar Mind** at the top of the sidebar; each keeps its own progress.
+
+```
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **the same file**, so they always match. `tests/test_app.py` opens every room in both palaces and fails on any error.
+
+| | Bashkort Mind | Tatar Mind |
+|---|---|---|
+| Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
+| Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault) |
+| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Media, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Lectures & Books |
+| Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, Offline view, Settings | same |
+
+Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
+
+**Offline view:** `explorer/index.html` is a light page you can open on a phone or laptop without Streamlit. The app shows the same page in its "Offline view" room.
 
 ## Layout
 
@@ -11,9 +31,10 @@ Status: both palaces are in, and **BashTat Explorer v0** opens them both (`explo
 | `palaces/bashkir/` | Bashkir palace: app from Bashkort_Dictionary, MMS-bak clips, voice tools from Basqort, later a Bashkir vault |
 | `palaces/tatar/` | Tatar palace: the Obsidian "Tatar Vault", `tools/vault.py`, the Nested Hearth page |
 | `net/` | BashTat Net, generated word network across both palaces |
-| `explorer/` | BashTat Explorer, the unified app (`index.html`, `app.js`, `style.css`, generated `data.js`) |
-| `streamlit_app.py` | Shows the Explorer page on Streamlit (no app code of its own) |
-| `tools/` | Repo-wide scripts: `check.py` (health check), `import_palace.py` (copy a palace in and record its source), `build_explorer.py` (both palaces → `explorer/data.js`) |
+| `app/` | **The BashTat app** (grown from the Bashkir enhanced app): `app.py`, `modules/`, `data/bashkir/`, `data/tatar/` (generated) |
+| `streamlit_app.py` | Starts `app/app.py`; the same file locally and on Streamlit Cloud |
+| `explorer/` | The light offline page (`index.html`, `app.js`, `style.css`, generated `data.js`) |
+| `tools/` | Repo-wide scripts: `check.py` (health check), `import_palace.py` (copy a palace in and record its source), `build_explorer.py` (both palaces → `explorer/data.js`), `build_tatar_mind.py` (Tatar Vault data → `app/data/tatar/`) |
 | `tests/` | Tests for the repo-wide scripts |
 | `palaces.json` | The manifest: which palaces exist, where they come from, whether they are imported |
 
@@ -25,8 +46,8 @@ This repo is public so Streamlit Community Cloud can run the app from it. Person
 
 Every push and pull request runs two GitHub checks, the same pattern as Diwa ng Tahanan:
 
-- **health** (`.github/workflows/health.yml`): `tools/check.py` invariants, the Tatar app matches its vault, the Explorer data matches both palaces, Python and JavaScript compile. It posts a short report on the pull request.
-- **tests** (`.github/workflows/tests.yml`): unit tests for the repo tools, beats and Explorer parity, the Tatar vault round trip, and the Bashkir voice maker and clips.
+- **health** (`.github/workflows/health.yml`): `tools/check.py` invariants, the Tatar app matches its vault, the Explorer and Tatar Mind data match their palaces, Python and JavaScript compile. It posts a short report on the pull request.
+- **tests** (`.github/workflows/tests.yml`): unit tests for the repo tools, beats, Tatar Mind data, every app room in both palaces, the Tatar vault round trip, and the Bashkir voice maker and clips.
 
 `main` should require both (Settings → Branches, see docs/PLAN.md). To run them on your own machine:
 
@@ -36,13 +57,6 @@ python -m unittest discover -s tests -v
 ```
 
 Both need only Python 3, no packages.
-
-## BashTat Explorer: how to use it
-
-- On your computer: double-click `explorer/index.html`.
-- With Streamlit: `pip install streamlit`, then `streamlit run streamlit_app.py` (locally or on Streamlit Community Cloud with main file `streamlit_app.py`).
-
-Both show the same page from the same files, so they match. After changing palace data, run `python tools/build_explorer.py`. More in [explorer/README.md](explorer/README.md).
 
 ## Tatar palace: how to use it
 
