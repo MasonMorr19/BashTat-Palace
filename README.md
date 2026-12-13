@@ -16,7 +16,7 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | | Bashkort Mind | Tatar Mind |
 |---|---|---|
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
-| Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault) |
+| Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault); MMS-tat clips once recorded (957 texts) |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
 | Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, Offline view, Settings | same |
@@ -80,6 +80,15 @@ streamlit run app.py
 ```
 
 It plays the 1,475 MMS-bak clips where they exist. Details: [palaces/bashkir/README.md](palaces/bashkir/README.md).
+
+## Tatar voice clips
+
+`tools/tatar_voice/make_audio_tat.py` records every Tatar text in Tatar Mind (957 words, verbs, lines, drills) with Meta's MMS Tatar voice, swapping ө ң җ һ to the letters that voice knows (μ њ ђ ћ). It runs on the PC in chunks of 500, pushes each chunk to the project branch (never `main`) with `--push`, pauses at a `STOP` file in `palaces/tatar/audio_tat/`, and stops after 3 hours. Clips land in `palaces/tatar/audio_tat/`; the app and the offline page play them as soon as they exist. Check the hard letters by ear on `palaces/tatar/audio_tat/letters.html`.
+
+```
+py tools/tatar_voice/make_audio_tat.py --limit 20          # a small batch to judge first
+py tools/tatar_voice/make_audio_tat.py --chunk 500 --push  # the full run
+```
 
 ## Bringing a palace in again
 

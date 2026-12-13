@@ -61,7 +61,7 @@ Your choice: BashTat looks and works like the Bashkir enhanced memory palace app
 Next, in order:
 1. **Bashkort Mind and Tatar Mind channels** — started: `channels.json` per palace, channel cards with source and status, `.m3u8` playlist download. Only Башкортостан 24 has a stream link so far (from MasonMorr19/IPTV). To do: more Tatar and Bashkir channels from official sources; the Turkic-Languages-Audio-to-Text-Transcription repo for the Media Transcript tab (Bashkir speech to text).
 2. **Tatar versions of the Bashkir-only rooms**, written from sources (two per fact): Alphabet (Tatar Cyrillic), Sentence Builder (from the Verb Lab builder lists), Geography (Tatarstan), Cultural Context (OCM codes for Tatar words), an epic room (Tatar bayet or dastan, to be chosen with you).
-3. Tatar voice clips (MMS-tat with the letter swap), then BashTat Net and a Twins room.
+3. Tatar voice clips (MMS-tat with the letter swap): recorder ready (`tools/tatar_voice/make_audio_tat.py`, chunks of 500 with pushes, STOP file, 3-hour cap); the PC run comes after the Tagalog recording. Then BashTat Net and a Twins room.
 
 ## Required checks
 
