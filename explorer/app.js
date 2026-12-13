@@ -3,9 +3,14 @@
 (function () {
   "use strict";
   var D = window.BASHTAT;
-  var HOSTED = !!window.BASHTAT_HOSTED; // set only by streamlit_app.py
+  var HOSTED = !!window.BASHTAT_HOSTED; // set only inside the Streamlit app
+  // Where the clips sit relative to this page: "../" for explorer/index.html,
+  // "" for the downloaded bashtat.html (unzipped next to its palaces/ folder).
+  var CLIPROOT = typeof window.BASHTAT_CLIPROOT === "string" ? window.BASHTAT_CLIPROOT : "../";
+  var RKEY = "bashtat-review-v1";
+  var DAYS = [0, 1, 2, 4, 8, 16]; // Leitner boxes 1-5: rest 1, 2, 4, 8, 16 days
   var KEY = "bashtat-lanterns-v1";
-  var state = { palace: "bashkir", wing: null, station: null, q: "" };
+  var state = { palace: "bashkir", tab: "palace", wing: null, station: null, q: "", flip: false, rev: false };
 
   function store() {
     try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; }
@@ -22,7 +27,7 @@
 
   // Clips: next to the page on your computer, from the public repo when hosted.
   function clipUrls(p, clip) {
-    var local = "../" + p.clipBase + clip + ".mp3", online = D.raw + p.clipBase + clip + ".mp3";
+    var local = CLIPROOT + p.clipBase + clip + ".mp3", online = D.raw + p.clipBase + clip + ".mp3";
     return HOSTED ? [online] : [local, online];
   }
   function play(p, clip) {
@@ -110,14 +115,128 @@
     return h;
   }
 
+  // ---- Review: gentle Leitner boxes. No streaks, no "due" pressure. ----
+  function allWords(p) {
+    var out = [];
+    p.wings.forEach(function (w) { w.stations.forEach(function (s) { s.words.forEach(function (x) {
+      if (x.en) out.push(x);
+    }); }); });
+    return out;
+  }
+  function rstore() { try { return JSON.parse(localStorage.getItem(RKEY) || "{}"); } catch (e) { return {}; } }
+  function rsave(r) { try { localStorage.setItem(RKEY, JSON.stringify(r)); } catch (e) { /* private mode */ } }
+  function today() { return Math.floor(Date.now() / 86400000); }
+  function cardKey(p, x) { return p.id + ":" + x.w; }
+  var recent = []; // the last two cards graded this visit: shown again only if nothing else is ready
+  function nextCard(p) {
+    var r = rstore(), t = today(), ready = [];
+    allWords(p).forEach(function (x) {
+      var c = r[cardKey(p, x)];
+      if (!c || c.next <= t) ready.push({ x: x, c: c });
+    });
+    var fresh = ready.filter(function (o) { return recent.indexOf(cardKey(p, o.x)) < 0; });
+    var pool = fresh.length ? fresh : ready;
+    var seen = pool.filter(function (o) { return o.c; }).sort(function (a, b) { return a.c.box - b.c.box; });
+    var pick = seen.length ? seen[0] : pool[0]; // shaky cards first, then new ones in walk order
+    return pick && pick.x;
+  }
+  function viewReview(p) {
+    if (!state.flip || !state.card) state.card = nextCard(p);
+    var x = state.card, r = rstore(), words = allWords(p);
+    var boxes = [0, 0, 0, 0, 0, 0];
+    words.forEach(function (w) { var c = r[cardKey(p, w)]; boxes[c ? c.box : 0]++; });
+    var h = '<div class="panel"><h4>Review · ' + esc(p.name) + "</h4>" +
+      "<div>New " + boxes[0] + " · Box 1: " + boxes[1] + " · 2: " + boxes[2] + " · 3: " + boxes[3] + " · 4: " + boxes[4] +
+      " · 5: " + boxes[5] + "</div>" +
+      '<label><input type="checkbox" id="revToggle"' + (state.rev ? " checked" : "") + "> Start from English</label></div>";
+    if (!x) return h + '<div class="panel big">Every card is resting. 🏮 Come back tomorrow, or walk the palace.</div>';
+    var front = state.rev ? '<div class="en big">' + esc(x.en) + "</div>" : '<div class="w">' + esc(x.w) + "</div>" +
+      (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "");
+    h += '<div class="word card">' + front;
+    if (state.flip) {
+      h += "<hr>" + (state.rev ? '<div class="w">' + esc(x.w) + "</div>" + (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "")
+                                : '<div class="en big">' + esc(x.en) + "</div>") +
+        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") +
+        '<div class="row"><button class="btn" data-grade="again">↺ Again</button><button class="btn good" data-grade="good">✓ Knew it</button></div>';
+    } else {
+      h += '<div class="row"><button class="btn" id="flip">Show answer</button></div>';
+    }
+    if (x.clip) h += '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>';
+    return h + "</div>";
+  }
+  function grade(p, how) {
+    var x = state.card; if (!x) return;
+    var r = rstore(), k = cardKey(p, x), c = r[k] || { box: 0 };
+    c.box = how === "good" ? Math.min(5, c.box + 1) : 1;
+    c.next = today() + (how === "good" ? DAYS[c.box] : 0);
+    r[k] = c; rsave(r); state.flip = false;
+    recent.push(k); if (recent.length > 2) recent.shift();
+  }
+
+  // ---- Verb Lab (Tatar Mind): the masterlist, chains and rules, as written in the vault. ----
+  function viewVerbs() {
+    var v = D.verblab || {}, q = (state.q || "").toLowerCase();
+    var h = '<input class="search" id="q" placeholder="Search verbs (Tatar or English)" value="' + esc(state.q) + '">';
+    var verbs = (v.verbs || []).filter(function (x) {
+      return !q || (x.stem + " " + x.en + " " + (x.p3 || "")).toLowerCase().indexOf(q) >= 0;
+    });
+    h += '<div class="grid">' + verbs.map(function (x) {
+      return '<div class="word"><div class="w" lang="tt">' + esc(x.stem) + '-</div><div class="beats">' + esc(x.p3 || "") +
+        ' <small>(he/she/it, now)</small></div><div class="en">' + esc(x.en) + "</div>" +
+        (x.sc ? '<div class="note">🔑 ' + esc(x.kw || "") + " · " + esc(x.sc) + "</div>" : "") + "</div>";
+    }).join("") + "</div>";
+    if (!q) {
+      (v.chains || []).forEach(function (c) {
+        h += '<div class="panel"><h4>' + esc(c.title) + "</h4>" + c.steps.map(function (st) {
+          return '<div class="big" lang="tt">' + esc(st.tat) + "</div><div>" + esc(st.en) + "</div>";
+        }).join("") + "</div>";
+      });
+      (v.rulesRef || []).concat(v.endingsRef || []).forEach(function (r) {
+        h += '<div class="panel"><h4>' + esc(r.title) + "</h4><div>" + esc(r.body) + '</div><div class="big" lang="tt">' + esc(r.ex) + "</div></div>";
+      });
+    }
+    return h;
+  }
+
+  // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
+  function viewTv(p) {
+    var t = D.tv || {}, own = t[p.id] || [], world = t.world || [];
+    function card(c) {
+      return '<div class="word"><div class="en big">' + esc(c.name) + "</div>" +
+        '<div class="meta">' + esc([c.group, c.lang].filter(Boolean).join(" · ")) + "</div>" +
+        (c.description ? "<div>" + esc(c.description) + "</div>" : "") +
+        '<div class="note">' + esc(c.status) + "</div>" +
+        (c.stream ? '<a class="btn" href="' + esc(c.stream) + '" target="_blank" rel="noopener">▶ Stream link</a> ' : "") +
+        (c.site ? '<a class="btn" href="' + esc(c.site) + '" target="_blank" rel="noopener">🌐 Website</a>' : "") + "</div>";
+    }
+    var h = '<div class="panel">Most streams open in VLC (copy the link: Media › Open Network Stream). ' +
+      "Live subtitles for Bashkir, Tatar and Russian run on the laptop: tools/live_subs.</div>";
+    h += "<h3>" + esc(p.id === "tatar" ? "Tatar Mind" : "Bashkort Mind") + '</h3><div class="grid">' + own.map(card).join("") + "</div>";
+    var groups = [];
+    world.forEach(function (c) { if (groups.indexOf(c.group) < 0) groups.push(c.group); });
+    groups.forEach(function (g) {
+      var cs = world.filter(function (c) { return c.group === g; });
+      h += "<details><summary>" + esc(g) + " (" + cs.length + ")</summary><div class='grid'>" + cs.map(card).join("") + "</div></details>";
+    });
+    return h;
+  }
+
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.native) + " · " + esc(x.name) + "</button>";
     }).join("");
+    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["tv", "📺 TV"]]
+      .filter(function (t) { return t[0] !== "verbs" || p.id === "tatar"; });
+    if (state.tab === "verbs" && p.id !== "tatar") state.tab = "palace";
+    document.getElementById("tabs").innerHTML = tabs.map(function (t) {
+      return '<button data-tab="' + t[0] + '" aria-pressed="' + (t[0] === state.tab) + '">' + t[1] + "</button>";
+    }).join("");
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
-    document.getElementById("main").innerHTML = s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
+    document.getElementById("main").innerHTML =
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "tv" ? viewTv(p) :
+      s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
     var lit = store(), n = Object.keys(lit).length;
     document.getElementById("lanterns").textContent = n ? "🏮 " + n + " lantern" + (n > 1 ? "s" : "") + " lit across both palaces" : "No lanterns lit yet. No rush.";
     var q = document.getElementById("q");
@@ -125,9 +244,12 @@
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-palace],[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light");
     if (!t) return;
-    if (t.dataset.palace) { state = { palace: t.dataset.palace, wing: null, station: null, q: "" }; }
+    if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
+    else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
+    else if (t.id === "flip") { state.flip = true; render(); return; }
+    else if (t.dataset.grade) { grade(palace(), t.dataset.grade); }
     else if (t.dataset.wing) { state.wing = t.dataset.wing; state.station = null; }
     else if (t.dataset.station) { state.station = t.dataset.station; }
     else if (t.hasAttribute("data-home")) { state.wing = null; state.station = null; }
@@ -139,6 +261,7 @@
   });
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
+    if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   render();

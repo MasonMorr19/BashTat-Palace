@@ -19,11 +19,22 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault); MMS-tat clips once recorded (957 texts) |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
 | Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Lectures & Books |
-| Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, Offline view, Settings | same |
+| Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
 
-**Offline view:** `explorer/index.html` is a light page you can open on a phone or laptop without Streamlit. The app shows the same page in its "Offline view" room.
+**BashTat in one file:** `web/bashtat.html` runs in any browser with no install
+(both palaces, the walk, word cards with beats and Listen, a gentle Leitner
+review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
+list). The app's "📥 Study files" room downloads it, or a zip with every clip
+beside it for no internet at all. It is built from `explorer/` by
+`tools/build_explorer.py` (`--check` in health); `explorer/index.html` is the
+same page split into files for editing. The same room offers an **Anki deck**
+(`tools/build_anki.py`: every word with its clip, both directions, stable ids
+so a newer deck updates your cards)) and a **printable PDF** (`tools/build_pdf.py`: every word with beats,
+meaning, a "▶ listen" link and a QR code that plays its clip from GitHub in the
+browser; embedded PDF audio would only play in Acrobat, so it links instead;
+font DejaVu Sans in `tools/fonts/` covers every Bashkir and Tatar letter).
 
 ## Layout
 

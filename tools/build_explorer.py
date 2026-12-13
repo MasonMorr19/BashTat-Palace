@@ -1,6 +1,6 @@
 """Build the one data file BashTat Explorer reads, from both palaces.
 
-    python tools/build_explorer.py           # write explorer/data.js
+    python tools/build_explorer.py           # write explorer/data.js and web/bashtat.html
     python tools/build_explorer.py --check   # fail if explorer/data.js is out of date (CI)
 
 Sources (read only, never edited here):
@@ -152,22 +152,44 @@ def tatar():
     }
 
 
+VERBLAB_KEEP = ("verbs", "chains", "rulesRef", "endingsRef", "qaBank", "verbPairs")
+TV_KEEP = ("name", "group", "lang", "stream", "site", "status", "description")
+
+
+def verblab():
+    """The Tatar Verb Lab pieces the browser page shows (app/data/tatar/verblab.json)."""
+    v = read(ROOT / "app" / "data" / "tatar" / "verblab.json")
+    return {k: v.get(k, []) for k in VERBLAB_KEEP}
+
+
+def tv():
+    """Channel cards: each palace's own, plus World TV (app/data/*/channels.json)."""
+    out = {}
+    for name in ("bashkir", "tatar", "world"):
+        cards = read(ROOT / "app" / "data" / name / "channels.json")
+        out[name] = [{k: c.get(k, "") for k in TV_KEEP} for c in cards]
+    return out
+
+
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()]}
+    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()], "verblab": verblab(), "tv": tv()}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from both palaces. Do not edit by hand.\n" \
            f"window.BASHTAT = {body};\n"
 
 
-def inline_page():
-    """explorer/index.html with style.css, data.js and app.js put inside it: one self-contained
-    page for the app's "Offline view" room (and checked by tests/test_explorer.py)."""
+def inline_page(hosted=True):
+    """explorer/index.html with style.css, data.js and app.js put inside it: ONE self-contained
+    file. hosted=True: clips come from the public repo (Streamlit). hosted=False: the
+    downloadable bashtat.html, which looks for clips next to itself (palaces/...) first,
+    then online. Checked by tests/test_explorer.py."""
     here = ROOT / "explorer"
     html = (here / "index.html").read_text(encoding="utf-8")
+    flag = "window.BASHTAT_HOSTED = true;" if hosted else 'window.BASHTAT_CLIPROOT = "";'
     parts = {
         '<link rel="stylesheet" href="style.css">': "<style>\n" + (here / "style.css").read_text(encoding="utf-8") + "\n</style>",
-        '<script src="data.js"></script>': "<script>\nwindow.BASHTAT_HOSTED = true;\n"
+        '<script src="data.js"></script>': "<script>\n" + flag + "\n"
                                            + (here / "data.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
     }
@@ -178,14 +200,36 @@ def inline_page():
     return html
 
 
+WEB = ROOT / "web" / "bashtat.html"
+
+
+def study_zip() -> bytes:
+    """bashtat.html plus every recorded clip, in the folders the page looks in.
+    Unzip anywhere and open bashtat.html: it plays clips with no internet."""
+    import io
+    import zipfile
+
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:  # mp3s don't shrink
+        z.writestr("BashTat/bashtat.html", inline_page(hosted=False))
+        for base in (BAK_AUDIO, TAT_AUDIO):
+            for f in sorted((ROOT / base).glob("*.mp3")):
+                z.write(f, "BashTat/" + base + f.name)
+    return buf.getvalue()
+
+
 def main():
     text = build()
     if "--check" in sys.argv:
         if not OUT.is_file() or OUT.read_text(encoding="utf-8") != text:
             sys.exit("explorer/data.js is out of date: run python tools/build_explorer.py")
-        print("explorer/data.js matches both palaces")
+        if not WEB.is_file() or WEB.read_text(encoding="utf-8") != inline_page(hosted=False):
+            sys.exit("web/bashtat.html is out of date: run python tools/build_explorer.py")
+        print("explorer/data.js and web/bashtat.html match both palaces")
         return
     OUT.write_text(text, encoding="utf-8")
+    WEB.parent.mkdir(exist_ok=True)
+    WEB.write_text(inline_page(hosted=False), encoding="utf-8")
     d = json.loads(text.split("=", 1)[1].rstrip(";\n"))
     for p in d["palaces"]:
         n = sum(len(s["words"]) for w in p["wings"] for s in w["stations"])
