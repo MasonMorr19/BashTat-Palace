@@ -29,7 +29,12 @@ review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
 list). The app's "📥 Study files" room downloads it, or a zip with every clip
 beside it for no internet at all. It is built from `explorer/` by
 `tools/build_explorer.py` (`--check` in health); `explorer/index.html` is the
-same page split into files for editing.
+same page split into files for editing. The same room offers an **Anki deck**
+(`tools/build_anki.py`: every word with its clip, both directions, stable ids
+so a newer deck updates your cards)) and a **printable PDF** (`tools/build_pdf.py`: every word with beats,
+meaning, a "▶ listen" link and a QR code that plays its clip from GitHub in the
+browser; embedded PDF audio would only play in Acrobat, so it links instead;
+font DejaVu Sans in `tools/fonts/` covers every Bashkir and Tatar letter).
 
 ## Layout
 

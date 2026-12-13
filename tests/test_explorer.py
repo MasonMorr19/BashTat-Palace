@@ -91,6 +91,50 @@ class Explorer(unittest.TestCase):
         self.assertTrue(d["tv"]["bashkir"] and d["tv"]["world"])
         self.assertEqual(set(d["tv"]["world"][0]), set(bx.TV_KEEP))
 
+    def test_anki_deck(self):
+        try:
+            import genanki  # noqa: F401
+        except ImportError:
+            self.skipTest("genanki not installed")
+        import io
+        import sqlite3
+        import tempfile
+        import zipfile
+        import build_anki
+        z = zipfile.ZipFile(io.BytesIO(build_anki.apkg_bytes()))
+        with tempfile.TemporaryDirectory() as d:
+            z.extract("collection.anki2", d)
+            con = sqlite3.connect(f"{d}/collection.anki2")
+            notes = con.execute("select count(*) from notes").fetchone()[0]
+            cards = con.execute("select count(*) from cards").fetchone()[0]
+            guids = {r[0] for r in con.execute("select guid from notes")}
+            con.close()
+        self.assertGreater(notes, 400)
+        self.assertEqual(cards, 2 * notes)  # both directions
+        self.assertEqual(len(guids), notes)
+        self.assertEqual(build_anki.guid("tatar", "китап"), build_anki.guid("tatar", "китап"))  # stable ids
+
+    def test_pdf_has_a_listen_link_per_clip(self):
+        try:
+            from reportlab.pdfbase.ttfonts import TTFont
+        except ImportError:
+            self.skipTest("reportlab not installed")
+        import io
+        import build_pdf
+        cmap = TTFont("DV", str(build_pdf.FONTS / "DejaVuSans.ttf")).face.charToGlyph
+        for ch in "әөүңһҙҫҡғҗӘӨҮҢҺҘҪҠҒҖ":
+            self.assertIn(ord(ch), cmap, ch)
+        buf = io.BytesIO()
+        r = build_pdf.build(buf)
+        pdf = buf.getvalue()
+        self.assertTrue(pdf.startswith(b"%PDF"))
+        self.assertGreater(r["words"], 400)
+        self.assertEqual(r["with_audio"], r["words"])
+        self.assertGreaterEqual(pdf.count(b"/URI"), r["with_audio"])
+        buf2 = io.BytesIO()
+        build_pdf.build(buf2)
+        self.assertEqual(pdf, buf2.getvalue())  # same input, same bytes
+
     def test_both_palaces_present(self):
         ids = [p["id"] for p in data()["palaces"]]
         self.assertEqual(ids, ["bashkir", "tatar"])
