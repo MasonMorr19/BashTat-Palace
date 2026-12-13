@@ -1,0 +1,75 @@
+"""BashTat health check: zero dependencies, fails loudly.
+
+Run:  python tools/check.py
+Checks the invariants listed in docs/PLAN.md ("Invariants").
+"""
+import json
+import pathlib
+import subprocess
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def load_manifest(root=ROOT):
+    return json.loads((root / "palaces.json").read_text(encoding="utf-8"))
+
+
+def tracked_files(root):
+    """Files git tracks (or would track). Empty list outside a git checkout."""
+    try:
+        res = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+                             cwd=root, capture_output=True, text=True, check=True)
+    except (OSError, subprocess.CalledProcessError):
+        return []
+    return res.stdout.splitlines()
+
+
+def problems(root=ROOT):
+    out = []
+    man = load_manifest(root)
+    ids = [p["id"] for p in man["palaces"]]
+    if sorted(ids) != ["bashkir", "tatar"]:
+        out.append(f"expected exactly two palaces (bashkir, tatar), got {ids}")
+    for p in man["palaces"]:
+        folder = root / p["folder"]
+        if not folder.is_dir():
+            out.append(f"{p['id']}: folder {p['folder']} is missing")
+            continue
+        if not (folder / "README.md").is_file():
+            out.append(f"{p['id']}: {p['folder']}/README.md is missing")
+        if not p.get("sources"):
+            out.append(f"{p['id']}: no source repo listed")
+        if p.get("imported"):
+            prov = folder / "PROVENANCE.json"
+            if not prov.is_file():
+                out.append(f"{p['id']}: imported but PROVENANCE.json is missing")
+            else:
+                data = json.loads(prov.read_text(encoding="utf-8"))
+                for key in ("repo", "commit", "files"):
+                    if key not in data:
+                        out.append(f"{p['id']}: PROVENANCE.json lacks '{key}'")
+    for path in tracked_files(root):
+        if "__pycache__" in path or path.endswith(".pyc"):
+            out.append(f"committed cache file: {path}")
+    net = root / "net" / "bashtat_net.json"
+    if net.exists():
+        g = json.loads(net.read_text(encoding="utf-8"))
+        nodes = {n["id"] for n in g.get("nodes", [])}
+        for e in g.get("edges", []):
+            if e["a"] not in nodes or e["b"] not in nodes:
+                out.append(f"net: broken edge {e}")
+    return out
+
+
+def main():
+    found = problems()
+    for p in found:
+        print("FAIL", p)
+    if found:
+        sys.exit(1)
+    print("BashTat check OK: 2 palaces, folders and provenance in order")
+
+
+if __name__ == "__main__":
+    main()
