@@ -7,7 +7,27 @@
   "stream": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/russia1-hd/index.m3u8",
   "logo": "https://i.imgur.com/FQhWs1M.png",
   "source": "MasonMorr19/IPTV lists/russia.md @280dea8",
-  "status": "listed in IPTV; play it to check"
+  "status": "listed in IPTV; on 2026-12-13 the laptop could not find its host (DNS: vgtrkregion-reg.cdnvideo.ru), so it needs a new link"
+ },
+ {
+  "name": "ЮТВ (Уфа)",
+  "kind": "general",
+  "description": "Ufa city channel (Russian and some Bashkir).",
+  "site": "",
+  "stream": "https://strm.yandex.ru/kal/utv/utv0.m3u8",
+  "logo": "",
+  "source": "sent by the user 2026-12-13 (playlists/russia-turkic.m3u)",
+  "status": "listed; play it to check"
+ },
+ {
+  "name": "Россия 1 Челябинск (Урал)",
+  "kind": "news",
+  "description": "VGTRK regional channel for the neighbouring Chelyabinsk region (South Urals).",
+  "site": "",
+  "stream": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/russia1-hd/index.m3u8",
+  "logo": "",
+  "source": "sent by the user 2026-12-13 (playlists/russia-turkic.m3u)",
+  "status": "same host as Башкортостан 24, which the laptop could not find on 2026-12-13"
  },
  {
   "name": "БСТ (Башкирское спутниковое телевидение)",

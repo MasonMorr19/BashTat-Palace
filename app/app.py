@@ -223,6 +223,7 @@ st.set_page_config(
 
 # --- Palaces: Bashkort Mind and Tatar Mind (one app, two palaces) ---
 DATA_DIR = Path(__file__).parent / "data"
+ROOT_DIR = Path(__file__).resolve().parent.parent
 PALACES = {
     "bashkir": {
         "name": "Bashkort Mind", "lang": "Bashkir", "native": "Башҡорт", "icon": "🦅",
@@ -308,22 +309,19 @@ def playlist_m3u(channels) -> str:
     return "\n".join(lines) + "\n"
 
 
-def channel_room():
-    """The palace's Mind channel: channel cards, status, and a playlist to download."""
-    channels = load_channels()
-    live = [c for c in channels if c.get("stream")]
-    st.markdown("<style>.channel-card{padding:15px;border-radius:10px;margin:10px 0;"
-                "border:1px solid rgba(0,102,179,0.3);background:rgba(255,255,255,0.6);}</style>",
-                unsafe_allow_html=True)
-    st.markdown(f"### 📡 {P()['name']} channel")
-    st.caption(f"{len(channels)} channels listed, {len(live)} with a stream link. Streams change often: "
-               "a link that worked yesterday may not today, so each card says where it came from.")
+def load_world_channels():
+    """World TV cards, generated from playlists/*.m3u by tools/build_channels.py."""
+    return _load_json("world", "channels.json", [])
+
+
+def channel_cards(channels):
     for c in channels:
+        lang = f" · {c['lang']}" if c.get("lang") else ""
         st.markdown(f"""
         <div class="channel-card">
             <h4 style="color: #00AF66; margin: 0;">{c['name']}</h4>
             <p style="margin: 5px 0;">{c.get('description', '')}</p>
-            <small>Status: {c.get('status', '')} · Source: {c.get('source', '')}</small>
+            <small>Status: {c.get('status', '')}{lang} · Source: {c.get('source', '')}</small>
         </div>
         """, unsafe_allow_html=True)
         cols = st.columns(3)
@@ -331,12 +329,48 @@ def channel_room():
             cols[0].markdown(f"[▶ Stream link]({c['stream']})")
         if c.get("site"):
             cols[1].markdown(f"[🌐 Website]({c['site']})")
+
+
+CARD_CSS = ("<style>.channel-card{padding:15px;border-radius:10px;margin:10px 0;"
+            "border:1px solid rgba(0,102,179,0.3);background:rgba(255,255,255,0.6);}</style>")
+
+
+def channel_room():
+    """The palace's Mind channel: channel cards, status, and a playlist to download."""
+    channels = load_channels()
+    live = [c for c in channels if c.get("stream")]
+    st.markdown(CARD_CSS, unsafe_allow_html=True)
+    st.markdown(f"### 📡 {P()['name']} channel")
+    st.caption(f"{len(channels)} channels listed, {len(live)} with a stream link. Streams change often: "
+               "a link that worked yesterday may not today, so each card says where it came from.")
+    channel_cards(channels)
     if live:
         st.download_button(f"⬇️ Download the {P()['name']} playlist (.m3u8, open in VLC)",
                            playlist_m3u(channels), file_name=f"{current_palace()}_mind.m3u8",
                            mime="audio/x-mpegurl", key=f"m3u_{current_palace()}")
     st.info("To add a channel, add a card to app/data/" + current_palace() + "/channels.json "
             "(name, description, site, stream, source, status).")
+
+
+def world_room():
+    """Neighbouring and Turkic-speaking channels, one fold-out per region."""
+    channels = load_world_channels()
+    st.markdown(CARD_CSS, unsafe_allow_html=True)
+    groups = list(dict.fromkeys(c["group"] for c in channels))
+    played = sum(1 for c in channels if c.get("status", "").startswith("plays"))
+    checked = sum(1 for c in channels if "on the laptop" in c.get("status", ""))
+    check = f"{played} of {checked} played on the last laptop check" if checked else "not checked from the laptop yet"
+    st.caption(f"{len(channels)} channels in {len(groups)} regions; {check}. "
+               "Ⓖ = geo-blocked outside its country, Ⓢ = not on 24/7, ? = name guessed from the link.")
+    for g in groups:
+        cards = [c for c in channels if c["group"] == g]
+        with st.expander(f"{g} ({len(cards)})", expanded=g == groups[0]):
+            channel_cards(cards)
+    for f in sorted((ROOT_DIR / "playlists").glob("*.m3u")):
+        st.download_button(f"⬇️ {f.stem} (.m3u, open in VLC)", f.read_bytes(), file_name=f.name,
+                           mime="audio/x-mpegurl", key=f"world_{f.stem}")
+    st.info("Live subtitles for Bashkir, Tatar and Russian run beside VLC on the laptop: "
+            "python tools/live_subs/live_subs.py --playlist playlists/russia-turkic.m3u --pick 1")
 
 
 # --- Initialize Session State ---
@@ -843,6 +877,7 @@ pages = [
     "🧩 Verb Lab",
     "🎓 Lectures & Books",
     "📺 Tatar Mind TV",
+    "🌍 World TV",
     "📱 Offline view",
     "⚙️ Settings"
 ]
@@ -4083,6 +4118,13 @@ elif "Tatar Mind TV" in selected_page:
     st.title("📺 Tatar Mind — ТВ")
     st.markdown("*Tatar television for listening practice. Lectures, books and poems are in the Lectures & Books room.*")
     channel_room()
+
+# === PAGE: WORLD TV ===
+elif "World TV" in selected_page:
+    st.title("🌍 World TV")
+    st.markdown("*Russian regions, Turkic-speaking channels (Sakha, Turkish Cyprus) and the wider world, "
+                "from your own playlists. Open a playlist in VLC to watch.*")
+    world_room()
 
 # === PAGE: OFFLINE VIEW (the simple Explorer page) ===
 elif "Offline view" in selected_page:
