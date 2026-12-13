@@ -587,13 +587,15 @@ def main(argv=None):
     ap.add_argument("--threads", type=int, default=0, help="CPU threads per engine (0 = auto)")
     ap.add_argument("--no-window", action="store_true", help="print captions instead")
     ap.add_argument("--lang", choices=SINGLE, help="one language with its own engine: tl (Tagalog) or tr (Turkish)")
-    ap.add_argument("--whisper-model", default="small", help="faster-whisper model for --lang (small, medium...)")
+    ap.add_argument("--whisper-model", default="small",
+                    help="faster-whisper model for --lang: small (default, keeps up live) or large-v3-turbo "
+                         "(more accurate; ~6x slower than real time on the laptop, so for --file/--ahead)")
     ap.add_argument("--lines", type=int, default=4, help="captions shown at once (default 4)")
     ap.add_argument("--hold", type=float, default=20.0, help="seconds a caption stays (0 = until pushed out)")
     ap.add_argument("--alpha", type=float, default=1.0,
                     help="below 1: a see-through, borderless strip to lay over the video (e.g. 0.75)")
-    ap.add_argument("--translate", choices=("nllb", "google", "none"), default="nllb",
-                    help="English under each caption: nllb (offline, default), google (online), none")
+    ap.add_argument("--translate", choices=("nllb", "nllb-1.3b", "google", "none"), default="nllb",
+                    help="English under each caption: nllb (offline, default), nllb-1.3b (offline, better Bashkir, ~2x slower), google (online), none")
     ap.add_argument("--no-translate", action="store_true", help="same as --translate none")
     ap.add_argument("--out", default=str(captions_home()),
                     help="captions folder; each session goes in its language's subfolder (Bashkir, Tatar...)")
@@ -612,7 +614,7 @@ def main(argv=None):
         return download(cfg, a.tatar)
     if a.download_translator:
         from translate import download_nllb  # noqa: PLC0415
-        return download_nllb()
+        return download_nllb(a.translate if a.translate.startswith("nllb") else "nllb")
     if a.devices:
         import soundcard as sc  # noqa: PLC0415
         for d in sc.all_microphones(include_loopback=True):
@@ -650,8 +652,9 @@ def main(argv=None):
     if a.lang:
         from engines import WhisperEngine  # noqa: PLC0415
         from judge import SingleJudge  # noqa: PLC0415
-        judge = SingleJudge(WhisperEngine(a.lang, a.whisper_model, threads=a.threads), a.lang)
-        print(f"  {a.lang}: faster-whisper {a.whisper_model} ({FOLDERS[a.lang]} only)")
+        engine = WhisperEngine(a.lang, a.whisper_model, threads=a.threads)
+        judge = SingleJudge(engine, a.lang)
+        print(f"  {a.lang}: {engine.name} ({FOLDERS[a.lang]} only)")
     else:
         engines = build_engines(cfg, tatar=a.tatar, threads=a.threads)
         lid = load_lid(lid_dir(cfg))

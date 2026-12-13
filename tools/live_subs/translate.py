@@ -18,6 +18,10 @@ import queue
 import threading
 
 NLLB_MODEL = "facebook/nllb-200-distilled-600M"
+NLLB_MODELS = {  # --translate choice -> model. 1.3B: better Bashkir English, ~2x slower, ~5.5 GB
+    "nllb": NLLB_MODEL,
+    "nllb-1.3b": "facebook/nllb-200-distilled-1.3B",
+}
 NLLB_CODES = {"ba": "bak_Cyrl", "tt": "tat_Cyrl", "ru": "rus_Cyrl", "tl": "tgl_Latn", "tr": "tur_Latn",
               "en": "eng_Latn"}
 GOOGLE_CODES = {"ba": "ba", "tt": "tt", "ru": "ru", "tl": "tl", "tr": "tr", "en": "en"}
@@ -29,6 +33,8 @@ class NllbTranslator:
     def __init__(self, model: str = NLLB_MODEL, threads: int = 0, local_only: bool = True):
         import torch  # noqa: PLC0415
         from transformers import AutoModelForSeq2SeqLM, AutoTokenizer  # noqa: PLC0415
+
+        self.name = f"nllb {model.rsplit('-', 1)[-1]} (offline)"
 
         if threads:
             torch.set_num_threads(threads)
@@ -89,10 +95,11 @@ def make_translator(kind: str, threads: int = 0):
         return None
     if kind == "google":
         return GoogleTranslator()
-    return NllbTranslator(threads=threads)
+    return NllbTranslator(NLLB_MODELS[kind], threads=threads)
 
 
 def download_nllb(model: str = NLLB_MODEL):
+    model = NLLB_MODELS.get(model, model)
     NllbTranslator(model, local_only=False)
     print(f"Translator ready offline: {model}")
 
