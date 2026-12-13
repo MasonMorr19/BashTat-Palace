@@ -23,3 +23,7 @@ jobs:
       - name: Tatar palace (vault round trip)
         working-directory: palaces/tatar
         run: python -m unittest discover -v tests
+
+      - name: Bashkir palace (voice maker, clips match their index)
+        working-directory: palaces/bashkir
+        run: python -m unittest discover -v tests
