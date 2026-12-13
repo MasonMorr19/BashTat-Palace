@@ -156,6 +156,24 @@ def build():
            f"window.BASHTAT = {body};\n"
 
 
+def inline_page():
+    """explorer/index.html with style.css, data.js and app.js put inside it: one self-contained
+    page for the app's "Offline view" room (and checked by tests/test_explorer.py)."""
+    here = ROOT / "explorer"
+    html = (here / "index.html").read_text(encoding="utf-8")
+    parts = {
+        '<link rel="stylesheet" href="style.css">': "<style>\n" + (here / "style.css").read_text(encoding="utf-8") + "\n</style>",
+        '<script src="data.js"></script>': "<script>\nwindow.BASHTAT_HOSTED = true;\n"
+                                           + (here / "data.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
+    }
+    for tag, inline in parts.items():
+        if tag not in html:
+            raise RuntimeError(f"explorer/index.html no longer has {tag!r}; update inline_page()")
+        html = html.replace(tag, inline)
+    return html
+
+
 def main():
     text = build()
     if "--check" in sys.argv:

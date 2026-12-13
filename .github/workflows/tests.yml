@@ -17,7 +17,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Repo tools (check, import)
+      - name: Install the app's packages (same list Streamlit Cloud uses)
+        run: pip install -r requirements.txt
+
+      - name: Repo tools and the app (every room, both palaces)
         run: python -m unittest discover -v -s tests
 
       - name: Tatar palace (vault round trip)
