@@ -1,0 +1,8 @@
+{
+  "_note": "Offline speech models for live subtitles. kind onnx-asr = pip onnx-asr; hf-ctc = transformers + torch. kk is only used when the Bashkir model is missing.",
+  "ru": {"kind": "onnx-asr", "model": "gigaam-v3-ctc", "quantization": "int8", "licence": "MIT"},
+  "ba": {"kind": "onnx-asr", "model": "AigizK/GigaAM-Bashkir-CV25-ONNX", "quantization": "int8", "licence": "MIT"},
+  "kk": {"kind": "onnx-asr", "model": "gigaam-multilingual-ctc", "quantization": "int8", "licence": "MIT", "fallback_for": "ba"},
+  "tt": {"kind": "hf-ctc", "model": "AigizK/wav2vec2-large-mms-1b-tatar-v2", "licence": "CC-BY-NC-4.0"},
+  "lid": {"repo": "failed09/bashkir-lid-multiclass", "files": ["lid.py", "config.json", "META.json", "model.onnx", "vectorizer.json"], "licence": "Apache-2.0"}
+}
