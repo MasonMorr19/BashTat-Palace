@@ -45,6 +45,23 @@ class EveryRoom(unittest.TestCase):
         self.assertTrue(any("Verb Lab" in r for r in rooms))
         self.assertFalse(any("Golden Light" in r for r in rooms))
 
+    def test_selam_course_room(self):
+        at = self.open()
+        at.radio(key="palace_choice").set_value("tatar").run()
+        nav, rooms = self.rooms(at)
+        nav.set_value([r for r in rooms if "Сәлам course" in r][0]).run()
+        self.assertEqual(at.exception, [])
+        for m in range(len(at.selectbox(key="selam_module").options)):
+            at.selectbox(key="selam_module").set_value(m).run()
+            mid = ["m1", "m2"][m]
+            for i in range(len(at.selectbox(key=f"selam_lesson_{mid}").options)):
+                at.selectbox(key=f"selam_lesson_{mid}").set_value(i).run()
+                self.assertEqual([e.message for e in at.exception], [], f"{mid} lesson {i}")
+        # answer one situation question: the score moves
+        at.button(key=[b.key for b in at.button if b.key and b.key.startswith("selam_sit_m2_opt_")][0]).click().run()
+        self.assertEqual(at.exception, [])
+        self.assertTrue(any("of 1 right" in c.value for c in at.caption))
+
     def test_tatar_mind_tv_and_playlist(self):
         at = self.open()
         at.radio(key="palace_choice").set_value("tatar").run()
