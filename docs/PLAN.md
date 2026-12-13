@@ -33,8 +33,8 @@ One example before any rule. "Water" is **һыу** in Bashkir and **су** in Ta
 |---|------|-----------|------------|
 | 1 | Foundation: folders, manifest, this plan, health check, CI | repo created | this PR |
 | 2 | Import the Tatar palace (vault, `vault.py`, `index.html`, tests) — **done**, 532 files | tatar-memory-palace PR #1 merged | ~520 files, small |
-| 3 | Import the Bashkir app and its 1,475 MMS clips | Bashkort_Dictionary PR #6 merged | ~1,500 files, ~10 MB |
-| 4 | Import the Bashkir voice maker and palace plan from Basqort | Basqort PR #6 merged | a few files |
+| 3 | Import the Bashkir app and its 1,475 MMS clips — **done** | Bashkort_Dictionary PR #6 merged | ~1,500 files, ~10 MB |
+| 4 | Import the Bashkir voice maker and palace plan from Basqort — **done** (the PDFs and constitution were not copied) | Basqort PR #6 merged | a few files |
 | 5 | Bashkir vault: turn the app's JSON (190 words, 8 loci, epic, Golden Light) into Obsidian notes, with a round-trip script like the Tatar one | step 3 | medium |
 | 6 | BashTat Net v0: nodes from both vaults, `twin` candidates, check for broken edges | steps 2 and 5 | medium |
 | 7 | BashTat Explorer v0: offline page with the palace switcher and a Twins room | step 6 | medium |
