@@ -20,6 +20,9 @@ jobs:
       - name: Install the app's packages (same list Streamlit Cloud uses)
         run: pip install -r requirements.txt
 
+      - name: Audio decoder for the live-subtitle tests (models are faked)
+        run: pip install av numpy
+
       - name: Repo tools and the app (every room, both palaces)
         run: python -m unittest discover -v -s tests
 

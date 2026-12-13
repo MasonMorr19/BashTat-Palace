@@ -1,0 +1,230 @@
+"""Live subtitles: segmenter, text LID, judge, playlist parsing, file run.
+
+Real speech models can't be downloaded in CI, so the engines here are fakes
+that answer by the pitch of a test tone; the real models are checked on the
+laptop (see tools/live_subs/README.md).
+"""
+import json
+import sys
+import tempfile
+import unittest
+import wave
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools" / "live_subs"))
+
+from engines import FakeEngine, build_engines, kazakh_to_bashkir, load_models_config  # noqa: E402
+from judge import Judge  # noqa: E402
+from segmenter import SR, Piece, Segmenter  # noqa: E402
+from textlid import CueLid, load_lid  # noqa: E402
+
+import live_subs  # noqa: E402
+
+
+def tone(hz, secs, amp=0.3):
+    t = np.arange(int(SR * secs)) / SR
+    return (amp * np.sin(2 * np.pi * hz * t)).astype(np.float32)
+
+
+def speech(hz, secs, amp=0.3):
+    """A tone that rises and falls four times a second, like syllables."""
+    t = np.arange(int(SR * secs)) / SR
+    return (tone(hz, secs, amp) * (0.55 + 0.45 * np.sin(2 * np.pi * 4 * t))).astype(np.float32)
+
+
+def hush(secs, amp=0.001):
+    rng = np.random.default_rng(0)
+    return (amp * rng.standard_normal(int(SR * secs))).astype(np.float32)
+
+
+def pitch(audio):
+    spec = np.abs(np.fft.rfft(audio))
+    return np.fft.rfftfreq(len(audio), 1 / SR)[int(np.argmax(spec))]
+
+
+RU_TEXT = "в уфе открыли новый корпус университета"
+BA_TEXT = "бөгөн өфөлә яңы бина асылды беҙ бик шатбыҙ"
+TT_TEXT = "бүген казанда яңа мәдәни үзәк ачылды"
+
+
+def fake_engines(tatar=False):
+    """300 Hz = Russian speech, 600 Hz = Bashkir, 900 Hz = Tatar.
+
+    Each engine is confident on its own language and writes junk otherwise,
+    the way a real single-language model does.
+    """
+    def ru(a):
+        p = pitch(a)
+        return (RU_TEXT, -0.1) if p < 450 else ("бугун уфала яны бина", -0.9)
+
+    def ba(a):
+        p = pitch(a)
+        if p < 450:
+            return ("в уфе аткрыли новый корпус", -0.8)
+        if p < 750:
+            return (BA_TEXT, -0.1)
+        # Tatar heard by the Bashkir model: Bashkir ҡ for the uvular sound,
+        # but Tatar з and ч stay (there is no ҙ/ҫ sound to hear).
+        return ("бүген ҡазанда яңа мәдәни үзәк ачылды", -0.3)
+
+    def tt(a):
+        return (TT_TEXT, -0.1) if pitch(a) > 750 else ("бу ни", -1.5)
+
+    e = {"ru": FakeEngine("ru", ru), "ba": FakeEngine("ba", ba)}
+    if tatar:
+        e["tt"] = FakeEngine("tt", tt)
+    return e
+
+
+class SegmenterTest(unittest.TestCase):
+    def pieces(self, audio, **kw):
+        seg = Segmenter(**kw)
+        out = []
+        for i in range(0, len(audio), 8000):  # 0.5 s blocks, like the live feed
+            out += list(seg.feed(audio[i:i + 8000]))
+        return out + list(seg.flush())
+
+    def test_cuts_at_pauses(self):
+        audio = np.concatenate([hush(1), tone(300, 1.5), hush(0.8), tone(600, 2), hush(1)])
+        ps = self.pieces(audio)
+        self.assertEqual(len(ps), 2)
+        self.assertAlmostEqual(ps[0].start, 1.0, delta=0.25)
+        self.assertAlmostEqual(ps[1].start, 3.3, delta=0.25)
+        self.assertLess(abs(pitch(ps[0].audio) - 300), 5)
+        self.assertLess(abs(pitch(ps[1].audio) - 600), 5)
+
+    def test_long_talk_is_cut_at_max_len(self):
+        audio = np.concatenate([hush(0.5), speech(300, 14), hush(1)])
+        ps = self.pieces(audio, max_len=6.0)
+        self.assertGreaterEqual(len(ps), 3)
+        self.assertTrue(all(p.end - p.start <= 6.05 for p in ps))
+        total = sum(len(p.audio) for p in ps) / SR
+        self.assertGreater(total, 13.5)  # nothing lost at the cuts
+
+    def test_clicks_are_ignored(self):
+        audio = np.concatenate([hush(1), tone(300, 0.1), hush(1)])
+        self.assertEqual(self.pieces(audio), [])
+
+    def test_quiet_room_after_loud_music_still_hears_speech(self):
+        audio = np.concatenate([tone(300, 3, amp=0.6), hush(2), tone(600, 1.5, amp=0.05), hush(1)])
+        ps = self.pieces(audio)
+        self.assertTrue(any(abs(pitch(p.audio) - 600) < 5 for p in ps))
+
+
+class TextLidTest(unittest.TestCase):
+    def top(self, text):
+        p = CueLid().proba(text)
+        return max(p, key=p.get)
+
+    def test_examples(self):
+        self.assertEqual(self.top(RU_TEXT), "ru")
+        self.assertEqual(self.top(BA_TEXT), "ba")
+        self.assertEqual(self.top(TT_TEXT), "tt")
+
+    def test_counterexamples(self):
+        # Tatar with no җ: words decide (белән, син).
+        self.assertEqual(self.top("син минем белән барасыңмы"), "tt")
+        # Bashkir with no ҙ ҫ ҡ: words decide (менән, һин).
+        self.assertEqual(self.top("һин минең менән бараһыңмы"), "ba")
+        # Shared word only: Turkic, but no false certainty for either.
+        p = CueLid().proba("рәхмәт")
+        self.assertLess(p["ru"], 0.2)
+        self.assertAlmostEqual(p["ba"], p["tt"], places=6)
+        # Russian loan inside Bashkir: Bashkir letters still win.
+        self.assertEqual(self.top("телефон аша һөйләштек ҡустым менән"), "ba")
+
+    def test_empty(self):
+        p = CueLid().proba("")
+        self.assertAlmostEqual(sum(p.values()), 1.0)
+
+
+class JudgeTest(unittest.TestCase):
+    def say(self, judge, hz, start=0.0):
+        return judge.decide(Piece(start, start + 2, tone(hz, 2)))
+
+    def test_code_switching(self):
+        j = Judge(fake_engines(), load_lid())
+        langs = [self.say(j, hz).lang for hz in (600, 300, 600, 600, 300)]
+        self.assertEqual(langs, ["ba", "ru", "ba", "ba", "ru"])
+
+    def test_tatar_without_engine_is_marked_approximate(self):
+        c = self.say(Judge(fake_engines(), load_lid()), 900)
+        self.assertEqual(c.lang, "tt")
+        self.assertTrue(c.approx)
+        self.assertIn("≈", c.mark)
+
+    def test_tatar_with_engine_uses_its_text(self):
+        c = self.say(Judge(fake_engines(tatar=True), load_lid()), 900)
+        self.assertEqual((c.lang, c.text, c.approx), ("tt", TT_TEXT, False))
+
+    def test_noise_is_dropped(self):
+        noisy = {"ru": FakeEngine("ru", lambda a: ("ааа", -2.5)), "ba": FakeEngine("ba", lambda a: ("ыы", -2.0))}
+        self.assertIsNone(Judge(noisy, load_lid()).decide(Piece(0, 1, tone(300, 1))))
+
+    def test_close_call_is_marked_unsure(self):
+        same = {"ru": FakeEngine("ru", lambda a: ("да", -0.4)), "ba": FakeEngine("ba", lambda a: ("ҙә", -0.4))}
+        j = Judge(same, load_lid(), stick=0.0)
+        c = j.decide(Piece(0, 1, tone(300, 1)))
+        self.assertIsNotNone(c)
+        self.assertIn(c.lang, ("ru", "ba", "tt"))
+
+    def test_prior_tips_a_tie(self):
+        tie = {"ru": FakeEngine("ru", lambda a: ("бар", -0.5)), "ba": FakeEngine("ba", lambda a: ("бар", -0.5))}
+        c = Judge(tie, load_lid(), prior={"ba": 2.0}).decide(Piece(0, 1, tone(300, 1)))
+        self.assertEqual(c.lang, "ba")
+
+
+class PlumbingTest(unittest.TestCase):
+    def test_parse_m3u(self):
+        text = "#EXTM3U\n#EXTINF:-1 tvg-id=\"x\",Башкортостан 24\nhttps://a.example/bst.m3u8\n#EXTINF:-1,ТНВ\nhttps://b.example/tnv.m3u8\n"
+        self.assertEqual(live_subs.parse_m3u(text), [("Башкортостан 24", "https://a.example/bst.m3u8"),
+                                                    ("ТНВ", "https://b.example/tnv.m3u8")])
+
+    def test_channel_url_from_cards(self):
+        url = live_subs.channel_url("Башкортостан 24")
+        self.assertTrue(url.startswith("https://"))
+
+    def test_prior_parsing(self):
+        self.assertEqual(live_subs.parse_prior("ba"), {"ba": 0.3})
+        self.assertEqual(live_subs.parse_prior("ba=0.5,ru=-0.2"), {"ba": 0.5, "ru": -0.2})
+
+    def test_corrector_from_turkic_repo(self):
+        fix = kazakh_to_bashkir()
+        self.assertEqual(fix("мен сенің досың, бұл қалай?"), "Мин һинең досың, был ҡалай?")
+
+    def test_models_config(self):
+        cfg = load_models_config()
+        self.assertEqual(cfg["kk"]["fallback_for"], "ba")
+        for k in ("ru", "ba", "kk", "tt"):
+            self.assertIn(cfg[k]["kind"], ("onnx-asr", "hf-ctc"))
+
+    def test_missing_models_fail_loudly(self):
+        cfg = {"ru": {"kind": "nope", "model": "x"}, "ba": {"kind": "nope", "model": "y"}}
+        with self.assertRaises(SystemExit):
+            build_engines(cfg, log=lambda *a: None)
+
+    def test_file_run_end_to_end(self):
+        audio = np.concatenate([hush(0.5), tone(600, 2), hush(0.8), tone(300, 2), hush(0.8), tone(900, 2), hush(0.5)])
+        with tempfile.TemporaryDirectory() as d:
+            wav = Path(d) / "mix.wav"
+            with wave.open(str(wav), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(SR)
+                w.writeframes((audio * 32767).astype("<i2").tobytes())
+            log = live_subs.Log(Path(d) / "out", "test mix")
+            r = live_subs.run_file(Judge(fake_engines(), load_lid()), str(wav), log, quiet=True)
+            log.close()
+            self.assertEqual([c.lang for c in r["captions"]], ["ba", "ru", "tt"])
+            srt = log.path.with_suffix(".srt").read_text(encoding="utf-8")
+            self.assertIn("00:00:00,", srt)
+            self.assertIn("RU  " + RU_TEXT, srt)
+            tsv = log.path.with_suffix(".tsv").read_text(encoding="utf-8").splitlines()
+            self.assertEqual(len(tsv), 4)
+
+
+if __name__ == "__main__":
+    unittest.main()
