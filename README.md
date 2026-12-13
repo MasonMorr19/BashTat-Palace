@@ -17,7 +17,8 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 |---|---|---|
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
 | Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault) |
-| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Media, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Lectures & Books |
+| TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
+| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, Offline view, Settings | same |
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
