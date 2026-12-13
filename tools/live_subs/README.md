@@ -1,0 +1,76 @@
+# BashTat live subtitles
+
+Captions in a strip above VLC while you watch Bashkir and Tatar channels.
+Each stretch of speech is labelled **BA**, **TT** or **RU**, so code-switching
+shows up as it happens. Everything runs offline on the laptop CPU once the
+models are downloaded; nothing is sent anywhere.
+
+```
+BA   бөгөн өфөлә яңы бина асылды
+RU   в уфе открыли новый корпус университета
+TT≈  бүген ҡазанда яңа мәдәни үзәк ачылды
+```
+
+`≈` = Tatar, written by the Bashkir engine (close words, Bashkir spelling).
+`?` = a close call between two languages: read it lightly.
+
+## How it decides (one example, then the rule)
+
+The anchor says a Bashkir sentence, pauses, then says a Russian one.
+
+1. **Cut**: the segmenter cuts at pauses (or at 6 s in non-stop talk), so each
+   piece is short enough to hold mostly one language.
+2. **Hear twice**: the Russian engine and the Bashkir engine both transcribe
+   the piece. Each is confident on its own language and stumbles on the other.
+3. **Read**: a text language-ID reads each transcript (letter and word cues,
+   plus the `failed09/bashkir-lid-multiclass` model once it is downloaded).
+4. **Score**: `confidence + text-ID + channel lean (--prior) + a small bonus
+   for staying in the same language` (stops flicker). Highest wins.
+5. **Drop junk**: if even the winner was guessing, the piece was probably
+   music or a jingle, and no caption is shown.
+
+A switch in the middle of one breath (no pause) gets one label for the piece:
+the language most of it was in.
+
+## Models
+
+| Lang | Model | Licence | Its own published score |
+|---|---|---|---|
+| RU | `gigaam-v3-ctc` (onnx-asr) | MIT | strong Russian ASR |
+| BA | `AigizK/GigaAM-Bashkir-CV25-ONNX` INT8 | MIT | WER 7.8% on Common Voice 25 test |
+| TT | `AigizK/wav2vec2-large-mms-1b-tatar-v2` (only with `--tatar`) | CC-BY-NC-4.0 | WER 10.3% (eval set not named) |
+| (BA fallback) | `gigaam-multilingual-ctc` + the Kazakh→Bashkir corrector from [Turkic-Languages-Audio-to-Text-Transcription](https://github.com/MasonMorr19/Turkic-Languages-Audio-to-Text-Transcription) | MIT | used only if the Bashkir model is missing |
+
+Those scores are for clean read speech. TV (music under the voice, two people
+talking, fast news) will be worse; how much worse is what the first laptop
+test measures.
+
+## On the laptop
+
+```
+py -m pip install -r tools/live_subs/requirements.txt
+py tools/live_subs/live_subs.py --download          # once, about 0.5 GB
+
+py tools/live_subs/live_subs.py --loopback --prior ba         # caption VLC's sound
+py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open a channel card's stream
+py tools/live_subs/live_subs.py --playlist my.m3u --pick 3    # an IPTV/VLC playlist entry
+py tools/live_subs/live_subs.py --file clip.mp3               # test on a recording
+```
+
+* `--loopback` follows exactly what you hear, so captions trail speech only by
+  the thinking time. `--channel/--url/--playlist` open their own copy of the
+  stream, which can run ahead of VLC: add `--delay 4` (seconds) to line up.
+* `--prior ba` (Bashkir channel) or `--prior tt` leans ties the right way.
+* Window: drag to move, `+`/`-` font size, `Esc` to quit.
+* Every caption is saved to `live_captions/<date>-<name>.srt` and `.tsv`
+  (git-ignored) for study later.
+* If the CPU falls behind, the oldest pieces are skipped so captions stay live,
+  and the count is printed at the end.
+
+## Tests
+
+`tests/test_live_subs.py` checks the segmenter, text-ID counterexamples (Tatar
+without җ, Bashkir without ҙ, shared words like рәхмәт), the judge on a
+Bashkir→Russian→Bashkir switch, noise dropping, playlist parsing, the vendored
+corrector and a whole file run. The speech engines there are fakes (CI can't
+download models); real accuracy is checked on the laptop.
