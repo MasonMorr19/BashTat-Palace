@@ -4,5 +4,8 @@ av
 numpy
 soundcard    # only for --loopback, --mic, --device (VB-Cable)
 yt-dlp       # only for --youtube (saves the audio of a video; see README)
+faster-whisper  # only for --lang tl / --lang tr (Tagalog, Turkish)
+# English line (default --translate nllb, offline): torch transformers
+# deep-translator   # only for --translate google (online)
 # Tatar engine (--tatar), large and slow on CPU:
 # torch transformers

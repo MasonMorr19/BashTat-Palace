@@ -77,3 +77,16 @@ class Judge:
         return Caption(piece.start, piece.end, win, texts[win], confs[win],
                        sure=margin >= self.unsure_margin, approx=win in source,
                        scores={k: round(v, 3) for k, v in scores.items()})
+
+
+class SingleJudge:
+    """One language, one engine (Tagalog or Turkish via Whisper): no choosing, only dropping guesses."""
+
+    def __init__(self, engine, lang: str, min_conf: float = -1.0):
+        self.engine, self.lang, self.min_conf = engine, lang, min_conf
+
+    def decide(self, piece) -> Caption | None:
+        h = self.engine.hear(piece.audio)
+        if not h.text.strip() or h.conf < self.min_conf:
+            return None
+        return Caption(piece.start, piece.end, self.lang, h.text.strip(), h.conf)

@@ -86,6 +86,28 @@ class HfCtcEngine:
         return Heard(text, conf)
 
 
+class WhisperEngine:
+    """faster-whisper with the language fixed (Tagalog, Turkish, ...): one language, no judge.
+
+    The GigaAM engines know only Russian and Bashkir, so --lang tl / --lang tr use Whisper
+    "small" (CTranslate2 int8, ~0.5 GB, MIT). conf is Whisper's mean log-probability, the same
+    scale as the CTC engines; pieces Whisper thinks are not speech come back empty.
+    """
+
+    def __init__(self, lang: str, model: str = "small", threads: int = 0):
+        from faster_whisper import WhisperModel  # noqa: PLC0415
+
+        self.lang, self.name = lang, f"faster-whisper {model}"
+        self._m = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=threads)
+
+    def hear(self, audio: np.ndarray) -> Heard:
+        segs, _ = self._m.transcribe(np.asarray(audio, np.float32), language=self.lang, beam_size=1,
+                                     vad_filter=False, condition_on_previous_text=False)
+        segs = [s for s in segs if s.no_speech_prob < 0.6]
+        text = " ".join(s.text.strip() for s in segs).strip()
+        return Heard(text, _mean([s.avg_logprob for s in segs]))
+
+
 class FakeEngine:
     """For tests: answers from a function of the audio."""
 
