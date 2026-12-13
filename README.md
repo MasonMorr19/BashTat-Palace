@@ -18,7 +18,7 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
 | Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault); MMS-tat clips once recorded (957 texts) |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
-| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Сәлам course, Lectures & Books |
+| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (145 verbs: chart, drills, chains, rules), Сәлам course, Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
@@ -27,7 +27,23 @@ Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar conten
 (both palaces, the walk, word cards with beats and Listen, a gentle Leitner
 review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
 list). The app's "📥 Study files" room downloads it, or a zip with every clip
-beside it for no internet at all. It is built from `explorer/` by
+beside it for no internet at all.
+
+**Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
+6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
+person) and spoken when tapped; 🧱 build a form from tiles (one tile is a wrong-harmony
+twin); ✍️ fill in all six persons; 🔍 spot the mistake (the wrong form breaks a real
+rule: one stem for every ending, or the wrong vowel harmony); 🎡 the verb wheel
+(spin verb, tense, person, say it, reveal); 📜 the verb list with pegs, chains and
+rules. The 145 verbs come from `tools/build_verbs.py`, which merges the vault's
+principal parts, the Verb Lab pegs and your worksheet's 58 verbs into
+`app/data/tatar/verbs.json` (`--check` in health). Every form comes from ONE engine,
+`tools/tatar_verbs.py`, copied line for line to `explorer/verbs.js`;
+`tests/test_tatar_verbs.py` checks both against a hand-checked answer table
+(`tests/fixtures/tatar_verbs.json`) and against each other for every verb. See
+`docs/tatar-verb-engine.md` for where the older engines disagreed and why.
+
+It is built from `explorer/` by
 `tools/build_explorer.py` (`--check` in health); `explorer/index.html` is the
 same page split into files for editing. The same room offers an **Anki deck**
 (`tools/build_anki.py`: every word with its clip, both directions, stable ids

@@ -1,0 +1,82 @@
+"""The Tatar verb engine: Python and browser copies agree with the answer table and each other."""
+import json
+import shutil
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import build_verbs  # noqa: E402
+import tatar_verbs as tv  # noqa: E402
+
+FIX = json.loads((ROOT / "tests" / "fixtures" / "tatar_verbs.json").read_text(encoding="utf-8"))["verbs"]
+
+
+def table(verb):
+    return {("neg_" if n else "") + t: [tv.form(verb, t, p, n)["form"] for p in range(6)]
+            for t, _, _ in tv.TENSES for n in (False, True)}
+
+
+class EngineTest(unittest.TestCase):
+    def setUp(self):
+        self.verbs = {v["inf"]: v for v in tv.load()}
+
+    def test_answer_table(self):
+        for inf, want in FIX.items():
+            with self.subTest(inf):
+                self.assertEqual(table(self.verbs[inf]), want)
+
+    def test_counterexamples_from_the_old_engines(self):
+        f = lambda inf, t, p, n=False: tv.form(self.verbs[inf], t, p, n)["form"]  # noqa: E731
+        self.assertEqual(f("табу", "catfut", 2), "табачак")      # not тапачак
+        self.assertEqual(f("табу", "dpast", 2), "тапты")         # voiceless п keeps т
+        self.assertEqual(f("чыгу", "catfut", 2), "чыгачак")      # not чыкачак
+        self.assertEqual(f("китү", "auxfut", 2), "китәр")        # from китәргә, not китер
+        self.assertEqual(f("бару", "auxfut", 0, True), "бармам")  # not бармасмын
+        self.assertEqual(f("бару", "auxfut", 3, True), "бармабыз")
+        self.assertEqual(f("кую", "catfut", 0), "куячакмын")     # й + а = я
+        self.assertEqual(f("сатып алу", "pres", 0), "сатып алам")
+
+    def test_every_verb_has_every_form(self):
+        for v in self.verbs.values():
+            for t, _, _ in tv.TENSES:
+                for p in range(6):
+                    for n in (False, True):
+                        r = tv.form(v, t, p, n)
+                        if t == "imp" and p not in (1, 4):
+                            self.assertEqual(r["form"], "")
+                        else:
+                            self.assertTrue(r["form"], (v["inf"], t, p, n))
+                            self.assertEqual("".join(x for _, x in r["parts"]), r["form"])
+
+    def test_one_syllable_will_without_source_is_flagged(self):
+        sv = self.verbs["сөю"]
+        self.assertTrue(tv.form(sv, "auxfut", 2)["check"])
+        self.assertFalse(tv.form(self.verbs["китү"], "auxfut", 2)["check"])
+
+    def test_verbs_json_is_current(self):
+        self.assertEqual((ROOT / "app" / "data" / "tatar" / "verbs.json").read_text(encoding="utf-8"), build_verbs.text())
+
+    @unittest.skipUnless(shutil.which("node"), "node is not installed here (CI has it)")
+    def test_browser_engine_matches_python(self):
+        js = (
+            "const E=require(process.argv[1]);const V=JSON.parse(require('fs').readFileSync(process.argv[2],'utf8')).verbs;"
+            "const out={};for(const v of V){const t={};for(const [k] of E.TENSES)for(const n of [false,true])"
+            "t[(n?'neg_':'')+k]=[0,1,2,3,4,5].map(p=>{const r=E.form(v,k,p,n);return [r.form,r.check]});out[v.id]=t}"
+            "process.stdout.write(JSON.stringify(out))"
+        )
+        res = subprocess.run(["node", "-e", js, str(ROOT / "explorer" / "verbs.js"),
+                              str(ROOT / "app" / "data" / "tatar" / "verbs.json")],
+                             capture_output=True, text=True, encoding="utf-8", check=True)
+        got = json.loads(res.stdout)
+        for v in tv.load():
+            want = {("neg_" if n else "") + t: [[tv.form(v, t, p, n)["form"], tv.form(v, t, p, n)["check"]] for p in range(6)]
+                    for t, _, _ in tv.TENSES for n in (False, True)}
+            self.assertEqual(got[str(v["id"])], want, v["inf"])
+
+
+if __name__ == "__main__":
+    unittest.main()

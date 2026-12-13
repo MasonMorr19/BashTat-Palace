@@ -1,0 +1,473 @@
+{
+ "about": "Verb list from the user's own Tatar Verb Worksheet (tatar_verb_worksheet.html), copied 2026-12-13. s = stem, u = present 3sg, inf = -рга infinitive (it carries the 'will' stem: табарга -> табар), h = b/f harmony, cat = group. Hand-kept; tools/build_verbs.py merges it into verbs.json.",
+ "verbs": [
+  {
+   "s": "бул",
+   "u": "була",
+   "inf": "булырга",
+   "en": "to be / become",
+   "h": "b",
+   "cat": "Core"
+  },
+  {
+   "s": "ит",
+   "u": "итә",
+   "inf": "итәргә",
+   "en": "to do / make (auxiliary)",
+   "h": "f",
+   "cat": "Core"
+  },
+  {
+   "s": "эшлә",
+   "u": "эшли",
+   "inf": "эшләргә",
+   "en": "to do / work",
+   "h": "f",
+   "cat": "Core"
+  },
+  {
+   "s": "бар",
+   "u": "бара",
+   "inf": "барырга",
+   "en": "to go",
+   "h": "b",
+   "cat": "Core"
+  },
+  {
+   "s": "кил",
+   "u": "килә",
+   "inf": "килергә",
+   "en": "to come",
+   "h": "f",
+   "cat": "Core"
+  },
+  {
+   "s": "ал",
+   "u": "ала",
+   "inf": "алырга",
+   "en": "to take / get / buy",
+   "h": "b",
+   "cat": "Core"
+  },
+  {
+   "s": "бир",
+   "u": "бирә",
+   "inf": "бирергә",
+   "en": "to give",
+   "h": "f",
+   "cat": "Core"
+  },
+  {
+   "s": "әйт",
+   "u": "әйтә",
+   "inf": "әйтергә",
+   "en": "to say",
+   "h": "f",
+   "cat": "Core"
+  },
+  {
+   "s": "кит",
+   "u": "китә",
+   "inf": "китәргә",
+   "en": "to leave",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "кайт",
+   "u": "кайта",
+   "inf": "кайтырга",
+   "en": "to return",
+   "h": "b",
+   "cat": "Motion"
+  },
+  {
+   "s": "кер",
+   "u": "керә",
+   "inf": "керергә",
+   "en": "to enter",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "чык",
+   "u": "чыга",
+   "inf": "чыгарга",
+   "en": "to go out / exit",
+   "h": "b",
+   "cat": "Motion",
+   "note": "к → г before vowel endings"
+  },
+  {
+   "s": "йөр",
+   "u": "йөри",
+   "inf": "йөрергә",
+   "en": "to walk around / go about",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "йөгер",
+   "u": "йөгерә",
+   "inf": "йөгерергә",
+   "en": "to run",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "мен",
+   "u": "менә",
+   "inf": "менәргә",
+   "en": "to climb up",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "төш",
+   "u": "төшә",
+   "inf": "төшәргә",
+   "en": "to go down / get off",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "җит",
+   "u": "җитә",
+   "inf": "җитәргә",
+   "en": "to reach / suffice",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "үт",
+   "u": "үтә",
+   "inf": "үтәргә",
+   "en": "to pass",
+   "h": "f",
+   "cat": "Motion"
+  },
+  {
+   "s": "сөйлә",
+   "u": "сөйли",
+   "inf": "сөйләргә",
+   "en": "to speak / tell",
+   "h": "f",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "сора",
+   "u": "сорый",
+   "inf": "сорарга",
+   "en": "to ask",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "бел",
+   "u": "белә",
+   "inf": "белергә",
+   "en": "to know",
+   "h": "f",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "уйла",
+   "u": "уйлый",
+   "inf": "уйларга",
+   "en": "to think",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "аңла",
+   "u": "аңлый",
+   "inf": "аңларга",
+   "en": "to understand",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "укы",
+   "u": "укый",
+   "inf": "укырга",
+   "en": "to read / study",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "яз",
+   "u": "яза",
+   "inf": "язарга",
+   "en": "to write",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "оныт",
+   "u": "оныта",
+   "inf": "онытырга",
+   "en": "to forget",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "хәтерлә",
+   "u": "хәтерли",
+   "inf": "хәтерләргә",
+   "en": "to remember",
+   "h": "f",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "ышан",
+   "u": "ышана",
+   "inf": "ышанырга",
+   "en": "to believe",
+   "h": "b",
+   "cat": "Speech & mind"
+  },
+  {
+   "s": "күр",
+   "u": "күрә",
+   "inf": "күрергә",
+   "en": "to see",
+   "h": "f",
+   "cat": "Perception"
+  },
+  {
+   "s": "кара",
+   "u": "карый",
+   "inf": "карарга",
+   "en": "to look / watch",
+   "h": "b",
+   "cat": "Perception"
+  },
+  {
+   "s": "ишет",
+   "u": "ишетә",
+   "inf": "ишетергә",
+   "en": "to hear",
+   "h": "f",
+   "cat": "Perception"
+  },
+  {
+   "s": "таны",
+   "u": "таный",
+   "inf": "танырга",
+   "en": "to recognize",
+   "h": "b",
+   "cat": "Perception"
+  },
+  {
+   "s": "аша",
+   "u": "ашый",
+   "inf": "ашарга",
+   "en": "to eat",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "эч",
+   "u": "эчә",
+   "inf": "эчәргә",
+   "en": "to drink",
+   "h": "f",
+   "cat": "Daily life"
+  },
+  {
+   "s": "йокла",
+   "u": "йоклый",
+   "inf": "йокларга",
+   "en": "to sleep",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "тор",
+   "u": "тора",
+   "inf": "торырга",
+   "en": "to stand / get up / live",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "утыр",
+   "u": "утыра",
+   "inf": "утырырга",
+   "en": "to sit",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "ят",
+   "u": "ята",
+   "inf": "ятырга",
+   "en": "to lie down",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "яса",
+   "u": "ясый",
+   "inf": "ясарга",
+   "en": "to make / produce",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "куй",
+   "u": "куя",
+   "inf": "куярга",
+   "en": "to put / place",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "сал",
+   "u": "сала",
+   "inf": "салырга",
+   "en": "to put in / lay",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "тот",
+   "u": "тота",
+   "inf": "тотарга",
+   "en": "to hold / catch",
+   "h": "b",
+   "cat": "Daily life"
+  },
+  {
+   "s": "тап",
+   "u": "таба",
+   "inf": "табарга",
+   "en": "to find",
+   "h": "b",
+   "cat": "Daily life",
+   "note": "п → б before vowel endings"
+  },
+  {
+   "s": "эзлә",
+   "u": "эзли",
+   "inf": "эзләргә",
+   "en": "to search for",
+   "h": "f",
+   "cat": "Daily life"
+  },
+  {
+   "s": "башла",
+   "u": "башлый",
+   "inf": "башларга",
+   "en": "to begin",
+   "h": "b",
+   "cat": "Begin · end · stay"
+  },
+  {
+   "s": "бетер",
+   "u": "бетерә",
+   "inf": "бетерергә",
+   "en": "to finish (something)",
+   "h": "f",
+   "cat": "Begin · end · stay"
+  },
+  {
+   "s": "бет",
+   "u": "бетә",
+   "inf": "бетәргә",
+   "en": "to end / run out",
+   "h": "f",
+   "cat": "Begin · end · stay"
+  },
+  {
+   "s": "кал",
+   "u": "кала",
+   "inf": "калырга",
+   "en": "to stay / remain",
+   "h": "b",
+   "cat": "Begin · end · stay"
+  },
+  {
+   "s": "үс",
+   "u": "үсә",
+   "inf": "үсәргә",
+   "en": "to grow",
+   "h": "f",
+   "cat": "Begin · end · stay"
+  },
+  {
+   "s": "ярат",
+   "u": "ярата",
+   "inf": "яратырга",
+   "en": "to love / like",
+   "h": "b",
+   "cat": "Feelings"
+  },
+  {
+   "s": "телә",
+   "u": "тели",
+   "inf": "теләргә",
+   "en": "to want / wish",
+   "h": "f",
+   "cat": "Feelings"
+  },
+  {
+   "s": "көт",
+   "u": "көтә",
+   "inf": "көтәргә",
+   "en": "to wait",
+   "h": "f",
+   "cat": "Feelings"
+  },
+  {
+   "s": "курык",
+   "u": "курка",
+   "inf": "куркырга",
+   "en": "to fear",
+   "h": "b",
+   "cat": "Feelings",
+   "note": "stem vowel drops: курык → курка"
+  },
+  {
+   "s": "елмай",
+   "u": "елмая",
+   "inf": "елмаерга",
+   "en": "to smile",
+   "h": "b",
+   "cat": "Feelings"
+  },
+  {
+   "s": "көл",
+   "u": "көлә",
+   "inf": "көләргә",
+   "en": "to laugh",
+   "h": "f",
+   "cat": "Feelings"
+  },
+  {
+   "s": "ела",
+   "u": "елый",
+   "inf": "еларга",
+   "en": "to cry",
+   "h": "b",
+   "cat": "Feelings"
+  },
+  {
+   "s": "сагын",
+   "u": "сагына",
+   "inf": "сагынырга",
+   "en": "to miss (someone)",
+   "h": "b",
+   "cat": "Feelings"
+  },
+  {
+   "pre": "ярдәм ",
+   "s": "ит",
+   "u": "итә",
+   "inf": "ярдәм итәргә",
+   "en": "to help",
+   "h": "f",
+   "cat": "Feelings"
+  }
+ ]
+}

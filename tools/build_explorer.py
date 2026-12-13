@@ -159,7 +159,11 @@ TV_KEEP = ("name", "group", "lang", "stream", "site", "status", "description")
 def verblab():
     """The Tatar Verb Lab pieces the browser page shows (app/data/tatar/verblab.json)."""
     v = read(ROOT / "app" / "data" / "tatar" / "verblab.json")
-    return {k: v.get(k, []) for k in VERBLAB_KEEP}
+    out = {k: v.get(k, []) for k in VERBLAB_KEEP}
+    keep = ("id", "inf", "pre", "stem", "vstem", "pres", "back", "en", "aux", "kw", "sc", "cat")
+    out["conj"] = [{k: x[k] for k in keep if x.get(k) not in (None, "")} | {"back": x["back"]}
+                   for x in read(ROOT / "app" / "data" / "tatar" / "verbs.json")["verbs"]]
+    return out
 
 
 def tv():
@@ -191,6 +195,7 @@ def inline_page(hosted=True):
         '<link rel="stylesheet" href="style.css">': "<style>\n" + (here / "style.css").read_text(encoding="utf-8") + "\n</style>",
         '<script src="data.js"></script>': "<script>\n" + flag + "\n"
                                            + (here / "data.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="verbs.js"></script>': "<script>\n" + (here / "verbs.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
     }
     for tag, inline in parts.items():
