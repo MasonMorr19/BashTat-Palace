@@ -49,6 +49,15 @@ text, pictures and audio stay out of this public repo, and its own audio is on
 its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
 speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 
+## Start it on Windows (double-click)
+
+| File | What it does |
+|------|--------------|
+| `run_app.bat` / `run_app.ps1` | Starts the app (both palaces) at http://localhost:8501; installs `requirements.txt` the first time |
+| `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
+| `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link |
+| `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser" and "BashTat captions" shortcuts on the Desktop |
+
 ## Layout
 
 | Folder | What it holds |
