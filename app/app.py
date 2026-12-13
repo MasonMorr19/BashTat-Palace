@@ -27,6 +27,10 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from utils.retry import RetryConfig
 
+# BashTat repo tools: beats (syllable chunks) and the offline Explorer page
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+from build_explorer import beats, inline_page as explorer_page  # noqa: E402
+
 # --- Audio Setup with Retry Logic ---
 try:
     from gtts import gTTS
@@ -56,7 +60,7 @@ AUDIO_CACHE_DIR.mkdir(exist_ok=True)
 
 # Clips recorded once with Meta's MMS Bashkir voice (facebook/mms-tts-bak), which says every
 # Bashkir letter (ә ө ү ҙ ҫ һ ҡ ғ ң). Made by tools/bashkir_voice/make_audio_bak.py in the Basqort repo.
-MMS_AUDIO_DIR = Path(__file__).parent / "audio_bak"
+MMS_AUDIO_DIR = Path(__file__).resolve().parent.parent / "palaces" / "bashkir" / "app" / "audio_bak"
 
 
 def mms_clip(text: str):
@@ -64,6 +68,8 @@ def mms_clip(text: str):
     md5 of the text with spaces tidied and a trailing English gloss like "(country)" removed."""
     import re
     import unicodedata
+    if current_palace() != "bashkir":
+        return None
     t = unicodedata.normalize("NFC", " ".join(str(text).split()))
     t = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$", "", t).strip(" -–—:;,")
     f = MMS_AUDIO_DIR / f"{hashlib.md5(t.encode('utf-8')).hexdigest()}.mp3"
@@ -208,63 +214,82 @@ def transcribe_audio(audio_path: str) -> str:
 
 # Page configuration
 st.set_page_config(
-    page_title="Bashkir Memory Palace",
+    page_title="BashTat · Bashkort Mind & Tatar Mind",
     page_icon="🏰",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-# --- Data Loading ---
+# --- Palaces: Bashkort Mind and Tatar Mind (one app, two palaces) ---
+DATA_DIR = Path(__file__).parent / "data"
+PALACES = {
+    "bashkir": {
+        "name": "Bashkort Mind", "lang": "Bashkir", "native": "Башҡорт", "icon": "🦅",
+        "title": "🏰 The Memory Palace of Bashkortostan", "tts": "ru",
+    },
+    "tatar": {
+        "name": "Tatar Mind", "lang": "Tatar", "native": "Татар", "icon": "🕌",
+        "title": "🏰 The Memory Palace of Kazan (Nested Hearth)", "tts": "ru",
+    },
+}
+# Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
+BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
+                "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
+TATAR_ONLY = ("Verb Lab", "Lectures & Books")
+PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
+
+
+def current_palace() -> str:
+    return st.session_state.get("palace", "bashkir")
+
+
+def P() -> dict:
+    return PALACES[current_palace()]
+
+
 @st.cache_data
+def _load_json(palace: str, name: str, default=None):
+    path = DATA_DIR / palace / name
+    if not path.exists():
+        return default
+    with open(path, 'r', encoding='utf-8') as f:
+        return json.load(f)
+
+
+# --- Data Loading ---
 def load_words():
     """Load vocabulary data."""
-    data_path = Path(__file__).parent / "data" / "words.json"
-    with open(data_path, 'r', encoding='utf-8') as f:
-        return json.load(f)
+    return _load_json(current_palace(), "words.json", [])
 
-@st.cache_data
 def load_loci():
     """Load memory palace locations."""
-    data_path = Path(__file__).parent / "data" / "loci.json"
-    with open(data_path, 'r', encoding='utf-8') as f:
-        return json.load(f)
+    return _load_json(current_palace(), "loci.json", {})
 
-@st.cache_data
 def load_patterns():
     """Load sentence patterns."""
-    data_path = Path(__file__).parent / "data" / "patterns.json"
-    with open(data_path, 'r', encoding='utf-8') as f:
-        return json.load(f)
+    return _load_json(current_palace(), "patterns.json", {})
 
-@st.cache_data
 def load_ocm_mapping():
     """Load OCM mapping data."""
-    data_path = Path(__file__).parent / "data" / "ocm_mapping.json"
-    try:
-        with open(data_path, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    except FileNotFoundError:
-        return {}
+    return _load_json(current_palace(), "ocm_mapping.json", {})
 
-@st.cache_data
 def load_ural_batyr_epic():
     """Load the Ural-Batyr epic data - the Golden Light."""
-    data_path = Path(__file__).parent / "data" / "ural_batyr_epic.json"
-    try:
-        with open(data_path, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    except FileNotFoundError:
-        return {}
+    return _load_json(current_palace(), "ural_batyr_epic.json", {})
 
-@st.cache_data
 def load_golden_light_data():
     """Load the comprehensive Golden Light data - independence, geography, alphabet, proverbs."""
-    data_path = Path(__file__).parent / "data" / "golden_light_data.json"
-    try:
-        with open(data_path, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    except FileNotFoundError:
-        return {}
+    return _load_json(current_palace(), "golden_light_data.json", {})
+
+def load_verblab():
+    """Tatar Verb Lab masterlist (Tatar Mind)."""
+    return _load_json(current_palace(), "verblab.json", {})
+
+
+def load_media():
+    """Lectures, books, poems and images from the Tatar Vault (Tatar Mind)."""
+    return _load_json(current_palace(), "media.json", [])
+
 
 # --- Initialize Session State ---
 def init_session_state():
@@ -696,7 +721,7 @@ st.markdown("""
         background-color: rgba(0, 175, 102, 0.1) !important;
     }
     .stTabs [aria-selected="true"] {
-        color: #00AF66 !important;
+        color: white !important;
         border-bottom: 3px solid #00AF66 !important;
     }
 
@@ -725,10 +750,26 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # --- Sidebar Navigation ---
-st.sidebar.title("🏰 Memory Palace")
+st.sidebar.title("🏰 БашТат · BashTat")
+
+# Palace switch: each palace keeps its own progress
+_choice = st.sidebar.radio(
+    "Palace", list(PALACES), horizontal=True, key="palace_choice",
+    format_func=lambda k: f"{PALACES[k]['icon']} {PALACES[k]['name']}",
+)
+if st.session_state.get("palace", "bashkir") != _choice or "progress_by_palace" not in st.session_state:
+    store = st.session_state.setdefault("progress_by_palace", {})
+    old = st.session_state.get("palace", "bashkir")
+    store[old] = {k: st.session_state[k] for k in PROGRESS_KEYS}
+    st.session_state.palace = _choice
+    for k, v in store.get(_choice, {}).items():
+        st.session_state[k] = v
+    if _choice not in store:
+        st.session_state.learned_words, st.session_state.review_queue = set(), []
+        st.session_state.srs_data, st.session_state.saved_sentences, st.session_state.builder_sentence = {}, [], []
 
 # Sidebar toggle hint for mobile users
-st.sidebar.caption("📱 *Tap âœ• to collapse sidebar*")
+st.sidebar.caption("📱 *Tap ✕ to collapse sidebar*")
 st.sidebar.markdown("---")
 
 # Navigation - Radio buttons for individual tabs
@@ -742,7 +783,7 @@ pages = [
     "🗺️ Geography",
     "📺 Media",
     "🔤 Alphabet",
-    "âœ️ Sentence Builder",
+    "✍️ Sentence Builder",
     "🔊 Audio Dictionary",
     "🔄 Review",
     "🕸️ BashkortNet Explorer",
@@ -751,10 +792,20 @@ pages = [
     "🧘 Sacred Practice",
     "📈 Your Journey",
     "📚 The Eleven Pillars",
+    "🧩 Verb Lab",
+    "🎓 Lectures & Books",
+    "📱 Offline view",
     "⚙️ Settings"
 ]
+if current_palace() == "bashkir":
+    pages = [p for p in pages if not any(t in p for t in TATAR_ONLY)]
+else:
+    pages = [p for p in pages if not any(t in p for t in BASHKIR_ONLY)]
+    pages = [p.replace("BashkortNet", "TatarNet") for p in pages]
+    st.sidebar.caption("Coming to Tatar Mind as their Tatar content is written: " + ", ".join(BASHKIR_ONLY) + ".")
 
 selected_page = st.sidebar.radio("Navigate", pages, label_visibility="collapsed")
+LANG = P()["lang"]  # "Bashkir" or "Tatar": the shared rooms speak of the palace you are in
 
 # Progress indicator
 words_data = load_words()
@@ -775,7 +826,7 @@ st.sidebar.metric("Sentences Created", len(st.session_state.saved_sentences))
 
 # === PAGE: PALACE ===
 if "Palace" in selected_page:
-    st.title("🏰 The Memory Palace of Bashkortostan")
+    st.title(P()["title"])
     st.markdown("*Walk through the stations. Let the Four Birds guide your learning.*")
 
     # === NEW: Centering Practice Before Entry (Theological Framework) ===
@@ -856,7 +907,8 @@ if "Palace" in selected_page:
         selected_locus = st.selectbox(
             "Select Location",
             locus_options,
-            format_func=lambda x: locus_display.get(x, x)
+            format_func=lambda x: locus_display.get(
+                x, f"{loci_data[x].get('symbol', '')} {loci_data[x].get('display_name', x)}".strip())
         )
 
     with col2:
@@ -910,7 +962,7 @@ if "Palace" in selected_page:
             station_name = station.get('display_name', station.get('name', 'Station'))
             station_words = station.get('words', [])
 
-            with st.expander(f"📍 Station {station.get('number', '?')}: {station_name}", expanded=True):
+            with st.expander(f"📍 Station {station.get('number', '?')}: {station_name}", expanded=True):
                 # Opening meditation
                 opening_med = station.get('opening_meditation', '')
                 if opening_med:
@@ -936,8 +988,8 @@ if "Palace" in selected_page:
                             # Using proper HTML structure with CSS classes
                             card_html = f'''
                             <div class="word-card">
-                                <span class="bashkir-text">{word['bashkir']} {"âœ…" if is_learned else ""}</span>
-                                <span class="ipa-text">{word.get('ipa', '')}</span>
+                                <span class="bashkir-text">{word['bashkir']} {"✅" if is_learned else ""}</span>
+                                <span class="ipa-text">{beats(word['bashkir'])} {word.get('ipa', '')}</span>
                                 <div class="english-text">{word['english']}</div>
                                 <span class="russian-text">🇷🇺 {word.get('russian', '')}</span>
                             </div>
@@ -1035,7 +1087,7 @@ elif "Golden Light" in selected_page:
     for idx, station in enumerate(stations):
         with cols[idx]:
             btn_style = "primary" if idx == st.session_state.gl_station else "secondary"
-            if st.button(station.get('icon', '📍'), key=f"gl_station_{idx}", help=station.get('title', '')):
+            if st.button(station.get('icon', '📍'), key=f"gl_station_{idx}", help=station.get('title', '')):
                 st.session_state.gl_station = idx
 
     # Current station display
@@ -1053,7 +1105,7 @@ elif "Golden Light" in selected_page:
         st.markdown(f"""
         <div class="word-card" style="border-left: 5px solid {station_color}; background: linear-gradient(135deg, #ffffff 0%, #f0f8ff 100%);">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-                <span style="font-size: 2em;">{current_station.get('icon', '📍')}</span>
+                <span style="font-size: 2em;">{current_station.get('icon', '📍')}</span>
                 <span style="background: {station_color}; color: white; padding: 5px 15px; border-radius: 20px;">
                     Station {current_station.get('id', '?')}
                 </span>
@@ -1109,12 +1161,12 @@ elif "Golden Light" in selected_page:
     col1, col2, col3 = st.columns([1, 2, 1])
     with col1:
         if st.session_state.gl_station > 0:
-            if st.button("â† Previous Station"):
+            if st.button("← Previous Station"):
                 st.session_state.gl_station -= 1
                 st.rerun()
     with col3:
         if st.session_state.gl_station < len(stations) - 1:
-            if st.button("Next Station â†’"):
+            if st.button("Next Station →"):
                 st.session_state.gl_station += 1
                 st.rerun()
 
@@ -1249,7 +1301,7 @@ elif "Four Birds" in selected_page:
             "color": "anqa",
             "locus": "Yamantau",
             "domain": "Potential & Transformation",
-            "description": """The Anqa represents Prime Matter (al-HayÅ«lÄ) —
+            "description": """The Anqa represents Prime Matter (al-Hayūlā) —
             pure potentiality, the 'name without a body.' Like the mythical phoenix,
             it exists in the realm of possibility. At Yamantau ('Bad Mountain'),
             danger and transformation intertwine. From difficulty comes growth.""",
@@ -1309,9 +1361,9 @@ elif "Four Birds" in selected_page:
         answer = st.radio(q["question"], q["options"], key=f"quiz_{i}")
         if st.button("Check", key=f"check_{i}"):
             if answer == q["correct"]:
-                st.success("âœ… Correct!")
+                st.success("✅ Correct!")
             else:
-                st.error(f"âŒ The correct answer is: {q['correct']}")
+                st.error(f"❌ The correct answer is: {q['correct']}")
 
     # === NEW: Kierkegaard's Stages Parallel (Theological-Pedagogical Integration) ===
     st.markdown("---")
@@ -1490,7 +1542,7 @@ elif "Ural-Batyr" in selected_page:
     nav_col1, nav_col2, nav_col3 = st.columns([1, 1, 1])
     with nav_col1:
         if st.session_state.epic_chapter > 0:
-            if st.button("â† Previous Chapter", key="prev_chapter", use_container_width=True):
+            if st.button("← Previous Chapter", key="prev_chapter", use_container_width=True):
                 st.session_state.epic_chapter -= 1
                 st.rerun()
     with nav_col2:
@@ -1504,7 +1556,7 @@ elif "Ural-Batyr" in selected_page:
         """, unsafe_allow_html=True)
     with nav_col3:
         if st.session_state.epic_chapter < len(chapters) - 1:
-            if st.button("Next Chapter â†’", key="next_chapter", use_container_width=True):
+            if st.button("Next Chapter →", key="next_chapter", use_container_width=True):
                 st.session_state.epic_chapter += 1
                 st.rerun()
 
@@ -1538,8 +1590,8 @@ elif "Geography" in selected_page:
     with col2:
         st.markdown(f"""
         <div class="stat-box">
-            <h3>📍</h3>
-            <p style="font-size: 1.1em; font-weight: bold;">{overview.get('area_km2', ''):,} kmÂ²</p>
+            <h3>📍</h3>
+            <p style="font-size: 1.1em; font-weight: bold;">{overview.get('area_km2', ''):,} km²</p>
             <small>Area</small>
         </div>
         """, unsafe_allow_html=True)
@@ -1565,7 +1617,7 @@ elif "Geography" in selected_page:
     st.markdown("---")
 
     # Create tabs for different geography sections
-    tab1, tab2, tab3, tab4 = st.tabs(["🏙️ Cities", "â›°️ Landmarks", "📚 Facts", "🗺️ Map"])
+    tab1, tab2, tab3, tab4 = st.tabs(["🏙️ Cities", "⛰️ Landmarks", "📚 Facts", "🗺️ Map"])
 
     with tab1:
         st.markdown("### 🏙️ Major Cities")
@@ -1596,7 +1648,7 @@ elif "Geography" in selected_page:
                             play_audio(city.get('bashkir', ''), slow=True)
 
     with tab2:
-        st.markdown("### â›°️ Notable Landmarks")
+        st.markdown("### ⛰️ Notable Landmarks")
         st.markdown("*Sacred mountains, rivers, and caves of Bashkortostan*")
 
         for landmark in landmarks:
@@ -1662,7 +1714,7 @@ elif "Geography" in selected_page:
                 map_data.append({
                     'lat': landmark.get('lat', 54.0),
                     'lon': landmark.get('lon', 56.0),
-                    'name': f"{landmark.get('icon', 'â›°️')} {landmark.get('name', '')} ({landmark.get('bashkir', '')})",
+                    'name': f"{landmark.get('icon', '⛰️')} {landmark.get('name', '')} ({landmark.get('bashkir', '')})",
                     'type': 'landmark'
                 })
 
@@ -1675,7 +1727,7 @@ elif "Geography" in selected_page:
             st.markdown("""
             **Map Legend:**
             - 🏙️ Cities
-            - â›°️ Mountains
+            - ⛰️ Mountains
             - 🎨 Cave (Shulgan-Tash)
             - 🌊 River
 
@@ -1684,8 +1736,8 @@ elif "Geography" in selected_page:
 
         except ImportError:
             st.warning("Install pandas for map functionality: `pip install pandas`")
-            st.info(f"Map would show area from {map_bounds.get('south')}Â° to {map_bounds.get('north')}Â° N, "
-                    f"{map_bounds.get('west')}Â° to {map_bounds.get('east')}Â° E")
+            st.info(f"Map would show area from {map_bounds.get('south')}° to {map_bounds.get('north')}° N, "
+                    f"{map_bounds.get('west')}° to {map_bounds.get('east')}° E")
 
 # === PAGE: MEDIA (TV Guide, Real Russia, Transcription) ===
 elif "Media" in selected_page:
@@ -1696,8 +1748,8 @@ elif "Media" in selected_page:
     media_tab1, media_tab2, media_tab3, media_tab4 = st.tabs([
         "📺 TV Guide",
         "🇷🇺 Real Russia",
-        "â¬‡️ Downloads",
-        "âœ️ Media Transcript"
+        "⬇️ Downloads",
+        "✍️ Media Transcript"
     ])
 
     # === TV GUIDE TAB ===
@@ -1738,7 +1790,7 @@ elif "Media" in selected_page:
                 "icon": "📡"
             },
             {
-                "name": "Ðšурай ТВ (Kuray TV)",
+                "name": "Курай ТВ (Kuray TV)",
                 "description": "Music and cultural programs featuring traditional Bashkir arts",
                 "stream_url": "https://kuray.tv",
                 "icon": "🎵"
@@ -1771,12 +1823,12 @@ elif "Media" in selected_page:
                 """, unsafe_allow_html=True)
 
         with col2:
-            st.markdown("#### 🕐 TV Schedule (Sample)")
+            st.markdown("#### 🕐 TV Schedule (Sample)")
             st.markdown("""
             **БСТ Tonight:**
             - 18:00 — Хәбәрҙәр (News)
             - 19:00 — Йырҙар (Songs)
-            - 20:00 — Ó˜киәт (Folk Tales)
+            - 20:00 — Әкиәт (Folk Tales)
             - 21:00 — Документаль (Documentary)
             """)
 
@@ -1859,7 +1911,7 @@ elif "Media" in selected_page:
                 },
                 {
                     "title": "Ural Mountains Winter",
-                    "preview": "The Southern Urals are magical in winter. Here's what it's like to hike in -20Â°C...",
+                    "preview": "The Southern Urals are magical in winter. Here's what it's like to hike in -20°C...",
                     "date": "3 days ago",
                     "engagement": "5.6K views"
                 },
@@ -1877,7 +1929,7 @@ elif "Media" in selected_page:
                     <h4 style="color: #004d00; margin-bottom: 5px;">{entry['title']}</h4>
                     <p style="color: #333; margin: 10px 0;">{entry['preview']}</p>
                     <div style="display: flex; justify-content: space-between; color: #666; font-size: 0.9em;">
-                        <span>â° {entry['date']}</span>
+                        <span>⏰ {entry['date']}</span>
                         <span>👀️ {entry['engagement']}</span>
                     </div>
                 </div>
@@ -1915,7 +1967,7 @@ elif "Media" in selected_page:
 
     # === DOWNLOADS TAB ===
     with media_tab3:
-        st.markdown("### â¬‡️ Downloadable Content")
+        st.markdown("### ⬇️ Downloadable Content")
         st.markdown("*Resources you can save for offline study*")
 
         download_categories = st.tabs(["📄 PDFs", "🎵 Audio", "📖 Texts"])
@@ -1956,7 +2008,7 @@ elif "Media" in selected_page:
                     st.markdown(f"**{audio['name']}**")
                     st.caption(audio['desc'])
                 with col2:
-                    st.caption(f"🕐 {audio['duration']}")
+                    st.caption(f"🕐 {audio['duration']}")
                 with col3:
                     st.button(f"📥 Download", key=f"dla_{audio['name'][:10]}")
 
@@ -1982,7 +2034,7 @@ elif "Media" in selected_page:
 
     # === MEDIA TRANSCRIPT TAB ===
     with media_tab4:
-        st.markdown("### âœ️ Media Transcription")
+        st.markdown("### ✍️ Media Transcription")
         st.markdown("*Transcribe Bashkir audio to text using AI-powered recognition*")
 
         st.info("🔬 **Powered by:** Turkic Languages Audio-to-Text Transcription technology")
@@ -2016,14 +2068,14 @@ elif "Media" in selected_page:
                     import time
                     time.sleep(2)  # Simulated processing
 
-                st.success("âœ… Transcription complete!")
+                st.success("✅ Transcription complete!")
 
                 # Sample output
                 st.markdown("#### 📜 Transcription Result")
                 st.markdown("""
                 <div class="word-card" style="background: #f5f5f5;">
                     <p style="font-family: monospace; white-space: pre-wrap;">
-[00:00:02] Òºаумыһығыҙ, дуҫтар!
+[00:00:02] Һаумыһығыҙ, дуҫтар!
 [00:00:05] Бүген беҙ Башҡортостан тураһында һөйләшербеҙ.
 [00:00:10] Башҡортостан — бик матур ер.
 [00:00:15] Унда тау, урман, йылға бар.
@@ -2068,7 +2120,7 @@ elif "Media" in selected_page:
 
         with col2:
             st.markdown("##### 🔤 Quick Insert")
-            special_chars = ['ә', 'ө', 'ү', 'ҡ', 'ғ', 'һ', 'ҙ', 'ҫ', 'Ò£']
+            special_chars = ['ә', 'ө', 'ү', 'ҡ', 'ғ', 'һ', 'ҙ', 'ҫ', 'ң']
             char_cols = st.columns(3)
             for idx, char in enumerate(special_chars):
                 with char_cols[idx % 3]:
@@ -2108,7 +2160,7 @@ elif "Alphabet" in selected_page:
     st.markdown(f"*{alphabet_data.get('description', '')}*")
 
     # Full alphabet display
-    st.markdown("### 📍 The Complete Alphabet (42 Letters)")
+    st.markdown("### 📍 The Complete Alphabet (42 Letters)")
 
     # Display alphabet in rows
     cols_per_row = 14
@@ -2118,7 +2170,7 @@ elif "Alphabet" in selected_page:
         for j, letter in enumerate(row_letters):
             with cols[j]:
                 # Highlight special Bashkir letters
-                is_special = letter in ['Ó˜', 'Ө', 'Ò®', 'Ò’', 'Ò ', 'Ò¢', 'Ò˜', 'Òª', 'Òº']
+                is_special = letter in ['Ә', 'Ө', 'Ү', 'Ғ', 'Ҡ', 'Ң', 'Ҙ', 'Ҫ', 'Һ']
                 bg_color = '#00AF66' if is_special else '#e6f2ff'
                 text_color = 'white' if is_special else '#004d00'
 
@@ -2157,7 +2209,7 @@ elif "Alphabet" in selected_page:
                     🔊 Sound: <strong>{letter_info.get('sound', '')}</strong>
                 </p>
                 <p style="color: #333; margin: 5px 0;">
-                    📍 Example: <span class="bashkir-text" style="font-size: 1.1em;">{letter_info.get('example', '')}</span>
+                    📍 Example: <span class="bashkir-text" style="font-size: 1.1em;">{letter_info.get('example', '')}</span>
                 </p>
             </div>
         </div>
@@ -2179,26 +2231,26 @@ elif "Alphabet" in selected_page:
     st.markdown("""
     | Letter | IPA | Similar To | Example |
     |:------:|:---:|:-----------|:--------|
-    | **Ó˜** | /Ã¦/ | 'a' in "cat" | әсә (mother) |
-    | **Ө** | /Ã¸/ | German 'Ã¶' | өй (house) |
-    | **Ò®** | /y/ | German 'Ã¼' | үҙ (self) |
-    | **Ò’** | /Ê/ | Arabic 'Øº' (gh) | ғаилә (family) |
-    | **Ò ** | /q/ | Deep throat 'k' | ҡыҙ (girl) |
-    | **Ò¢** | /Å‹/ | 'ng' in "sing" | таÒ£ (dawn) |
-    | **Ò˜** | // | 'th' in "this" | ҙур (big) |
-    | **Òª** | /Î¸/ | 'th' in "think" | ҫәс (hair) |
-    | **Òº** | /h/ | 'h' in "house" | һыу (water) |
+    | **Ә** | /æ/ | 'a' in "cat" | әсә (mother) |
+    | **Ө** | /ø/ | German 'ö' | өй (house) |
+    | **Ү** | /y/ | German 'ü' | үҙ (self) |
+    | **Ғ** | /ʁ/ | Arabic 'غ' (gh) | ғаилә (family) |
+    | **Ҡ** | /q/ | Deep throat 'k' | ҡыҙ (girl) |
+    | **Ң** | /ŋ/ | 'ng' in "sing" | таң (dawn) |
+    | **Ҙ** | // | 'th' in "this" | ҙур (big) |
+    | **Ҫ** | /θ/ | 'th' in "think" | ҫәс (hair) |
+    | **Һ** | /h/ | 'h' in "house" | һыу (water) |
     """)
 
 # === PAGE: SENTENCE BUILDER (Enhanced with Audio Export and Working Word Bank) ===
 elif "Sentence Builder" in selected_page:
-    st.title("âœ️ Sentence Builder")
+    st.title("✍️ Sentence Builder")
     st.markdown("*Create your own Bashkir sentences, hear them spoken, and export audio for poems or stories!*")
 
     patterns = load_patterns()
 
     # Pattern templates
-    st.markdown("### 📍 Sentence Patterns")
+    st.markdown("### 📍 Sentence Patterns")
 
     pattern_list = patterns.get('patterns', [])[:5]
 
@@ -2228,21 +2280,21 @@ elif "Sentence Builder" in selected_page:
     places_ocm = ['361', '362', '363', '364', '365', '366', '367', '368', '369', '481', '482', '483', '484', '485', '486', '487', '488', '489', '131', '784']
 
     # Nature keywords for backup categorization
-    nature_keywords = ['тау', 'ҡояш', 'ай', 'йондоҙ', 'һыу', 'йылға', 'күл', 'диÒ£геҙ', 'урман', 'ағас', 'сәскә', 'үлән', 'ҡош', 'айыу', 'бүре', 'ҡуй', 'ат', 'һыйыр', 'балыҡ', 'йылан', 'ел', 'ҡар', 'боҙ', 'ямғыр', 'болот', 'көн', 'төн', 'яҙ', 'йәй', 'көҙ', 'ҡыш', 'таш', 'туфраҡ', 'ер', 'нур']
-    culture_keywords = ['байрам', 'сабантуй', 'туй', 'йола', 'әкиәт', 'риүәйәт', 'йыр', 'моÒ£', 'бейеү', 'ҡурай', 'думбыра', 'ҡубыҙ', 'бал', 'ҡымыҙ', 'буҙа', 'икмәк', 'ит', 'аш', 'сәй', 'тирмә', 'биҙәк', 'ойма', 'көрәш', 'уйын', 'дин', 'мәсьет', 'театр']
+    nature_keywords = ['тау', 'ҡояш', 'ай', 'йондоҙ', 'һыу', 'йылға', 'күл', 'диңгеҙ', 'урман', 'ағас', 'сәскә', 'үлән', 'ҡош', 'айыу', 'бүре', 'ҡуй', 'ат', 'һыйыр', 'балыҡ', 'йылан', 'ел', 'ҡар', 'боҙ', 'ямғыр', 'болот', 'көн', 'төн', 'яҙ', 'йәй', 'көҙ', 'ҡыш', 'таш', 'туфраҡ', 'ер', 'нур']
+    culture_keywords = ['байрам', 'сабантуй', 'туй', 'йола', 'әкиәт', 'риүәйәт', 'йыр', 'моң', 'бейеү', 'ҡурай', 'думбыра', 'ҡубыҙ', 'бал', 'ҡымыҙ', 'буҙа', 'икмәк', 'ит', 'аш', 'сәй', 'тирмә', 'биҙәк', 'ойма', 'көрәш', 'уйын', 'дин', 'мәсьет', 'театр']
     people_keywords = ['ата', 'әсә', 'бала', 'ҡыҙ', 'егет', 'бабай', 'өләсәй', 'туғандар', 'ғаилә', 'халыҡ', 'милләт', 'дуҫ', 'ҡунаҡ', 'уҡытыусы', 'эшсе', 'оҫта', 'батыр', 'граждан', 'президент']
-    places_keywords = ['Өфө', 'Башҡортостан', 'ҡала', 'урам', 'мәйҙан', 'өй', 'йорт', 'мәктәп', 'завод', 'магазин', 'банк', 'поÑ‡та', 'ил', 'дәүләт', 'республика', 'Ағиҙел', 'Шүлгәнташ', 'Ямантау', 'Ð˜ремәл', 'Бижбуляк', 'Белорет']
+    places_keywords = ['Өфө', 'Башҡортостан', 'ҡала', 'урам', 'мәйҙан', 'өй', 'йорт', 'мәктәп', 'завод', 'магазин', 'банк', 'почта', 'ил', 'дәүләт', 'республика', 'Ағиҙел', 'Шүлгәнташ', 'Ямантау', 'Иремәл', 'Бижбуляк', 'Белорет']
 
     # Expanded word categories
     word_categories = {
         "👥 Pronouns": [],
         "🌿 Nature": [],
         "🎭 Culture": [],
-        "👨â€👩â€👧 People": [],
+        "👨‍👩‍👧 People": [],
         "🛕️ Places": [],
         "💭 Concepts": [],
         "🎬 Verbs": [],
-        "📍 Adjectives": [],
+        "📍 Adjectives": [],
         "🔢 Numbers": []
     }
 
@@ -2261,7 +2313,7 @@ elif "Sentence Builder" in selected_page:
         elif pos == 'verb':
             word_categories["🎬 Verbs"].append(bashkir)
         elif pos in ['adjective', 'adj']:
-            word_categories["📍 Adjectives"].append(bashkir)
+            word_categories["📍 Adjectives"].append(bashkir)
         elif pos in ['number', 'numeral']:
             word_categories["🔢 Numbers"].append(bashkir)
         elif pos == 'noun':
@@ -2279,7 +2331,7 @@ elif "Sentence Builder" in selected_page:
                     categorized = True
                     break
                 elif code in people_ocm:
-                    word_categories["👨â€👩â€👧 People"].append(bashkir)
+                    word_categories["👨‍👩‍👧 People"].append(bashkir)
                     categorized = True
                     break
                 elif code in places_ocm:
@@ -2294,7 +2346,7 @@ elif "Sentence Builder" in selected_page:
                 elif any(kw in bashkir for kw in culture_keywords) or any(kw in english for kw in ['festival', 'wedding', 'song', 'dance', 'music', 'honey', 'kumis', 'bread', 'meat', 'tea', 'food', 'tradition', 'legend', 'tale', 'story', 'holiday', 'craft', 'art', 'ornament', 'religion']):
                     word_categories["🎭 Culture"].append(bashkir)
                 elif any(kw in bashkir for kw in people_keywords) or any(kw in english for kw in ['father', 'mother', 'child', 'girl', 'boy', 'grandfather', 'grandmother', 'family', 'relative', 'people', 'nation', 'friend', 'guest', 'teacher', 'worker', 'hero', 'citizen', 'president']):
-                    word_categories["👨â€👩â€👧 People"].append(bashkir)
+                    word_categories["👨‍👩‍👧 People"].append(bashkir)
                 elif any(kw in bashkir for kw in places_keywords) or any(kw in english for kw in ['city', 'street', 'square', 'house', 'home', 'school', 'factory', 'shop', 'bank', 'post', 'country', 'state', 'republic', 'capital', 'village', 'ufa', 'bashkortostan']):
                     word_categories["🛕️ Places"].append(bashkir)
                 else:
@@ -2388,7 +2440,7 @@ elif "Sentence Builder" in selected_page:
         audio_bytes = generate_audio_with_retry(sentence_text, slow=True)
         if audio_bytes:
             st.download_button(
-                label="â¬‡️ Download Audio (MP3)",
+                label="⬇️ Download Audio (MP3)",
                 data=audio_bytes,
                 file_name=f"bashkir_sentence_{datetime.now().strftime('%Y%m%d_%H%M%S')}.mp3",
                 mime="audio/mp3"
@@ -2427,13 +2479,13 @@ elif "Sentence Builder" in selected_page:
 
                 sent_col1, sent_col2, sent_col3 = st.columns(3)
                 with sent_col1:
-                    if st.button(f"â–¶️ Play", key=f"play_saved_{idx}"):
+                    if st.button(f"▶️ Play", key=f"play_saved_{idx}"):
                         play_audio(sentence['bashkir'], slow=True)
                 with sent_col2:
                     audio_data = generate_audio_with_retry(sentence['bashkir'], slow=True)
                     if audio_data:
                         st.download_button(
-                            label="â¬‡️ Download",
+                            label="⬇️ Download",
                             data=audio_data,
                             file_name=f"sentence_{idx+1}.mp3",
                             mime="audio/mp3",
@@ -2447,7 +2499,7 @@ elif "Sentence Builder" in selected_page:
 # === PAGE: AUDIO DICTIONARY (Enhanced with OCM Categories) ===
 elif "Audio Dictionary" in selected_page:
     st.title("🔊 Audio Dictionary")
-    st.markdown("*Listen to all Bashkir words organized by cultural categories (OCM eHRAF 2021)*")
+    st.markdown(f"*Listen to all {LANG} words organized by cultural categories (OCM eHRAF 2021)*")
 
     # Load OCM mapping
     ocm_data = load_ocm_mapping()
@@ -2455,8 +2507,8 @@ elif "Audio Dictionary" in selected_page:
     ocm_labels = ocm_data.get('ocm_labels', {})
 
     # Search bar with improved styling
-    st.markdown("### 📄 Search")
-    search_term = st.text_input("Search words (Bashkir, English, or Russian):",
+    st.markdown("### 📄 Search")
+    search_term = st.text_input(f"Search words ({LANG}, English, or Russian):",
                                  key="audio_search",
                                  placeholder="Type to search all words...")
 
@@ -2490,7 +2542,7 @@ elif "Audio Dictionary" in selected_page:
 
                 with col2:
                     st.markdown("**🔊 Audio:**")
-                    if st.button("â–¶️ Normal", key=f"audio_normal_{word['id']}"):
+                    if st.button("▶️ Normal", key=f"audio_normal_{word['id']}"):
                         play_audio(word['bashkir'], slow=False)
                     if st.button("🏢 Slow", key=f"audio_slow_{word['id']}"):
                         play_audio(word['bashkir'], slow=True)
@@ -2498,7 +2550,7 @@ elif "Audio Dictionary" in selected_page:
                     audio_bytes = generate_audio_with_retry(word['bashkir'], slow=True)
                     if audio_bytes:
                         st.download_button(
-                            label="â¬‡️ Download",
+                            label="⬇️ Download",
                             data=audio_bytes,
                             file_name=f"{word['bashkir']}.mp3",
                             mime="audio/mp3",
@@ -2566,18 +2618,18 @@ elif "Audio Dictionary" in selected_page:
 
                                         bcol1, bcol2 = st.columns(2)
                                         with bcol1:
-                                            if st.button("🔊", key=f"cat_audio_{group_key}_{word['id']}",
+                                            if st.button("🔊", key=f"cat_audio_{group_key}_{i + j}_{word['id']}",
                                                         help=f"Play {word['bashkir']}"):
                                                 play_audio(word['bashkir'], slow=True)
                                         with bcol2:
                                             audio_data = generate_audio_with_retry(word['bashkir'], slow=True)
                                             if audio_data:
                                                 st.download_button(
-                                                    "â¬‡️",
+                                                    "⬇️",
                                                     data=audio_data,
                                                     file_name=f"{word['bashkir']}.mp3",
                                                     mime="audio/mp3",
-                                                    key=f"cat_dl_{group_key}_{word['id']}"
+                                                    key=f"cat_dl_{group_key}_{i + j}_{word['id']}"
                                                 )
                     else:
                         st.info("No words found in this category yet.")
@@ -2637,7 +2689,7 @@ elif "Review" in selected_page:
 
     # Review session
     if st.session_state.review_queue:
-        st.markdown("### 📍 Review Session")
+        st.markdown("### 📍 Review Session")
 
         # Get current word
         if 'review_index' not in st.session_state:
@@ -2746,8 +2798,8 @@ elif "Review" in selected_page:
     # === NEW: Self-Acting Progress Tracker (Theological Framework) ===
     st.markdown("---")
     st.markdown("### 📿 Progress Toward Self-Acting Fluency")
-    st.markdown("""
-    *From the Way of a Pilgrim: The goal is for Bashkir to arise naturally, without effort.*
+    st.markdown(f"""
+    *From the Way of a Pilgrim: The goal is for {LANG} to arise naturally, without effort.*
     
     > "I spent the entire summer continuously repeating the Jesus Prayer... 
     > all thoughts seemed to vanish on their own... without any effort."
@@ -2777,7 +2829,7 @@ elif "Review" in selected_page:
     else:
         fluency_stage = "🌟 Self-Acting (the goal!)"
         stage_progress = 1.0
-        stage_desc = "Bashkir arises naturally. You don't translate—you think."
+        stage_desc = f"{LANG} arises naturally. You don't translate—you think."
     
     st.markdown(f"**Current Stage:** {fluency_stage}")
     st.progress(stage_progress)
@@ -2820,9 +2872,10 @@ elif "Review" in selected_page:
             st.info("Write something first, then save.")
 
 # === PAGE: BASHKORTNET EXPLORER (Enhanced with OCM and Neo4j) ===
-elif "BashkortNet" in selected_page:
-    st.title("🕸️ BashkortNet Explorer (Semantic Network)")
-    st.markdown("*Explore the semantic network connecting Bashkir words with OCM cultural classifications.*")
+elif "BashkortNet" in selected_page or "TatarNet" in selected_page:
+    st.title("🕸️ BashkortNet Explorer (Semantic Network)" if current_palace() == "bashkir"
+             else "🕸️ TatarNet Explorer (Semantic Network)")
+    st.markdown(f"*Explore the semantic network connecting {LANG} words with OCM cultural classifications.*")
 
     # Load OCM data
     ocm_data = load_ocm_mapping()
@@ -2877,7 +2930,7 @@ elif "BashkortNet" in selected_page:
 
     # Word search with Bashkir and English
     search_word = st.selectbox(
-        "Select a word to explore (Bashkir / English):",
+        f"Select a word to explore ({LANG} / English):",
         [w['bashkir'] for w in words_data],
         format_func=lambda x: f"{x} ({next((w['english'] for w in words_data if w['bashkir'] == x), '?')})"
     )
@@ -2922,9 +2975,9 @@ elif "BashkortNet" in selected_page:
                             if targets:
                                 rel_labels = {
                                     'SYN': '🔄 Synonyms',
-                                    'ANT': 'â†”️ Antonyms',
-                                    'ISA': 'â¬†️ Is a type of',
-                                    'HAS_TYPE': 'â¬‡️ Types',
+                                    'ANT': '↔️ Antonyms',
+                                    'ISA': '⬆️ Is a type of',
+                                    'HAS_TYPE': '⬇️ Types',
                                     'PART_OF': '🧩 Part of',
                                     'HAS_PART': '🔧 Has parts',
                                     'CULT_ASSOC': '🛕️ Cultural',
@@ -2992,7 +3045,7 @@ elif "BashkortNet" in selected_page:
                     if memory_palace:
                         st.markdown("### Memory Palace")
                         st.write(f"🐦 Bird: {memory_palace.get('bird', 'N/A')}")
-                        st.write(f"📍 Locus: {memory_palace.get('locus', 'N/A')}")
+                        st.write(f"📍 Locus: {memory_palace.get('locus', 'N/A')}")
 
 # === PAGE: CULTURAL CONTEXT (Enhanced with OCM) ===
 elif "Cultural Context" in selected_page:
@@ -3015,7 +3068,7 @@ elif "Cultural Context" in selected_page:
     )
 
     # Create tabs for different views
-    tab1, tab2, tab3 = st.tabs(["📄 Browse by Word", "📊 Browse by OCM", "🎨 Thematic Groups"])
+    tab1, tab2, tab3 = st.tabs(["📄 Browse by Word", "📊 Browse by OCM", "🎨 Thematic Groups"])
 
     with tab1:
         # Word selection
@@ -3067,7 +3120,7 @@ elif "Cultural Context" in selected_page:
                 # Sensitivity warning
                 sensitivity = cultural.get('sensitivity', {})
                 if sensitivity.get('has_sensitive_context') and st.session_state.truth_unveiled:
-                    st.markdown("### âš ️ Sensitivity Context")
+                    st.markdown("### ⚠️ Sensitivity Context")
                     st.warning(sensitivity.get('note', 'This topic has sensitive political context.'))
 
     with tab2:
@@ -3177,7 +3230,7 @@ elif "Truth Unveiled" in selected_page:
     """)
 
     # Create tabs
-    tab1, tab2, tab3, tab4 = st.tabs(["📜 Proverbs", "â³ Timeline", "📍️ Cultural Facts", "🔥 The Duality"])
+    tab1, tab2, tab3, tab4 = st.tabs(["📜 Proverbs", "⏳ Timeline", "📍️ Cultural Facts", "🔥 The Duality"])
 
     with tab1:
         st.markdown("### 📜 Bashkir Proverbs — Мәҡәлдәр")
@@ -3202,7 +3255,7 @@ elif "Truth Unveiled" in selected_page:
             """, unsafe_allow_html=True)
 
     with tab2:
-        st.markdown("### â³ Historical Timeline — Тарих ÑŽлы")
+        st.markdown("### ⏳ Historical Timeline — Тарих юлы")
         st.markdown("*Key moments in Bashkir history*")
 
         # Timeline visualization
@@ -3344,7 +3397,7 @@ elif "Sacred Practice" in selected_page:
     
     with tab1:
         st.markdown("### 🌬️ Breathing Practice")
-        st.markdown("""
+        st.markdown(f"""
         *Adapted from the Hesychastic tradition of the Way of a Pilgrim*
         
         > "Sit down alone and in silence. Lower your head, shut your eyes, 
@@ -3352,14 +3405,14 @@ elif "Sacred Practice" in selected_page:
         > — Saint Simeon the New Theologian
         
         **The Practice:**
-        1. **Inhale (4 counts)**: See the Bashkir word in your mind
+        1. **Inhale (4 counts)**: See the {LANG} word in your mind
         2. **Hold (2 counts)**: Feel its meaning settle in your heart  
         3. **Exhale (4 counts)**: Speak the word aloud
         4. **Rest (2 counts)**: Let it settle like snow on Yamantau
         """)
         
         # Word selector for practice
-        words_data = load_words()
+        words_data = {w['bashkir']: w for w in load_words()}
         word_list = list(words_data.keys())
         
         selected_word = st.selectbox("Choose a word to practice:", word_list[:20])
@@ -3459,7 +3512,7 @@ elif "Sacred Practice" in selected_page:
     
     with tab3:
         st.markdown("### 🤫 The Silence")
-        st.markdown("""
+        st.markdown(f"""
         *From Wittgenstein and the apophatic tradition*
         
         > "Whereof one cannot speak, thereof one must be silent."
@@ -3484,7 +3537,7 @@ elif "Sacred Practice" in selected_page:
         
         **Contemplative Silence Practice**
         
-        Sit for 2 minutes in silence. Let Bashkir words arise naturally.
+        Sit for 2 minutes in silence. Let {LANG} words arise naturally.
         Do not force them. Simply be present.
         """)
         
@@ -3499,7 +3552,7 @@ elif "Sacred Practice" in selected_page:
                 if i == 30:
                     status.markdown("*Let thoughts pass like clouds...*")
                 elif i == 60:
-                    status.markdown("*If a Bashkir word arises, welcome it...*")
+                    status.markdown(f"*If a {LANG} word arises, welcome it...*")
                 elif i == 90:
                     status.markdown("*Dwell in the space between words...*")
             
@@ -3508,7 +3561,7 @@ elif "Sacred Practice" in selected_page:
     
     with tab4:
         st.markdown("### 📿 Self-Acting Progress")
-        st.markdown("""
+        st.markdown(f"""
         *From the Way of a Pilgrim*
         
         The Pilgrim describes a progression in prayer practice:
@@ -3527,7 +3580,7 @@ elif "Sacred Practice" in selected_page:
         | Beginning | 0-50 | 0-100 | Conscious effort |
         | Ease | 50-200 | 100-500 | Growing comfort |
         | Delight | 200-500 | 500-2000 | Joy in simple sentences |
-        | Self-Acting | 500+ | 2000+ | Bashkir arises naturally |
+        | Self-Acting | 500+ | 2000+ | {LANG} arises naturally |
         """)
         
         # Calculate current stage
@@ -3548,7 +3601,7 @@ elif "Sacred Practice" in selected_page:
             progress_in_stage = (words_mastered - 200) / 300
         else:
             stage = "🌟 Self-Acting"
-            stage_desc = "Bashkir is becoming part of you."
+            stage_desc = f"{LANG} is becoming part of you."
             progress_in_stage = 1.0
         
         st.markdown(f"""
@@ -3563,13 +3616,13 @@ elif "Sacred Practice" in selected_page:
         
         st.progress(progress_in_stage)
         
-        st.markdown("""
+        st.markdown(f"""
         ---
         > "I spent the entire summer continuously repeating the Jesus Prayer... 
         > all thoughts seemed to vanish on their own... without any effort."
         > — The Pilgrim
         
-        *Your goal: When Bashkir words arise naturally, without effort, 
+        *Your goal: When {LANG} words arise naturally, without effort, 
         you will have reached self-acting fluency.*
         """)
 
@@ -3675,13 +3728,13 @@ elif "Your Journey" in selected_page:
     st.markdown("*\"Choose, and you shall see what validity there is in it.\"* — Kierkegaard")
     
     prompts = [
-        "Why are you learning Bashkir? What do you hope to become?",
+        f"Why are you learning {LANG}? What do you hope to become?",
         "What word has surprised you or moved you recently?",
         "What is the hardest part of this journey? What keeps you going?",
-        "How has your understanding of Bashkir culture changed?",
-        "If you could speak Bashkir fluently tomorrow, what would you do first?",
+        f"How has your understanding of {LANG} culture changed?",
+        f"If you could speak {LANG} fluently tomorrow, what would you do first?",
         "What does 'Батыр үлмәй, аты қала' (The hero doesn't die, his name remains) mean to you?",
-        "Describe a moment when a Bashkir word suddenly 'clicked' for you.",
+        f"Describe a moment when a {LANG} word suddenly 'clicked' for you.",
         "What would you tell someone just beginning this journey?"
     ]
     
@@ -3953,6 +4006,75 @@ elif "Eleven Pillars" in selected_page:
     </div>
     """, unsafe_allow_html=True)
 
+# === PAGE: VERB LAB (Tatar Mind) ===
+elif "Verb Lab" in selected_page:
+    vl = load_verblab()
+    st.title("🧩 Verb Lab — Фигыль лабораториясе")
+    st.markdown("*The Tatar verb masterlist: stem, meaning, peg and scene. Hard words are shown in beats.*")
+    tab_v, tab_d, tab_c, tab_r = st.tabs(["📋 Masterlist", "🧱 Sentence drills", "⛓️ Chains", "📏 Rules & endings"])
+    with tab_v:
+        q = st.text_input("Search a verb (Tatar or English)", key="vl_search")
+        verbs = [v for v in vl.get("verbs", [])
+                 if not q or q.lower() in v.get("stem", "").lower() or q.lower() in v.get("en", "").lower()]
+        st.caption(f"{len(verbs)} of {len(vl.get('verbs', []))} verbs")
+        cols = st.columns(3)
+        for i, v in enumerate(verbs):
+            with cols[i % 3]:
+                st.markdown(f'''
+                <div class="word-card">
+                    <span class="bashkir-text">{v.get("stem", "")}</span>
+                    <span class="ipa-text">{beats(v.get("stem", ""))} · {v.get("pron", "")}</span>
+                    <div class="english-text">{v.get("en", "")}</div>
+                    <span class="russian-text">he/she: {v.get("p3", "")}</span>
+                </div>''', unsafe_allow_html=True)
+                if v.get("kw") or v.get("sc"):
+                    with st.popover("💡 Peg"):
+                        st.markdown(f"**{v.get('kw', '')}** — {v.get('sc', '')}")
+                if st.button("🔊 Hear", key=f"vl_hear_{v.get('id', i)}"):
+                    play_audio(v.get("p3") or v.get("stem", ""))
+    with tab_d:
+        for i, d in enumerate(vl.get("drills", [])):
+            with st.expander(d.get("en", f"Drill {i + 1}")):
+                st.markdown(" · ".join(f"`{c.get('r', '')}` **{c.get('t', '')}**" for c in d.get("chunks", [])))
+                st.markdown(f"### {' '.join(c.get('t', '') for c in d.get('chunks', []))}")
+    with tab_c:
+        for ch in vl.get("chains", []):
+            with st.expander(ch.get("title") or (ch.get("steps", [{}])[0].get("en", "Chain"))):
+                for stp in ch.get("steps", []):
+                    st.markdown(f"**{stp.get('tat', '')}** — {stp.get('en', '')}")
+    with tab_r:
+        for r in vl.get("rulesRef", []) + vl.get("endingsRef", []):
+            st.markdown(f"#### {r.get('title', '')}")
+            st.markdown(r.get("body", ""))
+            if r.get("ex"):
+                st.info(r["ex"])
+
+# === PAGE: LECTURES & BOOKS (Tatar Mind) ===
+elif "Lectures & Books" in selected_page:
+    st.title("🎓 Lectures & Books — Лекцияләр һәм китаплар")
+    st.markdown("*From the Tatar Vault's media notes. Each one links to the words it carries.*")
+    icons = {"lecture": "🎤", "book": "📚", "poem": "📜", "image": "🖼️", "text": "📰", "slide": "🪧"}
+    for m in load_media():
+        with st.expander(f"{icons.get(m.get('type'), '📎')} {m.get('title', '')}"):
+            if m.get("by"):
+                st.markdown(f"*{m['by']}*")
+            st.markdown(m.get("note", ""))
+            if m.get("tatar"):
+                st.markdown("**Words:** " + " · ".join(m["tatar"]))
+            if m.get("url"):
+                st.markdown(f"[Open]({m['url']})")
+
+# === PAGE: OFFLINE VIEW (the simple Explorer page) ===
+elif "Offline view" in selected_page:
+    st.title("📱 Offline view")
+    st.markdown("*The light page from `explorer/index.html`, the same one you can open on a phone or laptop "
+                "without Streamlit. It shows both palaces, beats, clips and lanterns.*")
+    if hasattr(st, "iframe"):  # Streamlit 1.5x+
+        st.iframe(explorer_page(), height=1200)
+    else:
+        import streamlit.components.v1 as components
+        components.html(explorer_page(), height=1200, scrolling=True)
+
 # === PAGE: SETTINGS ===
 elif "Settings" in selected_page:
     st.title("⚙️ Settings")
@@ -4006,7 +4128,7 @@ elif "Settings" in selected_page:
     # Determine stage
     if words_learned >= 500 and truth_unveiled:
         stage = "🟣 Religious (Identity Seeker)"
-        stage_desc = "You're making Bashkir part of who you are."
+        stage_desc = f"You're making {LANG} part of who you are."
     elif words_learned >= 100 or reviews_done >= 200:
         stage = "🟡 Ethical (Committed Learner)"
         stage_desc = "You've chosen to commit. Daily practice is your path."
@@ -4028,8 +4150,8 @@ elif "Settings" in selected_page:
     
     st.markdown("---")
     st.markdown("### 📖 About")
-    st.markdown("""
-    **Bashkir Memory Palace** v3.0 — *The Eleven Pillars Edition*
+    st.markdown(f"""
+    **{LANG} Memory Palace** v3.0 — *The Eleven Pillars Edition*
     
     A transformative language learning application integrating:
     
@@ -4061,12 +4183,12 @@ elif "Settings" in selected_page:
     
     ---
     
-    **🤝 Our Commitment to the Bashkir Community:**
+    **🤝 Our Commitment to the {LANG} Community:**
     
     *"Knowledge about others must be generated WITH them, not OF them."*  
     — Stuart Kirsch, Engaged Anthropology
     
-    This app is developed with respect for Bashkir cultural sovereignty.
+    This app is developed with respect for {LANG} cultural sovereignty.
     We acknowledge that language preservation is a political act.
     
     ---
@@ -4094,7 +4216,7 @@ quote_text, quote_author = quotes[datetime.now().day % len(quotes)]
 st.markdown("---")
 st.markdown(f"""
 <div style="text-align: center; color: #666; font-size: 0.9em;">
-    <p>🏰 Bashkir Memory Palace — <em>Secrets of Voyaging</em></p>
+    <p>🏰 БашТат · {P()["name"]} — <em>Secrets of Voyaging</em></p>
     <p>🦅 Eagle · 🐦‍⬛ Crow · 🔥🕊️ Anqa · 🕊️ Ringdove</p>
     <p style="margin-top: 15px;"><em>{quote_text}</em></p>
     <p style="font-size: 0.85em;">— {quote_author}</p>
