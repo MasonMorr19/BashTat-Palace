@@ -1,0 +1,1319 @@
+{
+ "about": "Our own word lists and drills that follow the order of the Сәлам school course (grade 1 workbook, Module 1). Hand-kept: no text, pictures or audio from the book. The book and its audio: https://selam.tatar/",
+ "modules": [
+  {
+   "id": "m1",
+   "title": "Module 1",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Сәлам!",
+     "en": "Hello!",
+     "words": [
+      {
+       "tt": "Сәлам!",
+       "en": "Hi! / Hello! (friendly)"
+      },
+      {
+       "tt": "Исәнмесез!",
+       "en": "Hello! (polite, or to several people)"
+      },
+      {
+       "tt": "Исәнме!",
+       "en": "Hello! (to one friend)"
+      },
+      {
+       "tt": "Хәерле иртә!",
+       "en": "Good morning!"
+      },
+      {
+       "tt": "Хәерле көн!",
+       "en": "Good afternoon! (good day)"
+      },
+      {
+       "tt": "Хәерле кич!",
+       "en": "Good evening!"
+      },
+      {
+       "tt": "Тыныч йокы!",
+       "en": "Good night! (sleep peacefully)"
+      },
+      {
+       "tt": "Сау бул!",
+       "en": "Goodbye! (to one friend)"
+      },
+      {
+       "tt": "Сау булыгыз!",
+       "en": "Goodbye! (polite, or to several people)"
+      },
+      {
+       "tt": "Син кем?",
+       "en": "Who are you?"
+      },
+      {
+       "tt": "Мин — Артур.",
+       "en": "I am Artur."
+      },
+      {
+       "tt": "Минем исемем Айсылу.",
+       "en": "My name is Aisylu."
+      },
+      {
+       "tt": "Шәп!",
+       "en": "Great! / Cool!"
+      },
+      {
+       "tt": "Рәхмәт!",
+       "en": "Thank you!"
+      }
+     ],
+     "situations": [
+      {
+       "en": "Morning: your mum opens the curtains and wakes you.",
+       "tt": "Хәерле иртә!"
+      },
+      {
+       "en": "Midday: you meet your teacher in the corridor.",
+       "tt": "Хәерле көн!"
+      },
+      {
+       "en": "Evening: grandad comes home after work.",
+       "tt": "Хәерле кич!"
+      },
+      {
+       "en": "Bedtime: you switch off the light for your little sister.",
+       "tt": "Тыныч йокы!"
+      },
+      {
+       "en": "You walk into class and greet everyone at once.",
+       "tt": "Исәнмесез!"
+      },
+      {
+       "en": "Your friend waves as you leave school.",
+       "tt": "Сау бул!"
+      },
+      {
+       "en": "A new classmate asks your name. You ask back: who are you?",
+       "tt": "Син кем?"
+      },
+      {
+       "en": "Your friend shows you a drawing you love.",
+       "tt": "Шәп!"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tt": "Мәктәп",
+     "en": "School",
+     "words": [
+      {
+       "tt": "мәктәп",
+       "en": "school",
+       "kem": false
+      },
+      {
+       "tt": "сыйныф",
+       "en": "classroom; class (grade)",
+       "kem": false
+      },
+      {
+       "tt": "укучы",
+       "en": "pupil",
+       "kem": true
+      },
+      {
+       "tt": "укытучы",
+       "en": "teacher",
+       "kem": true
+      },
+      {
+       "tt": "өстәл",
+       "en": "table, desk",
+       "kem": false
+      },
+      {
+       "tt": "урындык",
+       "en": "chair",
+       "kem": false
+      },
+      {
+       "tt": "китап",
+       "en": "book",
+       "kem": false
+      },
+      {
+       "tt": "дәфтәр",
+       "en": "exercise book",
+       "kem": false
+      },
+      {
+       "tt": "ручка",
+       "en": "pen (Russian loan)",
+       "kem": false
+      },
+      {
+       "tt": "карандаш",
+       "en": "pencil (Russian loan)",
+       "kem": false
+      },
+      {
+       "tt": "пенал",
+       "en": "pencil case (Russian loan)",
+       "kem": false
+      },
+      {
+       "tt": "такта",
+       "en": "blackboard",
+       "kem": false
+      },
+      {
+       "tt": "рюкзак",
+       "en": "backpack (Russian loan)",
+       "kem": false
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу нәрсә? — Бу китап.",
+       "en": "What is this? — This is a book."
+      },
+      {
+       "tt": "Сыйныфта өстәл бар.",
+       "en": "There is a desk in the classroom."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tt": "Саннар",
+     "en": "Numbers",
+     "words": [
+      {
+       "tt": "ноль",
+       "en": "0"
+      },
+      {
+       "tt": "бер",
+       "en": "1"
+      },
+      {
+       "tt": "ике",
+       "en": "2"
+      },
+      {
+       "tt": "өч",
+       "en": "3"
+      },
+      {
+       "tt": "дүрт",
+       "en": "4"
+      },
+      {
+       "tt": "биш",
+       "en": "5"
+      },
+      {
+       "tt": "алты",
+       "en": "6"
+      },
+      {
+       "tt": "җиде",
+       "en": "7"
+      },
+      {
+       "tt": "сигез",
+       "en": "8"
+      },
+      {
+       "tt": "тугыз",
+       "en": "9"
+      },
+      {
+       "tt": "ун",
+       "en": "10"
+      },
+      {
+       "tt": "Ничә?",
+       "en": "How many?"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Ничә китап? — Өч китап.",
+       "en": "How many books? — Three books."
+      },
+      {
+       "tt": "Биш машина.",
+       "en": "Five cars."
+      }
+     ],
+     "rule": "After a number the noun stays singular: өч китап (three books), never өч китаплар."
+    },
+    {
+     "n": 4,
+     "tt": "Төсләр",
+     "en": "Colours",
+     "words": [
+      {
+       "tt": "төс",
+       "en": "colour"
+      },
+      {
+       "tt": "кызыл",
+       "en": "red"
+      },
+      {
+       "tt": "сары",
+       "en": "yellow"
+      },
+      {
+       "tt": "яшел",
+       "en": "green"
+      },
+      {
+       "tt": "күк",
+       "en": "blue (deep blue)",
+       "unsure": true
+      },
+      {
+       "tt": "зәңгәр",
+       "en": "light blue, sky blue",
+       "unsure": true
+      },
+      {
+       "tt": "шәмәхә",
+       "en": "purple"
+      },
+      {
+       "tt": "ал",
+       "en": "pink; scarlet"
+      },
+      {
+       "tt": "ак",
+       "en": "white"
+      },
+      {
+       "tt": "кара",
+       "en": "black"
+      },
+      {
+       "tt": "соры",
+       "en": "grey"
+      },
+      {
+       "tt": "көрән",
+       "en": "brown"
+      },
+      {
+       "tt": "кызгылт-сары",
+       "en": "orange (reddish-yellow)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу нинди төс? — Кызыл.",
+       "en": "What colour is this? — Red."
+      },
+      {
+       "tt": "Минем пеналым яшел.",
+       "en": "My pencil case is green."
+      }
+     ],
+     "rule": "Two blues: dictionaries pair күк with Russian синий and зәңгәр with голубой, but usage overlaps. Check with a native speaker."
+    },
+    {
+     "n": 5,
+     "tt": "Гаилә",
+     "en": "Family",
+     "words": [
+      {
+       "tt": "гаилә",
+       "en": "family",
+       "kem": false
+      },
+      {
+       "tt": "әни",
+       "en": "mum",
+       "kem": true
+      },
+      {
+       "tt": "әти",
+       "en": "dad",
+       "kem": true
+      },
+      {
+       "tt": "әби",
+       "en": "grandma",
+       "kem": true
+      },
+      {
+       "tt": "бабай",
+       "en": "grandad",
+       "kem": true
+      },
+      {
+       "tt": "абый",
+       "en": "older brother",
+       "kem": true
+      },
+      {
+       "tt": "апа",
+       "en": "older sister",
+       "kem": true
+      },
+      {
+       "tt": "сеңел",
+       "en": "younger sister",
+       "kem": true
+      },
+      {
+       "tt": "энекәш",
+       "en": "younger brother",
+       "kem": true
+      },
+      {
+       "tt": "мин",
+       "en": "I, me",
+       "kem": true
+      },
+      {
+       "tt": "песи",
+       "en": "cat",
+       "kem": true
+      },
+      {
+       "tt": "эт",
+       "en": "dog",
+       "kem": true
+      },
+      {
+       "tt": "Кем?",
+       "en": "Who? (people and animals)"
+      },
+      {
+       "tt": "Нәрсә?",
+       "en": "What? (things)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу кем? — Бу әбием.",
+       "en": "Who is this? — This is my grandma."
+      },
+      {
+       "tt": "Бу нәрсә? — Бу дәфтәр.",
+       "en": "What is this? — This is an exercise book."
+      }
+     ],
+     "rule": "Tatar asks кем? (who?) for people and also for animals, and нәрсә? (what?) for things."
+    },
+    {
+     "n": 6,
+     "tt": "Шөгыльләр һәм хәрәкәтләр",
+     "en": "Things we do and moves",
+     "words": [
+      {
+       "tt": "Нишли?",
+       "en": "What is (he/she) doing?"
+      },
+      {
+       "tt": "укый",
+       "en": "reads, studies"
+      },
+      {
+       "tt": "яза",
+       "en": "writes"
+      },
+      {
+       "tt": "рәсем ясый",
+       "en": "draws (makes a picture)"
+      },
+      {
+       "tt": "уйный",
+       "en": "plays"
+      },
+      {
+       "tt": "йоклый",
+       "en": "sleeps"
+      },
+      {
+       "tt": "ашый",
+       "en": "eats"
+      },
+      {
+       "tt": "утыр!",
+       "en": "sit down!"
+      },
+      {
+       "tt": "тор!",
+       "en": "stand up!"
+      },
+      {
+       "tt": "йөгер!",
+       "en": "run!"
+      },
+      {
+       "tt": "сикер!",
+       "en": "jump!"
+      },
+      {
+       "tt": "кил!",
+       "en": "come!"
+      },
+      {
+       "tt": "бар!",
+       "en": "go!"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Ул нишли? — Ул укый.",
+       "en": "What is he doing? — He is reading."
+      },
+      {
+       "tt": "Песи йоклый.",
+       "en": "The cat is sleeping."
+      }
+     ],
+     "rule": "Ул means he, she and it: Tatar has no gender in pronouns."
+    },
+    {
+     "n": 7,
+     "tt": "Уенчыклар",
+     "en": "Toys",
+     "words": [
+      {
+       "tt": "уенчык",
+       "en": "toy"
+      },
+      {
+       "tt": "курчак",
+       "en": "doll"
+      },
+      {
+       "tt": "туп",
+       "en": "ball"
+      },
+      {
+       "tt": "машина",
+       "en": "car (Russian loan)"
+      },
+      {
+       "tt": "поезд",
+       "en": "train (Russian loan)"
+      },
+      {
+       "tt": "барабан",
+       "en": "drum"
+      },
+      {
+       "tt": "робот",
+       "en": "robot"
+      },
+      {
+       "tt": "бөтерчек",
+       "en": "spinning top"
+      },
+      {
+       "tt": "кубик",
+       "en": "toy block (Russian loan)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Минем туп бар.",
+       "en": "I have a ball."
+      },
+      {
+       "tt": "Мин курчак белән уйныйм.",
+       "en": "I play with a doll."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tt": "Вакыт",
+     "en": "Time",
+     "words": [
+      {
+       "tt": "вакыт",
+       "en": "time"
+      },
+      {
+       "tt": "ел фасыллары",
+       "en": "the seasons"
+      },
+      {
+       "tt": "кыш",
+       "en": "winter"
+      },
+      {
+       "tt": "яз",
+       "en": "spring"
+      },
+      {
+       "tt": "җәй",
+       "en": "summer"
+      },
+      {
+       "tt": "көз",
+       "en": "autumn"
+      },
+      {
+       "tt": "иртә",
+       "en": "morning"
+      },
+      {
+       "tt": "көн",
+       "en": "day"
+      },
+      {
+       "tt": "кич",
+       "en": "evening"
+      },
+      {
+       "tt": "төн",
+       "en": "night"
+      },
+      {
+       "tt": "сәгать",
+       "en": "clock; hour; o'clock"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Сәгать ничә? — Сәгать өч.",
+       "en": "What time is it? — Three o'clock."
+      },
+      {
+       "tt": "Кыш салкын.",
+       "en": "Winter is cold."
+      }
+     ],
+     "rule": "Яз means spring, and also write! (the command): same spelling, two words."
+    },
+    {
+     "n": 9,
+     "tt": "Шәһәр. Авыл",
+     "en": "Town. Village",
+     "words": [
+      {
+       "tt": "шәһәр",
+       "en": "town, city"
+      },
+      {
+       "tt": "авыл",
+       "en": "village"
+      },
+      {
+       "tt": "урам",
+       "en": "street"
+      },
+      {
+       "tt": "йорт",
+       "en": "house"
+      },
+      {
+       "tt": "өй",
+       "en": "home, house"
+      },
+      {
+       "tt": "тәрәзә",
+       "en": "window"
+      },
+      {
+       "tt": "ишек",
+       "en": "door"
+      },
+      {
+       "tt": "кибет",
+       "en": "shop"
+      },
+      {
+       "tt": "зур",
+       "en": "big"
+      },
+      {
+       "tt": "кечкенә",
+       "en": "small"
+      },
+      {
+       "tt": "матур",
+       "en": "beautiful"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Әбием авылда тора.",
+       "en": "My grandma lives in a village."
+      },
+      {
+       "tt": "Шәһәрдә зур йортлар бар.",
+       "en": "There are big houses in the town."
+      }
+     ],
+     "rule": "Six letters are in the Tatar alphabet but not the Russian one: Ә Ө Ү Җ Ң Һ."
+    },
+    {
+     "n": 10,
+     "tt": "Ашамлыклар",
+     "en": "Food",
+     "words": [
+      {
+       "tt": "ашамлыклар",
+       "en": "food, things to eat"
+      },
+      {
+       "tt": "алма",
+       "en": "apple"
+      },
+      {
+       "tt": "банан",
+       "en": "banana"
+      },
+      {
+       "tt": "ипи",
+       "en": "bread"
+      },
+      {
+       "tt": "сөт",
+       "en": "milk"
+      },
+      {
+       "tt": "ит",
+       "en": "meat"
+      },
+      {
+       "tt": "балык",
+       "en": "fish"
+      },
+      {
+       "tt": "йомырка",
+       "en": "egg"
+      },
+      {
+       "tt": "бал",
+       "en": "honey"
+      },
+      {
+       "tt": "шикәр",
+       "en": "sugar"
+      },
+      {
+       "tt": "ботка",
+       "en": "porridge"
+      },
+      {
+       "tt": "аш",
+       "en": "soup; a meal"
+      },
+      {
+       "tt": "чәй",
+       "en": "tea"
+      },
+      {
+       "tt": "су",
+       "en": "water"
+      },
+      {
+       "tt": "тәмле",
+       "en": "tasty"
+      },
+      {
+       "tt": "баллы",
+       "en": "sweet"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин алма яратам.",
+       "en": "I like apples."
+      },
+      {
+       "tt": "Песи балык ашый.",
+       "en": "The cat eats fish."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Module 2",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Хәерле көн!",
+     "en": "Good day!",
+     "words": [
+      {
+       "tt": "Хәлләр ничек?",
+       "en": "How are you?"
+      },
+      {
+       "tt": "Яхшы.",
+       "en": "Good. / Well."
+      },
+      {
+       "tt": "Әйбәт.",
+       "en": "Fine."
+      },
+      {
+       "tt": "Ярый.",
+       "en": "OK."
+      },
+      {
+       "tt": "Бу нәрсә?",
+       "en": "What is this?"
+      },
+      {
+       "tt": "Бу кем?",
+       "en": "Who is this?"
+      },
+      {
+       "tt": "Кайда?",
+       "en": "Where?"
+      },
+      {
+       "tt": "Ул нинди?",
+       "en": "What is it like?"
+      },
+      {
+       "tt": "түгел",
+       "en": "not (is not)"
+      },
+      {
+       "tt": "ял көне",
+       "en": "day off"
+      },
+      {
+       "tt": "эш көне",
+       "en": "working day, school day"
+      },
+      {
+       "tt": "йокыдан торам",
+       "en": "I get up"
+      },
+      {
+       "tt": "мәктәпкә барам",
+       "en": "I go to school"
+      },
+      {
+       "tt": "кайтам",
+       "en": "I come home"
+      },
+      {
+       "tt": "урамга чыгам",
+       "en": "I go outside"
+      },
+      {
+       "tt": "кунакка барам",
+       "en": "I go visiting"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Сәгать җидедә мин йокыдан торам.",
+       "en": "At seven o'clock I get up."
+      },
+      {
+       "tt": "Бу китап түгел, бу дәфтәр.",
+       "en": "This is not a book, it is an exercise book."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You meet a friend and want to ask how things are.",
+       "tt": "Хәлләр ничек?"
+      },
+      {
+       "en": "Someone asks how you are, and you are well.",
+       "tt": "Яхшы."
+      },
+      {
+       "en": "You can't find your book and ask where it is.",
+       "tt": "Китап кайда?"
+      }
+     ],
+     "rule": "Түгел comes after the word it denies: бу китап түгел (this is not a book). With бар (there is) the opposite is юк (there isn't)."
+    },
+    {
+     "n": 2,
+     "tt": "Минем тәнем",
+     "en": "My body",
+     "words": [
+      {
+       "tt": "тән",
+       "en": "body"
+      },
+      {
+       "tt": "баш",
+       "en": "head"
+      },
+      {
+       "tt": "чәч",
+       "en": "hair"
+      },
+      {
+       "tt": "бит",
+       "en": "face"
+      },
+      {
+       "tt": "күз",
+       "en": "eye"
+      },
+      {
+       "tt": "колак",
+       "en": "ear"
+      },
+      {
+       "tt": "борын",
+       "en": "nose"
+      },
+      {
+       "tt": "авыз",
+       "en": "mouth"
+      },
+      {
+       "tt": "кул",
+       "en": "arm, hand"
+      },
+      {
+       "tt": "бармак",
+       "en": "finger"
+      },
+      {
+       "tt": "аяк",
+       "en": "leg, foot"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Минем бер борыным бар.",
+       "en": "I have one nose."
+      },
+      {
+       "tt": "Минем ике күзем бар.",
+       "en": "I have two eyes."
+      },
+      {
+       "tt": "Синең чәчең озын.",
+       "en": "Your hair is long."
+      }
+     ],
+     "rule": "\"My\" and \"your\" go on the word as endings too: минем күзем (my eye), синең күзең (your eye), аның күзе (his/her eye). After a number the noun stays singular: ике күз."
+    },
+    {
+     "n": 3,
+     "tt": "Киемнәр",
+     "en": "Clothes",
+     "words": [
+      {
+       "tt": "кием",
+       "en": "clothes"
+      },
+      {
+       "tt": "күлмәк",
+       "en": "dress; shirt"
+      },
+      {
+       "tt": "чалбар",
+       "en": "trousers"
+      },
+      {
+       "tt": "итәк",
+       "en": "skirt"
+      },
+      {
+       "tt": "итек",
+       "en": "boots"
+      },
+      {
+       "tt": "бияләй",
+       "en": "mittens"
+      },
+      {
+       "tt": "бүрек",
+       "en": "winter hat"
+      },
+      {
+       "tt": "башлык",
+       "en": "cap"
+      },
+      {
+       "tt": "пальто",
+       "en": "coat (Russian loan)"
+      },
+      {
+       "tt": "тун",
+       "en": "fur coat"
+      },
+      {
+       "tt": "җылы",
+       "en": "warm"
+      },
+      {
+       "tt": "киям",
+       "en": "I put on, I wear"
+      },
+      {
+       "tt": "алам",
+       "en": "I buy, I take"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин җылы тун киям.",
+       "en": "I put on a warm fur coat."
+      },
+      {
+       "tt": "Кыш көне мин бияләй киям.",
+       "en": "In winter I wear mittens."
+      },
+      {
+       "tt": "Мин кибеттә кызыл күлмәк алам.",
+       "en": "I buy a red dress in the shop."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tt": "Хайваннар",
+     "en": "Animals",
+     "words": [
+      {
+       "tt": "хайван",
+       "en": "animal",
+       "kem": true
+      },
+      {
+       "tt": "йорт хайваны",
+       "en": "pet, farm animal",
+       "kem": true
+      },
+      {
+       "tt": "ат",
+       "en": "horse",
+       "kem": true
+      },
+      {
+       "tt": "сыер",
+       "en": "cow",
+       "kem": true
+      },
+      {
+       "tt": "сарык",
+       "en": "sheep",
+       "kem": true
+      },
+      {
+       "tt": "кәҗә",
+       "en": "goat",
+       "kem": true
+      },
+      {
+       "tt": "этәч",
+       "en": "rooster",
+       "kem": true
+      },
+      {
+       "tt": "эт",
+       "en": "dog",
+       "kem": true
+      },
+      {
+       "tt": "песи",
+       "en": "cat",
+       "kem": true
+      },
+      {
+       "tt": "урман",
+       "en": "forest",
+       "kem": false
+      },
+      {
+       "tt": "төлке",
+       "en": "fox",
+       "kem": true
+      },
+      {
+       "tt": "бүре",
+       "en": "wolf",
+       "kem": true
+      },
+      {
+       "tt": "аю",
+       "en": "bear",
+       "kem": true
+      },
+      {
+       "tt": "куян",
+       "en": "hare",
+       "kem": true
+      },
+      {
+       "tt": "тиен",
+       "en": "squirrel",
+       "kem": true
+      },
+      {
+       "tt": "керпе",
+       "en": "hedgehog",
+       "kem": true
+      },
+      {
+       "tt": "хәйләкәр",
+       "en": "cunning"
+      },
+      {
+       "tt": "куркак",
+       "en": "cowardly, timid"
+      },
+      {
+       "tt": "усал",
+       "en": "fierce, mean"
+      },
+      {
+       "tt": "яши",
+       "en": "lives"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Төлке урманда яши.",
+       "en": "The fox lives in the forest."
+      },
+      {
+       "tt": "Куян ак һәм куркак.",
+       "en": "The hare is white and timid."
+      },
+      {
+       "tt": "Синең этең бармы?",
+       "en": "Do you have a dog?"
+      }
+     ],
+     "rule": "Location ending -да/-дә (after voiceless sounds -та/-тә): урманда (in the forest), авылда (in the village), мәктәптә (at school)."
+    },
+    {
+     "n": 5,
+     "tt": "Һава торышы",
+     "en": "Weather",
+     "words": [
+      {
+       "tt": "һава торышы",
+       "en": "the weather"
+      },
+      {
+       "tt": "кояш",
+       "en": "sun"
+      },
+      {
+       "tt": "болыт",
+       "en": "cloud"
+      },
+      {
+       "tt": "яңгыр",
+       "en": "rain"
+      },
+      {
+       "tt": "кар",
+       "en": "snow"
+      },
+      {
+       "tt": "җил",
+       "en": "wind"
+      },
+      {
+       "tt": "салкын",
+       "en": "cold"
+      },
+      {
+       "tt": "җылы",
+       "en": "warm"
+      },
+      {
+       "tt": "эссе",
+       "en": "hot"
+      },
+      {
+       "tt": "кояшлы",
+       "en": "sunny"
+      },
+      {
+       "tt": "болытлы",
+       "en": "cloudy"
+      },
+      {
+       "tt": "җилле",
+       "en": "windy"
+      },
+      {
+       "tt": "яңгыр ява",
+       "en": "it is raining"
+      },
+      {
+       "tt": "кар ява",
+       "en": "it is snowing"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бүген кояшлы һәм җылы.",
+       "en": "Today it is sunny and warm."
+      },
+      {
+       "tt": "Кыш көне кар ява.",
+       "en": "In winter it snows."
+      }
+     ],
+     "rule": "Adding -лы/-ле turns a thing into a description: кояш → кояшлы (sun → sunny), болыт → болытлы, җил → җилле."
+    },
+    {
+     "n": 6,
+     "tt": "Минем көнем",
+     "en": "My day",
+     "words": [
+      {
+       "tt": "иртән",
+       "en": "in the morning"
+      },
+      {
+       "tt": "көндез",
+       "en": "in the daytime"
+      },
+      {
+       "tt": "кичен",
+       "en": "in the evening"
+      },
+      {
+       "tt": "төнлә",
+       "en": "at night"
+      },
+      {
+       "tt": "юынам",
+       "en": "I wash"
+      },
+      {
+       "tt": "тешләремне чистартам",
+       "en": "I brush my teeth"
+      },
+      {
+       "tt": "ашыйм",
+       "en": "I eat"
+      },
+      {
+       "tt": "өй эшен эшлим",
+       "en": "I do my homework"
+      },
+      {
+       "tt": "уйныйм",
+       "en": "I play"
+      },
+      {
+       "tt": "йоклыйм",
+       "en": "I sleep"
+      },
+      {
+       "tt": "Сәгать ничәдә?",
+       "en": "At what time?"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Иртән мин юынам һәм тешләремне чистартам.",
+       "en": "In the morning I wash and brush my teeth."
+      },
+      {
+       "tt": "Сәгать өчтә мин өй эшен эшлим.",
+       "en": "At three o'clock I do my homework."
+      }
+     ],
+     "rule": "Verb endings show the person: мин уйныйм, син уйныйсың, ул уйный, без уйныйбыз, сез уйныйсыз, алар уйныйлар."
+    },
+    {
+     "n": 7,
+     "tt": "Өегез зурмы?",
+     "en": "Is your home big?",
+     "words": [
+      {
+       "tt": "бүлмә",
+       "en": "room"
+      },
+      {
+       "tt": "балалар бүлмәсе",
+       "en": "children's room"
+      },
+      {
+       "tt": "йокы бүлмәсе",
+       "en": "bedroom"
+      },
+      {
+       "tt": "кунак бүлмәсе",
+       "en": "living room (guest room)"
+      },
+      {
+       "tt": "аш бүлмәсе",
+       "en": "kitchen"
+      },
+      {
+       "tt": "юыну бүлмәсе",
+       "en": "bathroom"
+      },
+      {
+       "tt": "карават",
+       "en": "bed"
+      },
+      {
+       "tt": "диван",
+       "en": "sofa"
+      },
+      {
+       "tt": "шкаф",
+       "en": "wardrobe, cupboard"
+      },
+      {
+       "tt": "суыткыч",
+       "en": "fridge"
+      },
+      {
+       "tt": "газ плитәсе",
+       "en": "gas cooker"
+      },
+      {
+       "tt": "телевизор",
+       "en": "television"
+      },
+      {
+       "tt": "өстендә",
+       "en": "on (top of)"
+      },
+      {
+       "tt": "астында",
+       "en": "under"
+      },
+      {
+       "tt": "янында",
+       "en": "next to"
+      },
+      {
+       "tt": "эчендә",
+       "en": "inside"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Туп өстәл астында.",
+       "en": "The ball is under the table."
+      },
+      {
+       "tt": "Безнең өйдә дүрт бүлмә бар.",
+       "en": "There are four rooms in our home."
+      }
+     ],
+     "rule": "Place words come after the noun: өстәл астында (under the table), шкаф эчендә (inside the cupboard), карават янында (next to the bed)."
+    }
+   ]
+  }
+ ]
+}

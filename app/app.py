@@ -237,7 +237,7 @@ PALACES = {
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
-TATAR_ONLY = ("Verb Lab", "Lectures & Books", "Tatar Mind TV")
+TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV")
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
 
@@ -286,6 +286,42 @@ def load_golden_light_data():
 def load_verblab():
     """Tatar Verb Lab masterlist (Tatar Mind)."""
     return _load_json(current_palace(), "verblab.json", {})
+
+
+def load_selam():
+    """Our drills that follow the Сәлам school course (Tatar Mind, hand-kept app/data/tatar/selam.json)."""
+    return _load_json("tatar", "selam.json", {"modules": []})
+
+
+def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str):
+    """One multiple-choice question at a time, four options, score kept for the visit."""
+    import random
+    if len(items) < 2:
+        st.info("Not enough items here for a quiz.")
+        return
+    state = st.session_state.setdefault(key, {"seed": 0, "right": 0, "asked": 0, "said": None})
+    rng = random.Random(f"{key}-{state['seed']}")
+    item = rng.choice(items)
+    answers = sorted({answer_of(i) for i in items})
+    wrong = [a for a in answers if a != answer_of(item)]
+    options = rng.sample(wrong, min(3, len(wrong))) + [answer_of(item)]
+    rng.shuffle(options)
+    st.markdown(intro)
+    st.markdown(f"### {prompt_of(item)}")
+    cols = st.columns(len(options))
+    for i, opt in enumerate(options):
+        if cols[i].button(opt, key=f"{key}_opt_{state['seed']}_{i}", use_container_width=True):
+            state["asked"] += 1
+            state["right"] += opt == answer_of(item)
+            state["said"] = (opt == answer_of(item), answer_of(item), item.get("tt", ""))
+            state["seed"] += 1
+            st.rerun()
+    if state["said"]:
+        ok, ans, tt = state["said"]
+        (st.success if ok else st.warning)(("✅ Yes: " if ok else "Not quite. It was: ") + ans)
+        if tt:
+            play_audio(tt)
+    st.caption(f"{state['right']} of {state['asked']} right this visit")
 
 
 def load_media():
@@ -892,6 +928,7 @@ pages = [
     "📈 Your Journey",
     "📚 The Eleven Pillars",
     "🧩 Verb Lab",
+    "📗 Сәлам course",
     "🎓 Lectures & Books",
     "📺 Tatar Mind TV",
     "🌍 World TV",
@@ -4116,6 +4153,55 @@ elif "Verb Lab" in selected_page:
                 st.info(r["ex"])
 
 # === PAGE: LECTURES & BOOKS (Tatar Mind) ===
+elif "Сәлам course" in selected_page:
+    sd = load_selam()
+    st.title("📗 Сәлам course")
+    st.markdown("*Our own words and drills that follow the order of the **Сәлам** school course. "
+                "The book's pages and its own audio are at [selam.tatar](https://selam.tatar/).*")
+    mods = sd.get("modules", [])
+    if not mods:
+        st.info("No Сәлам modules yet.")
+    else:
+        mod = mods[st.selectbox("Module", range(len(mods)), format_func=lambda i: mods[i]["title"], key="selam_module")]
+        lessons = mod["lessons"]
+        les = lessons[st.selectbox("Lesson", range(len(lessons)), key=f"selam_lesson_{mod['id']}",
+                                   format_func=lambda i: f"{lessons[i]['n']} {lessons[i]['tt']} · {lessons[i]['en']}")]
+        tab_w, tab_s, tab_q, tab_k = st.tabs(["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "👤 Кем or Нәрсә?"])
+        with tab_w:
+            if les.get("rule"):
+                st.info(les["rule"])
+            cols = st.columns(3)
+            for i, w in enumerate(les["words"]):
+                with cols[i % 3]:
+                    flag = " · <i>check with a native speaker</i>" if w.get("unsure") else ""
+                    st.markdown(f'''
+                    <div class="word-card">
+                        <span class="bashkir-text">{w["tt"]}</span>
+                        <span class="ipa-text">{beats(w["tt"])}</span>
+                        <div class="english-text">{w["en"]}{flag}</div>
+                    </div>''', unsafe_allow_html=True)
+                    if st.button("🔊 Hear", key=f"selam_hear_{mod['id']}_{les['n']}_{i}"):
+                        play_audio(w["tt"])
+            if les.get("frames"):
+                st.markdown("#### Say it in a sentence")
+                for j, f in enumerate(les["frames"]):
+                    c1, c2 = st.columns([5, 1])
+                    c1.markdown(f"**{f['tt']}**  \n{f['en']}")
+                    if c2.button("🔊", key=f"selam_frame_{mod['id']}_{les['n']}_{j}"):
+                        play_audio(f["tt"])
+        with tab_s:
+            sits = [x for l in lessons for x in l.get("situations", [])]
+            selam_quiz(f"selam_sit_{mod['id']}", sits, lambda x: x["en"], lambda x: x["tt"],
+                       "Read the moment, then pick what you would say.")
+        with tab_q:
+            selam_quiz(f"selam_q_{mod['id']}_{les['n']}", les["words"], lambda w: w["tt"], lambda w: w["en"],
+                       "What does it mean? Tap the English.")
+        with tab_k:
+            kk = [dict(w, ans="Кем? (who)" if w["kem"] else "Нәрсә? (what)")
+                  for l in lessons for w in l["words"] if "kem" in w]
+            selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
+                       "Do you ask **кем?** or **нәрсә?** about it? (Animals get кем? too.)")
+
 elif "Lectures & Books" in selected_page:
     st.title("🎓 Lectures & Books — Лекцияләр һәм китаплар")
     st.markdown("*From the Tatar Vault's media notes. Each one links to the words it carries.*")

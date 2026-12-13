@@ -18,7 +18,7 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
 | Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault); MMS-tat clips once recorded (957 texts) |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
-| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Lectures & Books |
+| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (85-verb masterlist, drills, chains, rules), Сәлам course, Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
@@ -35,6 +35,19 @@ so a newer deck updates your cards)) and a **printable PDF** (`tools/build_pdf.p
 meaning, a "▶ listen" link and a QR code that plays its clip from GitHub in the
 browser; embedded PDF audio would only play in Acrobat, so it links instead;
 font DejaVu Sans in `tools/fonts/` covers every Bashkir and Tatar letter).
+
+## Сәлам course (Tatar Mind)
+
+The room "📗 Сәлам course" follows the order of the Сәлам school course
+(Tatarstan's Institute for Educational Development, [selam.tatar](https://selam.tatar/)),
+one module at a time: word cards with beats and the Tatar voice, "Say it in a
+sentence" lines, a short grammar note per lesson, and three quizzes (What do
+you say? for a moment in the day, a meaning quiz, and Кем or Нәрсә?). The data
+is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
+It holds **our own** word lists, sentences and situations only: the book's
+text, pictures and audio stay out of this public repo, and its own audio is on
+its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
+speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 
 ## Layout
 
