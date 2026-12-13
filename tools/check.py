@@ -1,6 +1,6 @@
 """BashTat health check: zero dependencies, fails loudly.
 
-Run:  python tools/check.py
+Run:  python tools/check.py [--summary health.md]
 Checks the invariants listed in docs/PLAN.md ("Invariants").
 """
 import json
@@ -62,8 +62,31 @@ def problems(root=ROOT):
     return out
 
 
+def summary(found, root=ROOT):
+    """A short Markdown report for the CI page and the pull request."""
+    man = load_manifest(root)
+    lines = ["## BashTat health", "",
+             "| Palace | Imported | Source commit | Files | Vault notes |",
+             "|---|---|---|---|---|"]
+    for p in man["palaces"]:
+        folder = root / p["folder"]
+        prov_file = folder / "PROVENANCE.json"
+        commit, files = "-", "-"
+        if prov_file.is_file():
+            prov = json.loads(prov_file.read_text(encoding="utf-8"))
+            commit, files = prov.get("commit", "-")[:7], str(len(prov.get("files", {})))
+        notes = sum(1 for _ in folder.rglob("*.md") if "Vault" in _.relative_to(folder).parts[0])
+        lines.append(f"| {p['id']} | {'yes' if p.get('imported') else 'not yet'} | {commit} | {files} | {notes or '-'} |")
+    lines += ["", "**Invariants:** " + ("all hold" if not found else f"{len(found)} broken"), ""]
+    lines += [f"- FAIL {f}" for f in found]
+    return "\n".join(lines) + "\n"
+
+
 def main():
     found = problems()
+    if "--summary" in sys.argv:
+        out = pathlib.Path(sys.argv[sys.argv.index("--summary") + 1])
+        out.write_text(summary(found), encoding="utf-8")
     for p in found:
         print("FAIL", p)
     if found:
