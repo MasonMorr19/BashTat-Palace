@@ -49,13 +49,12 @@ class Explorer(unittest.TestCase):
         self.assertEqual((ROOT / "explorer" / "data.js").read_text(encoding="utf-8"), bx.build())
 
     def test_every_clip_exists(self):
-        p = data()["palaces"][0]
-        self.assertEqual(p["id"], "bashkir")
-        for w in p["wings"]:
-            for s in w["stations"]:
-                for x in s["words"] + s["more"]:
-                    if x["clip"]:
-                        self.assertTrue((ROOT / p["clipBase"] / f'{x["clip"]}.mp3').is_file(), x["w"])
+        for p in data()["palaces"]:
+            for w in p["wings"]:
+                for s in w["stations"]:
+                    for x in s["words"] + s.get("more", []):
+                        if x["clip"]:
+                            self.assertTrue((ROOT / p["clipBase"] / f'{x["clip"]}.mp3').is_file(), x["w"])
 
     def test_offline_view_is_the_same_page(self):
         """Parity: the app's Offline view is index.html with the same three files inside, nothing else."""
