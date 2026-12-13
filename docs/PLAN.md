@@ -49,6 +49,10 @@ Fine-tuning (drills, exercises, the river spine, twin stations, Bruno statues, t
 - No broken edges in BashTat Net.
 - No `__pycache__` committed (tatar-memory-palace has two; `import_palace.py` leaves them out).
 
+## Required checks
+
+`main` takes changes only through pull requests whose **health** and **tests** checks are green. To switch that on in GitHub (one time, by the repo owner): Settings → Branches → Add branch ruleset (or "Add rule") for `main` → tick "Require status checks to pass", search for and add `health` and `tests`, tick "Require branches to be up to date", and save.
+
 ## Cultural care
 
 - Bashkir and Tatar ideas are described in their own terms first (sesen and kubair, shezhere genealogies, Ural-batyr), then compared.
