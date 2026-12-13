@@ -16,6 +16,10 @@ Status: foundation only. The palaces are imported in the next PRs, once their so
 | `tests/` | Tests for the repo-wide scripts |
 | `palaces.json` | The manifest: which palaces exist, where they come from, whether they are imported |
 
+## Public repo
+
+This repo is public so Streamlit Community Cloud can run the app from it. Personal notes, private people and copyrighted book text stay out.
+
 ## Check it
 
 ```
