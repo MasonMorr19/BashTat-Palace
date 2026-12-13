@@ -2,7 +2,8 @@
 """Which streams in playlists/*.m3u actually play from here? (run on the laptop)
 
 For each stream it tries to open the link and decode about one second of
-sound with PyAV (no picture, no window), with a timeout. The result goes to
+sound with PyAV (no picture, no window), with a 30 s timeout (some VGTRK
+streams take 10 s just to open). The result goes to
 playlists/stream_status.json ({url: {ok, checked, note}}); then
 tools/build_channels.py puts it on the channel cards.
 
@@ -19,6 +20,7 @@ import argparse
 import concurrent.futures as cf
 import datetime as dt
 import json
+import re
 import socket
 import sys
 from pathlib import Path
@@ -29,7 +31,20 @@ sys.path.insert(0, str(ROOT / "tools"))
 from build_channels import PLAYLISTS, STATUS, parse  # noqa: E402
 
 
-def probe(url: str, timeout: float = 12.0) -> tuple[bool, str]:
+def tidy(msg: str) -> str:
+    """'[Errno 858797304] Server returned 403 Forbidden (access denied): url' -> '403 Forbidden'."""
+    msg = re.sub(r"^\[Errno -?\d+\]\s*", "", msg.split(": http")[0].split(": '")[0])
+    msg = re.sub(r"^Server returned\s*", "", msg).replace(" (access denied)", "")
+    msg = re.sub(r"Error number (-?\d+) occurred", r"error \1", msg)
+    msg = msg.replace("Server Error reply", "server error").replace("5XX server error", "5XX server error")
+    if "Immediate exit requested" in msg:
+        return "timeout (Immediate exit requested)"
+    if "10054" in msg:
+        return "connection reset"
+    return msg.strip()[:80]
+
+
+def probe(url: str, timeout: float = 30.0) -> tuple[bool, str]:
     host = urlparse(url).hostname or ""
     try:
         socket.getaddrinfo(host, None)
@@ -48,7 +63,7 @@ def probe(url: str, timeout: float = 12.0) -> tuple[bool, str]:
                     return True, ""
             return False, "ended before 1 s of sound"
     except Exception as e:  # noqa: BLE001
-        return False, (str(e).split(":")[0] or type(e).__name__)[:80]
+        return False, tidy(str(e)) or type(e).__name__
 
 
 def main(argv=None):

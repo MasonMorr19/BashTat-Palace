@@ -67,6 +67,18 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
 * If the CPU falls behind, the oldest pieces are skipped so captions stay live,
   and the count is printed at the end.
 
+## First real test (laptop, 2026-12-13)
+
+* Bashkir (our recorded clips): every word right except one ending in three
+  sentences; 0.35-0.55 of real time, all labelled BA.
+* Russian TV (Smotrim stream "live 03", a school quiz final), 130 s:
+  29 captions, all RU, first one 17 s after launch (models load + the stream
+  takes ~10 s to open), no pieces skipped. Mostly right, with slips on rare or
+  run-together words ("инигра", "технолице").
+* Not yet tested on real Bashkir or Tatar TV: the Bashkir channel links we
+  have did not open from the laptop (Башкортостан 24 and Урал: host not
+  found; ЮТВ: 403). Code-switching accuracy is still unmeasured.
+
 ## Tests
 
 `tests/test_live_subs.py` checks the segmenter, text-ID counterexamples (Tatar

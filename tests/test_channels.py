@@ -43,6 +43,19 @@ class Channels(unittest.TestCase):
         self.assertIn("geo-blocked", by["TVR 1 Ⓖ"]["status"])
         self.assertIn("guessed", by["Смотрим live 01 ?"]["status"])
 
+    def test_stream_status_is_tidy_and_known(self):
+        import check_streams as cs
+        status = json.loads((ROOT / "playlists" / "stream_status.json").read_text(encoding="utf-8"))
+        urls = {c["stream"] for c in cards("world") if c["stream"]}
+        self.assertLessEqual(set(status), urls)  # no stale links
+        for s in status.values():
+            self.assertNotIn("Errno", s["note"])
+        self.assertEqual(cs.tidy("[Errno 858797304] Server returned 403 Forbidden (access denied)"), "403 Forbidden")
+        self.assertEqual(cs.tidy("[Errno 1414092869] Immediate exit requested: 'https://x'"),
+                         "timeout (Immediate exit requested)")
+        played = [c for c in cards("world") if c["status"].startswith("plays")]
+        self.assertEqual(len(played), sum(s["ok"] for s in status.values()))
+
     def test_m3u_parse_counterexample(self):
         # A comma inside the attributes must not cut the name.
         import tempfile

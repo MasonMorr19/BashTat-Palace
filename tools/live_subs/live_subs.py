@@ -77,7 +77,8 @@ def av_blocks(src: str, realtime: bool = False):
     """Decode any file or stream URL to 16 kHz mono float32 blocks."""
     import av  # noqa: PLC0415
 
-    with av.open(src, timeout=10) as c:
+    # VGTRK/Smotrim streams take ~10 s just to open, so allow 30.
+    with av.open(src, timeout=30) as c:
         rs = av.AudioResampler(format="flt", layout="mono", rate=SR)
         t0, sent = time.monotonic(), 0
         for frame in c.decode(c.streams.audio[0]):
