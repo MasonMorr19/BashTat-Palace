@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT))
 import build_explorer as bx  # noqa: E402
-import streamlit_app  # noqa: E402  (page_html needs no streamlit install)
+
 
 
 def data():
@@ -57,9 +57,9 @@ class Explorer(unittest.TestCase):
                     if x["clip"]:
                         self.assertTrue((ROOT / p["clipBase"] / f'{x["clip"]}.mp3').is_file(), x["w"])
 
-    def test_streamlit_shows_the_same_page(self):
-        """Parity: the Streamlit page is index.html with the same three files inside, nothing else."""
-        html = streamlit_app.page_html()
+    def test_offline_view_is_the_same_page(self):
+        """Parity: the app's Offline view is index.html with the same three files inside, nothing else."""
+        html = bx.inline_page()
         for name in ("style.css", "data.js", "app.js"):
             body = (ROOT / "explorer" / name).read_text(encoding="utf-8")
             self.assertIn(body, html, name)
