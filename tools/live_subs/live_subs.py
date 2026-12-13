@@ -6,6 +6,7 @@ Runs on the laptop CPU, offline once the models are downloaded.
     py tools/live_subs/live_subs.py --download            # once, ~0.5 GB
     py tools/live_subs/live_subs.py --loopback --prior ba # caption what the speakers play
     py tools/live_subs/live_subs.py --mic --prior ba      # the microphone hears the speakers
+    py tools/live_subs/live_subs.py --tab --prior ba      # a browser tab's sound (YouTube)
     py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open the stream itself
     py tools/live_subs/live_subs.py --playlist bashkir.m3u --pick 2
     py tools/live_subs/live_subs.py --file clip.mp3 --no-window   # test on a recording
@@ -14,6 +15,9 @@ Audio sources:
   --loopback   what Windows is playing (VLC's sound). Stays in step with the
                picture; captions trail the speech by the thinking time (1-3 s).
                Needs: pip install soundcard
+  --tab        a Chrome/Edge tab's own sound (YouTube, a TV page): opens a page
+               on http://127.0.0.1:8770 where you press "Share a tab". Nothing
+               is downloaded; no Windows loopback needed.
   --mic        the default microphone. Works where Windows refuses speaker
                loopback (some audio drivers do); room echo lowers accuracy.
   --url/--channel/--playlist   the tool opens the same stream itself (PyAV).
@@ -281,7 +285,7 @@ def run_file(judge: Judge, path: str, log: Log | None, quiet: bool = False) -> d
             "rtf": round(took / audio_s, 3) if audio_s else None, "captions": caps}
 
 
-def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay: float):
+def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay: float, sink=None):
     pieces: queue.Queue = queue.Queue(maxsize=6)
     captions: queue.Queue = queue.Queue()
     dropped = [0]
@@ -307,6 +311,8 @@ def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay
             if c:
                 if log:
                     log.add(c)
+                if sink:
+                    sink(c)
                 captions.put((time.monotonic() + delay, c))
                 if window is None:
                     print(line(c), flush=True)
@@ -369,6 +375,7 @@ def main(argv=None):
     src = ap.add_mutually_exclusive_group()
     src.add_argument("--loopback", action="store_true", help="caption what the speakers play")
     src.add_argument("--mic", action="store_true", help="caption what the default microphone hears")
+    src.add_argument("--tab", action="store_true", help="caption a browser tab's sound (opens the share page)")
     src.add_argument("--url", help="stream or file URL (.m3u8, http, udp)")
     src.add_argument("--channel", help="name of a channel card in app/data/*/channels.json")
     src.add_argument("--playlist", help="an .m3u playlist; pick an entry with --pick")
@@ -403,6 +410,8 @@ def main(argv=None):
         name, url = Path(a.file).stem, a.file
     elif a.mic:
         name, url = "mic", None
+    elif a.tab:
+        name, url = "tab", None
     else:
         name, url = "loopback", None
         a.loopback = True
@@ -419,9 +428,21 @@ def main(argv=None):
         print(f"\n{r['audio_s']} s of audio in {r['took_s']} s (real-time factor {r['rtf']}); "
               f"{len(r['captions'])} captions")
     else:
-        blocks = loopback_blocks() if a.loopback else mic_blocks() if a.mic else url_blocks(url)
+        tab = sink = None
+        if a.tab:
+            import webbrowser  # noqa: PLC0415
+            from tab_source import TabSource  # noqa: PLC0415
+            tab = TabSource().start()
+            blocks = tab.blocks_iter()
+            sink = lambda c: tab.add_caption(c.lang, NAMES[c.lang] + c.mark, c.text)  # noqa: E731
+            print(f"Open {tab.url} in Chrome or Edge and press Share a tab.")
+            webbrowser.open(tab.url)
+        else:
+            blocks = loopback_blocks() if a.loopback else mic_blocks() if a.mic else url_blocks(url)
         window = None if a.no_window else Window(a.font)
-        err = run_live(judge, blocks, log, window, a.delay)
+        err = run_live(judge, blocks, log, window, a.delay, sink)
+        if tab:
+            tab.stop()
         if err:
             if log:
                 log.close()

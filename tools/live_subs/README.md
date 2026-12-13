@@ -53,6 +53,7 @@ py tools/live_subs/live_subs.py --download          # once, about 0.5 GB
 
 py tools/live_subs/live_subs.py --loopback --prior ba         # caption VLC's sound
 py tools/live_subs/live_subs.py --mic --prior ba              # the microphone hears the speakers
+py tools/live_subs/live_subs.py --tab --prior ba              # a Chrome/Edge tab's sound (YouTube)
 py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open a channel card's stream
 py tools/live_subs/live_subs.py --playlist my.m3u --pick 3    # an IPTV/VLC playlist entry
 py tools/live_subs/live_subs.py --file clip.mp3               # test on a recording
@@ -61,8 +62,14 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
 * `--loopback` follows exactly what you hear, so captions trail speech only by
   the thinking time. `--channel/--url/--playlist` open their own copy of the
   stream, which can run ahead of VLC: add `--delay 4` (seconds) to line up.
-* YouTube and other web videos: play them and run `--loopback` (nothing is
-  downloaded, which YouTube's terms forbid).
+* YouTube and other web videos: run `--tab`. It opens
+  http://127.0.0.1:8770 in your browser; press **Share a tab**, pick the video's
+  tab and keep **"Also share tab audio"** ticked. The tab's sound goes straight
+  to the captioner (16 kHz, in memory only; nothing is downloaded or saved) and
+  the captions appear on that page as well as in the window. Works in Chrome and
+  Edge (Firefox can't share tab audio). It doesn't need Windows loopback, so it
+  works where `--loopback` is refused. The page only accepts sound from itself,
+  and the server listens on this computer only.
 * Some audio drivers refuse speaker loopback (the laptop's Synaptics speakers
   give Windows error 0x8889000f, with SteelSeries Sonar running). The window then
   says "Captions stopped" with the reason, and the tool exits. Try a headset as
