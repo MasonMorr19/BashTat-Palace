@@ -52,10 +52,23 @@ class EngineTest(unittest.TestCase):
                             self.assertTrue(r["form"], (v["inf"], t, p, n))
                             self.assertEqual("".join(x for _, x in r["parts"]), r["form"])
 
-    def test_one_syllable_will_without_source_is_flagged(self):
-        sv = self.verbs["сөю"]
-        self.assertTrue(tv.form(sv, "auxfut", 2)["check"])
-        self.assertFalse(tv.form(self.verbs["китү"], "auxfut", 2)["check"])
+    def test_will_follows_burbiel(self):
+        """Burbiel, Tatar Grammar §968-971 (two-source check for the 'will' and future forms)."""
+        f = lambda inf, t, p=2, n=False: tv.form(self.verbs[inf], t, p, n)  # noqa: E731
+        self.assertEqual(f("сөю", "auxfut")["form"], "сөяр")       # й-stem, one syllable: -ар
+        self.assertEqual(f("язу", "auxfut")["form"], "язар")       # з: -ар
+        self.assertEqual(f("утыру", "auxfut")["form"], "утырыр")   # two syllables: -ыр
+        self.assertEqual(f("яту", "auxfut")["form"], "ятар")       # on the book's т-list
+        self.assertEqual(f("йөрү", "catfut")["form"], "йөреячәк")  # hidden stem йөре-
+        self.assertTrue(f("ару", "auxfut")["check"])                 # р-stem not in the list: check
+        self.assertFalse(f("китү", "auxfut")["check"])
+
+    def test_sources_agree_with_the_rule(self):
+        """Every 'will' form a source gives (-рга infinitive) equals Burbiel's rule."""
+        for v in self.verbs.values():
+            if v.get("aux"):
+                s, t, _ = tv.will_stem(v["stem"], v.get("vstem") or v["stem"], v["back"])
+                self.assertEqual(v["aux"], s + t, v["inf"])
 
     def test_verbs_json_is_current(self):
         self.assertEqual((ROOT / "app" / "data" / "tatar" / "verbs.json").read_text(encoding="utf-8"), build_verbs.text())

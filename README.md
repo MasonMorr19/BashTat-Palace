@@ -18,7 +18,7 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
 | Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault); MMS-tat clips once recorded (957 texts) |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
-| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (146 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
+| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (149 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
@@ -35,16 +35,21 @@ person) and spoken when tapped; 🧱 build a form from tiles (one tile is a wron
 twin); ✍️ fill in all six persons; 🔍 spot the mistake (the wrong form breaks a real
 rule: one stem for every ending, or the wrong vowel harmony); 🎡 the verb wheel
 (spin verb, tense, person, say it, reveal); 📜 the verb list with pegs, chains and
-rules, and a 🌉 Bashkir bridge line from your notes. The 146 verbs come from `tools/build_verbs.py`, which merges the vault's
-principal parts, the Verb Lab pegs, your worksheet's 58 verbs and the Present-Tense Studio's 35 into
+rules, and a 🌉 Bashkir bridge line from your notes. The 149 verbs come from `tools/build_verbs.py`, which merges the vault's
+principal parts, the Verb Lab pegs, both your worksheets (incl. 30 compound verbs
+with their glosses), the Present-Tense Studio and the Verb Volvelle into
 `app/data/tatar/verbs.json` (`--check` in health). Every form comes from ONE engine,
 `tools/tatar_verbs.py`, copied line for line to `explorer/verbs.js`;
 `tests/test_tatar_verbs.py` checks both against a hand-checked answer table
 (`tests/fixtures/tatar_verbs.json`) and against each other for every verb. See
 `docs/tatar-verb-engine.md` for where the older engines disagreed and why. The
-engine also matches your own Super Guide and Studio charts form for form (89 sets).
+engine also matches your own Super Guide and Studio charts form for form (89 sets),
+your Verb Volvelle (224 of 224) and your worksheet engine (574 of 576), and its "will"
+and future rules follow Burbiel's *Tatar Grammar* (§968-971), used to check, not copied.
 
-**Grammar tab (Tatar):** 🧭 cases (in / from / to, with tables and a quiz), ✍️ the
+**Grammar tab (Tatar):** 🧭 cases (a case wheel for any noun you type, with a
+Russian-loanword switch; in / from / to tables and a quiz; engine `tools/tatar_cases.py` =
+`explorer/cases.js`), ✍️ the
 Studio's case sentences (fill the gap, with the reason), 👤 pronoun cases, 📅 days of
 the week with the Bashkir bridge, 🔢 numbers, 📈 more / most, 🔗 linking words. All from
 your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).

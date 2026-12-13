@@ -49,6 +49,7 @@ jobs:
           python3 -m compileall -q tools tests palaces app streamlit_app.py
           node --check explorer/app.js
           node --check explorer/verbs.js
+          node --check explorer/cases.js
 
       - name: Show the report
         if: always()

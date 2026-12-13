@@ -210,6 +210,7 @@
       '<div class="meta">stem <b lang="tt">' + esc(v.stem) + "-</b>" + (v.vstem && v.vstem !== v.stem ? " · before a vowel <b lang='tt'>" + esc(v.vstem) + "-</b>" : "") +
       " · " + (v.back ? "back vowels (а, ы)" : "front vowels (ә, е)") + "</div>" +
       (v.sc ? '<div class="note">🔑 ' + esc(v.kw || "") + " · " + esc(v.sc) + "</div>" : "") +
+      (v.gloss ? '<div class="note">🧩 ' + esc(v.gloss) + (v.ctype ? " · " + esc(v.ctype) : "") + "</div>" : "") +
       (v.bk ? '<div class="note">🌉 Bashkir: <b lang="ba">' + esc(v.bk) + "</b>" + (v.bn ? " · " + esc(v.bn) : "") + " <small>(your notes)</small></div>" : "");
   }
 
@@ -380,6 +381,18 @@
     var g = G(), m = state.gmode || "cases", h = '<nav class="modes">' + GMODES.map(function (x) {
       return '<button data-gmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
     if (m === "cases") {
+      var cw = state.cw || { w: "китап", loan: false }, C = window.TatarCases;
+      h += '<div class="panel"><h4>🎡 Case wheel: type any noun</h4><input id="cword" lang="tt" value="' + esc(cw.w) + '"> ' +
+        '<label><input type="checkbox" id="cloan"' + (cw.loan ? " checked" : "") + "> Russian loanword (университет, принтер)</label>";
+      if (cw.w.trim()) {
+        var w = cw.w.trim(), b = C.isBack(w, cw.loan);
+        h += '<p class="meta">' + (b ? "Back" : "Front") + " vowels · ends in a " + C.sound(w) + " sound</p>" +
+          tbl(["Case", "Question", "Form"], (g.caseNames || []).map(function (c) {
+            var e = C.ending(w, c.key, null, cw.loan);
+            return [c.en + " · " + c.tt, c.q, { say: w + e }];
+          }));
+      }
+      h += '<p class="meta">Russian and European loans ending in a consonant take back endings (университетта); words in -ия, -ие and -ль take front (Германиягә, Кремльгә). Arabic loans can break the rule (табипка). Source: Burbiel, <i>Tatar Grammar</i> §62–64.</p></div>';
       h += '<p>Where? <b lang="tt">Кайда?</b> -да/-дә/-та/-тә · From where? <b lang="tt">Кайдан?</b> -дан/-дән/-тан/-тән/-нан/-нән · To where? <b lang="tt">Кая?</b> -га/-гә/-ка/-кә. Back vowels take а, front take ә; after a voiceless sound д→т, г→к; after a nasal -дан→-нан.</p>';
       h += tbl(["English", "Word", "In / at", "From", "To"], (g.caseWords || []).map(function (r) { return [r.en, { say: r.w }, { say: r.loc }, { say: r.abl }, { say: r.dat }]; }));
       h += "<h3>To where? (Кая?)</h3>" + tbl(["", "Word", "To"], (g.dative || []).map(function (r, i) { return [i + 1, { say: r.w }, { say: r.dat }]; }));
@@ -424,6 +437,11 @@
     }
     return h + '<p class="meta">From your own Super Guide and Present-Tense Studio notes.</p>';
   }
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "cword" || e.target.id === "cloan") {
+      state.cw = { w: document.getElementById("cword").value, loan: document.getElementById("cloan").checked }; render();
+    }
+  });
   function grammarClick(t) {
     if (t.dataset.gmode) { state.gmode = t.dataset.gmode; state.gq = null; return true; }
     if (t.id === "gcheck" && state.gq) { state.gq.a = (document.getElementById("gin") || {}).value || ""; state.gq.done = true;
