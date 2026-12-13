@@ -29,3 +29,10 @@ verb's -рга infinitive to `app/data/tatar/worksheet_verbs.json` once a teache
 textbook confirms it, and the "?" goes away.
 
 The й-stem future (сөю → сөер or сөяр?) is one of these: it is marked "?".
+
+## Second source: your own charts
+
+`app/data/tatar/guide.json` holds your Super Guide and Present-Tense Studio tables (35 + 16
+present-tense verbs, 7 imperatives). The engine matches all 89 sets form for form
+(`test_agrees_with_the_users_own_charts`). Imperatives for ашат, бас, бүл are not checked
+yet: no source gives their present form.
