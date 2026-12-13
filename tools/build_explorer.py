@@ -165,7 +165,7 @@ def verblab():
                    for x in read(ROOT / "app" / "data" / "tatar" / "verbs.json")["verbs"]]
     g = read(ROOT / "app" / "data" / "tatar" / "guide.json")
     out["guide"] = {k: g[k] for k in ("pronounCases", "caseWords", "dative", "caseDrills", "conjunctions",
-                                      "degrees", "cardinals", "ordinals", "days", "caseNames")}
+                                      "degrees", "cardinals", "ordinals", "days", "caseNames", "sentences")}
     return out
 
 

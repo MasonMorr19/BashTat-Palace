@@ -361,7 +361,7 @@
   // ---- Grammar (Tatar Mind): cases, pronouns, days, numbers, comparison, linking words,
   // from the user's own Super Guide and Present-Tense Studio (app/data/tatar/guide.json). ----
   var GMODES = [["cases", "🧭 Cases"], ["casedrill", "✍️ Case drill"], ["pron", "👤 Pronouns"], ["days", "📅 Days"],
-                ["nums", "🔢 Numbers"], ["comp", "📈 More / most"], ["conj", "🔗 Linking words"]];
+                ["nums", "🔢 Numbers"], ["comp", "📈 More / most"], ["conj", "🔗 Linking words"], ["sents", "🧱 Sentences"]];
   function G() { return (D.verblab && D.verblab.guide) || {}; }
   function tbl(head, rows) {
     return '<div class="chart"><table><tr>' + head.map(function (x) { return "<th>" + x + "</th>"; }).join("") + "</tr>" +
@@ -376,6 +376,15 @@
       (q.done ? '<div class="row">' + (ok ? "✅ Right! " : "❌ It's ") + '<b class="big" lang="tt">' + esc(want) + '</b> <button data-say="' + esc(want) + '">🔊</button></div>' + (hint ? '<p class="meta">' + esc(hint(it)) + "</p>" : "")
               : '<div class="row"><button id="gcheck" class="good">Check</button></div>') +
       '<div class="row"><button id="gnext">Next ➜</button></div></div>';
+  }
+  function untag(t) { return String(t).replace(/<\/?[ov]>/g, ""); }
+  function objs(t) {  // <o>object</o> and <v>verb</v> marks from the sentence data, everything else escaped
+    return esc(t).replace(/&lt;o&gt;/g, '<span class="s-obj">').replace(/&lt;v&gt;/g, '<span class="s-verb">').replace(/&lt;\/[ov]&gt;/g, "</span>");
+  }
+  function swapWho(c1, who, to) { return c1.replace(new RegExp("(^|\\s)" + who + "(?=\\s|$)"), "$1" + to); }
+  function sentForm(s, p) {
+    var v = conj().filter(function (x) { return x.inf === s.verb; })[0];
+    return v ? E.form(v, s.tense, p, !!s.neg).form : s.c2;
   }
   function viewGrammar() {
     var g = G(), m = state.gmode || "cases", h = '<nav class="modes">' + GMODES.map(function (x) {
@@ -432,6 +441,23 @@
       h += "<h3>Quick quiz</h3>" + quiz("comp", (g.degrees || []).reduce(function (a, r) { return a.concat([[r, "more"], [r, "most"]]); }, []),
         function (x) { return '<div class="big" lang="tt">' + esc(x[0].tt) + "</div><div>" + esc(x[0].en) + " → <b>" + x[1] + "</b></div>"; },
         function (x) { return x[0][x[1]]; });
+    } else if (m === "sents") {
+      var SS = g.sentences || [];
+      h += '<div class="panel"><h4>Two chunks: build-up, then the verb</h4><p>Tatar puts everything first (when, who, where, <span class="s-obj">what</span>) and lands on the <span class="s-verb">verb</span> at the very end. The verb chunk carries person, tense and yes/no all at once. English puts the verb second and the object after it: same meaning, mirror order.</p></div>';
+      h += SS.map(function (s) {
+        var full = untag(s.c1) + " " + s.c2;
+        return '<div class="sent"><div class="meta">' + esc(s.t) + '</div><div class="row"><span class="chunk1" lang="tt">' + objs(s.c1) +
+          '</span> ➜ <span class="chunk2 s-verb" lang="tt">' + esc(s.c2) + '</span> <button data-say="' + esc(full) + '">🔊</button></div>' +
+          "<div>" + objs(s.en) + '</div><div class="meta">' + esc(s.lit) + "</div>" + (s.unsure ? '<div class="note">⚠️ ' + esc(s.unsure) + "</div>" : "") + "</div>";
+      }).join("");
+      // Quiz: the plain verb chunk, or the same sentence with another person (the engine makes the answer).
+      var sq = SS.map(function (s) { return [s, s.person]; });
+      SS.forEach(function (s) { if (s.who) for (var p = 0; p < 6; p++) if (p !== s.person) sq.push([s, p]); });
+      h += "<h3>Quick quiz: say the verb</h3>" + quiz("sents", sq, function (x) {
+        var s = x[0], c1 = x[1] === s.person ? s.c1 : swapWho(s.c1, s.who, E.PERSONS[x[1]][0].toLowerCase());
+        return '<div class="big" lang="tt">' + objs(c1) + " <u>&nbsp;?&nbsp;</u></div><div>" + (x[1] === s.person ? objs(s.en) :
+          "Now with <b lang=\"tt\">" + esc(E.PERSONS[x[1]][0]) + "</b> (" + esc(E.PERSONS[x[1]][1]) + "): " + objs(s.en)) + "</div>";
+      }, function (x) { return sentForm(x[0], x[1]); }, function (x) { return x[0].lit; });
     } else if (m === "conj") {
       h += tbl(["", "Tatar", "English"], (g.conjunctions || []).map(function (r, i) { return [i + 1, { say: r.tt }, r.en]; }));
     }

@@ -118,3 +118,19 @@ class EngineTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SentenceTrainerTest(unittest.TestCase):
+    """The two-chunk sentences in guide.json: the verb chunk must be what the engine makes,
+    so the 'say it with another person' quiz can trust the engine's answers."""
+
+    def test_verb_chunk_matches_engine(self):
+        g = json.loads((ROOT / "app" / "data" / "tatar" / "guide.json").read_text(encoding="utf-8"))
+        verbs = {v["inf"]: v for v in json.loads((ROOT / "app" / "data" / "tatar" / "verbs.json").read_text(encoding="utf-8"))["verbs"]}
+        self.assertGreaterEqual(len(g["sentences"]), 12)
+        for s in g["sentences"]:
+            self.assertIn(s["verb"], verbs, s["verb"])
+            self.assertEqual(tv.form(verbs[s["verb"]], s["tense"], s["person"], s["neg"])["form"], s["c2"], s["c2"])
+            if s["who"]:
+                self.assertRegex(s["c1"], r"(^|\s)" + s["who"] + r"(\s|$)")
+            self.assertNotRegex(s["c1"] + s["c2"], r"[A-Za-z]{2}", "Latin letters in Tatar text")

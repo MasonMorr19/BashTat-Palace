@@ -1,5 +1,5 @@
 {
- "about": "From the user's OWN study notes: Tatar Super Study Guide (weeks 1-2) and the Present-Tense Studio, copied 2026-12-13 (user confirmed they are their own notes). Hand-kept: edit here. Bashkir bridge lines are the user's notes, not yet checked in two sources. Added 2026-12-13 (second batch): the Verb Volvelle's 31 verbs, the newer Master Conjugation Worksheet's 66 verbs and 30 compound verbs, and the Case Volvelle's stems.",
+ "about": "From the user's OWN study notes: Tatar Super Study Guide (weeks 1-2) and the Present-Tense Studio, copied 2026-12-13 (user confirmed they are their own notes). Hand-kept: edit here. Bashkir bridge lines are the user's notes, not yet checked in two sources. Added 2026-12-13 (second batch): the Verb Volvelle's 31 verbs, the newer Master Conjugation Worksheet's 66 verbs and 30 compound verbs, and the Case Volvelle's stems. Added 2026-12-13 (third batch): the worksheet's two-chunk sentence trainer (12 sentences); the user's own place and friends' names replaced with generic ones (park, дустым) for the public repo.",
  "pronounCases": [
   {
    "case": "Nominative",
@@ -3451,5 +3451,152 @@
   "Принтер",
   "Университет",
   "университет"
+ ],
+ "sentences": [
+  {
+   "t": "future",
+   "c1": "Иртәгә иртән мин паркта",
+   "c2": "йөгерәчәкмен",
+   "en": "Tomorrow morning I <v>will run</v> in the park.",
+   "lit": "tomorrow · morning · I · in-the-park · will-run",
+   "verb": "йөгерү",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "future, with object",
+   "c1": "Бүген кич мин <o>татар телен</o>",
+   "c2": "укыячакмын",
+   "en": "Tonight I <v>will study</v> <o>Tatar</o>.",
+   "lit": "tonight · I · Tatar(obj) · will-read",
+   "verb": "уку",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "future, compound",
+   "c1": "Кичен мин <o>бер китап</o>",
+   "c2": "укып бетерәчәкмен",
+   "en": "In the evening I <v>will finish reading</v> <o>a book</o>.",
+   "lit": "evening · I · a-book(obj) · reading-will-finish",
+   "verb": "укып бетерү",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "future, dative object",
+   "c1": "Иртәгә мин <o>дустыма</o>",
+   "c2": "ярдәм итәчәкмен",
+   "en": "Tomorrow I <v>will help</v> <o>my friend</o>.",
+   "lit": "tomorrow · I · my-friend(to) · help-will-do",
+   "verb": "ярдәм итү",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "future, phrasal, no object",
+   "c1": "Бүген төнлә мин тиз",
+   "c2": "йоклап китәчәкмен",
+   "en": "Tonight I <v>will fall asleep</v> quickly.",
+   "lit": "tonight · I · quickly · sleeping-will-go",
+   "verb": "йоклап китү",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "future, with a friend",
+   "c1": "Иртәгә мин дустым белән <o>теннис</o>",
+   "c2": "уйнаячакмын",
+   "en": "Tomorrow I <v>will play</v> <o>tennis</o> with my friend.",
+   "lit": "tomorrow · I · with-my-friend · tennis(obj) · will-play",
+   "verb": "уйнау",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "future, negative",
+   "c1": "Бүген мин <o>телевизор</o>",
+   "c2": "карамаячакмын",
+   "en": "Today I <v>won't watch</v> <o>TV</o>.",
+   "lit": "today · I · TV(obj) · will-not-watch",
+   "verb": "карау",
+   "tense": "catfut",
+   "person": 0,
+   "neg": true,
+   "who": "мин"
+  },
+  {
+   "t": "future, compound 'bring'",
+   "c1": "Иртәгә мин сиңа <o>бер китап</o>",
+   "c2": "алып киләчәкмен",
+   "en": "Tomorrow I <v>will bring</v> <o>a book</o> to you.",
+   "lit": "tomorrow · I · to-you · a-book(obj) · taking-will-come",
+   "verb": "алып килү",
+   "tense": "catfut",
+   "person": 0,
+   "neg": false,
+   "who": null
+  },
+  {
+   "t": "present",
+   "c1": "Кичен мин <o>өй музыкасын</o>",
+   "c2": "тыңлыйм",
+   "en": "In the evening I <v>listen to</v> <o>house music</o>.",
+   "lit": "evening · I · house-music(obj) · listen",
+   "verb": "тыңлау",
+   "tense": "pres",
+   "person": 0,
+   "neg": false,
+   "who": "мин",
+   "unsure": "'өй музыкасы' is a word-for-word calque of 'house music'; check with a speaker."
+  },
+  {
+   "t": "present",
+   "c1": "Иртән мин <o>чәй</o>",
+   "c2": "эчәм",
+   "en": "In the morning I <v>drink</v> <o>tea</o>.",
+   "lit": "morning · I · tea(obj) · drink",
+   "verb": "эчү",
+   "tense": "pres",
+   "person": 0,
+   "neg": false,
+   "who": "мин"
+  },
+  {
+   "t": "past",
+   "c1": "Кичә дустым һәм мин бергә",
+   "c2": "йөгердек",
+   "en": "Yesterday my friend and I <v>ran</v> together.",
+   "lit": "yesterday · my-friend · and · I · together · ran",
+   "verb": "йөгерү",
+   "tense": "dpast",
+   "person": 3,
+   "neg": false,
+   "who": null
+  },
+  {
+   "t": "present, reciprocal, no object",
+   "c1": "Кичен без дусларыбыз белән",
+   "c2": "саубуллашабыз",
+   "en": "In the evening we <v>say goodbye</v> to our friends.",
+   "lit": "evening · we · with-our-friends · say-goodbye",
+   "verb": "саубуллашу",
+   "tense": "pres",
+   "person": 3,
+   "neg": false,
+   "who": null
+  }
  ]
 }

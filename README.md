@@ -51,7 +51,10 @@ and future rules follow Burbiel's *Tatar Grammar* (§968-971), used to check, no
 Russian-loanword switch; in / from / to tables and a quiz; engine `tools/tatar_cases.py` =
 `explorer/cases.js`), ✍️ the
 Studio's case sentences (fill the gap, with the reason), 👤 pronoun cases, 📅 days of
-the week with the Bashkir bridge, 🔢 numbers, 📈 more / most, 🔗 linking words. All from
+the week with the Bashkir bridge, 🔢 numbers, 📈 more / most, 🔗 linking words, 🧱 sentences
+(the worksheet's two-chunk trainer: build-up ➜ verb, object highlighted; the quiz also asks
+for the same sentence with another person, answered by the verb engine; a test checks every
+verb chunk against the engine; names and places made generic for this public repo). All from
 your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
 
 It is built from `explorer/` by
