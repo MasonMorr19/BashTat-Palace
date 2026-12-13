@@ -16,6 +16,15 @@ Runs on the PC (CPU, about 2-3 s a line), in CHUNKS, the standing rule for long 
     py tools/tatar_voice/make_audio_tat.py --chunk 500 --push  # the full run
     py tools/tatar_voice/make_audio_tat.py --model Kiraminev/mms-tts-tat-tatartts-120m   # the fine-tune
 
+Two standing rules (the user's, 13 December 2026), on by default:
+  * RUSSIAN VOICE for what is not Tatar: single letters, Russian loanwords listed in
+    tools/tatar_voice/russian_voice.txt (edit it by ear), and any text with ц щ ё ъ and no
+    Tatar-only letter are read by facebook/mms-tts-rus, the received pronunciation.
+  * CRISP ENDINGS: MMS voices tend to swallow the last consonant or vowel. A single word is
+    spoken in beats (рәх-мәт, the chunking rule), the line gets a closing stop when the voice
+    knows ".", and every clip gets 0.3 s of silence after it so players don't clip the end.
+    Compare with --no-crisp on a --limit 20 batch and let your ear decide.
+
 Reads app/data/tatar/*.json (made from the Tatar Vault). Writes palaces/tatar/audio_tat/<key>.mp3,
 index.json and letters.html (a page to check ө ү ә ң җ һ by ear). key = md5 of the tidied text,
 the same key the app uses. Model licence: CC BY-NC 4.0 (study, not selling).
@@ -36,6 +45,10 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "app" / "data" / "tatar"
 OUT = ROOT / "palaces" / "tatar" / "audio_tat"
 MODEL = "facebook/mms-tts-tat"
+RUS_MODEL = "facebook/mms-tts-rus"
+RUSSIAN_LIST = Path(__file__).with_name("russian_voice.txt")
+TATAR_ONLY = re.compile(r"[ӘәӨөҮүҖҗҢңҺһ]")
+RUSSIAN_ONLY = re.compile(r"[ЦцЩщЁёЪъ]")
 CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһ]")
 SWAP = {"ө": "μ", "ң": "њ", "җ": "ђ", "һ": "ћ"}
 SPECIAL = "ә ө ү ң җ һ".split()
@@ -66,6 +79,36 @@ def speakable(text: str, vocab: set[str] | None) -> str:
     if vocab:
         t = "".join(c if c in vocab else " " for c in t)
     return " ".join(t.split())
+
+
+def russian_words() -> set[str]:
+    if not RUSSIAN_LIST.is_file():
+        return set()
+    return {norm(l).lower() for l in RUSSIAN_LIST.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.lstrip().startswith("#")}
+
+
+def voice_for(text: str, russian: set[str]) -> str:
+    """'rus' for what is not Tatar (letters, Russian loans), else 'tat'."""
+    t = norm(text)
+    letters = re.sub(r"[^\w]", "", t)
+    if TATAR_ONLY.search(t):
+        return "tat"
+    if len(letters) == 1 or t.lower() in russian or RUSSIAN_ONLY.search(t):
+        return "rus"
+    return "tat"
+
+
+def crisp(text: str) -> str:
+    """Make endings heard, on the ORIGINAL spelling (before the letter swap):
+    one word -> its beats (рәх-мәт); the line ends with a stop. Characters the
+    voice lacks ('-' or '.') become spaces later, which still separates the beats."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_explorer import beats
+    t = norm(text)
+    if " " not in t:
+        t = beats(t)
+    return t.rstrip(".!?,") + "."
 
 
 def walk(obj, out):
@@ -141,6 +184,8 @@ def main(argv=None):
     ap.add_argument("--hours", type=float, default=3.0)
     ap.add_argument("--push", action="store_true", help="commit and push each chunk")
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--no-crisp", action="store_true", help="turn off beats/stop/silence for endings")
+    ap.add_argument("--no-russian", action="store_true", help="read everything with the Tatar voice")
     a = ap.parse_args(argv)
     texts = collect()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -148,9 +193,15 @@ def main(argv=None):
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
     todo = [t for t in texts if not (OUT / f"{key(t)}.mp3").exists()]
     print(f"{len(texts)} Tatar texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
+    russian = set() if a.no_russian else russian_words()
     if a.list:
-        for t in texts[:60]:
-            print(" ", t, "->", speakable(t, None))
+        rus = [t for t in texts if voice_for(t, russian) == "rus"]
+        print(f"{len(rus)} read with the Russian voice: {', '.join(rus[:30])}")
+        for t in texts[:40]:
+            v = voice_for(t, russian)
+            src = t if a.no_crisp else crisp(t)
+            say = speakable(src, None) if v == "tat" else norm(src).lower()
+            print(" ", v, t, "->", say)
         return
     if a.limit:
         todo = todo[: a.limit]
@@ -161,23 +212,37 @@ def main(argv=None):
     import numpy as np
     import torch
     from transformers import AutoTokenizer, VitsModel
-    tok = AutoTokenizer.from_pretrained(a.model)
-    model = VitsModel.from_pretrained(a.model).eval()
-    vocab = set(tok.get_vocab())
-    missing = [b for b in SWAP.values() if b not in vocab]
-    if missing:
-        print(f"note: this model's alphabet lacks {missing}; those sounds will be dropped")
-    rate = model.config.sampling_rate
+    voices = {}
+
+    def voice(name):
+        if name not in voices:
+            mid = a.model if name == "tat" else RUS_MODEL
+            tok = AutoTokenizer.from_pretrained(mid)
+            voices[name] = (tok, VitsModel.from_pretrained(mid).eval(), set(tok.get_vocab()))
+            if name == "tat":
+                missing = [b for b in SWAP.values() if b not in voices[name][2]]
+                if missing:
+                    print(f"note: this model's alphabet lacks {missing}; those sounds will be dropped")
+        return voices[name]
     start, made = time.time(), 0
     for n, t in enumerate(todo, 1):
         if time.time() - start > a.hours * 3600:
             print(f"time cap of {a.hours} h reached; run again to go on")
             break
-        say = speakable(t, vocab)
+        v = voice_for(t, russian)
+        tok, model, vocab = voice(v)
+        rate = model.config.sampling_rate
+        src = t if a.no_crisp else crisp(t)
+        if v == "tat":
+            say = speakable(src, vocab)
+        else:
+            say = " ".join("".join(c if c in vocab else " " for c in norm(src).lower()).split())
         if say:
             torch.manual_seed(0)  # same text, same clip
             with torch.no_grad():
                 wav = model(**tok(say, return_tensors="pt")).waveform[0].numpy()
+            if not a.no_crisp:
+                wav = np.concatenate([wav, np.zeros(int(rate * 0.3), dtype=wav.dtype)])
             pcm = (np.clip(wav, -1, 1) * 32767).astype(np.int16)
             with av.open(str(OUT / f"{key(t)}.mp3"), "w", format="mp3") as c:
                 s = c.add_stream("mp3", rate=rate)
@@ -188,7 +253,8 @@ def main(argv=None):
                     c.mux(p)
                 for p in s.encode(None):
                     c.mux(p)
-            index[key(t)] = {"text": t, "said": say, "model": a.model}
+            index[key(t)] = {"text": t, "said": say, "voice": a.model if v == "tat" else RUS_MODEL,
+                             "crisp": not a.no_crisp}
             made += 1
         if n % 25 == 0:
             print(f"  {n}/{len(todo)}  {t}")
