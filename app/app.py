@@ -61,6 +61,8 @@ AUDIO_CACHE_DIR.mkdir(exist_ok=True)
 # Clips recorded once with Meta's MMS Bashkir voice (facebook/mms-tts-bak), which says every
 # Bashkir letter (ә ө ү ҙ ҫ һ ҡ ғ ң). Made by tools/bashkir_voice/make_audio_bak.py in the Basqort repo.
 MMS_AUDIO_DIR = Path(__file__).resolve().parent.parent / "palaces" / "bashkir" / "app" / "audio_bak"
+# Tatar clips: MMS-tat with the ө ң җ һ letter swap, made by tools/tatar_voice/make_audio_tat.py
+MMS_TATAR_DIR = Path(__file__).resolve().parent.parent / "palaces" / "tatar" / "audio_tat"
 
 
 def mms_clip(text: str):
@@ -68,11 +70,10 @@ def mms_clip(text: str):
     md5 of the text with spaces tidied and a trailing English gloss like "(country)" removed."""
     import re
     import unicodedata
-    if current_palace() != "bashkir":
-        return None
+    folder = MMS_AUDIO_DIR if current_palace() == "bashkir" else MMS_TATAR_DIR
     t = unicodedata.normalize("NFC", " ".join(str(text).split()))
     t = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$", "", t).strip(" -–—:;,")
-    f = MMS_AUDIO_DIR / f"{hashlib.md5(t.encode('utf-8')).hexdigest()}.mp3"
+    f = folder / f"{hashlib.md5(t.encode('utf-8')).hexdigest()}.mp3"
     return f.read_bytes() if f.exists() else None
 
 
@@ -129,7 +130,7 @@ def play_audio(text: str, slow: bool = True, language: str = 'ru'):
     clip = mms_clip(text)
     if clip:
         st.audio(clip, format='audio/mp3')
-        st.caption("🎙️ Bashkir voice (Meta MMS)")
+        st.caption(f"🎙️ {P()['lang']} voice (Meta MMS)")
         return
     if not AUDIO_AVAILABLE:
         st.warning("🔇 Audio unavailable. Install with: `pip install gTTS`")
