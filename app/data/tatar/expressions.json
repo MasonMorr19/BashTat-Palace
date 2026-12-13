@@ -1,0 +1,973 @@
+[
+ {
+  "tt": "Мин сине сагынам",
+  "translit": "Min sine sagynam",
+  "en": "I miss you",
+  "kind": "line",
+  "somatic": "heart",
+  "valence": "tender"
+ },
+ {
+  "tt": "чиста мәхәббәт",
+  "translit": "chista mäxäbbät",
+  "en": "pure love",
+  "kind": "line",
+  "somatic": "heart",
+  "valence": "tender"
+ },
+ {
+  "tt": "күтәренке",
+  "translit": "kütärenke",
+  "en": "uplifted, energetic",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "positive"
+ },
+ {
+  "tt": "рәхәт",
+  "translit": "räxät",
+  "en": "content, at ease",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "positive"
+ },
+ {
+  "tt": "илһамланган",
+  "translit": "ilhamlangan",
+  "en": "inspired",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "positive",
+  "note": "from илһам = inspiration"
+ },
+ {
+  "tt": "баш түбәгә тию",
+  "translit": "bash tübägä tiyü",
+  "en": "to be jumping with joy",
+  "literal": "head touching the ceiling",
+  "kind": "idiom",
+  "somatic": "head",
+  "valence": "positive"
+ },
+ {
+  "tt": "йөрәккә ут кабу",
+  "translit": "yöräkkä ut kabu",
+  "en": "to be deeply touched by love/affection",
+  "literal": "the heart catching fire",
+  "kind": "idiom",
+  "somatic": "heart",
+  "valence": "positive"
+ },
+ {
+  "tt": "үпкәләгән",
+  "translit": "üpkälägän",
+  "en": "offended, resentful",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "heavy"
+ },
+ {
+  "tt": "тәкәббер",
+  "translit": "täkäbber",
+  "en": "disdainful, aloof",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "heavy"
+ },
+ {
+  "tt": "хәсрәтле",
+  "translit": "xäsrätle",
+  "en": "grieved, sorrowful",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "heavy",
+  "note": "from хәсрәт = grief"
+ },
+ {
+  "tt": "башны түбән салу",
+  "translit": "bashny tübän salu",
+  "en": "to feel defeated, fall into despair",
+  "literal": "lowering the head",
+  "kind": "idiom",
+  "somatic": "head",
+  "valence": "heavy"
+ },
+ {
+  "tt": "йөрәк сызылу",
+  "translit": "yöräk syzylu",
+  "en": "aching sadness, deep longing",
+  "literal": "the heart aching",
+  "kind": "idiom",
+  "somatic": "heart",
+  "valence": "heavy"
+ },
+ {
+  "tt": "хәвефле",
+  "translit": "xävefle",
+  "en": "anxious, apprehensive",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "anxious",
+  "note": "from хәвеф = danger/fear"
+ },
+ {
+  "tt": "каушаган",
+  "translit": "kawshagan",
+  "en": "flustered, thrown off",
+  "kind": "state",
+  "somatic": "none",
+  "valence": "anxious"
+ },
+ {
+  "tt": "йөрәк ярылу",
+  "translit": "yöräk yarylu",
+  "en": "to be suddenly startled/frightened",
+  "literal": "the heart splitting",
+  "kind": "idiom",
+  "somatic": "heart",
+  "valence": "anxious"
+ },
+ {
+  "tt": "йөрәк кайнау",
+  "translit": "yöräk kaynau",
+  "en": "to boil over with fury",
+  "literal": "the heart boiling",
+  "kind": "idiom",
+  "somatic": "heart",
+  "valence": "anxious"
+ },
+ {
+  "tt": "башка сугу",
+  "translit": "bashka sugu",
+  "en": "to be utterly shocked by bad news",
+  "literal": "a blow to the head",
+  "kind": "idiom",
+  "somatic": "head",
+  "valence": "anxious"
+ },
+ {
+  "tt": "Исәнме(сез)!",
+  "translit": "Isänme(sez)!",
+  "en": "Hello! (informal / polite)",
+  "kind": "greeting",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "Рәхмәт!",
+  "translit": "Räxmät!",
+  "en": "Thank you!",
+  "kind": "greeting",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "Исән булыгыз!",
+  "translit": "Isän bulygyz!",
+  "en": "Stay well! (lit. be healthy)",
+  "kind": "greeting",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "closing from the CLI / Tatar.Mosaics lecture slide"
+ },
+ {
+  "tt": "бәлки",
+  "translit": "bälki",
+  "en": "perhaps, maybe",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "ихтимал",
+  "translit": "ixtimal",
+  "en": "possibly, probably",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "мөгаен",
+  "translit": "mögaen",
+  "en": "most likely",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "ахрысы",
+  "translit": "axrysy",
+  "en": "apparently, it seems",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "кебек",
+  "translit": "kebek",
+  "en": "like, as if",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain",
+  "note": "X кебек = like X / seems like X"
+ },
+ {
+  "tt": "шикелле",
+  "translit": "shikelle",
+  "en": "as if, seemingly",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "икән",
+  "translit": "ikän",
+  "en": "apparently, turns out (evidential)",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "микән",
+  "translit": "mikän",
+  "en": "I wonder (if)",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain",
+  "note": "...-мы микән = I wonder whether..."
+ },
+ {
+  "tt": "әллә",
+  "translit": "ällä",
+  "en": "perhaps; whether…or",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "булса кирәк",
+  "translit": "bulsa keräk",
+  "en": "must be, probably is",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain"
+ },
+ {
+  "tt": "-дыр / -дер",
+  "translit": "-dyr / -der",
+  "en": "presumptive: must be, probably",
+  "kind": "doubt",
+  "somatic": "none",
+  "valence": "uncertain",
+  "note": "киләдер = he's probably coming; өйдәдер = must be home"
+ },
+ {
+  "tt": "…янында",
+  "translit": "…yanynda",
+  "en": "beside, next to",
+  "literal": "at its side",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "…эчендә",
+  "translit": "…echendä",
+  "en": "inside",
+  "literal": "in its interior",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "…өстендә",
+  "translit": "…östendä",
+  "en": "on top of",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "…астында",
+  "translit": "…astynda",
+  "en": "under",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "…артында",
+  "translit": "…artynda",
+  "en": "behind",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "…алдында",
+  "translit": "…aldynda",
+  "en": "in front of",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "уңга бор",
+  "translit": "uñga bor",
+  "en": "turn right",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "сулга бор",
+  "translit": "sulga bor",
+  "en": "turn left",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "туры бар",
+  "translit": "tury bar",
+  "en": "go straight",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "-мы / -ме",
+  "translit": "-my / -me",
+  "en": "yes/no question particle",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Attaches (harmony-matched) to the word being questioned: Әмир киләме? = Is Amir coming? Биштәме? = At five?"
+ },
+ {
+  "tt": "мени",
+  "translit": "meni",
+  "en": "really?! (emphatic/surprised question)",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Mыни/мени — stronger, more surprised cousin of -мы/-ме."
+ },
+ {
+  "tt": "түгел",
+  "translit": "tügel",
+  "en": "is not, not (negates a non-verbal predicate)",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Биштә түгел = Not at five. Әмир түгел = It's not Amir. (Contrast verb negation, which uses -мый/-ми on the verb itself.)"
+ },
+ {
+  "tt": "...са да / ...сә дә",
+  "translit": "...sa da / ...sä dä",
+  "en": "even if, although (concessive)",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Conditional verb + да/дә, harmony-matched to the verb form: Онытсаң да = even if you forget. Кар яуса да = even if it snows."
+ },
+ {
+  "tt": "-асы/-әсе ... килә",
+  "translit": "-asy/-äse ... kilä",
+  "en": "want to (do something)",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Desiderative: verb stem + -асы/-әсе (possessive-marked) + килә. Эшлисем килә = I want to work (lit. 'my wanting-to-work comes')."
+ },
+ {
+  "tt": "эч поша",
+  "translit": "ech posha",
+  "en": "to feel restless, bored, or anxious",
+  "literal": "the belly is churning",
+  "kind": "idiom",
+  "somatic": "none",
+  "valence": "anxious"
+ },
+ {
+  "tt": "баш әйләнү",
+  "translit": "bash äylänü",
+  "en": "to feel dizzy",
+  "literal": "the head spinning",
+  "kind": "idiom",
+  "somatic": "head",
+  "valence": "anxious"
+ },
+ {
+  "tt": "күңел болгану",
+  "translit": "küñel bolganu",
+  "en": "to feel nauseous",
+  "literal": "the mood/spirit churning",
+  "kind": "idiom",
+  "somatic": "none",
+  "valence": "anxious"
+ },
+ {
+  "tt": "Рәхим итегез!",
+  "translit": "Räxim itegez!",
+  "en": "Welcome! / Please, come in!",
+  "kind": "greeting",
+  "somatic": "none",
+  "valence": "positive",
+  "note": "The hospitality opener. Bashkir: Рәхим итегеҙ (з→ҙ)."
+ },
+ {
+  "tt": "Ашыгыз тәмле булсын!",
+  "translit": "Ashygyz tämle bulsyn!",
+  "en": "Bon appétit! (may your meal be tasty)",
+  "kind": "greeting",
+  "somatic": "none",
+  "valence": "positive",
+  "note": "Said to people already eating; булсын = optative 'may it be'."
+ },
+ {
+  "tt": "Бу күпме тора?",
+  "translit": "Bu küpme tora?",
+  "en": "How much does this cost?",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "тора (stands) = costs. Bashkir: Был күпме тора? (бу→был)."
+ },
+ {
+  "tt": "зинһар",
+  "translit": "zinhar",
+  "en": "please",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Softens requests: бирегез, зинһар = please give."
+ },
+ {
+  "tt": "Кайчан?",
+  "translit": "Kaychan?",
+  "en": "When?",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Поезд кайчан китә? Bashkir: Ҡасан? (к→ҡ, й dropped)."
+ },
+ {
+  "tt": "иртәгә",
+  "translit": "irtägä",
+  "en": "tomorrow",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Frozen dative of иртә (morning): 'to the morning'. Иртәгә мин йөгерәчәкмен."
+ },
+ {
+  "tt": "берсекөнгә",
+  "translit": "berseköngä",
+  "en": "the day after tomorrow",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "бер+се+көн+гә ≈ 'to the one-after day'. The step past иртәгә."
+ },
+ {
+  "tt": "кичә",
+  "translit": "kichä",
+  "en": "yesterday",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "From кич (evening). Кичә без бергә йөгердек."
+ },
+ {
+  "tt": "бүген",
+  "translit": "bügen",
+  "en": "today",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "бу + көн = 'this day'."
+ },
+ {
+  "tt": "быел",
+  "translit": "byel",
+  "en": "this year",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "бу + ел — same recipe as бүген."
+ },
+ {
+  "tt": "хәзер",
+  "translit": "xäzer",
+  "en": "now",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "иртән",
+  "translit": "irtän",
+  "en": "in the morning",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "кичен",
+  "translit": "kichen",
+  "en": "in the evening",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "төнлә",
+  "translit": "tönlä",
+  "en": "at night",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral"
+ },
+ {
+  "tt": "киләсе …",
+  "translit": "kiläse …",
+  "en": "next …",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "From килү — 'the coming one'. киләсе атнада = next week, киләсе айда = next month, киләсе елда = next year."
+ },
+ {
+  "tt": "узган …",
+  "translit": "uzgan …",
+  "en": "last …",
+  "kind": "time",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "From узу (to pass) — 'the passed one'. узган атнада = last week. Mirror of киләсе."
+ },
+ {
+  "tt": "һәм",
+  "translit": "häm",
+  "en": "and",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Чәй һәм чәк-чәк."
+ },
+ {
+  "tt": "ләкин",
+  "translit": "läkin",
+  "en": "but",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Иртәгә укыйм, ләкин берсекөнгә ял итәм."
+ },
+ {
+  "tt": "әмма",
+  "translit": "ämma",
+  "en": "but, however",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Bookish twin of ләкин."
+ },
+ {
+  "tt": "яки",
+  "translit": "yaki",
+  "en": "or",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Чәй яки сөт?"
+ },
+ {
+  "tt": "чөнки",
+  "translit": "chönki",
+  "en": "because",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Мин татарча өйрәнәм, чөнки ул — минем хәтерем."
+ },
+ {
+  "tt": "аннары",
+  "translit": "annary",
+  "en": "then, after that",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Sequences a story: иртән йөгерәм, аннары эшлим."
+ },
+ {
+  "tt": "шуңа күрә",
+  "translit": "shuña kürä",
+  "en": "therefore, that's why",
+  "kind": "connector",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Lit. 'looking at that'. Арыдым, шуңа күрә йокларга ятам."
+ },
+ {
+  "tt": "бик",
+  "translit": "bik",
+  "en": "very",
+  "kind": "modifier",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "бик тәмле, бик яхшы."
+ },
+ {
+  "tt": "тиз",
+  "translit": "tiz",
+  "en": "fast, quickly",
+  "kind": "modifier",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Тиз йоклап китәм = I fall asleep fast."
+ },
+ {
+  "tt": "бергә",
+  "translit": "bergä",
+  "en": "together",
+  "kind": "modifier",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Колин белән бергә = together with Colin."
+ },
+ {
+  "tt": "тагын",
+  "translit": "tagyn",
+  "en": "again; more",
+  "kind": "modifier",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Тагын бер тапкыр = one more time."
+ },
+ {
+  "tt": "гына / генә",
+  "translit": "gyna / genä",
+  "en": "only, just",
+  "kind": "modifier",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Clitic after its word, harmony-matched: бер генә = just one; чәй генә = only tea."
+ },
+ {
+  "tt": "белән",
+  "translit": "belän",
+  "en": "with; by (means of)",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "After the bare noun: Ашот белән. Pronouns take genitive: минем белән = with me."
+ },
+ {
+  "tt": "өчен",
+  "translit": "öchen",
+  "en": "for, for the sake of",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "синең өчен = for you."
+ },
+ {
+  "tt": "соң",
+  "translit": "soñ",
+  "en": "after",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "+ ABLATIVE: эштән соң = after work; дәрестән соң = after class."
+ },
+ {
+  "tt": "элек",
+  "translit": "elek",
+  "en": "before; ago",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "+ ABLATIVE: эштән элек = before work; ике ел элек = two years ago."
+ },
+ {
+  "tt": "кадәр / хәтле",
+  "translit": "qadär / xätle",
+  "en": "until, up to, as far as",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "+ DATIVE: өйгә кадәр = up to the house."
+ },
+ {
+  "tt": "таба",
+  "translit": "taba",
+  "en": "toward",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "+ DATIVE: диңгезгә таба = toward the sea. (Same shape as таба 'finds' — context decides.)"
+ },
+ {
+  "tt": "аша",
+  "translit": "asha",
+  "en": "across, through",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "күпер аша = across the bridge. (Same shape as Аша! 'Eat!' — the bridge is not edible.)"
+ },
+ {
+  "tt": "буйлап",
+  "translit": "buylap",
+  "en": "along",
+  "kind": "postposition",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "урам буйлап = along the street; moving cousin of …буенда."
+ },
+ {
+  "tt": "…тышында",
+  "translit": "…tyshynda",
+  "en": "outside",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "тыш = exterior: шәһәр тышында = outside the city. Directions: тышына / тышында / тышыннан."
+ },
+ {
+  "tt": "…арасында",
+  "translit": "…arasynda",
+  "en": "between, among",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "ара = the gap: таулар арасында = between the mountains (the shikhans!)."
+ },
+ {
+  "tt": "…тирәсендә",
+  "translit": "…tiräsendä",
+  "en": "around",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "тирә = surroundings: күл тирәсендә = around the lake."
+ },
+ {
+  "tt": "…каршында",
+  "translit": "…qarshynda",
+  "en": "opposite, across from",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "каршы = facing: банк каршында = across from the bank."
+ },
+ {
+  "tt": "…буенда",
+  "translit": "…buenda",
+  "en": "along, on the bank of",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "буй = length: Идел буенда, Агыйдел буенда — the Road of Cities lines use it."
+ },
+ {
+  "tt": "…уртасында",
+  "translit": "…urtasynda",
+  "en": "in the middle of",
+  "kind": "spatial",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "урта = middle: бүлмә уртасында = in the middle of the room."
+ },
+ {
+  "tt": "кем",
+  "translit": "kem",
+  "en": "who",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Кем ул? = who is that? Кемнең = whose (genitive)."
+ },
+ {
+  "tt": "нәрсә",
+  "translit": "närsä",
+  "en": "what",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Бу нәрсә? = what is this? Нәрсә эшлисең? = what are you doing?"
+ },
+ {
+  "tt": "нинди",
+  "translit": "nindi",
+  "en": "what kind of",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Нинди китап? = what kind of book? Answered by adjectives."
+ },
+ {
+  "tt": "кайда",
+  "translit": "qayda",
+  "en": "where (at)",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Кайда яшисез? — answered with LOCATIVE -да."
+ },
+ {
+  "tt": "кая",
+  "translit": "qaya",
+  "en": "where to",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Кая барасың? — answered with DATIVE -га."
+ },
+ {
+  "tt": "кайдан",
+  "translit": "qaydan",
+  "en": "where from",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Кайдан киләсез? — answered with ABLATIVE -дан. кайда/кая/кайдан mirror the three place cases."
+ },
+ {
+  "tt": "ничек",
+  "translit": "nichek",
+  "en": "how",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Ничек яшисез? = how are you?"
+ },
+ {
+  "tt": "нигә",
+  "translit": "nigä",
+  "en": "why",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Colloquial; fuller form ни өчен."
+ },
+ {
+  "tt": "ни өчен",
+  "translit": "ni öchen",
+  "en": "why, for what",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Lit. 'for what' — өчен the postposition."
+ },
+ {
+  "tt": "ничә",
+  "translit": "nichä",
+  "en": "how many",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Ничә яшь? = how old? Noun stays SINGULAR: ничә китап."
+ },
+ {
+  "tt": "күпме",
+  "translit": "küpme",
+  "en": "how much",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Бу күпме тора? = how much is this?"
+ },
+ {
+  "tt": "кайсы",
+  "translit": "qaysy",
+  "en": "which (one)",
+  "kind": "question",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Кайсы кайсы? = which is which?"
+ },
+ {
+  "tt": "бар",
+  "translit": "bar",
+  "en": "there is; have",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Existence & possession: Минем машинам бар = I have a car. Бүлмәдә өстәл бар."
+ },
+ {
+  "tt": "юк",
+  "translit": "yuq",
+  "en": "there isn't; don't have; no",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Mirror of бар: Акчам юк = I have no money. Also the plain 'no'. Bashkir: юҡ."
+ },
+ {
+  "tt": "-рак / -рәк",
+  "translit": "-raq / -räk",
+  "en": "comparative: -er, more",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "зуррак = bigger, матуррак = prettier. 'Than' = ablative: Казан Уфадан зуррак."
+ },
+ {
+  "tt": "иң",
+  "translit": "iñ",
+  "en": "the most (superlative)",
+  "kind": "grammar",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "иң зур = the biggest, иң матур шәһәр = the most beautiful city."
+ },
+ {
+  "tt": "Әйе",
+  "translit": "Äye",
+  "en": "yes",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "The plain yes. Әйе, уйныйм = yes, I play."
+ },
+ {
+  "tt": "Ярый",
+  "translit": "Yaryy",
+  "en": "okay, all right",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Agreement: Ярый, әйдә! = OK, let's go!"
+ },
+ {
+  "tt": "Әйдә / Әйдәгез",
+  "translit": "Äydä / Äydägez",
+  "en": "come on! / let's (informal / formal)",
+  "kind": "line",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "The invitation word — informal әйдә to a friend, әйдәгез politely. Әйдә, чәй эчик!"
+ },
+ {
+  "tt": "Гафу итегез",
+  "translit": "Gafu itegez",
+  "en": "excuse me; I'm sorry (formal)",
+  "kind": "greeting",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "The polite opener: Гафу итегез, сез татарча сөйләшәсезме? Informal: гафу ит."
+ },
+ {
+  "tt": "бераз",
+  "translit": "beraz",
+  "en": "a little, a bit",
+  "kind": "modifier",
+  "somatic": "none",
+  "valence": "neutral",
+  "note": "Мин бераз татарча сөйләшәм = I speak a little Tatar — the most useful hedge in the language."
+ }
+]

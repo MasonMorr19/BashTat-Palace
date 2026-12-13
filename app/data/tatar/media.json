@@ -1,0 +1,74 @@
+[
+ {
+  "id": "med_lecture_complex_by_design",
+  "type": "lecture",
+  "title": "Complex by Design: The Tatars, Language, Identity, and Cultural Memory",
+  "by": "Chulpan Khismatova (Philologist, Behavioral Researcher, Ethnic Tatar — Duke University)",
+  "date": "2026-06-03",
+  "url": "https://asu.zoom.us/j/2928409566",
+  "lang": "en",
+  "note": "CLI guest lecture. Thesis: Tatar as a LIVING ARCHIVE of identity, resilience, and cultural memory — what it means to carry a language and, through it, an entire people's history. Directly mirrors the anamnesis / anti-mankurt frame.",
+  "tatar": [
+   "тел",
+   "хәтер",
+   "халык"
+  ]
+ },
+ {
+  "id": "med_book_tatar_empire",
+  "type": "book",
+  "title": "Tatar Empire: Kazan's Muslims and the Making of Imperial Russia",
+  "by": "Danielle Ross",
+  "lang": "en",
+  "note": "History of Kazan's Muslim Tatar society and its role in imperial Russia. Context for the Kazan palace loci."
+ },
+ {
+  "id": "med_book_becoming_muslim",
+  "type": "book",
+  "title": "Becoming Muslim in Imperial Russia: Conversion, Apostasy, and Literacy",
+  "by": "Agnès Nilüfer Kefeli",
+  "lang": "en",
+  "note": "Literacy, conversion, and apostasy among the Volga peoples — language and faith as identity."
+ },
+ {
+  "id": "med_poem_un_kuly",
+  "type": "poem",
+  "title": "Аларның уң кулы мин! (I am their right hand!)",
+  "by": "Роберт Миңнуллин (Robert Miñnullin), Tatar children's poet",
+  "lang": "tt",
+  "note": "Family-hearth poem. Each line stacks a relative in the genitive + the additive да/дә ('...too'). Good for the genitive case and family vocabulary.",
+  "tatar": [
+   "Бабайның да улы мин,",
+   "Әбинең дә улы мин,",
+   "Әтинең дә улы мин,",
+   "Әнинең дә улы мин —",
+   "Аларның уң кулы мин!"
+  ]
+ },
+ {
+  "id": "med_image_kul_sharif_night",
+  "type": "image",
+  "title": "Kul Sharif Mosque at night, Kazan Kremlin",
+  "lang": "tt",
+  "note": "Visual anchor (Locus image) for the Kul Sharif station. White stone, turquoise domes lit against black sky."
+ },
+ {
+  "id": "med_text_ufa_realestate",
+  "type": "text",
+  "title": "Ufa real-estate flyer (authentic regional text)",
+  "lang": "ru",
+  "note": "Authentic everyday text from Ufa (TERA agency, Oktyabrya Ave). Use as a reading/listening sample for the Ufa Gate station — bridges to the Bashkir-heritage Ufa palace."
+ },
+ {
+  "id": "med_slide_rahmat",
+  "type": "slide",
+  "title": "Рәхмәт! / Исән булыгыз! — closing greeting slide",
+  "by": "Tatar.Mosaics (Chulpan Khismatova)",
+  "lang": "tt",
+  "note": "Greeting + farewell anchor; Tatar leather-mosaic art (Sahtian, 2010).",
+  "tatar": [
+   "Рәхмәт!",
+   "Исән булыгыз!"
+  ]
+ }
+]
