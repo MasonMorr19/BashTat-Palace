@@ -1,0 +1,42 @@
+name: Health check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: BashTat invariants (two palaces, provenance, Net edges, no caches)
+        run: python3 tools/check.py --summary health.md
+
+      - name: Tatar app matches the Tatar Vault
+        working-directory: palaces/tatar
+        run: |
+          python3 tools/vault.py check | tee ../../tatar.txt
+          { echo ""; echo "### Tatar vault"; echo '```'; cat ../../tatar.txt; echo '```'; } >> ../../health.md
+
+      - name: Python compiles
+        run: python3 -m compileall -q tools tests palaces
+
+      - name: Show the report
+        if: always()
+        run: test -f health.md && cat health.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Post the report on the pull request
+        if: always() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          test -f health.md || exit 0
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file health.md --edit-last \
+            || gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file health.md

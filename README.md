@@ -20,7 +20,14 @@ Status: the **Tatar palace** is in (`palaces/tatar/`, copied from tatar-memory-p
 
 This repo is public so Streamlit Community Cloud can run the app from it. Personal notes, private people and copyrighted book text stay out.
 
-## Check it
+## Checks (required before merging)
+
+Every push and pull request runs two GitHub checks, the same pattern as Diwa ng Tahanan:
+
+- **health** (`.github/workflows/health.yml`): `tools/check.py` invariants, the Tatar app matches its vault, Python compiles. It posts a short report on the pull request.
+- **tests** (`.github/workflows/tests.yml`): unit tests for the repo tools and the Tatar vault round trip.
+
+`main` should require both (Settings → Branches, see docs/PLAN.md). To run them on your own machine:
 
 ```
 python tools/check.py
