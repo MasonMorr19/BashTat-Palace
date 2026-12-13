@@ -52,6 +52,7 @@ py -m pip install -r tools/live_subs/requirements.txt
 py tools/live_subs/live_subs.py --download          # once, about 0.5 GB
 
 py tools/live_subs/live_subs.py --loopback --prior ba         # caption VLC's sound
+py tools/live_subs/live_subs.py --mic --prior ba              # the microphone hears the speakers
 py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open a channel card's stream
 py tools/live_subs/live_subs.py --playlist my.m3u --pick 3    # an IPTV/VLC playlist entry
 py tools/live_subs/live_subs.py --file clip.mp3               # test on a recording
@@ -60,6 +61,13 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
 * `--loopback` follows exactly what you hear, so captions trail speech only by
   the thinking time. `--channel/--url/--playlist` open their own copy of the
   stream, which can run ahead of VLC: add `--delay 4` (seconds) to line up.
+* YouTube and other web videos: play them and run `--loopback` (nothing is
+  downloaded, which YouTube's terms forbid).
+* Some audio drivers refuse speaker loopback (the laptop's Synaptics speakers
+  give Windows error 0x8889000f, with SteelSeries Sonar running). The window then
+  says "Captions stopped" with the reason, and the tool exits. Try a headset as
+  the default output, or use `--mic`, where the microphone hears the speakers
+  (works anywhere, but room echo lowers accuracy).
 * `--prior ba` (Bashkir channel) or `--prior tt` leans ties the right way.
 * Window: drag to move, `+`/`-` font size, `Esc` to quit.
 * Every caption is saved to `live_captions/<date>-<name>.srt` and `.tsv`

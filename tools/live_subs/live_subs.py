@@ -5,6 +5,7 @@ Runs on the laptop CPU, offline once the models are downloaded.
 
     py tools/live_subs/live_subs.py --download            # once, ~0.5 GB
     py tools/live_subs/live_subs.py --loopback --prior ba # caption what the speakers play
+    py tools/live_subs/live_subs.py --mic --prior ba      # the microphone hears the speakers
     py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open the stream itself
     py tools/live_subs/live_subs.py --playlist bashkir.m3u --pick 2
     py tools/live_subs/live_subs.py --file clip.mp3 --no-window   # test on a recording
@@ -13,6 +14,8 @@ Audio sources:
   --loopback   what Windows is playing (VLC's sound). Stays in step with the
                picture; captions trail the speech by the thinking time (1-3 s).
                Needs: pip install soundcard
+  --mic        the default microphone. Works where Windows refuses speaker
+               loopback (some audio drivers do); room echo lowers accuracy.
   --url/--channel/--playlist   the tool opens the same stream itself (PyAV).
                No extra install, but its copy of the stream can run a few
                seconds ahead of or behind VLC: use --delay to line them up.
@@ -104,13 +107,45 @@ def url_blocks(url: str):
         time.sleep(3)
 
 
-def loopback_blocks(block_s: float = 0.5):
-    import soundcard as sc  # noqa: PLC0415
+class CaptureError(RuntimeError):
+    """The audio source could not be opened or stopped delivering sound."""
 
-    mic = sc.get_microphone(id=str(sc.default_speaker().name), include_loopback=True)
-    with mic.recorder(samplerate=SR, channels=1) as rec:
+
+LOOPBACK_HINT = ("Windows refused to let a program record the speakers (loopback). Some audio drivers "
+                 "and sound tools block it. Try: make another output (a headset) the default and start "
+                 "again, or use --mic so the microphone hears the speakers.")
+
+
+def sound_blocks(loopback: bool, block_s: float = 0.5):
+    """Blocks from the speakers (loopback) or the default microphone, via soundcard."""
+    try:
+        import soundcard as sc  # noqa: PLC0415
+    except ImportError as e:
+        raise CaptureError("pip install soundcard (needed for --loopback and --mic)") from e
+    try:
+        if loopback:
+            dev = sc.get_microphone(id=str(sc.default_speaker().name), include_loopback=True)
+        else:
+            dev = sc.default_microphone()
+        rec = dev.recorder(samplerate=SR, channels=1)
+        rec.__enter__()
+    except Exception as e:  # noqa: BLE001  (soundcard raises plain RuntimeError with a Windows code)
+        what = "the speakers" if loopback else "the microphone"
+        hint = LOOPBACK_HINT if loopback else "Check that a microphone is connected and allowed in Windows privacy settings."
+        raise CaptureError(f"Could not record {what}: {e}. {hint}") from e
+    try:
         while True:
             yield rec.record(numframes=int(SR * block_s)).reshape(-1).astype(np.float32)
+    finally:
+        rec.__exit__(None, None, None)
+
+
+def loopback_blocks(block_s: float = 0.5):
+    return sound_blocks(True, block_s)
+
+
+def mic_blocks(block_s: float = 0.5):
+    return sound_blocks(False, block_s)
 
 
 # ---------------------------------------------------------------- outputs
@@ -193,8 +228,16 @@ class Window:
             a.configure(text=b.cget("text"), fg=b.cget("fg"))
         self.labels[-1].configure(text=line(c), fg=COLOURS[c.lang])
 
-    def run(self, captions: queue.Queue, delay: float):
+    def fail(self, message: str):
+        """Show why captions stopped, in red, and stay open so it can be read."""
+        self.labels[0].configure(text="⚠ Captions stopped", fg="#ff6b6b")
+        self.labels[-1].configure(text=message, fg="#ff6b6b", font=("Segoe UI", max(12, self.size // 2)))
+
+    def run(self, captions: queue.Queue, delay: float, failed: list | None = None):
         def poll():
+            if failed:
+                self.fail(str(failed[0]))
+                return
             now = time.monotonic()
             while True:
                 try:
@@ -242,15 +285,21 @@ def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay
     pieces: queue.Queue = queue.Queue(maxsize=6)
     captions: queue.Queue = queue.Queue()
     dropped = [0]
+    failed: list = []  # the capture error, if the audio source dies
 
     def capture():
         seg = Segmenter()
-        for block in blocks:
-            for piece in seg.feed(block):
-                if pieces.full():  # CPU behind: drop the oldest, stay live
-                    pieces.get_nowait()
-                    dropped[0] += 1
-                pieces.put(piece)
+        try:
+            for block in blocks:
+                for piece in seg.feed(block):
+                    if pieces.full():  # CPU behind: drop the oldest, stay live
+                        pieces.get_nowait()
+                        dropped[0] += 1
+                    pieces.put(piece)
+        except Exception as e:  # noqa: BLE001  fail loudly, never keep running deaf
+            failed.append(e if isinstance(e, CaptureError) else CaptureError(f"Audio stopped: {e}"))
+            return
+        failed.append(CaptureError("The audio source ended."))
 
     def think():
         while True:
@@ -266,14 +315,17 @@ def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay
     threading.Thread(target=think, daemon=True).start()
     try:
         if window:
-            window.run(captions, delay)
+            window.run(captions, delay, failed)
         else:
-            while True:
-                time.sleep(1)
+            while not failed:
+                time.sleep(0.2)
     except KeyboardInterrupt:
         pass
     if dropped[0]:
         print(f"{dropped[0]} pieces skipped because the CPU fell behind", file=sys.stderr)
+    if failed:
+        print(f"Captions stopped: {failed[0]}", file=sys.stderr)
+    return failed[0] if failed else None
 
 
 def download(cfg: dict, tatar: bool):
@@ -316,6 +368,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     src = ap.add_mutually_exclusive_group()
     src.add_argument("--loopback", action="store_true", help="caption what the speakers play")
+    src.add_argument("--mic", action="store_true", help="caption what the default microphone hears")
     src.add_argument("--url", help="stream or file URL (.m3u8, http, udp)")
     src.add_argument("--channel", help="name of a channel card in app/data/*/channels.json")
     src.add_argument("--playlist", help="an .m3u playlist; pick an entry with --pick")
@@ -348,6 +401,8 @@ def main(argv=None):
         name, url = "stream", a.url
     elif a.file:
         name, url = Path(a.file).stem, a.file
+    elif a.mic:
+        name, url = "mic", None
     else:
         name, url = "loopback", None
         a.loopback = True
@@ -364,9 +419,13 @@ def main(argv=None):
         print(f"\n{r['audio_s']} s of audio in {r['took_s']} s (real-time factor {r['rtf']}); "
               f"{len(r['captions'])} captions")
     else:
-        blocks = loopback_blocks() if a.loopback else url_blocks(url)
+        blocks = loopback_blocks() if a.loopback else mic_blocks() if a.mic else url_blocks(url)
         window = None if a.no_window else Window(a.font)
-        run_live(judge, blocks, log, window, a.delay)
+        err = run_live(judge, blocks, log, window, a.delay)
+        if err:
+            if log:
+                log.close()
+            sys.exit(1)
     if log:
         log.close()
         print(f"Saved {log.path}.srt and .tsv")

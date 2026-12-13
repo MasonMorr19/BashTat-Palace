@@ -230,5 +230,28 @@ class PlumbingTest(unittest.TestCase):
             self.assertEqual(len(tsv), 4)
 
 
+
+class CaptureFailureTest(unittest.TestCase):
+    """A dead audio source must stop the captioner with a reason, never run on deaf."""
+
+    def test_capture_error_stops_run_live(self):
+        def broken():
+            raise live_subs.CaptureError("Could not record the speakers: 0x8889000f")
+            yield  # noqa: unreachable  (makes this a generator)
+
+        err = live_subs.run_live(Judge(fake_engines(), load_lid()), broken(), None, None, 0.0)
+        self.assertIsInstance(err, live_subs.CaptureError)
+        self.assertIn("0x8889000f", str(err))
+
+    def test_other_errors_are_wrapped(self):
+        def dies():
+            yield np.zeros(SR // 2, dtype=np.float32)
+            raise OSError("device unplugged")
+
+        err = live_subs.run_live(Judge(fake_engines(), load_lid()), dies(), None, None, 0.0)
+        self.assertIsInstance(err, live_subs.CaptureError)
+        self.assertIn("device unplugged", str(err))
+
+
 if __name__ == "__main__":
     unittest.main()
