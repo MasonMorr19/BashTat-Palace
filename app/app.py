@@ -29,7 +29,7 @@ from utils.retry import RetryConfig
 
 # BashTat repo tools: beats (syllable chunks) and the offline Explorer page
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
-from build_explorer import beats, inline_page as explorer_page  # noqa: E402
+from build_explorer import beats, inline_page as explorer_page, study_zip  # noqa: E402
 
 # --- Audio Setup with Retry Logic ---
 try:
@@ -307,6 +307,11 @@ def playlist_m3u(channels) -> str:
                          f'group-title="{P()["name"]}",{c["name"]}')
             lines.append(c["stream"])
     return "\n".join(lines) + "\n"
+
+
+@st.cache_data(show_spinner="Packing every clip…")
+def cached_study_zip() -> bytes:
+    return study_zip()
 
 
 def load_world_channels():
@@ -878,7 +883,7 @@ pages = [
     "🎓 Lectures & Books",
     "📺 Tatar Mind TV",
     "🌍 World TV",
-    "📱 Offline view",
+    "📥 Study files",
     "⚙️ Settings"
 ]
 if current_palace() == "bashkir":
@@ -4126,16 +4131,21 @@ elif "World TV" in selected_page:
                 "from your own playlists. Open a playlist in VLC to watch.*")
     world_room()
 
-# === PAGE: OFFLINE VIEW (the simple Explorer page) ===
-elif "Offline view" in selected_page:
-    st.title("📱 Offline view")
-    st.markdown("*The light page from `explorer/index.html`, the same one you can open on a phone or laptop "
-                "without Streamlit. It shows both palaces, beats, clips and lanterns.*")
-    if hasattr(st, "iframe"):  # Streamlit 1.5x+
-        st.iframe(explorer_page(), height=1200)
-    else:
-        import streamlit.components.v1 as components
-        components.html(explorer_page(), height=1200, scrolling=True)
+# === PAGE: STUDY FILES (take BashTat with you) ===
+elif "Study files" in selected_page:
+    st.title("📥 Study files")
+    st.markdown("*BashTat as one file that runs in any browser, with no Streamlit and no install: both palaces, "
+                "the walk, word cards with beats and Listen, a gentle review drill, the Verb Lab and the TV list. "
+                "Your lanterns and review boxes stay in that browser.*")
+    st.download_button("⬇️ bashtat.html (0.2 MB; clips play when you're online)", explorer_page(hosted=False),
+                       file_name="bashtat.html", mime="text/html", key="dl_web")
+    st.markdown("**For no internet at all**, take the zip: unzip it anywhere and open `BashTat/bashtat.html`. "
+                "Every recorded clip (Bashkir and Tatar) sits next to it.")
+    if st.button("📦 Prepare the zip with all clips (about 16 MB)", key="prep_zip"):
+        st.session_state["study_zip"] = cached_study_zip()
+    if st.session_state.get("study_zip"):
+        st.download_button("⬇️ BashTat.zip", st.session_state["study_zip"], file_name="BashTat.zip",
+                           mime="application/zip", key="dl_zip")
 
 # === PAGE: SETTINGS ===
 elif "Settings" in selected_page:
