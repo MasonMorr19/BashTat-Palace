@@ -60,6 +60,31 @@ class EngineTest(unittest.TestCase):
     def test_verbs_json_is_current(self):
         self.assertEqual((ROOT / "app" / "data" / "tatar" / "verbs.json").read_text(encoding="utf-8"), build_verbs.text())
 
+    def test_agrees_with_the_users_own_charts(self):
+        """Triangulation: the Super Guide and Present-Tense Studio tables (written separately) match."""
+        g = json.loads((ROOT / "app" / "data" / "tatar" / "guide.json").read_text(encoding="utf-8"))
+        plain = {}
+        for v in self.verbs.values():
+            plain.setdefault(v["pre"] + v["stem"], v)
+        n = 0
+        for v in g["studioVerbs"]:
+            for pol in ("aff", "neg"):
+                self.assertEqual([tv.form(plain[v["r"]], "pres", p, pol == "neg")["form"] for p in range(6)], v[pol], v["r"])
+                n += 1
+        for v in g["guidePresent"]:
+            if v["stem"].split("(")[0] not in plain:  # бүл: only in the guide, no harmony flag yet
+                continue
+            self.assertEqual([tv.form(plain[v["stem"].split("(")[0]], "pres", p)["form"] for p in range(6)], v["forms"], v["stem"])
+            n += 1
+        for v in g["guideImperative"]:
+            if v["stem"] not in plain:  # ашат, бас, бүл: no present form in any source yet
+                continue
+            w = plain[v["stem"]]
+            self.assertEqual([tv.form(w, "imp", 1, True)["form"], tv.form(w, "imp", 4)["form"], tv.form(w, "imp", 4, True)["form"]],
+                             [v["neg"], v["pl"], v["negpl"]], v["stem"])
+            n += 1
+        self.assertGreaterEqual(n, 89)
+
     @unittest.skipUnless(shutil.which("node"), "node is not installed here (CI has it)")
     def test_browser_engine_matches_python(self):
         js = (

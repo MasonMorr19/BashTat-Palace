@@ -160,9 +160,12 @@ def verblab():
     """The Tatar Verb Lab pieces the browser page shows (app/data/tatar/verblab.json)."""
     v = read(ROOT / "app" / "data" / "tatar" / "verblab.json")
     out = {k: v.get(k, []) for k in VERBLAB_KEEP}
-    keep = ("id", "inf", "pre", "stem", "vstem", "pres", "back", "en", "aux", "kw", "sc", "cat")
+    keep = ("id", "inf", "pre", "stem", "vstem", "pres", "back", "en", "aux", "kw", "sc", "cat", "bk", "bn")
     out["conj"] = [{k: x[k] for k in keep if x.get(k) not in (None, "")} | {"back": x["back"]}
                    for x in read(ROOT / "app" / "data" / "tatar" / "verbs.json")["verbs"]]
+    g = read(ROOT / "app" / "data" / "tatar" / "guide.json")
+    out["guide"] = {k: g[k] for k in ("pronounCases", "caseWords", "dative", "caseDrills", "conjunctions",
+                                      "degrees", "cardinals", "ordinals", "days")}
     return out
 
 

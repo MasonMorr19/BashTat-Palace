@@ -60,7 +60,9 @@ LETTER_NOTES = {
     "җ": "a soft 'j', as in French 'jour' with a d before it",
     "һ": "an 'h' sound",
 }
-SKIP_FILES = {"channels.json", "media.json"}
+# verbs.json, worksheet_verbs.json, guide.json: verb forms are made in the browser, and the guide
+# mixes Bashkir bridge notes and English; record their Tatar words on purpose later.
+SKIP_FILES = {"channels.json", "media.json", "verbs.json", "worksheet_verbs.json", "guide.json"}
 
 
 def norm(text: str) -> str:

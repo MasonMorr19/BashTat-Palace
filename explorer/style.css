@@ -54,3 +54,4 @@ h3 { margin:20px 0 10px; }
 .wheel > div { border:1px solid var(--line); border-radius:12px; padding:10px; }
 .meta { color:var(--soft); font-size:.9rem; }
 #vpick { font:inherit; max-width:100%; }
+#gin { font:inherit; font-size:1.4rem; padding:6px 10px; width:14em; max-width:90%; text-align:center; }

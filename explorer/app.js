@@ -209,7 +209,8 @@
     return '<div class="big" lang="tt"><b>' + esc(v.inf) + "</b> · " + esc(v.en) + "</div>" +
       '<div class="meta">stem <b lang="tt">' + esc(v.stem) + "-</b>" + (v.vstem && v.vstem !== v.stem ? " · before a vowel <b lang='tt'>" + esc(v.vstem) + "-</b>" : "") +
       " · " + (v.back ? "back vowels (а, ы)" : "front vowels (ә, е)") + "</div>" +
-      (v.sc ? '<div class="note">🔑 ' + esc(v.kw || "") + " · " + esc(v.sc) + "</div>" : "");
+      (v.sc ? '<div class="note">🔑 ' + esc(v.kw || "") + " · " + esc(v.sc) + "</div>" : "") +
+      (v.bk ? '<div class="note">🌉 Bashkir: <b lang="ba">' + esc(v.bk) + "</b>" + (v.bn ? " · " + esc(v.bn) : "") + " <small>(your notes)</small></div>" : "");
   }
 
   function viewChart() {
@@ -356,6 +357,81 @@
     return null;
   }
 
+  // ---- Grammar (Tatar Mind): cases, pronouns, days, numbers, comparison, linking words,
+  // from the user's own Super Guide and Present-Tense Studio (app/data/tatar/guide.json). ----
+  var GMODES = [["cases", "🧭 Cases"], ["casedrill", "✍️ Case drill"], ["pron", "👤 Pronouns"], ["days", "📅 Days"],
+                ["nums", "🔢 Numbers"], ["comp", "📈 More / most"], ["conj", "🔗 Linking words"]];
+  function G() { return (D.verblab && D.verblab.guide) || {}; }
+  function tbl(head, rows) {
+    return '<div class="chart"><table><tr>' + head.map(function (x) { return "<th>" + x + "</th>"; }).join("") + "</tr>" +
+      rows.map(function (r) { return "<tr>" + r.map(function (x, i) {
+        return "<td" + (i ? ' lang="tt"' : "") + ">" + (x && x.say ? '<button class="cell" data-say="' + esc(x.say) + '">' + esc(x.say) + "</button>" : esc(x)) + "</td>"; }).join("") + "</tr>"; }).join("") +
+      "</table></div>";
+  }
+  function quiz(key, items, ask, answer, hint) {  // type-the-answer card; items fixed per visit
+    var q = state.gq && state.gq.key === key ? state.gq : (state.gq = { key: key, i: rnd(items.length), a: "", done: false });
+    var it = items[q.i], want = answer(it), ok = q.a.trim().toLowerCase() === want.toLowerCase();
+    return '<div class="panel card">' + ask(it) + '<div class="row"><input id="gin" lang="tt" autocomplete="off" value="' + esc(q.a) + '"' + (q.done ? " disabled" : "") + "></div>" +
+      (q.done ? '<div class="row">' + (ok ? "✅ Right! " : "❌ It's ") + '<b class="big" lang="tt">' + esc(want) + '</b> <button data-say="' + esc(want) + '">🔊</button></div>' + (hint ? '<p class="meta">' + esc(hint(it)) + "</p>" : "")
+              : '<div class="row"><button id="gcheck" class="good">Check</button></div>') +
+      '<div class="row"><button id="gnext">Next ➜</button></div></div>';
+  }
+  function viewGrammar() {
+    var g = G(), m = state.gmode || "cases", h = '<nav class="modes">' + GMODES.map(function (x) {
+      return '<button data-gmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
+    if (m === "cases") {
+      h += '<p>Where? <b lang="tt">Кайда?</b> -да/-дә/-та/-тә · From where? <b lang="tt">Кайдан?</b> -дан/-дән/-тан/-тән/-нан/-нән · To where? <b lang="tt">Кая?</b> -га/-гә/-ка/-кә. Back vowels take а, front take ә; after a voiceless sound д→т, г→к; after a nasal -дан→-нан.</p>';
+      h += tbl(["English", "Word", "In / at", "From", "To"], (g.caseWords || []).map(function (r) { return [r.en, { say: r.w }, { say: r.loc }, { say: r.abl }, { say: r.dat }]; }));
+      h += "<h3>To where? (Кая?)</h3>" + tbl(["", "Word", "To"], (g.dative || []).map(function (r, i) { return [i + 1, { say: r.w }, { say: r.dat }]; }));
+      h += "<h3>Quick quiz</h3>" + quiz("case", (g.caseWords || []).reduce(function (a, r) {
+        return a.concat([[r, "loc", "in / at (Кайда?)"], [r, "abl", "from (Кайдан?)"], [r, "dat", "to (Кая?)"]]); }, []),
+        function (x) { return '<div class="big" lang="tt">' + esc(x[0].w) + "</div><div>" + esc(x[0].en) + " → <b>" + x[2] + "</b></div>"; },
+        function (x) { return x[0][x[1]]; });
+    } else if (m === "casedrill") {
+      var items = (g.caseDrills || []).reduce(function (a, c) { return a.concat(c.items.map(function (it) { return [c, it]; })); }, []);
+      h += quiz("casedrill", items, function (x) {
+        return "<div><b>" + esc(x[0].name) + '</b> <span lang="tt">(' + esc(x[0].abbr) + ")</span> · " + esc(x[0].end) + '</div><div class="big" lang="tt">' +
+          esc(x[1].pre) + "<u>&nbsp;?&nbsp;</u>" + esc(x[1].post) + '</div><div>Use <b lang="tt">' + esc(x[1].cue) + "</b> (" + esc(x[1].g) + ")</div>";
+      }, function (x) { return x[1].ans; }, function (x) { return x[1].why; });
+    } else if (m === "pron") {
+      h += tbl(["Case"].concat(E.PERSONS.map(function (p) { return p[0]; })), (g.pronounCases || []).map(function (r) {
+        return [r["case"]].concat(r.forms.map(function (f) { return { say: f }; })); }));
+      h += "<h3>Quick quiz</h3>" + quiz("pron", (g.pronounCases || []).slice(1).reduce(function (a, r) {
+        return a.concat(r.forms.map(function (f, i) { return [r["case"], i, f]; })); }, []),
+        function (x) { return '<div class="big" lang="tt">' + esc(G().pronounCases[0].forms[x[1]]) + "</div><div>→ <b>" + esc(x[0]) + "</b></div>"; },
+        function (x) { return x[2]; });
+    } else if (m === "days") {
+      h += '<p>Five day names are Persian <i>shanbe</i> plus a number; <b lang="tt">җомга</b> (Friday) is Arabic, "the day of gathering". Tap to hear.</p><div class="grid">' +
+        (g.days || []).map(function (d) {
+          return '<div class="word"><div class="w" lang="tt"><button class="cell" data-say="' + esc(d.tt) + '">' + esc(d.tt) + '</button></div><div class="meta">' + esc(d.lat) + "</div><div class='en'>" + esc(d.en) + "</div>" +
+            d.rows.map(function (r) { return '<div lang="tt">' + esc(r) + "</div>"; }).join("") + '<div class="note">🌉 ' + esc(d.bk) + "</div></div>";
+        }).join("") + "</div>";
+      h += "<h3>Quick quiz</h3>" + quiz("days", g.days || [], function (d) { return "<div class='big'>" + esc(d.en) + "</div><div>in Tatar?</div>"; }, function (d) { return d.tt; });
+    } else if (m === "nums") {
+      h += tbl(["Number", "Counting", ""], (g.cardinals || []).map(function (r) { return [r.n, { say: r.tt }, ""]; }));
+      h += "<h3>Order (first, second…)</h3>" + tbl(["Number", "Order", ""], (g.ordinals || []).map(function (r) { return [r.n, { say: r.tt }, ""]; }));
+      h += "<h3>Quick quiz</h3>" + quiz("nums", (g.cardinals || []).map(function (r) { return [r, "c"]; }).concat((g.ordinals || []).map(function (r) { return [r, "o"]; })),
+        function (x) { return "<div class='big'>" + x[0].n + (x[1] === "o" ? " · the " + x[0].n + (x[0].n === 1 ? "st" : x[0].n === 2 ? "nd" : x[0].n === 3 ? "rd" : "th") : "") + "</div><div>in Tatar?</div>"; },
+        function (x) { return x[0].tt; });
+    } else if (m === "comp") {
+      h += '<p>More = <b lang="tt">-рак/-рәк</b>; most = <b lang="tt">иң</b> + word. Watch the spelling changes in the table (биек → биегрәк).</p>';
+      h += tbl(["English", "Word", "More", "Most"], (g.degrees || []).map(function (r) { return [r.en, { say: r.tt }, { say: r.more }, { say: r.most }]; }));
+      h += "<h3>Quick quiz</h3>" + quiz("comp", (g.degrees || []).reduce(function (a, r) { return a.concat([[r, "more"], [r, "most"]]); }, []),
+        function (x) { return '<div class="big" lang="tt">' + esc(x[0].tt) + "</div><div>" + esc(x[0].en) + " → <b>" + x[1] + "</b></div>"; },
+        function (x) { return x[0][x[1]]; });
+    } else if (m === "conj") {
+      h += tbl(["", "Tatar", "English"], (g.conjunctions || []).map(function (r, i) { return [i + 1, { say: r.tt }, r.en]; }));
+    }
+    return h + '<p class="meta">From your own Super Guide and Present-Tense Studio notes.</p>';
+  }
+  function grammarClick(t) {
+    if (t.dataset.gmode) { state.gmode = t.dataset.gmode; state.gq = null; return true; }
+    if (t.id === "gcheck" && state.gq) { state.gq.a = (document.getElementById("gin") || {}).value || ""; state.gq.done = true;
+      return true; }
+    if (t.id === "gnext") { state.gq = null; return true; }
+    return null;
+  }
+
   // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
   function viewTv(p) {
     var t = D.tv || {}, own = t[p.id] || [], world = t.world || [];
@@ -385,15 +461,15 @@
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.native) + " · " + esc(x.name) + "</button>";
     }).join("");
-    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["tv", "📺 TV"]]
-      .filter(function (t) { return t[0] !== "verbs" || p.id === "tatar"; });
-    if (state.tab === "verbs" && p.id !== "tatar") state.tab = "palace";
+    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["tv", "📺 TV"]]
+      .filter(function (t) { return (t[0] !== "verbs" && t[0] !== "grammar") || p.id === "tatar"; });
+    if ((state.tab === "verbs" || state.tab === "grammar") && p.id !== "tatar") state.tab = "palace";
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
       return '<button data-tab="' + t[0] + '" aria-pressed="' + (t[0] === state.tab) + '">' + t[1] + "</button>";
     }).join("");
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML =
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "tv" ? viewTv(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
     var lit = store(), n = Object.keys(lit).length;
     document.getElementById("lanterns").textContent = n ? "🏮 " + n + " lantern" + (n > 1 ? "s" : "") + " lit across both palaces" : "No lanterns lit yet. No rush.";
@@ -402,9 +478,10 @@
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext");
     if (!t) return;
     var vc = verbClick(t);
+    if (vc == null) vc = grammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }

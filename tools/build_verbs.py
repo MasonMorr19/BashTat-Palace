@@ -5,6 +5,7 @@ Sources (all already in this repo):
   palaces/tatar/tatar_db.json  vocab.verbs   principal parts: inf, stem, vstem, pres, back
   palaces/tatar/tatar_db.json  verbLab.verbs mnemonic pegs: kw, sc, pron (one stem only)
   app/data/tatar/worksheet_verbs.json        the worksheet's 58 verbs with -рга infinitives
+  app/data/tatar/guide.json studioVerbs      the Present-Tense Studio's 35 verbs (+ Bashkir bridge notes)
 
 The -рга infinitive gives the 'will' (indefinite future) stem: табарга -> табар,
 булырга -> булыр. That settles the -ар/-ыр question for those verbs.
@@ -24,6 +25,7 @@ from tatar_verbs import VOWELS  # noqa: E402
 
 DB = ROOT / "palaces" / "tatar" / "tatar_db.json"
 WS = ROOT / "app" / "data" / "tatar" / "worksheet_verbs.json"
+GUIDE = ROOT / "app" / "data" / "tatar" / "guide.json"
 OUT = ROOT / "app" / "data" / "tatar" / "verbs.json"
 # Known slips in the sources, fixed here so the source files stay byte-for-byte imports.
 FIXES = {"онытa": "оныта"}  # Latin "a" typed inside a Cyrillic word (vocab.verbs оныту)
@@ -99,10 +101,25 @@ def build() -> dict:
         if not rga.endswith(("га", "гә")):
             raise SystemExit(f"worksheet infinitive {v['inf']!r} does not end in -га/-гә")
         x["aux"] = rga[:-2]
+    for v in json.loads(GUIDE.read_text(encoding="utf-8"))["studioVerbs"]:
+        words = v["r"].split(" ")
+        pre = " ".join(words[:-1]) + " " if len(words) > 1 else ""
+        stem, pres, back = clean(words[-1]), clean(v["aff"][2][len(pre):]), v["h"] == "back"
+        k = key(pre, stem)
+        x = out.get(k)
+        if x:
+            if x["pres"] != pres or x["back"] != back:
+                raise SystemExit(f"studio disagrees on {stem}: {pres}/{back} vs {x['pres']}/{x['back']}")
+        else:
+            x = out[k] = {"inf": v["inf"], "pre": pre, "stem": stem, "vstem": vstem_from(stem, pres),
+                          "pres": pres, "back": back, "en": v["g"], "note": "", "src": []}
+        x["src"].append("studio")
+        if v.get("bk"):
+            x["bk"], x["bn"] = v["bk"], v.get("bn", "")
     verbs = sorted(out.values(), key=lambda x: (x["stem"], x["pre"]))
     for i, x in enumerate(verbs, 1):
         x["id"] = i
-    return {"about": "Made by tools/build_verbs.py from vocab.verbs, verbLab.verbs and the worksheet. "
+    return {"about": "Made by tools/build_verbs.py from vocab.verbs, verbLab.verbs, the worksheet and the studio. "
                      "Do not edit by hand; fix the sources.", "verbs": verbs}
 
 
