@@ -178,8 +178,21 @@ def tv():
     return out
 
 
+def places():
+    """Map points for each palace: Bashkir cities + landmarks from golden_light_data.json (the
+    enhanced app's Geography room), Tatar towns from app/data/tatar/places.json."""
+    geo = read(ROOT / "app" / "data" / "bashkir" / "golden_light_data.json")["geography"]
+    bak = [{"name": c["name"], "native": c.get("bashkir", ""), "lat": c["lat"], "lon": c["lon"],
+            "kind": "landmark" if c in geo.get("landmarks", []) else "city", "icon": c.get("icon", ""),
+            "note": c.get("description") or c.get("type", "")}
+           for c in geo.get("cities", []) + geo.get("landmarks", []) if "lat" in c and "lon" in c]
+    tat = read(ROOT / "app" / "data" / "tatar" / "places.json")["places"]
+    return {"bashkir": bak, "tatar": tat}
+
+
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()], "verblab": verblab(), "tv": tv()}
+    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()], "verblab": verblab(), "tv": tv(),
+            "places": places()}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from both palaces. Do not edit by hand.\n" \
@@ -200,6 +213,10 @@ def inline_page(hosted=True):
                                            + (here / "data.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="verbs.js"></script>': "<script>\n" + (here / "verbs.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="cases.js"></script>': "<script>\n" + (here / "cases.js").read_text(encoding="utf-8") + "\n</script>",
+        '<link rel="stylesheet" href="vendor/leaflet/leaflet.css">': "<style>\n" + (here / "vendor" / "leaflet" / "leaflet.css").read_text(encoding="utf-8") + "\n</style>",
+        '<script src="vendor/leaflet/leaflet.js"></script>': "<script>\n" + (here / "vendor" / "leaflet" / "leaflet.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="map/volga-map.js"></script>': "<script>\n" + (here / "map" / "volga-map.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="map.js"></script>': "<script>\n" + (here / "map.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
     }
     for tag, inline in parts.items():
@@ -207,6 +224,28 @@ def inline_page(hosted=True):
             raise RuntimeError(f"explorer/index.html no longer has {tag!r}; update inline_page()")
         html = html.replace(tag, inline)
     return html
+
+
+def map_page(palace="bashkir"):
+    """A small self-contained page with only the offline map (Leaflet + Natural Earth outlines +
+    both palaces' places), for the Streamlit rooms. Same files as the browser app's Map tab."""
+    here = ROOT / "explorer"
+    pts = json.dumps(places(), ensure_ascii=False, sort_keys=True).replace("</", "<\\/")
+
+    def text(*p):
+        return (here.joinpath(*p)).read_text(encoding="utf-8")
+    return ("<!doctype html><html><head><meta charset='utf-8'><style>\n" + text("vendor", "leaflet", "leaflet.css") +
+            "\n" + text("style.css") + "\nbody{margin:0;background:transparent}#map{height:540px}</style></head><body>"
+            "<div id='map'></div><div class='places' id='list'></div>"
+            "<script>\n" + text("vendor", "leaflet", "leaflet.js") + "\n</script><script>\n" + text("map", "volga-map.js") +
+            "\n</script><script>\n" + text("map.js") + "\n</script><script>\nvar P = " + pts + ", H = " + json.dumps(palace) + ";\n"
+            "document.getElementById('list').innerHTML = P[H].map(function (pl, i) { var b = document.createElement('button');"
+            " b.dataset.mplace = H + ':' + i; b.textContent = (pl.icon ? pl.icon + ' ' : '') + (pl.native || pl.name) + ' · ' + pl.name;"
+            " return b.outerHTML; }).join('');\n"
+            "BashTatMap.draw(document.getElementById('map'), {palace: H, places: P});\n"
+            "document.addEventListener('click', function (e) { var t = e.target.closest('[data-say]'); if (!t || !window.speechSynthesis) return;"
+            " var u = new SpeechSynthesisUtterance(t.dataset.say); u.lang = 'ru-RU'; speechSynthesis.cancel(); speechSynthesis.speak(u); });\n"
+            "</script></body></html>")
 
 
 WEB = ROOT / "web" / "bashtat.html"

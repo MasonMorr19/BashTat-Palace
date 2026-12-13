@@ -29,7 +29,7 @@ from utils.retry import RetryConfig
 
 # BashTat repo tools: beats (syllable chunks) and the offline Explorer page
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
-from build_explorer import beats, inline_page as explorer_page, study_zip  # noqa: E402
+from build_explorer import beats, inline_page as explorer_page, map_page, study_zip  # noqa: E402
 
 # --- Audio Setup with Retry Logic ---
 try:
@@ -237,8 +237,15 @@ PALACES = {
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
-TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV")
+TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
+
+
+def offline_map(palace: str):
+    """The same offline Leaflet map as the browser app's Map tab (explorer/map.js, Natural Earth
+    outlines). Replaces st.map, whose web tiles fail behind a VPN."""
+    import streamlit.components.v1 as components
+    components.html(map_page(palace), height=640, scrolling=False)
 
 
 def current_palace() -> str:
@@ -929,6 +936,7 @@ pages = [
     "📚 The Eleven Pillars",
     "🧩 Verb Lab",
     "📗 Сәлам course",
+    "🗺️ Tatarstan map",
     "🎓 Lectures & Books",
     "📺 Tatar Mind TV",
     "🌍 World TV",
@@ -1831,51 +1839,8 @@ elif "Geography" in selected_page:
 
     with tab4:
         st.markdown("### 🗺️ Map of Bashkortostan")
-        st.markdown("*Interactive map showing cities and landmarks*")
-
-        # Create map data for Streamlit
-        try:
-            import pandas as pd
-
-            # Combine cities and landmarks for mapping
-            map_data = []
-
-            for city in cities:
-                map_data.append({
-                    'lat': city.get('lat', 54.0),
-                    'lon': city.get('lon', 56.0),
-                    'name': f"🏙️ {city.get('name', '')} ({city.get('bashkir', '')})",
-                    'type': 'city'
-                })
-
-            for landmark in landmarks:
-                map_data.append({
-                    'lat': landmark.get('lat', 54.0),
-                    'lon': landmark.get('lon', 56.0),
-                    'name': f"{landmark.get('icon', '⛰️')} {landmark.get('name', '')} ({landmark.get('bashkir', '')})",
-                    'type': 'landmark'
-                })
-
-            df = pd.DataFrame(map_data)
-
-            # Display the map
-            st.map(df, latitude='lat', longitude='lon', zoom=6)
-
-            # Legend
-            st.markdown("""
-            **Map Legend:**
-            - 🏙️ Cities
-            - ⛰️ Mountains
-            - 🎨 Cave (Shulgan-Tash)
-            - 🌊 River
-
-            *Map data: OpenStreetMap contributors*
-            """)
-
-        except ImportError:
-            st.warning("Install pandas for map functionality: `pip install pandas`")
-            st.info(f"Map would show area from {map_bounds.get('south')}° to {map_bounds.get('north')}° N, "
-                    f"{map_bounds.get('west')}° to {map_bounds.get('east')}° E")
+        st.markdown("*Cities, landmarks and rivers. Offline: no web map tiles, so it works behind a VPN. Tap a dot or a name.*")
+        offline_map("bashkir")
 
 # === PAGE: MEDIA (TV Guide, Real Russia, Transcription) ===
 elif "Media" in selected_page:
@@ -4221,6 +4186,12 @@ elif "Tatar Mind TV" in selected_page:
     st.title("📺 Tatar Mind — ТВ")
     st.markdown("*Tatar television for listening practice. Lectures, books and poems are in the Lectures & Books room.*")
     channel_room()
+
+# === PAGE: TATARSTAN MAP ===
+elif "Tatarstan map" in selected_page:
+    st.title("🗺️ Татарстан — Tatarstan map")
+    st.markdown("*Towns on the Volga and the Kama, next to Bashkortostan. Offline: no web map tiles. Tap a dot or a name.*")
+    offline_map("tatar")
 
 # === PAGE: WORLD TV ===
 elif "World TV" in selected_page:
