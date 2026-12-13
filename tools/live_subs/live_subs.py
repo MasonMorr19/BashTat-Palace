@@ -114,15 +114,28 @@ def av_blocks(src: str, realtime: bool = False):
             yield f.to_ndarray().reshape(-1).astype(np.float32)
 
 
-def url_blocks(url: str, realtime: bool = False):
-    """A live stream, reopened if it drops. realtime=True paces a video link (YouTube) at playing
-    speed; otherwise it would be read as fast as the network allows and the CPU would fall behind."""
+def url_blocks(url: str):
+    """A live stream, reopened if it drops."""
     while True:
         try:
-            yield from av_blocks(url, realtime=realtime)
+            yield from av_blocks(url)
         except Exception as e:  # noqa: BLE001
             print(f"stream dropped ({e}); reconnecting in 3 s", file=sys.stderr)
         time.sleep(3)
+
+
+def paced(blocks, clock=time.monotonic, sleep=time.sleep):
+    """Hand blocks on no faster than real time.
+
+    A video file or a YouTube link can be read much faster than it plays; unpaced, the
+    captioner falls behind and skips pieces. Live TV streams arrive in real time anyway."""
+    start, audio_s = clock(), 0.0
+    for block in blocks:
+        audio_s += len(block) / SR
+        ahead = audio_s - (clock() - start)
+        if ahead > 0:
+            sleep(ahead)
+        yield block
 
 
 class CaptureError(RuntimeError):
@@ -670,7 +683,7 @@ def main(argv=None):
             print(f"Open {tab.url} in Chrome or Edge and press Share a tab.")
             webbrowser.open(tab.url)
         else:
-            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else url_blocks(url, realtime=bool(a.youtube))
+            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else paced(url_blocks(url))
         window = None if a.no_window else Window(a.font, a.lines, a.hold, a.alpha, english=translator is not None)
         err = run_live(judge, blocks, log, window, a.delay, sink, translator)
         if tab:
