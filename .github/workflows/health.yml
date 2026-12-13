@@ -29,9 +29,14 @@ jobs:
           python3 tools/build_explorer.py --check | tee explorer.txt
           { echo ""; echo "### Explorer"; echo '```'; cat explorer.txt; echo '```'; } >> health.md
 
+      - name: Tatar Mind data matches the Tatar palace
+        run: |
+          python3 tools/build_tatar_mind.py --check | tee tatarmind.txt
+          { echo ""; echo "### Tatar Mind"; echo '```'; cat tatarmind.txt; echo '```'; } >> health.md
+
       - name: Python and JavaScript compile
         run: |
-          python3 -m compileall -q tools tests palaces streamlit_app.py
+          python3 -m compileall -q tools tests palaces app streamlit_app.py
           node --check explorer/app.js
 
       - name: Show the report
