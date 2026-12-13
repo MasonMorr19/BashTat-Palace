@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Башкортостан 24",
+  "kind": "news",
+  "description": "Regional news channel of Bashkortostan (VGTRK, Ufa).",
+  "site": "https://bashkortostan24.ru",
+  "stream": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/russia1-hd/index.m3u8",
+  "logo": "https://i.imgur.com/FQhWs1M.png",
+  "source": "MasonMorr19/IPTV lists/russia.md @280dea8",
+  "status": "listed in IPTV; play it to check"
+ },
+ {
+  "name": "БСТ (Башкирское спутниковое телевидение)",
+  "kind": "general",
+  "description": "Main Bashkir-language broadcaster: news, culture, entertainment.",
+  "site": "https://bst.tv/live",
+  "stream": "",
+  "logo": "",
+  "source": "enhanced app TV Guide",
+  "status": "website only; no stream link yet"
+ },
+ {
+  "name": "Курай ТВ",
+  "kind": "music",
+  "description": "Music and culture, traditional Bashkir arts.",
+  "site": "https://kuray.tv",
+  "stream": "",
+  "logo": "",
+  "source": "enhanced app TV Guide",
+  "status": "website only; no stream link yet"
+ },
+ {
+  "name": "Салават Юлаев ТВ",
+  "kind": "sport",
+  "description": "Hockey and regional sport.",
+  "site": "",
+  "stream": "",
+  "logo": "",
+  "source": "enhanced app TV Guide",
+  "status": "to find"
+ },
+ {
+  "name": "Тамыр",
+  "kind": "children",
+  "description": "Children's programmes in Bashkir.",
+  "site": "",
+  "stream": "",
+  "logo": "",
+  "source": "enhanced app TV Guide",
+  "status": "to find"
+ }
+]
