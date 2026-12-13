@@ -68,7 +68,7 @@ class Explorer(unittest.TestCase):
             self.assertNotIn(f'"{name}"', html, name)
         page = (ROOT / "explorer" / "index.html").read_text(encoding="utf-8")
         for line in page.splitlines():
-            if "style.css" in line or ".js" in line:
+            if ".css" in line or ".js" in line:  # inlined files
                 continue
             self.assertIn(line, html)
 

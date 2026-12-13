@@ -57,6 +57,17 @@ for the same sentence with another person, answered by the verb engine; a test c
 verb chunk against the engine; names and places made generic for this public repo). All from
 your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
 
+**Map tab (both palaces) and the Streamlit maps:** an offline map like Diwa ng Tahanan's Mapa:
+local Leaflet 1.9.4 (`explorer/vendor/leaflet/`) and Natural Earth outlines (public domain) of
+Bashkortostan, Tatarstan, their neighbours, the Volga, Kama, Agidel and other rivers and the
+reservoirs, in `explorer/map/volga-map.js` (made by `tools/build_map.py` from the downloaded
+Natural Earth files; see its header). No web tiles, so it works behind a VPN. Dots: the
+Geography room's Bashkir cities and landmarks, and Tatarstan towns in
+`app/data/tatar/places.json` (coordinates from Natural Earth populated places). The Streamlit
+Geography room (Bashkort Mind) and the new 🗺️ Tatarstan map room (Tatar Mind) show the same map
+(`build_explorer.map_page`); the old online `st.map` is gone. `tests/test_map.py` checks every
+dot lies inside its own republic and that no page asks for web tiles.
+
 It is built from `explorer/` by
 `tools/build_explorer.py` (`--check` in health); `explorer/index.html` is the
 same page split into files for editing. The same room offers an **Anki deck**

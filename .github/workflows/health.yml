@@ -50,6 +50,7 @@ jobs:
           node --check explorer/app.js
           node --check explorer/verbs.js
           node --check explorer/cases.js
+          node --check explorer/map.js
 
       - name: Show the report
         if: always()

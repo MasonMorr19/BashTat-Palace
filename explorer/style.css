@@ -58,3 +58,11 @@ h3 { margin:20px 0 10px; }
 .sent { border-left: 4px solid #b7892f; padding: 6px 10px; margin: 10px 0; background: rgba(183,137,47,.06); }
 .s-obj { background: #f0e3c4; color: #6b4a10; padding: 0 3px; border-radius: 3px; }
 .s-verb { color: #9e3b2e; font-weight: 700; }
+#map { height: min(70vh, 560px); border: 1px solid #d8d4c2; border-radius: 10px; background: #ece9df; }
+.leaflet-control-attribution { font-size: 11px; }
+.leaflet-container { font: inherit; }
+.maplabel { background: transparent; border: 0; box-shadow: none; font-weight: 700; font-size: 15px; }
+.maplabel.bashkir { color: #1f7a4d; } .maplabel.tatar { color: #b0372b; }
+.maplabel::before { display: none; }
+.mpop b { font-size: 1.25em; }
+.places { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }

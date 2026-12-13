@@ -1,0 +1,13 @@
+{
+ "about": "Hand-kept. Tatarstan towns for the offline map. Coordinates from Natural Earth populated places (ne_10m_populated_places_simple, public domain), rounded to 2 decimals. Tatar names are common Tatar forms; 'check' marks ones still to confirm in a second source.",
+ "places": [
+  {"name": "Kazan", "native": "Казан", "lat": 55.75, "lon": 49.12, "kind": "city", "note": "capital of Tatarstan, on the Volga"},
+  {"name": "Naberezhnye Chelny", "native": "Яр Чаллы", "lat": 55.70, "lon": 52.32, "kind": "city", "note": "on the Kama; KAMAZ trucks"},
+  {"name": "Nizhnekamsk", "native": "Түбән Кама", "lat": 55.64, "lon": 51.82, "kind": "city", "note": "on the Kama"},
+  {"name": "Almetyevsk", "native": "Әлмәт", "lat": 54.90, "lon": 52.32, "kind": "city", "note": "oil town in the south-east"},
+  {"name": "Zelenodolsk", "native": "Яшел Үзән", "lat": 55.84, "lon": 48.66, "kind": "city", "note": "on the Volga, west of Kazan"},
+  {"name": "Bugulma", "native": "Бөгелмә", "lat": 54.55, "lon": 52.79, "kind": "city", "note": "near the Bashkortostan border"},
+  {"name": "Chistopol", "native": "Чистай", "lat": 55.37, "lon": 50.64, "kind": "city", "note": "on the Kama"},
+  {"name": "Leninogorsk", "native": "Лениногорск", "lat": 54.60, "lon": 52.45, "kind": "city", "note": "south-east, oil fields", "check": true}
+ ]
+}

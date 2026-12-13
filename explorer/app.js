@@ -476,6 +476,15 @@
     return null;
   }
 
+  // ---- Map: offline outlines (explorer/map.js), this palace's towns and landmarks. ----
+  function viewMap(p) {
+    var own = (D.places || {})[p.id] || [];
+    return '<p class="meta">' + (p.id === "tatar" ? "Tatarstan" : "Bashkortostan") + " with its neighbours and rivers. Works offline: no web map tiles. Tap a dot or a name.</p>" +
+      '<div id="map"></div><div class="places">' + own.map(function (pl, i) {
+        return '<button data-mplace="' + p.id + ":" + i + '"><span lang="' + (p.id === "tatar" ? "tt" : "ba") + '">' + esc((pl.icon ? pl.icon + " " : "") + (pl.native || pl.name)) + "</span> · " + esc(pl.name) + "</button>";
+      }).join("") + "</div>";
+  }
+
   // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
   function viewTv(p) {
     var t = D.tv || {}, own = t[p.id] || [], world = t.world || [];
@@ -505,7 +514,7 @@
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.native) + " · " + esc(x.name) + "</button>";
     }).join("");
-    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["tv", "📺 TV"]]
+    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["map", "🗺️ Map"], ["tv", "📺 TV"]]
       .filter(function (t) { return (t[0] !== "verbs" && t[0] !== "grammar") || p.id === "tatar"; });
     if ((state.tab === "verbs" || state.tab === "grammar") && p.id !== "tatar") state.tab = "palace";
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
@@ -513,8 +522,9 @@
     }).join("");
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML =
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : state.tab === "map" ? viewMap(p) :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
+    if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), n = Object.keys(lit).length;
     document.getElementById("lanterns").textContent = n ? "🏮 " + n + " lantern" + (n > 1 ? "s" : "") + " lit across both palaces" : "No lanterns lit yet. No rush.";
     var q = document.getElementById("q");
