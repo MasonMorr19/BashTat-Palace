@@ -18,9 +18,14 @@ A verb is {stem, vstem, pres, back}:
   vstem  used before vowel-initial endings (таб); equals stem for most verbs
   pres   present 3rd person (таба, укый, эшли)
   back   True for back-vowel harmony (-а, -ы, -лар), False for front (-ә, -е, -ләр)
-  aux    optional: the indefinite-future 3sg when it is not the regular one
-         (e.g. язар, not языр). Without it, a one-syllable consonant stem is
-         marked "check" for that tense, because some take -ар/-әр.
+  aux    optional: the indefinite-future 3sg from a source (the -рга infinitive
+         of the worksheet or volvelle). Without it the rule below decides.
+
+Indefinite future ("will", future tense I): Burbiel, Tatar Grammar (Institute for
+Bible Translation, 2018) §968-969. Vowel stems -р; one-syllable stems in
+з й к м н ң п с ч ш (and у) take -ар/-әр; longer consonant stems take -ыр/-ер;
+one-syllable stems in л р т follow a word list (AR_LRT / YR_LRT); anything else
+is marked "check". Negative: бармам, бармассың, бармас, бармабыз, бармассыз, бармаслар.
 
 Run it to print a chart:  python tools/tatar_verbs.py табу
 """
@@ -46,6 +51,10 @@ TENSES = [
 ]
 PERSONS = [("Мин", "I"), ("Син", "you"), ("Ул", "he/she"),
            ("Без", "we"), ("Сез", "you all"), ("Алар", "they")]
+# Burbiel §968: one-syllable stems in л, р, т (no rule; the book's list of common verbs)
+AR_LRT = set("ат бат бет бүл ват ит йот кит көл көт сат сүт тит тот шыт эт ят өт үл үт җит".split())
+YR_LRT = set("ал бар бел бир бор бул ер кайт кал кер кил кор кыл кыр күр ор сал сул сыр сөр тор тул ур чал әйт өр үр".split())
+AR_END = set("зйкмнңпсчшщв")  # в: яу-/сау- stems written яв-, Burbiel: -au, -qu change u into v
 FUSE = {"йа": "я", "йә": "я", "йу": "ю", "йү": "ю", "йы": "е", "йе": "е"}
 
 
@@ -66,6 +75,11 @@ def vowel_final(stem: str) -> bool:
 
 def voiceless(stem: str) -> bool:
     return stem[-1] in VOICELESS
+
+
+def u_final(stem: str) -> bool:
+    """Stems ending in the vowel у/ү/ю (ку-, ю-, ту-) or the diphthong ау."""
+    return stem[-1] in "уүю"
 
 
 def syllables(stem: str) -> int:
@@ -110,8 +124,11 @@ def form(verb: dict, tense: str, person: int, negative: bool = False) -> dict:
     elif tense == "catfut":
         if negative:
             parts = [("stem", stem), ("neg", h(b, "ма", "мә")), ("tense", h(b, "ячак", "ячәк")), ("pers", pers_c(b)[person])]
-        elif vowel_final(stem):
-            parts = [("stem", stem), ("tense", h(b, "ячак", "ячәк")), ("pers", pers_c(b)[person])]
+        elif u_final(stem):  # Burbiel §971: ю- -> юачак, ку- -> куачак, сау- -> савачак
+            s, t = (stem[:-1] + "в" if stem.endswith(("ау", "әү")) else stem), h(b, "ачак", "әчәк")
+            parts = [("stem", s), ("tense", t), ("pers", pers_c(b)[person])]
+        elif vowel_final(vstem):  # укы- -> укыячак; йөр(е)- -> йөреячәк
+            parts = [("stem", vstem), ("tense", h(b, "ячак", "ячәк")), ("pers", pers_c(b)[person])]
         else:
             s, t = fuse(vstem, h(b, "ачак", "әчәк"))
             parts = [("stem", s), ("tense", t), ("pers", pers_c(b)[person])]
@@ -129,12 +146,9 @@ def form(verb: dict, tense: str, person: int, negative: bool = False) -> dict:
             base = verb["aux"]  # e.g. язар: stem part + marker
             s = base[:len(vstem)] if base.startswith(vstem) else base[:-2]
             parts = [("stem", s), ("tense", base[len(s):]), ("pers", pers_c(b)[person])]
-        elif vowel_final(stem):
-            parts = [("stem", stem), ("tense", "р"), ("pers", pers_c(b)[person])]
         else:
-            s, t = fuse(vstem, h(b, "ыр", "ер"))
+            s, t, check = will_stem(stem, vstem, b)
             parts = [("stem", s), ("tense", t), ("pers", pers_c(b)[person])]
-            check = syllables(stem) == 1
     elif tense == "cond":
         neg = [("neg", h(b, "ма", "мә"))] if negative else []
         parts = [("stem", stem)] + neg + [("tense", h(b, "са", "сә")), ("pers", pers_b(b)[person])]
@@ -146,8 +160,8 @@ def form(verb: dict, tense: str, person: int, negative: bool = False) -> dict:
             parts = [("stem", stem), ("neg", h(b, "ма", "мә"))] + ([("pers", h(b, "гыз", "гез"))] if plural else [])
         elif not plural:
             parts = [("stem", stem)]
-        elif vowel_final(stem):
-            parts = [("stem", stem), ("pers", h(b, "гыз", "гез"))]
+        elif vowel_final(vstem):
+            parts = [("stem", vstem), ("pers", h(b, "гыз", "гез"))]
         else:
             s, t = fuse(vstem, h(b, "ыгыз", "егез"))
             parts = [("stem", s), ("pers", t)]
@@ -157,6 +171,29 @@ def form(verb: dict, tense: str, person: int, negative: bool = False) -> dict:
         parts = [("pre", verb["pre"])] + parts  # сатып ал-, ял ит-: the first word never changes
     parts = [(k, t) for k, t in parts if t]
     return {"form": "".join(t for _, t in parts), "parts": parts, "check": check}
+
+
+def will_stem(stem: str, vstem: str, b: bool) -> tuple[str, str, bool]:
+    """(stem piece, marker, check) for the indefinite future by Burbiel's rule."""
+    one = syllables(stem) == 1
+    last = stem[-1]
+    if not vowel_final(stem) and vowel_final(vstem):  # йөр(е)- -> йөрер
+        return vstem, "р", False
+    if vowel_final(stem):
+        if one and last == "и":  # ки- -> кияр
+            return stem, "яр", False
+        if one and last in "уүю" and len(stem) <= 2:  # ку- -> куар, ю- -> юар
+            return stem, h(b, "ар", "әр"), False
+        if one and stem.endswith(("ау", "әү")):  # сау- -> савар
+            return stem[:-1] + "в", h(b, "ар", "әр"), False
+        return stem, "р", False
+    if one and (last in AR_END or stem in AR_LRT):
+        return (*fuse(vstem, h(b, "ар", "әр")), False)
+    if one and stem not in YR_LRT and last in "лрт":
+        return (*fuse(vstem, h(b, "ыр", "ер")), True)  # not in the book's list: check
+    if one and last not in "лрт":
+        return (*fuse(vstem, h(b, "ыр", "ер")), True)
+    return (*fuse(vstem, h(b, "ыр", "ер")), False)
 
 
 def chart(verb: dict, negative: bool = False) -> dict:

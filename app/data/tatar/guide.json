@@ -1,5 +1,5 @@
 {
- "about": "From the user's OWN study notes: Tatar Super Study Guide (weeks 1-2) and the Present-Tense Studio, copied 2026-12-13 (user confirmed they are their own notes). Hand-kept: edit here. Bashkir bridge lines are the user's notes, not yet checked in two sources.",
+ "about": "From the user's OWN study notes: Tatar Super Study Guide (weeks 1-2) and the Present-Tense Studio, copied 2026-12-13 (user confirmed they are their own notes). Hand-kept: edit here. Bashkir bridge lines are the user's notes, not yet checked in two sources. Added 2026-12-13 (second batch): the Verb Volvelle's 31 verbs, the newer Master Conjugation Worksheet's 66 verbs and 30 compound verbs, and the Case Volvelle's stems.",
  "pronounCases": [
   {
    "case": "Nominative",
@@ -2167,5 +2167,1289 @@
    "pl": "кайтыгыз",
    "negpl": "кайтмагыз"
   }
+ ],
+ "volvelleVerbs": [
+  {
+   "inf": "бару",
+   "stem": "бар",
+   "vstem": "бар",
+   "pres": "бара",
+   "back": true,
+   "imp": [
+    "бар",
+    "барыгыз"
+   ],
+   "inf2": "барырга",
+   "en": "to go"
+  },
+  {
+   "inf": "килү",
+   "stem": "кил",
+   "vstem": "кил",
+   "pres": "килә",
+   "back": false,
+   "imp": [
+    "кил",
+    "килегез"
+   ],
+   "inf2": "килергә",
+   "en": "to come"
+  },
+  {
+   "inf": "йөрү",
+   "stem": "йөр",
+   "vstem": "йөр",
+   "pres": "йөри",
+   "back": false,
+   "imp": [
+    "йөр",
+    "йөрегез"
+   ],
+   "inf2": "йөрергә",
+   "en": "to walk about"
+  },
+  {
+   "inf": "йөгерү",
+   "stem": "йөгер",
+   "vstem": "йөгер",
+   "pres": "йөгерә",
+   "back": false,
+   "imp": [
+    "йөгер",
+    "йөгерегез"
+   ],
+   "inf2": "йөгерергә",
+   "en": "to run"
+  },
+  {
+   "inf": "ашау",
+   "stem": "аша",
+   "vstem": "аша",
+   "pres": "ашый",
+   "back": true,
+   "imp": [
+    "аша",
+    "ашагыз"
+   ],
+   "inf2": "ашарга",
+   "en": "to eat"
+  },
+  {
+   "inf": "эчү",
+   "stem": "эч",
+   "vstem": "эч",
+   "pres": "эчә",
+   "back": false,
+   "imp": [
+    "эч",
+    "эчегез"
+   ],
+   "inf2": "эчәргә",
+   "en": "to drink"
+  },
+  {
+   "inf": "йоклау",
+   "stem": "йокла",
+   "vstem": "йокла",
+   "pres": "йоклый",
+   "back": true,
+   "imp": [
+    "йокла",
+    "йоклагыз"
+   ],
+   "inf2": "йокларга",
+   "en": "to sleep"
+  },
+  {
+   "inf": "уяну",
+   "stem": "уян",
+   "vstem": "уян",
+   "pres": "уяна",
+   "back": true,
+   "imp": [
+    "уян",
+    "уяныгыз"
+   ],
+   "inf2": "уянырга",
+   "en": "to wake up"
+  },
+  {
+   "inf": "уку",
+   "stem": "укы",
+   "vstem": "укы",
+   "pres": "укый",
+   "back": true,
+   "imp": [
+    "укы",
+    "укыгыз"
+   ],
+   "inf2": "укырга",
+   "en": "to read / study"
+  },
+  {
+   "inf": "язу",
+   "stem": "яз",
+   "vstem": "яз",
+   "pres": "яза",
+   "back": true,
+   "imp": [
+    "яз",
+    "языгыз"
+   ],
+   "inf2": "язарга",
+   "en": "to write"
+  },
+  {
+   "inf": "эшләү",
+   "stem": "эшлә",
+   "vstem": "эшлә",
+   "pres": "эшли",
+   "back": false,
+   "imp": [
+    "эшлә",
+    "эшләгез"
+   ],
+   "inf2": "эшләргә",
+   "en": "to work"
+  },
+  {
+   "inf": "уйнау",
+   "stem": "уйна",
+   "vstem": "уйна",
+   "pres": "уйный",
+   "back": true,
+   "imp": [
+    "уйна",
+    "уйнагыз"
+   ],
+   "inf2": "уйнарга",
+   "en": "to play"
+  },
+  {
+   "inf": "сөйләшү",
+   "stem": "сөйләш",
+   "vstem": "сөйләш",
+   "pres": "сөйләшә",
+   "back": false,
+   "imp": [
+    "сөйләш",
+    "сөйләшегез"
+   ],
+   "inf2": "сөйләшергә",
+   "en": "to converse"
+  },
+  {
+   "inf": "тыңлау",
+   "stem": "тыңла",
+   "vstem": "тыңла",
+   "pres": "тыңлый",
+   "back": true,
+   "imp": [
+    "тыңла",
+    "тыңлагыз"
+   ],
+   "inf2": "тыңларга",
+   "en": "to listen"
+  },
+  {
+   "inf": "карау",
+   "stem": "кара",
+   "vstem": "кара",
+   "pres": "карый",
+   "back": true,
+   "imp": [
+    "кара",
+    "карагыз"
+   ],
+   "inf2": "карарга",
+   "en": "to look / watch"
+  },
+  {
+   "inf": "күрү",
+   "stem": "күр",
+   "vstem": "күр",
+   "pres": "күрә",
+   "back": false,
+   "imp": [
+    "күр",
+    "күрегез"
+   ],
+   "inf2": "күрергә",
+   "en": "to see"
+  },
+  {
+   "inf": "белү",
+   "stem": "бел",
+   "vstem": "бел",
+   "pres": "белә",
+   "back": false,
+   "imp": [
+    "бел",
+    "белегез"
+   ],
+   "inf2": "белергә",
+   "en": "to know"
+  },
+  {
+   "inf": "аңлау",
+   "stem": "аңла",
+   "vstem": "аңла",
+   "pres": "аңлый",
+   "back": true,
+   "imp": [
+    "аңла",
+    "аңлагыз"
+   ],
+   "inf2": "аңларга",
+   "en": "to understand"
+  },
+  {
+   "inf": "сатып алу",
+   "pre": "сатып ",
+   "stem": "ал",
+   "vstem": "ал",
+   "pres": "ала",
+   "back": true,
+   "imp": [
+    "сатып ал",
+    "сатып алыгыз"
+   ],
+   "inf2": "сатып алырга",
+   "en": "to buy"
+  },
+  {
+   "inf": "сату",
+   "stem": "сат",
+   "vstem": "сат",
+   "pres": "сата",
+   "back": true,
+   "imp": [
+    "сат",
+    "сатыгыз"
+   ],
+   "inf2": "сатарга",
+   "en": "to sell"
+  },
+  {
+   "inf": "бирү",
+   "stem": "бир",
+   "vstem": "бир",
+   "pres": "бирә",
+   "back": false,
+   "imp": [
+    "бир",
+    "бирегез"
+   ],
+   "inf2": "бирергә",
+   "en": "to give"
+  },
+  {
+   "inf": "алу",
+   "stem": "ал",
+   "vstem": "ал",
+   "pres": "ала",
+   "back": true,
+   "imp": [
+    "ал",
+    "алыгыз"
+   ],
+   "inf2": "алырга",
+   "en": "to take / get"
+  },
+  {
+   "inf": "ачу",
+   "stem": "ач",
+   "vstem": "ач",
+   "pres": "ача",
+   "back": true,
+   "imp": [
+    "ач",
+    "ачыгыз"
+   ],
+   "inf2": "ачарга",
+   "en": "to open"
+  },
+  {
+   "inf": "ябу",
+   "stem": "яп",
+   "vstem": "яб",
+   "pres": "яба",
+   "back": true,
+   "imp": [
+    "яп",
+    "ябыгыз"
+   ],
+   "inf2": "ябарга",
+   "en": "to close"
+  },
+  {
+   "inf": "утыру",
+   "stem": "утыр",
+   "vstem": "утыр",
+   "pres": "утыра",
+   "back": true,
+   "imp": [
+    "утыр",
+    "утырыгыз"
+   ],
+   "inf2": "утырырга",
+   "en": "to sit"
+  },
+  {
+   "inf": "басу",
+   "stem": "бас",
+   "vstem": "бас",
+   "pres": "баса",
+   "back": true,
+   "imp": [
+    "бас",
+    "басыгыз"
+   ],
+   "inf2": "басарга",
+   "en": "to stand / press"
+  },
+  {
+   "inf": "тору",
+   "stem": "тор",
+   "vstem": "тор",
+   "pres": "тора",
+   "back": true,
+   "imp": [
+    "тор",
+    "торыгыз"
+   ],
+   "inf2": "торырга",
+   "en": "to get up / reside"
+  },
+  {
+   "inf": "керү",
+   "stem": "кер",
+   "vstem": "кер",
+   "pres": "керә",
+   "back": false,
+   "imp": [
+    "кер",
+    "керегез"
+   ],
+   "inf2": "керергә",
+   "en": "to enter"
+  },
+  {
+   "inf": "чыгу",
+   "stem": "чык",
+   "vstem": "чыг",
+   "pres": "чыга",
+   "back": true,
+   "imp": [
+    "чык",
+    "чыгыгыз"
+   ],
+   "inf2": "чыгарга",
+   "en": "to exit"
+  },
+  {
+   "inf": "кайту",
+   "stem": "кайт",
+   "vstem": "кайт",
+   "pres": "кайта",
+   "back": true,
+   "imp": [
+    "кайт",
+    "кайтыгыз"
+   ],
+   "inf2": "кайтырга",
+   "en": "to return"
+  },
+  {
+   "inf": "ярату",
+   "stem": "ярат",
+   "vstem": "ярат",
+   "pres": "ярата",
+   "back": true,
+   "imp": [
+    "ярат",
+    "яратыгыз"
+   ],
+   "inf2": "яратырга",
+   "en": "to love"
+  }
+ ],
+ "worksheetVerbs": [
+  {
+   "cat": "Core",
+   "s": "бул",
+   "u": "була",
+   "en": "to be / become",
+   "h": "b"
+  },
+  {
+   "cat": "Core",
+   "s": "бар",
+   "u": "бара",
+   "en": "to go",
+   "h": "b"
+  },
+  {
+   "cat": "Core",
+   "s": "кил",
+   "u": "килә",
+   "en": "to come",
+   "h": "f"
+  },
+  {
+   "cat": "Core",
+   "s": "кит",
+   "u": "китә",
+   "en": "to leave / go away",
+   "h": "f"
+  },
+  {
+   "cat": "Core",
+   "s": "бир",
+   "u": "бирә",
+   "en": "to give",
+   "h": "f"
+  },
+  {
+   "cat": "Core",
+   "s": "ал",
+   "u": "ала",
+   "en": "to take / get",
+   "h": "b"
+  },
+  {
+   "cat": "Core",
+   "s": "эшлә",
+   "u": "эшли",
+   "en": "to work / do",
+   "h": "f"
+  },
+  {
+   "cat": "Core",
+   "s": "яса",
+   "u": "ясый",
+   "en": "to make / do",
+   "h": "b"
+  },
+  {
+   "cat": "Core",
+   "s": "куй",
+   "u": "куя",
+   "en": "to put / place",
+   "h": "b"
+  },
+  {
+   "cat": "Core",
+   "s": "кал",
+   "u": "кала",
+   "en": "to stay / remain",
+   "h": "b"
+  },
+  {
+   "cat": "Motion",
+   "s": "йөгер",
+   "u": "йөгерә",
+   "en": "to run",
+   "h": "f"
+  },
+  {
+   "cat": "Motion",
+   "s": "йөр",
+   "u": "йөри",
+   "en": "to walk / go around",
+   "h": "f",
+   "note": "Irregular present: йөр<b>и</b>, not *йөрә."
+  },
+  {
+   "cat": "Motion",
+   "s": "чап",
+   "u": "чаба",
+   "en": "to run / dash",
+   "h": "b",
+   "alt": "чап→чаба"
+  },
+  {
+   "cat": "Motion",
+   "s": "оч",
+   "u": "оча",
+   "en": "to fly",
+   "h": "b"
+  },
+  {
+   "cat": "Motion",
+   "s": "йөз",
+   "u": "йөзә",
+   "en": "to swim",
+   "h": "f"
+  },
+  {
+   "cat": "Motion",
+   "s": "сикер",
+   "u": "сикерә",
+   "en": "to jump",
+   "h": "f"
+  },
+  {
+   "cat": "Motion",
+   "s": "кер",
+   "u": "керә",
+   "en": "to enter / go in",
+   "h": "f"
+  },
+  {
+   "cat": "Motion",
+   "s": "чык",
+   "u": "чыга",
+   "en": "to exit / go out",
+   "h": "b",
+   "alt": "чык→чыга"
+  },
+  {
+   "cat": "Motion",
+   "s": "мен",
+   "u": "менә",
+   "en": "to climb / board",
+   "h": "f"
+  },
+  {
+   "cat": "Motion",
+   "s": "төш",
+   "u": "төшә",
+   "en": "to descend / get off",
+   "h": "f"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "әйт",
+   "u": "әйтә",
+   "en": "to say",
+   "h": "f"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "сөйлә",
+   "u": "сөйли",
+   "en": "to tell / speak",
+   "h": "f"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "сора",
+   "u": "сорый",
+   "en": "to ask",
+   "h": "b"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "бел",
+   "u": "белә",
+   "en": "to know",
+   "h": "f"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "уйла",
+   "u": "уйлый",
+   "en": "to think",
+   "h": "b"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "аңла",
+   "u": "аңлый",
+   "en": "to understand",
+   "h": "b"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "укы",
+   "u": "укый",
+   "en": "to read / study",
+   "h": "b"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "яз",
+   "u": "яза",
+   "en": "to write",
+   "h": "b"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "оныт",
+   "u": "оныта",
+   "en": "to forget",
+   "h": "b"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "хәтерлә",
+   "u": "хәтерли",
+   "en": "to remember",
+   "h": "f"
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "сөйләш",
+   "u": "сөйләшә",
+   "en": "to talk / converse",
+   "h": "f",
+   "note": "Reciprocal stem (-ш): conjugates like one verb. Takes белән “with”."
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "таныш",
+   "u": "таныша",
+   "en": "to meet / get acquainted",
+   "h": "b",
+   "note": "Reciprocal stem; takes белән “with”."
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "исәнләш",
+   "u": "исәнләшә",
+   "en": "to greet / say hello",
+   "h": "f",
+   "note": "Reciprocal stem."
+  },
+  {
+   "cat": "Speech & mind",
+   "s": "саубуллаш",
+   "u": "саубуллаша",
+   "en": "to say goodbye",
+   "h": "b",
+   "note": "Reciprocal stem."
+  },
+  {
+   "cat": "Perception",
+   "s": "кара",
+   "u": "карый",
+   "en": "to look / watch",
+   "h": "b"
+  },
+  {
+   "cat": "Perception",
+   "s": "күр",
+   "u": "күрә",
+   "en": "to see",
+   "h": "f"
+  },
+  {
+   "cat": "Perception",
+   "s": "ишет",
+   "u": "ишетә",
+   "en": "to hear",
+   "h": "f"
+  },
+  {
+   "cat": "Perception",
+   "s": "тыңла",
+   "u": "тыңлый",
+   "en": "to listen",
+   "h": "b"
+  },
+  {
+   "cat": "Perception",
+   "s": "сиз",
+   "u": "сизә",
+   "en": "to feel / sense",
+   "h": "f"
+  },
+  {
+   "cat": "Perception",
+   "s": "тап",
+   "u": "таба",
+   "en": "to find",
+   "h": "b",
+   "alt": "тап→таба"
+  },
+  {
+   "cat": "Perception",
+   "s": "эзлә",
+   "u": "эзли",
+   "en": "to search for",
+   "h": "f"
+  },
+  {
+   "cat": "Daily life",
+   "s": "аша",
+   "u": "ашый",
+   "en": "to eat",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "эч",
+   "u": "эчә",
+   "en": "to drink",
+   "h": "f"
+  },
+  {
+   "cat": "Daily life",
+   "s": "йокла",
+   "u": "йоклый",
+   "en": "to sleep",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "уян",
+   "u": "уяна",
+   "en": "to wake up",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "тор",
+   "u": "тора",
+   "en": "to stand / get up",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "утыр",
+   "u": "утыра",
+   "en": "to sit",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "ят",
+   "u": "ята",
+   "en": "to lie down",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "ки",
+   "u": "кия",
+   "en": "to wear / put on",
+   "h": "f"
+  },
+  {
+   "cat": "Daily life",
+   "s": "ю",
+   "u": "юа",
+   "en": "to wash",
+   "h": "b"
+  },
+  {
+   "cat": "Daily life",
+   "s": "пешер",
+   "u": "пешерә",
+   "en": "to cook",
+   "h": "f"
+  },
+  {
+   "cat": "Daily life",
+   "s": "уйна",
+   "u": "уйный",
+   "en": "to play",
+   "h": "b"
+  },
+  {
+   "cat": "Begin · end · stay",
+   "s": "башла",
+   "u": "башлый",
+   "en": "to begin / start",
+   "h": "b"
+  },
+  {
+   "cat": "Begin · end · stay",
+   "s": "бетер",
+   "u": "бетерә",
+   "en": "to finish (sth)",
+   "h": "f"
+  },
+  {
+   "cat": "Begin · end · stay",
+   "s": "бет",
+   "u": "бетә",
+   "en": "to end / run out",
+   "h": "f"
+  },
+  {
+   "cat": "Begin · end · stay",
+   "s": "тукта",
+   "u": "туктый",
+   "en": "to stop (oneself)",
+   "h": "b"
+  },
+  {
+   "cat": "Begin · end · stay",
+   "s": "туктат",
+   "u": "туктата",
+   "en": "to stop (sth)",
+   "h": "b"
+  },
+  {
+   "cat": "Begin · end · stay",
+   "s": "көт",
+   "u": "көтә",
+   "en": "to wait",
+   "h": "f"
+  },
+  {
+   "cat": "Feelings",
+   "s": "ярат",
+   "u": "ярата",
+   "en": "to love / like",
+   "h": "b"
+  },
+  {
+   "cat": "Feelings",
+   "s": "сөй",
+   "u": "сөя",
+   "en": "to love (deeply)",
+   "h": "f"
+  },
+  {
+   "cat": "Feelings",
+   "s": "көл",
+   "u": "көлә",
+   "en": "to laugh",
+   "h": "f"
+  },
+  {
+   "cat": "Feelings",
+   "s": "ела",
+   "u": "елый",
+   "en": "to cry",
+   "h": "b"
+  },
+  {
+   "cat": "Feelings",
+   "s": "сагын",
+   "u": "сагына",
+   "en": "to miss / long for",
+   "h": "b"
+  },
+  {
+   "cat": "Feelings",
+   "s": "курык",
+   "u": "курка",
+   "en": "to fear / be afraid",
+   "h": "b",
+   "alt": "курык→курка"
+  },
+  {
+   "cat": "Feelings",
+   "s": "елмай",
+   "u": "елмая",
+   "en": "to smile",
+   "h": "b",
+   "note": "Glide stem (-й): елмай→елмая. Some speakers shorten the negative."
+  },
+  {
+   "cat": "Feelings",
+   "s": "шатлан",
+   "u": "шатлана",
+   "en": "to be glad / rejoice",
+   "h": "b"
+  }
+ ],
+ "compounds": [
+  {
+   "cat": "Compound · phrasal",
+   "pre": "йоклап ",
+   "s": "кит",
+   "u": "китә",
+   "h": "f",
+   "en": "to fall asleep",
+   "gloss": "sleeping + go-away",
+   "ctype": "① converb + кит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "уянып ",
+   "s": "кит",
+   "u": "китә",
+   "h": "f",
+   "en": "to wake up (suddenly)",
+   "gloss": "waking + go-away",
+   "ctype": "① converb + кит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "чыгып ",
+   "s": "кит",
+   "u": "китә",
+   "h": "f",
+   "en": "to head out / leave",
+   "gloss": "exiting + go-away",
+   "ctype": "① converb + кит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "кереп ",
+   "s": "кил",
+   "u": "килә",
+   "h": "f",
+   "en": "to drop in / come by",
+   "gloss": "entering + come",
+   "ctype": "① converb + кил-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "барып ",
+   "s": "кил",
+   "u": "килә",
+   "h": "f",
+   "en": "to run an errand (go & return)",
+   "gloss": "going + come",
+   "ctype": "① converb + кил-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "алып ",
+   "s": "кил",
+   "u": "килә",
+   "h": "f",
+   "en": "to bring (toward)",
+   "gloss": "taking + come",
+   "ctype": "① converb + кил-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "алып ",
+   "s": "бар",
+   "u": "бара",
+   "h": "b",
+   "en": "to take / carry / lead",
+   "gloss": "taking + go",
+   "ctype": "① converb + бар-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "алып ",
+   "s": "кит",
+   "u": "китә",
+   "h": "f",
+   "en": "to take away",
+   "gloss": "taking + go-away",
+   "ctype": "① converb + кит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "көлеп ",
+   "s": "җибәр",
+   "u": "җибәрә",
+   "h": "f",
+   "en": "to burst out laughing",
+   "gloss": "laughing + send",
+   "ctype": "① converb + җибәр- (sudden)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "елап ",
+   "s": "җибәр",
+   "u": "җибәрә",
+   "h": "f",
+   "en": "to burst into tears",
+   "gloss": "crying + send",
+   "ctype": "① converb + җибәр- (sudden)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "башлап ",
+   "s": "җибәр",
+   "u": "җибәрә",
+   "h": "f",
+   "en": "to start off / kick off",
+   "gloss": "starting + send",
+   "ctype": "① converb + җибәр- (sudden)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "укып ",
+   "s": "бетер",
+   "u": "бетерә",
+   "h": "f",
+   "en": "to finish reading",
+   "gloss": "reading + finish",
+   "ctype": "① converb + бетер- (completive)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "эшләп ",
+   "s": "бетер",
+   "u": "бетерә",
+   "h": "f",
+   "en": "to finish (a job)",
+   "gloss": "working + finish",
+   "ctype": "① converb + бетер- (completive)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "язып ",
+   "s": "куй",
+   "u": "куя",
+   "h": "b",
+   "en": "to jot down / note",
+   "gloss": "writing + put",
+   "ctype": "① converb + куй- (for later)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "ашап ",
+   "s": "ал",
+   "u": "ала",
+   "h": "b",
+   "en": "to grab a bite",
+   "gloss": "eating + take",
+   "ctype": "① converb + ал- (quick/self)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "укып ",
+   "s": "утыр",
+   "u": "утыра",
+   "h": "b",
+   "en": "to be reading (seated)",
+   "gloss": "reading + sit",
+   "ctype": "① converb + утыр- (continuous)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "көтеп ",
+   "s": "тор",
+   "u": "тора",
+   "h": "b",
+   "en": "to wait around",
+   "gloss": "waiting + stand",
+   "ctype": "① converb + тор- (continuous)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "карап ",
+   "s": "тор",
+   "u": "тора",
+   "h": "b",
+   "en": "to watch / look on",
+   "gloss": "looking + stand",
+   "ctype": "① converb + тор- (continuous)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "уйлап ",
+   "s": "тап",
+   "u": "таба",
+   "h": "b",
+   "en": "to figure out / invent",
+   "gloss": "thinking + find",
+   "ctype": "① converb + тап- (taba, voicing)"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "ял ",
+   "s": "ит",
+   "u": "итә",
+   "h": "f",
+   "en": "to rest / take a break",
+   "gloss": "rest + do",
+   "ctype": "② noun + ит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "ярдәм ",
+   "s": "ит",
+   "u": "итә",
+   "h": "f",
+   "en": "to help",
+   "gloss": "help + do",
+   "ctype": "② noun + ит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "сәяхәт ",
+   "s": "ит",
+   "u": "итә",
+   "h": "f",
+   "en": "to travel",
+   "gloss": "journey + do",
+   "ctype": "② noun + ит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "тәрҗемә ",
+   "s": "ит",
+   "u": "итә",
+   "h": "f",
+   "en": "to translate",
+   "gloss": "translation + do",
+   "ctype": "② noun + ит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "дәвам ",
+   "s": "ит",
+   "u": "итә",
+   "h": "f",
+   "en": "to continue",
+   "gloss": "continuation + do",
+   "ctype": "② noun + ит-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "рәхмәт ",
+   "s": "әйт",
+   "u": "әйтә",
+   "h": "f",
+   "en": "to thank",
+   "gloss": "thanks + say",
+   "ctype": "② noun + әйт-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "кул ",
+   "s": "бир",
+   "u": "бирә",
+   "h": "f",
+   "en": "to lend a hand / shake hands",
+   "gloss": "hand + give",
+   "ctype": "② noun + бир-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "сатып ",
+   "s": "ал",
+   "u": "ала",
+   "h": "b",
+   "en": "to buy",
+   "gloss": "selling + take",
+   "ctype": "② fixed phrase + ал-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "аш ",
+   "s": "пешер",
+   "u": "пешерә",
+   "h": "f",
+   "en": "to cook (a meal)",
+   "gloss": "food + cook",
+   "ctype": "② noun + пешер-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "йокларга ",
+   "s": "ят",
+   "u": "ята",
+   "h": "b",
+   "en": "to go to bed",
+   "gloss": "to-sleep + lie-down",
+   "ctype": "③ infinitive + ят-"
+  },
+  {
+   "cat": "Compound · phrasal",
+   "pre": "ашарга ",
+   "s": "утыр",
+   "u": "утыра",
+   "h": "b",
+   "en": "to sit down to eat",
+   "gloss": "to-eat + sit",
+   "ctype": "③ infinitive + утыр-"
+  }
+ ],
+ "caseStems": [
+  {
+   "s": "Казан",
+   "en": "Kazan"
+  },
+  {
+   "s": "Уфа",
+   "en": "Ufa"
+  },
+  {
+   "s": "китап",
+   "en": "book"
+  },
+  {
+   "s": "авыл",
+   "en": "village"
+  },
+  {
+   "s": "су",
+   "en": "water"
+  },
+  {
+   "s": "Кремль",
+   "en": "Kremlin"
+  },
+  {
+   "s": "мәктәп",
+   "en": "school"
+  },
+  {
+   "s": "өй",
+   "en": "house"
+  },
+  {
+   "s": "чәкчәк",
+   "en": "chak-chak"
+  },
+  {
+   "s": "дәфтәр",
+   "en": "notebook"
+  },
+  {
+   "s": "көн",
+   "en": "day"
+  },
+  {
+   "s": "эш",
+   "en": "work"
+  }
+ ],
+ "caseNames": [
+  {
+   "key": "nom",
+   "tt": "Баш килеш",
+   "en": "Nominative",
+   "q": "Кем? / Нәрсә?",
+   "qen": "who / what"
+  },
+  {
+   "key": "gen",
+   "tt": "Иялек килеше",
+   "en": "Genitive",
+   "q": "Кемнең?",
+   "qen": "whose / of"
+  },
+  {
+   "key": "dat",
+   "tt": "Юнәлеш килеше",
+   "en": "Dative",
+   "q": "Кая? / Кемгә?",
+   "qen": "to / toward"
+  },
+  {
+   "key": "acc",
+   "tt": "Төшем килеше",
+   "en": "Accusative",
+   "q": "Кемне?",
+   "qen": "whom (the object)"
+  },
+  {
+   "key": "loc",
+   "tt": "Урын-вакыт",
+   "en": "Locative",
+   "q": "Кайда?",
+   "qen": "at / in / on"
+  },
+  {
+   "key": "abl",
+   "tt": "Чыгыш килеше",
+   "en": "Ablative",
+   "q": "Кайдан?",
+   "qen": "from"
+  }
+ ],
+ "russianLoans": [
+  "Индианаполис",
+  "Конгресс",
+  "Ноутбук",
+  "Принтер",
+  "Университет",
+  "университет"
  ]
 }

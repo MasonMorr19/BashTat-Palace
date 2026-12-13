@@ -6,6 +6,9 @@ Sources (all already in this repo):
   palaces/tatar/tatar_db.json  verbLab.verbs mnemonic pegs: kw, sc, pron (one stem only)
   app/data/tatar/worksheet_verbs.json        the worksheet's 58 verbs with -рга infinitives
   app/data/tatar/guide.json studioVerbs      the Present-Tense Studio's 35 verbs (+ Bashkir bridge notes)
+  app/data/tatar/guide.json volvelleVerbs    the Verb Volvelle's 31 verbs (-рга infinitive = 'will' stem)
+  app/data/tatar/guide.json worksheetVerbs   the newer worksheet's 66 verbs
+  app/data/tatar/guide.json compounds        its 30 compound verbs (converb + кит-/кил-/җибәр-..., with gloss)
 
 The -рга infinitive gives the 'will' (indefinite future) stem: табарга -> табар,
 булырга -> булыр. That settles the -ар/-ыр question for those verbs.
@@ -28,7 +31,9 @@ WS = ROOT / "app" / "data" / "tatar" / "worksheet_verbs.json"
 GUIDE = ROOT / "app" / "data" / "tatar" / "guide.json"
 OUT = ROOT / "app" / "data" / "tatar" / "verbs.json"
 # Known slips in the sources, fixed here so the source files stay byte-for-byte imports.
-FIXES = {"онытa": "оныта"}  # Latin "a" typed inside a Cyrillic word (vocab.verbs оныту)
+FIXES = {"онытa": "оныта"}
+# 'Will' stems where a source disagrees with Burbiel, Tatar Grammar §968 (the book's list wins):
+AUX_FIXES = {"ятыр": "ятар"}  # worksheet ятырга; Burbiel lists ят- -> ятар  # Latin "a" typed inside a Cyrillic word (vocab.verbs оныту)
 
 
 def clean(s: str) -> str:
@@ -42,6 +47,10 @@ def clean(s: str) -> str:
 def vstem_from(stem: str, pres: str) -> str:
     if stem[-1] in VOWELS:
         return stem
+    if pres == stem + "и":  # йөр- / йөри: the hidden stem is йөре- (Burbiel §971: йөреячәк)
+        return stem + "е"
+    if pres == stem + "ый":
+        return stem + "ы"
     if pres.endswith("я"):
         return pres[:-1] + "й"
     return pres[:-1]
@@ -67,6 +76,8 @@ def build() -> dict:
         vst = clean(v["vstem"])
         if stem.endswith("й") and vst == stem[:-1]:
             vst = stem  # the engine writes й+а as я itself
+        if vst == stem:
+            vst = vstem_from(stem, pres)
         out[key(pre, stem)] = {"inf": inf, "pre": pre, "stem": stem, "vstem": vst, "pres": pres,
                                "back": bool(v["back"]), "en": v["en"], "note": v.get("note", ""),
                                "src": ["vocab"]}
@@ -100,7 +111,7 @@ def build() -> dict:
         rga = v["inf"][len(pre):]
         if not rga.endswith(("га", "гә")):
             raise SystemExit(f"worksheet infinitive {v['inf']!r} does not end in -га/-гә")
-        x["aux"] = rga[:-2]
+        x["aux"] = AUX_FIXES.get(rga[:-2], rga[:-2])
     for v in json.loads(GUIDE.read_text(encoding="utf-8"))["studioVerbs"]:
         words = v["r"].split(" ")
         pre = " ".join(words[:-1]) + " " if len(words) > 1 else ""
@@ -116,10 +127,42 @@ def build() -> dict:
         x["src"].append("studio")
         if v.get("bk"):
             x["bk"], x["bn"] = v["bk"], v.get("bn", "")
+    g = json.loads(GUIDE.read_text(encoding="utf-8"))
+
+    def merge(src, pre, stem, pres, back, en, extra):
+        k = key(pre, stem)
+        x = out.get(k)
+        if x:
+            if x["pres"] != pres or x["back"] != back:
+                raise SystemExit(f"{src} disagrees on {pre}{stem}: {pres}/{back} vs {x['pres']}/{x['back']}")
+        else:
+            x = out[k] = {"inf": pre + infinitive(stem, back), "pre": pre, "stem": stem,
+                          "vstem": vstem_from(stem, pres), "pres": pres, "back": back, "en": en, "note": "", "src": []}
+        if src not in x["src"]:
+            x["src"].append(src)
+        for kk, vv in extra.items():
+            x.setdefault(kk, vv)
+        return x
+
+    for v in g["volvelleVerbs"]:
+        pre = v.get("pre", "")
+        x = merge("volvelle", pre, clean(v["stem"]), clean(v["pres"]), v["back"], v["en"], {})
+        if x["inf"] != v["inf"] and "vocab" not in x["src"]:
+            x["inf"] = v["inf"]
+        rga = v["inf2"][len(pre):]
+        aux = AUX_FIXES.get(rga[:-2], rga[:-2])
+        if x.get("aux") and x["aux"] != aux:
+            raise SystemExit(f"volvelle and worksheet disagree on the 'will' stem of {stem}: {aux} vs {x['aux']}")
+        x["aux"] = aux
+    for v in g["worksheetVerbs"]:
+        merge("worksheet", v.get("pre", ""), clean(v["s"]), clean(v["u"]), v["h"] == "b", v["en"], {"cat": v.get("cat", "")})
+    for v in g["compounds"]:
+        merge("worksheet", v["pre"], clean(v["s"]), clean(v["u"]), v["h"] == "b", v["en"],
+              {"cat": v.get("cat", ""), "gloss": v.get("gloss", ""), "ctype": v.get("ctype", "")})
     verbs = sorted(out.values(), key=lambda x: (x["stem"], x["pre"]))
     for i, x in enumerate(verbs, 1):
         x["id"] = i
-    return {"about": "Made by tools/build_verbs.py from vocab.verbs, verbLab.verbs, the worksheet and the studio. "
+    return {"about": "Made by tools/build_verbs.py from vocab.verbs, verbLab.verbs, the worksheets, the studio and the volvelle. "
                      "Do not edit by hand; fix the sources.", "verbs": verbs}
 
 

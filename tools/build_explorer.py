@@ -160,12 +160,12 @@ def verblab():
     """The Tatar Verb Lab pieces the browser page shows (app/data/tatar/verblab.json)."""
     v = read(ROOT / "app" / "data" / "tatar" / "verblab.json")
     out = {k: v.get(k, []) for k in VERBLAB_KEEP}
-    keep = ("id", "inf", "pre", "stem", "vstem", "pres", "back", "en", "aux", "kw", "sc", "cat", "bk", "bn")
+    keep = ("id", "inf", "pre", "stem", "vstem", "pres", "back", "en", "aux", "kw", "sc", "cat", "bk", "bn", "gloss", "ctype")
     out["conj"] = [{k: x[k] for k in keep if x.get(k) not in (None, "")} | {"back": x["back"]}
                    for x in read(ROOT / "app" / "data" / "tatar" / "verbs.json")["verbs"]]
     g = read(ROOT / "app" / "data" / "tatar" / "guide.json")
     out["guide"] = {k: g[k] for k in ("pronounCases", "caseWords", "dative", "caseDrills", "conjunctions",
-                                      "degrees", "cardinals", "ordinals", "days")}
+                                      "degrees", "cardinals", "ordinals", "days", "caseNames")}
     return out
 
 
@@ -199,6 +199,7 @@ def inline_page(hosted=True):
         '<script src="data.js"></script>': "<script>\n" + flag + "\n"
                                            + (here / "data.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="verbs.js"></script>': "<script>\n" + (here / "verbs.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="cases.js"></script>': "<script>\n" + (here / "cases.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
     }
     for tag, inline in parts.items():
