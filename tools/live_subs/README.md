@@ -1,14 +1,19 @@
 # BashTat live subtitles
 
-Captions in a strip above VLC while you watch Bashkir and Tatar channels.
-Each stretch of speech is labelled **BA**, **TT** or **RU**, so code-switching
-shows up as it happens. Everything runs offline on the laptop CPU once the
-models are downloaded; nothing is sent anywhere.
+Captions in a box above VLC while you watch Bashkir and Tatar channels, with
+the English in grey under each line. Each stretch of speech is labelled **BA**,
+**TT** or **RU**, so code-switching shows up as it happens. Tagalog (**TL**) and
+Turkish (**TR**) have their own one-language mode. Everything runs offline on
+the laptop CPU once the models are downloaded; nothing is sent anywhere unless
+you choose `--translate google`.
 
 ```
-BA   бөгөн өфөлә яңы бина асылды
-RU   в уфе открыли новый корпус университета
+BA   беҙгә бында мәғариф министрлығы ярҙам итә
+       We are supported here by the Ministry of Education
+RU   в москве их стали переселять за окраину
+       In Moscow, they were moved to the outskirts of the city.
 TT≈  бүген ҡазанда яңа мәдәни үзәк ачылды
+       today a new cultural center opened in Kazan
 ```
 
 `≈` = Tatar, written by the Bashkir engine (close words, Bashkir spelling).
@@ -39,6 +44,8 @@ the language most of it was in.
 | RU | `gigaam-v3-ctc` (onnx-asr) | MIT | strong Russian ASR |
 | BA | `AigizK/GigaAM-Bashkir-CV25-ONNX` INT8 | MIT | WER 7.8% on Common Voice 25 test |
 | TT | `AigizK/wav2vec2-large-mms-1b-tatar-v2` (only with `--tatar`) | CC-BY-NC-4.0 | WER 10.3% (eval set not named) |
+| TL / TR | `Systran/faster-whisper-small` (`--lang tl` / `--lang tr`), one language, no judge | MIT | Whisper small; weaker than the GigaAM models, fine for clear speech |
+| English | `facebook/nllb-200-distilled-600M` (`--translate nllb`, default) | CC-BY-NC-4.0 | knows Bashkir, Tatar, Russian, Tagalog, Turkish |
 | (BA fallback) | `gigaam-multilingual-ctc` + the Kazakh→Bashkir corrector from [Turkic-Languages-Audio-to-Text-Transcription](https://github.com/MasonMorr19/Turkic-Languages-Audio-to-Text-Transcription) | MIT | used only if the Bashkir model is missing |
 
 Those scores are for clean read speech. TV (music under the voice, two people
@@ -50,12 +57,15 @@ test measures.
 ```
 py -m pip install -r tools/live_subs/requirements.txt
 py tools/live_subs/live_subs.py --download          # once, about 0.5 GB
+py tools/live_subs/live_subs.py --download-translator   # once, about 2.5 GB (English line)
 
 py tools/live_subs/live_subs.py --loopback --prior ba         # caption VLC's sound
 py tools/live_subs/live_subs.py --mic --prior ba              # the microphone hears the speakers
 py tools/live_subs/live_subs.py --tab --prior ba              # a Chrome/Edge tab's sound (YouTube)
 py tools/live_subs/live_subs.py --mic --device "CABLE Output" # all PC sound through VB-Cable
 py tools/live_subs/live_subs.py --devices                     # list sound inputs
+py tools/live_subs/live_subs.py --mic --device "CABLE Output" --lang tl   # Tagalog TV
+py tools/live_subs/live_subs.py ... --alpha 0.75 --lines 3 --hold 30     # see-through strip
 py tools/live_subs/live_subs.py --youtube LINK --prior ba     # a YouTube video, live, nothing saved
 py tools/live_subs/live_subs.py --youtube LINK --ahead        # save its audio, caption all at once
 py tools/live_subs/live_subs.py --channel "Башкортостан 24"   # open a channel card's stream
@@ -80,8 +90,8 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
   captioner, VLC included. To keep hearing it, tick "Listen to this device" on
   CABLE Output in Windows Sound settings.
 * `--youtube LINK` asks yt-dlp (`pip install yt-dlp`) for the video's audio link
-  and captions it live, keeping no file. `--ahead` saves the audio to
-  `live_captions/youtube/` (git-ignored) and captions it at CPU speed with exact
+  and captions it live at playing speed, keeping no file. `--ahead` saves the audio to
+  `Desktop/BashTat Captions/YouTube audio/` and captions it at CPU speed with exact
   timing. YouTube's terms don't allow downloading; this is for personal study,
   by the user's choice.
 * Songs come out as noise (laptop test on 3 @TatBashRu videos, mostly sung):
@@ -93,9 +103,30 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
   the default output, or use `--mic`, where the microphone hears the speakers
   (works anywhere, but room echo lowers accuracy).
 * `--prior ba` (Bashkir channel) or `--prior tt` leans ties the right way.
-* Window: drag to move, `+`/`-` font size, `Esc` to quit.
-* Every caption is saved to `live_captions/<date>-<name>.srt` and `.tsv`
-  (git-ignored) for study later.
+* Caption box: `--lines 4` captions at once (newest at the bottom), each stays
+  `--hold 20` seconds (0 = until pushed out), with its English underneath.
+  Drag to move, `+`/`-` font size, `Esc` or right-click to quit.
+* "In the player": VLC can't take live subtitles from another program. The
+  nearest thing is `--alpha 0.75`: a see-through strip with no title bar that
+  starts near the bottom of the screen; drag it over the bottom of the video.
+  Afterwards, the saved `.srt` opens in VLC as real subtitles (Subtitle > Add
+  Subtitle File) when you play a recording of the same programme.
+* **English line**: translated in a background thread, so captions never wait
+  (about 1-3 s a line on the laptop; the model takes ~1 min to load the first
+  time). If it falls behind, older lines stay untranslated so the English keeps
+  up with the picture. `--translate google` is faster but sends each caption to
+  Google (`pip install deep-translator`); `--no-translate` turns it off. Machine
+  translation of Bashkir is a hint, not a gloss: one test line came out as
+  "Regiment of Barshigs" for "башҡорт уҡсылары полкы" (Bashkir riflemen's regiment).
+* **Where captions go**: `Desktop/BashTat Captions/<Language>/<date>-<name>.srt`
+  and `.tsv` (columns start, end, lang, sure, conf, text, en), filed under the
+  language you chose (`--prior`/`--lang`). Each language's sure lines also pile
+  up in `<Language>/<Language>-lines.tsv` (when, session, text, en): the Russian
+  heard on Bashkir TV lands in `Russian/`. Folders: Bashkir, Tatar, Russian,
+  Tagalog, Turkish. `--out` picks another folder.
+* **Tagalog and Turkish**: the GigaAM engines don't know them, so `--lang tl`
+  or `--lang tr` uses faster-whisper "small" with the language fixed: no
+  language judging, just captions in that language plus English.
 * If the CPU falls behind, the oldest pieces are skipped so captions stay live,
   and the count is printed at the end.
 

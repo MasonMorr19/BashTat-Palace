@@ -376,5 +376,135 @@ class DeviceAndYoutubeTest(unittest.TestCase):
         self.assertIs(calls[1], True)
 
 
+class CaptionBoxTest(unittest.TestCase):
+    """More lines that stay longer, English under each caption, and one folder per language."""
+
+    def cap(self, lang="ba", text=BA_TEXT, sure=True, approx=False):
+        from judge import Caption
+        return Caption(0.0, 1.0, lang, text, -0.1, sure=sure, approx=approx)
+
+    def test_rows_keep_hold_and_english(self):
+        rows = live_subs.Rows(keep=3, hold=20)
+        caps = [self.cap(text=f"line {i}") for i in range(5)]
+        for i, c in enumerate(caps):
+            rows.add(c, now=float(i))
+        self.assertEqual([r["c"].text for r in rows.rows], ["line 2", "line 3", "line 4"])
+        self.assertTrue(rows.english(caps[3], "Line three"))
+        self.assertFalse(rows.english(caps[0], "gone"))  # pushed out already
+        self.assertEqual(rows.rows[1]["en"], "Line three")
+        self.assertFalse(rows.expire(now=21.5))  # line 2 appeared at t=2: 19.5 s old
+        self.assertTrue(rows.expire(now=23.5))   # lines 2 and 3 are now older than 20 s
+        self.assertEqual([r["c"].text for r in rows.rows], ["line 4"])
+        forever = live_subs.Rows(keep=2, hold=0)
+        forever.add(self.cap(), now=0)
+        self.assertFalse(forever.expire(now=10_000))
+
+    def test_every_language_has_a_name_colour_and_folder(self):
+        for lang in ("ba", "tt", "ru", "tl", "tr"):
+            self.assertIn(lang, live_subs.NAMES)
+            self.assertIn(lang, live_subs.COLOURS)
+            self.assertIn(lang, live_subs.FOLDERS)
+
+    def test_session_language(self):
+        self.assertEqual(live_subs.session_lang("tl", "ba"), "tl")
+        self.assertEqual(live_subs.session_lang(None, "tt"), "tt")
+        self.assertEqual(live_subs.session_lang(None, "ru=0.5,ba=0.1"), "ru")
+        self.assertEqual(live_subs.session_lang(None, None), "ba")
+        self.assertEqual(live_subs.session_lang(None, "xx"), "ba")
+
+    def test_log_folders_english_and_collections(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            log = live_subs.Log(root, "БСТ news", lang="ba", collect=True)
+            log.add(self.cap(), "Today a new building opened in Ufa")
+            log.add(self.cap("ru", RU_TEXT), "A new university building opened in Ufa")
+            log.add(self.cap("ru", "может быть", sure=False), "maybe")  # unsure: not collected
+            log.add(self.cap("tt", TT_TEXT, approx=True))  # Bashkir spelling: not collected
+            log.close()
+            self.assertEqual(log.path.parent, root / "Bashkir")
+            srt = log.path.with_suffix(".srt").read_text(encoding="utf-8")
+            self.assertIn("BA  " + BA_TEXT + "\nToday a new building opened in Ufa\n", srt)
+            tsv = log.path.with_suffix(".tsv").read_text(encoding="utf-8").splitlines()
+            self.assertEqual(tsv[0].split("\t")[-1], "en")
+            self.assertEqual(tsv[1].split("\t")[-1], "Today a new building opened in Ufa")
+            ru = (root / "Russian" / "Russian-lines.tsv").read_text(encoding="utf-8").splitlines()
+            self.assertEqual(len(ru), 2)  # header + the one sure Russian line
+            self.assertIn(RU_TEXT, ru[1])
+            self.assertTrue((root / "Bashkir" / "Bashkir-lines.tsv").exists())
+            self.assertFalse((root / "Tatar").exists())
+
+    def test_background_translation_and_catch_up(self):
+        from translate import Background, FakeTranslator
+        got = []
+        bg = Background(FakeTranslator({"a": "A", "b": "B"}), lambda c, en: got.append((c, en)))
+        bg.submit("c1", "ba", "a")
+        bg.submit("c2", "ba", "b")
+        bg.drain(5)
+        self.assertEqual(got, [("c1", "A"), ("c2", "B")])
+
+        class Slow:
+            def translate(self, text, lang):
+                import time
+                time.sleep(0.05)
+                return text.upper()
+        got.clear()
+        bg = Background(Slow(), lambda c, en: got.append((c, en)), keep=2)
+        for i in range(8):
+            bg.submit(i, "ru", f"t{i}")
+        bg.drain(5)
+        self.assertEqual(len(got), 8)  # every line comes back, translated or not
+        self.assertGreater(bg.skipped, 0)
+        self.assertEqual(got[-1], (7, "T7"))  # the newest line is always translated
+
+    def test_translation_error_never_stops_captions(self):
+        from translate import Background
+
+        class Broken:
+            def translate(self, text, lang):
+                raise ConnectionError("offline")
+        got = []
+        bg = Background(Broken(), lambda c, en: got.append(en))
+        bg.submit(1, "ba", "x")
+        bg.drain(5)
+        self.assertIn("no translation", got[0])
+
+    def test_file_and_live_runs_write_english(self):
+        from translate import FakeTranslator
+        tr = FakeTranslator({BA_TEXT: "Today a new building opened in Ufa", RU_TEXT: "A new building in Ufa"})
+        audio = np.concatenate([hush(0.5), tone(600, 2), hush(0.8), tone(300, 2), hush(0.5)])
+        with tempfile.TemporaryDirectory() as d:
+            wav = Path(d) / "mix.wav"
+            with wave.open(str(wav), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(SR)
+                w.writeframes((audio * 32767).astype("<i2").tobytes())
+            log = live_subs.Log(Path(d), "file", lang="ba")
+            live_subs.run_file(Judge(fake_engines(), load_lid()), str(wav), log, quiet=True, translator=tr)
+            log.close()
+            self.assertIn("Today a new building opened in Ufa", log.path.with_suffix(".tsv").read_text(encoding="utf-8"))
+
+            def blocks():
+                for i in range(0, len(audio), SR // 2):
+                    yield audio[i:i + SR // 2]
+            log = live_subs.Log(Path(d), "live", lang="ba")
+            err = live_subs.run_live(Judge(fake_engines(), load_lid()), blocks(), log, None, 0.0, translator=tr)
+            log.close()
+            self.assertIn("ended", str(err))
+            rows = log.path.with_suffix(".tsv").read_text(encoding="utf-8").splitlines()[1:]
+            self.assertEqual([r.split("\t")[-1] for r in rows],
+                             ["Today a new building opened in Ufa", "A new building in Ufa"])
+
+    def test_single_language_judge(self):
+        from judge import SingleJudge
+        answers = iter([("Magandang umaga po", -0.2), ("", -0.1), ("uh", -2.5)])
+        j = SingleJudge(FakeEngine("tl", lambda a: next(answers)), "tl")
+        piece = Piece(0.0, 1.0, tone(300, 1))
+        c = j.decide(piece)
+        self.assertEqual((c.lang, c.text), ("tl", "Magandang umaga po"))
+        self.assertIsNone(j.decide(piece))  # nothing heard
+        self.assertIsNone(j.decide(piece))  # a guess below min_conf
+
+
 if __name__ == "__main__":
     unittest.main()

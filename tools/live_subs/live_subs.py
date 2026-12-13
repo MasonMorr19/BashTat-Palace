@@ -28,8 +28,16 @@ Audio sources:
                seconds ahead of or behind VLC: use --delay to line them up.
   --file       a recording, for tests and for checking accuracy.
 
-Every caption also goes to live_captions/<date>-<name>.srt and .tsv
-(start, end, lang, conf, text), so new words can be studied later.
+Every caption also goes to Desktop/BashTat Captions/<Language>/<date>-<name>.srt and .tsv
+(start, end, lang, conf, text, en), and each language's sure lines pile up in
+<Language>/<Language>-lines.tsv, so new words can be studied later.
+
+The caption box: --lines 4 captions, each staying --hold 20 s, with its English underneath
+in grey (--translate nllb offline | google online | none). --alpha 0.75 makes it a
+see-through strip to drag over the bottom of the video: VLC can't show live subtitles
+from another program, so the box sits on top instead.
+
+Tagalog and Turkish: --lang tl / --lang tr use faster-whisper (one language, no judge).
 """
 from __future__ import annotations
 
@@ -53,8 +61,10 @@ from judge import Caption, Judge  # noqa: E402
 from segmenter import SR, Segmenter  # noqa: E402
 from textlid import load_lid  # noqa: E402
 
-COLOURS = {"ba": "#7CFC9A", "tt": "#8EC5FF", "ru": "#F0F0F0"}
-NAMES = {"ba": "BA", "tt": "TT", "ru": "RU"}
+COLOURS = {"ba": "#7CFC9A", "tt": "#8EC5FF", "ru": "#F0F0F0", "tl": "#FFD27F", "tr": "#FF9F9F"}
+NAMES = {"ba": "BA", "tt": "TT", "ru": "RU", "tl": "TL", "tr": "TR"}
+FOLDERS = {"ba": "Bashkir", "tt": "Tatar", "ru": "Russian", "tl": "Tagalog", "tr": "Turkish"}
+SINGLE = ("tl", "tr")  # languages with their own Whisper engine and no judge (--lang)
 
 
 # ---------------------------------------------------------------- sources
@@ -104,11 +114,12 @@ def av_blocks(src: str, realtime: bool = False):
             yield f.to_ndarray().reshape(-1).astype(np.float32)
 
 
-def url_blocks(url: str):
-    """A live stream, reopened if it drops."""
+def url_blocks(url: str, realtime: bool = False):
+    """A live stream, reopened if it drops. realtime=True paces a video link (YouTube) at playing
+    speed; otherwise it would be read as fast as the network allows and the CPU would fall behind."""
     while True:
         try:
-            yield from av_blocks(url)
+            yield from av_blocks(url, realtime=realtime)
         except Exception as e:  # noqa: BLE001
             print(f"stream dropped ({e}); reconnecting in 3 s", file=sys.stderr)
         time.sleep(3)
@@ -176,7 +187,7 @@ def youtube_audio(url: str, out_dir: Path | None = None) -> tuple[str, str]:
     """A YouTube video's audio via yt-dlp; returns (title, stream URL or saved file).
 
     Without out_dir nothing is saved: the audio link is played straight into the captioner.
-    With out_dir (--ahead) the audio is saved once to live_captions/youtube/ (git-ignored) and
+    With out_dir (--ahead) the audio is saved once to BashTat Captions/YouTube audio/ (outside the code) and
     captioned as fast as the CPU allows. YouTube's terms don't allow downloading; the user
     chose this knowingly, for personal study."""
     try:
@@ -206,33 +217,102 @@ def line(c: Caption) -> str:
     return f"{NAMES[c.lang]}{c.mark}  {c.text}"
 
 
+def captions_home() -> Path:
+    """Where captions are saved: a "BashTat Captions" folder on the Desktop (outside the code),
+    or ~/BashTat Captions where there is no Desktop folder."""
+    desk = Path.home() / "Desktop"
+    return (desk if desk.is_dir() else Path.home()) / "BashTat Captions"
+
+
+def session_lang(lang: str | None, prior: str | None) -> str:
+    """The language a session is filed under: --lang, else the first --prior, else ba."""
+    if lang:
+        return lang
+    first = (prior or "").split(",")[0].partition("=")[0].strip()
+    return first if first in FOLDERS else "ba"
+
+
 class Log:
-    def __init__(self, out_dir: Path, name: str):
-        out_dir.mkdir(parents=True, exist_ok=True)
+    """One session -> <out>/<Language>/<date>-<name>.srt and .tsv (with an English column).
+
+    With collect=True every sure caption is also appended to <out>/<its language>/<Language>-lines.tsv,
+    so the Russian lines heard on Bashkir TV pile up under Russian, ready for study.
+    """
+
+    def __init__(self, out_dir: Path, name: str, lang: str | None = None, collect: bool = False):
+        self.root = out_dir
+        folder = out_dir / FOLDERS[lang] if lang else out_dir
+        folder.mkdir(parents=True, exist_ok=True)
         slug = re.sub(r"[^\w-]+", "-", name, flags=re.UNICODE).strip("-")[:40] or "live"
-        stem = out_dir / f"{dt.datetime.now():%Y-%m-%d_%H%M}-{slug}"
+        stem = folder / f"{dt.datetime.now():%Y-%m-%d_%H%M}-{slug}"
         self.srt = open(stem.with_suffix(".srt"), "w", encoding="utf-8")
         self.tsv = open(stem.with_suffix(".tsv"), "w", encoding="utf-8")
-        self.tsv.write("start\tend\tlang\tsure\tconf\ttext\n")
+        self.tsv.write("start\tend\tlang\tsure\tconf\ttext\ten\n")
         self.n = 0
         self.path = stem
+        self.name, self.collect = slug, collect
 
-    def add(self, c: Caption):
+    def add(self, c: Caption, en: str = ""):
         self.n += 1
-        self.srt.write(f"{self.n}\n{clock(c.start)} --> {clock(c.end)}\n{line(c)}\n\n")
-        self.tsv.write(f"{c.start:.2f}\t{c.end:.2f}\t{c.lang}{c.mark}\t{int(c.sure)}\t{c.conf:.2f}\t{c.text}\n")
+        en = " ".join((en or "").split())
+        self.srt.write(f"{self.n}\n{clock(c.start)} --> {clock(c.end)}\n{line(c)}\n" + (f"{en}\n" if en else "") + "\n")
+        self.tsv.write(f"{c.start:.2f}\t{c.end:.2f}\t{c.lang}{c.mark}\t{int(c.sure)}\t{c.conf:.2f}\t{c.text}\t{en}\n")
         self.srt.flush()
         self.tsv.flush()
+        if self.collect and c.sure and not c.approx:
+            lang_dir = self.root / FOLDERS[c.lang]
+            lang_dir.mkdir(parents=True, exist_ok=True)
+            f = lang_dir / f"{FOLDERS[c.lang]}-lines.tsv"
+            new = not f.exists()
+            with open(f, "a", encoding="utf-8") as out:
+                if new:
+                    out.write("when\tsession\ttext\ten\n")
+                out.write(f"{dt.datetime.now():%Y-%m-%d %H:%M}\t{self.name}\t{c.text}\t{en}\n")
 
     def close(self):
         self.srt.close()
         self.tsv.close()
 
 
-class Window:
-    """Always-on-top caption strip. Drag to move, +/- font, Esc to quit."""
+class Rows:
+    """What the caption box shows, without any drawing (so it can be tested).
 
-    def __init__(self, font_size: int = 28, lines: int = 2):
+    Up to `keep` captions, newest last. Each has its English (filled in later) and the time it
+    appeared; a caption older than `hold` seconds fades out (hold 0 = stays until pushed out).
+    """
+
+    def __init__(self, keep: int = 4, hold: float = 20.0):
+        self.keep, self.hold = max(1, keep), hold
+        self.rows: list[dict] = []
+
+    def add(self, c: Caption, now: float):
+        self.rows.append({"c": c, "en": "", "t": now})
+        del self.rows[:-self.keep]
+
+    def english(self, c: Caption, en: str) -> bool:
+        for r in self.rows:
+            if r["c"] is c:
+                r["en"] = en
+                return True
+        return False
+
+    def expire(self, now: float) -> bool:
+        if not self.hold:
+            return False
+        before = len(self.rows)
+        self.rows = [r for r in self.rows if now - r["t"] <= self.hold]
+        return len(self.rows) != before
+
+
+class Window:
+    """Always-on-top caption box: several captions, each with its English in grey underneath.
+
+    Drag to move, +/- font, Esc (or right-click) to quit. With alpha < 1 the box is see-through
+    and borderless, so it can sit over the bottom of the VLC picture like subtitles.
+    """
+
+    def __init__(self, font_size: int = 28, lines: int = 4, hold: float = 20.0, alpha: float = 1.0,
+                 english: bool = True):
         import tkinter as tk  # noqa: PLC0415
 
         self.tk = tk
@@ -240,17 +320,30 @@ class Window:
         self.root.title("BashTat live subtitles")
         self.root.attributes("-topmost", True)
         self.root.configure(bg="black")
-        w = self.root.winfo_screenwidth()
-        self.root.geometry(f"{int(w * 0.8)}x{font_size * 2 * lines + 40}+{int(w * 0.1)}+40")
-        self.size = font_size
-        self.labels = []
+        if alpha < 1.0:
+            self.root.overrideredirect(True)  # no title bar: drag the text, Esc or right-click closes
+            self.root.attributes("-alpha", max(0.2, alpha))
+        w, h = self.root.winfo_screenwidth(), self.root.winfo_screenheight()
+        self.size, self.english_on = font_size, english
+        per = font_size * 1.9 + (font_size * 1.2 if english else 0)
+        height = int(per * lines + 30)
+        top = h - height - 90 if alpha < 1.0 else 40
+        self.root.geometry(f"{int(w * 0.8)}x{height}+{int(w * 0.1)}+{top}")
+        self.state = Rows(lines, hold)
+        self.slots = []
+        wrap = int(w * 0.78)
         for _ in range(lines):
-            lab = tk.Label(self.root, text="", fg="white", bg="black", anchor="w", justify="left",
-                           font=("Segoe UI", font_size), wraplength=int(w * 0.78))
-            lab.pack(fill="x", padx=12)
-            self.labels.append(lab)
-        self.labels[-1].configure(text="… listening")
+            main = tk.Label(self.root, text="", fg="white", bg="black", anchor="w", justify="left",
+                            font=("Segoe UI", font_size), wraplength=wrap)
+            main.pack(fill="x", padx=12)
+            sub = tk.Label(self.root, text="", fg="#9a9a9a", bg="black", anchor="w", justify="left",
+                           font=("Segoe UI", max(10, int(font_size * 0.6))), wraplength=wrap)
+            if english:
+                sub.pack(fill="x", padx=36)
+            self.slots.append((main, sub))
+        self.slots[-1][0].configure(text="… listening")
         self.root.bind("<Escape>", lambda e: self.root.destroy())
+        self.root.bind("<Button-3>", lambda e: self.root.destroy())
         self.root.bind("<plus>", lambda e: self._font(+2))
         self.root.bind("<equal>", lambda e: self._font(+2))
         self.root.bind("<minus>", lambda e: self._font(-2))
@@ -259,8 +352,9 @@ class Window:
 
     def _font(self, d):
         self.size = max(12, self.size + d)
-        for lab in self.labels:
-            lab.configure(font=("Segoe UI", self.size))
+        for main, sub in self.slots:
+            main.configure(font=("Segoe UI", self.size))
+            sub.configure(font=("Segoe UI", max(10, int(self.size * 0.6))))
 
     def _grab(self, e):
         self._dx, self._dy = e.x, e.y
@@ -268,15 +362,22 @@ class Window:
     def _drag(self, e):
         self.root.geometry(f"+{e.x_root - self._dx}+{e.y_root - self._dy}")
 
+    def draw(self):
+        rows = self.state.rows
+        pad = len(self.slots) - len(rows)  # newest at the bottom
+        for i, (main, sub) in enumerate(self.slots):
+            r = rows[i - pad] if i >= pad else None
+            main.configure(text=line(r["c"]) if r else "", fg=COLOURS[r["c"].lang] if r else "white")
+            sub.configure(text=r["en"] if r else "")
+
     def show(self, c: Caption):
-        for a, b in zip(self.labels, self.labels[1:]):
-            a.configure(text=b.cget("text"), fg=b.cget("fg"))
-        self.labels[-1].configure(text=line(c), fg=COLOURS[c.lang])
+        self.state.add(c, time.monotonic())
+        self.draw()
 
     def fail(self, message: str):
         """Show why captions stopped, in red, and stay open so it can be read."""
-        self.labels[0].configure(text="⚠ Captions stopped", fg="#ff6b6b")
-        self.labels[-1].configure(text=message, fg="#ff6b6b", font=("Segoe UI", max(12, self.size // 2)))
+        self.slots[0][0].configure(text="⚠ Captions stopped", fg="#ff6b6b")
+        self.slots[-1][0].configure(text=message, fg="#ff6b6b", font=("Segoe UI", max(12, self.size // 2)))
 
     def run(self, captions: queue.Queue, delay: float, failed: list | None = None):
         def poll():
@@ -284,15 +385,22 @@ class Window:
                 self.fail(str(failed[0]))
                 return
             now = time.monotonic()
+            changed = False
             while True:
                 try:
-                    due, c = captions.queue[0]
+                    due, item = captions.queue[0]
                 except IndexError:
                     break
                 if due > now:
                     break
                 captions.get_nowait()
-                self.show(c)
+                if item[0] == "cap":
+                    self.state.add(item[1], now)
+                else:  # ("en", caption, english)
+                    self.state.english(item[1], item[2])
+                changed = True
+            if self.state.expire(now) or changed:
+                self.draw()
             self.root.after(100, poll)
 
         poll()
@@ -300,37 +408,55 @@ class Window:
 
 
 # ---------------------------------------------------------------- run
-def run_file(judge: Judge, path: str, log: Log | None, quiet: bool = False) -> dict:
-    """Whole file as fast as the CPU allows; returns timing for the report."""
+def run_file(judge, path: str, log: Log | None, quiet: bool = False, translator=None) -> dict:
+    """Whole file as fast as the CPU allows; returns timing for the report.
+
+    With a translator each caption's English is worked out in line (there is no picture to keep up with)."""
     seg, caps, t0, audio_s = Segmenter(), [], time.perf_counter(), 0.0
+
+    def emit(c):
+        en = translator.translate(c.text, c.lang) if translator else ""
+        caps.append(c)
+        if log:
+            log.add(c, en)
+        if not quiet:
+            print(f"[{clock(c.start, '.')[3:8]}] {line(c)}" + (f"\n        {en}" if en else ""), flush=True)
+
     for block in av_blocks(path):
         audio_s += len(block) / SR
         for piece in seg.feed(block):
             c = judge.decide(piece)
             if c:
-                caps.append(c)
-                if log:
-                    log.add(c)
-                if not quiet:
-                    print(f"[{clock(c.start, '.')[3:8]}] {line(c)}", flush=True)
+                emit(c)
     for piece in seg.flush():
         c = judge.decide(piece)
         if c:
-            caps.append(c)
-            if log:
-                log.add(c)
-            if not quiet:
-                print(f"[{clock(c.start, '.')[3:8]}] {line(c)}", flush=True)
+            emit(c)
     took = time.perf_counter() - t0
     return {"audio_s": round(audio_s, 1), "took_s": round(took, 1),
             "rtf": round(took / audio_s, 3) if audio_s else None, "captions": caps}
 
 
-def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay: float, sink=None):
+def run_live(judge, blocks, log: Log | None, window: Window | None, delay: float, sink=None, translator=None):
+    """Captions go to the box at once; their English follows from a background thread, and a
+    caption is written to the log when its English is ready (so the .srt has both lines)."""
     pieces: queue.Queue = queue.Queue(maxsize=6)
     captions: queue.Queue = queue.Queue()
     dropped = [0]
     failed: list = []  # the capture error, if the audio source dies
+
+    def english_ready(c, en):
+        if log:
+            log.add(c, en)
+        if en:
+            captions.put((time.monotonic(), ("en", c, en)))
+            if window is None:
+                print(f"        {en}", flush=True)
+
+    bg = None
+    if translator:
+        from translate import Background  # noqa: PLC0415
+        bg = Background(translator, english_ready)
 
     def capture():
         seg = Segmenter()
@@ -339,6 +465,7 @@ def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay
                 for piece in seg.feed(block):
                     if pieces.full():  # CPU behind: drop the oldest, stay live
                         pieces.get_nowait()
+                        pieces.task_done()
                         dropped[0] += 1
                     pieces.put(piece)
         except Exception as e:  # noqa: BLE001  fail loudly, never keep running deaf
@@ -348,15 +475,21 @@ def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay
 
     def think():
         while True:
-            c = judge.decide(pieces.get())
+            piece = pieces.get()
+            try:
+                c = judge.decide(piece)
+            finally:
+                pieces.task_done()
             if c:
-                if log:
-                    log.add(c)
                 if sink:
                     sink(c)
-                captions.put((time.monotonic() + delay, c))
+                captions.put((time.monotonic() + delay, ("cap", c)))
                 if window is None:
                     print(line(c), flush=True)
+                if bg:
+                    bg.submit(c, c.lang, c.text)
+                elif log:
+                    log.add(c)
 
     threading.Thread(target=capture, daemon=True).start()
     threading.Thread(target=think, daemon=True).start()
@@ -368,6 +501,14 @@ def run_live(judge: Judge, blocks, log: Log | None, window: Window | None, delay
                 time.sleep(0.2)
     except KeyboardInterrupt:
         pass
+    if failed and window is None:  # the source ended: finish the pieces already heard (at most 10 s)
+        done = threading.Event()
+        threading.Thread(target=lambda: (pieces.join(), done.set()), daemon=True).start()
+        done.wait(10)
+    if bg:
+        bg.drain(10)
+        if bg.skipped:
+            print(f"{bg.skipped} lines left untranslated because translation fell behind", file=sys.stderr)
     if dropped[0]:
         print(f"{dropped[0]} pieces skipped because the CPU fell behind", file=sys.stderr)
     if failed:
@@ -432,16 +573,33 @@ def main(argv=None):
     ap.add_argument("--font", type=int, default=28)
     ap.add_argument("--threads", type=int, default=0, help="CPU threads per engine (0 = auto)")
     ap.add_argument("--no-window", action="store_true", help="print captions instead")
-    ap.add_argument("--out", default=str(ROOT / "live_captions"), help="folder for .srt/.tsv logs")
+    ap.add_argument("--lang", choices=SINGLE, help="one language with its own engine: tl (Tagalog) or tr (Turkish)")
+    ap.add_argument("--whisper-model", default="small", help="faster-whisper model for --lang (small, medium...)")
+    ap.add_argument("--lines", type=int, default=4, help="captions shown at once (default 4)")
+    ap.add_argument("--hold", type=float, default=20.0, help="seconds a caption stays (0 = until pushed out)")
+    ap.add_argument("--alpha", type=float, default=1.0,
+                    help="below 1: a see-through, borderless strip to lay over the video (e.g. 0.75)")
+    ap.add_argument("--translate", choices=("nllb", "google", "none"), default="nllb",
+                    help="English under each caption: nllb (offline, default), google (online), none")
+    ap.add_argument("--no-translate", action="store_true", help="same as --translate none")
+    ap.add_argument("--out", default=str(captions_home()),
+                    help="captions folder; each session goes in its language's subfolder (Bashkir, Tatar...)")
     ap.add_argument("--no-log", action="store_true")
     ap.add_argument("--download", action="store_true", help="fetch the models once, then exit")
+    ap.add_argument("--download-translator", action="store_true",
+                    help="fetch the offline translator (~2.5 GB), then exit")
     a = ap.parse_args(argv)
+    if a.no_translate:
+        a.translate = "none"
 
     from engines import build_engines, load_models_config  # noqa: PLC0415
 
     cfg = load_models_config()
     if a.download:
         return download(cfg, a.tatar)
+    if a.download_translator:
+        from translate import download_nllb  # noqa: PLC0415
+        return download_nllb()
     if a.devices:
         import soundcard as sc  # noqa: PLC0415
         for d in sc.all_microphones(include_loopback=True):
@@ -449,7 +607,7 @@ def main(argv=None):
         return None
     title = None
     if a.youtube:
-        title, where = youtube_audio(a.youtube, Path(a.out) / "youtube" if a.ahead else None)
+        title, where = youtube_audio(a.youtube, Path(a.out) / "YouTube audio" if a.ahead else None)
         print(f"YouTube: {title}" + (f" (audio saved: {where})" if a.ahead else " (live, nothing saved)"))
         if a.ahead:
             a.file = where
@@ -476,14 +634,29 @@ def main(argv=None):
         a.loopback = True
 
     print("Loading engines…")
-    engines = build_engines(cfg, tatar=a.tatar, threads=a.threads)
-    lid = load_lid(lid_dir(cfg))
-    print(f"  text LID: {lid.name}")
-    judge = Judge(engines, lid, prior=parse_prior(a.prior))
-    log = None if a.no_log else Log(Path(a.out), name)
+    if a.lang:
+        from engines import WhisperEngine  # noqa: PLC0415
+        from judge import SingleJudge  # noqa: PLC0415
+        judge = SingleJudge(WhisperEngine(a.lang, a.whisper_model, threads=a.threads), a.lang)
+        print(f"  {a.lang}: faster-whisper {a.whisper_model} ({FOLDERS[a.lang]} only)")
+    else:
+        engines = build_engines(cfg, tatar=a.tatar, threads=a.threads)
+        lid = load_lid(lid_dir(cfg))
+        print(f"  text LID: {lid.name}")
+        judge = Judge(engines, lid, prior=parse_prior(a.prior))
+    translator = None
+    if a.translate != "none":
+        from translate import make_translator  # noqa: PLC0415
+        try:
+            translator = make_translator(a.translate, threads=a.threads)
+            print(f"  English: {translator.name}"
+                  + ("; caption text is sent to Google" if a.translate == "google" else ""))
+        except RuntimeError as e:
+            print(f"  English: off ({e})", file=sys.stderr)
+    log = None if a.no_log else Log(Path(a.out), name, lang=session_lang(a.lang, a.prior), collect=True)
 
     if a.file:
-        r = run_file(judge, a.file, log)
+        r = run_file(judge, a.file, log, translator=translator)
         print(f"\n{r['audio_s']} s of audio in {r['took_s']} s (real-time factor {r['rtf']}); "
               f"{len(r['captions'])} captions")
     else:
@@ -497,9 +670,9 @@ def main(argv=None):
             print(f"Open {tab.url} in Chrome or Edge and press Share a tab.")
             webbrowser.open(tab.url)
         else:
-            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else url_blocks(url)
-        window = None if a.no_window else Window(a.font)
-        err = run_live(judge, blocks, log, window, a.delay, sink)
+            blocks = loopback_blocks() if a.loopback else mic_blocks(device=a.device) if a.mic else url_blocks(url, realtime=bool(a.youtube))
+        window = None if a.no_window else Window(a.font, a.lines, a.hold, a.alpha, english=translator is not None)
+        err = run_live(judge, blocks, log, window, a.delay, sink, translator)
         if tab:
             tab.stop()
         if err:

@@ -55,7 +55,7 @@ speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 |------|--------------|
 | `run_app.bat` / `run_app.ps1` | Starts the app (both palaces) at http://localhost:8501; installs `requirements.txt` the first time |
 | `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
-| `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link |
+| `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
 | `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser" and "BashTat captions" shortcuts on the Desktop |
 
 ## Layout
@@ -117,7 +117,11 @@ It plays the 1,475 MMS-bak clips where they exist. Details: [palaces/bashkir/REA
 ## Live subtitles (beside VLC)
 
 `tools/live_subs/` captions Bashkir, Tatar and Russian speech live while you
-watch a channel, labelling each stretch BA / TT / RU so code-switching shows.
+watch a channel, labelling each stretch BA / TT / RU so code-switching shows,
+with the English in grey under each line (offline NLLB-200). Tagalog and
+Turkish have a one-language mode (`--lang tl` / `--lang tr`). Captions are
+saved per language in `Desktop/BashTat Captions/` (Bashkir, Tatar, Russian,
+Tagalog, Turkish).
 Offline on the laptop CPU (GigaAM Bashkir + Russian models, text language-ID,
 the Kazakh→Bashkir corrector from the Turkic transcription repo as fallback).
 See [tools/live_subs/README.md](tools/live_subs/README.md).
