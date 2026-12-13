@@ -2,6 +2,7 @@
 onnx-asr[cpu,hub]>=0.12,<0.13
 av
 numpy
-soundcard    # only for --loopback (caption what the speakers play)
+soundcard    # only for --loopback, --mic, --device (VB-Cable)
+yt-dlp       # only for --youtube (saves the audio of a video; see README)
 # Tatar engine (--tatar), large and slow on CPU:
 # torch transformers

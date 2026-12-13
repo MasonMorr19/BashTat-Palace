@@ -253,5 +253,128 @@ class CaptureFailureTest(unittest.TestCase):
         self.assertIn("device unplugged", str(err))
 
 
+class TabSourceTest(unittest.TestCase):
+    """The share-tab page: serves itself, takes audio only from its own origin, returns captions."""
+
+    def setUp(self):
+        from tab_source import TabSource
+        self.src = TabSource(port=0).start()
+
+    def tearDown(self):
+        self.src.stop()
+
+    def post(self, data: bytes, origin: str | None = None):
+        import urllib.error
+        import urllib.request
+        req = urllib.request.Request(self.src.url + "audio", data=data, method="POST")
+        if origin:
+            req.add_header("Origin", origin)
+        try:
+            return urllib.request.urlopen(req, timeout=5).status
+        except urllib.error.HTTPError as e:
+            return e.code
+
+    def test_page_and_audio(self):
+        import urllib.request
+        page = urllib.request.urlopen(self.src.url, timeout=5).read().decode("utf-8")
+        self.assertIn("getDisplayMedia", page)
+        block = (np.sin(np.arange(8000) / 5) * 0.3).astype("<f4")
+        self.assertEqual(self.post(block.tobytes(), self.src.url.rstrip("/")), 204)
+        got = next(self.src.blocks_iter())
+        self.assertEqual(got.dtype, np.float32)
+        np.testing.assert_allclose(got, block, atol=1e-7)
+
+    def test_other_sites_and_bad_bodies_refused(self):
+        self.assertEqual(self.post(b"\0" * 400, "https://example.com"), 403)
+        self.assertEqual(self.post(b"\0" * 3, self.src.url.rstrip("/")), 400)
+        self.assertTrue(self.src.blocks.empty())
+
+    def test_captions_endpoint(self):
+        import json as _json
+        import urllib.request
+        self.src.add_caption("ba", "BA", "Сәләм")
+        self.src.add_caption("ru", "RU", "привет")
+        r = _json.loads(urllib.request.urlopen(self.src.url + "captions?since=1", timeout=5).read())
+        self.assertEqual([c["text"] for c in r["captions"]], ["привет"])
+        self.assertEqual(r["next"], 2)
+
+    def test_run_live_feeds_the_page(self):
+        """Speech-like sound posted by the page comes back as a caption on the page."""
+        rng = np.random.default_rng(0)
+        t = np.arange(SR * 2) / SR
+        speech = (np.sin(2 * np.pi * 220 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 4 * t)) * 0.4).astype(np.float32)
+        quiet = (rng.standard_normal(SR) * 0.001).astype(np.float32)
+        def blocks():
+            for chunk in [quiet, speech, quiet, quiet]:
+                for k in range(0, len(chunk), SR // 2):
+                    yield chunk[k:k + SR // 2]
+            import time
+            time.sleep(1.0)  # let the captioner finish the last piece before the source ends
+        err = live_subs.run_live(Judge(fake_engines(), load_lid()), blocks(), None, None, 0.0,
+                                 sink=lambda c: self.src.add_caption(c.lang, c.lang.upper(), c.text))
+        self.assertIsInstance(err, live_subs.CaptureError)  # the source ended
+        self.assertGreaterEqual(len(self.src.captions), 1)
+
+
+class DeviceAndYoutubeTest(unittest.TestCase):
+    def test_find_device(self):
+        class D:
+            def __init__(self, n):
+                self.name = n
+        devs = [D("Microphone (Realtek)"), D("CABLE Output (VB-Audio Virtual Cable)"), D("Speakers (Synaptics)")]
+        self.assertEqual(live_subs.find_device(devs, "cable output").name, devs[1].name)
+        with self.assertRaises(live_subs.CaptureError) as e:
+            live_subs.find_device(devs, "Stereo Mix")
+        self.assertIn("CABLE Output", str(e.exception))  # lists what exists
+        with self.assertRaises(live_subs.CaptureError):
+            live_subs.find_device(devs, "(")  # ambiguous
+
+    def fake_ytdlp(self, calls):
+        import types
+
+        class YDL:
+            def __init__(self, opts):
+                calls.append(opts)
+                self.opts = opts
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def extract_info(self, url, download):
+                calls.append(download)
+                return {"id": "abc", "title": "Хәбәрләр", "url": "https://media.example/abc.m4a", "ext": "m4a"}
+
+            def prepare_filename(self, info):
+                return self.opts["outtmpl"].replace("%(id)s", info["id"]).replace("%(ext)s", info["ext"])
+
+        return types.SimpleNamespace(YoutubeDL=YDL)
+
+    def test_youtube_live_saves_nothing(self):
+        calls = []
+        sys.modules["yt_dlp"] = self.fake_ytdlp(calls)
+        try:
+            title, where = live_subs.youtube_audio("https://youtu.be/abc")
+        finally:
+            del sys.modules["yt_dlp"]
+        self.assertEqual((title, where), ("Хәбәрләр", "https://media.example/abc.m4a"))
+        self.assertNotIn("outtmpl", calls[0])
+        self.assertIs(calls[1], False)
+
+    def test_youtube_ahead_saves_to_folder(self):
+        calls = []
+        sys.modules["yt_dlp"] = self.fake_ytdlp(calls)
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                title, where = live_subs.youtube_audio("https://youtu.be/abc", Path(d) / "youtube")
+                self.assertTrue((Path(d) / "youtube").is_dir())
+        finally:
+            del sys.modules["yt_dlp"]
+        self.assertTrue(where.endswith("abc.m4a"))
+        self.assertIs(calls[1], True)
+
+
 if __name__ == "__main__":
     unittest.main()
