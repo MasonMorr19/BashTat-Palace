@@ -22,6 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "explorer" / "data.js"
 RAW = "https://raw.githubusercontent.com/MasonMorr19/BashTat-Palace/main/"
 BAK_AUDIO = "palaces/bashkir/app/audio_bak/"
+TAT_AUDIO = "palaces/tatar/audio_tat/"
 
 VOWELS = set("аәеёиоөуүыэюяАӘЕЁИОӨУҮЫЭЮЯ")
 SIGNS = set("ьъЬЪ")
@@ -120,11 +121,14 @@ def tatar():
     nouns = {n["s"]: n for n in db["vocab"]["nouns"]}
     verbs = {v["inf"]: v for v in db["vocab"]["verbs"]}
     exprs = {e["tt"]: e for e in db["vocab"]["expressions"]}
+    idx = ROOT / TAT_AUDIO / "index.json"
+    clips = json.loads(idx.read_text(encoding="utf-8")) if idx.is_file() else {}
 
     def card(word):
         v = nouns.get(word) or verbs.get(word) or {}
         return {"w": word, "en": v.get("en", ""), "pos": "verb" if word in verbs else "noun",
-                "beats": beats(word), "note": v.get("note", ""), "clip": ""}
+                "beats": beats(word), "note": v.get("note", ""),
+                "clip": clip_key(word) if clip_key(word) in clips else ""}
 
     wings, order = {}, []
     for s in db["palace"]["stations"]:
@@ -144,7 +148,7 @@ def tatar():
         })
     return {
         "id": "tatar", "name": "Tatar palace", "native": "Татар",
-        "clipBase": "", "route": db["palace"].get("route", ""), "wings": [wings[z] for z in order],
+        "clipBase": TAT_AUDIO, "route": db["palace"].get("route", ""), "wings": [wings[z] for z in order],
     }
 
 
