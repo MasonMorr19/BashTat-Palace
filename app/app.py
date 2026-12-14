@@ -247,7 +247,7 @@ PALACES = {
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
 TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
-TURKISH_ONLY = ("Şiir ve Şarkı", "Pook places")
+TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı", "Pook places")
 NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
@@ -950,6 +950,7 @@ pages = [
     "🗺️ Tatarstan map",
     "🎓 Lectures & Books",
     "📺 Tatar Mind TV",
+    "📇 Verb Sheet",
     "🎶 Şiir ve Şarkı",
     "📍 Pook places",
     "🌍 World TV",
@@ -4206,6 +4207,39 @@ elif "Tatarstan map" in selected_page:
     st.title("🗺️ Татарстан — Tatarstan map")
     st.markdown("*Towns on the Volga and the Kama, next to Bashkortostan. Offline: no web map tiles. Tap a dot or a name.*")
     offline_map("tatar")
+
+# === PAGE: VERB SHEET (Turkish Mind) ===
+elif "Verb Sheet" in selected_page:
+    st.title("📇 Fiil tablosu · Turkish verb sheet")
+    data = _load_json("turkish", "verbs.json", {"verbs": [], "filled": 0})
+    total = sum(len(t["rows"]) * 2 for v in data["verbs"] for t in v["tenses"])
+    st.markdown("*One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in "
+                "Obsidian (Türkiye Vault → verbs/), then run **build_turkish.bat**. … = not filled in yet.*")
+    st.caption(f"🏮 {data['filled']} of {total} forms filled in")
+    q = st.text_input("Search a verb (Turkish or English)", key="tr_verb_search").strip().lower()
+    verbs = [v for v in data["verbs"] if not q or q in v["infinitive"].lower() or q in v["english"].lower()]
+    ncol = 3  # desktop rule: three equal columns (Streamlit stacks them on a phone)
+    for i in range(0, len(verbs), ncol):
+        cols = st.columns(ncol)
+        for col, v in zip(cols, verbs[i:i + ncol]):
+            with col.container(border=True):
+                st.markdown(f"<div style='font-size:1.7em;font-weight:700'>{v['infinitive']}</div>"
+                            f"<div style='color:#666'>{v['english']} · {v['station']}</div>", unsafe_allow_html=True)
+                if st.button("🔊", key=f"trv_say_{v['infinitive']}"):
+                    play_audio(v["infinitive"])
+                tabs = st.tabs([t["en"] for t in v["tenses"]])
+                for tab, t in zip(tabs, v["tenses"]):
+                    with tab:
+                        rows = "".join(
+                            f"<tr><td style='color:#777'>{p}</td>"
+                            f"<td style='background:#eaf4ec;font-size:1.15em'>{yes}</td>"
+                            f"<td style='background:#f9ebe6;color:#9a3b2b;font-size:1.15em'>{no}</td></tr>"
+                            for p, yes, no in t["rows"])
+                        st.markdown(f"<div style='color:#777;font-size:.9em'>{t['tr']} · {t['suffix']}</div>"
+                                    "<table style='width:100%;border-collapse:collapse'>"
+                                    "<tr><th></th><th style='background:#cfe3d2'>+ yes</th>"
+                                    f"<th style='background:#f0d2cb'>− no</th></tr>{rows}</table>",
+                                    unsafe_allow_html=True)
 
 # === PAGE: ŞİİR VE ŞARKI (Turkish Mind) ===
 elif "Şiir ve Şarkı" in selected_page:

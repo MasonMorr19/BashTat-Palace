@@ -8,10 +8,10 @@
 
 **🌹 Turkish Mind (Gül)** (new, December 2026) walks İstanbul → Kocaeli → Düzce → Bursa → Troy → İzmir → Konya → Ankara →
 Batman → Ağrı Dağı → Trabzon → Kazan → Sinop: 13 loci, 44 stations, 440 words, 290 of them with their Tatar equivalent,
-thirteen pook places (room 📍 Pook places), and a 🎶 Şiir ve Şarkı room of songs and poets ("Burada … var."). Kazan is the bridge to Tatar Mind; Sinop is the special last place, the
+thirteen pook places (room 📍 Pook places), a 🎶 Şiir ve Şarkı room of songs and poets, and a 📇 Verb Sheet (45 verbs × 7 tenses, filled in from the vault) ("Burada … var."). Kazan is the bridge to Tatar Mind; Sinop is the special last place, the
 harbour of peace, where the walk ends on *gül* (rose). It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
 its own Verb Lab, dictionary, StoryMap, recorded voice and browser tab come next. Its master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Vault/`, start at *00 Gül*): edit it, then run
-`python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py`. Details: [`palaces/turkish/README.md`](palaces/turkish/README.md). Plan for the next steps (Verb Lab, dictionary, StoryMap, voice, browser tab) with layouts: [`docs/turkish-plan.md`](docs/turkish-plan.md).
+`python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py` (or double-click `build_turkish.bat`, which does both, checks, and starts the app). Details: [`palaces/turkish/README.md`](palaces/turkish/README.md). Plan for the next steps (Verb Lab, dictionary, StoryMap, voice, browser tab) with layouts: [`docs/turkish-plan.md`](docs/turkish-plan.md).
 
 ```
 pip install -r requirements.txt
