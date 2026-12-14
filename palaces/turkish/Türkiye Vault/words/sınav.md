@@ -1,0 +1,19 @@
+---
+type: "word"
+turkish: "sınav"
+english: "exam"
+pos: "noun"
+station: "Ankara 5"
+tatar: ""
+note: ""
+tags: ["tr/noun"]
+---
+
+<!-- generated: edit the Properties above, not this block -->
+**sınav** · exam
+
+- station: [[08 Ankara]] (Ankara 5)
+<!-- /generated -->
+
+## My notes
+
