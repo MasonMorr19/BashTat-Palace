@@ -24,6 +24,19 @@ class Pook(unittest.TestCase):
             for r in x["rooms"]:
                 self.assertTrue(r["sentence"].startswith("Бында ") and r["sentence"].endswith(" бар."))
 
+    def test_tatar_pook(self):
+        d = json.loads((ROOT / "app" / "data" / "tatar" / "pook.json").read_text(encoding="utf-8"))
+        zones = {w["name"] for w in bx.tatar()["wings"]}
+        for x in d["pook"]:
+            self.assertIn(x["locus"], zones, x["id"])
+            self.assertEqual([r["room"] for r in x["rooms"]], ["Керү", "Үзәк", "Күренеш"], x["id"])
+            self.assertTrue(x["sources"] and x["facts"], x["id"])
+            if len(x["sources"]) < 2:
+                self.assertIn("unsure", x, x["id"])   # one source: the page must say so
+            for r in x["rooms"]:
+                self.assertTrue(r["sentence"].startswith("Монда ") and r["sentence"].endswith(" бар."))
+        self.assertGreaterEqual(sum(len(w["pook"]) for w in bx.tatar()["wings"]), 5)
+
     def test_pook_reach_the_page_and_map(self):
         wings = bx.bashkir()["wings"]
         self.assertGreaterEqual(sum(len(w["pook"]) for w in wings), 8)

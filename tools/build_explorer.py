@@ -149,7 +149,7 @@ def tatar():
         zone = s.get("zone", "Other")
         if zone not in wings:
             wings[zone] = {"id": "zone_" + clip_key(zone)[:8], "name": zone, "symbol": "", "about": "",
-                           "stations": []}
+                           "stations": [], "pook": [x for x in pook("tatar") if x["locus"] == zone]}
             order.append(zone)
         wings[zone]["stations"].append({
             "id": s["id"], "title": f'{s["locus"]} · {s.get("locus_en", "")}',
