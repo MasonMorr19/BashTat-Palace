@@ -50,6 +50,17 @@ SOURCES = {
 }
 FLORES = {"bashkir": "bak_Cyrl", "tatar": "tat_Cyrl"}
 MAX_FLORES = 220           # FLORES lines are longer (encyclopedia and news style)
+# Peace first: FLORES+ holds news lines about killings, bombs and war. The palace keeps
+# the calm ones; a line whose English matches this list is left out.
+GRIM = re.compile(r"\b(kill\w*|murder\w*|blood|bloody|bloodshed|blood-stained|bomb\w*|shoot\w*|shot|guns?|gunm[ae]n|gunfire|gunshots?|weapon\w*|"
+                  r"explod(?:e|ed|es|ing)|explosions?|explosives?|terror\w*|attack\w*|war|wars|warfare|massacre\w*|dead|death\w*|"
+                  r"died|dies|corpse\w*|body of|injur\w*|wound\w*|victim\w*|rape\w*|suicide\w*|"
+                  r"assault\w*|stab|stabb\w*|hostage\w*|militant\w*|insurgen\w*|troops?|soldier\w*|"
+                  r"riot\w*|executed|execution\w*|torture\w*|genocide|casualt\w*|fatal\w*)\b", re.I)
+
+
+def calm(en: str) -> bool:
+    return not GRIM.search(en)
 
 
 def norm(t: str) -> str:
@@ -148,7 +159,7 @@ def flores_examples(src: Path, palace: str) -> list[dict]:
         rows = {k: {r["id"]: norm(r["text"]) for r in read_jsonl(f)} for k, f in files.items()}
         for i, t in rows[FLORES[palace]].items():
             en, tw = rows["eng_Latn"].get(i), rows[other].get(i, "")
-            if en and len(t) <= MAX_FLORES and not LATIN.search(t):
+            if en and calm(en) and len(t) <= MAX_FLORES and not LATIN.search(t):
                 out.append({"t": t, "en": en, "src": "flores", "id": f"{split}-{i}", "twin": tw, "url": ""})
     return out
 

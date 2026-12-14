@@ -45,11 +45,25 @@ class ImportOpen(unittest.TestCase):
                                  "id": "dev-0", "twin": "Бүген һава матур.", "url": ""})
         self.assertEqual(tt[1]["twin"], "Был китап ҙур.")
 
+    def test_peace_first_filter(self):
+        for grim in ("Two soldiers were killed.", "A bomb exploded.", "the war ended", "They were executed."):
+            self.assertFalse(io.calm(grim), grim)
+        for ok in ("The weather is nice today.", "an executive said", "the stable door",
+                   "explorers found a cave", "a warm wardrobe"):
+            self.assertTrue(io.calm(ok), ok)
+
     def test_same_input_same_output(self):
         self.assertEqual(self.files, io.build(FIX))
 
 
 class RepoOpenData(unittest.TestCase):
+    def test_flores_sentences_in_repo_are_calm(self):
+        for palace in io.PALACES:
+            f = io.DATA / palace / "examples.json"
+            if f.is_file():
+                rows = json.loads(f.read_text(encoding="utf-8"))["sentences"]
+                self.assertEqual([x["en"] for x in rows if x["src"] == "flores" and not io.calm(x["en"])], [])
+
     def test_files_in_repo_credit_every_source(self):
         for palace in io.PALACES:
             for name, key in (("lexicon.json", "entries"), ("examples.json", "sentences")):
