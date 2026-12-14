@@ -65,7 +65,7 @@ Tatar red → green) with a gold stripe, pill buttons, big word cards, and a Ver
 first column and top row stay put when you scroll. CSS only (`explorer/style.css`), no fonts or
 images to download.
 
-**Verb Lab · 📇 Worksheet (the default view):** laid out like your Master Conjugation Worksheet:
+**Verb Lab · 📇 Worksheet (the default view):** three equal columns of verb cards across a desktop screen (two on a narrow window, one on a phone; the browser app uses most of the screen width on desktop), laid out like your Master Conjugation Worksheet:
 one card per verb (back-vowel verbs green, front gold, compounds plum), tense tabs on each card,
 \+ affirmative / − negative columns, category chips, search, 👁 Practice (every form hidden until you
 tap it) and 🖨 Print (all tenses, controls hidden). Compound verbs show the frozen part grey and the
