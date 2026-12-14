@@ -6,8 +6,8 @@ The part of the database that is not one note per thing. Edit the JSON carefully
 {
  "title": "Nested Hearth — Tatar Memory Palace Database",
  "owner": "Salauat",
- "version": "0.12.0",
- "updated": "2026-07-01",
+ "version": "0.13.0",
+ "updated": "2026-07-03",
  "purpose": "Single source of truth that binds VOCAB + MEDIA + PALACE so every drill (listening, speaking) is generated from one spine. Edit this file in VSCode/Claude Code; the app and tools read from it.",
  "schema": {
   "verbs": "inf, stem, vstem, pres, cls(C|V), back(bool), en, cond(1sg example), [loan], [note]",

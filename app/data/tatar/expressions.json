@@ -969,5 +969,186 @@
   "somatic": "none",
   "valence": "neutral",
   "note": "Мин бераз татарча сөйләшәм = I speak a little Tatar — the most useful hedge in the language."
+ },
+ {
+  "tt": "Минем соравым бар.",
+  "en": "I have a question.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "сорау (question) + possessive -ым. бар = there is."
+ },
+ {
+  "tt": "Сорарга мөмкинме?",
+  "en": "May I ask?",
+  "kind": "line",
+  "somatic": "none",
+  "note": "сорарга (inf) + мөмкинме = is it permitted?"
+ },
+ {
+  "tt": "Гафу итегез, сорарга мөмкинме?",
+  "en": "Excuse me, may I ask a question?",
+  "kind": "line",
+  "somatic": "none"
+ },
+ {
+  "tt": "Керергә мөмкинме?",
+  "en": "May I come in?",
+  "kind": "line",
+  "somatic": "none",
+  "note": "керергә (to enter) + мөмкинме."
+ },
+ {
+  "tt": "Чыгарга мөмкинме?",
+  "en": "May I go out / leave?",
+  "kind": "line",
+  "somatic": "none",
+  "note": "чыгарга (to exit) + мөмкинме."
+ },
+ {
+  "tt": "…рга / …ргә мөмкинме?",
+  "en": "May I …? (asking permission)",
+  "kind": "grammar",
+  "somatic": "none",
+  "note": "infinitive + мөмкинме? Керергә мөмкинме? = May I come in? Answer: Әйе, мөмкин / Юк, мөмкин түгел."
+ },
+ {
+  "tt": "Мин белмим.",
+  "en": "I don't know.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "белү → negative present белмим."
+ },
+ {
+  "tt": "Мин аңлыйм.",
+  "en": "I understand.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "аңлау → аңлыйм."
+ },
+ {
+  "tt": "Мин аңламыйм.",
+  "en": "I don't understand.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "аңлау → negative аңламыйм."
+ },
+ {
+  "tt": "Мин хәтерләмим.",
+  "en": "I don't remember.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "хәтерләү → negative хәтерләмим."
+ },
+ {
+  "tt": "Мин килешәм.",
+  "en": "I agree.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "килешү → килешәм."
+ },
+ {
+  "tt": "Мин килешмим.",
+  "en": "I disagree.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "килешү → negative килешмим."
+ },
+ {
+  "tt": "Мин риза.",
+  "en": "I'm for it / I agree.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "риза = agreeable, willing."
+ },
+ {
+  "tt": "Мин каршы.",
+  "en": "I'm against it.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "каршы = against."
+ },
+ {
+  "tt": "Минемчә / минем фикеремчә",
+  "en": "In my opinion",
+  "kind": "line",
+  "somatic": "none",
+  "note": "-ча/-чә = 'according to'; фикер = opinion."
+ },
+ {
+  "tt": "Кабатлагыз әле, зинһар.",
+  "en": "Could you repeat that, please?",
+  "kind": "line",
+  "somatic": "none",
+  "note": "кабатлау imperative + әле (softener) + зинһар (please)."
+ },
+ {
+  "tt": "Әкренрәк әйтегез әле, зинһар.",
+  "en": "Could you say that slower, please?",
+  "kind": "line",
+  "somatic": "none",
+  "note": "әкрен + -рәк (comparative) = slower."
+ },
+ {
+  "tt": "Бу татарча ничек була?",
+  "en": "How do you say this in Tatar?",
+  "kind": "line",
+  "somatic": "none",
+  "note": "'…' татарча ничек була? = What's '…' in Tatar? татарча = in Tatar."
+ },
+ {
+  "tt": "Ардым.",
+  "en": "I'm tired.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "ару (get tired) → past ардым."
+ },
+ {
+  "tt": "Авырыйм.",
+  "en": "I'm sick / I'm ill.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "авыру → авырыйм."
+ },
+ {
+  "tt": "Хәлем юк.",
+  "en": "I have no energy / I feel weak.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "хәл (strength) + -ем + юк."
+ },
+ {
+  "tt": "Башым әйләнә.",
+  "en": "I feel dizzy.",
+  "kind": "line",
+  "somatic": "head",
+  "note": "баш (head) + -ым + әйләнә (spins). Idiom: баш әйләнү."
+ },
+ {
+  "tt": "Күңелем болгана.",
+  "en": "I feel nauseous.",
+  "kind": "line",
+  "somatic": "head",
+  "note": "күңел + -ем + болгана. Idiom: күңел болгану."
+ },
+ {
+  "tt": "Эчем авырта.",
+  "en": "I have a stomachache.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "эч (belly) + -ем + авырта (aches)."
+ },
+ {
+  "tt": "Эчем поша.",
+  "en": "I feel anxious / restless.",
+  "kind": "line",
+  "somatic": "head",
+  "note": "Idiom эч пошу — worry/boredom."
+ },
+ {
+  "tt": "Миңа салкын тиде.",
+  "en": "I caught a cold.",
+  "kind": "line",
+  "somatic": "none",
+  "note": "салкын тию = to catch cold; lit. 'cold touched me'."
  }
 ]

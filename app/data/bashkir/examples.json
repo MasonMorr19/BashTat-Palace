@@ -1,0 +1,624 @@
+{
+ "about": "Open Bashkir entries and example sentences, made by tools/import_open.py. Each row names its source; see 'sources' for licences and credits.",
+ "sources": {
+  "smol": {
+   "name": "Google SMOL / GATITOS",
+   "licence": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/google/smol"
+  },
+  "tatoeba": {
+   "name": "Tatoeba",
+   "licence": "CC BY 2.0 FR",
+   "url": "https://tatoeba.org/"
+  },
+  "wiktionary": {
+   "name": "Wiktionary (via kaikki.org)",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://kaikki.org/"
+  }
+ },
+ "sentences": [
+  {
+   "t": "Рәхмәт!",
+   "en": "Thanks!",
+   "src": "tatoeba",
+   "id": 2312106,
+   "url": "https://tatoeba.org/sentences/show/2312106"
+  },
+  {
+   "t": "Эйе.",
+   "en": "Yes.",
+   "src": "tatoeba",
+   "id": 2312204,
+   "url": "https://tatoeba.org/sentences/show/2312204"
+  },
+  {
+   "t": "Табип түгелмен.",
+   "en": "I'm not a doctor.",
+   "src": "tatoeba",
+   "id": 2769701,
+   "url": "https://tatoeba.org/sentences/show/2769701"
+  },
+  {
+   "t": "Һаумыһығыҙ!",
+   "en": "Hello!",
+   "src": "tatoeba",
+   "id": 2839364,
+   "url": "https://tatoeba.org/sentences/show/2839364"
+  },
+  {
+   "t": "Хәйерле иртә!",
+   "en": "Good morning!",
+   "src": "tatoeba",
+   "id": 2839367,
+   "url": "https://tatoeba.org/sentences/show/2839367"
+  },
+  {
+   "t": "Хәйерле көн!",
+   "en": "Good day!",
+   "src": "tatoeba",
+   "id": 2839369,
+   "url": "https://tatoeba.org/sentences/show/2839369"
+  },
+  {
+   "t": "Хәйерле кис!",
+   "en": "Goodnight!",
+   "src": "tatoeba",
+   "id": 2839371,
+   "url": "https://tatoeba.org/sentences/show/2839371"
+  },
+  {
+   "t": "Мин – Мелани.",
+   "en": "I'm Melanie.",
+   "src": "tatoeba",
+   "id": 2839373,
+   "url": "https://tatoeba.org/sentences/show/2839373"
+  },
+  {
+   "t": "Һин – Эмили.",
+   "en": "You're Emily.",
+   "src": "tatoeba",
+   "id": 2839378,
+   "url": "https://tatoeba.org/sentences/show/2839378"
+  },
+  {
+   "t": "Ул – Лори.",
+   "en": "She's Laurie.",
+   "src": "tatoeba",
+   "id": 2839386,
+   "url": "https://tatoeba.org/sentences/show/2839386"
+  },
+  {
+   "t": "Мэри - китап ҡорто.",
+   "en": "Mary is a bookworm.",
+   "src": "tatoeba",
+   "id": 2852395,
+   "url": "https://tatoeba.org/sentences/show/2852395"
+  },
+  {
+   "t": "Ике бесәйем бар.",
+   "en": "I have two cats.",
+   "src": "tatoeba",
+   "id": 2927650,
+   "url": "https://tatoeba.org/sentences/show/2927650"
+  },
+  {
+   "t": "Минең мәктәпкә барғым килмәй.",
+   "en": "I don't want to go to school.",
+   "src": "tatoeba",
+   "id": 3068924,
+   "url": "https://tatoeba.org/sentences/show/3068924"
+  },
+  {
+   "t": "Балалар — тормошобоҙҙоң сәскәләре.",
+   "en": "Children are the flowers of our lives.",
+   "src": "tatoeba",
+   "id": 3154226,
+   "url": "https://tatoeba.org/sentences/show/3154226"
+  },
+  {
+   "t": "Диңгеҙҙә утрауҙар бар.",
+   "en": "There are islands in the sea.",
+   "src": "tatoeba",
+   "id": 3713946,
+   "url": "https://tatoeba.org/sentences/show/3713946"
+  },
+  {
+   "t": "Бу һүрәттә нисә ҡыҙ бар?",
+   "en": "How many girls are there in this picture?",
+   "src": "tatoeba",
+   "id": 3817207,
+   "url": "https://tatoeba.org/sentences/show/3817207"
+  },
+  {
+   "t": "Уның аҡсаһы юҡ, ти.",
+   "en": "She had no money.",
+   "src": "tatoeba",
+   "id": 3835532,
+   "url": "https://tatoeba.org/sentences/show/3835532"
+  },
+  {
+   "t": "Был беҙҙең проблема түгел.",
+   "en": "The problem isn't ours.",
+   "src": "tatoeba",
+   "id": 3865147,
+   "url": "https://tatoeba.org/sentences/show/3865147"
+  },
+  {
+   "t": "Был һүрәттә нисә ҡыҙ бар?",
+   "en": "How many girls are there in this picture?",
+   "src": "tatoeba",
+   "id": 3865149,
+   "url": "https://tatoeba.org/sentences/show/3865149"
+  },
+  {
+   "t": "Ҡотлайым!",
+   "en": "Congratulations!",
+   "src": "tatoeba",
+   "id": 3865150,
+   "url": "https://tatoeba.org/sentences/show/3865150"
+  },
+  {
+   "t": "Бурдж-Хәлифә әле донъяның иң бейек бинаһы.",
+   "en": "Burj Khalifa is currently the tallest skyscraper in the world.",
+   "src": "tatoeba",
+   "id": 3921875,
+   "url": "https://tatoeba.org/sentences/show/3921875"
+  },
+  {
+   "t": "Бурдж-Хәлифә әлеге ваҡытта донъяның иң бейек бинаһы булып тора.",
+   "en": "Burj Khalifa is currently the tallest skyscraper in the world.",
+   "src": "tatoeba",
+   "id": 3921877,
+   "url": "https://tatoeba.org/sentences/show/3921877"
+  },
+  {
+   "t": "Греция иҫке ил.",
+   "en": "Greece is an old country.",
+   "src": "tatoeba",
+   "id": 3935527,
+   "url": "https://tatoeba.org/sentences/show/3935527"
+  },
+  {
+   "t": "Том өй эштәрен эшләргә онотҡан.",
+   "en": "Tom forgot to do his homework.",
+   "src": "tatoeba",
+   "id": 3990393,
+   "url": "https://tatoeba.org/sentences/show/3990393"
+  },
+  {
+   "t": "Миңә штраф һаласаҡтар.",
+   "en": "I'll be punished.",
+   "src": "tatoeba",
+   "id": 4046939,
+   "url": "https://tatoeba.org/sentences/show/4046939"
+  },
+  {
+   "t": "Эсперанто әлифбаһында егерме һигеҙ хәреф бар.",
+   "en": "The Esperanto alphabet has 28 letters.",
+   "src": "tatoeba",
+   "id": 4641150,
+   "url": "https://tatoeba.org/sentences/show/4641150"
+  },
+  {
+   "t": "Мин һине яратам.",
+   "en": "I love you.",
+   "src": "tatoeba",
+   "id": 4695536,
+   "url": "https://tatoeba.org/sentences/show/4695536"
+  },
+  {
+   "t": "Ашыҡма.",
+   "en": "Don't rush.",
+   "src": "tatoeba",
+   "id": 4956761,
+   "url": "https://tatoeba.org/sentences/show/4956761"
+  },
+  {
+   "t": "Ташбаҡаларның тештәре юҡ.",
+   "en": "Turtles don't have teeth.",
+   "src": "tatoeba",
+   "id": 5885749,
+   "url": "https://tatoeba.org/sentences/show/5885749"
+  },
+  {
+   "t": "Халыҡ-ара ҡатын-ҡыҙҙар көнө менән!",
+   "en": "Happy International Women's Day!",
+   "src": "tatoeba",
+   "id": 6767332,
+   "url": "https://tatoeba.org/sentences/show/6767332"
+  },
+  {
+   "t": "Үлмәйәсәкмен.",
+   "en": "I won't die.",
+   "src": "tatoeba",
+   "id": 8009338,
+   "url": "https://tatoeba.org/sentences/show/8009338"
+  },
+  {
+   "t": "Мин үлмәйәсәкмен.",
+   "en": "I won't die.",
+   "src": "tatoeba",
+   "id": 8009339,
+   "url": "https://tatoeba.org/sentences/show/8009339"
+  },
+  {
+   "t": "Бәҙүәндәр сүллектә йәшәйҙәр.",
+   "en": "Bedouins live in the desert.",
+   "src": "tatoeba",
+   "id": 8046693,
+   "url": "https://tatoeba.org/sentences/show/8046693"
+  },
+  {
+   "t": "Бәҙүәндәр сүлдә йәшәйҙәр.",
+   "en": "Bedouins live in the desert.",
+   "src": "tatoeba",
+   "id": 8047476,
+   "url": "https://tatoeba.org/sentences/show/8047476"
+  },
+  {
+   "t": "Беҙ матур ҡалала йәшәйбеҙ.",
+   "en": "We live in a beautiful city.",
+   "src": "tatoeba",
+   "id": 8203741,
+   "url": "https://tatoeba.org/sentences/show/8203741"
+  },
+  {
+   "t": "Был уның яҙыуы түгел.",
+   "en": "This is not his handwriting.",
+   "src": "tatoeba",
+   "id": 8302717,
+   "url": "https://tatoeba.org/sentences/show/8302717"
+  },
+  {
+   "t": "Рәсәйҙә, Силәбелә, астероид шартланы.",
+   "en": "An asteroid exploded over Chelyabinsk in Russia.",
+   "src": "tatoeba",
+   "id": 8391298,
+   "url": "https://tatoeba.org/sentences/show/8391298"
+  },
+  {
+   "t": "Рәсәйҙә, Силәбелә, астероид шартлап китте.",
+   "en": "An asteroid exploded over Chelyabinsk in Russia.",
+   "src": "tatoeba",
+   "id": 8391300,
+   "url": "https://tatoeba.org/sentences/show/8391300"
+  },
+  {
+   "t": "Рәсәйҙең Силәбе ҡалаһында астероид шартланы.",
+   "en": "An asteroid exploded over Chelyabinsk in Russia.",
+   "src": "tatoeba",
+   "id": 8391302,
+   "url": "https://tatoeba.org/sentences/show/8391302"
+  },
+  {
+   "t": "Рәсәйҙең Силәбе ҡалаһында астероид шартлап китте.",
+   "en": "An asteroid exploded over Chelyabinsk in Russia.",
+   "src": "tatoeba",
+   "id": 8391303,
+   "url": "https://tatoeba.org/sentences/show/8391303"
+  },
+  {
+   "t": "Тәбиғийерәк яңғырай.",
+   "en": "It sounds more natural.",
+   "src": "tatoeba",
+   "id": 8399559,
+   "url": "https://tatoeba.org/sentences/show/8399559"
+  },
+  {
+   "t": "Минең һыра ҡорһағым бар.",
+   "en": "I have a beer belly.",
+   "src": "tatoeba",
+   "id": 8494855,
+   "url": "https://tatoeba.org/sentences/show/8494855"
+  },
+  {
+   "t": "Беҙ итте ашаныҡ.",
+   "en": "We ate the meat.",
+   "src": "tatoeba",
+   "id": 8540761,
+   "url": "https://tatoeba.org/sentences/show/8540761"
+  },
+  {
+   "t": "Ҡыҙымды күрҙеңме?",
+   "en": "Did you see my daughter?",
+   "src": "tatoeba",
+   "id": 8541701,
+   "url": "https://tatoeba.org/sentences/show/8541701"
+  },
+  {
+   "t": "Ҡыҙымды күрҙегеҙме?",
+   "en": "Did you see my daughter?",
+   "src": "tatoeba",
+   "id": 8541702,
+   "url": "https://tatoeba.org/sentences/show/8541702"
+  },
+  {
+   "t": "Мостафа Кәмал Ататөрк Төркиә Йөмһүриәтен 1923 йылда иғлан итә.",
+   "en": "Mustafa Kemal Atatürk proclaimed the Turkish Republic in 1923.",
+   "src": "tatoeba",
+   "id": 8592696,
+   "url": "https://tatoeba.org/sentences/show/8592696"
+  },
+  {
+   "t": "Мостафа Кәмал Ататөрк Төркиә Республикаһының 1923 йылда иғлан итә.",
+   "en": "Mustafa Kemal Atatürk proclaimed the Turkish Republic in 1923.",
+   "src": "tatoeba",
+   "id": 8592700,
+   "url": "https://tatoeba.org/sentences/show/8592700"
+  },
+  {
+   "t": "Беҙгә тулы һөйләмдәр кәрәк.",
+   "en": "We want complete sentences.",
+   "src": "tatoeba",
+   "id": 9459419,
+   "url": "https://tatoeba.org/sentences/show/9459419"
+  },
+  {
+   "t": "Конфиденциаллек беҙҙең өсөн мөһим.",
+   "en": "Privacy is important to us.",
+   "src": "tatoeba",
+   "id": 9580793,
+   "url": "https://tatoeba.org/sentences/show/9580793"
+  },
+  {
+   "t": "Мин китап уҡырға яратам.",
+   "en": "I like to read books.",
+   "src": "tatoeba",
+   "id": 10875888,
+   "url": "https://tatoeba.org/sentences/show/10875888"
+  },
+  {
+   "t": "Бесәйҙәр банан ашамайҙар.",
+   "en": "Cats don't eat bananas.",
+   "src": "tatoeba",
+   "id": 10875908,
+   "url": "https://tatoeba.org/sentences/show/10875908"
+  },
+  {
+   "t": "Был һөйләмде мин яҙманым.",
+   "en": "It wasn't me who wrote this sentence.",
+   "src": "tatoeba",
+   "id": 11075032,
+   "url": "https://tatoeba.org/sentences/show/11075032"
+  },
+  {
+   "t": "Был һөйләмде кем яҙҙы?",
+   "en": "Who wrote this sentence?",
+   "src": "tatoeba",
+   "id": 11298023,
+   "url": "https://tatoeba.org/sentences/show/11298023"
+  },
+  {
+   "t": "Том ярышты еңде.",
+   "en": "Tom won the race.",
+   "src": "tatoeba",
+   "id": 11490957,
+   "url": "https://tatoeba.org/sentences/show/11490957"
+  },
+  {
+   "t": "Ул үҙен тешләне.",
+   "en": "He bit himself.",
+   "src": "tatoeba",
+   "id": 11537521,
+   "url": "https://tatoeba.org/sentences/show/11537521"
+  },
+  {
+   "t": "Беҙ ашығабыҙ.",
+   "en": "We're in a hurry.",
+   "src": "tatoeba",
+   "id": 11579661,
+   "url": "https://tatoeba.org/sentences/show/11579661"
+  },
+  {
+   "t": "Бөгөн ҡар яуҙы.",
+   "en": "It snowed today.",
+   "src": "tatoeba",
+   "id": 11605559,
+   "url": "https://tatoeba.org/sentences/show/11605559"
+  },
+  {
+   "t": "Мин икейөҙлө түгел.",
+   "en": "I'm not a hypocrite.",
+   "src": "tatoeba",
+   "id": 12009056,
+   "url": "https://tatoeba.org/sentences/show/12009056"
+  },
+  {
+   "t": "Мин беренсе тәржемәне генә уҡыным.",
+   "en": "I read only the first translation.",
+   "src": "tatoeba",
+   "id": 12020366,
+   "url": "https://tatoeba.org/sentences/show/12020366"
+  },
+  {
+   "t": "Беренсе тәржемәне генә уҡыным.",
+   "en": "I read only the first translation.",
+   "src": "tatoeba",
+   "id": 12020367,
+   "url": "https://tatoeba.org/sentences/show/12020367"
+  },
+  {
+   "t": "Минең өйөм ошо ауылда.",
+   "en": "My house is in this village.",
+   "src": "tatoeba",
+   "id": 12073319,
+   "url": "https://tatoeba.org/sentences/show/12073319"
+  },
+  {
+   "t": "Беҙ өйҙә йәшәйбеҙ.",
+   "en": "We live in a house.",
+   "src": "tatoeba",
+   "id": 12075580,
+   "url": "https://tatoeba.org/sentences/show/12075580"
+  },
+  {
+   "t": "Англияла ниндәй валюта ҡулланыла?",
+   "en": "What currency do you use in England?",
+   "src": "tatoeba",
+   "id": 12173821,
+   "url": "https://tatoeba.org/sentences/show/12173821"
+  },
+  {
+   "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+   "en": "I don't want to sign it.",
+   "src": "tatoeba",
+   "id": 12194971,
+   "url": "https://tatoeba.org/sentences/show/12194971"
+  },
+  {
+   "t": "Был магазинда ҡатын-ҡыҙ кейеме һатылмай.",
+   "en": "This shop does not sell women's clothing.",
+   "src": "tatoeba",
+   "id": 12305047,
+   "url": "https://tatoeba.org/sentences/show/12305047"
+  },
+  {
+   "t": "Атайың ҡайҙа эшләй?",
+   "en": "Where does your father work?",
+   "src": "tatoeba",
+   "id": 12379040,
+   "url": "https://tatoeba.org/sentences/show/12379040"
+  },
+  {
+   "t": "Ул китапты уҡырға теләй.",
+   "en": "He wants to read the book.",
+   "src": "tatoeba",
+   "id": 12476279,
+   "url": "https://tatoeba.org/sentences/show/12476279"
+  },
+  {
+   "t": "Ашнаҡсы булып эшләйем.",
+   "en": "I work as a cook.",
+   "src": "tatoeba",
+   "id": 12896890,
+   "url": "https://tatoeba.org/sentences/show/12896890"
+  },
+  {
+   "t": "Мин ашнаҡсы булып эшләйем.",
+   "en": "I work as a cook.",
+   "src": "tatoeba",
+   "id": 12896893,
+   "url": "https://tatoeba.org/sentences/show/12896893"
+  },
+  {
+   "t": "Минең дә яҡшы рәссам булғым килә.",
+   "en": "I want to be a good artist, too.",
+   "src": "tatoeba",
+   "id": 13534617,
+   "url": "https://tatoeba.org/sentences/show/13534617"
+  },
+  {
+   "t": "Миңә уны уҡырға кәрәк.",
+   "en": "I've got to read it.",
+   "src": "tatoeba",
+   "id": 13538459,
+   "url": "https://tatoeba.org/sentences/show/13538459"
+  },
+  {
+   "t": "Әсәйемә хат яҙам.",
+   "en": "I am writing a letter to my mom.",
+   "src": "tatoeba",
+   "id": 13719136,
+   "url": "https://tatoeba.org/sentences/show/13719136"
+  },
+  {
+   "t": "Минең ҙур машинам бар.",
+   "en": "I have a big car.",
+   "src": "tatoeba",
+   "id": 13720311,
+   "url": "https://tatoeba.org/sentences/show/13720311"
+  },
+  {
+   "t": "Инде кемгә ышанырға ла белмәйем.",
+   "en": "I don't know who to believe anymore.",
+   "src": "tatoeba",
+   "id": 13725541,
+   "url": "https://tatoeba.org/sentences/show/13725541"
+  },
+  {
+   "t": "Велосипедымдың өс тапшырыуы бар.",
+   "en": "My bike has three gears.",
+   "src": "tatoeba",
+   "id": 13848060,
+   "url": "https://tatoeba.org/sentences/show/13848060"
+  },
+  {
+   "t": "Минең велосипедтың өс тапшырыуы бар.",
+   "en": "My bike has three gears.",
+   "src": "tatoeba",
+   "id": 13848061,
+   "url": "https://tatoeba.org/sentences/show/13848061"
+  },
+  {
+   "t": "Минең велосипедта өс тапшырыу бар.",
+   "en": "My bike has three gears.",
+   "src": "tatoeba",
+   "id": 13848062,
+   "url": "https://tatoeba.org/sentences/show/13848062"
+  },
+  {
+   "t": "Донъя менән кем идара итә?",
+   "en": "Who rules the world?",
+   "src": "tatoeba",
+   "id": 13851700,
+   "url": "https://tatoeba.org/sentences/show/13851700"
+  },
+  {
+   "t": "Музейға барҙым.",
+   "en": "I went to the museum.",
+   "src": "tatoeba",
+   "id": 14100420,
+   "url": "https://tatoeba.org/sentences/show/14100420"
+  },
+  {
+   "t": "Һеҙгә ҡағиҙәне аңлата алмайым.",
+   "en": "I can't explain the rule to you.",
+   "src": "tatoeba",
+   "id": 14122939,
+   "url": "https://tatoeba.org/sentences/show/14122939"
+  },
+  {
+   "t": "Һиңә ҡағиҙәне аңлата алмайым.",
+   "en": "I can't explain the rule to you.",
+   "src": "tatoeba",
+   "id": 14122940,
+   "url": "https://tatoeba.org/sentences/show/14122940"
+  },
+  {
+   "t": "Европа Францияға ярҙам итәсәкме?",
+   "en": "Will Europe help France?",
+   "src": "tatoeba",
+   "id": 14123693,
+   "url": "https://tatoeba.org/sentences/show/14123693"
+  },
+  {
+   "t": "Магазин сәғәт нисәлә ябыла?",
+   "en": "What time does the store close?",
+   "src": "tatoeba",
+   "id": 14125470,
+   "url": "https://tatoeba.org/sentences/show/14125470"
+  },
+  {
+   "t": "Яуап бирҙем.",
+   "en": "I answered.",
+   "src": "tatoeba",
+   "id": 14149753,
+   "url": "https://tatoeba.org/sentences/show/14149753"
+  },
+  {
+   "t": "Мин яуап бирҙем.",
+   "en": "I answered.",
+   "src": "tatoeba",
+   "id": 14149754,
+   "url": "https://tatoeba.org/sentences/show/14149754"
+  },
+  {
+   "t": "Уның менән киләсәгем тураһында һөйләшкем килә.",
+   "en": "I want to talk to him about my future.",
+   "src": "tatoeba",
+   "id": 14152602,
+   "url": "https://tatoeba.org/sentences/show/14152602"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
   "meta": {
     "title": "Nested Hearth — Tatar Memory Palace Database",
     "owner": "Salauat",
-    "version": "0.12.0",
-    "updated": "2026-07-01",
+    "version": "0.13.0",
+    "updated": "2026-07-03",
     "purpose": "Single source of truth that binds VOCAB + MEDIA + PALACE so every drill (listening, speaking) is generated from one spine. Edit this file in VSCode/Claude Code; the app and tools read from it.",
     "schema": {
       "verbs": "inf, stem, vstem, pres, cls(C|V), back(bool), en, cond(1sg example), [loan], [note]",
@@ -1580,6 +1580,139 @@
         "cond": "кайтсам",
         "fut": "кайтачакмын",
         "note": "Voiceless т: кайтты = he returned. Өйгә кайтам = I head home; эштән кайтам = I come back from work."
+      },
+      {
+        "inf": "кыздыру",
+        "stem": "кыздыр",
+        "vstem": "кыздыр",
+        "pres": "кыздыра",
+        "cls": "C",
+        "back": true,
+        "en": "fry, roast",
+        "cond": "кыздырсам",
+        "fut": "кыздырачакмын",
+        "note": "Cooking verb (кыздырырга). Causative -дыр. итне кыздыру = fry the meat."
+      },
+      {
+        "inf": "кисү",
+        "stem": "кис",
+        "vstem": "кис",
+        "pres": "кисә",
+        "cls": "C",
+        "back": false,
+        "en": "cut, slice",
+        "cond": "киссәм",
+        "fut": "кисәчәкмен",
+        "note": "Cooking verb (кисәргә). Икмәк кисү = slice bread."
+      },
+      {
+        "inf": "салу",
+        "stem": "сал",
+        "vstem": "сал",
+        "pres": "сала",
+        "cls": "C",
+        "back": true,
+        "en": "put in, pour, add",
+        "cond": "салсам",
+        "fut": "салачакмын",
+        "note": "Cooking verb (салырга). Ашка тоз салу = put salt in the soup. Also 'to lay down'."
+      },
+      {
+        "inf": "кушу",
+        "stem": "куш",
+        "vstem": "куш",
+        "pres": "куша",
+        "cls": "C",
+        "back": true,
+        "en": "add, combine, mix in",
+        "cond": "кушсам",
+        "fut": "кушачакмын",
+        "note": "Cooking verb (кушырга). Онга су кушу = add water to the flour."
+      },
+      {
+        "inf": "болгату",
+        "stem": "болгат",
+        "vstem": "болгат",
+        "pres": "болгата",
+        "cls": "C",
+        "back": true,
+        "en": "stir",
+        "cond": "болгатсам",
+        "fut": "болгатачакмын",
+        "note": "Cooking verb (болгатырга). Causative of болгану (to be stirred/churn). Ашны болгату = stir the soup."
+      },
+      {
+        "inf": "ашап карау",
+        "stem": "кара",
+        "vstem": "кара",
+        "pres": "карый",
+        "cls": "V",
+        "back": true,
+        "en": "taste, try (a food)",
+        "cond": "карасам",
+        "fut": "караячакмын",
+        "pre": "ашап ",
+        "note": "COMPOUND (ашап карарга) — only карау conjugates; ашап is frozen. Lit. 'eat-and-see'. Ашны ашап кара = taste the food."
+      },
+      {
+        "inf": "дәвалау",
+        "stem": "дәвала",
+        "vstem": "дәвала",
+        "pres": "дәвалый",
+        "cls": "V",
+        "back": true,
+        "en": "cure, treat",
+        "cond": "дәваласам",
+        "fut": "дәвалаячакмын",
+        "note": "Health verb (дәваларга). Table treats a patient. Contrast reflexive дәвалану."
+      },
+      {
+        "inf": "дәвалану",
+        "stem": "дәвалан",
+        "vstem": "дәвалан",
+        "pres": "дәвалана",
+        "cls": "C",
+        "back": true,
+        "en": "be treated, get treatment",
+        "cond": "дәвалансам",
+        "fut": "дәваланачакмын",
+        "note": "Health verb (дәваланырга). Reflexive -н of дәвалау: to undergo treatment / be cured."
+      },
+      {
+        "inf": "борчылу",
+        "stem": "борчыл",
+        "vstem": "борчыл",
+        "pres": "борчыла",
+        "cls": "C",
+        "back": true,
+        "en": "worry, be anxious",
+        "cond": "борчылсам",
+        "fut": "борчылачакмын",
+        "note": "Health/emotion verb (борчылырга). Борчылма = don't worry."
+      },
+      {
+        "inf": "килешү",
+        "stem": "килеш",
+        "vstem": "килеш",
+        "pres": "килешә",
+        "cls": "C",
+        "back": false,
+        "en": "agree; suit, match",
+        "cond": "килешсәм",
+        "fut": "килешәчәкмен",
+        "note": "Мин килешәм = I agree; Мин килешмим = I disagree. Also 'to suit' → килешле = becoming."
+      },
+      {
+        "inf": "кабатлау",
+        "stem": "кабатла",
+        "vstem": "кабатла",
+        "pres": "кабатлый",
+        "cls": "V",
+        "back": true,
+        "en": "repeat, review",
+        "cond": "кабатласам",
+        "fut": "кабатлаячакмын",
+        "note": "Кабатлагыз әле, зинһар = Please repeat. Also 'to revise/review' lessons."
       }
     ],
     "nouns": [
@@ -3131,6 +3264,715 @@
         "back": true,
         "cat": "Culture",
         "note": "Тарихны яратам = I love history."
+      },
+      {
+        "s": "дәреслек",
+        "en": "textbook",
+        "cat": "Daily life",
+        "back": false,
+        "note": "дәрес (lesson) + -лек. Contrast дәфтәр = notebook."
+      },
+      {
+        "s": "рәсем",
+        "en": "picture, drawing",
+        "cat": "Daily life",
+        "back": false
+      },
+      {
+        "s": "ручка",
+        "en": "pen",
+        "cat": "Daily life",
+        "back": true,
+        "note": "LOAN (Russian). Synonym of каләм."
+      },
+      {
+        "s": "такта",
+        "en": "board, blackboard",
+        "cat": "Daily life",
+        "back": true
+      },
+      {
+        "s": "кызык",
+        "en": "interesting, funny, fun",
+        "cat": "Qualities",
+        "back": true,
+        "note": "Кызык! = How interesting/fun! Adj кызыклы = interesting."
+      },
+      {
+        "s": "туган тел",
+        "en": "mother tongue, native language",
+        "cat": "Culture",
+        "back": true,
+        "note": "туган (born/native) + тел. Contrast чит тел."
+      },
+      {
+        "s": "чит тел",
+        "en": "foreign language",
+        "cat": "Culture",
+        "back": false,
+        "note": "чит (foreign) + тел."
+      },
+      {
+        "s": "чит",
+        "en": "foreign, outside; stranger",
+        "cat": "Qualities",
+        "back": false
+      },
+      {
+        "s": "инглиз теле",
+        "en": "English (language)",
+        "cat": "Culture",
+        "back": false,
+        "note": "инглиз = English. Инглиз телендә = in English."
+      },
+      {
+        "s": "татар теле",
+        "en": "Tatar (language)",
+        "cat": "Culture",
+        "back": true,
+        "note": "Татарча = in Tatar / the Tatar way."
+      },
+      {
+        "s": "ризык",
+        "en": "food, provisions",
+        "cat": "Food & home",
+        "back": true,
+        "note": "General 'food'. Contrast аш = soup/dish."
+      },
+      {
+        "s": "ипи",
+        "en": "bread",
+        "cat": "Food & home",
+        "back": false,
+        "note": "Common word for bread; synonym икмәк."
+      },
+      {
+        "s": "сыр",
+        "en": "cheese",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "тәмләткеч",
+        "en": "seasoning, spice(s)",
+        "cat": "Food & home",
+        "back": false,
+        "note": "From тәмле (tasty) + -ткеч 'thing that makes'."
+      },
+      {
+        "s": "дөге",
+        "en": "rice",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "макарон",
+        "en": "pasta, macaroni",
+        "cat": "Food & home",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "он",
+        "en": "flour",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "каймак",
+        "en": "sour cream",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "сыер",
+        "en": "cow (сыер ите = beef)",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "сарык",
+        "en": "sheep (сарык ите = lamb, mutton)",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "дуңгыз",
+        "en": "pig (дуңгыз ите = pork)",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "тавык",
+        "en": "chicken, hen (тавык ите = chicken meat)",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "күркә",
+        "en": "turkey (күркә ите = turkey meat)",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "балык",
+        "en": "fish",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "яшелчә",
+        "en": "vegetable(s)",
+        "cat": "Food & home",
+        "back": false,
+        "note": "яшел (green) + -чә."
+      },
+      {
+        "s": "суган",
+        "en": "onion",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "кишер",
+        "en": "carrot",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "кәбестә",
+        "en": "cabbage",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "кыяр",
+        "en": "cucumber",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "помидор",
+        "en": "tomato",
+        "cat": "Food & home",
+        "back": true,
+        "note": "LOAN. Also тәмәтүл (dialect)."
+      },
+      {
+        "s": "борыч",
+        "en": "pepper",
+        "cat": "Food & home",
+        "back": true,
+        "note": "Both the vegetable and the spice."
+      },
+      {
+        "s": "сарымсак",
+        "en": "garlic",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "җиләк-җимеш",
+        "en": "fruit (collective), berries",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "җиләк",
+        "en": "berry",
+        "cat": "Food & home",
+        "back": false,
+        "note": "кура җиләге = raspberry; җир җиләге = strawberry."
+      },
+      {
+        "s": "әфлисун",
+        "en": "orange (fruit)",
+        "cat": "Food & home",
+        "back": true,
+        "note": "LOAN-ish; back endings. әфлисун төсле = the colour orange."
+      },
+      {
+        "s": "карбыз",
+        "en": "watermelon",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "кавын",
+        "en": "melon",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "йөзем",
+        "en": "raisin(s), grapes",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "банан",
+        "en": "banana",
+        "cat": "Food & home",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "лимон",
+        "en": "lemon",
+        "cat": "Food & home",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "эчемлек",
+        "en": "beverage, drink",
+        "cat": "Food & home",
+        "back": false,
+        "note": "From эчү (to drink)."
+      },
+      {
+        "s": "кофе",
+        "en": "coffee",
+        "cat": "Food & home",
+        "back": false,
+        "note": "LOAN; largely indeclinable."
+      },
+      {
+        "s": "сок",
+        "en": "juice",
+        "cat": "Food & home",
+        "back": true,
+        "note": "LOAN (Russian). Native: җиләк-җимеш согы / шифалы су."
+      },
+      {
+        "s": "газлы су",
+        "en": "soda, sparkling water",
+        "cat": "Food & home",
+        "back": true,
+        "note": "газлы = gassy/fizzy + су (water)."
+      },
+      {
+        "s": "кашык",
+        "en": "spoon",
+        "cat": "Food & home",
+        "back": true,
+        "note": "аш кашыгы = tablespoon; чәй кашыгы = teaspoon."
+      },
+      {
+        "s": "пычак",
+        "en": "knife",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "чәнечке",
+        "en": "fork",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "тәлинкә",
+        "en": "plate",
+        "cat": "Food & home",
+        "back": false
+      },
+      {
+        "s": "чынаяк",
+        "en": "cup, teacup",
+        "cat": "Food & home",
+        "back": true
+      },
+      {
+        "s": "тозлы",
+        "en": "salty",
+        "cat": "Qualities",
+        "back": true,
+        "note": "From тоз (salt)."
+      },
+      {
+        "s": "баллы",
+        "en": "sweet",
+        "cat": "Qualities",
+        "back": true,
+        "note": "From бал (honey). Contrast татлы; opposite ачы/әче."
+      },
+      {
+        "s": "ачы",
+        "en": "bitter; hot/spicy",
+        "cat": "Qualities",
+        "back": true,
+        "note": "Minimal pair with әче (sour)."
+      },
+      {
+        "s": "әче",
+        "en": "sour",
+        "cat": "Qualities",
+        "back": false,
+        "note": "Minimal pair with ачы (bitter)."
+      },
+      {
+        "s": "кием",
+        "en": "clothes, clothing",
+        "cat": "Clothing",
+        "back": false,
+        "note": "From кию (to wear). Баш киеме = headwear; аяк киеме = footwear."
+      },
+      {
+        "s": "чалбар",
+        "en": "pants, trousers",
+        "cat": "Clothing",
+        "back": true
+      },
+      {
+        "s": "итәк",
+        "en": "skirt",
+        "cat": "Clothing",
+        "back": false,
+        "note": "Loan synonym: юбка."
+      },
+      {
+        "s": "кофта",
+        "en": "blouse, cardigan",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "футболка",
+        "en": "t-shirt",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "шорты",
+        "en": "shorts",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "куртка",
+        "en": "jacket",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "пальто",
+        "en": "coat, overcoat",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN; indeclinable in careful speech."
+      },
+      {
+        "s": "тун",
+        "en": "fur coat",
+        "cat": "Clothing",
+        "back": true
+      },
+      {
+        "s": "оек",
+        "en": "sock, stocking",
+        "cat": "Clothing",
+        "back": true,
+        "note": "Takes back endings: оекка."
+      },
+      {
+        "s": "бияләй",
+        "en": "mitten",
+        "cat": "Clothing",
+        "back": false
+      },
+      {
+        "s": "шарф",
+        "en": "scarf",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "бүрек",
+        "en": "fur hat",
+        "cat": "Clothing",
+        "back": false,
+        "note": "Traditional Tatar fur hat."
+      },
+      {
+        "s": "шапка",
+        "en": "hat (cap)",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN. Native баш киеме = headwear (any)."
+      },
+      {
+        "s": "яулык",
+        "en": "headscarf, kerchief",
+        "cat": "Clothing",
+        "back": true
+      },
+      {
+        "s": "туфли",
+        "en": "shoes (dress shoes)",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "сандали",
+        "en": "sandals",
+        "cat": "Clothing",
+        "back": true,
+        "note": "LOAN."
+      },
+      {
+        "s": "итек",
+        "en": "boots (leather/felt)",
+        "cat": "Clothing",
+        "back": false,
+        "note": "Loan synonym: сапоги (rubber/wool boots)."
+      },
+      {
+        "s": "уңайлы",
+        "en": "comfortable, convenient",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "уңайсыз",
+        "en": "uncomfortable, awkward",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "килешле",
+        "en": "becoming, well-suited, proper",
+        "cat": "Qualities",
+        "back": false,
+        "note": "From килешү (to suit)."
+      },
+      {
+        "s": "килешсез",
+        "en": "unbecoming, improper",
+        "cat": "Qualities",
+        "back": false
+      },
+      {
+        "s": "зәвыклы",
+        "en": "tasteful, elegant",
+        "cat": "Qualities",
+        "back": true,
+        "note": "зәвык = taste (aesthetic)."
+      },
+      {
+        "s": "зәвыксыз",
+        "en": "tasteless, in bad taste",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "җәйге",
+        "en": "summer (adj.)",
+        "cat": "Qualities",
+        "back": false,
+        "note": "From җәй. e.g. җәйге кием = summer clothes."
+      },
+      {
+        "s": "кышкы",
+        "en": "winter (adj.)",
+        "cat": "Qualities",
+        "back": true,
+        "note": "From кыш."
+      },
+      {
+        "s": "язгы",
+        "en": "spring (adj.)",
+        "cat": "Qualities",
+        "back": true,
+        "note": "From яз."
+      },
+      {
+        "s": "көзге",
+        "en": "autumn/fall (adj.)",
+        "cat": "Qualities",
+        "back": false,
+        "note": "From көз. Homonym: көзге = mirror."
+      },
+      {
+        "s": "төс",
+        "en": "colour",
+        "cat": "Qualities",
+        "back": false,
+        "note": "Нинди төстә? = What colour? -Х төсле / төстәге = of colour X."
+      },
+      {
+        "s": "ачык",
+        "en": "bright, light (of colour); open",
+        "cat": "Qualities",
+        "back": true,
+        "note": "ачык зәңгәр = light blue."
+      },
+      {
+        "s": "караңгы",
+        "en": "dark",
+        "cat": "Qualities",
+        "back": true,
+        "note": "караңгы яшел = dark green."
+      },
+      {
+        "s": "зәңгәрсу",
+        "en": "light blue, bluish",
+        "cat": "Qualities",
+        "back": false
+      },
+      {
+        "s": "көрән",
+        "en": "brown",
+        "cat": "Qualities",
+        "back": false
+      },
+      {
+        "s": "алсу",
+        "en": "pink",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "соры",
+        "en": "grey",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "шәмәхә",
+        "en": "purple, violet",
+        "cat": "Qualities",
+        "back": false,
+        "note": "Named after Şamaxı; classwork gloss: purple. (әфлисун төсле = orange.)"
+      },
+      {
+        "s": "кендек",
+        "en": "navel, bellybutton",
+        "cat": "Body",
+        "back": false
+      },
+      {
+        "s": "күкрәк",
+        "en": "chest, breast",
+        "cat": "Body",
+        "back": false
+      },
+      {
+        "s": "сакал",
+        "en": "beard",
+        "cat": "Body",
+        "back": true
+      },
+      {
+        "s": "мыек",
+        "en": "moustache",
+        "cat": "Body",
+        "back": true
+      },
+      {
+        "s": "буй",
+        "en": "height, stature",
+        "cat": "Qualities",
+        "back": true,
+        "note": "озын буйлы = tall; кыска буйлы = short (of a person)."
+      },
+      {
+        "s": "уртача",
+        "en": "average, medium",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "нечкә",
+        "en": "thin, slender, fine",
+        "cat": "Qualities",
+        "back": false
+      },
+      {
+        "s": "калын",
+        "en": "thick",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "бөдрә",
+        "en": "curly",
+        "cat": "Qualities",
+        "back": false,
+        "note": "бөдрә чәч = curly hair."
+      },
+      {
+        "s": "дулкынлы",
+        "en": "wavy",
+        "cat": "Qualities",
+        "back": true,
+        "note": "дулкын = wave; дулкынлы чәч = wavy hair. (туры чәч = straight hair.)"
+      },
+      {
+        "s": "җирән",
+        "en": "red-haired, ginger",
+        "cat": "Qualities",
+        "back": false,
+        "note": "җирән чәчле = red-haired. (сары чәчле = blonde; кара чәчле = dark-haired.)"
+      },
+      {
+        "s": "сакаллы",
+        "en": "bearded",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "мыеклы",
+        "en": "with a moustache",
+        "cat": "Qualities",
+        "back": true
+      },
+      {
+        "s": "хәл",
+        "en": "state, condition; strength, energy",
+        "cat": "Health",
+        "back": false,
+        "note": "Хәлең ничек? = How are you? Хәлем юк = I have no energy."
+      },
+      {
+        "s": "риза",
+        "en": "agreeable, willing; content",
+        "cat": "Qualities",
+        "back": true,
+        "note": "Мин риза = I agree / I'm for it."
+      },
+      {
+        "s": "каршы",
+        "en": "against; opposite, facing",
+        "cat": "Qualities",
+        "back": true,
+        "note": "Мин каршы = I'm against it. …гә каршы = against / opposite."
+      },
+      {
+        "s": "фикер",
+        "en": "thought, opinion, idea",
+        "cat": "Daily life",
+        "back": false,
+        "note": "Минемчә / минем фикеремчә = in my opinion."
+      },
+      {
+        "s": "әкрен",
+        "en": "slow, slowly",
+        "cat": "Qualities",
+        "back": false,
+        "note": "Әкренрәк = slower. Contrast тиз (fast)."
+      },
+      {
+        "s": "мөмкин",
+        "en": "possible, permitted",
+        "cat": "Daily life",
+        "back": false,
+        "note": "…рга мөмкинме? = May I…? Мөмкин түгел = not allowed."
       }
     ],
     "expressions": [
@@ -4104,6 +4946,187 @@
         "somatic": "none",
         "valence": "neutral",
         "note": "Мин бераз татарча сөйләшәм = I speak a little Tatar — the most useful hedge in the language."
+      },
+      {
+        "tt": "Минем соравым бар.",
+        "en": "I have a question.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "сорау (question) + possessive -ым. бар = there is."
+      },
+      {
+        "tt": "Сорарга мөмкинме?",
+        "en": "May I ask?",
+        "kind": "line",
+        "somatic": "none",
+        "note": "сорарга (inf) + мөмкинме = is it permitted?"
+      },
+      {
+        "tt": "Гафу итегез, сорарга мөмкинме?",
+        "en": "Excuse me, may I ask a question?",
+        "kind": "line",
+        "somatic": "none"
+      },
+      {
+        "tt": "Керергә мөмкинме?",
+        "en": "May I come in?",
+        "kind": "line",
+        "somatic": "none",
+        "note": "керергә (to enter) + мөмкинме."
+      },
+      {
+        "tt": "Чыгарга мөмкинме?",
+        "en": "May I go out / leave?",
+        "kind": "line",
+        "somatic": "none",
+        "note": "чыгарга (to exit) + мөмкинме."
+      },
+      {
+        "tt": "…рга / …ргә мөмкинме?",
+        "en": "May I …? (asking permission)",
+        "kind": "grammar",
+        "somatic": "none",
+        "note": "infinitive + мөмкинме? Керергә мөмкинме? = May I come in? Answer: Әйе, мөмкин / Юк, мөмкин түгел."
+      },
+      {
+        "tt": "Мин белмим.",
+        "en": "I don't know.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "белү → negative present белмим."
+      },
+      {
+        "tt": "Мин аңлыйм.",
+        "en": "I understand.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "аңлау → аңлыйм."
+      },
+      {
+        "tt": "Мин аңламыйм.",
+        "en": "I don't understand.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "аңлау → negative аңламыйм."
+      },
+      {
+        "tt": "Мин хәтерләмим.",
+        "en": "I don't remember.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "хәтерләү → negative хәтерләмим."
+      },
+      {
+        "tt": "Мин килешәм.",
+        "en": "I agree.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "килешү → килешәм."
+      },
+      {
+        "tt": "Мин килешмим.",
+        "en": "I disagree.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "килешү → negative килешмим."
+      },
+      {
+        "tt": "Мин риза.",
+        "en": "I'm for it / I agree.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "риза = agreeable, willing."
+      },
+      {
+        "tt": "Мин каршы.",
+        "en": "I'm against it.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "каршы = against."
+      },
+      {
+        "tt": "Минемчә / минем фикеремчә",
+        "en": "In my opinion",
+        "kind": "line",
+        "somatic": "none",
+        "note": "-ча/-чә = 'according to'; фикер = opinion."
+      },
+      {
+        "tt": "Кабатлагыз әле, зинһар.",
+        "en": "Could you repeat that, please?",
+        "kind": "line",
+        "somatic": "none",
+        "note": "кабатлау imperative + әле (softener) + зинһар (please)."
+      },
+      {
+        "tt": "Әкренрәк әйтегез әле, зинһар.",
+        "en": "Could you say that slower, please?",
+        "kind": "line",
+        "somatic": "none",
+        "note": "әкрен + -рәк (comparative) = slower."
+      },
+      {
+        "tt": "Бу татарча ничек була?",
+        "en": "How do you say this in Tatar?",
+        "kind": "line",
+        "somatic": "none",
+        "note": "'…' татарча ничек була? = What's '…' in Tatar? татарча = in Tatar."
+      },
+      {
+        "tt": "Ардым.",
+        "en": "I'm tired.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "ару (get tired) → past ардым."
+      },
+      {
+        "tt": "Авырыйм.",
+        "en": "I'm sick / I'm ill.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "авыру → авырыйм."
+      },
+      {
+        "tt": "Хәлем юк.",
+        "en": "I have no energy / I feel weak.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "хәл (strength) + -ем + юк."
+      },
+      {
+        "tt": "Башым әйләнә.",
+        "en": "I feel dizzy.",
+        "kind": "line",
+        "somatic": "head",
+        "note": "баш (head) + -ым + әйләнә (spins). Idiom: баш әйләнү."
+      },
+      {
+        "tt": "Күңелем болгана.",
+        "en": "I feel nauseous.",
+        "kind": "line",
+        "somatic": "head",
+        "note": "күңел + -ем + болгана. Idiom: күңел болгану."
+      },
+      {
+        "tt": "Эчем авырта.",
+        "en": "I have a stomachache.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "эч (belly) + -ем + авырта (aches)."
+      },
+      {
+        "tt": "Эчем поша.",
+        "en": "I feel anxious / restless.",
+        "kind": "line",
+        "somatic": "head",
+        "note": "Idiom эч пошу — worry/boredom."
+      },
+      {
+        "tt": "Миңа салкын тиде.",
+        "en": "I caught a cold.",
+        "kind": "line",
+        "somatic": "none",
+        "note": "салкын тию = to catch cold; lit. 'cold touched me'."
       }
     ]
   },
