@@ -1,0 +1,592 @@
+{
+ "Istanbul": {
+  "id": "locus_istanbul",
+  "name": "Istanbul",
+  "display_name": "İstanbul – the city on two seas",
+  "bird": "Istanbul",
+  "symbol": "🌉",
+  "description": {
+   "short": "Greetings, numbers, the bazaar, the ferry, colours and questions.",
+   "long": "",
+   "ibn_arabi_connection": ""
+  },
+  "stations": [
+   {
+    "id": "st_tr_01",
+    "number": 1,
+    "name": "Galata Bridge",
+    "display_name": "Galata Köprüsü – Galata Bridge",
+    "words": [
+     "merhaba",
+     "selam",
+     "günaydın",
+     "iyi akşamlar",
+     "iyi geceler",
+     "hoş geldiniz",
+     "hoş bulduk",
+     "teşekkür ederim",
+     "lütfen",
+     "güle güle"
+    ],
+    "opening_meditation": "Merhaba! Hoş geldiniz. (Hello! Welcome.)",
+    "closing_meditation": "Hoşça kal. Güle güle. (The one leaving and the one staying say goodbye.)"
+   },
+   {
+    "id": "st_tr_02",
+    "number": 2,
+    "name": "Spice Bazaar",
+    "display_name": "Mısır Çarşısı – Spice Bazaar",
+    "words": [
+     "bir",
+     "iki",
+     "üç",
+     "dört",
+     "beş",
+     "altı",
+     "yedi",
+     "sekiz",
+     "dokuz",
+     "on"
+    ],
+    "opening_meditation": "Count the sacks of spice: bir, iki, üç…",
+    "closing_meditation": "On çuval baharat. (Ten sacks of spice.)"
+   },
+   {
+    "id": "st_tr_03",
+    "number": 3,
+    "name": "Grand Bazaar",
+    "display_name": "Kapalıçarşı – Grand Bazaar",
+    "words": [
+     "çarşı",
+     "para",
+     "fiyat",
+     "ucuz",
+     "pahalı",
+     "kaç",
+     "ne kadar",
+     "satmak",
+     "almak",
+     "indirim"
+    ],
+    "opening_meditation": "Bu ne kadar? (How much is this?)",
+    "closing_meditation": "Çok pahalı! İndirim var mı? (Very expensive! Is there a discount?)"
+   },
+   {
+    "id": "st_tr_04",
+    "number": 4,
+    "name": "Bosphorus ferry",
+    "display_name": "Boğaz vapuru – Bosphorus ferry",
+    "words": [
+     "deniz",
+     "vapur",
+     "köprü",
+     "balık",
+     "martı",
+     "liman",
+     "gemi",
+     "dalga",
+     "kıyı",
+     "boğaz"
+    ],
+    "opening_meditation": "Burada deniz var. (There is sea here.)",
+    "closing_meditation": "Martılar vapurun peşinde. (The seagulls follow the ferry.)"
+   },
+   {
+    "id": "st_tr_05",
+    "number": 5,
+    "name": "Sultanahmet",
+    "display_name": "Sultanahmet – the Blue Mosque square",
+    "words": [
+     "kırmızı",
+     "mavi",
+     "yeşil",
+     "sarı",
+     "beyaz",
+     "siyah",
+     "mor",
+     "turuncu",
+     "pembe",
+     "kahverengi"
+    ],
+    "opening_meditation": "Mavi, kırmızı, sarı: the colours of the tiles.",
+    "closing_meditation": "Gökyüzü mavi. (The sky is blue.)"
+   },
+   {
+    "id": "st_tr_06",
+    "number": 6,
+    "name": "Tea garden",
+    "display_name": "Çay bahçesi – Tea garden",
+    "words": [
+     "ne",
+     "kim",
+     "nerede",
+     "ne zaman",
+     "neden",
+     "nasıl",
+     "hangi",
+     "nereye",
+     "nereden",
+     "çay"
+    ],
+    "opening_meditation": "Nasılsınız? (How are you?)",
+    "closing_meditation": "Bir çay, lütfen. (A tea, please.)"
+   }
+  ]
+ },
+ "Ankara": {
+  "id": "locus_ankara",
+  "name": "Ankara",
+  "display_name": "Ankara – home and family",
+  "bird": "Ankara",
+  "symbol": "🏠",
+  "description": {
+   "short": "Family, the home, days, seasons, school and the little words (I, you, this).",
+   "long": "",
+   "ibn_arabi_connection": ""
+  },
+  "stations": [
+   {
+    "id": "st_tr_07",
+    "number": 7,
+    "name": "Family table",
+    "display_name": "Aile sofrası – Family table",
+    "words": [
+     "anne",
+     "baba",
+     "kardeş",
+     "abla",
+     "ağabey",
+     "dede",
+     "nine",
+     "çocuk",
+     "aile",
+     "akraba"
+    ],
+    "opening_meditation": "Bu benim annem. (This is my mother.)",
+    "closing_meditation": "Aile bir arada. (The family is together.)"
+   },
+   {
+    "id": "st_tr_08",
+    "number": 8,
+    "name": "Apartment",
+    "display_name": "Apartman dairesi – Apartment",
+    "words": [
+     "ev",
+     "oda",
+     "mutfak",
+     "kapı",
+     "pencere",
+     "masa",
+     "sandalye",
+     "yatak",
+     "banyo",
+     "anahtar"
+    ],
+    "opening_meditation": "Burada mutfak var. (There is a kitchen here.)",
+    "closing_meditation": "Kapıyı aç, lütfen. (Open the door, please.)"
+   },
+   {
+    "id": "st_tr_09",
+    "number": 9,
+    "name": "Kızılay clock",
+    "display_name": "Kızılay saati – Kızılay clock",
+    "words": [
+     "pazartesi",
+     "salı",
+     "çarşamba",
+     "perşembe",
+     "cuma",
+     "cumartesi",
+     "pazar",
+     "gün",
+     "hafta",
+     "bugün"
+    ],
+    "opening_meditation": "Bugün pazartesi. (Today is Monday.)",
+    "closing_meditation": "Cuma günü görüşürüz. (See you on Friday.)"
+   },
+   {
+    "id": "st_tr_10",
+    "number": 10,
+    "name": "Steppe seasons",
+    "display_name": "Bozkır mevsimleri – Steppe seasons",
+    "words": [
+     "ilkbahar",
+     "yaz",
+     "sonbahar",
+     "kış",
+     "yıl",
+     "ay",
+     "dün",
+     "yarın",
+     "sabah",
+     "akşam"
+    ],
+    "opening_meditation": "Kışın kar yağar. (In winter it snows.)",
+    "closing_meditation": "Yarın sabah görüşürüz. (See you tomorrow morning.)"
+   },
+   {
+    "id": "st_tr_11",
+    "number": 11,
+    "name": "University gate",
+    "display_name": "Üniversite kapısı – University gate",
+    "words": [
+     "okul",
+     "öğretmen",
+     "öğrenci",
+     "kitap",
+     "kalem",
+     "defter",
+     "ders",
+     "iş",
+     "doktor",
+     "sınav"
+    ],
+    "opening_meditation": "Ben öğrenciyim. (I am a student.)",
+    "closing_meditation": "Kitabını aç. (Open your book.)"
+   },
+   {
+    "id": "st_tr_12",
+    "number": 12,
+    "name": "Little words",
+    "display_name": "Küçük kelimeler – Little words",
+    "words": [
+     "ben",
+     "sen",
+     "o",
+     "biz",
+     "siz",
+     "onlar",
+     "bu",
+     "şu",
+     "evet",
+     "hayır"
+    ],
+    "opening_meditation": "Ben, sen, o; biz, siz, onlar.",
+    "closing_meditation": "Evet, bu benim. (Yes, this is mine.)"
+   }
+  ]
+ },
+ "Bursa": {
+  "id": "locus_bursa",
+  "name": "Bursa",
+  "display_name": "Bursa – silk, mountain and kitchen",
+  "bird": "Bursa",
+  "symbol": "🧵",
+  "description": {
+   "short": "The body, clothes, nature, weather, animals and food.",
+   "long": "",
+   "ibn_arabi_connection": ""
+  },
+  "stations": [
+   {
+    "id": "st_tr_13",
+    "number": 13,
+    "name": "Hamam",
+    "display_name": "Hamam – Bathhouse",
+    "words": [
+     "baş",
+     "parmak",
+     "kulak",
+     "ağız",
+     "burun",
+     "el",
+     "ayak",
+     "kol",
+     "kalp",
+     "diş"
+    ],
+    "opening_meditation": "Başım ağrıyor. (My head hurts.)",
+    "closing_meditation": "Ellerini yıka. (Wash your hands.)"
+   },
+   {
+    "id": "st_tr_14",
+    "number": 14,
+    "name": "Koza Han",
+    "display_name": "Koza Han – the Silk Inn",
+    "words": [
+     "ipek",
+     "elbise",
+     "gömlek",
+     "pantolon",
+     "ayakkabı",
+     "şapka",
+     "ceket",
+     "etek",
+     "çorap",
+     "giymek"
+    ],
+    "opening_meditation": "Burada ipek var. (There is silk here.)",
+    "closing_meditation": "Ceketini giy. (Put on your jacket.)"
+   },
+   {
+    "id": "st_tr_15",
+    "number": 15,
+    "name": "Uludağ",
+    "display_name": "Uludağ – the Great Mountain",
+    "words": [
+     "dağ",
+     "ağaç",
+     "orman",
+     "çiçek",
+     "nehir",
+     "göl",
+     "taş",
+     "toprak",
+     "gökyüzü",
+     "güneş"
+    ],
+    "opening_meditation": "Burada dağ var. (There is a mountain here.)",
+    "closing_meditation": "Güneş dağın üstünde. (The sun is above the mountain.)"
+   },
+   {
+    "id": "st_tr_16",
+    "number": 16,
+    "name": "Cumalıkızık lane",
+    "display_name": "Cumalıkızık sokağı – Cumalıkızık lane",
+    "words": [
+     "hava",
+     "yağmur",
+     "kar",
+     "rüzgâr",
+     "bulut",
+     "sıcak",
+     "soğuk",
+     "güneşli",
+     "serin",
+     "fırtına"
+    ],
+    "opening_meditation": "Hava nasıl? (How is the weather?)",
+    "closing_meditation": "Bugün hava serin. (Today the weather is cool.)"
+   },
+   {
+    "id": "st_tr_17",
+    "number": 17,
+    "name": "Village yard",
+    "display_name": "Köy avlusu – Village yard",
+    "words": [
+     "kedi",
+     "köpek",
+     "eşek",
+     "inek",
+     "koyun",
+     "tavuk",
+     "keçi",
+     "kurt",
+     "arı",
+     "kelebek"
+    ],
+    "opening_meditation": "Burada kedi var. (There is a cat here.)",
+    "closing_meditation": "Arılar çiçekte. (The bees are on the flower.)"
+   },
+   {
+    "id": "st_tr_18",
+    "number": 18,
+    "name": "Kitchen",
+    "display_name": "Mutfak – Kitchen",
+    "words": [
+     "ekmek",
+     "su",
+     "et",
+     "peynir",
+     "yumurta",
+     "elma",
+     "süt",
+     "pilav",
+     "yoğurt",
+     "kahve"
+    ],
+    "opening_meditation": "Afiyet olsun! (Enjoy your meal!)",
+    "closing_meditation": "Bir bardak su, lütfen. (A glass of water, please.)"
+   }
+  ]
+ },
+ "Konya": {
+  "id": "locus_konya",
+  "name": "Konya",
+  "display_name": "Konya – heart and road",
+  "bird": "Konya",
+  "symbol": "🌀",
+  "description": {
+   "short": "Peace words, feelings, verbs of moving, of daily life and of the mind, and joining words.",
+   "long": "",
+   "ibn_arabi_connection": ""
+  },
+  "stations": [
+   {
+    "id": "st_tr_19",
+    "number": 19,
+    "name": "Rose garden",
+    "display_name": "Gül bahçesi – Rose garden",
+    "words": [
+     "barış",
+     "huzur",
+     "sevgi",
+     "dostluk",
+     "dost",
+     "kardeşlik",
+     "umut",
+     "sabır",
+     "şükür",
+     "gönül"
+    ],
+    "opening_meditation": "Burada barış var. (There is peace here.)",
+    "closing_meditation": "Barış ve sevgi. (Peace and love.)"
+   },
+   {
+    "id": "st_tr_20",
+    "number": 20,
+    "name": "Sema hall",
+    "display_name": "Semahane – the hall of the turning",
+    "words": [
+     "mutlu",
+     "üzgün",
+     "yorgun",
+     "korkmak",
+     "sevinç",
+     "özlem",
+     "merak",
+     "kızgın",
+     "sakin",
+     "heyecan"
+    ],
+    "opening_meditation": "Bugün mutluyum. (Today I am happy.)",
+    "closing_meditation": "Sakin ol. (Be calm.)"
+   },
+   {
+    "id": "st_tr_21",
+    "number": 21,
+    "name": "Caravan road",
+    "display_name": "Kervan yolu – Caravan road",
+    "words": [
+     "gitmek",
+     "gelmek",
+     "yürümek",
+     "koşmak",
+     "dönmek",
+     "girmek",
+     "çıkmak",
+     "oturmak",
+     "kalkmak",
+     "durmak"
+    ],
+    "opening_meditation": "Eve gidiyorum. (I am going home.)",
+    "closing_meditation": "Dur, otur, dinlen. (Stop, sit, rest.)"
+   },
+   {
+    "id": "st_tr_22",
+    "number": 22,
+    "name": "Daily life",
+    "display_name": "Gündelik hayat – Daily life",
+    "words": [
+     "yemek",
+     "içmek",
+     "uyumak",
+     "uyanmak",
+     "çalışmak",
+     "okumak",
+     "yazmak",
+     "yapmak",
+     "vermek",
+     "beklemek"
+    ],
+    "opening_meditation": "Kahvaltı yapıyorum. (I am having breakfast.)",
+    "closing_meditation": "Seni bekliyorum. (I am waiting for you.)"
+   },
+   {
+    "id": "st_tr_23",
+    "number": 23,
+    "name": "Reading room",
+    "display_name": "Okuma odası – Reading room",
+    "words": [
+     "bilmek",
+     "düşünmek",
+     "anlamak",
+     "öğrenmek",
+     "söylemek",
+     "konuşmak",
+     "sormak",
+     "dinlemek",
+     "görmek",
+     "sevmek"
+    ],
+    "opening_meditation": "Türkçe öğreniyorum. (I am learning Turkish.)",
+    "closing_meditation": "Seni seviyorum. (I love you.)"
+   },
+   {
+    "id": "st_tr_24",
+    "number": 24,
+    "name": "Joining words",
+    "display_name": "Bağlaçlar – Joining words",
+    "words": [
+     "ve",
+     "ama",
+     "çünkü",
+     "şimdi",
+     "sonra",
+     "önce",
+     "her zaman",
+     "bazen",
+     "hiç",
+     "belki"
+    ],
+    "opening_meditation": "Şimdi değil, sonra. (Not now, later.)",
+    "closing_meditation": "Belki yarın. (Maybe tomorrow.)"
+   }
+  ]
+ },
+ "Kazan": {
+  "id": "locus_kazan",
+  "name": "Kazan",
+  "display_name": "Kazan – the bridge to Tatar Mind",
+  "bird": "Kazan",
+  "symbol": "🌉",
+  "description": {
+   "short": "Turkish words with Tatar twins: say both, hear the family likeness.",
+   "long": "",
+   "ibn_arabi_connection": ""
+  },
+  "stations": [
+   {
+    "id": "st_tr_25",
+    "number": 25,
+    "name": "Twin words",
+    "display_name": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)",
+    "words": [
+     "yol",
+     "kız",
+     "yıldız",
+     "dil",
+     "yürek",
+     "gümüş",
+     "altın",
+     "at",
+     "kuş",
+     "göz"
+    ],
+    "opening_meditation": "yol / юл, kız / кыз, göz / күз: one family, two spellings.",
+    "closing_meditation": "Barış / тынычлык. (Peace in both.)"
+   },
+   {
+    "id": "st_tr_26",
+    "number": 26,
+    "name": "Twin numbers",
+    "display_name": "İkiz sayılar – Twin numbers",
+    "words": [
+     "yirmi",
+     "otuz",
+     "kırk",
+     "elli",
+     "altmış",
+     "yetmiş",
+     "seksen",
+     "doksan",
+     "yüz",
+     "bin"
+    ],
+    "opening_meditation": "kırk / кырык, otuz / утыз, bin / мең.",
+    "closing_meditation": "Yüz yıl barış. (A hundred years of peace.)"
+   }
+  ]
+ }
+}

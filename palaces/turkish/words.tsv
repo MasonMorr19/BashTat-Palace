@@ -1,0 +1,265 @@
+# Turkish Mind word list: the one hand-kept source for app/data/turkish/words.json and loci.json.
+# Columns (tab-separated): station  turkish  english  pos  [tatar twin]  [mnemonic]
+# The station number points into stations.json. A tatar twin given here must exist in the
+# Tatar lexicon or the Apertium Turkish-Tatar dictionary; tools/build_turkish_mind.py fails loudly if not.
+# Write - for no twin (when Apertium's one guess is wrong).
+1	merhaba	hello	expr
+1	selam	hi	expr	сәлам
+1	günaydın	good morning	expr
+1	iyi akşamlar	good evening	expr
+1	iyi geceler	good night	expr
+1	hoş geldiniz	welcome	expr		Said by the host. The guest answers "hoş bulduk".
+1	hoş bulduk	glad to be here (answer to "hoş geldiniz")	expr
+1	teşekkür ederim	thank you	expr
+1	lütfen	please	expr
+1	güle güle	goodbye (said by the one who stays)	expr		"Güle güle" = go smiling. The one leaving says "hoşça kal".
+2	bir	one	num
+2	iki	two	num
+2	üç	three	num
+2	dört	four	num
+2	beş	five	num
+2	altı	six	num
+2	yedi	seven	num
+2	sekiz	eight	num
+2	dokuz	nine	num
+2	on	ten	num
+3	çarşı	market, bazaar	noun
+3	para	money	noun
+3	fiyat	price	noun
+3	ucuz	cheap	adj
+3	pahalı	expensive	adj
+3	kaç	how many	pron	ничә
+3	ne kadar	how much	expr
+3	satmak	to sell	verb
+3	almak	to take, to buy	verb
+3	indirim	discount	noun
+4	deniz	sea	noun
+4	vapur	ferry	noun
+4	köprü	bridge	noun
+4	balık	fish	noun	балык
+4	martı	seagull	noun
+4	liman	harbour	noun
+4	gemi	ship	noun
+4	dalga	wave	noun
+4	kıyı	shore	noun
+4	boğaz	strait; throat	noun		İstanbul Boğazı = the Bosphorus. The same word means throat.
+5	kırmızı	red	adj
+5	mavi	blue	adj
+5	yeşil	green	adj
+5	sarı	yellow	adj	сары
+5	beyaz	white	adj
+5	siyah	black	adj
+5	mor	purple	adj
+5	turuncu	orange (colour)	adj
+5	pembe	pink	adj
+5	kahverengi	brown	adj		kahve (coffee) + renk (colour): coffee-coloured.
+6	ne	what	pron
+6	kim	who	pron	кем
+6	nerede	where	pron
+6	ne zaman	when	pron
+6	neden	why	pron
+6	nasıl	how	pron
+6	hangi	which	pron
+6	nereye	where to	pron
+6	nereden	where from	pron
+6	çay	tea	noun	чәй
+7	anne	mother	noun
+7	baba	father	noun
+7	kardeş	brother, sister (sibling)	noun
+7	abla	older sister	noun
+7	ağabey	older brother	noun		Often said "abi".
+7	dede	grandfather	noun
+7	nine	grandmother	noun		Also babaanne (father's mother) and anneanne (mother's mother).
+7	çocuk	child	noun
+7	aile	family	noun	гаилә
+7	akraba	relative	noun
+8	ev	house, home	noun	өй
+8	oda	room	noun
+8	mutfak	kitchen	noun
+8	kapı	door	noun	капка
+8	pencere	window	noun
+8	masa	table	noun
+8	sandalye	chair	noun
+8	yatak	bed	noun
+8	banyo	bathroom	noun
+8	anahtar	key	noun
+9	pazartesi	Monday	noun
+9	salı	Tuesday	noun
+9	çarşamba	Wednesday	noun
+9	perşembe	Thursday	noun
+9	cuma	Friday	noun	җомга
+9	cumartesi	Saturday	noun
+9	pazar	Sunday	noun		The same word means market: Sunday was market day.
+9	gün	day	noun	көн
+9	hafta	week	noun	атна
+9	bugün	today	adv	бүген
+10	ilkbahar	spring	noun
+10	yaz	summer	noun	җәй
+10	sonbahar	autumn	noun
+10	kış	winter	noun	кыш
+10	yıl	year	noun	ел
+10	ay	month; moon	noun	ай
+10	dün	yesterday	adv
+10	yarın	tomorrow	adv
+10	sabah	morning	noun
+10	akşam	evening	noun	кич
+11	okul	school	noun
+11	öğretmen	teacher	noun
+11	öğrenci	student	noun
+11	kitap	book	noun	китап
+11	kalem	pen, pencil	noun	каләм
+11	defter	notebook	noun	дәфтәр
+11	ders	lesson	noun	дәрес
+11	iş	work, job	noun	эш
+11	doktor	doctor	noun
+11	sınav	exam	noun
+12	ben	I	pron	мин
+12	sen	you	pron	син
+12	o	he, she, it; that	pron	ул
+12	biz	we	pron	без
+12	siz	you (plural or polite)	pron	сез
+12	onlar	they	pron	алар
+12	bu	this	pron	бу
+12	şu	that (near)	pron
+12	evet	yes	expr
+12	hayır	no	expr
+13	baş	head	noun	баш
+13	parmak	finger	noun	бармак
+13	kulak	ear	noun	колак
+13	ağız	mouth	noun	авыз
+13	burun	nose	noun	борын
+13	el	hand	noun	кул
+13	ayak	foot	noun	аяк
+13	kol	arm	noun	кул
+13	kalp	heart (the organ)	noun
+13	diş	tooth	noun	теш
+14	ipek	silk	noun	ефәк
+14	elbise	dress, clothes	noun
+14	gömlek	shirt	noun	күлмәк
+14	pantolon	trousers	noun
+14	ayakkabı	shoes	noun
+14	şapka	hat	noun
+14	ceket	jacket	noun
+14	etek	skirt	noun	итәк
+14	çorap	sock	noun	оек
+14	giymek	to wear, to put on	verb	кию
+15	dağ	mountain	noun	тау
+15	ağaç	tree	noun	агач
+15	orman	forest	noun	урман
+15	çiçek	flower	noun	чәчәк
+15	nehir	river	noun
+15	göl	lake	noun	күл
+15	taş	stone	noun	таш
+15	toprak	soil, earth	noun	туфрак
+15	gökyüzü	sky	noun
+15	güneş	sun	noun	кояш
+16	hava	weather; air	noun	һава
+16	yağmur	rain	noun	яңгыр
+16	kar	snow	noun	кар
+16	rüzgâr	wind	noun	җил
+16	bulut	cloud	noun	болыт
+16	sıcak	hot	adj	эссе
+16	soğuk	cold	adj	салкын
+16	güneşli	sunny	adj
+16	serin	cool	adj
+16	fırtına	storm	noun
+17	kedi	cat	noun	мәче
+17	köpek	dog	noun	эт
+17	eşek	donkey	noun	ишәк
+17	inek	cow	noun	сыер
+17	koyun	sheep	noun	сарык
+17	tavuk	chicken	noun	тавык
+17	keçi	goat	noun	кәҗә
+17	kurt	wolf	noun	бүре
+17	arı	bee	noun	бал корты
+17	kelebek	butterfly	noun	күбәләк
+18	ekmek	bread	noun	икмәк
+18	su	water	noun	су
+18	et	meat	noun	ит
+18	peynir	cheese	noun
+18	yumurta	egg	noun	йомырка
+18	elma	apple	noun	алма
+18	süt	milk	noun	сөт
+18	pilav	pilaf, rice dish	noun
+18	yoğurt	yogurt	noun
+18	kahve	coffee	noun
+19	barış	peace	noun	тынычлык	The peace word of the palace. Every walk ends here.
+19	huzur	peace of mind, calm	noun
+19	sevgi	love	noun	мәхәббәт
+19	dostluk	friendship	noun	дуслык
+19	dost	friend	noun	дус
+19	kardeşlik	brotherhood, sisterhood	noun
+19	umut	hope	noun
+19	sabır	patience	noun	сабыр
+19	şükür	gratitude	noun
+19	gönül	heart (feelings, soul)	noun	күңел
+20	mutlu	happy	adj
+20	üzgün	sad	adj
+20	yorgun	tired	adj
+20	korkmak	to be afraid	verb	курку
+20	sevinç	joy	noun	шатлык
+20	özlem	longing, missing someone	noun
+20	merak	curiosity	noun
+20	kızgın	angry	adj
+20	sakin	calm	adj
+20	heyecan	excitement	noun
+21	gitmek	to go	verb	бару
+21	gelmek	to come	verb	килү
+21	yürümek	to walk	verb	йөрү
+21	koşmak	to run	verb	йөгерү
+21	dönmek	to turn; to return	verb
+21	girmek	to enter	verb	керү
+21	çıkmak	to go out; to climb	verb	чыгу
+21	oturmak	to sit; to live (somewhere)	verb	утыру
+21	kalkmak	to get up	verb	тору
+21	durmak	to stop; to stand	verb	тору
+22	yemek	to eat; food	verb	ашау
+22	içmek	to drink	verb	эчү
+22	uyumak	to sleep	verb	йоклау
+22	uyanmak	to wake up	verb	уяну
+22	çalışmak	to work; to study	verb	эшләү
+22	okumak	to read	verb	уку
+22	yazmak	to write	verb	язу
+22	yapmak	to do, to make	verb	эшләү
+22	vermek	to give	verb	бирү
+22	beklemek	to wait	verb	көтү
+23	bilmek	to know	verb	белү
+23	düşünmek	to think	verb	уйлау
+23	anlamak	to understand	verb	аңлау
+23	öğrenmek	to learn	verb	өйрәнү
+23	söylemek	to say	verb	сөйләү
+23	konuşmak	to speak	verb	сөйләшү
+23	sormak	to ask	verb	сорау
+23	dinlemek	to listen	verb	тыңлау
+23	görmek	to see	verb	күрү
+23	sevmek	to love	verb	ярату
+24	ve	and	conj	һәм
+24	ama	but	conj	ләкин
+24	çünkü	because	conj	чөнки
+24	şimdi	now	adv	хәзер
+24	sonra	later, after	adv	соңыннан
+24	önce	before	adv
+24	her zaman	always	adv	һәрвакыт
+24	bazen	sometimes	adv
+24	hiç	never; at all	adv	һич
+24	belki	maybe	adv	бәлки
+25	yol	road, way	noun	юл
+25	kız	girl; daughter	noun	кыз
+25	yıldız	star	noun	йолдыз
+25	dil	language; tongue	noun	тел
+25	yürek	heart (courage)	noun	йөрәк
+25	gümüş	silver	noun	көмеш
+25	altın	gold	noun	алтын
+25	at	horse	noun	ат
+25	kuş	bird	noun	кош
+25	göz	eye	noun	күз
+26	yirmi	twenty	num	егерме
+26	otuz	thirty	num	утыз
+26	kırk	forty	num	кырык
+26	elli	fifty	num	илле
+26	altmış	sixty	num	алтмыш
+26	yetmiş	seventy	num	җитмеш
+26	seksen	eighty	num	сиксән
+26	doksan	ninety	num	туксан
+26	yüz	hundred; face	num	йөз
+26	bin	thousand	num	мең

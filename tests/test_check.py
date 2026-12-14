@@ -18,7 +18,7 @@ class CheckTest(unittest.TestCase):
     def _copy(self):
         tmp = pathlib.Path(tempfile.mkdtemp())
         shutil.copy(ROOT / "palaces.json", tmp / "palaces.json")
-        for p in ("palaces/bashkir", "palaces/tatar"):
+        for p in ("palaces/bashkir", "palaces/tatar", "palaces/turkish"):
             (tmp / p).mkdir(parents=True)
             (tmp / p / "README.md").write_text("x", encoding="utf-8")
         return tmp

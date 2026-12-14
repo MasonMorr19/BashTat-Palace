@@ -1,0 +1,5982 @@
+[
+ {
+  "id": "tr_001",
+  "bashkir": "merhaba",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "hello",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_002",
+  "bashkir": "selam",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "hi",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": "In Tatar: сәлам."
+  },
+  "tatar_twin": "сәлам",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_003",
+  "bashkir": "günaydın",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "good morning",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_004",
+  "bashkir": "iyi akşamlar",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "good evening",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_005",
+  "bashkir": "iyi geceler",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "good night",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_006",
+  "bashkir": "hoş geldiniz",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "welcome",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": "Said by the host. The guest answers \"hoş bulduk\"."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_007",
+  "bashkir": "hoş bulduk",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "glad to be here (answer to \"hoş geldiniz\")",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_008",
+  "bashkir": "teşekkür ederim",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "thank you",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_009",
+  "bashkir": "lütfen",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "please",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_010",
+  "bashkir": "güle güle",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "goodbye (said by the one who stays)",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 1,
+   "mnemonic": "\"Güle güle\" = go smiling. The one leaving says \"hoşça kal\"."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_011",
+  "bashkir": "bir",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "one",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: бер."
+  },
+  "tatar_twin": "бер",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_012",
+  "bashkir": "iki",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "two",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: ике."
+  },
+  "tatar_twin": "ике",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_013",
+  "bashkir": "üç",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "three",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: өч."
+  },
+  "tatar_twin": "өч",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_014",
+  "bashkir": "dört",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "four",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: дүрт."
+  },
+  "tatar_twin": "дүрт",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_015",
+  "bashkir": "beş",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "five",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: биш."
+  },
+  "tatar_twin": "биш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_016",
+  "bashkir": "altı",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "six",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: алты."
+  },
+  "tatar_twin": "алты",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_017",
+  "bashkir": "yedi",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "seven",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_018",
+  "bashkir": "sekiz",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "eight",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: сигез."
+  },
+  "tatar_twin": "сигез",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_019",
+  "bashkir": "dokuz",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "nine",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: тугыз."
+  },
+  "tatar_twin": "тугыз",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_020",
+  "bashkir": "on",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "ten",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 2,
+   "mnemonic": "In Tatar: ун."
+  },
+  "tatar_twin": "ун",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_021",
+  "bashkir": "çarşı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "market, bazaar",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_022",
+  "bashkir": "para",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "money",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": "In Tatar: акча."
+  },
+  "tatar_twin": "акча",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_023",
+  "bashkir": "fiyat",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "price",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_024",
+  "bashkir": "ucuz",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "cheap",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_025",
+  "bashkir": "pahalı",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "expensive",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": "In Tatar: кыйммәт."
+  },
+  "tatar_twin": "кыйммәт",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_026",
+  "bashkir": "kaç",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "how many",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": "In Tatar: ничә."
+  },
+  "tatar_twin": "ничә",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_027",
+  "bashkir": "ne kadar",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "how much",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_028",
+  "bashkir": "satmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to sell",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_029",
+  "bashkir": "almak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to take, to buy",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_030",
+  "bashkir": "indirim",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "discount",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_031",
+  "bashkir": "deniz",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sea",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": "In Tatar: диңгез."
+  },
+  "tatar_twin": "диңгез",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_032",
+  "bashkir": "vapur",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ferry",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_033",
+  "bashkir": "köprü",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bridge",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": "In Tatar: күпер."
+  },
+  "tatar_twin": "күпер",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_034",
+  "bashkir": "balık",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fish",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": "In Tatar: балык."
+  },
+  "tatar_twin": "балык",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_035",
+  "bashkir": "martı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "seagull",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": "In Tatar: акчарлак."
+  },
+  "tatar_twin": "акчарлак",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_036",
+  "bashkir": "liman",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "harbour",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_037",
+  "bashkir": "gemi",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ship",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_038",
+  "bashkir": "dalga",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wave",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": "In Tatar: дулкын."
+  },
+  "tatar_twin": "дулкын",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_039",
+  "bashkir": "kıyı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "shore",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_040",
+  "bashkir": "boğaz",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "strait; throat",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 4,
+   "mnemonic": "İstanbul Boğazı = the Bosphorus. The same word means throat."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_041",
+  "bashkir": "kırmızı",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "red",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "In Tatar: кызыл."
+  },
+  "tatar_twin": "кызыл",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_042",
+  "bashkir": "mavi",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "blue",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_043",
+  "bashkir": "yeşil",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "green",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "In Tatar: яшел."
+  },
+  "tatar_twin": "яшел",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_044",
+  "bashkir": "sarı",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "yellow",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "In Tatar: сары."
+  },
+  "tatar_twin": "сары",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_045",
+  "bashkir": "beyaz",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "white",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "In Tatar: ак."
+  },
+  "tatar_twin": "ак",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_046",
+  "bashkir": "siyah",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "black",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "In Tatar: кара."
+  },
+  "tatar_twin": "кара",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_047",
+  "bashkir": "mor",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "purple",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_048",
+  "bashkir": "turuncu",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "orange (colour)",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_049",
+  "bashkir": "pembe",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "pink",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "In Tatar: алсу."
+  },
+  "tatar_twin": "алсу",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_050",
+  "bashkir": "kahverengi",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "brown",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 5,
+   "mnemonic": "kahve (coffee) + renk (colour): coffee-coloured."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_051",
+  "bashkir": "ne",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "what",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_052",
+  "bashkir": "kim",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "who",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": "In Tatar: кем."
+  },
+  "tatar_twin": "кем",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_053",
+  "bashkir": "nerede",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "where",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_054",
+  "bashkir": "ne zaman",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "when",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_055",
+  "bashkir": "neden",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "why",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_056",
+  "bashkir": "nasıl",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "how",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": "In Tatar: ничек."
+  },
+  "tatar_twin": "ничек",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_057",
+  "bashkir": "hangi",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "which",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_058",
+  "bashkir": "nereye",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "where to",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_059",
+  "bashkir": "nereden",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "where from",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": "In Tatar: кайдан."
+  },
+  "tatar_twin": "кайдан",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_060",
+  "bashkir": "çay",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "tea",
+  "memory_palace": {
+   "locus": "Istanbul",
+   "bird": "Istanbul",
+   "station": 6,
+   "mnemonic": "In Tatar: чәй."
+  },
+  "tatar_twin": "чәй",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Istanbul",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_061",
+  "bashkir": "anne",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mother",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_062",
+  "bashkir": "baba",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "father",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_063",
+  "bashkir": "kardeş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "brother, sister (sibling)",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": "In Tatar: туган."
+  },
+  "tatar_twin": "туган",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_064",
+  "bashkir": "abla",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "older sister",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": "In Tatar: апа."
+  },
+  "tatar_twin": "апа",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_065",
+  "bashkir": "ağabey",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "older brother",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": "Often said \"abi\"."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_066",
+  "bashkir": "dede",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "grandfather",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_067",
+  "bashkir": "nine",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "grandmother",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": "Also babaanne (father's mother) and anneanne (mother's mother)."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_068",
+  "bashkir": "çocuk",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "child",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": "In Tatar: бала."
+  },
+  "tatar_twin": "бала",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_069",
+  "bashkir": "aile",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "family",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": "In Tatar: гаилә."
+  },
+  "tatar_twin": "гаилә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_070",
+  "bashkir": "akraba",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "relative",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 7,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_071",
+  "bashkir": "ev",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "house, home",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: өй."
+  },
+  "tatar_twin": "өй",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_072",
+  "bashkir": "oda",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "room",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_073",
+  "bashkir": "mutfak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "kitchen",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: кухня."
+  },
+  "tatar_twin": "кухня",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_074",
+  "bashkir": "kapı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "door",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: капка."
+  },
+  "tatar_twin": "капка",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_075",
+  "bashkir": "pencere",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "window",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: тәрәзә."
+  },
+  "tatar_twin": "тәрәзә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_076",
+  "bashkir": "masa",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "table",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: өстәл."
+  },
+  "tatar_twin": "өстәл",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_077",
+  "bashkir": "sandalye",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "chair",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_078",
+  "bashkir": "yatak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bed",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_079",
+  "bashkir": "banyo",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bathroom",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: ванна."
+  },
+  "tatar_twin": "ванна",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_080",
+  "bashkir": "anahtar",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "key",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 8,
+   "mnemonic": "In Tatar: ачкыч."
+  },
+  "tatar_twin": "ачкыч",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_081",
+  "bashkir": "pazartesi",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Monday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: дүшәмбе."
+  },
+  "tatar_twin": "дүшәмбе",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_082",
+  "bashkir": "salı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Tuesday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: сишәмбе."
+  },
+  "tatar_twin": "сишәмбе",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_083",
+  "bashkir": "çarşamba",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Wednesday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_084",
+  "bashkir": "perşembe",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Thursday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_085",
+  "bashkir": "cuma",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Friday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: җомга."
+  },
+  "tatar_twin": "җомга",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_086",
+  "bashkir": "cumartesi",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Saturday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: шимбә."
+  },
+  "tatar_twin": "шимбә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_087",
+  "bashkir": "pazar",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Sunday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "The same word means market: Sunday was market day."
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_088",
+  "bashkir": "gün",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "day",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: көн."
+  },
+  "tatar_twin": "көн",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_089",
+  "bashkir": "hafta",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "week",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: атна."
+  },
+  "tatar_twin": "атна",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_090",
+  "bashkir": "bugün",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "today",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 9,
+   "mnemonic": "In Tatar: бүген."
+  },
+  "tatar_twin": "бүген",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_091",
+  "bashkir": "ilkbahar",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "spring",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_092",
+  "bashkir": "yaz",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "summer",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: җәй."
+  },
+  "tatar_twin": "җәй",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_093",
+  "bashkir": "sonbahar",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "autumn",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_094",
+  "bashkir": "kış",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "winter",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: кыш."
+  },
+  "tatar_twin": "кыш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_095",
+  "bashkir": "yıl",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "year",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: ел."
+  },
+  "tatar_twin": "ел",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_096",
+  "bashkir": "ay",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "month; moon",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: ай."
+  },
+  "tatar_twin": "ай",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_097",
+  "bashkir": "dün",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "yesterday",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: кичә."
+  },
+  "tatar_twin": "кичә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_098",
+  "bashkir": "yarın",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "tomorrow",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: иртәгә."
+  },
+  "tatar_twin": "иртәгә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_099",
+  "bashkir": "sabah",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "morning",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: иртә."
+  },
+  "tatar_twin": "иртә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_100",
+  "bashkir": "akşam",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "evening",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 10,
+   "mnemonic": "In Tatar: кич."
+  },
+  "tatar_twin": "кич",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_101",
+  "bashkir": "okul",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "school",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: мәктәп."
+  },
+  "tatar_twin": "мәктәп",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_102",
+  "bashkir": "öğretmen",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "teacher",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: укытучы."
+  },
+  "tatar_twin": "укытучы",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_103",
+  "bashkir": "öğrenci",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "student",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_104",
+  "bashkir": "kitap",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "book",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: китап."
+  },
+  "tatar_twin": "китап",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_105",
+  "bashkir": "kalem",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pen, pencil",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: каләм."
+  },
+  "tatar_twin": "каләм",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_106",
+  "bashkir": "defter",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "notebook",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: дәфтәр."
+  },
+  "tatar_twin": "дәфтәр",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_107",
+  "bashkir": "ders",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "lesson",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: дәрес."
+  },
+  "tatar_twin": "дәрес",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_108",
+  "bashkir": "iş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "work, job",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": "In Tatar: эш."
+  },
+  "tatar_twin": "эш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_109",
+  "bashkir": "doktor",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "doctor",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_110",
+  "bashkir": "sınav",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "exam",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 11,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_111",
+  "bashkir": "ben",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "I",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: мин."
+  },
+  "tatar_twin": "мин",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_112",
+  "bashkir": "sen",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "you",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: син."
+  },
+  "tatar_twin": "син",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_113",
+  "bashkir": "o",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "he, she, it; that",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: ул."
+  },
+  "tatar_twin": "ул",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_114",
+  "bashkir": "biz",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "we",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: без."
+  },
+  "tatar_twin": "без",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_115",
+  "bashkir": "siz",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "you (plural or polite)",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: сез."
+  },
+  "tatar_twin": "сез",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_116",
+  "bashkir": "onlar",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "they",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: алар."
+  },
+  "tatar_twin": "алар",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_117",
+  "bashkir": "bu",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "this",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: бу."
+  },
+  "tatar_twin": "бу",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_118",
+  "bashkir": "şu",
+  "ipa": "",
+  "russian": "",
+  "pos": "pron",
+  "english": "that (near)",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: шул."
+  },
+  "tatar_twin": "шул",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_119",
+  "bashkir": "evet",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "yes",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": "In Tatar: әйе."
+  },
+  "tatar_twin": "әйе",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_120",
+  "bashkir": "hayır",
+  "ipa": "",
+  "russian": "",
+  "pos": "expr",
+  "english": "no",
+  "memory_palace": {
+   "locus": "Ankara",
+   "bird": "Ankara",
+   "station": 12,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Ankara",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_121",
+  "bashkir": "baş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "head",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: баш."
+  },
+  "tatar_twin": "баш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_122",
+  "bashkir": "parmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "finger",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: бармак."
+  },
+  "tatar_twin": "бармак",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_123",
+  "bashkir": "kulak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ear",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: колак."
+  },
+  "tatar_twin": "колак",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_124",
+  "bashkir": "ağız",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mouth",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: авыз."
+  },
+  "tatar_twin": "авыз",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_125",
+  "bashkir": "burun",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "nose",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: борын."
+  },
+  "tatar_twin": "борын",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_126",
+  "bashkir": "el",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hand",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: кул."
+  },
+  "tatar_twin": "кул",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_127",
+  "bashkir": "ayak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "foot",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: аяк."
+  },
+  "tatar_twin": "аяк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_128",
+  "bashkir": "kol",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "arm",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: кул."
+  },
+  "tatar_twin": "кул",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_129",
+  "bashkir": "kalp",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "heart (the organ)",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_130",
+  "bashkir": "diş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "tooth",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 13,
+   "mnemonic": "In Tatar: теш."
+  },
+  "tatar_twin": "теш",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_131",
+  "bashkir": "ipek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "silk",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": "In Tatar: ефәк."
+  },
+  "tatar_twin": "ефәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_132",
+  "bashkir": "elbise",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dress, clothes",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_133",
+  "bashkir": "gömlek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "shirt",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": "In Tatar: күлмәк."
+  },
+  "tatar_twin": "күлмәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_134",
+  "bashkir": "pantolon",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "trousers",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_135",
+  "bashkir": "ayakkabı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "shoes",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_136",
+  "bashkir": "şapka",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hat",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_137",
+  "bashkir": "ceket",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "jacket",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": "In Tatar: куртка."
+  },
+  "tatar_twin": "куртка",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_138",
+  "bashkir": "etek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "skirt",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": "In Tatar: итәк."
+  },
+  "tatar_twin": "итәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_139",
+  "bashkir": "çorap",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sock",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": "In Tatar: оек."
+  },
+  "tatar_twin": "оек",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_140",
+  "bashkir": "giymek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to wear, to put on",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 14,
+   "mnemonic": "In Tatar: кию."
+  },
+  "tatar_twin": "кию",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_141",
+  "bashkir": "dağ",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mountain",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: тау."
+  },
+  "tatar_twin": "тау",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_142",
+  "bashkir": "ağaç",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "tree",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: агач."
+  },
+  "tatar_twin": "агач",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_143",
+  "bashkir": "orman",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "forest",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: урман."
+  },
+  "tatar_twin": "урман",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_144",
+  "bashkir": "çiçek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "flower",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: чәчәк."
+  },
+  "tatar_twin": "чәчәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_145",
+  "bashkir": "nehir",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "river",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_146",
+  "bashkir": "göl",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "lake",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: күл."
+  },
+  "tatar_twin": "күл",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_147",
+  "bashkir": "taş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "stone",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: таш."
+  },
+  "tatar_twin": "таш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_148",
+  "bashkir": "toprak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "soil, earth",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: туфрак."
+  },
+  "tatar_twin": "туфрак",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_149",
+  "bashkir": "gökyüzü",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sky",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_150",
+  "bashkir": "güneş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sun",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 15,
+   "mnemonic": "In Tatar: кояш."
+  },
+  "tatar_twin": "кояш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_151",
+  "bashkir": "hava",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "weather; air",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: һава."
+  },
+  "tatar_twin": "һава",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_152",
+  "bashkir": "yağmur",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "rain",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: яңгыр."
+  },
+  "tatar_twin": "яңгыр",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_153",
+  "bashkir": "kar",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "snow",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: кар."
+  },
+  "tatar_twin": "кар",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_154",
+  "bashkir": "rüzgâr",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wind",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: җил."
+  },
+  "tatar_twin": "җил",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_155",
+  "bashkir": "bulut",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cloud",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: болыт."
+  },
+  "tatar_twin": "болыт",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_156",
+  "bashkir": "sıcak",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "hot",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: эссе."
+  },
+  "tatar_twin": "эссе",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_157",
+  "bashkir": "soğuk",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "cold",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: салкын."
+  },
+  "tatar_twin": "салкын",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_158",
+  "bashkir": "güneşli",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "sunny",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: кояшлы."
+  },
+  "tatar_twin": "кояшлы",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_159",
+  "bashkir": "serin",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "cool",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": "In Tatar: салкынча."
+  },
+  "tatar_twin": "салкынча",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_160",
+  "bashkir": "fırtına",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "storm",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 16,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_161",
+  "bashkir": "kedi",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cat",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: мәче."
+  },
+  "tatar_twin": "мәче",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_162",
+  "bashkir": "köpek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dog",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: эт."
+  },
+  "tatar_twin": "эт",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_163",
+  "bashkir": "eşek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "donkey",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: ишәк."
+  },
+  "tatar_twin": "ишәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_164",
+  "bashkir": "inek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cow",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: сыер."
+  },
+  "tatar_twin": "сыер",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_165",
+  "bashkir": "koyun",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sheep",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: сарык."
+  },
+  "tatar_twin": "сарык",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_166",
+  "bashkir": "tavuk",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "chicken",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: тавык."
+  },
+  "tatar_twin": "тавык",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_167",
+  "bashkir": "keçi",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "goat",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: кәҗә."
+  },
+  "tatar_twin": "кәҗә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_168",
+  "bashkir": "kurt",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wolf",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: бүре."
+  },
+  "tatar_twin": "бүре",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_169",
+  "bashkir": "arı",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bee",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: бал корты."
+  },
+  "tatar_twin": "бал корты",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_170",
+  "bashkir": "kelebek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "butterfly",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 17,
+   "mnemonic": "In Tatar: күбәләк."
+  },
+  "tatar_twin": "күбәләк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_171",
+  "bashkir": "ekmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bread",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": "In Tatar: икмәк."
+  },
+  "tatar_twin": "икмәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_172",
+  "bashkir": "su",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "water",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": "In Tatar: су."
+  },
+  "tatar_twin": "су",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_173",
+  "bashkir": "et",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "meat",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": "In Tatar: ит."
+  },
+  "tatar_twin": "ит",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_174",
+  "bashkir": "peynir",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cheese",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_175",
+  "bashkir": "yumurta",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "egg",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": "In Tatar: йомырка."
+  },
+  "tatar_twin": "йомырка",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_176",
+  "bashkir": "elma",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "apple",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": "In Tatar: алма."
+  },
+  "tatar_twin": "алма",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_177",
+  "bashkir": "süt",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "milk",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": "In Tatar: сөт."
+  },
+  "tatar_twin": "сөт",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_178",
+  "bashkir": "pilav",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pilaf, rice dish",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_179",
+  "bashkir": "yoğurt",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "yogurt",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_180",
+  "bashkir": "kahve",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "coffee",
+  "memory_palace": {
+   "locus": "Bursa",
+   "bird": "Bursa",
+   "station": 18,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Bursa",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_181",
+  "bashkir": "barış",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "peace",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "The peace word of the palace. Every walk ends here. In Tatar: тынычлык."
+  },
+  "tatar_twin": "тынычлык",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_182",
+  "bashkir": "huzur",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "peace of mind, calm",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: тынычлык."
+  },
+  "tatar_twin": "тынычлык",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_183",
+  "bashkir": "sevgi",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "love",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: мәхәббәт."
+  },
+  "tatar_twin": "мәхәббәт",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_184",
+  "bashkir": "dostluk",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "friendship",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: дуслык."
+  },
+  "tatar_twin": "дуслык",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_185",
+  "bashkir": "dost",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "friend",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: дус."
+  },
+  "tatar_twin": "дус",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_186",
+  "bashkir": "kardeşlik",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "brotherhood, sisterhood",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_187",
+  "bashkir": "umut",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hope",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_188",
+  "bashkir": "sabır",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "patience",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: сабыр."
+  },
+  "tatar_twin": "сабыр",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_189",
+  "bashkir": "şükür",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "gratitude",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: шөкер."
+  },
+  "tatar_twin": "шөкер",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_190",
+  "bashkir": "gönül",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "heart (feelings, soul)",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 19,
+   "mnemonic": "In Tatar: күңел."
+  },
+  "tatar_twin": "күңел",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_191",
+  "bashkir": "mutlu",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "happy",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_192",
+  "bashkir": "üzgün",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "sad",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_193",
+  "bashkir": "yorgun",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "tired",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_194",
+  "bashkir": "korkmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to be afraid",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": "In Tatar: курку."
+  },
+  "tatar_twin": "курку",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_195",
+  "bashkir": "sevinç",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "joy",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": "In Tatar: шатлык."
+  },
+  "tatar_twin": "шатлык",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_196",
+  "bashkir": "özlem",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "longing, missing someone",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_197",
+  "bashkir": "merak",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "curiosity",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_198",
+  "bashkir": "kızgın",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "angry",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_199",
+  "bashkir": "sakin",
+  "ipa": "",
+  "russian": "",
+  "pos": "adj",
+  "english": "calm",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_200",
+  "bashkir": "heyecan",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "excitement",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 20,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_201",
+  "bashkir": "gitmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to go",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: бару."
+  },
+  "tatar_twin": "бару",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_202",
+  "bashkir": "gelmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to come",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: килү."
+  },
+  "tatar_twin": "килү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_203",
+  "bashkir": "yürümek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to walk",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: йөрү."
+  },
+  "tatar_twin": "йөрү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_204",
+  "bashkir": "koşmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to run",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: йөгерү."
+  },
+  "tatar_twin": "йөгерү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_205",
+  "bashkir": "dönmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to turn; to return",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_206",
+  "bashkir": "girmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to enter",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: керү."
+  },
+  "tatar_twin": "керү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_207",
+  "bashkir": "çıkmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to go out; to climb",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: чыгу."
+  },
+  "tatar_twin": "чыгу",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_208",
+  "bashkir": "oturmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to sit; to live (somewhere)",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: утыру."
+  },
+  "tatar_twin": "утыру",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_209",
+  "bashkir": "kalkmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to get up",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: тору."
+  },
+  "tatar_twin": "тору",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_210",
+  "bashkir": "durmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to stop; to stand",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 21,
+   "mnemonic": "In Tatar: тору."
+  },
+  "tatar_twin": "тору",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_211",
+  "bashkir": "yemek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to eat; food",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: ашау."
+  },
+  "tatar_twin": "ашау",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_212",
+  "bashkir": "içmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to drink",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: эчү."
+  },
+  "tatar_twin": "эчү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_213",
+  "bashkir": "uyumak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to sleep",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: йоклау."
+  },
+  "tatar_twin": "йоклау",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_214",
+  "bashkir": "uyanmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to wake up",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: уяну."
+  },
+  "tatar_twin": "уяну",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_215",
+  "bashkir": "çalışmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to work; to study",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: эшләү."
+  },
+  "tatar_twin": "эшләү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_216",
+  "bashkir": "okumak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to read",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: уку."
+  },
+  "tatar_twin": "уку",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_217",
+  "bashkir": "yazmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to write",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: язу."
+  },
+  "tatar_twin": "язу",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_218",
+  "bashkir": "yapmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to do, to make",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: эшләү."
+  },
+  "tatar_twin": "эшләү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_219",
+  "bashkir": "vermek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to give",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: бирү."
+  },
+  "tatar_twin": "бирү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_220",
+  "bashkir": "beklemek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to wait",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 22,
+   "mnemonic": "In Tatar: көтү."
+  },
+  "tatar_twin": "көтү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_221",
+  "bashkir": "bilmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to know",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: белү."
+  },
+  "tatar_twin": "белү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_222",
+  "bashkir": "düşünmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to think",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: уйлау."
+  },
+  "tatar_twin": "уйлау",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_223",
+  "bashkir": "anlamak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to understand",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: аңлау."
+  },
+  "tatar_twin": "аңлау",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_224",
+  "bashkir": "öğrenmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to learn",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: өйрәнү."
+  },
+  "tatar_twin": "өйрәнү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_225",
+  "bashkir": "söylemek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to say",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: сөйләү."
+  },
+  "tatar_twin": "сөйләү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_226",
+  "bashkir": "konuşmak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to speak",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: сөйләшү."
+  },
+  "tatar_twin": "сөйләшү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_227",
+  "bashkir": "sormak",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to ask",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: сорау."
+  },
+  "tatar_twin": "сорау",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_228",
+  "bashkir": "dinlemek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to listen",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: тыңлау."
+  },
+  "tatar_twin": "тыңлау",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_229",
+  "bashkir": "görmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to see",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: күрү."
+  },
+  "tatar_twin": "күрү",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_230",
+  "bashkir": "sevmek",
+  "ipa": "",
+  "russian": "",
+  "pos": "verb",
+  "english": "to love",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 23,
+   "mnemonic": "In Tatar: ярату."
+  },
+  "tatar_twin": "ярату",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_231",
+  "bashkir": "ve",
+  "ipa": "",
+  "russian": "",
+  "pos": "conj",
+  "english": "and",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: һәм."
+  },
+  "tatar_twin": "һәм",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_232",
+  "bashkir": "ama",
+  "ipa": "",
+  "russian": "",
+  "pos": "conj",
+  "english": "but",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: ләкин."
+  },
+  "tatar_twin": "ләкин",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_233",
+  "bashkir": "çünkü",
+  "ipa": "",
+  "russian": "",
+  "pos": "conj",
+  "english": "because",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: чөнки."
+  },
+  "tatar_twin": "чөнки",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_234",
+  "bashkir": "şimdi",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "now",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: хәзер."
+  },
+  "tatar_twin": "хәзер",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_235",
+  "bashkir": "sonra",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "later, after",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: соңыннан."
+  },
+  "tatar_twin": "соңыннан",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_236",
+  "bashkir": "önce",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "before",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": ""
+  },
+  "tatar_twin": "",
+  "twin_source": "",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_237",
+  "bashkir": "her zaman",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "always",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: һәрвакыт."
+  },
+  "tatar_twin": "һәрвакыт",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_238",
+  "bashkir": "bazen",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "sometimes",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: ара-тирә."
+  },
+  "tatar_twin": "ара-тирә",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_239",
+  "bashkir": "hiç",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "never; at all",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: һич."
+  },
+  "tatar_twin": "һич",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_240",
+  "bashkir": "belki",
+  "ipa": "",
+  "russian": "",
+  "pos": "adv",
+  "english": "maybe",
+  "memory_palace": {
+   "locus": "Konya",
+   "bird": "Konya",
+   "station": 24,
+   "mnemonic": "In Tatar: бәлки."
+  },
+  "tatar_twin": "бәлки",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Konya",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_241",
+  "bashkir": "yol",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "road, way",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: юл."
+  },
+  "tatar_twin": "юл",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_242",
+  "bashkir": "kız",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "girl; daughter",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: кыз."
+  },
+  "tatar_twin": "кыз",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_243",
+  "bashkir": "yıldız",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "star",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: йолдыз."
+  },
+  "tatar_twin": "йолдыз",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_244",
+  "bashkir": "dil",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "language; tongue",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: тел."
+  },
+  "tatar_twin": "тел",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_245",
+  "bashkir": "yürek",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "heart (courage)",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: йөрәк."
+  },
+  "tatar_twin": "йөрәк",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_246",
+  "bashkir": "gümüş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "silver",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: көмеш."
+  },
+  "tatar_twin": "көмеш",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_247",
+  "bashkir": "altın",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "gold",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: алтын."
+  },
+  "tatar_twin": "алтын",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_248",
+  "bashkir": "at",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "horse",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: ат."
+  },
+  "tatar_twin": "ат",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_249",
+  "bashkir": "kuş",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bird",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: кош."
+  },
+  "tatar_twin": "кош",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_250",
+  "bashkir": "göz",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "eye",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 25,
+   "mnemonic": "In Tatar: күз."
+  },
+  "tatar_twin": "күз",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_251",
+  "bashkir": "yirmi",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "twenty",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: егерме."
+  },
+  "tatar_twin": "егерме",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_252",
+  "bashkir": "otuz",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "thirty",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: утыз."
+  },
+  "tatar_twin": "утыз",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_253",
+  "bashkir": "kırk",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "forty",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: кырык."
+  },
+  "tatar_twin": "кырык",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_254",
+  "bashkir": "elli",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "fifty",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: илле."
+  },
+  "tatar_twin": "илле",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_255",
+  "bashkir": "altmış",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "sixty",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: алтмыш."
+  },
+  "tatar_twin": "алтмыш",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_256",
+  "bashkir": "yetmiş",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "seventy",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: җитмеш."
+  },
+  "tatar_twin": "җитмеш",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_257",
+  "bashkir": "seksen",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "eighty",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: сиксән."
+  },
+  "tatar_twin": "сиксән",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_258",
+  "bashkir": "doksan",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "ninety",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: туксан."
+  },
+  "tatar_twin": "туксан",
+  "twin_source": "tatar data",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_259",
+  "bashkir": "yüz",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "hundred; face",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: йөз."
+  },
+  "tatar_twin": "йөз",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ },
+ {
+  "id": "tr_260",
+  "bashkir": "bin",
+  "ipa": "",
+  "russian": "",
+  "pos": "num",
+  "english": "thousand",
+  "memory_palace": {
+   "locus": "Kazan",
+   "bird": "Kazan",
+   "station": 26,
+   "mnemonic": "In Tatar: мең."
+  },
+  "tatar_twin": "мең",
+  "twin_source": "apertium",
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Kazan",
+   "sources": [
+    "Turkish Mind word list"
+   ]
+  }
+ }
+]

@@ -63,6 +63,9 @@ AUDIO_CACHE_DIR.mkdir(exist_ok=True)
 MMS_AUDIO_DIR = Path(__file__).resolve().parent.parent / "palaces" / "bashkir" / "app" / "audio_bak"
 # Tatar clips: MMS-tat with the ө ң җ һ letter swap, made by tools/tatar_voice/make_audio_tat.py
 MMS_TATAR_DIR = Path(__file__).resolve().parent.parent / "palaces" / "tatar" / "audio_tat"
+# Turkish clips (recorded later on the laptop; until then gTTS's own Turkish voice speaks)
+TURKISH_DIR = Path(__file__).resolve().parent.parent / "palaces" / "turkish" / "audio_tr"
+CLIP_DIRS = {"bashkir": MMS_AUDIO_DIR, "tatar": MMS_TATAR_DIR, "turkish": TURKISH_DIR}
 
 
 def mms_clip(text: str):
@@ -70,7 +73,7 @@ def mms_clip(text: str):
     md5 of the text with spaces tidied and a trailing English gloss like "(country)" removed."""
     import re
     import unicodedata
-    folder = MMS_AUDIO_DIR if current_palace() == "bashkir" else MMS_TATAR_DIR
+    folder = CLIP_DIRS[current_palace()]
     t = unicodedata.normalize("NFC", " ".join(str(text).split()))
     t = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$", "", t).strip(" -–—:;,")
     f = folder / f"{hashlib.md5(t.encode('utf-8')).hexdigest()}.mp3"
@@ -126,12 +129,14 @@ def generate_audio_with_retry(text: str, slow: bool = True, language: str = 'ru'
 
 
 def play_audio(text: str, slow: bool = True, language: str = 'ru'):
-    """Generate and play audio for Bashkir text with caching and retry logic."""
+    """Generate and play audio for the palace's text with caching and retry logic."""
     clip = mms_clip(text)
     if clip:
         st.audio(clip, format='audio/mp3')
-        st.caption(f"🎙️ {P()['lang']} voice (Meta MMS)")
+        st.caption(f"🎙️ {P()['lang']} voice ({P().get('voice', 'Meta MMS')})")
         return
+    if language == 'ru':
+        language = P()["tts"]  # Turkish Mind: gTTS has a real Turkish voice
     if not AUDIO_AVAILABLE:
         st.warning("🔇 Audio unavailable. Install with: `pip install gTTS`")
         return
@@ -233,11 +238,16 @@ PALACES = {
         "name": "Tatar Mind", "lang": "Tatar", "native": "Татар", "icon": "🕌",
         "title": "🏰 The Memory Palace of Kazan (Nested Hearth)", "tts": "ru",
     },
+    "turkish": {
+        "name": "Turkish Mind", "lang": "Turkish", "native": "Türkçe", "icon": "🌹",
+        "title": "🏰 Gül · The Memory Palace of Anatolia: İstanbul to Kazan", "tts": "tr", "voice": "Edge Turkish",
+    },
 }
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
 TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
+NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
 
@@ -946,9 +956,11 @@ pages = [
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY)]
 else:
-    pages = [p for p in pages if not any(t in p for t in BASHKIR_ONLY)]
-    pages = [p.replace("BashkortNet", "TatarNet") for p in pages]
-    st.sidebar.caption("Coming to Tatar Mind as their Tatar content is written: " + ", ".join(BASHKIR_ONLY) + ".")
+    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else ())
+    pages = [p for p in pages if not any(t in p for t in hidden)]
+    pages = [p.replace("BashkortNet", NET_NAME[current_palace()]) for p in pages]
+    st.sidebar.caption(f"Coming to {P()['name']} as its {P()['lang']} content is written: "
+                       + ", ".join(hidden) + ".")
 
 selected_page = st.sidebar.radio("Navigate", pages, label_visibility="collapsed")
 LANG = P()["lang"]  # "Bashkir" or "Tatar": the shared rooms speak of the palace you are in
@@ -2940,9 +2952,8 @@ elif "Review" in selected_page:
             st.info("Write something first, then save.")
 
 # === PAGE: BASHKORTNET EXPLORER (Enhanced with OCM and Neo4j) ===
-elif "BashkortNet" in selected_page or "TatarNet" in selected_page:
-    st.title("🕸️ BashkortNet Explorer (Semantic Network)" if current_palace() == "bashkir"
-             else "🕸️ TatarNet Explorer (Semantic Network)")
+elif any(n in selected_page for n in NET_NAME.values()):
+    st.title(f"🕸️ {NET_NAME[current_palace()]} Explorer (Semantic Network)")
     st.markdown(f"*Explore the semantic network connecting {LANG} words with OCM cultural classifications.*")
 
     # Load OCM data

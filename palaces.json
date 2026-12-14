@@ -33,6 +33,20 @@
         }
       ],
       "imported": true
+    },
+    {
+      "id": "turkish",
+      "name": "Turkish palace",
+      "lang": "tr",
+      "folder": "palaces/turkish",
+      "sources": [
+        {
+          "repo": "MasonMorr19/BashTat-Palace",
+          "path": "palaces/turkish/words.tsv, stations.json (hand-kept, new in BashTat)",
+          "waits_for": ""
+        }
+      ],
+      "imported": false
     }
   ]
 }

@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: BashTat invariants (two palaces, provenance, Net edges, no caches)
+      - name: BashTat invariants (three palaces, provenance, Net edges, no caches)
         run: python3 tools/check.py --summary health.md
 
       - name: Tatar app matches the Tatar Vault
@@ -33,6 +33,11 @@ jobs:
         run: |
           python3 tools/build_tatar_mind.py --check | tee tatarmind.txt
           { echo ""; echo "### Tatar Mind"; echo '```'; cat tatarmind.txt; echo '```'; } >> health.md
+
+      - name: Turkish Mind data matches its word list
+        run: |
+          python3 tools/build_turkish_mind.py --check | tee turkishmind.txt
+          { echo ""; echo "### Turkish Mind"; echo '```'; cat turkishmind.txt; echo '```'; } >> health.md
 
       - name: Tatar verb list matches its sources
         run: |

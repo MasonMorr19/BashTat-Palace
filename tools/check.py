@@ -29,8 +29,8 @@ def problems(root=ROOT):
     out = []
     man = load_manifest(root)
     ids = [p["id"] for p in man["palaces"]]
-    if sorted(ids) != ["bashkir", "tatar"]:
-        out.append(f"expected exactly two palaces (bashkir, tatar), got {ids}")
+    if sorted(ids) != ["bashkir", "tatar", "turkish"]:
+        out.append(f"expected exactly three palaces (bashkir, tatar, turkish), got {ids}")
     for p in man["palaces"]:
         folder = root / p["folder"]
         if not folder.is_dir():
@@ -91,7 +91,7 @@ def main():
         print("FAIL", p)
     if found:
         sys.exit(1)
-    print("BashTat check OK: 2 palaces, folders and provenance in order")
+    print(f"BashTat check OK: {len(load_manifest()['palaces'])} palaces, folders and provenance in order")
 
 
 if __name__ == "__main__":
