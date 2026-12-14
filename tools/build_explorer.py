@@ -109,11 +109,25 @@ def bashkir():
         wings.append({
             "id": loc["id"], "name": loc.get("display_name", name), "symbol": loc.get("symbol", ""),
             "about": desc.get("long") or desc.get("short", ""), "stations": stations,
+            "pook": [x for x in pook("bashkir") if x["locus"] == loc["id"]],
         })
     return {
         "id": "bashkir", "name": "Bashkir palace", "native": "Башҡорт",
         "clipBase": BAK_AUDIO, "wings": wings,
     }
+
+
+def pook(palace):
+    """Pook (small real places inside a locus, three rooms each) from app/data/<palace>/pook.json."""
+    clips = read_opt(ROOT / CLIP_INDEX[palace] / "index.json") if palace in CLIP_INDEX else {}
+    out = []
+    for x in read_opt(ROOT / "app" / "data" / palace / "pook.json").get("pook", []):
+        rooms = [{**r, "beats": beats(r["word"]),
+                  "clip": clip_key(r["word"]) if clip_key(r["word"]) in clips else "",
+                  "sclip": clip_key(r["sentence"]) if clip_key(r["sentence"]) in clips else ""}
+                 for r in x["rooms"]]
+        out.append({**x, "rooms": rooms})
+    return out
 
 
 def tatar():
@@ -208,6 +222,9 @@ def places():
             "note": c.get("description") or c.get("type", "")}
            for c in geo.get("cities", []) + geo.get("landmarks", []) if "lat" in c and "lon" in c]
     tat = read(ROOT / "app" / "data" / "tatar" / "places.json")["places"]
+    for pal, pts in (("bashkir", bak), ("tatar", tat)):
+        pts += [{"name": x["en"], "native": x["name"], "lat": x["lat"], "lon": x["lon"], "kind": "pook",
+                 "icon": "🏡", "note": " ".join(x["facts"][:1])} for x in pook(pal) if x.get("lat") is not None]
     return {"bashkir": bak, "tatar": tat}
 
 

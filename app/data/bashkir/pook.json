@@ -1,0 +1,348 @@
+{
+ "about": "Pook: small real places inside a locus, each with three rooms (Инеү entrance, Үҙәк centre, Күренеш view) like the barangay and nayon of Diwa ng Tahanan. Hand-kept. Facts are short, in our own words, with two sources each where we have them; coordinates only where a source gives them. 'unsure' marks what a speaker should check.",
+ "pook": [
+  {
+   "id": "ufa_salawat",
+   "locus": "locus_ufa",
+   "name": "Салауат Юлаев һәйкәле",
+   "en": "Salawat Yulayev Monument",
+   "kind": "monument",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Unveiled on 17 November 1967; sculptor Soslanbek Tavasiev.",
+    "The rider is 9.8 m tall and stands on the high bank of the Ağiźel (Belaya) in Ufa."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Monument_to_Salavat_Yulaev",
+    "https://geometki.com/en/places/65cff8a9ea420"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "халыҡ",
+     "en": "people/nation",
+     "sentence": "Бында халыҡ бар.",
+     "sentence_en": "There is people here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "иркенлек",
+     "en": "freedom",
+     "sentence": "Бында иркенлек бар.",
+     "sentence_en": "There is freedom here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "ил",
+     "en": "country/land/homeland",
+     "sentence": "Бында ил бар.",
+     "sentence_en": "There is country here."
+    }
+   ]
+  },
+  {
+   "id": "shihan_toratau",
+   "locus": "locus_three_shikhans",
+   "name": "Торатау",
+   "en": "Toratau shikhan",
+   "kind": "mountain",
+   "lat": 53.5544,
+   "lon": 56.0989,
+   "facts": [
+    "A lone conical hill, 338 m above sea level and about 220 m above the Ağiźel (Belaya), in Ishimbay District.",
+    "Protected, and part of the Toratau geopark created by the Bashkortostan government in January 2019."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toratau",
+    "https://eng.bashinform.ru/news/social/2019-01-24/toratau-geopark-is-created-in-bashkiria-to-preserve-tratau-and-yuraktau-shihans-special-status-1711102"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "тау",
+     "en": "mountain",
+     "sentence": "Бында тау бар.",
+     "sentence_en": "There is mountain here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "таш",
+     "en": "stone/rock",
+     "sentence": "Бында таш бар.",
+     "sentence_en": "There is stone here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "йылға",
+     "en": "river",
+     "sentence": "Бында йылға бар.",
+     "sentence_en": "There is river here."
+    }
+   ]
+  },
+  {
+   "id": "shihan_yuraktau",
+   "locus": "locus_three_shikhans",
+   "name": "Юраҡтау",
+   "en": "Yuraktau shikhan",
+   "kind": "mountain",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A shikhan in Ishimbay District on the border with Sterlitamak, a protected natural monument.",
+    "Included in the Toratau geopark (2019) together with Toratau."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuraktau",
+    "https://eng.bashinform.ru/news/social/2019-01-24/toratau-geopark-is-created-in-bashkiria-to-preserve-tratau-and-yuraktau-shihans-special-status-1711102"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "тау",
+     "en": "mountain",
+     "sentence": "Бында тау бар.",
+     "sentence_en": "There is mountain here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "ер",
+     "en": "earth/land/ground",
+     "sentence": "Бында ер бар.",
+     "sentence_en": "There is earth here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "күк",
+     "en": "sky/blue",
+     "sentence": "Бында күк бар.",
+     "sentence_en": "There is sky here."
+    }
+   ]
+  },
+  {
+   "id": "shulgan_cave",
+   "locus": "locus_shulgan",
+   "name": "Шүлгәнташ мәмерйәһе",
+   "en": "Shulgan-Tash (Kapova) Cave",
+   "kind": "cave",
+   "lat": 53.0444,
+   "lon": 57.0639,
+   "facts": [
+    "A cave by the Ağiźel (Belaya) in Burzyan District.",
+    "Its Upper Paleolithic paintings are about 16,000 years old or more, among them mammoths and horses."
+   ],
+   "sources": [
+    "https://wikiwand.com/en/Kapova_Cave",
+    "https://www.internationalparks.org/russia/Shulgan-Tash"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "таш",
+     "en": "stone/rock",
+     "sentence": "Бында таш бар.",
+     "sentence_en": "There is stone here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "ут",
+     "en": "fire",
+     "sentence": "Бында ут бар.",
+     "sentence_en": "There is fire here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "йондоҙ",
+     "en": "star",
+     "sentence": "Бында йондоҙ бар.",
+     "sentence_en": "There is star here."
+    }
+   ]
+  },
+  {
+   "id": "shulgan_bees",
+   "locus": "locus_shulgan",
+   "name": "Бөрйән солоҡ урманы",
+   "en": "The wild-hive forest of the Burzyan bee",
+   "kind": "forest",
+   "lat": 53.0333,
+   "lon": 57.05,
+   "unsure": "Bashkir name made by us; check солоҡ урманы with a speaker",
+   "facts": [
+    "The Shulgan-Tash reserve (independent since 1986) protects the Burzyan honeybee.",
+    "Bortniks keep wild bees in tree hollows, an old Bashkir craft."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shulgan-Tash_Nature_Reserve",
+    "https://www.internationalparks.org/russia/Shulgan-Tash"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "урман",
+     "en": "forest",
+     "sentence": "Бында урман бар.",
+     "sentence_en": "There is forest here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "һыу",
+     "en": "water",
+     "sentence": "Бында һыу бар.",
+     "sentence_en": "There is water here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "ҡояш",
+     "en": "sun",
+     "sentence": "Бында ҡояш бар.",
+     "sentence_en": "There is sun here."
+    }
+   ]
+  },
+  {
+   "id": "yaman_summit",
+   "locus": "locus_yamantau",
+   "name": "Ямантау түбәһе",
+   "en": "Yamantau summit",
+   "kind": "mountain",
+   "lat": 54.2552,
+   "lon": 58.1039,
+   "facts": [
+    "1,640 m, the highest peak of the Southern Urals.",
+    "The name means roughly 'bad mountain' (bears, swamps, rocky slopes)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Yamantau",
+    "https://peakvisor.com/peak/mount-yamantau.html"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "тау",
+     "en": "mountain",
+     "sentence": "Бында тау бар.",
+     "sentence_en": "There is mountain here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "ел",
+     "en": "wind",
+     "sentence": "Бында ел бар.",
+     "sentence_en": "There is wind here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "боҙ",
+     "en": "ice",
+     "sentence": "Бында боҙ бар.",
+     "sentence_en": "There is ice here."
+    }
+   ]
+  },
+  {
+   "id": "yaman_reserve",
+   "locus": "locus_yamantau",
+   "name": "Көньяҡ Урал ҡурсаулығы",
+   "en": "South Ural Nature Reserve",
+   "kind": "reserve",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "The protected forest and mountain land around Yamantau."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Yamantau",
+    "https://peakvisor.com/peak/mount-yamantau.html"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "урман",
+     "en": "forest",
+     "sentence": "Бында урман бар.",
+     "sentence_en": "There is forest here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "күл",
+     "en": "lake",
+     "sentence": "Бында күл бар.",
+     "sentence_en": "There is lake here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "һай",
+     "en": "cliff/ravine/gorge",
+     "sentence": "Бында һай бар.",
+     "sentence_en": "There is cliff here."
+    }
+   ]
+  },
+  {
+   "id": "belorets_iremel",
+   "locus": "locus_beloretsk",
+   "name": "Ирәмәл",
+   "en": "Iremel mountain",
+   "kind": "mountain",
+   "lat": 54.515,
+   "lon": 58.84,
+   "unsure": "coordinates from one source so far",
+   "facts": [
+    "Bolshoy Iremel rises to 1,589 m in the Southern Urals of Bashkortostan."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iremel"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "тау",
+     "en": "mountain",
+     "sentence": "Бында тау бар.",
+     "sentence_en": "There is mountain here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "ел",
+     "en": "wind",
+     "sentence": "Бында ел бар.",
+     "sentence_en": "There is wind here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "тимер",
+     "en": "iron",
+     "sentence": "Бында тимер бар.",
+     "sentence_en": "There is iron here."
+    }
+   ]
+  }
+ ]
+}
