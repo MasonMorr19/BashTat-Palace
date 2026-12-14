@@ -60,9 +60,12 @@ LETTER_NOTES = {
     "җ": "a soft 'j', as in French 'jour' with a d before it",
     "һ": "an 'h' sound",
 }
-# verbs.json, worksheet_verbs.json, guide.json: verb forms are made in the browser, and the guide
-# mixes Bashkir bridge notes and English; record their Tatar words on purpose later.
+# verbs.json, worksheet_verbs.json: verb forms are made in the browser by the engine, so their
+# clips come from verb_forms() below. guide.json is read by guide_texts(), which keeps only
+# its Tatar strings (the guide also holds Bashkir bridge notes and English).
 SKIP_FILES = {"channels.json", "media.json", "verbs.json", "worksheet_verbs.json", "guide.json"}
+BASHKIR_ONLY = re.compile(r"[ҘҙҪҫҠҡҒғ]")
+VERB_TENSES = ("pres", "dpast", "catfut")   # the Worksheet's first three tabs
 
 
 def norm(text: str) -> str:
@@ -126,12 +129,63 @@ def walk(obj, out):
             walk(v, out)
 
 
-def collect(data: Path = DATA) -> list[str]:
-    """Every Tatar text in Tatar Mind's data: words, verbs, lines, drills, chains, seals."""
+def guide_texts(data: Path = DATA) -> list[str]:
+    """The Tatar strings of the Grammar guide: no Bashkir bridge notes ("BA ...", ҙ ҫ ҡ ғ),
+    no suffix patterns ("-ны / -не"), no arrows; "ләкин / әмма" gives both words."""
+    f = data / "guide.json"
+    if not f.is_file():
+        return []
+    g = json.loads(f.read_text(encoding="utf-8"))
+    raw: list[str] = []
+    walk(g, raw)
+    # the Sentences mode's 🔊 says the whole line: first chunk (tags off) + the verb chunk
+    raw += [re.sub(r"</?[a-z]+>", "", x["c1"]) + " " + x["c2"] for x in g.get("sentences", [])]
+    out = []
+    for s in raw:
+        s = norm(re.sub(r"</?[a-z]+>", "", s))      # sentence chunks mark objects <o>…</o>
+        if BASHKIR_ONLY.search(s) or re.search(r"[A-Za-z↔]", s) or s.startswith("BA ") or re.search(r"[→=()\d①-⑳]", s) \
+                or s.lstrip().startswith("-"):
+            continue
+        out.extend(p.strip() for p in s.split(" / ") if p.strip())
+    return out
+
+
+def guide_loans(data: Path = DATA) -> set[str]:
+    """The guide's own list of Russian loans: read them with the Russian voice."""
+    f = data / "guide.json"
+    if not f.is_file():
+        return set()
+    return {norm(w).lower() for w in json.loads(f.read_text(encoding="utf-8")).get("russianLoans", [])}
+
+
+def verb_forms(n: int, tenses=VERB_TENSES) -> list[str]:
+    """Yes and no forms, 6 persons, of the first n Worksheet verbs (the user's own verb list),
+    made by the ONE engine, so the clip text is exactly what the Worksheet's buttons say."""
+    if n <= 0:
+        return []
+    sys.path.insert(0, str(ROOT / "tools"))
+    import tatar_verbs as T
+    verbs = [v for v in T.load() if "worksheet" in v.get("src", [])][:n]
+    out = []
+    for v in verbs:
+        for t in tenses:
+            for neg in (False, True):
+                for p in range(6):
+                    f = T.form(v, t, p, neg)["form"]
+                    if f:
+                        out.append(f)
+    return out
+
+
+def collect(data: Path = DATA, verbs: int = 0) -> list[str]:
+    """Every Tatar text in Tatar Mind's data: words, verbs, lines, drills, chains, seals,
+    the Grammar guide's Tatar strings, and (with verbs > 0) Worksheet verb forms."""
     out: list[str] = []
     for f in sorted(data.glob("*.json")):
         if f.name not in SKIP_FILES:
             walk(json.loads(f.read_text(encoding="utf-8")), out)
+    out += guide_texts(data)
+    out += verb_forms(verbs)
     seen, texts = set(), []
     for t in out:
         t = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$", "", t).strip(" -–—:;,")
@@ -188,14 +242,16 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--no-crisp", action="store_true", help="turn off beats/stop/silence for endings")
     ap.add_argument("--no-russian", action="store_true", help="read everything with the Tatar voice")
+    ap.add_argument("--verbs", type=int, default=60,
+                    help="also record present, past and future forms (yes/no, 6 persons) of the first N Worksheet verbs; 0 = none")
     a = ap.parse_args(argv)
-    texts = collect()
+    texts = collect(verbs=a.verbs)
     OUT.mkdir(parents=True, exist_ok=True)
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
     todo = [t for t in texts if not (OUT / f"{key(t)}.mp3").exists()]
     print(f"{len(texts)} Tatar texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
-    russian = set() if a.no_russian else russian_words()
+    russian = set() if a.no_russian else russian_words() | guide_loans()
     if a.list:
         rus = [t for t in texts if voice_for(t, russian) == "rus"]
         print(f"{len(rus)} read with the Russian voice: {', '.join(rus[:30])}")
