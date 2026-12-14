@@ -738,6 +738,67 @@ h3 { margin:20px 0 10px; }
 .mpop b { font-size: 1.25em; }
 .places { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 
+/* ===== Verb Lab · Worksheet (laid out like the user's Master Conjugation Worksheet) ===== */
+:root { --wgreen:#1f5a3d; --wgreen-deep:#123a27; --wgold:#b7892f; --wbrick:#9e3b2e; --wplum:#5d3a63; --wline:#d8d4c2; --wmuted:#6e7269; }
+.ws-controls { position:sticky; top:0; z-index:1; background:var(--bg); padding:10px 0; border-bottom:1px solid var(--wline); }
+.ws-controls .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:0; }
+.ws-controls .search { flex:1; min-width:220px; margin:0; }
+.wsbtn { font:inherit; font-size:.95rem; text-transform:uppercase; letter-spacing:.06em; border:1px solid var(--ink); background:var(--card); color:var(--ink); padding:10px 16px; cursor:pointer; }
+.wsbtn:hover { background:var(--ink); color:#fff; } .wsbtn.on { background:var(--wgreen); border-color:var(--wgreen); color:#fff; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+.chip { font:inherit; font-size:.9rem; text-transform:uppercase; letter-spacing:.05em; border:1px solid var(--wline); background:var(--card); padding:6px 12px; cursor:pointer; color:var(--wmuted); }
+.chip:hover { border-color:var(--ink); color:var(--ink); }
+.chip.on { background:var(--ink); color:#fff; border-color:var(--ink); } .chip.cmp.on { background:var(--wplum); border-color:var(--wplum); }
+.ws-legend { display:flex; flex-wrap:wrap; gap:18px; margin:14px 0 6px; font-size:.95rem; color:var(--wmuted); }
+.ws-legend b { color:var(--ink); }
+.dot { display:inline-block; width:.8em; height:.8em; border-radius:50%; margin-right:6px; vertical-align:-1px; }
+.dot.b { background:var(--wgreen); } .dot.f { background:var(--wgold); } .dot.c { background:var(--wplum); }
+.vgrid { display:grid; grid-template-columns:repeat(auto-fill, minmax(380px, 1fr)); gap:18px; margin:14px 0 30px; }
+.vcard { background:var(--card); border:1px solid var(--wline); border-top:5px solid var(--wgreen); display:flex; flex-direction:column; box-shadow:var(--shadow, none); }
+.vcard.f { border-top-color:var(--wgold); } .vcard.cmp { border-top-color:var(--wplum); }
+.vcard .head { padding:14px 16px 10px; border-bottom:1px solid var(--wline); }
+.vcard .hw { font-weight:700; font-size:1.7rem; line-height:1.1; }
+.vcard .say { font-size:1rem; border:0; background:none; cursor:pointer; vertical-align:middle; }
+.vcard .en { color:var(--wmuted); font-size:1.05rem; margin-top:2px; }
+.vcard .gloss { font-family:ui-monospace, "Cascadia Mono", Consolas, monospace; font-size:.9rem; color:var(--wplum); margin-top:4px; }
+.vcard .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.tag { text-transform:uppercase; letter-spacing:.05em; font-size:.75rem; padding:3px 8px; border:1px solid var(--wline); color:var(--wmuted); }
+.tag.h.b { border-color:var(--wgreen); color:var(--wgreen); } .tag.h.f { border-color:var(--wgold); color:var(--wgold); } .tag.cmp { border-color:var(--wplum); color:var(--wplum); }
+.tense-tabs { display:flex; flex-wrap:wrap; border-bottom:1px solid var(--wline); }
+.tense-tabs button { flex:1 1 auto; font:inherit; font-size:.82rem; text-transform:uppercase; letter-spacing:.03em; background:none; border:0; border-bottom:3px solid transparent; padding:9px 6px; cursor:pointer; color:var(--wmuted); }
+.tense-tabs button.on { color:var(--ink); border-bottom-color:var(--wgreen); font-weight:700; }
+.vcard.cmp .tense-tabs button.on { border-bottom-color:var(--wplum); }
+.tense-panel { display:none; } .tense-panel.on { display:block; }
+.tname { padding:8px 12px 2px; font-size:.9rem; color:var(--wmuted); }
+.vcard table { width:100%; border-collapse:collapse; font-size:1.15rem; }
+.vcard th, .vcard td { padding:7px 12px; text-align:left; }
+.vcard thead th { text-transform:uppercase; letter-spacing:.05em; font-size:.8rem; color:var(--wmuted); border-bottom:1px solid var(--wline); }
+.vcard thead th:nth-child(2) { background:#cfe3d2; color:var(--wgreen-deep); }
+.vcard thead th:nth-child(3) { background:#f0d2cb; color:var(--wbrick); }
+.vcard tbody td { border-bottom:1px solid #efece0; } .vcard tbody tr:last-child td { border-bottom:0; }
+.vcard .pers { color:var(--wmuted); width:64px; font-size:1rem; }
+.vcard td.aff { background:#eaf4ec; } .vcard td.neg { background:#f9ebe6; color:var(--wbrick); }
+.vcard .reveal { cursor:pointer; border-radius:4px; }
+.vcard .frozen { color:var(--wmuted); } .vcard .conj { color:var(--wgreen-deep); font-weight:700; }
+.vcard.cmp .conj { color:var(--wplum); } .vcard td.neg .conj { color:var(--wbrick); }
+.vcard .note { padding:10px 16px; background:#ece0ef; color:#4a2d4f; border-top:1px solid var(--wline); font-size:.95rem; margin:0; }
+.practice .reveal { background:rgba(22,32,27,.14); color:transparent !important; user-select:none; }
+.practice .reveal * { color:transparent !important; }
+.practice .reveal.show, .practice .reveal.show * { background:transparent; color:inherit !important; }
+.practice .reveal.show .frozen { color:var(--wmuted) !important; }
+.count { text-transform:uppercase; letter-spacing:.06em; font-size:.85rem; color:var(--wmuted); }
+@media (max-width:600px) { .vgrid { grid-template-columns:1fr; } }
+@media print {
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .top, .modes, .ws-controls, .tense-tabs, .foot, .vcard .say { display:none !important; }
+  body { background:#fff; } main { max-width:none; padding:0; }
+  .vcard { break-inside:avoid; box-shadow:none; border:1px solid #999; }
+  .tense-panel { display:block !important; } .tense-panel + .tense-panel { border-top:1px dashed #bbb; }
+  .practice .reveal, .practice .reveal * { color:inherit !important; background:none; }
+}
+.tense-tabs { flex-wrap:nowrap; overflow-x:auto; }
+.tense-tabs button { flex:1 0 auto; white-space:nowrap; font-size:.76rem; padding:9px 5px; }
+
 </style>
 </head>
 <body>
@@ -1159,7 +1220,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   // ---- Verb Lab (Tatar Mind): chart, drills and the masterlist. Forms come from ONE engine,
   // explorer/verbs.js (the same rules as tools/tatar_verbs.py, checked by tests). ----
   var E = window.TatarVerbs, VKEY = "bashtat-verbs-v1";
-  var MODES = [["chart", "📊 Chart"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"],
+  var MODES = [["sheet", "📇 Worksheet"], ["chart", "📊 Chart"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"],
                ["spot", "🔍 Spot the mistake"], ["wheel", "🎡 Wheel"], ["list", "📜 Verb list"]];
   var KIND = { pre: "Fixed word", stem: "Stem", neg: "Not", tense: "Tense", pers: "Person" };
   function conj() { return (D.verblab && D.verblab.conj) || []; }
@@ -1212,6 +1273,54 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
       h += "</tr>";
     });
     return h + "</table></div><p class='meta'>Tap a form to hear it (Russian voice, close to Tatar). A ? marks a form to check.</p>";
+  }
+
+  // ---- Worksheet: one card per verb, tense tabs, + / − columns, category chips, search,
+  // practice (forms hidden until tapped), print. Laid out like the user's Master Conjugation
+  // Worksheet; the forms come from the one engine (verbs.js), not the worksheet's own rules. ----
+  var SHORT = { pres: "Present", dpast: "Past", ipast: "Past (heard)", catfut: "Future", auxfut: "Will / may", cond: "If", imp: "Command" };
+  function ws() { return state.ws || (state.ws = { q: "", cat: "All", prac: false, t: {} }); }
+  function vcat(v) { return v.pre ? "Compound" : (v.cat || "Other"); }
+  function sheetCard(v) {
+    var w = ws(), t = w.t[v.id] || "pres", cmp = !!v.pre, b = v.back;
+    var h = '<article class="vcard ' + (cmp ? "cmp" : b ? "b" : "f") + '"><div class="head"><div class="hw" lang="tt">' + esc(v.inf) +
+      ' <button class="say" data-say="' + esc(v.inf) + '" title="Listen">🔊</button></div><div class="en">' + esc(v.en || "") + "</div>" +
+      (v.gloss ? '<div class="gloss">' + esc(v.gloss) + "</div>" : "") +
+      '<div class="tags"><span class="tag h ' + (b ? "b" : "f") + '">' + (b ? "калын · back" : "нечкә · front") + "</span>" +
+      (cmp ? '<span class="tag cmp">compound</span>' : "") + (v.cat && !cmp ? '<span class="tag">' + esc(v.cat) + "</span>" : "") + "</div></div>";
+    h += '<div class="tense-tabs">' + E.TENSES.map(function (x) {
+      return '<button data-wst="' + esc(v.id) + ":" + x[0] + '" class="' + (x[0] === t ? "on" : "") + '" title="' + esc(x[1]) + '">' + SHORT[x[0]] + "</button>"; }).join("") + "</div>";
+    E.TENSES.forEach(function (x) {
+      h += '<div class="tense-panel' + (x[0] === t ? " on" : "") + '"><div class="tname">' + esc(x[1]) + ' · <span lang="tt">' + esc(x[2]) + "</span></div>" +
+        '<table><thead><tr><th></th><th>+ affirmative</th><th>− negative</th></tr></thead><tbody>';
+      personsFor(x[0]).forEach(function (p) {
+        h += '<tr><td class="pers">' + E.PERSONS[p][0] + "</td>";
+        [false, true].forEach(function (n) {
+          var r = E.form(v, x[0], p, n), pre = v.pre || "", rest = r.form.slice(pre.length);
+          h += '<td class="' + (n ? "neg" : "aff") + '"><span class="reveal" data-say="' + esc(r.form) + '" lang="tt">' +
+            (pre ? '<span class="frozen">' + esc(pre) + '</span><span class="conj">' + esc(rest) + "</span>" : esc(r.form)) +
+            (r.check ? "<sup>?</sup>" : "") + "</span></td>";
+        });
+        h += "</tr>";
+      });
+      h += "</tbody></table></div>";
+    });
+    return h + (cmp ? '<div class="note">Only the last verb changes; <b lang="tt">' + esc(v.pre.trim()) + "</b> stays frozen.</div>" : "") + "</article>";
+  }
+  function viewSheet() {
+    var w = ws(), q = w.q.trim().toLowerCase(), all = conj(), cats = ["All"];
+    all.forEach(function (v) { var c = vcat(v); if (cats.indexOf(c) < 0) cats.push(c); });
+    var shown = all.filter(function (v) {
+      return (w.cat === "All" || vcat(v) === w.cat) && (!q || (v.inf + " " + (v.en || "") + " " + (v.pres || "")).toLowerCase().indexOf(q) >= 0); });
+    var h = '<div class="ws-controls"><div class="row"><input id="wsq" class="search" placeholder="Search a verb (Tatar or English)" value="' + esc(w.q) + '">' +
+      '<button id="wsprac" class="wsbtn' + (w.prac ? " on" : "") + '">' + (w.prac ? "🙈 Practice on" : "👁 Practice") + "</button>" +
+      '<button id="wsprint" class="wsbtn">🖨 Print</button></div><div class="chips">' + cats.map(function (c) {
+        return '<button class="chip' + (c === w.cat ? " on" : "") + (c === "Compound" ? " cmp" : "") + '" data-wscat="' + esc(c) + '">' + esc(c) + "</button>"; }).join("") + "</div></div>";
+    h += '<div class="ws-legend"><span><i class="dot b"></i><b>Калын</b> back vowels (а о у ы)</span><span><i class="dot f"></i><b>Нечкә</b> front vowels (ә ө ү е и)</span>' +
+      '<span><i class="dot c"></i><b>Compound</b>: frozen part grey, the changing verb in colour</span><span><sup>?</sup> a form to check with a teacher</span></div>';
+    if (w.prac) h += '<p class="meta">Practice: every form is hidden. Say it aloud, then tap to check.</p>';
+    h += '<div class="vgrid' + (w.prac ? " practice" : "") + '">' + shown.map(sheetCard).join("") + "</div>";
+    return h + '<p class="count">' + shown.length + " of " + all.length + " verbs</p>";
   }
 
   function newTask(kind) {
@@ -1306,14 +1415,19 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     return h;
   }
   function viewVerbs() {
-    var m = state.vmode || "chart";
+    var m = state.vmode || "sheet";
     var h = '<nav class="modes">' + MODES.map(function (x) {
       return '<button data-vmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
-    return h + (m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "list" ? viewList() : viewDrill(m));
+    return h + (m === "sheet" ? viewSheet() : m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "list" ? viewList() : viewDrill(m));
   }
   function verbClick(t) {
     var task = state.task;
     if (t.dataset.vmode) { state.vmode = t.dataset.vmode; state.task = null; state.q = ""; return true; }
+    if (t.dataset.wst) { var k = t.dataset.wst.split(":"); ws().t[k[0]] = k[1]; return true; }
+    if (t.dataset.wscat) { ws().cat = t.dataset.wscat; return true; }
+    if (t.id === "wsprac") { ws().prac = !ws().prac; return true; }
+    if (t.id === "wsprint") { window.print(); return false; }
+    if (t.classList.contains("reveal") && t.closest(".practice") && !t.classList.contains("show")) { t.classList.add("show"); return false; }
     if (t.dataset.verb) { state.verb = t.dataset.verb; state.vmode = "chart"; return true; }
     if (t.dataset.say) { say(t.dataset.say); return false; }
     if (t.id === "tnext") { state.task = null; return true; }
@@ -1515,7 +1629,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint");
     if (!t) return;
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
@@ -1536,6 +1650,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   });
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
+    if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
   });
