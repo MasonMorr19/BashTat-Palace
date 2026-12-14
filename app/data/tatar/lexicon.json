@@ -1,0 +1,8213 @@
+{
+ "about": "Open Tatar entries and example sentences, made by tools/import_open.py. Each row names its source; see 'sources' for licences and credits.",
+ "sources": {
+  "tatoeba": {
+   "name": "Tatoeba",
+   "licence": "CC BY 2.0 FR",
+   "url": "https://tatoeba.org/"
+  },
+  "wiktionary": {
+   "name": "Wiktionary (via kaikki.org)",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://kaikki.org/"
+  }
+ },
+ "entries": [
+  {
+   "w": "-гә",
+   "en": "Marks a dative case.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-дай",
+   "en": "like",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-енче",
+   "en": "Suffix creating ordinal numbers.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-ла",
+   "en": "Used to form verbs from nouns.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-ле",
+   "en": "Used to form adjectives and adverbs from nouns.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-лы",
+   "en": "Used to form adjectives and adverbs from nouns.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-нче",
+   "en": "Postvocalic form of -енче (-yençe) after the vowels Ә / Е / Э / Ө / Ү.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-нчы",
+   "en": "Postvocalic form of -енче (-enče) after the vowels А / Ы / О / У.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-тай",
+   "en": "like",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "-ынчы",
+   "en": "Postconsonantal form of -енче (-yençe) after the vowels А / Ы / О / У.",
+   "pos": "suffix",
+   "src": "wiktionary"
+  },
+  {
+   "w": "qьrmьzь",
+   "en": "Yañalif spelling of кырмызы (qırmızı)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "qьzьl",
+   "en": "Yañalif spelling of кызыл (qızıl, “red”)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "sarь",
+   "en": "Yañalif spelling of сары (sarı, “yellow”)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "sorь",
+   "en": "Yañalif spelling of соры (sorı, “gray/grey”)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "а",
+   "en": "The first letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аба",
+   "en": "father",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абага",
+   "en": "fern",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абага",
+   "en": "singular dative of аба (aba)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абайламастан",
+   "en": "carelessly, in an inattentive manner",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абайламыйча",
+   "en": "carelessly, in an inattentive manner",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абайлау",
+   "en": "be alert, act carefully",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абау",
+   "en": "ah, expressing delight, relief, surprise or contempt",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абелхаят",
+   "en": "nonstandard spelling of абелхәят (abelxäyät): water of life, elixir",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абзар",
+   "en": "stable, barn; sheep pen",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абзый",
+   "en": "older brother; gentleman, Mister",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абориген",
+   "en": "aboriginal, autochthonous",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аборт",
+   "en": "abortion",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абрикос",
+   "en": "apricot",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абруй",
+   "en": "credit, esteem, consideration, prestige, influence; authority, power",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абруйлы",
+   "en": "prestigious, influential; having authority, having power",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абсурд",
+   "en": "absurd",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абсурд",
+   "en": "absurdity",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абхаз",
+   "en": "Abkhaz",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абый",
+   "en": "older brother",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абын",
+   "en": "second-person singular imperative of абыну (abınu)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "абыну",
+   "en": "to stumble, stagger; to collapse",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аваз",
+   "en": "voice; sound",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авар",
+   "en": "Avar",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "август",
+   "en": "August (month)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Австралия",
+   "en": "Australia (a country consisting of a main island, the island of Tasmania and other smaller islands, located in Oceania; historically, a collection of former colonies of the British Empire); Australia (a continent consisting of the land on the Australian tectonic plate, i.e. Australia, New Guinea and intervening islands)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Австрия",
+   "en": "Austria (a country in Central Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "автобус",
+   "en": "bus, motorbus",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авыз",
+   "en": "mouth",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авыл",
+   "en": "village",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авылдаш",
+   "en": "fellow villager",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авыр",
+   "en": "heavy; difficult",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авыру",
+   "en": "ill, sick",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "авыру",
+   "en": "illness, sickness, disease",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агач",
+   "en": "tree; wood",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агачлар",
+   "en": "nominative plural of агач (ağaç)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агент",
+   "en": "agent; spy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агентлык",
+   "en": "agency",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аграр",
+   "en": "agrarian",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агрессив",
+   "en": "aggressive",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агрессивлык",
+   "en": "aggressiveness",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агу",
+   "en": "poison",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агым",
+   "en": "flow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "агыш",
+   "en": "flow, stream",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адаш",
+   "en": "namesake",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адаштыру",
+   "en": "to abet, mislead",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адашу",
+   "en": "to go astray",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адвокат",
+   "en": "lawyer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адрес",
+   "en": "address (direction for letters); address",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адым",
+   "en": "step",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адымлау",
+   "en": "to walk, to stride, to step (move on the feet)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адәм",
+   "en": "human",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "адәмчә",
+   "en": "humanly",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аек",
+   "en": "waking, sober",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аерырга",
+   "en": "to divide, separate",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аз",
+   "en": "a bit, slightly",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "азан",
+   "en": "adhan (call to prayer)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "азык",
+   "en": "food",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Азәрбайҗан",
+   "en": "Azerbaijan (a country in the South Caucasus in Asia and Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ай",
+   "en": "moon; month",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "айгыр",
+   "en": "stallion",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ак",
+   "en": "white",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аккош",
+   "en": "swan, Cygnus spp.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "акула",
+   "en": "shark",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "акча",
+   "en": "money; cash",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "акчарлак",
+   "en": "seagull",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "АКШ",
+   "en": "acronym of Америка Кушма Штатлары (Ameriqa Quşma Ştatları) (= United States of America): a country in North America: USA",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "акыл",
+   "en": "faculty of rational thinking; human reason, rational mind, intellect, intelligence",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "акыллы",
+   "en": "intelligent, clever, bright",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "акырын",
+   "en": "slowly",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ал",
+   "en": "scarlet",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алабуга",
+   "en": "perch (fish)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алабута",
+   "en": "goosefoot (Chenopodium)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алар",
+   "en": "they (third-person plural personal pronoun)",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аларныкы",
+   "en": "theirs",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аласы",
+   "en": "money owed, debt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алачак",
+   "en": "money owed, debt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Албания",
+   "en": "Albania (a country in Southeastern Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алдан",
+   "en": "before, previously",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алдан",
+   "en": "second-person singular imperative of алдану (aldanu)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алдану",
+   "en": "be deceived, be taken in",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Алла",
+   "en": "Allah",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алла",
+   "en": "god; deity",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алма",
+   "en": "apple",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алмагач",
+   "en": "apple tree",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алмагач",
+   "en": "negative adverbial post-action of алу (alu)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алпауыт",
+   "en": "warrior",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алтмыш",
+   "en": "sixty",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алты",
+   "en": "six",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алтын",
+   "en": "gold",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "алтынчы",
+   "en": "sixth",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ана",
+   "en": "mother",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аниме",
+   "en": "anime",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "анис",
+   "en": "anise (Pimpinella anisum).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "апа",
+   "en": "sister",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аппак",
+   "en": "intensive form of ак (aq, “white”)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "апрель",
+   "en": "April",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аракы",
+   "en": "vodka",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аргамак",
+   "en": "argamak (fine horse)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "армут",
+   "en": "pear",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "арпа",
+   "en": "barley",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "арча",
+   "en": "juniper",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "арыш",
+   "en": "rye",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ас",
+   "en": "ace (pilot or tank commander); ace (expert)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ас",
+   "en": "bottom",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ас",
+   "en": "ermine",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ат",
+   "en": "horse; knight",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ат",
+   "en": "name",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ата",
+   "en": "noun",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "атар",
+   "en": "third-person singular future of атарга (atarğa, “to name”)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "атарга",
+   "en": "to name, call",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "атарга",
+   "en": "to shoot, throw",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "атна",
+   "en": "week",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ау",
+   "en": "hunt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ау",
+   "en": "net",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ауларга",
+   "en": "to hunt",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Аурупа",
+   "en": "Europe (a continent located west of Asia and north of Africa)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аучы",
+   "en": "hunter",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Афганистан",
+   "en": "Afghanistan (a landlocked country between Central Asia and South Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "афиша",
+   "en": "bill, poster, placard",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "афәт",
+   "en": "calamity, disaster",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ахирәт",
+   "en": "akhirah, the afterlife",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ахмак",
+   "en": "idiot, fool",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ахмак",
+   "en": "idiotic, foolish, stupid",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ахыргы исәптә",
+   "en": "consequently",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ач",
+   "en": "hungry",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аш",
+   "en": "food; meal; soup",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ашату",
+   "en": "to feed",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ашау",
+   "en": "to eat",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ашлама",
+   "en": "fertilizer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аю",
+   "en": "bear",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аяк",
+   "en": "foot , leg",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аҗаган",
+   "en": "lightning, flash",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аҗдаха",
+   "en": "ogre, dragon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "аһәң",
+   "en": "unity, congruity, harmony",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "б",
+   "en": "The third letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бавыр",
+   "en": "liver",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "баг",
+   "en": "grape, berry",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "багана",
+   "en": "post, pole, pillar, column",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "байтал",
+   "en": "mare",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бака",
+   "en": "frog",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бакча",
+   "en": "garden",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бакыр",
+   "en": "copper",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бал",
+   "en": "honey",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бал корты",
+   "en": "bee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бала",
+   "en": "A child; One's son or daughter, regardless of age.; A baby, infant",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "баланит",
+   "en": "balanitis",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "балдыр",
+   "en": "bald",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "балдыр",
+   "en": "bald parts of the leg, calves (of the legs)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "балчык",
+   "en": "clay.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "балык",
+   "en": "fish",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "баля",
+   "en": "bale, calamity.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "банан",
+   "en": "banana",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бар",
+   "en": "all, every",
+   "pos": "det",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бар",
+   "en": "there is / there are, there exist; I/you have, s/he has, etc.",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бар",
+   "en": "with, which have/has...",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бармак",
+   "en": "finger",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "барс",
+   "en": "snow leopard",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "барырга",
+   "en": "infinitive II of бару (baru)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "басу",
+   "en": "field, plot of arable land",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бау",
+   "en": "bow (a type of knot with two loops, used to tie together two cords)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бау",
+   "en": "rope, line",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "баул",
+   "en": "bale, a bundle or package of goods",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "баш",
+   "en": "head; boss",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "башак",
+   "en": "ear",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "башка",
+   "en": "other",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "башкорт",
+   "en": "Bashkir",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Башкортстан",
+   "en": "Bashkortostan (a republic and federal subject of Russia; official name: Башкортстан Республикасы (Başqortstan Respubliqası))",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "башлары",
+   "en": "third-person singular/plural possessive nominative plural of баш (baş)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "башның",
+   "en": "singular genitive of баш (baş)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "баҗа",
+   "en": "brother-in-law",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бебей",
+   "en": "baby",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "без",
+   "en": "we",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Беларус",
+   "en": "Belarus (a country in Eastern Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "белергә",
+   "en": "to know",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "белики",
+   "en": "belike, most likely, probably",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бель",
+   "en": "belly, belt.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "белән",
+   "en": "belong, with, together; happy […] (expression of congratulations: may you have a happy […]); from, to",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "беләү",
+   "en": "whetstone",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бер",
+   "en": "one",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "беренче",
+   "en": "first",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бет",
+   "en": "louse",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "биек",
+   "en": "great, tall, high",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "биергә",
+   "en": "to dance",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бик",
+   "en": "very",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "билбау",
+   "en": "belly's band, belt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "билге",
+   "en": "sign, mark",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бирергә",
+   "en": "to give",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бистә",
+   "en": "beside, belong, part of, outskirts of town, suburb",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "биш",
+   "en": "five",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бишек",
+   "en": "cradle",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бишенче",
+   "en": "fifth",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "биюче",
+   "en": "dancer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бн",
+   "en": "abbreviation of белән (belän)",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "боз",
+   "en": "ice; hail",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "боза",
+   "en": "boza (fermented beverage)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бозау",
+   "en": "calf",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Болгар",
+   "en": "Bolgar (a former city in Volga Bulgaria, located in the modern-day Spassky district of the Republic of Tatarstan); Bolgar (a town in Spassky district, Republic of Tatarstan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "болгар",
+   "en": "Bulgar (Turk of Volga Bulgaria)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "болыт",
+   "en": "cloud",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "болытлы",
+   "en": "cloudy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "борын",
+   "en": "nose",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "борынгы",
+   "en": "ancient",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "борыч",
+   "en": "pepper",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бот",
+   "en": "thigh",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Братислава",
+   "en": "Bratislava (the capital city of Slovakia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бу",
+   "en": "this",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "буа",
+   "en": "weir, dam",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "буг",
+   "en": "bow, bend",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бугаз",
+   "en": "neck; strait, channel",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бугай",
+   "en": "like this, so, such",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Булат",
+   "en": "a male given name from Persian",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "булу",
+   "en": "to become; to happen",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бун",
+   "en": "bone, bone joint.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бурсык",
+   "en": "badger",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бут ан",
+   "en": "but one, by out one, other one, other than that.",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "буш",
+   "en": "empty",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "буын",
+   "en": "joint",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "буярга",
+   "en": "to color, paint, dye",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "буяу",
+   "en": "color, paint, dye; ink",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бэд",
+   "en": "bad, not good",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бүген",
+   "en": "today",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бүре",
+   "en": "wolf",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәби",
+   "en": "baby.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәбәй",
+   "en": "baby.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәвел",
+   "en": "urine",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәгырь",
+   "en": "liver; heart; soul; sweetheart; beloved",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәдән",
+   "en": "body; corpse",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Бәйрут",
+   "en": "Beirut (the capital and largest city of Lebanon)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәлзәм",
+   "en": "ointment, balsam, balm",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәрәңге",
+   "en": "potato",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Бәхрәйн",
+   "en": "Bahrain (an archipelago, island, and country in West Asia in the Persian Gulf)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәя",
+   "en": "price",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бәяләмә",
+   "en": "evaluation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бөе",
+   "en": "Lycosa singoriensis",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бөек",
+   "en": "large, big; great, grand",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Бөек Ватан сугышы",
+   "en": "Great Patriotic War (the German-Soviet war (a portion of World War II fought between the USSR and Nazi Germany between 1941 and 1945))",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Бөек ефәк юлы",
+   "en": "Silk Road",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бөрлегән",
+   "en": "stone bramble, Rubus saxatilis",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "бөтен",
+   "en": "all, whole",
+   "pos": "det",
+   "src": "wiktionary"
+  },
+  {
+   "w": "в",
+   "en": "The fourth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ваем",
+   "en": "woe",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ваз кичерү",
+   "en": "to break an oath / vow; disavowing",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вазелин",
+   "en": "vaseline",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вазелинлы",
+   "en": "having vaseline",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вак",
+   "en": "small",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ваклы",
+   "en": "small",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ваклык",
+   "en": "small",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ваксалау",
+   "en": "waxing (covering with wax)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вакыт",
+   "en": "watch, clock; time",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Варшава",
+   "en": "Warsaw (the capital city of Poland)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ватан",
+   "en": "homeland, home country; motherland, fatherland, mother country",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ватандаш",
+   "en": "compatriot, fellow-countryman",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ватт-сәгать",
+   "en": "watt-hour",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вату",
+   "en": "beating, fighting, breaking apart",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вафат",
+   "en": "death",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вулыс",
+   "en": "parish, municipality, volost",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Вьетнам",
+   "en": "Vietnam (a country in Southeast Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вә",
+   "en": "and",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вәзир",
+   "en": "vicarius, viceroy, vizier",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вәкарь",
+   "en": "weight; importance",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вәкил",
+   "en": "envoy, ambassador",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вәхши",
+   "en": "bestial",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вөҗдан",
+   "en": "conscience",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "вөҗданлы",
+   "en": "conscientious",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "г",
+   "en": "The fifth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Габдулла",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Габит",
+   "en": "a male given name",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гаилә",
+   "en": "family",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гамәл",
+   "en": "reality; action, deed, act; practice",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гарип",
+   "en": "cripple (a crippled person)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гарипләү",
+   "en": "crippling",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гариф",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гарифулла",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гарифуллин",
+   "en": "a male surname, feminine equivalent Гарифуллина (Ğärifullina)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гарифуллина",
+   "en": "a female surname, masculine equivalent Гарифуллин (Ğärifullin)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гармун",
+   "en": "harmonica, accordion; garmon (a kind of smaller Russian button accordion)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гарәп",
+   "en": "Arab",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гаскәр",
+   "en": "army, soldier; host, array",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гасыр",
+   "en": "century",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гафу",
+   "en": "pardon; forgiveness",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гел",
+   "en": "always, all the time",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гобәйдулла",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гобәйдуллин",
+   "en": "a male surname, feminine equivalent Гобәйдуллина (Ğöbäydullina)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гобәйдуллина",
+   "en": "a female surname, masculine equivalent Гобәйдуллин (Ğöbäydullin)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Голҗа",
+   "en": "Yining (a county-level city of Ili prefecture, Xinjiang autonomous region, China); Kuldja",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гомер",
+   "en": "life",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гомерләр",
+   "en": "nominative plural of гомер (ğömer)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "груһ",
+   "en": "group, crowd",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гыйлем",
+   "en": "knowledge; science",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гыйнвар",
+   "en": "January",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гыйрак",
+   "en": "Iraq (a country in West Asia in the Middle East)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гына",
+   "en": "only; merely",
+   "pos": "particle",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гүр",
+   "en": "grave (burial)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гүя",
+   "en": "like",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гәүдә",
+   "en": "body",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гөлбакча",
+   "en": "flower garden",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "гөмбә",
+   "en": "mushroom",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Гөҗәрат",
+   "en": "Gujarat (a state in western India)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "д",
+   "en": "The sixth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "да",
+   "en": "even; also; as well",
+   "pos": "particle",
+   "src": "wiktionary"
+  },
+  {
+   "w": "давыл",
+   "en": "water waving, storm.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Дагстан",
+   "en": "Dagestan (a republic and federal subject of Russia, located in the Caucasus region)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дала",
+   "en": "steppe",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дан",
+   "en": "glory; fame",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "данә",
+   "en": "one; unit, piece",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дар",
+   "en": "gallows, gibbet",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дару",
+   "en": "drug",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дары",
+   "en": "gunpowder.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дастан",
+   "en": "poetic composition, poem",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дастанчы",
+   "en": "poet (a person who writes poems).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "декабрь",
+   "en": "December; Third-person possessive: декабре (deqäbre)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "демократик",
+   "en": "democratic",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дин",
+   "en": "religion; faith",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дискәтүк",
+   "en": "youth evening with music and dance",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дияргә",
+   "en": "to say",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "диңгез",
+   "en": "sea",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дошман",
+   "en": "opponent, enemy.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дулкын",
+   "en": "wave (moving disturbance, undulation); wave; (telecommunications) airwave",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дус",
+   "en": "friend",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дуслык",
+   "en": "friendship",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дуңгыз",
+   "en": "pig",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дым",
+   "en": "damp",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дымлау",
+   "en": "damping.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дымлы",
+   "en": "damp",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дымсу",
+   "en": "dampy, slightly damp",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дүрт",
+   "en": "four",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дүртенче",
+   "en": "fourth",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дүшәмбе",
+   "en": "Monday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәвам",
+   "en": "continuation; during the […], in due course",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәвер",
+   "en": "veer (turning), turnover.; period (something that repeats regularly (periodically)), cycle.; an epoch, era, time of history.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәлия",
+   "en": "dahlia (flower)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәрвиш",
+   "en": "dervish",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәрес",
+   "en": "training, lesson",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәреслек",
+   "en": "textbook",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәрмана",
+   "en": "wormseed (botanical: Seriphidium cinum, syn. Artemisia cina).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәрья",
+   "en": "river.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәфтәр",
+   "en": "notebook",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәүләт",
+   "en": "wealth, riches.; state.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дәүләтле",
+   "en": "wealthy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дөнья",
+   "en": "world",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дөрес",
+   "en": "correct; right",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дөрес",
+   "en": "correctly; right",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дөреслек",
+   "en": "truth; correctness",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дөшвар",
+   "en": "heavy, difficult.",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "дөя",
+   "en": "camel",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "е",
+   "en": "The seventh letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Европа",
+   "en": "Europe (a continent located west of Asia and north of Africa)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "европалы",
+   "en": "European (person from Europe)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "егерме",
+   "en": "twenty",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "егет",
+   "en": "brave; wight",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "егет",
+   "en": "youth, young male, boy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "егәр",
+   "en": "vigour, eagerness.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "егәрле",
+   "en": "vigorous",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "егәрле",
+   "en": "vigorously",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ел",
+   "en": "year",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елан",
+   "en": "snake",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елау",
+   "en": "yell, weeping",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елга",
+   "en": "dative singular of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елга",
+   "en": "river",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елда",
+   "en": "locative singular of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елдан",
+   "en": "ablative singular of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елкы",
+   "en": "horse, steed",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "еллар",
+   "en": "nominative plural of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елларга",
+   "en": "dative plural of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елларның",
+   "en": "genitive plural of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "елның",
+   "en": "genitive singular of ел (yıl)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ерак",
+   "en": "far, faraway, remote",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ефәк",
+   "en": "silk",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ж",
+   "en": "The ninth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "жикет",
+   "en": "jacket.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "жирәбә",
+   "en": "lot.; fate, destiny.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "журнал",
+   "en": "magazine; periodical; journal; register; log",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "жәл",
+   "en": "pity, be / feel sorry.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "з",
+   "en": "The eleventh letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "закон",
+   "en": "law",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "заман",
+   "en": "time; epoch; era",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "заммә",
+   "en": "damma (Arabic diacritic: short u)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зелпе",
+   "en": "honeysuckle (botanical: Lonicera).; derogatory name (meaning not smart)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зерә",
+   "en": "very; to no purpose, for nothing",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зилян",
+   "en": "linen or dress from linen.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зим",
+   "en": "sludge ice.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зирек",
+   "en": "alder (plant)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зур",
+   "en": "big, large",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зынҗыр",
+   "en": "chain.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зәңгәр",
+   "en": "blue (colour)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "зәңгәрсу",
+   "en": "azure (colour)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "и",
+   "en": "The twelfth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Иблис",
+   "en": "Iblis (Satan; the Devil)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "игез",
+   "en": "twins, twins",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "игътибар",
+   "en": "attention",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "иде",
+   "en": "was",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Идел",
+   "en": "Volga (a river in Russia, the longest river in Europe, flowing 2,325 miles through western Russia to the Caspian Sea)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ике",
+   "en": "two",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "икенче",
+   "en": "second",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "икмәк",
+   "en": "bread",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "икътисад",
+   "en": "economy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "илле",
+   "en": "fifty",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имам",
+   "en": "imam",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имла",
+   "en": "orthography; spelling; dictation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имтихан",
+   "en": "examination, exam, test",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имтиханга",
+   "en": "dative singular of имтихан (imtixan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имтиханда",
+   "en": "locative singular of имтихан (imtixan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имтиханнан",
+   "en": "ablative singular of имтихан (imtixan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имтиханны",
+   "en": "accusative singular of имтихан (imtixan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имтиханның",
+   "en": "genitive singular of имтихан (imtixan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "имән",
+   "en": "oak (tree and wood)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "инвестор",
+   "en": "investor",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "индеец",
+   "en": "Indian, Native American",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "инкыйлаб",
+   "en": "revolution",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "инче",
+   "en": "dowry",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "инә",
+   "en": "needle",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ир",
+   "en": "man (adult male human); husband",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Иран",
+   "en": "Iran (a country in West Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "иртүк",
+   "en": "early in the morning",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "иртәгә",
+   "en": "tomorrow",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ис",
+   "en": "memory",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ис",
+   "en": "smell; odour",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "исем",
+   "en": "name; noun",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "исемендәге",
+   "en": "possessed (third-person) locative adjectival of исем (isem, “name”, noun): \"at its name\"",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "иске",
+   "en": "old",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "иске имла",
+   "en": "traditional Tatar orthography",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "искә алу",
+   "en": "remembrance",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "искә алу",
+   "en": "to remember",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "истигъмал",
+   "en": "alternative form of истигъмаль (istiğmalʹ)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "истигъмаль",
+   "en": "usage; use",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "исән",
+   "en": "healthy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ит",
+   "en": "meat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ит",
+   "en": "second-person imperative of итү (itü)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "итек",
+   "en": "boot",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "итү",
+   "en": "to do; Used to form verbs from nouns.",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "итәк",
+   "en": "skirt, lap",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ишан",
+   "en": "ishan",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ишек",
+   "en": "door",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ишәк",
+   "en": "donkey, ass",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "июль",
+   "en": "July",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "июнь",
+   "en": "June",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ияк",
+   "en": "chin",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "иҗат",
+   "en": "art",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "й",
+   "en": "The thirteenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йодрык",
+   "en": "fist",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йокы",
+   "en": "sleep, dream",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йолдыз",
+   "en": "star",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йолдызлык",
+   "en": "constellation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йомарга",
+   "en": "to cover, hide, close",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йомшак",
+   "en": "soft",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йомырка",
+   "en": "egg",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йон",
+   "en": "wool",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йорт",
+   "en": "house; building",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йә",
+   "en": "nonstandard spelling of я (ya)",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Йәмән",
+   "en": "Yemen (a country in West Asia in the Middle East)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йөз",
+   "en": "hundred",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йөзек",
+   "en": "finger ring",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йөзем",
+   "en": "grape",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йөклелек",
+   "en": "pregnancy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йөрергә",
+   "en": "to walk",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "йөрәк",
+   "en": "heart",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "к",
+   "en": "The fourteenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кабилият",
+   "en": "ability",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кабык",
+   "en": "bark (of a tree); shell",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кавын",
+   "en": "melon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кагыйдә",
+   "en": "rule (regulation)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кадак",
+   "en": "quid, pound (a unit of mass).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кадерле",
+   "en": "honorable; respected",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каен",
+   "en": "birch (tree)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каеш",
+   "en": "belt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каз",
+   "en": "goose",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "казакъ",
+   "en": "Kazakh",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Казакъстан",
+   "en": "Kazakhstan (a country in Central Asia and Eastern Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Казан",
+   "en": "Kazan (the capital and largest city of the Republic of Tatarstan, Russia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "казан",
+   "en": "cauldron",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "казналык",
+   "en": "jaw",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "казык",
+   "en": "stake, peg",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кайгы",
+   "en": "sorrow, sadness",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кайда",
+   "en": "where?",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кайын",
+   "en": "relative in-law",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кала",
+   "en": "city, town",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "калак",
+   "en": "spoon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "калкан",
+   "en": "shield",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "калпак",
+   "en": "high-crowned cap: cook cap, kalpak, fool's cap, nightcap etc.; cap, curfew, capsule, hood",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "калым",
+   "en": "bride price; graft, gift for unlawful service, palm-oil",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "калын",
+   "en": "thick",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каләм",
+   "en": "pen; pencil",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каләмдәш",
+   "en": "colleague of writing",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "камзул",
+   "en": "camisole (sleeveless garment).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "камчы",
+   "en": "whip",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кан",
+   "en": "blood",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Канада",
+   "en": "Canada (a country in North America)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "канат",
+   "en": "wing",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каны",
+   "en": "third-person singular/plural possessive nominative singular of кан (qan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "канәгатьләндер",
+   "en": "satisfy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "капка",
+   "en": "gate",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кар",
+   "en": "snow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кара",
+   "en": "black (color)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Каракалпакстан",
+   "en": "Karakalpakstan",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "караңгы",
+   "en": "dark",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "карбыз",
+   "en": "watermelon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "карга",
+   "en": "crow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кармак",
+   "en": "fishing rod",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "карсак",
+   "en": "short, shortish",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "карсак",
+   "en": "steppe fox",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "карчыга",
+   "en": "hawk",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "катана",
+   "en": "katana",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "катнашу",
+   "en": "to participate, to join",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "катнашучы",
+   "en": "participant",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каш",
+   "en": "eyebrow, eyebrows",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кашык",
+   "en": "spoon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каһарман",
+   "en": "hero",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каһвә",
+   "en": "coffee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Каһирә",
+   "en": "Cairo (the capital city of Egypt)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "каһәр",
+   "en": "wrath",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кебек",
+   "en": "like",
+   "pos": "postp",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кеби",
+   "en": "alternative form of кебек (kebek)",
+   "pos": "postp",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кем",
+   "en": "who",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемгә",
+   "en": "dative singular of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемдә",
+   "en": "locative singular of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемне",
+   "en": "accusative singular of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнең",
+   "en": "genitive singular of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнән",
+   "en": "ablative singular of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнәр",
+   "en": "nominative plural of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнәргә",
+   "en": "dative plural of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнәрдә",
+   "en": "locative plural of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнәрдән",
+   "en": "ablative plural of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнәрне",
+   "en": "accusative plural of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кемнәрнең",
+   "en": "genitive plural of кем (kem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кенәгә",
+   "en": "account book; book",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "керергә",
+   "en": "to enter",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "керпе",
+   "en": "hedgehog",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "керү",
+   "en": "to enter",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кесә",
+   "en": "pocket",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кече",
+   "en": "small",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кеш",
+   "en": "sable",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кеше",
+   "en": "human being, person",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кешеләр",
+   "en": "nominative plural of кеше (keşe)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кешенең",
+   "en": "genitive singular of кеше (keşe)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "киез",
+   "en": "felt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кием",
+   "en": "clothes, clothing, dress",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "килен",
+   "en": "man's daughter-in-law, woman's daughter-in-law",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "килергә",
+   "en": "to come",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кимоно",
+   "en": "kimono",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "киндер",
+   "en": "cannabis, hemp",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кире",
+   "en": "back",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кирпеч",
+   "en": "brick",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "китап",
+   "en": "book",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "китапханә",
+   "en": "library",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "китерергә",
+   "en": "to bring",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "киткән",
+   "en": "third-person singular indefinite past of китү (kitü); past participle of китү (kitü)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "китү",
+   "en": "to leave; to part; to go away",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кич",
+   "en": "evening",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кичә",
+   "en": "yesterday",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кишер",
+   "en": "carrot",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кияргә",
+   "en": "to get on, put on, dress, clothe",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кияү",
+   "en": "son-in-law, brother-in-law",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "киң",
+   "en": "wide",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "киңәш",
+   "en": "advice, guidance, counsel; council, consultation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "койка",
+   "en": "aspic (dish)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "койма",
+   "en": "fence",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "койма",
+   "en": "raining heavily",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "коймак",
+   "en": "pancake",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кол",
+   "en": "slave",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "колак",
+   "en": "ear",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "коллык",
+   "en": "slavery",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Колҗа",
+   "en": "alternative form of Голҗа (Ğolca, “Yining (a county-level city of Ili prefecture, Xinjiang autonomous region, China)”)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ком",
+   "en": "sand",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "коны",
+   "en": "wolverine",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "король",
+   "en": "king",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "корт",
+   "en": "a worm, an insect, a bee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кот",
+   "en": "spirit, soul, breath",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кочак",
+   "en": "embrace, armful",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кош",
+   "en": "bird",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "коярга",
+   "en": "to pour, spill",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кояш",
+   "en": "sun",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "краниофарингиома",
+   "en": "craniopharyngioma",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Куба",
+   "en": "Cuba (a country, the largest island (based on land area) in the Caribbean)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кубрэк",
+   "en": "alternative spelling of кубрәк (qübräk)",
+   "pos": "det",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кубрәк",
+   "en": "more",
+   "pos": "det",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куе",
+   "en": "thick, dense",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куен",
+   "en": "bosom",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кул",
+   "en": "hand",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кулбаш",
+   "en": "shoulder",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "култык",
+   "en": "armpit; gulf",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кунарга",
+   "en": "to spend the night, stay for the night, to stay overnight",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кургаш",
+   "en": "lead",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кутак",
+   "en": "dick, cock",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кутакбаш",
+   "en": "dickhead, glans penis",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куш",
+   "en": "twin; pair",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куян",
+   "en": "hare",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куәт",
+   "en": "strength",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куәтле",
+   "en": "strong",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "куәтсез",
+   "en": "weak",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кыен",
+   "en": "difficult",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кыз",
+   "en": "girl; daughter",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кызлар",
+   "en": "nominative plural of кыз (qız)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кызның",
+   "en": "genitive singular of кыз (qız)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кызык",
+   "en": "interesting",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кызык",
+   "en": "interestingly",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кызыл",
+   "en": "red",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кызылбаш",
+   "en": "a Qizilbash",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кымыз",
+   "en": "koumiss",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кын",
+   "en": "sheath, scabbard",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кыр",
+   "en": "steppe, desert, level ground; edge",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кырау",
+   "en": "frost",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кырмызы",
+   "en": "red",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кырык",
+   "en": "forty",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кыска",
+   "en": "short",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Кытай",
+   "en": "China (a large country in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers; the People's Republic of China, since 1949)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Кытай Төркестан",
+   "en": "Chinese Turkestan (Xinjiang)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кыш",
+   "en": "winter",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кыямәт",
+   "en": "judgement day; turmoil",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күбәләк",
+   "en": "butterfly",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күгәрчен",
+   "en": "dove, pigeon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күз",
+   "en": "eye",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күк",
+   "en": "alternative form of кебек (kebek)",
+   "pos": "postp",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күк",
+   "en": "sky",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күкерт",
+   "en": "sulfur",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күкәй",
+   "en": "egg",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күл",
+   "en": "lake",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күлмәк",
+   "en": "shirt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күмер",
+   "en": "coal",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күн",
+   "en": "skin, leather",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күп",
+   "en": "many",
+   "pos": "det",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күпсанлы",
+   "en": "many",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күренекле",
+   "en": "famous, well-known",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күрергә",
+   "en": "to see",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күрсәтү",
+   "en": "to show",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күрше",
+   "en": "neighbor",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "күсе",
+   "en": "rat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәбаб",
+   "en": "kabab",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәбестә",
+   "en": "cabbage.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәгазь",
+   "en": "paper",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәлтә",
+   "en": "lizard",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Кәнган",
+   "en": "Canaan",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәрәз",
+   "en": "honeycomb",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәсрә",
+   "en": "kasra (Arabic diacritic: short i)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәстәнә",
+   "en": "chestnut tree (Castanea).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "кәҗә",
+   "en": "goat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көз",
+   "en": "autumn, fall",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көзге",
+   "en": "mirror",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көй",
+   "en": "melody, tune",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көймә",
+   "en": "boat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көл",
+   "en": "ash, ashes",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көмеш",
+   "en": "silver",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көн",
+   "en": "day; sun",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көнбатыш",
+   "en": "west",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көндез",
+   "en": "by day, during the day, in the daytime",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көндәлек",
+   "en": "daily",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көндәлек",
+   "en": "diary",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көнчыгыш",
+   "en": "east",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көнчыгыш",
+   "en": "eastern",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Көнчыгыш Төркестан",
+   "en": "East Turkestan (a geographic region in northwestern China; in modern usage, a synonym of Xinjiang used by the East Turkestan independence movement)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көньяк",
+   "en": "south",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көньяк-көнбатыш",
+   "en": "southwest",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көньяк-көнчыгыш",
+   "en": "southeast",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көпшә",
+   "en": "tube, tubular trunk",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көрәш",
+   "en": "struggle, fight; wrestling, especially kurash",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көтепханә",
+   "en": "alternative form of китапханә (kitapxanä, “library”)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көтүче",
+   "en": "herdsman, herder",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көч",
+   "en": "might, force, power, strength",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "көя",
+   "en": "moth",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "л",
+   "en": "The fifteenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "лаеклы",
+   "en": "worthy, deserving",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "лейкоз",
+   "en": "leukemia",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ләкләк",
+   "en": "stork",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "лөгать",
+   "en": "dictionary; Third-person possessive: лөгате (löğäte)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "м",
+   "en": "The sixteenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "май",
+   "en": "May; Third-person possessive: мае (mayı)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "май",
+   "en": "fat, butter, oil",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "малай",
+   "en": "boy; son",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "манга",
+   "en": "manga (comic originating in Japan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "март",
+   "en": "March",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "матур",
+   "en": "beautiful",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "маузуг",
+   "en": "topic, subject, theme",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "махсус",
+   "en": "special",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "махсус хәрби операция",
+   "en": "special military operation (a military campaign resembling a war; especially the 2022 Russian invasion of Ukraine)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "маэмай",
+   "en": "doggy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "маңгай",
+   "en": "forehead",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мең",
+   "en": "thousand",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "милли",
+   "en": "national",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "миллиард",
+   "en": "billion, milliard (a short scale billion).",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "миллион",
+   "en": "million",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "милләт",
+   "en": "nation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "милләтче",
+   "en": "nationalist",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "милләтчелек",
+   "en": "nationalism",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мин",
+   "en": "I (first-person singular personal pronoun)",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "минем",
+   "en": "first-person singular possessive of мин (min)",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "минут",
+   "en": "minute (unit of time)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "миң",
+   "en": "mole",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "млрд",
+   "en": "abbreviation of миллиард (milliyard)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "монда",
+   "en": "to here, hither",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "моннан",
+   "en": "from here, hence",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "моң",
+   "en": "sorrow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "моңлы",
+   "en": "sad, sorrowful",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "моңнары",
+   "en": "third-person singular/plural possessive nominative plural of моң (moñ)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "муен",
+   "en": "neck",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "муенчак",
+   "en": "collar",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мул",
+   "en": "full, big",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мухши",
+   "en": "Moksha",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мыек",
+   "en": "moustache; whiskers (of animals)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәгариф",
+   "en": "education",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәгарә",
+   "en": "cave",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәгънә",
+   "en": "meaning",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәдрәсә",
+   "en": "madrasa",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәдәният",
+   "en": "culture",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәйдан",
+   "en": "square (open space)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәйданчык",
+   "en": "platform; platform (system used to provide services)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәкаль",
+   "en": "proverb",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәкалә",
+   "en": "article",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәктәп",
+   "en": "school",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәрхүм",
+   "en": "late, deceased",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәс.",
+   "en": "abbreviation of мәсәлән (mäsälän)",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Мәскәү",
+   "en": "Moscow (a federal city, the capital of Russia); Moscow (an oblast of Russia, surrounding the city of Moscow)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәсьәлә",
+   "en": "problem",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәсәлән",
+   "en": "for example",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәхкәмә",
+   "en": "court of law, court",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәхәббәт",
+   "en": "love",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәче",
+   "en": "cat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәчет",
+   "en": "mosque",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәшгуль",
+   "en": "busy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мәңге",
+   "en": "always; eternally",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөгаллим",
+   "en": "teacher",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөгез",
+   "en": "horn",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөкаддимә",
+   "en": "preface",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөкаддәс",
+   "en": "holy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөмкин",
+   "en": "possible",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөмкинлек",
+   "en": "possibility; probability",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөрәттип",
+   "en": "arranger; consolidator; typesetter; compositor",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөхәррир",
+   "en": "writer; journalist; author; editor; editor",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "мөэмин",
+   "en": "faithful; believing",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "н",
+   "en": "The seventeenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нарат",
+   "en": "pine (any coniferous tree in the genus Pinus)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "начар",
+   "en": "bad, poor",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "начар",
+   "en": "poorly",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нейрочелтәр",
+   "en": "neural network; AI",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ноль",
+   "en": "zero",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ноябрь",
+   "en": "November; Third-person possessive: ноябре (noyäbre)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нудизм",
+   "en": "nudism (the belief in or practice of social, non-sexual nudity)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нур",
+   "en": "ray, beam (of light)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Нури",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Нуриев",
+   "en": "a male surname, feminine equivalent Нуриева (Nuriyeva)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Нуриева",
+   "en": "a female surname, masculine equivalent Нуриев (Nuriyev)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нәтиҗә",
+   "en": "result",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нәтиҗәсендә",
+   "en": "as a result of",
+   "pos": "postp",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нәхү",
+   "en": "syntax",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "нәшрият",
+   "en": "publication",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "о",
+   "en": "The nineteenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "озын",
+   "en": "long",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "октябрь",
+   "en": "October; Third-person possessive: октябре (oqtyäbre)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "олы",
+   "en": "big; elder, older",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "он",
+   "en": "flour",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "онытырга",
+   "en": "to forget",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Оренбург",
+   "en": "Orenburg (a city, the administrative center of Orenburg Oblast, Russia, on the Ural River)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "орчык",
+   "en": "spindle",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "охшаш",
+   "en": "similar",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "оч",
+   "en": "end",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "очарга",
+   "en": "to fly",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "очкын",
+   "en": "spark",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "очраклы",
+   "en": "random",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "оя",
+   "en": "nest, hole",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "оят",
+   "en": "embarrassment, shame",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "п",
+   "en": "The twenty-first letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Пакистан",
+   "en": "Pakistan (a country in South Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Пакьстан",
+   "en": "alternative form of Пакистан (Pakistan, “Pakistan (a country in South Asia)”)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "печән",
+   "en": "hay",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пешерергә",
+   "en": "to bake",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пешәргә",
+   "en": "to bake, ripen",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пилмән",
+   "en": "pelmeni",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пингвин",
+   "en": "penguin",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "порт",
+   "en": "port, harbor",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "почмак",
+   "en": "angle, a figure formed by two rays which start from a common point; corner, nook, the space in the angle between converging lines or walls which meet in a point",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "почта",
+   "en": "mail (U.S.), post (GB)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "премьер",
+   "en": "premier, prime minister",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пычак",
+   "en": "knife",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Пәнҗаб",
+   "en": "Punjab",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пәнҗешәмбе",
+   "en": "Thursday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пәри",
+   "en": "fairy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "пөхтә",
+   "en": "tidy, neat",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "р",
+   "en": "The twenty-second letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "революция",
+   "en": "revolution",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "республика",
+   "en": "republic",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Россия",
+   "en": "Russia (a transcontinental country in Eastern Europe and North Asia; official name: Росси́я Федера́циясе (Rossíya Federátsiyäse))",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Рәмзи",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Рәсәй",
+   "en": "Russia (a transcontinental country in Eastern Europe and North Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "рәхмәт",
+   "en": "thank you; thanks",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "с",
+   "en": "The twenty-third letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Сабан туе",
+   "en": "alternative form of Сабантуй (Sabantuy)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Сабан туйы",
+   "en": "nonstandard spelling of Сабан туе (Saban tuyı)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Сабантуй",
+   "en": "Sabantuy (Tatar national holiday)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сабир",
+   "en": "alternative form of сабыр (sabır)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сабыр",
+   "en": "patient",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "саварга",
+   "en": "to milk",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "савымчы",
+   "en": "milkmaid",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "савыт",
+   "en": "vessel, container",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сагыну",
+   "en": "to miss; to yearn; to long",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "саз",
+   "en": "saz; bağlama; muse",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "саз",
+   "en": "swamp",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сай",
+   "en": "shallow",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сайлау",
+   "en": "to choose, select; to elect",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сак",
+   "en": "careful",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сакал",
+   "en": "beard",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "саклану",
+   "en": "to preserve",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "салават",
+   "en": "laud, praise or glorification, a hymn of praise. Also used in proper nouns (Салауат).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "санак",
+   "en": "computer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сандугач",
+   "en": "nightingale",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сап",
+   "en": "handle, knob",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сары",
+   "en": "yellow",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сарык",
+   "en": "sheep; a very stubborn and stupid person",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сарымсак",
+   "en": "garlic",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сарыф",
+   "en": "morphology",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сасы",
+   "en": "smelly, stinky",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сау",
+   "en": "healthy, sound",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сахра",
+   "en": "desert; field; meadow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сегү",
+   "en": "to fuck",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "седек",
+   "en": "urine",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сез",
+   "en": "you (subject pronoun: the group being addressed); you (subject pronoun: polite form of singular first-person pronoun)",
+   "pos": "pron",
+   "src": "wiktionary"
+  },
+  {
+   "w": "секунд",
+   "en": "second (unit of time); second (unit of angle)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сентябрь",
+   "en": "September; Third-person possessive: сентябре (sentyäbre)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "серкә",
+   "en": "nit",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "серкә",
+   "en": "vinegar",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сеңер",
+   "en": "tendon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сигез",
+   "en": "eight",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сигезенче",
+   "en": "eighth",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сизем",
+   "en": "feeling",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сиксән",
+   "en": "eighty",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "син",
+   "en": "you",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "синагога",
+   "en": "synagogue",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сирәк",
+   "en": "rare",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сишәмбе",
+   "en": "Tuesday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сорарга",
+   "en": "to ask",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сорау",
+   "en": "to ask",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "соры",
+   "en": "gray/grey",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "социалистик",
+   "en": "socialist",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "соңгы",
+   "en": "last",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "су",
+   "en": "water",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "суган",
+   "en": "onion",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сугыш",
+   "en": "war, warfare; battle, fight, combat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сукыр",
+   "en": "blind",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сум",
+   "en": "ruble",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "суык",
+   "en": "cold",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сыер",
+   "en": "cow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сый",
+   "en": "feast, banquet; entertainment",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сылу",
+   "en": "beautiful",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сыман",
+   "en": "same one, such one, like.",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сынарга",
+   "en": "to break",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сындырарга",
+   "en": "to break",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сыныш",
+   "en": "refraction",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сыра",
+   "en": "beer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сырга",
+   "en": "earring",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Сырдәрья",
+   "en": "Syr Darya, a major river in Central Asia",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сыңар",
+   "en": "one, single",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сүз",
+   "en": "word; speech",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сүзлек",
+   "en": "dictionary",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәгать",
+   "en": "hour; clock",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәкен",
+   "en": "sukun (Arabic diacritic: marks the absence of a vowel)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәлам",
+   "en": "hello",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Сәнга",
+   "en": "Sanaa (the capital and largest city of Yemen)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәнгать",
+   "en": "art",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәнәгать",
+   "en": "industry",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәхрә",
+   "en": "alternative form of сахра (saxra)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәяси",
+   "en": "political",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сәяхәтче",
+   "en": "traveler",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сөенү",
+   "en": "to rejoice, be happy, be glad",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сөйләргә",
+   "en": "to speak, say, tell, talk",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сөйләш",
+   "en": "conversation; dialect",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сөлек",
+   "en": "leech",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сөт",
+   "en": "milk",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "сөял",
+   "en": "wart; callus, dried callus",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "т",
+   "en": "The twenty-fourth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "табар",
+   "en": "commodity; goods, wares",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "табигать",
+   "en": "nature",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "табу",
+   "en": "to find",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тавык",
+   "en": "hen, chicken",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тавыш",
+   "en": "voice; sound",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тальян",
+   "en": "talyanka (accordion)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тамашачы",
+   "en": "watcher, audience",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тамчы",
+   "en": "drop",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тамыр",
+   "en": "root",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "танышу",
+   "en": "to acquaint; to know each other",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тар",
+   "en": "narrow",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тарафыннан",
+   "en": "by",
+   "pos": "postp",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тарих",
+   "en": "history",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тарихи",
+   "en": "historical; historic",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тарлау",
+   "en": "clearing, glade, land cleared in a wood and intended for cultivation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "татар",
+   "en": "Tatar",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Татарстан",
+   "en": "Tatarstan (a republic and federal subject of south-central Russia; official name: Татарстан Республикасы (Tatarstan Respubliqası))",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "татарча",
+   "en": "in the Tatar language",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "татарча",
+   "en": "the Tatar language",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тау",
+   "en": "mountain",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "таш",
+   "en": "stone",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "таң",
+   "en": "dawn, daybreak",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тегермән",
+   "en": "mill",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тегәргә",
+   "en": "to sew",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тез",
+   "en": "knee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тезген",
+   "en": "rein, bridle",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тел",
+   "en": "language; tongue",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тере",
+   "en": "live, living, alive",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тере",
+   "en": "skin, leather",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "терсәк",
+   "en": "elbow",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "теш",
+   "en": "tooth",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тиен",
+   "en": "kopek",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тиен",
+   "en": "squirrel",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тиергә",
+   "en": "to touch",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тиз",
+   "en": "fast",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тимер",
+   "en": "iron",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тимерче",
+   "en": "smith, blacksmith",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тир",
+   "en": "sweat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тирәк",
+   "en": "poplar",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тирән",
+   "en": "deep",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тишек",
+   "en": "hole",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тишәргә",
+   "en": "to hole",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тиң",
+   "en": "equal",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тоз",
+   "en": "salt",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "токмач",
+   "en": "noodle",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "томау",
+   "en": "runny nose",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "томшык",
+   "en": "beak, bill",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тормыш",
+   "en": "life",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "торна",
+   "en": "crane",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тотам",
+   "en": "bundle, bunch",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тояк",
+   "en": "hoof",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "триллион",
+   "en": "trillion (10¹²)",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Туба",
+   "en": "Ṭūbā (tree in al-Janna)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туган тел",
+   "en": "mother tongue",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тугыз",
+   "en": "nine",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тугызынчы",
+   "en": "ninth",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тузан",
+   "en": "dust",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туй",
+   "en": "wedding; feast, banquet",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туксан",
+   "en": "ninety",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тукырга",
+   "en": "to weave",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тулаем",
+   "en": "completely",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тулырга",
+   "en": "to fill",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тулысынча",
+   "en": "completely, entirely, totally",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тун",
+   "en": "fur coat",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туп",
+   "en": "ball",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тупларга",
+   "en": "to collect; to accumulate",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тустаган",
+   "en": "cup",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тустыган",
+   "en": "alternative form of тустаган (tustağan, “cup”)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туу",
+   "en": "to be born",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туфрак",
+   "en": "earth, soil",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "туң",
+   "en": "frozen",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тылсым",
+   "en": "magic",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тылсымчы",
+   "en": "magician",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тынлык",
+   "en": "silence",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тырнак",
+   "en": "nail",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тычкан",
+   "en": "mouse",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тышау",
+   "en": "hobble",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңламыйм",
+   "en": "first-person singular present negative of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңларга",
+   "en": "to listen, hear; to pay attention to; to obey, conform to",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңлый",
+   "en": "third-person singular present of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңлыйбыз",
+   "en": "first-person plural present of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңлыйлар",
+   "en": "third-person plural present of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңлыйм",
+   "en": "first-person singular present/imperative of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңлыйсыз",
+   "en": "second-person plural present of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тыңлыйсың",
+   "en": "second-person singular present of тыңларга (tıñlarğa)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "түбә",
+   "en": "roof; crown of the head; peak, top",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Түбән Кама",
+   "en": "Nizhnekamsk (a city in Tatarstan, Russia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "түбәтәй",
+   "en": "tyubeteika",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "түгел",
+   "en": "be not; is not ..., but (rather) is ...",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "түгел",
+   "en": "not (only), but (also); not (only), but (even); let alone",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "түр",
+   "en": "place of honor in a room or yurt, located furthest away from the entrance",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәгълимат",
+   "en": "doctrine, study",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәгътил",
+   "en": "holiday, vacation (mainly used in Islamic schools)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәкъдим",
+   "en": "presentation; proposal",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәрҗемә",
+   "en": "translation; interpretation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәрҗемә итү",
+   "en": "to translate; to interpret",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәрҗемәи хәл",
+   "en": "a biography",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәрҗемәче",
+   "en": "translator; interpreter",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәхет",
+   "en": "throne",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәштит",
+   "en": "tashdid; shadda (Arabic diacritic: indicates gemination)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "тәэсир",
+   "en": "influence",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Тәһран",
+   "en": "Tehran (the capital city of Iran, the seat of Tehran County's Central District and the capital of Tehran Province)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төлке",
+   "en": "fox",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төн",
+   "en": "night",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төньяк",
+   "en": "north",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төньяк-көнбатыш",
+   "en": "northwest",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төньяк-көнчыгыш",
+   "en": "northeast",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төрек",
+   "en": "Turkish",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төс",
+   "en": "color",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төтен",
+   "en": "smoke",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "төш",
+   "en": "dream, seen while sleeping",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "у",
+   "en": "The twenty-fifth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уен",
+   "en": "game",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уйгыр",
+   "en": "Uyghur",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уймак",
+   "en": "thimble",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уйнарга",
+   "en": "to play (have fun); to play (an instrument)",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Украина",
+   "en": "Ukraine (a country in Eastern Europe, bordering on the north shore of the Black Sea)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уку",
+   "en": "study, studying",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уку",
+   "en": "to read; to study",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "улем",
+   "en": "alternative spelling of үлем (ülem)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "умарта корты",
+   "en": "bee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ун",
+   "en": "ten",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "унынчы",
+   "en": "tenth",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "упкын",
+   "en": "gulf; abyss",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ураза",
+   "en": "fasting",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урак",
+   "en": "sickle",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урам",
+   "en": "street",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урман",
+   "en": "forest",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урманнар",
+   "en": "nominative plural of урман (urman)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урта",
+   "en": "middle",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урын",
+   "en": "place; bed",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "урыс",
+   "en": "Russian",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ут",
+   "en": "fire",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ут",
+   "en": "grass",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "утау",
+   "en": "shelf",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "утыз",
+   "en": "thirty",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "утын",
+   "en": "firewood",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "утыргыч",
+   "en": "seat, chair",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "утырырга",
+   "en": "to sit",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "уч",
+   "en": "handful",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "учак",
+   "en": "fireplace, hearth",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ф",
+   "en": "The twenty-seventh letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "файда",
+   "en": "benefit, profit.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "факыр",
+   "en": "fakir",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фараз",
+   "en": "foreseeing, foresight.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фарсы",
+   "en": "Persian",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фатир",
+   "en": "apartment, flat.; billets, quarters.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "февраль",
+   "en": "February; Third-person possessive: феврале (fevrale)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фигыль",
+   "en": "deed, act, action.; verb",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фикер",
+   "en": "impression, opinion.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фил",
+   "en": "elephant",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "филтә",
+   "en": "wick.; fuse.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фиргавен",
+   "en": "pharaoh.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фирка",
+   "en": "fraction, sect, party.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фирүзә",
+   "en": "turquoise",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәллах",
+   "en": "fellah",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәлсәфи",
+   "en": "philosophical",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәлсәфә",
+   "en": "philosophy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фән",
+   "en": "science",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәрештә",
+   "en": "angel",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәрештә",
+   "en": "angelic",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәрман",
+   "en": "decree, edict, ukase",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "фәтхә",
+   "en": "fatha (Arabic diacritic: short a)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "х",
+   "en": "The twenty-eighth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хайван",
+   "en": "animal; Term of abuse.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хакыйкать",
+   "en": "truth",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "халык",
+   "en": "people",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "халыкара",
+   "en": "international",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ханчу",
+   "en": "Han Chinese",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хата",
+   "en": "mistake",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хатын",
+   "en": "possessed (third-person) accusative of хат (xat, “letter”, noun)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хатын",
+   "en": "woman; wife",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хач",
+   "en": "cross",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хаҗи",
+   "en": "A Muslim who has performed the Hajj; a pilgrim; a hajji",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ходай",
+   "en": "god",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хокук",
+   "en": "law; right",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хорафат",
+   "en": "superstition",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хәлифә",
+   "en": "caliph",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хәлифәлек",
+   "en": "caliphate",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хәреф",
+   "en": "letter, character (of the alphabet); piece of type",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хәрәкә",
+   "en": "haraka (Arabic diacritic)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хөрмәт",
+   "en": "honor shown to somebody, respect",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "хөрмәтле",
+   "en": "honorable; respected",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ц",
+   "en": "The thirtieth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "цирк",
+   "en": "circus",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ч",
+   "en": "The thirty-first letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чабак",
+   "en": "roach (Rutilus rutilus)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чак",
+   "en": "time",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакка",
+   "en": "dative singular of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чаклар",
+   "en": "nominative plural of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакларга",
+   "en": "dative plural of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакларда",
+   "en": "locative plural of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чаклардан",
+   "en": "ablative plural of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакларны",
+   "en": "accusative plural of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакларның",
+   "en": "genitive plural of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакны",
+   "en": "accusative singular of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакның",
+   "en": "genitive singular of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакрым",
+   "en": "kilometre; (historical) verst (1.07 kilometres)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чакта",
+   "en": "locative singular of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чактан",
+   "en": "ablative singular of чак (çaq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чана",
+   "en": "sledge",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чатыр",
+   "en": "tent",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чебен",
+   "en": "fly, bee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "челән",
+   "en": "heron, egret (bird)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "черек",
+   "en": "rotten",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чибәр",
+   "en": "beautiful",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чик",
+   "en": "border",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чиксез",
+   "en": "boundless; infinite",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чиксез",
+   "en": "boundlessly; infinitely",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чиләк",
+   "en": "bucket",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чит",
+   "en": "foreign",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чишмә",
+   "en": "spring (water source)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чия",
+   "en": "cherry (the bush and berry), Prunus subg. Cerasus",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чуваш",
+   "en": "Chuvash",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Чулпан",
+   "en": "Venus (the second planet in the Solar system)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чуртан",
+   "en": "pike (fish)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чут-чут",
+   "en": "Onomatopoeia for the cry of a nightingale — сандугач (sanduğaç).",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чучка",
+   "en": "swine, pig",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чыба",
+   "en": "aba, gown like garment.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чык",
+   "en": "dew",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чыршы",
+   "en": "spruce",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Чүгүчәк",
+   "en": "Tacheng (a county-level city of Tacheng prefecture, Xinjiang autonomous region, China); Chuguchak",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чүп",
+   "en": "garbage, rubbish, trash",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чүпрә",
+   "en": "yeast",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чәй",
+   "en": "tea",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чәршәмбе",
+   "en": "Wednesday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чәч",
+   "en": "hair",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чәчәк",
+   "en": "flower; smallpox",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чәчәк ату",
+   "en": "to bloom; to blossom; to flower",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "чөгендер",
+   "en": "beetroot",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ш",
+   "en": "The thirty-second letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шагыйрь",
+   "en": "poet",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шаһзадә",
+   "en": "prince, princess (offspring of king)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Шаһнамә",
+   "en": "the Shahnameh (an epic poem written by Ferdowsi around 1000 CE, telling the mythical and historical past of ancient Persia from the beginning of the world until the Muslim conquest)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Шенҗан",
+   "en": "Xinjiang (a Uyghur autonomous region of China, located in the sparsely populated northwest)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шеш",
+   "en": "tumour",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шигъри",
+   "en": "poetic",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шигырь",
+   "en": "poetry, poem",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шимбә",
+   "en": "Saturday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәл",
+   "en": "woolen shawl, headscarf",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәмәхә",
+   "en": "The color purple or violet",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәмәхә",
+   "en": "purple, violet",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәп",
+   "en": "fast, quick, speedy, rapid; good, great, wonderful",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәригать",
+   "en": "shari'a",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Шәркый Төркестан",
+   "en": "East Turkestan (a geographic region in northwestern China; in modern usage, a synonym of Xinjiang used by the East Turkestan independence movement)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәфталу",
+   "en": "peach",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәхес",
+   "en": "individual, person",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шәһәр",
+   "en": "city",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "шөпшә",
+   "en": "wasp",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "щ",
+   "en": "The thirty-third letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ъ",
+   "en": "The thirty-fourth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ы",
+   "en": "The thirty-fifth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Ырынбур",
+   "en": "alternative form of Оренбург (Orenburg, “Orenburg (a city, the administrative center of Orenburg Oblast, Russia, on the Ural River)”)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ь",
+   "en": "The thirty-sixth letter of the Tatar alphabet, written in the Cyrillic script.; A letter of the Tatar alphabet, written in the Latin script; Yañalif alphabet, 1930s.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "э",
+   "en": "The thirty-seventh letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эз",
+   "en": "track, trail; trace; mark, sign",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "элмә",
+   "en": "elm (Ulmus)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эләргә",
+   "en": "to hang",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "энем",
+   "en": "first-person possessive of эне (ene, “younger brother”)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "энҗе",
+   "en": "pearl",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эремчек",
+   "en": "cottage cheese",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эрергә",
+   "en": "to melt",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эссе",
+   "en": "hot",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эт",
+   "en": "dog",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эчемлек",
+   "en": "drink, beverage",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эчү",
+   "en": "to drink",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эш",
+   "en": "work",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эш хакы",
+   "en": "salary",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эшләү",
+   "en": "do",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эшче",
+   "en": "worker",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "эшчәнлек",
+   "en": "activity",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ю",
+   "en": "The thirty-eighth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "югалту",
+   "en": "to lose",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юк",
+   "en": "no",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юк",
+   "en": "there is not",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юкка чыгу",
+   "en": "to cease to exist",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юкә",
+   "en": "linden (Tilia), lime.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юл",
+   "en": "road, way, path; trip, journey; walk; method, means",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юлбарыс",
+   "en": "tiger (Panthera tigris)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юлдаш",
+   "en": "fellow traveler",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юлчы",
+   "en": "traveler",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Юнанстан",
+   "en": "Greece (a country in Southeastern Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юрга",
+   "en": "ambler.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юрган",
+   "en": "blanket",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "юртак",
+   "en": "trotter (a horse trained for harness racing).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ютәл",
+   "en": "cough",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "я",
+   "en": "The thirty-ninth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "я",
+   "en": "oh!",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "я",
+   "en": "or",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "я",
+   "en": "well",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ябалак",
+   "en": "owl",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "явыз",
+   "en": "vice, evil",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "явыз",
+   "en": "vicious",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яз",
+   "en": "spring (first season)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "язу",
+   "en": "to write",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "язучы",
+   "en": "writer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яка",
+   "en": "collar",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "якшәмбе",
+   "en": "Sunday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "якын",
+   "en": "akin",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ялангач",
+   "en": "naked, bare",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ялгыз",
+   "en": "lonely; alone",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ялгыш",
+   "en": "false, wrong, incorrect, erroneous",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ялгыш",
+   "en": "mistake, error; blunder, slip",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ялкау",
+   "en": "lazy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ялкын",
+   "en": "flame",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яман",
+   "en": "bad",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ян",
+   "en": "side",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "япон",
+   "en": "Japanese",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Яр Чаллы",
+   "en": "Naberezhnye Chelny (a city in Tatarstan, Russia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яра",
+   "en": "wound",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ярату",
+   "en": "to love",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ярдәм",
+   "en": "help, assistance",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ярым",
+   "en": "half",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ярыш",
+   "en": "competition, contest",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ясак",
+   "en": "in-kind tribute",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ясалма интеллект",
+   "en": "artificial intelligence; AI",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ятарга",
+   "en": "to lie",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ятим",
+   "en": "orphan",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яу",
+   "en": "enemy",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яучы",
+   "en": "matchmaker",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яфрак",
+   "en": "leaf",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яфраклар",
+   "en": "nominative plural of яфрак (yafraq)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яхшы",
+   "en": "good",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яшел",
+   "en": "green (color)",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яшен",
+   "en": "lightning",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яшь",
+   "en": "children, youth",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яшь",
+   "en": "young",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яшьлек",
+   "en": "youth; adolescence; […] years old",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яшәргә",
+   "en": "to live",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яңа",
+   "en": "new",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яңак",
+   "en": "cheek; jamb",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яңалиф",
+   "en": "Yañalif (1920s Soviet Latin alphabet)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яңалык",
+   "en": "news",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яңгыр",
+   "en": "rain",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "яңгырдан",
+   "en": "ablative singular of яңгыр (yañğır)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ё",
+   "en": "The eighth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җ",
+   "en": "The tenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җан",
+   "en": "soul; sweetheart, beloved",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җанатар",
+   "en": "fan (admirer)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җаны",
+   "en": "third-person singular/plural possessive nominative singular of җан (can)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җаның",
+   "en": "second-person singular possessive nominative singular of җан (can)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җегет",
+   "en": "Central form of егет (yeget)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җен",
+   "en": "jinn, demon",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җенес",
+   "en": "sex, gender",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җеп",
+   "en": "thread",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиде",
+   "en": "seven",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиденче",
+   "en": "seventh",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиз",
+   "en": "brass, copper",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җизнә",
+   "en": "elder sister's husband",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җикән",
+   "en": "reed",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җил",
+   "en": "wind, gale",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җил-давыл",
+   "en": "gale, storm.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җилдән",
+   "en": "singular ablative of җил (cil)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җилле",
+   "en": "windy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиләк",
+   "en": "berry",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җимерергә",
+   "en": "to raze",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җимеш",
+   "en": "fruit",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җинаять",
+   "en": "crime; Third-person possessive: җинаяте (cinayäte)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җинаятьтәш",
+   "en": "accomplice",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Җир",
+   "en": "Earth (planet).",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җитмеш",
+   "en": "seventy",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җитәкче",
+   "en": "leader",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиң",
+   "en": "sleeve",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиңел",
+   "en": "gentle, mild, light.; easy",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиңү",
+   "en": "victory",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиңүче",
+   "en": "winner",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиңәргә",
+   "en": "to win",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җиһад",
+   "en": "holy war, jihad",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җомга",
+   "en": "Friday",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җыерырга",
+   "en": "to collect",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җылан",
+   "en": "Central form of елан (yılan)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җылы",
+   "en": "warm",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җыр",
+   "en": "song",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җырлар",
+   "en": "nominative plural of җыр (cır)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җырчы",
+   "en": "singer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җыючы",
+   "en": "collector",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җәдвәл",
+   "en": "list; chart; table (grid of data in rows and columns)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җәй",
+   "en": "summer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җәүһәр",
+   "en": "gem",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "җөмһүрият",
+   "en": "republic",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ң",
+   "en": "The eighteenth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ү",
+   "en": "The twenty-sixth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үбешү",
+   "en": "to kiss each other",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үбү",
+   "en": "to kiss",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үгез",
+   "en": "bull",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үз",
+   "en": "one's own",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үзгә",
+   "en": "other",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үзенчәлек",
+   "en": "uniqueness, originality",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үзенчәлекле",
+   "en": "unique, original",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үкчә",
+   "en": "heel",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үлем",
+   "en": "death",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үләргә",
+   "en": "to die",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үрдәкборын",
+   "en": "platypus",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үрмәкүч",
+   "en": "spider",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үсемлек",
+   "en": "plant",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үсү",
+   "en": "grow",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "үтү",
+   "en": "to pass; to pass by",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һ",
+   "en": "The twenty-ninth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һ.б.",
+   "en": "abbreviation of һәм башкалар (häm başqalar, “and others”): etc.",
+   "pos": "phrase",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һ.б.ш.",
+   "en": "abbreviation of һәм башка шундыйлар (häm başqa şundıylar)",
+   "pos": "phrase",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һава",
+   "en": "air, heaven, sky",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һава аланы",
+   "en": "airport",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һаман",
+   "en": "still, up to now or up to the time of speaking",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Һиндстан",
+   "en": "India (a country in South Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һәйәт",
+   "en": "committee",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "һәм",
+   "en": "and",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ә",
+   "en": "The second letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ә",
+   "en": "but, and, while, although (deviates from the preceding idea in some manner; introduces a new or different meaning, as opposed to ләкин (läkin) or әмма (ämma), which usually indicates contrarity)",
+   "pos": "conj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әбекәй",
+   "en": "old lady, old woman, old dame. Diminutive of әби.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әби",
+   "en": "old woman",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әвен",
+   "en": "barn for drying crops before threshing.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әверелү",
+   "en": "veer, convert, turn into, turn over.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әвернә",
+   "en": "X-shaped reel",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әвәләү",
+   "en": "felting, fulling.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Әгерҗе",
+   "en": "Agryz (a city in Tatarstan, Russia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әгъза",
+   "en": "member, component",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әгъзалык",
+   "en": "membership",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әгәр",
+   "en": "in case of...",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әдеп",
+   "en": "downcast edging, downward trimming",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әдип",
+   "en": "writer",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Әдирнә",
+   "en": "Edirne (a province in eastern Thrace, in northwestern Turkey); Edirne (a district of Edirne Province, Turkey); Edirne (a municipality, the capital of Edirne district and Edirne Province, Turkey)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Әдһәм",
+   "en": "a male given name from Arabic",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әдәби",
+   "en": "literary",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әдәбият",
+   "en": "literature; Third-person possessive: әдәбияты (ädäbiyatı)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әдәп",
+   "en": "good manners, delicacy, tact.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйбер",
+   "en": "ware",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйбәт",
+   "en": "good, well",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйдә",
+   "en": "let's go, c'mon; let us; let's; let",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйе",
+   "en": "aye, yes, yea",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйләнерге",
+   "en": "to turn",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйләнергә",
+   "en": "to turn",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйләнү",
+   "en": "wheeling",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйрән",
+   "en": "airan",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйтелү",
+   "en": "telling",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйтергә",
+   "en": "to speak, talk, say, tell",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әйтү",
+   "en": "telling.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әкият",
+   "en": "tale, story",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әкрен",
+   "en": "slowly, quietly, softly, gently; little by little, by degrees.",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әлбәттә",
+   "en": "sure",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әле",
+   "en": "while, awhile",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әлиф",
+   "en": "alef (Arabic letter)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әлифба",
+   "en": "alphabet; ABC book",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Әлмәт",
+   "en": "Almetyevsk (a city in Tatarstan, Russia); a male given name",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әлсерү",
+   "en": "to be exhausted; to be tired.",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әлүчә",
+   "en": "cherry-plum",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әләк",
+   "en": "complain, denunciation",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әләкләү",
+   "en": "to denounce; to complain; to make complaints",
+   "pos": "verb",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әмир",
+   "en": "emir",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әмирлек",
+   "en": "emirate",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әмма",
+   "en": "but",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әни",
+   "en": "mother",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әнис",
+   "en": "anise (Pimpinella anisum).",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әр",
+   "en": "ire, reproach",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрем",
+   "en": "wormwood",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрлән",
+   "en": "hamster",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрмән",
+   "en": "Armenian",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрмән теле",
+   "en": "Armenian language",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрмәни",
+   "en": "Armenian",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Әрмәнстан",
+   "en": "Armenia (a country in the South Caucasus region of Asia, considered to belong politically to Europe)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрмәнчә",
+   "en": "in Armenian; in Armenian custom, the Armenian way",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әртил",
+   "en": "artel (co-operative association of workers)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әрәм",
+   "en": "to no purpose, for nothing.",
+   "pos": "adv",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әсир",
+   "en": "serf, servant, slave",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әссәламегаләйкем",
+   "en": "salaam alaikum (Muslim greeting)",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әссәламү галәйкүм",
+   "en": "alternative form of әссәламегаләйкем (ässälameğäläykem, “salaam alaikum”)",
+   "pos": "intj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әсәр",
+   "en": "piece, work",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әти",
+   "en": "father",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әтрафлы",
+   "en": "comprehensive",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әтәч",
+   "en": "cock, rooster",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Әфганстан",
+   "en": "Afghanistan (a landlocked country between Central Asia and South Asia)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әфлисун",
+   "en": "orange (Citrus sinensis)",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әфсен",
+   "en": "fetching, fascinating",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әфәнде",
+   "en": "mister, sir.",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әңгәмә",
+   "en": "conversation, talk; interview",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әһәмият",
+   "en": "importance, significance",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "әһәмиятле",
+   "en": "important",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "ө",
+   "en": "The twentieth letter of the Tatar alphabet, written in the Cyrillic script.",
+   "pos": "character",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өй",
+   "en": "house; home",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өмет",
+   "en": "hope",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "Өремче",
+   "en": "Ürümqi (a prefecture-level city, the capital of the Xinjiang autonomous region, China)",
+   "pos": "name",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өс",
+   "en": "top; surface",
+   "pos": "noun",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өч",
+   "en": "three",
+   "pos": "num",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өчен",
+   "en": "for (for the sake of); for",
+   "pos": "postp",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өченче",
+   "en": "third",
+   "pos": "adj",
+   "src": "wiktionary"
+  },
+  {
+   "w": "өяз",
+   "en": "county, uyezd",
+   "pos": "noun",
+   "src": "wiktionary"
+  }
+ ]
+}
