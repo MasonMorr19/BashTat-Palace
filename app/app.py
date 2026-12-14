@@ -239,8 +239,8 @@ PALACES = {
         "title": "🏰 The Memory Palace of Kazan (Nested Hearth)", "tts": "ru",
     },
     "turkish": {
-        "name": "Turkish Mind", "lang": "Turkish", "native": "Türkçe", "icon": "🌷",
-        "title": "🏰 The Memory Palace of Anatolia: İstanbul to Kazan", "tts": "tr", "voice": "Edge Turkish",
+        "name": "Turkish Mind", "lang": "Turkish", "native": "Türkçe", "icon": "🌹",
+        "title": "🏰 Gül · The Memory Palace of Anatolia: İstanbul to Kazan", "tts": "tr", "voice": "Edge Turkish",
     },
 }
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.

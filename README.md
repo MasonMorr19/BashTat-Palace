@@ -4,9 +4,9 @@
 
 ## The app: Bashkort Mind and Tatar Mind
 
-**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind** or **🌷 Turkish Mind** at the top of the sidebar; each keeps its own progress.
+**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind** or **🌹 Turkish Mind (Gül)** at the top of the sidebar; each keeps its own progress.
 
-**🌷 Turkish Mind** (new, December 2026) walks İstanbul → Ankara → Bursa → Konya → Kazan: 26 stations,
+**🌹 Turkish Mind (Gül)** (new, December 2026) walks İstanbul → Ankara → Bursa → Konya → Kazan: 26 stations,
 260 words, 186 of them with their Tatar equivalent, and five pook places ("Burada … var."). Kazan is the bridge
 back to Tatar Mind. It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
 its own verb lab, dictionary, recorded voice and browser tab come next. Edit `palaces/turkish/words.tsv`, then run

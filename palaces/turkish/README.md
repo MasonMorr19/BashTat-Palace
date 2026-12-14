@@ -1,6 +1,6 @@
-# Turkish Mind (Türkçe) — the third BashTat palace
+# Turkish Mind (Türkçe), codename Gül (rose) — the third BashTat palace
 
-Turkish joins Bashkort Mind and Tatar Mind in the same app. Pick **🌷 Turkish Mind** in the sidebar.
+Turkish joins Bashkort Mind and Tatar Mind in the same app. Pick **🌹 Turkish Mind (Gül)** in the sidebar.
 
 ## The walk
 
