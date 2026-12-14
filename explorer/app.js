@@ -554,6 +554,39 @@
   }
 
   // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
+  // 📖 Dictionary: the palace's own words first, then open entries (SMOL, Wiktionary) and
+  // example sentences (Tatoeba), each with its source; credits at the foot.
+  function viewDict(p) {
+    var o = (D.open || {})[p.id] || { entries: [], sentences: [], sources: {} };
+    var q = (state.dq || "").trim().toLowerCase();
+    function hit(a, b) { return String(a).toLowerCase().indexOf(q) >= 0 || String(b).toLowerCase().indexOf(q) >= 0; }
+    var seen = {}, own = q ? allWords(p).filter(function (w) {
+      if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
+    var ent = q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
+    var sen = q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences.slice(0, 10);
+    function src(k) { var s = o.sources[k]; return s ? s.name : k; }
+    var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
+    h += '<p class="meta">' + o.entries.length + " open dictionary entries · " + o.sentences.length + " example sentences" +
+      (q ? "" : " · type to search; showing the first few") + "</p>";
+    if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
+    if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, 30).map(function (w) {
+      return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + (p.id === "tatar" ? "tt" : "ba") + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
+    }).join("");
+    if (ent.length) h += "<h3>Dictionary</h3>" + ent.slice(0, 80).map(function (e) {
+      return '<div class="drow"><button class="cell" data-say="' + esc(e[0]) + '">' + esc(e[0]) + '</button> <span class="en">' + esc(e[1]) + "</span>" +
+        (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") + ' <span class="chip">' + esc(src(e[3])) + "</span></div>";
+    }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
+    if (sen.length) h += "<h3>Example sentences</h3>" + sen.slice(0, 30).map(function (x) {
+      return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
+        (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : "") + "</div></div>";
+    }).join("");
+    if (q && !own.length && !ent.length && !sen.length) h += '<p class="meta">Nothing found for “' + esc(state.dq) + "”.</p>";
+    var cred = Object.keys(o.sources).map(function (k) { var s = o.sources[k];
+      return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a> (" + esc(s.licence) + ")"; });
+    if (cred.length) h += '<p class="meta credits">Open sources: ' + cred.join(" · ") + ". Meanings from open sources are not yet checked; trust your teacher and your palace first.</p>";
+    return h;
+  }
+
   function viewTv(p) {
     var t = D.tv || {}, own = t[p.id] || [], world = t.world || [];
     function card(c) {
@@ -582,7 +615,7 @@
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.native) + " · " + esc(x.name) + "</button>";
     }).join("");
-    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["map", "🗺️ Map"], ["tv", "📺 TV"]]
+    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["dict", "📖 Dictionary"], ["map", "🗺️ Map"], ["tv", "📺 TV"]]
       .filter(function (t) { return (t[0] !== "verbs" && t[0] !== "grammar") || p.id === "tatar"; });
     if ((state.tab === "verbs" || state.tab === "grammar") && p.id !== "tatar") state.tab = "palace";
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
@@ -590,7 +623,7 @@
     }).join("");
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML =
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : state.tab === "map" ? viewMap(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : state.tab === "dict" ? viewDict(p) : state.tab === "map" ? viewMap(p) :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), n = Object.keys(lit).length;
@@ -621,6 +654,7 @@
   });
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
+    if (e.target.id === "dq") { state.dq = e.target.value; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }

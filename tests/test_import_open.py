@@ -1,0 +1,60 @@
+"""tools/import_open.py on a tiny fixture: sources, licences, filters, idempotence."""
+import json
+import pathlib
+import sys
+import unittest
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import import_open as io  # noqa: E402
+
+FIX = ROOT / "tests" / "fixtures" / "open_data"
+
+
+def load(files, palace, name):
+    return json.loads(files[io.DATA / palace / name])
+
+
+class ImportOpen(unittest.TestCase):
+    def setUp(self):
+        self.files = io.build(FIX)
+
+    def test_bashkir_lexicon_from_smol(self):
+        lex = load(self.files, "bashkir", "lexicon.json")
+        words = [(e["w"], e["en"]) for e in lex["entries"]]
+        self.assertIn(("рәхмәт", "thank you"), words)
+        self.assertEqual(words.count(("рәхмәт", "thank you")), 1)      # duplicates dropped
+        self.assertNotIn("Wi-Fi", [w for w, _ in words])                # Latin-only rows dropped
+        self.assertEqual(lex["sources"]["smol"]["licence"], "CC BY 4.0")
+
+    def test_tatar_lexicon_from_wiktionary_only_tatar(self):
+        lex = load(self.files, "tatar", "lexicon.json")
+        self.assertEqual([(e["w"], e["en"]) for e in lex["entries"]], [("алма", "apple"), ("бару", "to go; to walk")])
+        self.assertIn("CC BY-SA", lex["sources"]["wiktionary"]["licence"])
+
+    def test_tatoeba_examples_need_english_and_no_latin(self):
+        ex = load(self.files, "tatar", "examples.json")["sentences"]
+        self.assertEqual([x["t"] for x in ex], ["Мин өйдә.", "Рәхмәт!"])
+        self.assertEqual(ex[0]["url"], "https://tatoeba.org/sentences/show/10")
+        self.assertEqual(load(self.files, "bashkir", "examples.json")["sentences"], [])  # no bak file: skipped
+
+    def test_same_input_same_output(self):
+        self.assertEqual(self.files, io.build(FIX))
+
+
+class RepoOpenData(unittest.TestCase):
+    def test_files_in_repo_credit_every_source(self):
+        for palace in io.PALACES:
+            for name, key in (("lexicon.json", "entries"), ("examples.json", "sentences")):
+                f = io.DATA / palace / name
+                if not f.is_file():
+                    continue
+                d = json.loads(f.read_text(encoding="utf-8"))
+                used = {r["src"] for r in d[key]}
+                self.assertLessEqual(used, set(d["sources"]), f)
+                for s in d["sources"].values():
+                    self.assertTrue(s["licence"] and s["url"], f)
+
+
+if __name__ == "__main__":
+    unittest.main()

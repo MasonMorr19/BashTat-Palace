@@ -188,3 +188,8 @@ main > .panel:first-of-type { border-left:6px solid var(--gold); font-size:1.05r
 .tense-tabs button { flex:1 0 auto; white-space:nowrap; font-size:.76rem; padding:9px 5px; }
 #toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); max-width:90vw; background:#1b2420; color:#fff; padding:12px 18px; border-radius:12px; font-size:1rem; opacity:0; pointer-events:none; transition:opacity .2s; z-index:2000; }
 #toast.show { opacity:.95; }
+
+/* 📖 Dictionary tab */
+.drow { padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,.08); }
+.drow .cell { font-size: calc(18px * var(--fz, 1)); }
+.credits a { color: inherit; }
