@@ -63,7 +63,8 @@ LETTER_NOTES = {
 # verbs.json, worksheet_verbs.json: verb forms are made in the browser by the engine, so their
 # clips come from verb_forms() below. guide.json is read by guide_texts(), which keeps only
 # its Tatar strings (the guide also holds Bashkir bridge notes and English).
-SKIP_FILES = {"channels.json", "media.json", "verbs.json", "worksheet_verbs.json", "guide.json"}
+SKIP_FILES = {"channels.json", "media.json", "verbs.json", "worksheet_verbs.json", "guide.json",
+              "lexicon.json", "examples.json"}  # open dictionary + sentences: only with --gaps dictionary sentences
 BASHKIR_ONLY = re.compile(r"[ҘҙҪҫҠҡҒғ]")
 VERB_TENSES = ("pres", "dpast", "catfut")   # the Worksheet's first three tabs
 
@@ -197,6 +198,13 @@ def collect(data: Path = DATA, verbs: int = 0) -> list[str]:
     return texts
 
 
+def gap_texts(palace: str, areas: list[str], seen: set[str]) -> list[str]:
+    """Texts the apps can play with no clip yet, from tools/audio_gaps.py (one place decides)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import audio_gaps
+    return [t for t in audio_gaps.missing(palace, set(areas) or None) if key(t) not in seen]
+
+
 def save_index(index):
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
@@ -244,8 +252,13 @@ def main(argv=None):
     ap.add_argument("--no-russian", action="store_true", help="read everything with the Tatar voice")
     ap.add_argument("--verbs", type=int, default=60,
                     help="also record present, past and future forms (yes/no, 6 persons) of the first N Worksheet verbs; 0 = none")
+    ap.add_argument("--gaps", nargs="*", metavar="AREA",
+                    help="also record every text the apps can play that has no clip yet (tools/audio_gaps.py); "
+                         "no AREA = palace walk, Streamlit rooms, verbs, grammar; or name areas, e.g. dictionary")
     a = ap.parse_args(argv)
     texts = collect(verbs=a.verbs)
+    if a.gaps is not None:
+        texts += gap_texts("tatar", a.gaps, {key(t) for t in texts})
     OUT.mkdir(parents=True, exist_ok=True)
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}

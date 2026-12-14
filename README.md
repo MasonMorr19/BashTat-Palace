@@ -240,6 +240,33 @@ Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `ope
 
 `tools/bashkir_voice/rerecord_bak.py` re-records the 1,475 Bashkir palace clips with the two rules the Tatar clips already follow: **crisp endings** (a single word in beats, ба-тыр, plus 0.3 s of silence so the last sound is heard) and the **Russian voice** for single letters, the loans in `tools/bashkir_voice/russian_voice.txt` and texts with ц щ ё ъ. Same texts and file names as before, so every page plays the new clips at once. It runs on the laptop in chunks of 250, skips clips already marked `"crisp": true`, and pauses at a `STOP` file in `palaces/bashkir/app/audio_bak/`.
 
+## 🔇 Audio gaps: what still has no clip
+
+`tools/audio_gaps.py` lists every Bashkir and Tatar text the apps can play (browser page and Streamlit) that has no recorded clip yet, area by area: the palace walk (station words, lines, pook places), the Streamlit rooms (words, Сәлам, expressions, Verb Lab), the Verb Lab chart (every infinitive and every form: 7 tenses, yes and no, all persons, 157 verbs), the Grammar guide, and, as optional areas, the open Dictionary and example sentences. It uses the same key as the apps (md5 of the tidied text), so a text it calls recorded really plays. Table on 14 December 2026, before the gap run:
+
+| Palace | Area | Texts | Recorded | Missing |
+|---|---|---|---|---|
+| bashkir | palace walk | 307 | 283 | 24 |
+| bashkir | streamlit rooms | 296 | 296 | 0 |
+| bashkir | dictionary (optional) | 6,152 | 424 | 5,728 |
+| bashkir | sentences (optional) | 1,721 | 1 | 1,720 |
+| tatar | palace walk | 401 | 320 | 81 |
+| tatar | streamlit rooms | 1,039 | 921 | 118 |
+| tatar | verbs | 12,080 | 2,691 | 9,389 |
+| tatar | grammar | 1,237 | 1,237 | 0 |
+| tatar | dictionary (optional) | 3,747 | 420 | 3,327 |
+| tatar | sentences (optional) | 8,463 | 20 | 8,443 |
+
+Both recorders fill the gaps with `--gaps` (the default areas; name areas to add the big ones):
+
+```
+python tools/tatar_voice/make_audio_tat.py --gaps --chunk 500
+python tools/bashkir_voice/rerecord_bak.py --gaps
+python tools/tatar_voice/make_audio_tat.py --gaps dictionary sentences   # later: about 11,800 more
+```
+
+Until a clip exists, 🔊 falls back to the browser's Russian voice.
+
 ## BashTat Net: Tatar and Bashkir twins
 
 `app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
