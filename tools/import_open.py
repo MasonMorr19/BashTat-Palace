@@ -14,6 +14,9 @@ licence so the app can credit it:
   open_data/kaikki/tatar.jsonl       Wiktionary via kaikki.org, Tatar words    (CC BY-SA 4.0)
   open_data/tatoeba/bak_sentences.tsv, tat_sentences.tsv, eng_sentences.tsv, links.csv
                                      Tatoeba sentences + English translations  (CC BY 2.0 FR)
+  open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl
+                                     FLORES+ (gated: accept its terms on Hugging Face first):
+                                     the same sentence in Bashkir, Tatar and English (CC BY-SA 4.0)
 
 A missing file is skipped with a note, so the import can grow source by source. Copyrighted
 corpora (the Leipzig news collection, books, dictionaries) are NEVER read here: they stay on
@@ -42,7 +45,11 @@ SOURCES = {
                    "url": "https://kaikki.org/"},
     "tatoeba": {"name": "Tatoeba", "licence": "CC BY 2.0 FR",
                 "url": "https://tatoeba.org/"},
+    "flores": {"name": "FLORES+ (Open Language Data Initiative)", "licence": "CC BY-SA 4.0",
+               "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus"},
 }
+FLORES = {"bashkir": "bak_Cyrl", "tatar": "tat_Cyrl"}
+MAX_FLORES = 220           # FLORES lines are longer (encyclopedia and news style)
 
 
 def norm(t: str) -> str:
@@ -127,6 +134,25 @@ def tatoeba_examples(src: Path, code: str) -> list[dict]:
     return out
 
 
+def flores_examples(src: Path, palace: str) -> list[dict]:
+    """FLORES+ jsonl rows {"id", "text", ...}; the same id is the same sentence in every language.
+    Each row gets its English and its twin in the other palace's language."""
+    d = src / "flores"
+    other = FLORES["tatar" if palace == "bashkir" else "bashkir"]
+    out = []
+    for split in ("dev", "devtest"):
+        files = {k: d / split / f"{k}.jsonl" for k in (FLORES[palace], other, "eng_Latn")}
+        if not all(f.is_file() for f in files.values()):
+            print(f"  (FLORES+ {split}: needs {', '.join(f.name for f in files.values())}; skipped)")
+            continue
+        rows = {k: {r["id"]: norm(r["text"]) for r in read_jsonl(f)} for k, f in files.items()}
+        for i, t in rows[FLORES[palace]].items():
+            en, tw = rows["eng_Latn"].get(i), rows[other].get(i, "")
+            if en and len(t) <= MAX_FLORES and not LATIN.search(t):
+                out.append({"t": t, "en": en, "src": "flores", "id": f"{split}-{i}", "twin": tw, "url": ""})
+    return out
+
+
 def dedupe(rows: list[dict], key) -> list[dict]:
     seen, out = set(), []
     for r in rows:
@@ -146,6 +172,7 @@ def build(src: Path) -> dict[Path, str]:
         lex.sort(key=lambda r: (r["w"].lower(), r["src"], r["en"]))
         ex = dedupe(tatoeba_examples(src, code), lambda r: r["t"])
         ex.sort(key=lambda r: r["id"])
+        ex += dedupe(flores_examples(src, palace), lambda r: r["t"])
         used = sorted({r["src"] for r in lex} | {r["src"] for r in ex})
         meta = {"about": f"Open {lang} entries and example sentences, made by tools/import_open.py. "
                          "Each row names its source; see 'sources' for licences and credits.",

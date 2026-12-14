@@ -244,7 +244,7 @@ def glosses(palace):
 
 def open_data(palace):
     """Open lexicon + example sentences (tools/import_open.py), compact for the page:
-    entries [w, en, pos, src, via], sentences [t, en, url], sources {key: {name, licence, url}}.
+    entries [w, en, pos, src, via], sentences [t, en, url, src, twin], sources {key: {name, licence, url}}.
     Words that only the OTHER palace has a meaning for borrow it through their Apertium twin
     (src "twin", via = the twin word), marked unchecked on the page."""
     lex = read_opt(ROOT / "app" / "data" / palace / "lexicon.json")
@@ -263,7 +263,7 @@ def open_data(palace):
     if twins and any(e[3] == "twin" for e in entries):
         sources["twin"] = twins["source"]
     return {"entries": entries,
-            "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"]] for x in ex.get("sentences", [])],
+            "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
             "sources": sources}
 
 

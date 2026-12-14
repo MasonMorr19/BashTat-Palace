@@ -232,8 +232,9 @@ The browser app has a **📖 Dictionary** tab in both palaces. A search shows yo
 | Google SMOL / GATITOS | about 4,000 English to Bashkir words and phrases | CC BY 4.0 |
 | Wiktionary via kaikki.org | Bashkir and Tatar entries with part of speech | CC BY-SA 4.0 |
 | Tatoeba | Bashkir and Tatar sentences with English translations (each links back) | CC BY 2.0 FR |
+| FLORES+ (gated: accept its terms on Hugging Face once) | about 2,000 sentences, the same line in Bashkir, Tatar and English; each shows its twin | CC BY-SA 4.0 |
 
-Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
+Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`, `open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
 
 ## Bashkir clips with your voice rules
 
