@@ -142,3 +142,18 @@ class Explorer(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ClipMapTest(unittest.TestCase):
+    """say() plays a real recording when one exists: every key in the clip map is a real file."""
+
+    def test_clip_map_points_at_files(self):
+        for pal, base in bx.CLIP_INDEX.items():
+            m = bx.clip_map(pal)
+            self.assertGreater(len(m), 500, pal)
+            for text, k in list(m.items())[:2000]:
+                self.assertTrue((ROOT / base / f"{k}.mp3").is_file(), (pal, text))
+
+    def test_recorded_lines_get_a_button(self):
+        lines = [l for w in bx.tatar()["wings"] for s in w["stations"] for l in s["lines"]]
+        self.assertGreaterEqual(sum(1 for l in lines if l["clip"]), 100)
