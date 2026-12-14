@@ -239,3 +239,7 @@ Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `ope
 
 `tools/bashkir_voice/rerecord_bak.py` re-records the 1,475 Bashkir palace clips with the two rules the Tatar clips already follow: **crisp endings** (a single word in beats, ба-тыр, plus 0.3 s of silence so the last sound is heard) and the **Russian voice** for single letters, the loans in `tools/bashkir_voice/russian_voice.txt` and texts with ц щ ё ъ. Same texts and file names as before, so every page plays the new clips at once. It runs on the laptop in chunks of 250, skips clips already marked `"crisp": true`, and pauses at a `STOP` file in `palaces/bashkir/app/audio_bak/`.
 
+## BashTat Net: Tatar and Bashkir twins
+
+`app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
+

@@ -211,13 +211,41 @@ def places():
     return {"bashkir": bak, "tatar": tat}
 
 
+OTHER = {"bashkir": "tatar", "tatar": "bashkir"}
+
+
+def glosses(palace):
+    """English meanings we already hold for a palace's words: open lexicon + the palace's own words."""
+    out = {}
+    for e in read_opt(ROOT / "app" / "data" / palace / "lexicon.json").get("entries", []):
+        out.setdefault(e["w"].lower(), e["en"])
+    for w in read_opt(ROOT / "app" / "data" / palace / "words.json") or []:
+        if w.get("english"):
+            out.setdefault(norm(w["bashkir"]).lower(), w["english"])
+    return out
+
+
 def open_data(palace):
     """Open lexicon + example sentences (tools/import_open.py), compact for the page:
-    entries [w, en, pos, src], sentences [t, en, url], sources {key: {name, licence, url}}."""
+    entries [w, en, pos, src, via], sentences [t, en, url], sources {key: {name, licence, url}}.
+    Words that only the OTHER palace has a meaning for borrow it through their Apertium twin
+    (src "twin", via = the twin word), marked unchecked on the page."""
     lex = read_opt(ROOT / "app" / "data" / palace / "lexicon.json")
     ex = read_opt(ROOT / "app" / "data" / palace / "examples.json")
+    twins = read_opt(ROOT / "app" / "data" / "net" / "twins.json")
     sources = {**lex.get("sources", {}), **ex.get("sources", {})}
-    return {"entries": [[e["w"], e["en"], e.get("pos", ""), e["src"]] for e in lex.get("entries", [])],
+    entries = [[e["w"], e["en"], e.get("pos", ""), e["src"], ""] for e in lex.get("entries", [])]
+    have = {e[0].lower() for e in entries} | set(glosses(palace))
+    other = glosses(OTHER[palace])
+    side = 0 if palace == "tatar" else 1
+    for pair in twins.get("pairs", []):
+        mine, theirs, pos = pair[side], pair[1 - side], pair[2]
+        if mine.lower() not in have and theirs.lower() in other:
+            entries.append([mine, other[theirs.lower()], pos, "twin", theirs])
+            have.add(mine.lower())
+    if twins and any(e[3] == "twin" for e in entries):
+        sources["twin"] = twins["source"]
+    return {"entries": entries,
             "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"]] for x in ex.get("sentences", [])],
             "sources": sources}
 
