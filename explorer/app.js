@@ -574,7 +574,9 @@
     }).join("");
     if (ent.length) h += "<h3>Dictionary</h3>" + ent.slice(0, 80).map(function (e) {
       return '<div class="drow"><button class="cell" data-say="' + esc(e[0]) + '">' + esc(e[0]) + '</button> <span class="en">' + esc(e[1]) + "</span>" +
-        (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") + ' <span class="chip">' + esc(src(e[3])) + "</span></div>";
+        (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") +
+        (e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin; not checked yet">via ' +
+          (p.id === "tatar" ? "Bashkir" : "Tatar") + " twin " + esc(e[4]) + "</span>" : ' <span class="chip">' + esc(src(e[3])) + "</span>") + "</div>";
     }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
     if (sen.length) h += "<h3>Example sentences</h3>" + sen.slice(0, 30).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +

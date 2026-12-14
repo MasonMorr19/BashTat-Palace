@@ -193,3 +193,4 @@ main > .panel:first-of-type { border-left:6px solid var(--gold); font-size:1.05r
 .drow { padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,.08); }
 .drow .cell { font-size: calc(18px * var(--fz, 1)); }
 .credits a { color: inherit; }
+.chip.twin { border-style: dashed; }
