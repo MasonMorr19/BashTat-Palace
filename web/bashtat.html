@@ -738,6 +738,65 @@ h3 { margin:20px 0 10px; }
 .mpop b { font-size: 1.25em; }
 .places { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 
+/* ===== Visual refresh (2026-12-14): warm paper, palace colours, bigger readable cards.
+   CSS only, no fonts or images to download: works offline. ===== */
+:root { --ink:#1b2420; --soft:#5d655f; --line:#e2dccb; --bg:#f6f1e6; --card:#fffdf8;
+        --ba:#17755a; --ba2:#0f5aa6; --tt:#a3341f; --tt2:#1d7a3e; --gold:#c08a2b;
+        --accent:var(--ba); --accent2:var(--ba2); --shadow:0 1px 2px rgba(60,40,10,.06), 0 6px 18px rgba(60,40,10,.07); }
+body.tatar { --accent:var(--tt); --accent2:var(--tt2); }
+body { background:var(--bg) radial-gradient(circle at 1px 1px, rgba(120,90,40,.07) 1px, transparent 0) 0 0/22px 22px; }
+.top { background:linear-gradient(120deg, var(--accent) 0%, var(--accent2) 100%); color:#fff; border:0;
+       box-shadow:0 2px 10px rgba(0,0,0,.15); padding:14px 28px; }
+.top::after { content:""; position:absolute; left:0; right:0; bottom:-6px; height:6px;
+       background:repeating-linear-gradient(135deg, var(--gold) 0 8px, transparent 8px 16px); opacity:.85; }
+h1 { font-size:1.9rem; letter-spacing:.01em; } h1 small { color:rgba(255,255,255,.8); }
+#switch button, #tabs button { background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.35); border-radius:999px; }
+#switch button:hover, #tabs button:hover { background:rgba(255,255,255,.24); }
+#switch button[aria-pressed=true], #tabs button[aria-pressed=true] { background:#fff; color:var(--accent); border-color:#fff; font-weight:650; }
+main { max-width:1180px; padding:30px 28px; }
+.search { font-size:1.1rem; padding:14px 18px 14px 46px; border-radius:14px; border-color:var(--line); box-shadow:var(--shadow);
+       background:var(--card) no-repeat 16px center/20px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235d655f' stroke-width='2.2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E"); }
+.search:focus { outline:3px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+.grid { grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:18px; }
+.wing, .word, .panel { background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); }
+.wing { position:relative; padding:18px 20px 16px 24px; overflow:hidden; transition:transform .15s, box-shadow .15s; }
+.wing::before { content:""; position:absolute; left:0; top:0; bottom:0; width:6px; background:linear-gradient(var(--accent), var(--accent2)); }
+.wing:hover { transform:translateY(-2px); box-shadow:0 10px 26px rgba(60,40,10,.13); border-color:var(--accent); }
+.wing h3 { font-size:1.25rem; line-height:1.35; }
+.wing p { margin-top:6px; }
+.crumbs { font-size:1rem; } .crumbs a { font-weight:600; text-decoration:none; border-bottom:2px solid color-mix(in srgb, var(--accent) 30%, transparent); }
+.panel { padding:18px 22px; line-height:1.65; }
+main > .panel:first-of-type { border-left:6px solid var(--gold); font-size:1.05rem; }
+.word { padding:18px 20px; display:flex; flex-direction:column; }
+.word .w { font-size:2.3rem; color:var(--ink); }
+.word .beats { font-size:1.3rem; color:var(--accent); font-weight:600; }
+.word .en { font-size:1.1rem; font-weight:600; margin-top:4px; }
+.word .note { font-size:.95rem; line-height:1.5; background:color-mix(in srgb, var(--gold) 9%, transparent); border-radius:10px; padding:8px 10px; }
+.word .play, .play { margin-top:auto; align-self:flex-start; }
+.play, .card button, .panel button, .btn, .modes button { border-radius:999px; }
+.play { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; margin-top:12px; }
+.play[disabled] { background:var(--card); color:var(--soft); border-color:var(--line); }
+.modes { gap:8px; margin-bottom:16px; }
+.modes button { background:var(--card); box-shadow:var(--shadow); }
+.card { border-radius:22px; box-shadow:0 10px 30px rgba(60,40,10,.12); }
+.card .w { color:var(--accent); }
+.chart { border-radius:16px; box-shadow:var(--shadow); background:var(--card); }
+.chart table { border-collapse:separate; border-spacing:0; width:100%; }
+.chart th, .chart td { border:0; border-bottom:1px solid var(--line); padding:10px 12px; }
+.chart tr:first-child th { background:color-mix(in srgb, var(--accent) 10%, var(--card)); position:sticky; top:0; }
+.chart th:first-child, .chart td:first-child { position:sticky; left:0; background:var(--card); z-index:1; }
+.chart tr:nth-child(even) td { background:color-mix(in srgb, var(--gold) 5%, var(--card)); }
+.chart .cell { font-size:1.25rem; }
+#map { border-radius:18px; box-shadow:var(--shadow); border-color:var(--line); }
+.places button { border-radius:999px; background:var(--card); border:1px solid var(--line); padding:6px 14px; font:inherit; font-size:.95rem; cursor:pointer; }
+.places button:hover { border-color:var(--accent); color:var(--accent); }
+.sent { border-radius:12px; background:var(--card); box-shadow:var(--shadow); border-left-width:6px; padding:12px 16px; }
+.foot { border-top:1px solid var(--line); margin-top:10px; padding-top:16px; }
+#lanterns { color:var(--gold); font-weight:600; }
+@media (max-width:600px) { .top { padding:10px 12px; } main { padding:16px 12px; } .word .w { font-size:2rem; } }
+#vpick, select { font:inherit; font-size:1.05rem; padding:8px 12px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+.foot { max-width:1180px; padding-left:28px; padding-right:28px; }
+
 /* ===== Verb Lab · Worksheet (laid out like the user's Master Conjugation Worksheet) ===== */
 :root { --wgreen:#1f5a3d; --wgreen-deep:#123a27; --wgold:#b7892f; --wbrick:#9e3b2e; --wplum:#5d3a63; --wline:#d8d4c2; --wmuted:#6e7269; }
 .ws-controls { position:sticky; top:0; z-index:1; background:var(--bg); padding:10px 0; border-bottom:1px solid var(--wline); }
