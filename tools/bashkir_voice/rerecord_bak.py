@@ -83,8 +83,15 @@ def main(argv=None):
     ap.add_argument("--chunk", type=int, default=250)
     ap.add_argument("--hours", type=float, default=3.0)
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--gaps", nargs="*", metavar="AREA",
+                    help="also record every Bashkir text the apps can play that has no clip yet (tools/audio_gaps.py); "
+                         "no AREA = palace walk and Streamlit rooms; or name areas, e.g. dictionary sentences")
     a = ap.parse_args(argv)
     texts = collect(APP)
+    if a.gaps is not None:
+        import audio_gaps
+        seen = {key(t) for t in texts}
+        texts += [t for t in audio_gaps.missing("bashkir", set(a.gaps) or None) if key(t) not in seen]
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
     todo = [t for t in texts if not index.get(key(t), {}).get("crisp")]
