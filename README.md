@@ -234,3 +234,8 @@ The browser app has a **📖 Dictionary** tab in both palaces. A search shows yo
 | Tatoeba | Bashkir and Tatar sentences with English translations (each links back) | CC BY 2.0 FR |
 
 Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
+
+## Bashkir clips with your voice rules
+
+`tools/bashkir_voice/rerecord_bak.py` re-records the 1,475 Bashkir palace clips with the two rules the Tatar clips already follow: **crisp endings** (a single word in beats, ба-тыр, plus 0.3 s of silence so the last sound is heard) and the **Russian voice** for single letters, the loans in `tools/bashkir_voice/russian_voice.txt` and texts with ц щ ё ъ. Same texts and file names as before, so every page plays the new clips at once. It runs on the laptop in chunks of 250, skips clips already marked `"crisp": true`, and pauses at a `STOP` file in `palaces/bashkir/app/audio_bak/`.
+
