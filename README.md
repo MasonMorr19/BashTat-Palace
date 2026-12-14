@@ -47,6 +47,12 @@ engine also matches your own Super Guide and Studio charts form for form (89 set
 your Verb Volvelle (224 of 224) and your worksheet engine (574 of 576), and its "will"
 and future rules follow Burbiel's *Tatar Grammar* (§968-971), used to check, not copied.
 
+**Verb Lab · 📇 Worksheet (the default view):** laid out like your Master Conjugation Worksheet:
+one card per verb (back-vowel verbs green, front gold, compounds plum), tense tabs on each card,
+\+ affirmative / − negative columns, category chips, search, 👁 Practice (every form hidden until you
+tap it) and 🖨 Print (all tenses, controls hidden). Compound verbs show the frozen part grey and the
+changing verb in colour. The forms come from the one verb engine, not the worksheet's own rules.
+
 **Grammar tab (Tatar):** 🧭 cases (a case wheel for any noun you type, with a
 Russian-loanword switch; in / from / to tables and a quiz; engine `tools/tatar_cases.py` =
 `explorer/cases.js`), ✍️ the
