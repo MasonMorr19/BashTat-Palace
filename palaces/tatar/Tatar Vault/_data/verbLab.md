@@ -3477,7 +3477,7 @@ The part of the database that is not one note per thing. Edit the JSON carefully
    "translit": "Isän bulygyz!",
    "en": "Stay well! (lit. be healthy)",
    "kind": "greeting",
-   "note": "closing from the CLI / Tatar.Mosaics lecture slide"
+   "note": "closing from the Tatar.Mosaics lecture slide"
   },
   {
    "tat": "бәлки",

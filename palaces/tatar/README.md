@@ -2,7 +2,7 @@
 
 A memory-first Tatar study system. One JSON spine holds **vocabulary**, **media** (lectures, books, poems, images, authentic texts), and a **memory palace** of rooms. Every drill — listening and speaking — is generated from that spine, so adding a word or a lecture once makes it show up everywhere it belongs.
 
-> The organizing idea, borrowed from Chulpan Khismatova's CLI lecture: *Tatar as a living archive of identity, resilience, and cultural memory.* The palace is that archive made walkable.
+> The organizing idea, borrowed from Chulpan Khismatova's lecture: *Tatar as a living archive of identity, resilience, and cultural memory.* The palace is that archive made walkable.
 
 ---
 
