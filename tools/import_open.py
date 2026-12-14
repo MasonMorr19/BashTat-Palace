@@ -90,7 +90,7 @@ def kaikki_lexicon(src: Path, fname: str, lang: str) -> list[dict]:
             for g in s.get("glosses", [])[:1]:
                 if g not in gl:
                     gl.append(norm(g))
-        if w and CYR.search(w) and gl:
+        if w and CYR.search(w) and not LATIN.search(w) and gl:
             out.append({"w": w, "en": "; ".join(gl[:3]), "pos": row.get("pos", ""), "src": "wiktionary"})
     return out
 
