@@ -600,7 +600,8 @@
     }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
     if (sen.length) h += "<h3>Example sentences</h3>" + sen.slice(0, 30).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
-        (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : "") + "</div></div>";
+        (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : ' <span class="meta">' + esc(src(x[3])) + "</span>") + "</div>" +
+        (x[4] ? '<div class="meta">' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin: <span lang="' + (p.id === "tatar" ? "ba" : "tt") + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
     }).join("");
     if (q && !own.length && !ent.length && !sen.length) h += '<p class="meta">Nothing found for “' + esc(state.dq) + "”.</p>";
     var cred = Object.keys(o.sources).map(function (k) { var s = o.sources[k];

@@ -34,9 +34,16 @@ class ImportOpen(unittest.TestCase):
 
     def test_tatoeba_examples_need_english_and_no_latin(self):
         ex = load(self.files, "tatar", "examples.json")["sentences"]
-        self.assertEqual([x["t"] for x in ex], ["Мин өйдә.", "Рәхмәт!"])
+        self.assertEqual([x["t"] for x in ex if x["src"] == "tatoeba"], ["Мин өйдә.", "Рәхмәт!"])
         self.assertEqual(ex[0]["url"], "https://tatoeba.org/sentences/show/10")
-        self.assertEqual(load(self.files, "bashkir", "examples.json")["sentences"], [])  # no bak file: skipped
+        self.assertFalse([x for x in load(self.files, "bashkir", "examples.json")["sentences"] if x["src"] == "tatoeba"])  # no bak file
+
+    def test_flores_twins_in_both_palaces(self):
+        ba = [x for x in load(self.files, "bashkir", "examples.json")["sentences"] if x["src"] == "flores"]
+        tt = [x for x in load(self.files, "tatar", "examples.json")["sentences"] if x["src"] == "flores"]
+        self.assertEqual(ba[0], {"t": "Бөгөн һауа матур.", "en": "The weather is nice today.", "src": "flores",
+                                 "id": "dev-0", "twin": "Бүген һава матур.", "url": ""})
+        self.assertEqual(tt[1]["twin"], "Был китап ҙур.")
 
     def test_same_input_same_output(self):
         self.assertEqual(self.files, io.build(FIX))
