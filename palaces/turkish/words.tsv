@@ -1,7 +1,7 @@
-# Turkish Mind word list: the one hand-kept source for app/data/turkish/words.json and loci.json.
+# Turkish Mind word list, GENERATED from the Türkiye Vault (palaces/turkish/Türkiye Vault/words/).
+# Edit the word notes in Obsidian, then run: python tools/turkish_vault.py build
 # Columns (tab-separated): station (locus key + number, e.g. "Istanbul 2")  turkish  english  pos  [tatar twin]  [mnemonic]
-# The station points into stations.json, so loci can be reordered without renumbering. A tatar twin given here must exist in the
-# Tatar lexicon or the Apertium Turkish-Tatar dictionary; tools/build_turkish_mind.py fails loudly if not.
+# A tatar twin must exist in our Tatar data or the Apertium Turkish-Tatar dictionary (build_turkish_mind.py checks).
 # Write - for no twin (when Apertium's one guess is wrong).
 Istanbul 1	merhaba	hello	expr
 Istanbul 1	selam	hi	expr	сәлам
@@ -63,66 +63,46 @@ Istanbul 6	hangi	which	pron
 Istanbul 6	nereye	where to	pron
 Istanbul 6	nereden	where from	pron
 Istanbul 6	çay	tea	noun	чәй
-Ankara 1	anne	mother	noun
-Ankara 1	baba	father	noun
-Ankara 1	kardeş	brother, sister (sibling)	noun
-Ankara 1	abla	older sister	noun
-Ankara 1	ağabey	older brother	noun		Often said "abi".
-Ankara 1	dede	grandfather	noun
-Ankara 1	nine	grandmother	noun		Also babaanne (father's mother) and anneanne (mother's mother).
-Ankara 1	çocuk	child	noun
-Ankara 1	aile	family	noun	гаилә
-Ankara 1	akraba	relative	noun
-Ankara 2	ev	house, home	noun	өй
-Ankara 2	oda	room	noun
-Ankara 2	mutfak	kitchen	noun
-Ankara 2	kapı	door	noun	капка
-Ankara 2	pencere	window	noun
-Ankara 2	masa	table	noun
-Ankara 2	sandalye	chair	noun
-Ankara 2	yatak	bed	noun
-Ankara 2	banyo	bathroom	noun
-Ankara 2	anahtar	key	noun
-Ankara 3	pazartesi	Monday	noun
-Ankara 3	salı	Tuesday	noun
-Ankara 3	çarşamba	Wednesday	noun
-Ankara 3	perşembe	Thursday	noun
-Ankara 3	cuma	Friday	noun	җомга
-Ankara 3	cumartesi	Saturday	noun
-Ankara 3	pazar	Sunday	noun		The same word means market: Sunday was market day.
-Ankara 3	gün	day	noun	көн
-Ankara 3	hafta	week	noun	атна
-Ankara 3	bugün	today	adv	бүген
-Ankara 4	ilkbahar	spring	noun
-Ankara 4	yaz	summer	noun	җәй
-Ankara 4	sonbahar	autumn	noun
-Ankara 4	kış	winter	noun	кыш
-Ankara 4	yıl	year	noun	ел
-Ankara 4	ay	month; moon	noun	ай
-Ankara 4	dün	yesterday	adv
-Ankara 4	yarın	tomorrow	adv
-Ankara 4	sabah	morning	noun
-Ankara 4	akşam	evening	noun	кич
-Ankara 5	okul	school	noun
-Ankara 5	öğretmen	teacher	noun
-Ankara 5	öğrenci	student	noun
-Ankara 5	kitap	book	noun	китап
-Ankara 5	kalem	pen, pencil	noun	каләм
-Ankara 5	defter	notebook	noun	дәфтәр
-Ankara 5	ders	lesson	noun	дәрес
-Ankara 5	iş	work, job	noun	эш
-Ankara 5	doktor	doctor	noun
-Ankara 5	sınav	exam	noun
-Ankara 6	ben	I	pron	мин
-Ankara 6	sen	you	pron	син
-Ankara 6	o	he, she, it; that	pron	ул
-Ankara 6	biz	we	pron	без
-Ankara 6	siz	you (plural or polite)	pron	сез
-Ankara 6	onlar	they	pron	алар
-Ankara 6	bu	this	pron	бу
-Ankara 6	şu	that (near)	pron
-Ankara 6	evet	yes	expr
-Ankara 6	hayır	no	expr
+Kocaeli 1	fabrika	factory	noun	фабрика
+Kocaeli 1	işçi	worker	noun	эшче
+Kocaeli 1	maaş	salary, wages	noun
+Kocaeli 1	tren	train	noun	-
+Kocaeli 1	araba	car	noun
+Kocaeli 1	otobüs	bus	noun	автобус
+Kocaeli 1	istasyon	station	noun
+Kocaeli 1	bilet	ticket	noun	билет
+Kocaeli 1	yolcu	passenger, traveller	noun	юлчы
+Kocaeli 1	şoför	driver	noun
+Kocaeli 2	deprem	earthquake	noun
+Kocaeli 2	yardım	help	noun	ярдәм
+Kocaeli 2	kurtarmak	to rescue, to save	verb	коткару
+Kocaeli 2	komşu	neighbour	noun	күрше
+Kocaeli 2	çadır	tent	noun	чатыр
+Kocaeli 2	yeniden	again, anew	adv
+Kocaeli 2	inşa etmek	to build	verb
+Kocaeli 2	güvenli	safe	adj
+Kocaeli 2	dayanışma	solidarity	noun
+Kocaeli 2	geçmiş olsun	get well soon; sorry for your trouble	expr		Said to anyone who has been ill or through a hardship: "may it be past".
+Duzce 1	antik	ancient	adj
+Duzce 1	tiyatro	theatre	noun	театр
+Duzce 1	sütun	column, pillar	noun
+Duzce 1	heykel	statue	noun	һәйкәл
+Duzce 1	mozaik	mosaic	noun
+Duzce 1	şehir	city	noun	шәһәр
+Duzce 1	arkeoloji	archaeology	noun
+Duzce 1	sikke	ancient coin	noun
+Duzce 1	Romalı	Roman	adj
+Duzce 1	harabe	ruin (a ruined place)	noun
+Duzce 2	il	province	noun
+Duzce 2	ilçe	district	noun	-
+Duzce 2	belediye	town hall, municipality	noun
+Duzce 2	mahalle	neighbourhood	noun	мәхәллә
+Duzce 2	sokak	street	noun
+Duzce 2	cadde	avenue	noun
+Duzce 2	meydan	square (in a town)	noun	мәйдан
+Duzce 2	hastane	hospital	noun	хастаханә
+Duzce 2	kütüphane	library	noun	китапханә
+Duzce 2	postane	post office	noun
 Bursa 1	baş	head	noun	баш
 Bursa 1	parmak	finger	noun	бармак
 Bursa 1	kulak	ear	noun	колак
@@ -183,6 +163,56 @@ Bursa 6	süt	milk	noun	сөт
 Bursa 6	pilav	pilaf, rice dish	noun
 Bursa 6	yoğurt	yogurt	noun
 Bursa 6	kahve	coffee	noun
+Troy 1	efsane	legend	noun
+Troy 1	hikâye	story	noun	хикәя
+Troy 1	tahta	wood; wooden	noun	такта
+Troy 1	kahraman	hero	noun	каһарман
+Troy 1	şair	poet	noun	шагыйрь
+Troy 1	kral	king	noun
+Troy 1	kraliçe	queen	noun
+Troy 1	tanrı	god	noun	тәңре
+Troy 1	savaş	war	noun	сугыш
+Troy 1	ateşkes	ceasefire	noun		ateş (fire) + kes (cut): the fire is cut. The war word is always followed by this one.
+Troy 2	eski	old (things)	adj	иске
+Troy 2	yeni	new	adj	яңа
+Troy 2	tarih	history; date	noun	тарих
+Troy 2	duvar	wall	noun	дивар
+Troy 2	kazı	excavation, dig	noun
+Troy 2	kalıntı	ruins, remains	noun
+Troy 2	müze	museum	noun	музей
+Troy 2	yüzyıl	century	noun
+Troy 2	geçmiş	the past	noun
+Troy 2	gelecek	the future	noun
+Izmir 1	saat	hour; clock	noun	сәгать
+Izmir 1	dakika	minute	noun
+Izmir 1	buçuk	half (past the hour)	num		Saat iki buçuk = half past two.
+Izmir 1	çeyrek	quarter	num	-
+Izmir 1	erken	early	adv	иртә
+Izmir 1	geç	late	adv
+Izmir 1	öğle	noon	noun
+Izmir 1	gece	night	noun	төн
+Izmir 1	zaman	time	noun	заман
+Izmir 1	randevu	appointment	noun
+Izmir 2	yürüyüş	a walk, a stroll	noun
+Izmir 2	gün batımı	sunset	noun
+Izmir 2	bisiklet	bicycle	noun	велосипед
+Izmir 2	park	park	noun	парк
+Izmir 2	dondurma	ice cream	noun
+Izmir 2	müzik	music	noun	музыка
+Izmir 2	dans	dance	noun	-
+Izmir 2	arkadaş	friend	noun	иптәш
+Izmir 2	tatil	holiday	noun
+Izmir 2	deniz kenarı	seaside	noun		İzmir people call their seaside promenade the Kordon.
+Izmir 3	dükkân	shop	noun	кибет
+Izmir 3	satıcı	seller	noun
+Izmir 3	müşteri	customer	noun
+Izmir 3	torba	bag	noun
+Izmir 3	kilo	kilo	noun	кило
+Izmir 3	taze	fresh	adj
+Izmir 3	zeytin	olive	noun	зәйтүн
+Izmir 3	üzüm	grape	noun	йөзем
+Izmir 3	incir	fig	noun	инҗир
+Izmir 3	pazarlık	bargaining	noun
 Konya 1	barış	peace	noun	тынычлык	The peace word of the palace. Every walk ends here.
 Konya 1	huzur	peace of mind, calm	noun
 Konya 1	sevgi	love	noun	мәхәббәт
@@ -243,116 +273,66 @@ Konya 6	her zaman	always	adv	һәрвакыт
 Konya 6	bazen	sometimes	adv
 Konya 6	hiç	never; at all	adv	һич
 Konya 6	belki	maybe	adv	бәлки
-Kazan 1	yol	road, way	noun	юл
-Kazan 1	kız	girl; daughter	noun	кыз
-Kazan 1	yıldız	star	noun	йолдыз
-Kazan 1	dil	language; tongue	noun	тел
-Kazan 1	yürek	heart (courage)	noun	йөрәк
-Kazan 1	gümüş	silver	noun	көмеш
-Kazan 1	altın	gold	noun	алтын
-Kazan 1	at	horse	noun	ат
-Kazan 1	kuş	bird	noun	кош
-Kazan 1	göz	eye	noun	күз
-Kazan 2	yirmi	twenty	num	егерме
-Kazan 2	otuz	thirty	num	утыз
-Kazan 2	kırk	forty	num	кырык
-Kazan 2	elli	fifty	num	илле
-Kazan 2	altmış	sixty	num	алтмыш
-Kazan 2	yetmiş	seventy	num	җитмеш
-Kazan 2	seksen	eighty	num	сиксән
-Kazan 2	doksan	ninety	num	туксан
-Kazan 2	yüz	hundred; face	num	йөз
-Kazan 2	bin	thousand	num	мең
-Kocaeli 1	fabrika	factory	noun	фабрика
-Kocaeli 1	işçi	worker	noun	эшче
-Kocaeli 1	maaş	salary, wages	noun
-Kocaeli 1	tren	train	noun	-
-Kocaeli 1	araba	car	noun
-Kocaeli 1	otobüs	bus	noun	автобус
-Kocaeli 1	istasyon	station	noun
-Kocaeli 1	bilet	ticket	noun	билет
-Kocaeli 1	yolcu	passenger, traveller	noun	юлчы
-Kocaeli 1	şoför	driver	noun
-Kocaeli 2	deprem	earthquake	noun
-Kocaeli 2	yardım	help	noun	ярдәм
-Kocaeli 2	kurtarmak	to rescue, to save	verb	коткару
-Kocaeli 2	komşu	neighbour	noun	күрше
-Kocaeli 2	çadır	tent	noun	чатыр
-Kocaeli 2	yeniden	again, anew	adv
-Kocaeli 2	inşa etmek	to build	verb
-Kocaeli 2	güvenli	safe	adj
-Kocaeli 2	dayanışma	solidarity	noun
-Kocaeli 2	geçmiş olsun	get well soon; sorry for your trouble	expr		Said to anyone who has been ill or through a hardship: "may it be past".
-Troy 1	efsane	legend	noun
-Troy 1	hikâye	story	noun	хикәя
-Troy 1	tahta	wood; wooden	noun	такта
-Troy 1	kahraman	hero	noun	каһарман
-Troy 1	şair	poet	noun	шагыйрь
-Troy 1	kral	king	noun
-Troy 1	kraliçe	queen	noun
-Troy 1	tanrı	god	noun	тәңре
-Troy 1	savaş	war	noun	сугыш
-Troy 1	ateşkes	ceasefire	noun		ateş (fire) + kes (cut): the fire is cut. The war word is always followed by this one.
-Troy 2	eski	old (things)	adj	иске
-Troy 2	yeni	new	adj	яңа
-Troy 2	tarih	history; date	noun	тарих
-Troy 2	duvar	wall	noun	дивар
-Troy 2	kazı	excavation, dig	noun
-Troy 2	kalıntı	ruins, remains	noun
-Troy 2	müze	museum	noun	музей
-Troy 2	yüzyıl	century	noun
-Troy 2	geçmiş	the past	noun
-Troy 2	gelecek	the future	noun
-Izmir 1	saat	hour; clock	noun	сәгать
-Izmir 1	dakika	minute	noun
-Izmir 1	buçuk	half (past the hour)	num		Saat iki buçuk = half past two.
-Izmir 1	çeyrek	quarter	num	-
-Izmir 1	erken	early	adv	иртә
-Izmir 1	geç	late	adv
-Izmir 1	öğle	noon	noun
-Izmir 1	gece	night	noun	төн
-Izmir 1	zaman	time	noun	заман
-Izmir 1	randevu	appointment	noun
-Izmir 2	yürüyüş	a walk, a stroll	noun
-Izmir 2	gün batımı	sunset	noun
-Izmir 2	bisiklet	bicycle	noun	велосипед
-Izmir 2	park	park	noun	парк
-Izmir 2	dondurma	ice cream	noun
-Izmir 2	müzik	music	noun	музыка
-Izmir 2	dans	dance	noun	-
-Izmir 2	arkadaş	friend	noun	иптәш
-Izmir 2	tatil	holiday	noun
-Izmir 2	deniz kenarı	seaside	noun		İzmir people call their seaside promenade the Kordon.
-Izmir 3	dükkân	shop	noun	кибет
-Izmir 3	satıcı	seller	noun
-Izmir 3	müşteri	customer	noun
-Izmir 3	torba	bag	noun
-Izmir 3	kilo	kilo	noun	кило
-Izmir 3	taze	fresh	adj
-Izmir 3	zeytin	olive	noun	зәйтүн
-Izmir 3	üzüm	grape	noun	йөзем
-Izmir 3	incir	fig	noun	инҗир
-Izmir 3	pazarlık	bargaining	noun
-Trabzon 1	yayla	high summer pasture	noun
-Trabzon 1	sis	fog	noun
-Trabzon 1	fındık	hazelnut	noun
-Trabzon 1	hamsi	anchovy	noun
-Trabzon 1	tepe	hill	noun	тау
-Trabzon 1	dere	stream	noun
-Trabzon 1	köy	village	noun	авыл
-Trabzon 1	kemençe	kemenche (Black Sea fiddle)	noun
-Trabzon 1	horon	horon (Black Sea circle dance)	noun
-Trabzon 1	yeşillik	greenery	noun
-Trabzon 2	manastır	monastery	noun
-Trabzon 2	kaya	rock, cliff face	noun	кыя
-Trabzon 2	uçurum	cliff, precipice	noun
-Trabzon 2	mum	candle	noun	-
-Trabzon 2	sessizlik	silence	noun	тынлык
-Trabzon 2	dua	prayer	noun	дога
-Trabzon 2	inanç	faith, belief	noun
-Trabzon 2	saygı	respect	noun
-Trabzon 2	merdiven	stairs, ladder	noun
-Trabzon 2	vadi	valley	noun	-
+Ankara 1	anne	mother	noun
+Ankara 1	baba	father	noun
+Ankara 1	kardeş	brother, sister (sibling)	noun
+Ankara 1	abla	older sister	noun
+Ankara 1	ağabey	older brother	noun		Often said "abi".
+Ankara 1	dede	grandfather	noun
+Ankara 1	nine	grandmother	noun		Also babaanne (father's mother) and anneanne (mother's mother).
+Ankara 1	çocuk	child	noun
+Ankara 1	aile	family	noun	гаилә
+Ankara 1	akraba	relative	noun
+Ankara 2	ev	house, home	noun	өй
+Ankara 2	oda	room	noun
+Ankara 2	mutfak	kitchen	noun
+Ankara 2	kapı	door	noun	капка
+Ankara 2	pencere	window	noun
+Ankara 2	masa	table	noun
+Ankara 2	sandalye	chair	noun
+Ankara 2	yatak	bed	noun
+Ankara 2	banyo	bathroom	noun
+Ankara 2	anahtar	key	noun
+Ankara 3	pazartesi	Monday	noun
+Ankara 3	salı	Tuesday	noun
+Ankara 3	çarşamba	Wednesday	noun
+Ankara 3	perşembe	Thursday	noun
+Ankara 3	cuma	Friday	noun	җомга
+Ankara 3	cumartesi	Saturday	noun
+Ankara 3	pazar	Sunday	noun		The same word means market: Sunday was market day.
+Ankara 3	gün	day	noun	көн
+Ankara 3	hafta	week	noun	атна
+Ankara 3	bugün	today	adv	бүген
+Ankara 4	ilkbahar	spring	noun
+Ankara 4	yaz	summer	noun	җәй
+Ankara 4	sonbahar	autumn	noun
+Ankara 4	kış	winter	noun	кыш
+Ankara 4	yıl	year	noun	ел
+Ankara 4	ay	month; moon	noun	ай
+Ankara 4	dün	yesterday	adv
+Ankara 4	yarın	tomorrow	adv
+Ankara 4	sabah	morning	noun
+Ankara 4	akşam	evening	noun	кич
+Ankara 5	okul	school	noun
+Ankara 5	öğretmen	teacher	noun
+Ankara 5	öğrenci	student	noun
+Ankara 5	kitap	book	noun	китап
+Ankara 5	kalem	pen, pencil	noun	каләм
+Ankara 5	defter	notebook	noun	дәфтәр
+Ankara 5	ders	lesson	noun	дәрес
+Ankara 5	iş	work, job	noun	эш
+Ankara 5	doktor	doctor	noun
+Ankara 5	sınav	exam	noun
+Ankara 6	ben	I	pron	мин
+Ankara 6	sen	you	pron	син
+Ankara 6	o	he, she, it; that	pron	ул
+Ankara 6	biz	we	pron	без
+Ankara 6	siz	you (plural or polite)	pron	сез
+Ankara 6	onlar	they	pron	алар
+Ankara 6	bu	this	pron	бу
+Ankara 6	şu	that (near)	pron
+Ankara 6	evet	yes	expr
+Ankara 6	hayır	no	expr
 Batman 1	baraj	dam	noun
 Batman 1	mağara	cave	noun	мәгарә
 Batman 1	taşımak	to carry, to move	verb	ташу
@@ -373,6 +353,66 @@ Batman 2	kilim	kilim, woven rug	noun
 Batman 2	bahçe	garden	noun	бакча
 Batman 2	nar	pomegranate	noun	анар
 Batman 2	dut	mulberry	noun	тут
+Agri 1	zirve	summit	noun
+Agri 1	buzul	glacier	noun	бозлык
+Agri 1	yükseklik	height	noun	биеклек
+Agri 1	tırmanmak	to climb	verb
+Agri 1	kamp	camp	noun	лагерь
+Agri 1	yüksek	high	adj	биек
+Agri 1	alçak	low	adj	түбән
+Agri 1	ova	plain (flat land)	noun
+Agri 1	sınır	border	noun	чик
+Agri 1	komşuluk	neighbourliness	noun		Many peoples live around this mountain; each has a name for it.
+Agri 2	şarkı	song	noun	җыр
+Agri 2	türkü	folk song	noun
+Agri 2	ses	voice; sound	noun	тавыш
+Agri 2	şarkıcı	singer	noun	җырчы
+Agri 2	sanatçı	artist	noun
+Agri 2	bağlama	bağlama (long-necked lute)	noun	-
+Agri 2	sahne	stage	noun	сәхнә
+Agri 2	güvercin	dove, pigeon	noun	күгәрчен	In Tatlıses's "Ağrı Dağı" the singer wishes he were a dove at the foot of the mountain.
+Agri 2	kırık	broken	adj
+Agri 2	ağlamak	to cry	verb	елау
+Trabzon 1	yayla	high summer pasture	noun
+Trabzon 1	sis	fog	noun
+Trabzon 1	fındık	hazelnut	noun
+Trabzon 1	hamsi	anchovy	noun
+Trabzon 1	tepe	hill	noun	тау
+Trabzon 1	dere	stream	noun
+Trabzon 1	köy	village	noun	авыл
+Trabzon 1	kemençe	kemenche (Black Sea fiddle)	noun
+Trabzon 1	horon	horon (Black Sea circle dance)	noun
+Trabzon 1	yeşillik	greenery	noun
+Trabzon 2	manastır	monastery	noun
+Trabzon 2	kaya	rock, cliff face	noun	кыя
+Trabzon 2	uçurum	cliff, precipice	noun
+Trabzon 2	mum	candle	noun	-
+Trabzon 2	sessizlik	silence	noun	тынлык
+Trabzon 2	dua	prayer	noun	дога
+Trabzon 2	inanç	faith, belief	noun
+Trabzon 2	saygı	respect	noun
+Trabzon 2	merdiven	stairs, ladder	noun
+Trabzon 2	vadi	valley	noun	-
+Kazan 1	yol	road, way	noun	юл
+Kazan 1	kız	girl; daughter	noun	кыз
+Kazan 1	yıldız	star	noun	йолдыз
+Kazan 1	dil	language; tongue	noun	тел
+Kazan 1	yürek	heart (courage)	noun	йөрәк
+Kazan 1	gümüş	silver	noun	көмеш
+Kazan 1	altın	gold	noun	алтын
+Kazan 1	at	horse	noun	ат
+Kazan 1	kuş	bird	noun	кош
+Kazan 1	göz	eye	noun	күз
+Kazan 2	yirmi	twenty	num	егерме
+Kazan 2	otuz	thirty	num	утыз
+Kazan 2	kırk	forty	num	кырык
+Kazan 2	elli	fifty	num	илле
+Kazan 2	altmış	sixty	num	алтмыш
+Kazan 2	yetmiş	seventy	num	җитмеш
+Kazan 2	seksen	eighty	num	сиксән
+Kazan 2	doksan	ninety	num	туксан
+Kazan 2	yüz	hundred; face	num	йөз
+Kazan 2	bin	thousand	num	мең
 Sinop 1	fıçı	barrel	noun
 Sinop 1	fener	lantern	noun
 Sinop 1	sade	simple, plain	adj	гади
@@ -403,43 +443,3 @@ Sinop 3	sonsuz	endless	adj
 Sinop 3	söz	promise; word	noun	сүз
 Sinop 3	kucaklamak	to embrace	verb
 Sinop 3	gül	rose	noun	гөл	The last word of the walk, and the palace's codename: Gül.
-Duzce 1	antik	ancient	adj
-Duzce 1	tiyatro	theatre	noun	театр
-Duzce 1	sütun	column, pillar	noun
-Duzce 1	heykel	statue	noun	һәйкәл
-Duzce 1	mozaik	mosaic	noun
-Duzce 1	şehir	city	noun	шәһәр
-Duzce 1	arkeoloji	archaeology	noun
-Duzce 1	sikke	ancient coin	noun
-Duzce 1	Romalı	Roman	adj
-Duzce 1	harabe	ruin (a ruined place)	noun
-Duzce 2	il	province	noun
-Duzce 2	ilçe	district	noun	-
-Duzce 2	belediye	town hall, municipality	noun
-Duzce 2	mahalle	neighbourhood	noun	мәхәллә
-Duzce 2	sokak	street	noun
-Duzce 2	cadde	avenue	noun
-Duzce 2	meydan	square (in a town)	noun	мәйдан
-Duzce 2	hastane	hospital	noun	хастаханә
-Duzce 2	kütüphane	library	noun	китапханә
-Duzce 2	postane	post office	noun
-Agri 1	zirve	summit	noun
-Agri 1	buzul	glacier	noun	бозлык
-Agri 1	yükseklik	height	noun	биеклек
-Agri 1	tırmanmak	to climb	verb
-Agri 1	kamp	camp	noun	лагерь
-Agri 1	yüksek	high	adj	биек
-Agri 1	alçak	low	adj	түбән
-Agri 1	ova	plain (flat land)	noun
-Agri 1	sınır	border	noun	чик
-Agri 1	komşuluk	neighbourliness	noun		Many peoples live around this mountain; each has a name for it.
-Agri 2	şarkı	song	noun	җыр
-Agri 2	türkü	folk song	noun
-Agri 2	ses	voice; sound	noun	тавыш
-Agri 2	şarkıcı	singer	noun	җырчы
-Agri 2	sanatçı	artist	noun
-Agri 2	bağlama	bağlama (long-necked lute)	noun	-
-Agri 2	sahne	stage	noun	сәхнә
-Agri 2	güvercin	dove, pigeon	noun	күгәрчен	In Tatlıses's "Ağrı Dağı" the singer wishes he were a dove at the foot of the mountain.
-Agri 2	kırık	broken	adj
-Agri 2	ağlamak	to cry	verb	елау

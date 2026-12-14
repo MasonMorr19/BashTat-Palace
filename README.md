@@ -10,8 +10,8 @@
 Batman → Ağrı Dağı → Trabzon → Kazan → Sinop: 13 loci, 44 stations, 440 words, 290 of them with their Tatar equivalent,
 thirteen pook places (room 📍 Pook places), and a 🎶 Şiir ve Şarkı room of songs and poets ("Burada … var."). Kazan is the bridge to Tatar Mind; Sinop is the special last place, the
 harbour of peace, where the walk ends on *gül* (rose). It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
-its own Obsidian vault, Verb Lab, dictionary, StoryMap, recorded voice and browser tab come next. Edit `palaces/turkish/words.tsv`, then run
-`python tools/build_turkish_mind.py`. Details: [`palaces/turkish/README.md`](palaces/turkish/README.md).
+its own Verb Lab, dictionary, StoryMap, recorded voice and browser tab come next. Its master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Vault/`, start at *00 Gül*): edit it, then run
+`python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py`. Details: [`palaces/turkish/README.md`](palaces/turkish/README.md).
 
 ```
 pip install -r requirements.txt

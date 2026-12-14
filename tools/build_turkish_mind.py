@@ -1,6 +1,7 @@
 """Turkish Mind: build app/data/turkish/words.json and loci.json from the hand-kept sources.
 
-Sources (edit these, never the generated JSON):
+Sources: the Türkiye Vault (palaces/turkish/Türkiye Vault/, edit it in Obsidian) is the master copy;
+tools/turkish_vault.py build writes the two files read here. Never edit the generated JSON:
 - palaces/turkish/words.tsv      one line per word: station ("Istanbul 2"), turkish, english, pos, [tatar twin], [mnemonic]
 - palaces/turkish/stations.json  the loci in walk order (İstanbul … Sinop) and their stations; numbers follow this order
 

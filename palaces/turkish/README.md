@@ -27,17 +27,38 @@ ends on the word *gül* (rose).
 Pook (`app/data/turkish/pook.json`, room **📍 Pook places**): thirteen real places, one per locus, three rooms each, with two sources apiece
 (anything from one source is marked *unsure*). Places with a history of war end on *barış*.
 
+## Türkiye Vault (the master copy)
+
+Open `Türkiye Vault/` in Obsidian as a vault and start at **00 Gül**. It works like the Tatar Vault:
+
+| Folder | One note per | What you can edit |
+|---|---|---|
+| `words/` | word (440) | Properties: english, pos, station, tatar, note |
+| `loci/` | locus (13), named by walk number | walk order, stations, opening and closing lines, the word order in each station |
+| `pook/` | real place (13) | facts, sources, rooms |
+| `songs/` | song or poet-singer | title, singer, writer, summary, sources (never full lyrics) |
+
+Everything under **## My notes** in a note is yours and is never overwritten. After editing:
+
+```
+python tools/turkish_vault.py build     # vault -> words.tsv, stations.json, pook.json, songs.json
+python tools/build_turkish_mind.py      # -> app/data/turkish
+```
+
+`python tools/turkish_vault.py check` runs in the health check, and a test keeps every note within three links
+of **00 Gül** with no broken links.
+
 ## Where things live
 
 | File | What it is |
 |---|---|
-| `words.tsv` | **The one source.** One line per word: station (`Istanbul 2`), Turkish, English, part of speech, Tatar twin (optional), memory note (optional) |
-| `stations.json` | The loci in walk order and their stations (names, opening and closing lines). Station numbers follow this order |
+| `words.tsv` | Generated from the vault. One line per word: station (`Istanbul 2`), Turkish, English, part of speech, Tatar twin (optional), memory note (optional) |
+| `stations.json` | Generated from the vault: the loci in walk order and their stations (names, opening and closing lines). Station numbers follow this order |
 | `../../tools/build_turkish_mind.py` | Builds `app/data/turkish/words.json` and `loci.json`. `--check` runs in the health check |
 | `../../app/data/turkish/pook.json` | Hand-kept pook: five real places, three rooms each (Giriş, Merkez, Manzara), "Burada … var." |
 | `../../app/data/net/twins_tur_tat.json` | Apertium Turkish–Tatar dictionary (GPL-3.0), made by `tools/build_twins.py --pair tur-tat` |
 
-Edit `words.tsv` or `stations.json`, then run `python tools/build_turkish_mind.py`. Never edit the JSON by hand.
+Edit the vault, never the generated files.
 
 ## Şiir ve Şarkı (songs and poets)
 
@@ -47,15 +68,13 @@ our own one-line summary, the palace words it uses and its sources. **Never full
 
 ## Tatar twins
 
-290 of the 440 words show their Tatar equivalent ("In Tatar: …"). A twin typed by hand in
-`words.tsv` must be found in our Tatar data or in Apertium; otherwise the build stops. Where Apertium gives exactly one
+290 of the 440 words show their Tatar equivalent ("In Tatar: …"). A twin typed in a word note's `tatar` Property must be found in our Tatar data or in Apertium; otherwise the build stops. Where Apertium gives exactly one
 Tatar word, it is used automatically. These are machine-translation pairs, so a twin is a *likely* equivalent:
 some are true cognates (kız / кыз, yol / юл), some are only translations (çorap / оек). `-` in the twin column means
 "no twin" (used where Apertium's guess was wrong).
 
 ## Not yet (next pull requests)
 
-- **Türkiye Vault**: an Obsidian vault as the master copy (one note per word, verb and place), round trip like the Tatar Vault
 - **Türkiye StoryMap**: an offline map of the places with their stories
 
 - Dictionary and example sentences (Tatoeba, Wiktionary, FLORES+), downloaded on the laptop
