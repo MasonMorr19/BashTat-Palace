@@ -41,6 +41,18 @@ class AudioGaps(unittest.TestCase):
         sentences = set(self.tt["sentences"]) - set(self.tt["streamlit rooms"]) - set(self.tt["palace walk"])
         self.assertFalse(sentences & set(gaps))                      # optional unless named
 
+    def test_all_takes_the_big_areas_too(self):
+        default, every = G.missing("bashkir"), G.missing("bashkir", {"all"})
+        self.assertTrue(set(default) <= set(every))
+        self.assertGreater(len(every), len(default))
+
+    def test_launchers_record_offline_and_can_pause(self):
+        bat = (ROOT / "record_audio.bat").read_bytes()
+        self.assertIn(b"\r\n", bat)                                  # Windows line ends
+        for need in (b"HF_HUB_OFFLINE=1", b"--gaps", b"build_explorer.py", b"STOP"):
+            self.assertIn(need, bat)
+        self.assertIn(b"STOP", (ROOT / "stop_recording.bat").read_bytes())
+
     def test_tatar_recorder_leaves_open_data_to_gaps(self):
         self.assertIn("lexicon.json", M.SKIP_FILES)
         self.assertIn("examples.json", M.SKIP_FILES)
