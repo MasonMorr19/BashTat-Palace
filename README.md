@@ -222,3 +222,15 @@ It copies the tracked files (never caches), writes `PROVENANCE.json` with the so
 - [tatar-memory-palace](https://github.com/MasonMorr19/tatar-memory-palace) (Tatar vault and app)
 
 The originals keep working. Each import records the source commit in `PROVENANCE.json`.
+
+## 📖 Dictionary and open sources
+
+The browser app has a **📖 Dictionary** tab in both palaces. A search shows your palace words first, then open dictionary entries and example sentences, each with its source, and a 🔊 that plays the recording when there is one. The entries come from `app/data/<palace>/lexicon.json` and `examples.json`, made on the laptop by `tools/import_open.py` from sources whose licences allow a public repo:
+
+| Source | What | Licence |
+|---|---|---|
+| Google SMOL / GATITOS | about 4,000 English to Bashkir words and phrases | CC BY 4.0 |
+| Wiktionary via kaikki.org | Bashkir and Tatar entries with part of speech | CC BY-SA 4.0 |
+| Tatoeba | Bashkir and Tatar sentences with English translations (each links back) | CC BY 2.0 FR |
+
+Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.

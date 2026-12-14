@@ -1,0 +1,183 @@
+"""Bring OPEN dictionary entries and example sentences into BashTat (Bashkir and Tatar).
+
+Runs on the laptop (huggingface.co, tatoeba.org and kaikki.org are reachable there, not from
+the cloud). Download the sources into one folder OUTSIDE the repo, then:
+
+    python tools/import_open.py --src ..\\open_data          # writes app/data/<palace>/lexicon.json, examples.json
+    python tools/import_open.py --src ..\\open_data --check  # fails if the files would change
+
+Only sources whose licence allows a public repo are read; each entry keeps its source and
+licence so the app can credit it:
+
+  open_data/smol/en_ba.jsonl         Google SMOL / GATITOS, English -> Bashkir lexicon (CC BY 4.0)
+  open_data/kaikki/bashkir.jsonl     Wiktionary via kaikki.org, Bashkir words  (CC BY-SA 4.0)
+  open_data/kaikki/tatar.jsonl       Wiktionary via kaikki.org, Tatar words    (CC BY-SA 4.0)
+  open_data/tatoeba/bak_sentences.tsv, tat_sentences.tsv, eng_sentences.tsv, links.csv
+                                     Tatoeba sentences + English translations  (CC BY 2.0 FR)
+
+A missing file is skipped with a note, so the import can grow source by source. Copyrighted
+corpora (the Leipzig news collection, books, dictionaries) are NEVER read here: they stay on
+the laptop, and at most give word counts (tools are separate).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "app" / "data"
+PALACES = {"bashkir": ("bak", "ba", "bashkir.jsonl"), "tatar": ("tat", "tt", "tatar.jsonl")}
+CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһҘҙҪҫҠҡҒғ]")
+LATIN = re.compile(r"[A-Za-z]")
+MAX_EXAMPLE = 120          # characters: learning sentences, not paragraphs
+
+SOURCES = {
+    "smol": {"name": "Google SMOL / GATITOS", "licence": "CC BY 4.0",
+             "url": "https://huggingface.co/datasets/google/smol"},
+    "wiktionary": {"name": "Wiktionary (via kaikki.org)", "licence": "CC BY-SA 4.0",
+                   "url": "https://kaikki.org/"},
+    "tatoeba": {"name": "Tatoeba", "licence": "CC BY 2.0 FR",
+                "url": "https://tatoeba.org/"},
+}
+
+
+def norm(t: str) -> str:
+    return " ".join(unicodedata.normalize("NFC", str(t)).split())
+
+
+def read_jsonl(path: Path):
+    with path.open(encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                yield json.loads(line)
+
+
+def smol_lexicon(src: Path) -> list[dict]:
+    """GATITOS: {"src": English, "trgs": [Bashkir, ...], "sl": "en", "tl": "ba"}."""
+    f = src / "smol" / "en_ba.jsonl"
+    if not f.is_file():
+        print(f"  (no {f}: SMOL skipped)")
+        return []
+    out = []
+    for row in read_jsonl(f):
+        assert row.get("tl") == "ba", f"{f} is not English->Bashkir: {row}"
+        en = norm(row["src"])
+        for w in row.get("trgs", []):
+            w = norm(w)
+            if w and CYR.search(w) and not LATIN.search(w):
+                out.append({"w": w, "en": en, "pos": "", "src": "smol"})
+    return out
+
+
+def kaikki_lexicon(src: Path, fname: str, lang: str) -> list[dict]:
+    """kaikki.org lines: {"word", "pos", "lang", "senses": [{"glosses": [...]}, ...]}."""
+    f = src / "kaikki" / fname
+    if not f.is_file():
+        print(f"  (no {f}: Wiktionary skipped)")
+        return []
+    out = []
+    for row in read_jsonl(f):
+        if row.get("lang") and row["lang"] != lang:
+            continue
+        w = norm(row.get("word", ""))
+        gl = []
+        for s in row.get("senses", []):
+            for g in s.get("glosses", [])[:1]:
+                if g not in gl:
+                    gl.append(norm(g))
+        if w and CYR.search(w) and gl:
+            out.append({"w": w, "en": "; ".join(gl[:3]), "pos": row.get("pos", ""), "src": "wiktionary"})
+    return out
+
+
+def tatoeba_examples(src: Path, code: str) -> list[dict]:
+    """Sentences in `code` that have an English translation (links.csv: id <tab> id)."""
+    d = src / "tatoeba"
+    own, eng, links = d / f"{code}_sentences.tsv", d / "eng_sentences.tsv", d / "links.csv"
+    if not (own.is_file() and eng.is_file() and links.is_file()):
+        print(f"  (Tatoeba {code}: needs {own.name}, eng_sentences.tsv and links.csv; skipped)")
+        return []
+    mine = {}
+    for line in own.open(encoding="utf-8"):
+        p = line.rstrip("\n").split("\t")
+        if len(p) >= 3 and p[1] == code:
+            mine[p[0]] = norm(p[2])
+    pairs = {}
+    for line in links.open(encoding="utf-8"):
+        p = line.rstrip("\n").split("\t")
+        if len(p) == 2 and p[0] in mine:
+            pairs.setdefault(p[0], []).append(p[1])
+    want = {e for v in pairs.values() for e in v}
+    en = {}
+    for line in eng.open(encoding="utf-8"):
+        p = line.rstrip("\n").split("\t")
+        if len(p) >= 3 and p[0] in want:
+            en[p[0]] = norm(p[2])
+    out = []
+    for sid, text in mine.items():
+        ens = [en[e] for e in pairs.get(sid, []) if e in en]
+        if ens and len(text) <= MAX_EXAMPLE and not LATIN.search(text):
+            out.append({"t": text, "en": ens[0], "src": "tatoeba", "id": int(sid),
+                        "url": f"https://tatoeba.org/sentences/show/{sid}"})
+    return out
+
+
+def dedupe(rows: list[dict], key) -> list[dict]:
+    seen, out = set(), []
+    for r in rows:
+        k = key(r)
+        if k not in seen:
+            seen.add(k)
+            out.append(r)
+    return out
+
+
+def build(src: Path) -> dict[Path, str]:
+    files = {}
+    for palace, (code, _iso, kfile) in PALACES.items():
+        lang = "Bashkir" if palace == "bashkir" else "Tatar"
+        lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang)
+        lex = dedupe(lex, lambda r: (r["w"].lower(), r["en"].lower()))
+        lex.sort(key=lambda r: (r["w"].lower(), r["src"], r["en"]))
+        ex = dedupe(tatoeba_examples(src, code), lambda r: r["t"])
+        ex.sort(key=lambda r: r["id"])
+        used = sorted({r["src"] for r in lex} | {r["src"] for r in ex})
+        meta = {"about": f"Open {lang} entries and example sentences, made by tools/import_open.py. "
+                         "Each row names its source; see 'sources' for licences and credits.",
+                "sources": {k: SOURCES[k] for k in used}}
+        print(f"{palace}: {len(lex)} lexicon entries, {len(ex)} example sentences")
+        files[DATA / palace / "lexicon.json"] = dump({**meta, "entries": lex})
+        files[DATA / palace / "examples.json"] = dump({**meta, "sentences": ex})
+    return files
+
+
+def dump(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, indent=1) + "\n"
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", required=True, help="folder with the downloaded open sources")
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args(argv)
+    src = Path(a.src)
+    if not src.is_dir():
+        sys.exit(f"no folder {src}")
+    files = build(src)
+    if a.check:
+        bad = [p for p, s in files.items() if not p.is_file() or p.read_text(encoding="utf-8") != s]
+        if bad:
+            sys.exit("out of date: " + ", ".join(str(p.relative_to(ROOT)) for p in bad))
+        print("open lexicon and examples are up to date")
+        return
+    for p, s in files.items():
+        p.write_text(s, encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__":
+    main()
