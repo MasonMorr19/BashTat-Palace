@@ -45,6 +45,11 @@ class EveryRoom(unittest.TestCase):
         self.assertTrue(any("Verb Lab" in r for r in rooms))
         self.assertFalse(any("Golden Light" in r for r in rooms))
 
+    def test_turkish_mind(self):
+        rooms = self.walk("turkish")
+        self.assertTrue(any("TürkNet" in r for r in rooms))
+        self.assertFalse(any("Verb Lab" in r or "Golden Light" in r or "Сәлам" in r for r in rooms))
+
     def test_selam_course_room(self):
         at = self.open()
         at.radio(key="palace_choice").set_value("tatar").run()
@@ -75,7 +80,7 @@ class EveryRoom(unittest.TestCase):
 
     def test_world_tv_in_both_palaces(self):
         at = self.open()
-        for palace in ("bashkir", "tatar"):
+        for palace in ("bashkir", "tatar", "turkish"):
             at.radio(key="palace_choice").set_value(palace).run()
             nav, rooms = self.rooms(at)
             nav.set_value([r for r in rooms if "World TV" in r][0]).run()
@@ -87,6 +92,8 @@ class EveryRoom(unittest.TestCase):
         self.assertIn("Bashkortostan", at.title[0].value)
         at.radio(key="palace_choice").set_value("tatar").run()
         self.assertIn("Kazan", at.title[0].value)
+        at.radio(key="palace_choice").set_value("turkish").run()
+        self.assertIn("İstanbul", at.title[0].value)
 
 
 if __name__ == "__main__":

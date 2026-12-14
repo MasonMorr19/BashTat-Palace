@@ -1,0 +1,51 @@
+{
+  "about": "Turkish Mind: five loci (İstanbul, Ankara, Bursa, Konya, Kazan) and 26 stations. Hand-kept; words come from words.tsv. Kazan is the bridge to Tatar Mind: its words have Tatar twins.",
+  "loci": [
+    {"key": "Istanbul", "display_name": "İstanbul – the city on two seas", "symbol": "🌉",
+     "short": "Greetings, numbers, the bazaar, the ferry, colours and questions.",
+     "stations": [
+      {"name": "Galata Bridge", "display_name": "Galata Köprüsü – Galata Bridge", "opening": "Merhaba! Hoş geldiniz. (Hello! Welcome.)", "closing": "Hoşça kal. Güle güle. (The one leaving and the one staying say goodbye.)"},
+      {"name": "Spice Bazaar", "display_name": "Mısır Çarşısı – Spice Bazaar", "opening": "Count the sacks of spice: bir, iki, üç…", "closing": "On çuval baharat. (Ten sacks of spice.)"},
+      {"name": "Grand Bazaar", "display_name": "Kapalıçarşı – Grand Bazaar", "opening": "Bu ne kadar? (How much is this?)", "closing": "Çok pahalı! İndirim var mı? (Very expensive! Is there a discount?)"},
+      {"name": "Bosphorus ferry", "display_name": "Boğaz vapuru – Bosphorus ferry", "opening": "Burada deniz var. (There is sea here.)", "closing": "Martılar vapurun peşinde. (The seagulls follow the ferry.)"},
+      {"name": "Sultanahmet", "display_name": "Sultanahmet – the Blue Mosque square", "opening": "Mavi, kırmızı, sarı: the colours of the tiles.", "closing": "Gökyüzü mavi. (The sky is blue.)"},
+      {"name": "Tea garden", "display_name": "Çay bahçesi – Tea garden", "opening": "Nasılsınız? (How are you?)", "closing": "Bir çay, lütfen. (A tea, please.)"}
+     ]},
+    {"key": "Ankara", "display_name": "Ankara – home and family", "symbol": "🏠",
+     "short": "Family, the home, days, seasons, school and the little words (I, you, this).",
+     "stations": [
+      {"name": "Family table", "display_name": "Aile sofrası – Family table", "opening": "Bu benim annem. (This is my mother.)", "closing": "Aile bir arada. (The family is together.)"},
+      {"name": "Apartment", "display_name": "Apartman dairesi – Apartment", "opening": "Burada mutfak var. (There is a kitchen here.)", "closing": "Kapıyı aç, lütfen. (Open the door, please.)"},
+      {"name": "Kızılay clock", "display_name": "Kızılay saati – Kızılay clock", "opening": "Bugün pazartesi. (Today is Monday.)", "closing": "Cuma günü görüşürüz. (See you on Friday.)"},
+      {"name": "Steppe seasons", "display_name": "Bozkır mevsimleri – Steppe seasons", "opening": "Kışın kar yağar. (In winter it snows.)", "closing": "Yarın sabah görüşürüz. (See you tomorrow morning.)"},
+      {"name": "University gate", "display_name": "Üniversite kapısı – University gate", "opening": "Ben öğrenciyim. (I am a student.)", "closing": "Kitabını aç. (Open your book.)"},
+      {"name": "Little words", "display_name": "Küçük kelimeler – Little words", "opening": "Ben, sen, o; biz, siz, onlar.", "closing": "Evet, bu benim. (Yes, this is mine.)"}
+     ]},
+    {"key": "Bursa", "display_name": "Bursa – silk, mountain and kitchen", "symbol": "🧵",
+     "short": "The body, clothes, nature, weather, animals and food.",
+     "stations": [
+      {"name": "Hamam", "display_name": "Hamam – Bathhouse", "opening": "Başım ağrıyor. (My head hurts.)", "closing": "Ellerini yıka. (Wash your hands.)"},
+      {"name": "Koza Han", "display_name": "Koza Han – the Silk Inn", "opening": "Burada ipek var. (There is silk here.)", "closing": "Ceketini giy. (Put on your jacket.)"},
+      {"name": "Uludağ", "display_name": "Uludağ – the Great Mountain", "opening": "Burada dağ var. (There is a mountain here.)", "closing": "Güneş dağın üstünde. (The sun is above the mountain.)"},
+      {"name": "Cumalıkızık lane", "display_name": "Cumalıkızık sokağı – Cumalıkızık lane", "opening": "Hava nasıl? (How is the weather?)", "closing": "Bugün hava serin. (Today the weather is cool.)"},
+      {"name": "Village yard", "display_name": "Köy avlusu – Village yard", "opening": "Burada kedi var. (There is a cat here.)", "closing": "Arılar çiçekte. (The bees are on the flower.)"},
+      {"name": "Kitchen", "display_name": "Mutfak – Kitchen", "opening": "Afiyet olsun! (Enjoy your meal!)", "closing": "Bir bardak su, lütfen. (A glass of water, please.)"}
+     ]},
+    {"key": "Konya", "display_name": "Konya – heart and road", "symbol": "🌀",
+     "short": "Peace words, feelings, verbs of moving, of daily life and of the mind, and joining words.",
+     "stations": [
+      {"name": "Rose garden", "display_name": "Gül bahçesi – Rose garden", "opening": "Burada barış var. (There is peace here.)", "closing": "Barış ve sevgi. (Peace and love.)"},
+      {"name": "Sema hall", "display_name": "Semahane – the hall of the turning", "opening": "Bugün mutluyum. (Today I am happy.)", "closing": "Sakin ol. (Be calm.)"},
+      {"name": "Caravan road", "display_name": "Kervan yolu – Caravan road", "opening": "Eve gidiyorum. (I am going home.)", "closing": "Dur, otur, dinlen. (Stop, sit, rest.)"},
+      {"name": "Daily life", "display_name": "Gündelik hayat – Daily life", "opening": "Kahvaltı yapıyorum. (I am having breakfast.)", "closing": "Seni bekliyorum. (I am waiting for you.)"},
+      {"name": "Reading room", "display_name": "Okuma odası – Reading room", "opening": "Türkçe öğreniyorum. (I am learning Turkish.)", "closing": "Seni seviyorum. (I love you.)"},
+      {"name": "Joining words", "display_name": "Bağlaçlar – Joining words", "opening": "Şimdi değil, sonra. (Not now, later.)", "closing": "Belki yarın. (Maybe tomorrow.)"}
+     ]},
+    {"key": "Kazan", "display_name": "Kazan – the bridge to Tatar Mind", "symbol": "🌉",
+     "short": "Turkish words with Tatar twins: say both, hear the family likeness.",
+     "stations": [
+      {"name": "Twin words", "display_name": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)", "opening": "yol / юл, kız / кыз, göz / күз: one family, two spellings.", "closing": "Barış / тынычлык. (Peace in both.)"},
+      {"name": "Twin numbers", "display_name": "İkiz sayılar – Twin numbers", "opening": "kırk / кырык, otuz / утыз, bin / мең.", "closing": "Yüz yıl barış. (A hundred years of peace.)"}
+     ]}
+  ]
+}

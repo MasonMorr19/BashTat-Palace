@@ -1,10 +1,16 @@
 # BashTat Palace
 
-**BashTat** (БашТат) is one app with two memory palaces: **Bashkir** and **Tatar**. Each palace keeps its own folder, vault and voice. **BashTat Net** links twin words across the two, and **BashTat Explorer** is the app that opens both.
+**BashTat** (БашТат) is one app with three memory palaces: **Bashkir**, **Tatar** and, since December 2026, **Turkish**. Each palace keeps its own folder, vault and voice. **BashTat Net** links twin words across the two, and **BashTat Explorer** is the app that opens both.
 
 ## The app: Bashkort Mind and Tatar Mind
 
-**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind** or **🕌 Tatar Mind** at the top of the sidebar; each keeps its own progress.
+**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind** or **🌷 Turkish Mind** at the top of the sidebar; each keeps its own progress.
+
+**🌷 Turkish Mind** (new, December 2026) walks İstanbul → Ankara → Bursa → Konya → Kazan: 26 stations,
+260 words, 186 of them with their Tatar equivalent, and five pook places ("Burada … var."). Kazan is the bridge
+back to Tatar Mind. It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
+its own verb lab, dictionary, recorded voice and browser tab come next. Edit `palaces/turkish/words.tsv`, then run
+`python tools/build_turkish_mind.py`. Details: [`palaces/turkish/README.md`](palaces/turkish/README.md).
 
 ```
 pip install -r requirements.txt

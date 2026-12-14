@@ -27,6 +27,11 @@ CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһҘҙҪҫҠҡҒғ]")
 TAG = re.compile(r'<s n="([^"]+)"/>')
 SOURCE = {"name": "Apertium Tatar–Bashkir dictionary (apertium-tat-bak)", "licence": "GPL-3.0",
           "url": "https://github.com/apertium/apertium-tat-bak"}
+# Turkish Mind: Turkish <-> Tatar twins from apertium-tur-tat (Turkish on the left, Latin script).
+OUT_TUR = ROOT / "app" / "data" / "net" / "twins_tur_tat.json"
+LAT = re.compile(r"[A-Za-zÇçĞğİıÖöŞşÜüÂâÎîÛû]")
+SOURCE_TUR = {"name": "Apertium Turkish–Tatar dictionary (apertium-tur-tat)", "licence": "GPL-3.0",
+              "url": "https://github.com/apertium/apertium-tur-tat"}
 
 
 def text(side: str) -> str:
@@ -45,8 +50,31 @@ def pairs(dix: str) -> list[list[str]]:
     return [list(p) for p in sorted(out)]
 
 
-def build(dix_path: Path) -> str:
-    p = pairs(dix_path.read_text(encoding="utf-8"))
+def pairs_tur(dix: str) -> list[list[str]]:
+    """Turkish (Latin) -> Tatar (Cyrillic) pairs, same rules as pairs()."""
+    out = set()
+    for _attr, left, right in ENTRY.findall(dix):
+        tags = TAG.findall(left)
+        pos = tags[0] if tags else ""
+        tr, tt = text(left), text(right)
+        if not pos or pos in ("np", "abbr") or not LAT.search(tr) or CYR.search(tr) or not CYR.search(tt) \
+                or "<" in tr + tt:
+            continue
+        out.add((tr, tt, pos))
+    return [list(p) for p in sorted(out)]
+
+
+def build(dix_path: Path, pair: str = "tat-bak") -> str:
+    dix = dix_path.read_text(encoding="utf-8")
+    if pair == "tur-tat":
+        p = pairs_tur(dix)
+        assert len(p) > 1000, f"only {len(p)} pairs: is {dix_path} the tur-tat dictionary?"
+        body = {"about": "Turkish <-> Tatar word twins for Turkish Mind, from Apertium (made by tools/build_twins.py "
+                         "--pair tur-tat). Columns: turkish, tatar, part of speech. Machine-translation data: a twin "
+                         "is a likely equivalent, not a checked one.",
+                "source": SOURCE_TUR, "pairs": p}
+        return json.dumps(body, ensure_ascii=False, separators=(",", ":")).replace('],[', '],\n[') + "\n"
+    p = pairs(dix)
     assert len(p) > 1000, f"only {len(p)} pairs: is {dix_path} the tat-bak dictionary?"
     body = {"about": "Tatar <-> Bashkir word twins for BashTat Net, from Apertium (made by tools/build_twins.py). "
                      "Columns: tatar, bashkir, part of speech. Machine-translation data: a twin is a likely "
@@ -58,17 +86,19 @@ def build(dix_path: Path) -> str:
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--dix", required=True)
+    ap.add_argument("--pair", choices=["tat-bak", "tur-tat"], default="tat-bak")
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args(argv)
-    new = build(Path(a.dix))
+    new = build(Path(a.dix), a.pair)
+    out = OUT_TUR if a.pair == "tur-tat" else OUT
     if a.check:
-        if not OUT.is_file() or OUT.read_text(encoding="utf-8") != new:
-            sys.exit("app/data/net/twins.json is out of date (run tools/build_twins.py)")
-        print("twins.json matches the dictionary")
+        if not out.is_file() or out.read_text(encoding="utf-8") != new:
+            sys.exit(f"{out.relative_to(ROOT)} is out of date (run tools/build_twins.py --pair {a.pair})")
+        print(f"{out.name} matches the dictionary")
         return
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(new, encoding="utf-8", newline="\n")
-    print(f"wrote {OUT.relative_to(ROOT)}: {new.count(chr(10))} pairs")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(new, encoding="utf-8", newline="\n")
+    print(f"wrote {out.relative_to(ROOT)}: {new.count(chr(10))} pairs")
 
 
 if __name__ == "__main__":
