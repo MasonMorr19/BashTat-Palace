@@ -1,4 +1,4 @@
-"""Tatar Nested Hearth -- a Pygame study app for the ASU Tatar course.
+"""Tatar Nested Hearth -- a Pygame study app for Tatar study.
 
 Two modes, switch with TAB:
   PALACE    walk the memory-palace stations (read live from the shared
