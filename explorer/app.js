@@ -99,7 +99,8 @@
     h += '<div class="grid">' + s.words.map(function (x) { return wordCard(p, x); }).join("") + "</div>";
     if (s.lines && s.lines.length) {
       h += '<div class="panel"><h4>Say it here</h4>' + s.lines.map(function (l) {
-        return '<div class="big">' + esc(l.tt) + '</div><div class="beats">' + esc(l.beats) + "</div><div>" + esc(l.en) + "</div>";
+        return '<div class="big">' + esc(l.tt) + (l.clip ? ' <button class="btn play" data-clip="' + esc(l.clip) + '">▶ Listen</button>' : "") +
+          '</div><div class="beats">' + esc(l.beats) + "</div><div>" + esc(l.en) + "</div>";
       }).join("") + "</div>";
     }
     ["listen", "speak"].forEach(function (k) {
@@ -188,10 +189,24 @@
   function vscore() { try { return JSON.parse(localStorage.getItem(VKEY) || "{}"); } catch (e) { return {}; } }
   function vmark(ok) { var s = vscore(); s.right = (s.right || 0) + (ok ? 1 : 0); s.tries = (s.tries || 0) + 1;
     try { localStorage.setItem(VKEY, JSON.stringify(s)); } catch (e) { /* private mode */ } }
-  function say(text) {  // no Tatar voice in browsers: Russian reads Tatar letters closest
-    if (!window.speechSynthesis) return;
+  // say(): a real recording first (any text recorded for this palace, D.clips), else the
+  // browser's Russian voice (no browser has Tatar or Bashkir), else a short note on screen.
+  function tidy(t) { return String(t).split(/\s+/).filter(Boolean).join(" ").normalize("NFC"); }
+  function say(text) {
+    var p = palace(), map = (D.clips || {})[p.id] || {}, k = map[tidy(text)];
+    if (k) { play(p, k); return; }
+    var voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+    if (!window.speechSynthesis || (voices.length && !voices.some(function (v) { return /^ru/i.test(v.lang); }))) {
+      toast("No recording of this yet, and this browser has no Russian voice to read it. Add one in Windows: Settings › Time & language › Speech.");
+      if (!window.speechSynthesis) return;
+    }
     var u = new SpeechSynthesisUtterance(text); u.lang = "ru-RU"; u.rate = 0.85;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }
+  function toast(msg) {
+    var t = document.getElementById("toast");
+    if (!t) { t = document.createElement("div"); t.id = "toast"; document.body.appendChild(t); }
+    t.textContent = msg; t.className = "show"; clearTimeout(toast.h); toast.h = setTimeout(function () { t.className = ""; }, 6000);
   }
   function pieces(r) {
     return r.parts.map(function (x) { return '<span class="pt ' + x[0] + '" title="' + KIND[x[0]] + '">' + esc(x[1]) + "</span>"; }).join("");

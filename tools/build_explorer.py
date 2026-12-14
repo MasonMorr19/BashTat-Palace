@@ -141,7 +141,7 @@ def tatar():
             "id": s["id"], "title": f'{s["locus"]} · {s.get("locus_en", "")}',
             "intro": s.get("note", ""), "outro": "",
             "words": [card(w) for w in s.get("vocab", [])],
-            "lines": [{"tt": x, "en": exprs.get(x, {}).get("en", ""), "beats": beats(x)}
+            "lines": [{"tt": x, "en": exprs.get(x, {}).get("en", ""), "beats": beats(x), "clip": recorded("tatar", x)}
                       for x in s.get("expressions", [])],
             "listen": s.get("listen", {}), "speak": s.get("speak", {}),
             "seal": s.get("seal", {}), "more": [],
@@ -178,6 +178,27 @@ def tv():
     return out
 
 
+CLIP_INDEX = {"bashkir": BAK_AUDIO, "tatar": TAT_AUDIO}
+
+
+def clip_map(palace):
+    """{tidied text: clip key} for every clip recorded for this palace (its index.json), so the
+    page can play a real recording wherever a text has one (verb forms, grammar, sentences...)."""
+    idx = read(ROOT / CLIP_INDEX[palace] / "index.json")
+    have = {f.stem for f in (ROOT / CLIP_INDEX[palace]).glob("*.mp3")}
+    out = {}
+    for k, v in sorted(idx.items()):
+        text = v.get("text") if isinstance(v, dict) else v
+        if text and k in have:
+            out[norm(text)] = k
+    return out
+
+
+def recorded(palace, text):
+    k = clip_key(text)
+    return k if (ROOT / CLIP_INDEX[palace] / f"{k}.mp3").is_file() else ""
+
+
 def places():
     """Map points for each palace: Bashkir cities + landmarks from golden_light_data.json (the
     enhanced app's Geography room), Tatar towns from app/data/tatar/places.json."""
@@ -192,7 +213,7 @@ def places():
 
 def build():
     data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()], "verblab": verblab(), "tv": tv(),
-            "places": places()}
+            "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX}}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from both palaces. Do not edit by hand.\n" \
