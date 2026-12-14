@@ -38,10 +38,14 @@ Open `Türkiye Vault/` in Obsidian as a vault and start at **00 Gül**. It works
 | `pook/` | real place (13) | facts, sources, rooms |
 | `songs/` | song or poet-singer | title, singer, writer, summary, sources (never full lyrics) |
 
-Everything under **## My notes** in a note is yours and is never overwritten. After editing:
+| `verbs/` | verb sheet (45), named "<verb> (fiil)" | a table per tense (+ yes / − no for ben … onlar) to fill in; … = not yet |
+
+Everything under **## My notes** in a note is yours and is never overwritten, and a verb sheet you have started is
+never overwritten either. After editing, **double-click `build_turkish.bat`** (or the *Gul build (Turkish)* Desktop
+shortcut from `make_shortcuts.ps1`). It runs these steps, checks them, and offers to start the app:
 
 ```
-python tools/turkish_vault.py build     # vault -> words.tsv, stations.json, pook.json, songs.json
+python tools/turkish_vault.py build     # vault -> words.tsv, stations.json, verbs.json, pook.json, songs.json
 python tools/build_turkish_mind.py      # -> app/data/turkish
 ```
 
@@ -78,6 +82,7 @@ some are true cognates (kız / кыз, yol / юл), some are only translations (
 - **Türkiye StoryMap**: an offline map of the places with their stories
 
 - Dictionary and example sentences (Tatoeba, Wiktionary, FLORES+), downloaded on the laptop
-- Turkish Verb Lab: its own engine (vowel harmony) and the worksheet look of the Tatar one
+- Turkish Verb Lab: its own engine (vowel harmony) that fills the verb sheet, and the worksheet modes of the Tatar one
+  (the 📇 Verb Sheet room already shows the sheet in three columns; see `docs/turkish-plan.md`)
 - Recorded clips (Edge Turkish voices Emel and Ahmet) in `audio_tr/`. Until then gTTS's Turkish voice speaks
 - A Turkish tab in the browser app (`web/bashtat.html`)

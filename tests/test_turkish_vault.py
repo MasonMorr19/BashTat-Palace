@@ -62,5 +62,28 @@ class Vault(unittest.TestCase):
             shutil.rmtree(tmp)
 
 
+class VerbSheet(unittest.TestCase):
+    def test_every_walk_verb_has_a_sheet_with_seven_tenses(self):
+        import json
+        d = json.loads(tv.VERBS.read_text(encoding="utf-8"))
+        words = json.loads((ROOT / "app" / "data" / "turkish" / "words.json").read_text(encoding="utf-8"))
+        self.assertEqual(sorted(v["infinitive"] for v in d["verbs"]),
+                         sorted(w["bashkir"] for w in words if w["pos"] == "verb"))
+        for v in d["verbs"]:
+            self.assertEqual([t["key"] for t in v["tenses"]], [t[0] for t in tv.TENSES], v["infinitive"])
+            for t in v["tenses"]:
+                self.assertEqual([r[0] for r in t["rows"]], tv.PERSONS, v["infinitive"])
+
+    def test_a_filled_cell_reaches_the_app_data(self):
+        f = tv.VAULT / "verbs" / "gelmek (fiil).md"
+        text = f.read_text(encoding="utf-8").replace("| ben | … | … |", "| ben | geliyorum | gelmiyorum |", 1)
+        meta = tv.parse(text)
+        tmp = pathlib.Path(tempfile.mkdtemp()) / f.name
+        tmp.write_text(text, encoding="utf-8")
+        sheet = tv.read_sheet(tmp, meta)
+        self.assertEqual(sheet["tenses"][0]["rows"][0], ["ben", "geliyorum", "gelmiyorum"])
+        shutil.rmtree(tmp.parent)
+
+
 if __name__ == "__main__":
     unittest.main()
