@@ -1,5 +1,5 @@
 {
- "about": "Turkish Mind (codename Gül): eleven loci in walk order: İstanbul, Kocaeli (İzmit), Bursa, Troy, İzmir, Konya, Ankara, Batman, Trabzon, Kazan (across the Black Sea to Tatar Mind) and Sinop, the harbour of peace where the walk ends on gül (rose). Hand-kept; words come from words.tsv.",
+ "about": "Turkish Mind (codename Gül): thirteen loci in walk order: İstanbul, Kocaeli (İzmit), Düzce, Bursa, Troy, İzmir, Konya, Ankara, Batman, Ağrı Dağı, Trabzon, Kazan (across the Black Sea to Tatar Mind) and Sinop, the harbour of peace where the walk ends on gül (rose). Hand-kept; words come from words.tsv.",
  "loci": [
   {
    "key": "Istanbul",
@@ -62,6 +62,26 @@
      "display_name": "Depremden sonra – After the earthquake (1999)",
      "opening": "Komşular yardıma geldi. (The neighbours came to help.)",
      "closing": "Geçmiş olsun. Birlikte yeniden kuracağız. (May it be past. Together we will build again.)"
+    }
+   ]
+  },
+  {
+   "key": "Duzce",
+   "display_name": "Düzce – an old city and a new province",
+   "symbol": "🏛️",
+   "short": "Konuralp's Roman past; the town words of a province rebuilt after 1999.",
+   "stations": [
+    {
+     "name": "Konuralp",
+     "display_name": "Konuralp – Prusias ad Hypium",
+     "opening": "Burada antik bir tiyatro var. (There is an ancient theatre here.)",
+     "closing": "Taşlar eski, şehir yeni. (The stones are old, the city is new.)"
+    },
+    {
+     "name": "The new province",
+     "display_name": "Yeni il – The new province",
+     "opening": "Hastane nerede? (Where is the hospital?)",
+     "closing": "Mahallemiz yeniden kuruldu. (Our neighbourhood was built again.)"
     }
    ]
   },
@@ -260,6 +280,26 @@
      "display_name": "Misafir odası – The guest room",
      "opening": "Hoş geldin, misafir! (Welcome, guest!)",
      "closing": "Burada çok dil var. (There are many languages here.)"
+    }
+   ]
+  },
+  {
+   "key": "Agri",
+   "display_name": "Ağrı Dağı – one mountain, many names",
+   "symbol": "🏔️",
+   "short": "Heights and borders; the songs this mountain gives, starting with İbrahim Tatlıses's \"Ağrı Dağı\".",
+   "stations": [
+    {
+     "name": "The mountain",
+     "display_name": "Ağrı Dağı – Mount Ararat (Masis, Çiyayê Agirî)",
+     "opening": "Dağın zirvesinde kar var. (There is snow on the summit.)",
+     "closing": "Bir dağ, çok isim, bir barış. (One mountain, many names, one peace.)"
+    },
+    {
+     "name": "Song station",
+     "display_name": "Şarkı durağı – Song station",
+     "opening": "Bir türkü dinleyelim. (Let's listen to a folk song.)",
+     "closing": "Ses dağdan dağa gider. (The voice goes from mountain to mountain.)"
     }
    ]
   },

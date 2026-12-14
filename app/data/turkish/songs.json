@@ -1,0 +1,44 @@
+{
+ "about": "Şiir ve Şarkı: songs and poet-singers tied to Turkish Mind's places. Hand-kept. We keep the title, who sings and who wrote it, our own one-line summary, and links: never full lyrics (they are under copyright). 'unsure' marks what has only one source so far.",
+ "songs": [
+  {
+   "id": "agri_dagi_tatlises",
+   "locus": "Agri",
+   "title": "Ağrı Dağı",
+   "singer": "İbrahim Tatlıses",
+   "writer": "Çoban Ali (words and music)",
+   "year": 2007,
+   "album": "Bulamadım",
+   "summary": "A broken-hearted man wishes he were a dove at the foot of Mount Ağrı, far from his sorrow.",
+   "words": [
+    "güvercin",
+    "dağ",
+    "kırık",
+    "şarkı"
+   ],
+   "sources": [
+    "https://lyricsraag.com/agri-dagi-cano-cano-bulamadim-translation/"
+   ],
+   "unsure": "one source so far (a lyrics site); writer and year still to confirm"
+  },
+  {
+   "id": "uzun_ince_veysel",
+   "locus": "",
+   "title": "Uzun İnce Bir Yoldayım",
+   "singer": "Âşık Veysel",
+   "writer": "Âşık Veysel (1894–1973), the blind folk poet of Sivrialan, Sivas, who played the bağlama",
+   "year": null,
+   "album": "",
+   "summary": "Life as a long, narrow road walked day and night: the best-known song of the folk poet-minstrel (âşık) tradition.",
+   "words": [
+    "yol",
+    "gece"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%82%C5%9F%C4%B1k_Veysel",
+    "https://ktb.gov.tr/EN-118271/asik-veysel-satiroglu.html"
+   ],
+   "unsure": "the song title is named in one of the two sources"
+  }
+ ]
+}

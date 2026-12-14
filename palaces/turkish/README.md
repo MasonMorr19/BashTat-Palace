@@ -4,7 +4,7 @@ Turkish joins Bashkort Mind and Tatar Mind in the same app. Pick **🌹 Turkish 
 
 ## The walk
 
-Eleven loci, 40 stations, 400 words. Each station has an opening and a closing line. The walk goes round
+Thirteen loci, 44 stations, 440 words. Each station has an opening and a closing line. The walk goes round
 Türkiye, crosses the Black Sea to Kazan (Tatar Mind) and comes home to **Sinop, the harbour of peace**, where it
 ends on the word *gül* (rose).
 
@@ -12,17 +12,19 @@ ends on the word *gül* (rose).
 |---|---|---|---|
 | 1 | İstanbul 🌉 | 1–6 | greetings, numbers 1–10, the bazaar, the ferry, colours, question words |
 | 2 | Kocaeli (İzmit) 🏗️ | 7–8 | work and travel; the 1999 earthquake: help, neighbours, solidarity, *geçmiş olsun* |
-| 3 | Bursa 🧵 | 9–14 | the body, clothes, nature, weather, animals, food |
-| 4 | Troy 🐴 | 15–16 | story words (legend, hero, poet), the past and the future; *savaş* is always followed by *ateşkes* |
-| 5 | İzmir 🕰️ | 17–19 | telling the time, the Kordon seaside, Kemeraltı market |
-| 6 | Konya 🌀 | 20–25 | peace words (barış, huzur, dostluk…), feelings, verbs, joining words |
-| 7 | Ankara 🏠 | 26–31 | family, the home, days, seasons, school and work, I/you/this |
-| 8 | Batman 🏞️ | 32–33 | Hasankeyf on the Tigris: water, change, memory; a land of many languages and guests |
-| 9 | Trabzon 🌲 | 34–35 | highland pasture, fog, hazelnuts, the horon; the quiet of Sümela |
-| 10 | Kazan 🌉 | 36–37 | across the sea to Tatar Mind: words with Tatar twins, numbers 20–1000 |
-| 11 | **Sinop 🕊️ (special)** | 38–40 | Diogenes' simple life, the lighthouse and the four directions, the closing vows of peace, *gül* |
+| 3 | Düzce 🏛️ | 9–10 | Konuralp's Roman past; town words of a province rebuilt after 1999 |
+| 4 | Bursa 🧵 | 11–16 | the body, clothes, nature, weather, animals, food |
+| 5 | Troy 🐴 | 17–18 | story words (legend, hero, poet), the past and the future; *savaş* is always followed by *ateşkes* |
+| 6 | İzmir 🕰️ | 19–21 | telling the time, the Kordon seaside, Kemeraltı market |
+| 7 | Konya 🌀 | 22–27 | peace words (barış, huzur, dostluk…), feelings, verbs, joining words |
+| 8 | Ankara 🏠 | 28–33 | family, the home, days, seasons, school and work, I/you/this |
+| 9 | Batman 🏞️ | 34–35 | Hasankeyf on the Tigris: water, change, memory; a land of many languages and guests |
+| 10 | Ağrı Dağı 🏔️ | 36–37 | one mountain, many names; the song station (İbrahim Tatlıses, "Ağrı Dağı") |
+| 11 | Trabzon 🌲 | 38–39 | highland pasture, fog, hazelnuts, the horon; the quiet of Sümela |
+| 12 | Kazan 🌉 | 40–41 | across the sea to Tatar Mind: words with Tatar twins, numbers 20–1000 |
+| 13 | **Sinop 🕊️ (special)** | 42–44 | Diogenes' simple life, the lighthouse and the four directions, the closing vows of peace, *gül* |
 
-Pook (`app/data/turkish/pook.json`): eleven real places, one per locus, three rooms each, with two sources apiece
+Pook (`app/data/turkish/pook.json`, room **📍 Pook places**): thirteen real places, one per locus, three rooms each, with two sources apiece
 (anything from one source is marked *unsure*). Places with a history of war end on *barış*.
 
 ## Where things live
@@ -37,9 +39,15 @@ Pook (`app/data/turkish/pook.json`): eleven real places, one per locus, three ro
 
 Edit `words.tsv` or `stations.json`, then run `python tools/build_turkish_mind.py`. Never edit the JSON by hand.
 
+## Şiir ve Şarkı (songs and poets)
+
+Room **🎶 Şiir ve Şarkı**, from the hand-kept `app/data/turkish/songs.json`: songs and poet-singers tied to the walk
+(İbrahim Tatlıses's "Ağrı Dağı", Âşık Veysel's "Uzun İnce Bir Yoldayım"…). Each card has the title, the singer, the writer,
+our own one-line summary, the palace words it uses and its sources. **Never full lyrics** (they belong to their writers).
+
 ## Tatar twins
 
-265 of the 400 words show their Tatar equivalent ("In Tatar: …"). A twin typed by hand in
+290 of the 440 words show their Tatar equivalent ("In Tatar: …"). A twin typed by hand in
 `words.tsv` must be found in our Tatar data or in Apertium; otherwise the build stops. Where Apertium gives exactly one
 Tatar word, it is used automatically. These are machine-translation pairs, so a twin is a *likely* equivalent:
 some are true cognates (kız / кыз, yol / юл), some are only translations (çorap / оек). `-` in the twin column means

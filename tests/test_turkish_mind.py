@@ -27,8 +27,8 @@ class TurkishMind(unittest.TestCase):
     def test_shape_like_the_other_palaces(self):
         words, loci = load("words.json"), load("loci.json")
         self.assertGreaterEqual(len(words), 400)
-        self.assertEqual(list(loci), ["Istanbul", "Kocaeli", "Bursa", "Troy", "Izmir", "Konya", "Ankara",
-                                      "Batman", "Trabzon", "Kazan", "Sinop"])
+        self.assertEqual(list(loci), ["Istanbul", "Kocaeli", "Duzce", "Bursa", "Troy", "Izmir", "Konya", "Ankara",
+                                      "Batman", "Agri", "Trabzon", "Kazan", "Sinop"])
         self.assertEqual(words[-1]["bashkir"], "gül")            # the walk ends on rose, in Sinop
         self.assertEqual(words[-1]["memory_palace"]["locus"], "Sinop")
         tatar = json.loads((ROOT / "app" / "data" / "tatar" / "words.json").read_text(encoding="utf-8"))[0]
@@ -74,7 +74,7 @@ class TurkishMind(unittest.TestCase):
     def test_pook(self):
         d = load("pook.json")
         loci = set(load("loci.json"))
-        self.assertEqual(len(d["pook"]), 11)
+        self.assertEqual(len(d["pook"]), 13)
         self.assertEqual([x["id"] for x in d["pook"] if x.get("special")], ["sinop_harbour"])
         for x in d["pook"]:
             self.assertIn(x["locus"], loci, x["id"])
@@ -85,9 +85,25 @@ class TurkishMind(unittest.TestCase):
             for r in x["rooms"]:
                 self.assertTrue(r["sentence"].startswith("Burada ") and r["sentence"].endswith(" var."))
         # places with a history of conquest end on a peace word
-        for pid in ("istanbul_historic", "bursa_cumalikizik", "kazan_bridge", "troy", "sinop_harbour"):
+        for pid in ("istanbul_historic", "bursa_cumalikizik", "kazan_bridge", "troy", "sinop_harbour", "agri_dagi"):
             last = [x for x in d["pook"] if x["id"] == pid][0]["rooms"][-1]["word"]
             self.assertEqual(last, "barış", pid)
+
+
+class Songs(unittest.TestCase):
+    def test_songs_have_sources_and_no_lyrics(self):
+        d = load("songs.json")
+        loci = set(load("loci.json"))
+        self.assertTrue(d["songs"])
+        for s in d["songs"]:
+            self.assertTrue(s["sources"] and s["summary"] and s["singer"], s["id"])
+            self.assertTrue(s["locus"] == "" or s["locus"] in loci, s["id"])
+            self.assertNotIn("lyrics", s)                      # titles and our own summary only
+            self.assertLess(len(s["summary"]), 200, s["id"])
+            if len(s["sources"]) < 2:
+                self.assertIn("unsure", s, s["id"])
+            words = {w["bashkir"] for w in load("words.json")}
+            self.assertEqual([w for w in s["words"] if w not in words], [], s["id"])  # palace words only
 
 
 if __name__ == "__main__":

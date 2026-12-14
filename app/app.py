@@ -247,6 +247,7 @@ PALACES = {
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
 TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
+TURKISH_ONLY = ("Şiir ve Şarkı", "Pook places")
 NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
@@ -949,18 +950,20 @@ pages = [
     "🗺️ Tatarstan map",
     "🎓 Lectures & Books",
     "📺 Tatar Mind TV",
+    "🎶 Şiir ve Şarkı",
+    "📍 Pook places",
     "🌍 World TV",
     "📥 Study files",
     "⚙️ Settings"
 ]
 if current_palace() == "bashkir":
-    pages = [p for p in pages if not any(t in p for t in TATAR_ONLY)]
+    pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY)]
 else:
-    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else ())
+    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
     pages = [p for p in pages if not any(t in p for t in hidden)]
     pages = [p.replace("BashkortNet", NET_NAME[current_palace()]) for p in pages]
     st.sidebar.caption(f"Coming to {P()['name']} as its {P()['lang']} content is written: "
-                       + ", ".join(hidden) + ".")
+                       + ", ".join(h for h in hidden if h not in TURKISH_ONLY) + ".")
 
 selected_page = st.sidebar.radio("Navigate", pages, label_visibility="collapsed")
 LANG = P()["lang"]  # "Bashkir" or "Tatar": the shared rooms speak of the palace you are in
@@ -4203,6 +4206,56 @@ elif "Tatarstan map" in selected_page:
     st.title("🗺️ Татарстан — Tatarstan map")
     st.markdown("*Towns on the Volga and the Kama, next to Bashkortostan. Offline: no web map tiles. Tap a dot or a name.*")
     offline_map("tatar")
+
+# === PAGE: ŞİİR VE ŞARKI (Turkish Mind) ===
+elif "Şiir ve Şarkı" in selected_page:
+    st.title("🎶 Şiir ve Şarkı: songs and poets")
+    st.markdown("*Songs and poet-singers tied to the places of the walk. Title, who sings, who wrote it and our own "
+                "one-line summary; follow the links to hear them. No full lyrics here (they belong to their writers).*")
+    data = _load_json("turkish", "songs.json", {"songs": []})
+    loci = load_loci()
+    for s_ in data["songs"]:
+        where = loci.get(s_.get("locus", ""), {}).get("display_name", "")
+        with st.expander(f"🎵 {s_['title']} · {s_['singer']}" + (f" · {where}" if where else ""), expanded=True):
+            st.markdown(f"<div style='font-size:1.6em'>{s_['title']}</div>", unsafe_allow_html=True)
+            if st.button("🔊 Say the title", key=f"song_{s_['id']}"):
+                play_audio(s_["title"])
+            st.markdown(f"**Sung by** {s_['singer']}  \n**Written by** {s_['writer']}"
+                        + (f"  \n**Album** {s_['album']} ({s_['year']})" if s_.get("album") else ""))
+            st.markdown(f"*{s_['summary']}*")
+            if s_.get("words"):
+                st.markdown("**Words from the palace:** " + " · ".join(s_["words"]))
+            st.caption("Sources: " + " · ".join(s_["sources"]))
+            if s_.get("unsure"):
+                st.warning("Still to check: " + s_["unsure"])
+
+# === PAGE: POOK PLACES (Turkish Mind) ===
+elif "Pook places" in selected_page:
+    st.title("📍 Pook: real places, three rooms each")
+    st.markdown("*Each locus has one real place. Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "
+                "\"Burada … var.\" = \"There is … here.\"*")
+    data = _load_json("turkish", "pook.json", {"pook": []})
+    loci = load_loci()
+    walk = {k: i for i, k in enumerate(loci)}
+    for x in sorted(data["pook"], key=lambda x: walk.get(x["locus"], 99)):
+        title = ("🕊️ " if x.get("special") else "📍 ") + f"{x['name']} · {x['en']}"
+        with st.expander(title, expanded=bool(x.get("special"))):
+            st.caption(loci.get(x["locus"], {}).get("display_name", x["locus"]))
+            for f in x["facts"]:
+                st.markdown(f"- {f}")
+            cols = st.columns(3)
+            for c, r in zip(cols, x["rooms"]):
+                with c:
+                    st.markdown(f"**{r['room']}** · {r['room_en']}")
+                    st.markdown(f"<div style='font-size:1.5em'>{r['sentence']}</div>", unsafe_allow_html=True)
+                    st.caption(r["sentence_en"])
+                    if st.button("🔊", key=f"pook_{x['id']}_{r['room']}"):
+                        play_audio(r["sentence"])
+            if x.get("note"):
+                st.info(x["note"])
+            if x.get("unsure"):
+                st.warning("Still to check: " + x["unsure"])
+            st.caption("Sources: " + " · ".join(x["sources"]))
 
 # === PAGE: WORLD TV ===
 elif "World TV" in selected_page:
