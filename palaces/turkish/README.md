@@ -4,22 +4,33 @@ Turkish joins Bashkort Mind and Tatar Mind in the same app. Pick **🌹 Turkish 
 
 ## The walk
 
-Five loci, 26 stations, 260 words. Each station has an opening and a closing line.
+Eleven loci, 40 stations, 400 words. Each station has an opening and a closing line. The walk goes round
+Türkiye, crosses the Black Sea to Kazan (Tatar Mind) and comes home to **Sinop, the harbour of peace**, where it
+ends on the word *gül* (rose).
 
-| Locus | Stations | What you learn there |
-|---|---|---|
-| İstanbul 🌉 | 1–6 | greetings, numbers 1–10, the bazaar, the ferry, colours, question words |
-| Ankara 🏠 | 7–12 | family, the home, days, seasons, school and work, I/you/this |
-| Bursa 🧵 | 13–18 | the body, clothes, nature, weather, animals, food |
-| Konya 🌀 | 19–24 | peace words (barış, huzur, dostluk…), feelings, verbs, joining words |
-| Kazan 🌉 | 25–26 | the bridge to Tatar Mind: Turkish words with Tatar twins, numbers 20–1000 |
+| # | Locus | Stations | What you learn there |
+|---|---|---|---|
+| 1 | İstanbul 🌉 | 1–6 | greetings, numbers 1–10, the bazaar, the ferry, colours, question words |
+| 2 | Kocaeli (İzmit) 🏗️ | 7–8 | work and travel; the 1999 earthquake: help, neighbours, solidarity, *geçmiş olsun* |
+| 3 | Bursa 🧵 | 9–14 | the body, clothes, nature, weather, animals, food |
+| 4 | Troy 🐴 | 15–16 | story words (legend, hero, poet), the past and the future; *savaş* is always followed by *ateşkes* |
+| 5 | İzmir 🕰️ | 17–19 | telling the time, the Kordon seaside, Kemeraltı market |
+| 6 | Konya 🌀 | 20–25 | peace words (barış, huzur, dostluk…), feelings, verbs, joining words |
+| 7 | Ankara 🏠 | 26–31 | family, the home, days, seasons, school and work, I/you/this |
+| 8 | Batman 🏞️ | 32–33 | Hasankeyf on the Tigris: water, change, memory; a land of many languages and guests |
+| 9 | Trabzon 🌲 | 34–35 | highland pasture, fog, hazelnuts, the horon; the quiet of Sümela |
+| 10 | Kazan 🌉 | 36–37 | across the sea to Tatar Mind: words with Tatar twins, numbers 20–1000 |
+| 11 | **Sinop 🕊️ (special)** | 38–40 | Diogenes' simple life, the lighthouse and the four directions, the closing vows of peace, *gül* |
+
+Pook (`app/data/turkish/pook.json`): eleven real places, one per locus, three rooms each, with two sources apiece
+(anything from one source is marked *unsure*). Places with a history of war end on *barış*.
 
 ## Where things live
 
 | File | What it is |
 |---|---|
-| `words.tsv` | **The one source.** One line per word: station, Turkish, English, part of speech, Tatar twin (optional), memory note (optional) |
-| `stations.json` | The loci and stations (names, opening and closing lines) |
+| `words.tsv` | **The one source.** One line per word: station (`Istanbul 2`), Turkish, English, part of speech, Tatar twin (optional), memory note (optional) |
+| `stations.json` | The loci in walk order and their stations (names, opening and closing lines). Station numbers follow this order |
 | `../../tools/build_turkish_mind.py` | Builds `app/data/turkish/words.json` and `loci.json`. `--check` runs in the health check |
 | `../../app/data/turkish/pook.json` | Hand-kept pook: five real places, three rooms each (Giriş, Merkez, Manzara), "Burada … var." |
 | `../../app/data/net/twins_tur_tat.json` | Apertium Turkish–Tatar dictionary (GPL-3.0), made by `tools/build_twins.py --pair tur-tat` |
@@ -28,7 +39,7 @@ Edit `words.tsv` or `stations.json`, then run `python tools/build_turkish_mind.p
 
 ## Tatar twins
 
-186 of the 260 words show their Tatar equivalent ("In Tatar: …"). A twin typed by hand in
+265 of the 400 words show their Tatar equivalent ("In Tatar: …"). A twin typed by hand in
 `words.tsv` must be found in our Tatar data or in Apertium; otherwise the build stops. Where Apertium gives exactly one
 Tatar word, it is used automatically. These are machine-translation pairs, so a twin is a *likely* equivalent:
 some are true cognates (kız / кыз, yol / юл), some are only translations (çorap / оек). `-` in the twin column means
@@ -36,7 +47,10 @@ some are true cognates (kız / кыз, yol / юл), some are only translations (
 
 ## Not yet (next pull requests)
 
+- **Türkiye Vault**: an Obsidian vault as the master copy (one note per word, verb and place), round trip like the Tatar Vault
+- **Türkiye StoryMap**: an offline map of the places with their stories
+
 - Dictionary and example sentences (Tatoeba, Wiktionary, FLORES+), downloaded on the laptop
-- Turkish verb engine (vowel harmony) and a Verb Lab worksheet like the Tatar one
+- Turkish Verb Lab: its own engine (vowel harmony) and the worksheet look of the Tatar one
 - Recorded clips (Edge Turkish voices Emel and Ahmet) in `audio_tr/`. Until then gTTS's Turkish voice speaks
 - A Turkish tab in the browser app (`web/bashtat.html`)

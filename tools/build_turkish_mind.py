@@ -1,8 +1,8 @@
 """Turkish Mind: build app/data/turkish/words.json and loci.json from the hand-kept sources.
 
 Sources (edit these, never the generated JSON):
-- palaces/turkish/words.tsv      one line per word: station, turkish, english, pos, [tatar twin], [mnemonic]
-- palaces/turkish/stations.json  the five loci (İstanbul, Ankara, Bursa, Konya, Kazan) and their stations
+- palaces/turkish/words.tsv      one line per word: station ("Istanbul 2"), turkish, english, pos, [tatar twin], [mnemonic]
+- palaces/turkish/stations.json  the loci in walk order (İstanbul … Sinop) and their stations; numbers follow this order
 
 Tatar twins link Turkish Mind to Tatar Mind. A twin written by hand in words.tsv must be found in
 our own Tatar data (Tatar Mind words, the open Tatar lexicon, the Tatar side of the Tatar–Bashkir
@@ -39,10 +39,11 @@ def read_tsv(path: Path = SRC / "words.tsv") -> list[dict]:
             continue
         cols = [nfc(c) for c in line.split("\t")] + ["", ""]
         st, tr, en, pos, twin, note = cols[:6]
-        assert st.isdigit(), f"words.tsv line {n}: station must be a number, got {st!r}"
+        key, _, idx = st.rpartition(" ")
+        assert key and idx.isdigit(), f"words.tsv line {n}: station must look like 'Istanbul 2', got {st!r}"
         assert tr and en, f"words.tsv line {n}: Turkish word and English meaning are both needed"
         assert pos in POS, f"words.tsv line {n}: part of speech {pos!r} is not one of {sorted(POS)}"
-        rows.append({"station": int(st), "turkish": tr, "english": en, "pos": pos, "twin": twin, "note": note,
+        rows.append({"station": (key, int(idx)), "turkish": tr, "english": en, "pos": pos, "twin": twin, "note": note,
                      "line": n})
     seen = {}
     for r in rows:
@@ -104,13 +105,14 @@ def build(root: Path = ROOT) -> dict[str, str]:
     known, ap = tatar_known(root), apertium(root)
     stations, number = {}, 0
     for locus in st["loci"]:
-        for s in locus["stations"]:
+        for j, s in enumerate(locus["stations"], 1):
             number += 1
-            stations[number] = (locus, s)
+            stations[(locus["key"], j)] = (locus, number)
+    rows.sort(key=lambda r: (stations[r["station"]][1] if r["station"] in stations else 0, r["line"]))
     words, loci = [], {}
     for i, r in enumerate(rows, 1):
-        assert r["station"] in stations, f"words.tsv line {r['line']}: no station {r['station']} (1-{number})"
-        locus, _s = stations[r["station"]]
+        assert r["station"] in stations, f"words.tsv line {r['line']}: no station {' '.join(map(str, r['station']))}"
+        locus, num = stations[r["station"]]
         twin, where = twin_for(r, known, ap)
         mnemonic = r["note"]
         if twin:
@@ -118,7 +120,7 @@ def build(root: Path = ROOT) -> dict[str, str]:
         words.append({
             "id": f"tr_{i:03d}", "bashkir": r["turkish"], "ipa": "", "russian": "", "pos": r["pos"],
             "english": r["english"],
-            "memory_palace": {"locus": locus["key"], "bird": locus["key"], "station": r["station"], "mnemonic": mnemonic},
+            "memory_palace": {"locus": locus["key"], "bird": locus["key"], "station": num, "mnemonic": mnemonic},
             "tatar_twin": twin, "twin_source": where,
             "cultural_context": {"ocm_codes": [], "significance": locus["key"], "sources": ["Turkish Mind word list"]},
         })

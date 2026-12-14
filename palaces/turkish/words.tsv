@@ -1,265 +1,405 @@
 # Turkish Mind word list: the one hand-kept source for app/data/turkish/words.json and loci.json.
-# Columns (tab-separated): station  turkish  english  pos  [tatar twin]  [mnemonic]
-# The station number points into stations.json. A tatar twin given here must exist in the
+# Columns (tab-separated): station (locus key + number, e.g. "Istanbul 2")  turkish  english  pos  [tatar twin]  [mnemonic]
+# The station points into stations.json, so loci can be reordered without renumbering. A tatar twin given here must exist in the
 # Tatar lexicon or the Apertium Turkish-Tatar dictionary; tools/build_turkish_mind.py fails loudly if not.
 # Write - for no twin (when Apertium's one guess is wrong).
-1	merhaba	hello	expr
-1	selam	hi	expr	сәлам
-1	günaydın	good morning	expr
-1	iyi akşamlar	good evening	expr
-1	iyi geceler	good night	expr
-1	hoş geldiniz	welcome	expr		Said by the host. The guest answers "hoş bulduk".
-1	hoş bulduk	glad to be here (answer to "hoş geldiniz")	expr
-1	teşekkür ederim	thank you	expr
-1	lütfen	please	expr
-1	güle güle	goodbye (said by the one who stays)	expr		"Güle güle" = go smiling. The one leaving says "hoşça kal".
-2	bir	one	num
-2	iki	two	num
-2	üç	three	num
-2	dört	four	num
-2	beş	five	num
-2	altı	six	num
-2	yedi	seven	num
-2	sekiz	eight	num
-2	dokuz	nine	num
-2	on	ten	num
-3	çarşı	market, bazaar	noun
-3	para	money	noun
-3	fiyat	price	noun
-3	ucuz	cheap	adj
-3	pahalı	expensive	adj
-3	kaç	how many	pron	ничә
-3	ne kadar	how much	expr
-3	satmak	to sell	verb
-3	almak	to take, to buy	verb
-3	indirim	discount	noun
-4	deniz	sea	noun
-4	vapur	ferry	noun
-4	köprü	bridge	noun
-4	balık	fish	noun	балык
-4	martı	seagull	noun
-4	liman	harbour	noun
-4	gemi	ship	noun
-4	dalga	wave	noun
-4	kıyı	shore	noun
-4	boğaz	strait; throat	noun		İstanbul Boğazı = the Bosphorus. The same word means throat.
-5	kırmızı	red	adj
-5	mavi	blue	adj
-5	yeşil	green	adj
-5	sarı	yellow	adj	сары
-5	beyaz	white	adj
-5	siyah	black	adj
-5	mor	purple	adj
-5	turuncu	orange (colour)	adj
-5	pembe	pink	adj
-5	kahverengi	brown	adj		kahve (coffee) + renk (colour): coffee-coloured.
-6	ne	what	pron
-6	kim	who	pron	кем
-6	nerede	where	pron
-6	ne zaman	when	pron
-6	neden	why	pron
-6	nasıl	how	pron
-6	hangi	which	pron
-6	nereye	where to	pron
-6	nereden	where from	pron
-6	çay	tea	noun	чәй
-7	anne	mother	noun
-7	baba	father	noun
-7	kardeş	brother, sister (sibling)	noun
-7	abla	older sister	noun
-7	ağabey	older brother	noun		Often said "abi".
-7	dede	grandfather	noun
-7	nine	grandmother	noun		Also babaanne (father's mother) and anneanne (mother's mother).
-7	çocuk	child	noun
-7	aile	family	noun	гаилә
-7	akraba	relative	noun
-8	ev	house, home	noun	өй
-8	oda	room	noun
-8	mutfak	kitchen	noun
-8	kapı	door	noun	капка
-8	pencere	window	noun
-8	masa	table	noun
-8	sandalye	chair	noun
-8	yatak	bed	noun
-8	banyo	bathroom	noun
-8	anahtar	key	noun
-9	pazartesi	Monday	noun
-9	salı	Tuesday	noun
-9	çarşamba	Wednesday	noun
-9	perşembe	Thursday	noun
-9	cuma	Friday	noun	җомга
-9	cumartesi	Saturday	noun
-9	pazar	Sunday	noun		The same word means market: Sunday was market day.
-9	gün	day	noun	көн
-9	hafta	week	noun	атна
-9	bugün	today	adv	бүген
-10	ilkbahar	spring	noun
-10	yaz	summer	noun	җәй
-10	sonbahar	autumn	noun
-10	kış	winter	noun	кыш
-10	yıl	year	noun	ел
-10	ay	month; moon	noun	ай
-10	dün	yesterday	adv
-10	yarın	tomorrow	adv
-10	sabah	morning	noun
-10	akşam	evening	noun	кич
-11	okul	school	noun
-11	öğretmen	teacher	noun
-11	öğrenci	student	noun
-11	kitap	book	noun	китап
-11	kalem	pen, pencil	noun	каләм
-11	defter	notebook	noun	дәфтәр
-11	ders	lesson	noun	дәрес
-11	iş	work, job	noun	эш
-11	doktor	doctor	noun
-11	sınav	exam	noun
-12	ben	I	pron	мин
-12	sen	you	pron	син
-12	o	he, she, it; that	pron	ул
-12	biz	we	pron	без
-12	siz	you (plural or polite)	pron	сез
-12	onlar	they	pron	алар
-12	bu	this	pron	бу
-12	şu	that (near)	pron
-12	evet	yes	expr
-12	hayır	no	expr
-13	baş	head	noun	баш
-13	parmak	finger	noun	бармак
-13	kulak	ear	noun	колак
-13	ağız	mouth	noun	авыз
-13	burun	nose	noun	борын
-13	el	hand	noun	кул
-13	ayak	foot	noun	аяк
-13	kol	arm	noun	кул
-13	kalp	heart (the organ)	noun
-13	diş	tooth	noun	теш
-14	ipek	silk	noun	ефәк
-14	elbise	dress, clothes	noun
-14	gömlek	shirt	noun	күлмәк
-14	pantolon	trousers	noun
-14	ayakkabı	shoes	noun
-14	şapka	hat	noun
-14	ceket	jacket	noun
-14	etek	skirt	noun	итәк
-14	çorap	sock	noun	оек
-14	giymek	to wear, to put on	verb	кию
-15	dağ	mountain	noun	тау
-15	ağaç	tree	noun	агач
-15	orman	forest	noun	урман
-15	çiçek	flower	noun	чәчәк
-15	nehir	river	noun
-15	göl	lake	noun	күл
-15	taş	stone	noun	таш
-15	toprak	soil, earth	noun	туфрак
-15	gökyüzü	sky	noun
-15	güneş	sun	noun	кояш
-16	hava	weather; air	noun	һава
-16	yağmur	rain	noun	яңгыр
-16	kar	snow	noun	кар
-16	rüzgâr	wind	noun	җил
-16	bulut	cloud	noun	болыт
-16	sıcak	hot	adj	эссе
-16	soğuk	cold	adj	салкын
-16	güneşli	sunny	adj
-16	serin	cool	adj
-16	fırtına	storm	noun
-17	kedi	cat	noun	мәче
-17	köpek	dog	noun	эт
-17	eşek	donkey	noun	ишәк
-17	inek	cow	noun	сыер
-17	koyun	sheep	noun	сарык
-17	tavuk	chicken	noun	тавык
-17	keçi	goat	noun	кәҗә
-17	kurt	wolf	noun	бүре
-17	arı	bee	noun	бал корты
-17	kelebek	butterfly	noun	күбәләк
-18	ekmek	bread	noun	икмәк
-18	su	water	noun	су
-18	et	meat	noun	ит
-18	peynir	cheese	noun
-18	yumurta	egg	noun	йомырка
-18	elma	apple	noun	алма
-18	süt	milk	noun	сөт
-18	pilav	pilaf, rice dish	noun
-18	yoğurt	yogurt	noun
-18	kahve	coffee	noun
-19	barış	peace	noun	тынычлык	The peace word of the palace. Every walk ends here.
-19	huzur	peace of mind, calm	noun
-19	sevgi	love	noun	мәхәббәт
-19	dostluk	friendship	noun	дуслык
-19	dost	friend	noun	дус
-19	kardeşlik	brotherhood, sisterhood	noun
-19	umut	hope	noun
-19	sabır	patience	noun	сабыр
-19	şükür	gratitude	noun
-19	gönül	heart (feelings, soul)	noun	күңел
-20	mutlu	happy	adj
-20	üzgün	sad	adj
-20	yorgun	tired	adj
-20	korkmak	to be afraid	verb	курку
-20	sevinç	joy	noun	шатлык
-20	özlem	longing, missing someone	noun
-20	merak	curiosity	noun
-20	kızgın	angry	adj
-20	sakin	calm	adj
-20	heyecan	excitement	noun
-21	gitmek	to go	verb	бару
-21	gelmek	to come	verb	килү
-21	yürümek	to walk	verb	йөрү
-21	koşmak	to run	verb	йөгерү
-21	dönmek	to turn; to return	verb
-21	girmek	to enter	verb	керү
-21	çıkmak	to go out; to climb	verb	чыгу
-21	oturmak	to sit; to live (somewhere)	verb	утыру
-21	kalkmak	to get up	verb	тору
-21	durmak	to stop; to stand	verb	тору
-22	yemek	to eat; food	verb	ашау
-22	içmek	to drink	verb	эчү
-22	uyumak	to sleep	verb	йоклау
-22	uyanmak	to wake up	verb	уяну
-22	çalışmak	to work; to study	verb	эшләү
-22	okumak	to read	verb	уку
-22	yazmak	to write	verb	язу
-22	yapmak	to do, to make	verb	эшләү
-22	vermek	to give	verb	бирү
-22	beklemek	to wait	verb	көтү
-23	bilmek	to know	verb	белү
-23	düşünmek	to think	verb	уйлау
-23	anlamak	to understand	verb	аңлау
-23	öğrenmek	to learn	verb	өйрәнү
-23	söylemek	to say	verb	сөйләү
-23	konuşmak	to speak	verb	сөйләшү
-23	sormak	to ask	verb	сорау
-23	dinlemek	to listen	verb	тыңлау
-23	görmek	to see	verb	күрү
-23	sevmek	to love	verb	ярату
-24	ve	and	conj	һәм
-24	ama	but	conj	ләкин
-24	çünkü	because	conj	чөнки
-24	şimdi	now	adv	хәзер
-24	sonra	later, after	adv	соңыннан
-24	önce	before	adv
-24	her zaman	always	adv	һәрвакыт
-24	bazen	sometimes	adv
-24	hiç	never; at all	adv	һич
-24	belki	maybe	adv	бәлки
-25	yol	road, way	noun	юл
-25	kız	girl; daughter	noun	кыз
-25	yıldız	star	noun	йолдыз
-25	dil	language; tongue	noun	тел
-25	yürek	heart (courage)	noun	йөрәк
-25	gümüş	silver	noun	көмеш
-25	altın	gold	noun	алтын
-25	at	horse	noun	ат
-25	kuş	bird	noun	кош
-25	göz	eye	noun	күз
-26	yirmi	twenty	num	егерме
-26	otuz	thirty	num	утыз
-26	kırk	forty	num	кырык
-26	elli	fifty	num	илле
-26	altmış	sixty	num	алтмыш
-26	yetmiş	seventy	num	җитмеш
-26	seksen	eighty	num	сиксән
-26	doksan	ninety	num	туксан
-26	yüz	hundred; face	num	йөз
-26	bin	thousand	num	мең
+Istanbul 1	merhaba	hello	expr
+Istanbul 1	selam	hi	expr	сәлам
+Istanbul 1	günaydın	good morning	expr
+Istanbul 1	iyi akşamlar	good evening	expr
+Istanbul 1	iyi geceler	good night	expr
+Istanbul 1	hoş geldiniz	welcome	expr		Said by the host. The guest answers "hoş bulduk".
+Istanbul 1	hoş bulduk	glad to be here (answer to "hoş geldiniz")	expr
+Istanbul 1	teşekkür ederim	thank you	expr
+Istanbul 1	lütfen	please	expr
+Istanbul 1	güle güle	goodbye (said by the one who stays)	expr		"Güle güle" = go smiling. The one leaving says "hoşça kal".
+Istanbul 2	bir	one	num
+Istanbul 2	iki	two	num
+Istanbul 2	üç	three	num
+Istanbul 2	dört	four	num
+Istanbul 2	beş	five	num
+Istanbul 2	altı	six	num
+Istanbul 2	yedi	seven	num
+Istanbul 2	sekiz	eight	num
+Istanbul 2	dokuz	nine	num
+Istanbul 2	on	ten	num
+Istanbul 3	çarşı	market, bazaar	noun
+Istanbul 3	para	money	noun
+Istanbul 3	fiyat	price	noun
+Istanbul 3	ucuz	cheap	adj
+Istanbul 3	pahalı	expensive	adj
+Istanbul 3	kaç	how many	pron	ничә
+Istanbul 3	ne kadar	how much	expr
+Istanbul 3	satmak	to sell	verb
+Istanbul 3	almak	to take, to buy	verb
+Istanbul 3	indirim	discount	noun
+Istanbul 4	deniz	sea	noun
+Istanbul 4	vapur	ferry	noun
+Istanbul 4	köprü	bridge	noun
+Istanbul 4	balık	fish	noun	балык
+Istanbul 4	martı	seagull	noun
+Istanbul 4	liman	harbour	noun
+Istanbul 4	gemi	ship	noun
+Istanbul 4	dalga	wave	noun
+Istanbul 4	kıyı	shore	noun
+Istanbul 4	boğaz	strait; throat	noun		İstanbul Boğazı = the Bosphorus. The same word means throat.
+Istanbul 5	kırmızı	red	adj
+Istanbul 5	mavi	blue	adj
+Istanbul 5	yeşil	green	adj
+Istanbul 5	sarı	yellow	adj	сары
+Istanbul 5	beyaz	white	adj
+Istanbul 5	siyah	black	adj
+Istanbul 5	mor	purple	adj
+Istanbul 5	turuncu	orange (colour)	adj
+Istanbul 5	pembe	pink	adj
+Istanbul 5	kahverengi	brown	adj		kahve (coffee) + renk (colour): coffee-coloured.
+Istanbul 6	ne	what	pron
+Istanbul 6	kim	who	pron	кем
+Istanbul 6	nerede	where	pron
+Istanbul 6	ne zaman	when	pron
+Istanbul 6	neden	why	pron
+Istanbul 6	nasıl	how	pron
+Istanbul 6	hangi	which	pron
+Istanbul 6	nereye	where to	pron
+Istanbul 6	nereden	where from	pron
+Istanbul 6	çay	tea	noun	чәй
+Ankara 1	anne	mother	noun
+Ankara 1	baba	father	noun
+Ankara 1	kardeş	brother, sister (sibling)	noun
+Ankara 1	abla	older sister	noun
+Ankara 1	ağabey	older brother	noun		Often said "abi".
+Ankara 1	dede	grandfather	noun
+Ankara 1	nine	grandmother	noun		Also babaanne (father's mother) and anneanne (mother's mother).
+Ankara 1	çocuk	child	noun
+Ankara 1	aile	family	noun	гаилә
+Ankara 1	akraba	relative	noun
+Ankara 2	ev	house, home	noun	өй
+Ankara 2	oda	room	noun
+Ankara 2	mutfak	kitchen	noun
+Ankara 2	kapı	door	noun	капка
+Ankara 2	pencere	window	noun
+Ankara 2	masa	table	noun
+Ankara 2	sandalye	chair	noun
+Ankara 2	yatak	bed	noun
+Ankara 2	banyo	bathroom	noun
+Ankara 2	anahtar	key	noun
+Ankara 3	pazartesi	Monday	noun
+Ankara 3	salı	Tuesday	noun
+Ankara 3	çarşamba	Wednesday	noun
+Ankara 3	perşembe	Thursday	noun
+Ankara 3	cuma	Friday	noun	җомга
+Ankara 3	cumartesi	Saturday	noun
+Ankara 3	pazar	Sunday	noun		The same word means market: Sunday was market day.
+Ankara 3	gün	day	noun	көн
+Ankara 3	hafta	week	noun	атна
+Ankara 3	bugün	today	adv	бүген
+Ankara 4	ilkbahar	spring	noun
+Ankara 4	yaz	summer	noun	җәй
+Ankara 4	sonbahar	autumn	noun
+Ankara 4	kış	winter	noun	кыш
+Ankara 4	yıl	year	noun	ел
+Ankara 4	ay	month; moon	noun	ай
+Ankara 4	dün	yesterday	adv
+Ankara 4	yarın	tomorrow	adv
+Ankara 4	sabah	morning	noun
+Ankara 4	akşam	evening	noun	кич
+Ankara 5	okul	school	noun
+Ankara 5	öğretmen	teacher	noun
+Ankara 5	öğrenci	student	noun
+Ankara 5	kitap	book	noun	китап
+Ankara 5	kalem	pen, pencil	noun	каләм
+Ankara 5	defter	notebook	noun	дәфтәр
+Ankara 5	ders	lesson	noun	дәрес
+Ankara 5	iş	work, job	noun	эш
+Ankara 5	doktor	doctor	noun
+Ankara 5	sınav	exam	noun
+Ankara 6	ben	I	pron	мин
+Ankara 6	sen	you	pron	син
+Ankara 6	o	he, she, it; that	pron	ул
+Ankara 6	biz	we	pron	без
+Ankara 6	siz	you (plural or polite)	pron	сез
+Ankara 6	onlar	they	pron	алар
+Ankara 6	bu	this	pron	бу
+Ankara 6	şu	that (near)	pron
+Ankara 6	evet	yes	expr
+Ankara 6	hayır	no	expr
+Bursa 1	baş	head	noun	баш
+Bursa 1	parmak	finger	noun	бармак
+Bursa 1	kulak	ear	noun	колак
+Bursa 1	ağız	mouth	noun	авыз
+Bursa 1	burun	nose	noun	борын
+Bursa 1	el	hand	noun	кул
+Bursa 1	ayak	foot	noun	аяк
+Bursa 1	kol	arm	noun	кул
+Bursa 1	kalp	heart (the organ)	noun
+Bursa 1	diş	tooth	noun	теш
+Bursa 2	ipek	silk	noun	ефәк
+Bursa 2	elbise	dress, clothes	noun
+Bursa 2	gömlek	shirt	noun	күлмәк
+Bursa 2	pantolon	trousers	noun
+Bursa 2	ayakkabı	shoes	noun
+Bursa 2	şapka	hat	noun
+Bursa 2	ceket	jacket	noun
+Bursa 2	etek	skirt	noun	итәк
+Bursa 2	çorap	sock	noun	оек
+Bursa 2	giymek	to wear, to put on	verb	кию
+Bursa 3	dağ	mountain	noun	тау
+Bursa 3	ağaç	tree	noun	агач
+Bursa 3	orman	forest	noun	урман
+Bursa 3	çiçek	flower	noun	чәчәк
+Bursa 3	nehir	river	noun
+Bursa 3	göl	lake	noun	күл
+Bursa 3	taş	stone	noun	таш
+Bursa 3	toprak	soil, earth	noun	туфрак
+Bursa 3	gökyüzü	sky	noun
+Bursa 3	güneş	sun	noun	кояш
+Bursa 4	hava	weather; air	noun	һава
+Bursa 4	yağmur	rain	noun	яңгыр
+Bursa 4	kar	snow	noun	кар
+Bursa 4	rüzgâr	wind	noun	җил
+Bursa 4	bulut	cloud	noun	болыт
+Bursa 4	sıcak	hot	adj	эссе
+Bursa 4	soğuk	cold	adj	салкын
+Bursa 4	güneşli	sunny	adj
+Bursa 4	serin	cool	adj
+Bursa 4	fırtına	storm	noun
+Bursa 5	kedi	cat	noun	мәче
+Bursa 5	köpek	dog	noun	эт
+Bursa 5	eşek	donkey	noun	ишәк
+Bursa 5	inek	cow	noun	сыер
+Bursa 5	koyun	sheep	noun	сарык
+Bursa 5	tavuk	chicken	noun	тавык
+Bursa 5	keçi	goat	noun	кәҗә
+Bursa 5	kurt	wolf	noun	бүре
+Bursa 5	arı	bee	noun	бал корты
+Bursa 5	kelebek	butterfly	noun	күбәләк
+Bursa 6	ekmek	bread	noun	икмәк
+Bursa 6	su	water	noun	су
+Bursa 6	et	meat	noun	ит
+Bursa 6	peynir	cheese	noun
+Bursa 6	yumurta	egg	noun	йомырка
+Bursa 6	elma	apple	noun	алма
+Bursa 6	süt	milk	noun	сөт
+Bursa 6	pilav	pilaf, rice dish	noun
+Bursa 6	yoğurt	yogurt	noun
+Bursa 6	kahve	coffee	noun
+Konya 1	barış	peace	noun	тынычлык	The peace word of the palace. Every walk ends here.
+Konya 1	huzur	peace of mind, calm	noun
+Konya 1	sevgi	love	noun	мәхәббәт
+Konya 1	dostluk	friendship	noun	дуслык
+Konya 1	dost	friend	noun	дус
+Konya 1	kardeşlik	brotherhood, sisterhood	noun
+Konya 1	umut	hope	noun
+Konya 1	sabır	patience	noun	сабыр
+Konya 1	şükür	gratitude	noun
+Konya 1	gönül	heart (feelings, soul)	noun	күңел
+Konya 2	mutlu	happy	adj
+Konya 2	üzgün	sad	adj
+Konya 2	yorgun	tired	adj
+Konya 2	korkmak	to be afraid	verb	курку
+Konya 2	sevinç	joy	noun	шатлык
+Konya 2	özlem	longing, missing someone	noun
+Konya 2	merak	curiosity	noun
+Konya 2	kızgın	angry	adj
+Konya 2	sakin	calm	adj
+Konya 2	heyecan	excitement	noun
+Konya 3	gitmek	to go	verb	бару
+Konya 3	gelmek	to come	verb	килү
+Konya 3	yürümek	to walk	verb	йөрү
+Konya 3	koşmak	to run	verb	йөгерү
+Konya 3	dönmek	to turn; to return	verb
+Konya 3	girmek	to enter	verb	керү
+Konya 3	çıkmak	to go out; to climb	verb	чыгу
+Konya 3	oturmak	to sit; to live (somewhere)	verb	утыру
+Konya 3	kalkmak	to get up	verb	тору
+Konya 3	durmak	to stop; to stand	verb	тору
+Konya 4	yemek	to eat; food	verb	ашау
+Konya 4	içmek	to drink	verb	эчү
+Konya 4	uyumak	to sleep	verb	йоклау
+Konya 4	uyanmak	to wake up	verb	уяну
+Konya 4	çalışmak	to work; to study	verb	эшләү
+Konya 4	okumak	to read	verb	уку
+Konya 4	yazmak	to write	verb	язу
+Konya 4	yapmak	to do, to make	verb	эшләү
+Konya 4	vermek	to give	verb	бирү
+Konya 4	beklemek	to wait	verb	көтү
+Konya 5	bilmek	to know	verb	белү
+Konya 5	düşünmek	to think	verb	уйлау
+Konya 5	anlamak	to understand	verb	аңлау
+Konya 5	öğrenmek	to learn	verb	өйрәнү
+Konya 5	söylemek	to say	verb	сөйләү
+Konya 5	konuşmak	to speak	verb	сөйләшү
+Konya 5	sormak	to ask	verb	сорау
+Konya 5	dinlemek	to listen	verb	тыңлау
+Konya 5	görmek	to see	verb	күрү
+Konya 5	sevmek	to love	verb	ярату
+Konya 6	ve	and	conj	һәм
+Konya 6	ama	but	conj	ләкин
+Konya 6	çünkü	because	conj	чөнки
+Konya 6	şimdi	now	adv	хәзер
+Konya 6	sonra	later, after	adv	соңыннан
+Konya 6	önce	before	adv
+Konya 6	her zaman	always	adv	һәрвакыт
+Konya 6	bazen	sometimes	adv
+Konya 6	hiç	never; at all	adv	һич
+Konya 6	belki	maybe	adv	бәлки
+Kazan 1	yol	road, way	noun	юл
+Kazan 1	kız	girl; daughter	noun	кыз
+Kazan 1	yıldız	star	noun	йолдыз
+Kazan 1	dil	language; tongue	noun	тел
+Kazan 1	yürek	heart (courage)	noun	йөрәк
+Kazan 1	gümüş	silver	noun	көмеш
+Kazan 1	altın	gold	noun	алтын
+Kazan 1	at	horse	noun	ат
+Kazan 1	kuş	bird	noun	кош
+Kazan 1	göz	eye	noun	күз
+Kazan 2	yirmi	twenty	num	егерме
+Kazan 2	otuz	thirty	num	утыз
+Kazan 2	kırk	forty	num	кырык
+Kazan 2	elli	fifty	num	илле
+Kazan 2	altmış	sixty	num	алтмыш
+Kazan 2	yetmiş	seventy	num	җитмеш
+Kazan 2	seksen	eighty	num	сиксән
+Kazan 2	doksan	ninety	num	туксан
+Kazan 2	yüz	hundred; face	num	йөз
+Kazan 2	bin	thousand	num	мең
+Kocaeli 1	fabrika	factory	noun	фабрика
+Kocaeli 1	işçi	worker	noun	эшче
+Kocaeli 1	maaş	salary, wages	noun
+Kocaeli 1	tren	train	noun	-
+Kocaeli 1	araba	car	noun
+Kocaeli 1	otobüs	bus	noun	автобус
+Kocaeli 1	istasyon	station	noun
+Kocaeli 1	bilet	ticket	noun	билет
+Kocaeli 1	yolcu	passenger, traveller	noun	юлчы
+Kocaeli 1	şoför	driver	noun
+Kocaeli 2	deprem	earthquake	noun
+Kocaeli 2	yardım	help	noun	ярдәм
+Kocaeli 2	kurtarmak	to rescue, to save	verb	коткару
+Kocaeli 2	komşu	neighbour	noun	күрше
+Kocaeli 2	çadır	tent	noun	чатыр
+Kocaeli 2	yeniden	again, anew	adv
+Kocaeli 2	inşa etmek	to build	verb
+Kocaeli 2	güvenli	safe	adj
+Kocaeli 2	dayanışma	solidarity	noun
+Kocaeli 2	geçmiş olsun	get well soon; sorry for your trouble	expr		Said to anyone who has been ill or through a hardship: "may it be past".
+Troy 1	efsane	legend	noun
+Troy 1	hikâye	story	noun	хикәя
+Troy 1	tahta	wood; wooden	noun	такта
+Troy 1	kahraman	hero	noun	каһарман
+Troy 1	şair	poet	noun	шагыйрь
+Troy 1	kral	king	noun
+Troy 1	kraliçe	queen	noun
+Troy 1	tanrı	god	noun	тәңре
+Troy 1	savaş	war	noun	сугыш
+Troy 1	ateşkes	ceasefire	noun		ateş (fire) + kes (cut): the fire is cut. The war word is always followed by this one.
+Troy 2	eski	old (things)	adj	иске
+Troy 2	yeni	new	adj	яңа
+Troy 2	tarih	history; date	noun	тарих
+Troy 2	duvar	wall	noun	дивар
+Troy 2	kazı	excavation, dig	noun
+Troy 2	kalıntı	ruins, remains	noun
+Troy 2	müze	museum	noun	музей
+Troy 2	yüzyıl	century	noun
+Troy 2	geçmiş	the past	noun
+Troy 2	gelecek	the future	noun
+Izmir 1	saat	hour; clock	noun	сәгать
+Izmir 1	dakika	minute	noun
+Izmir 1	buçuk	half (past the hour)	num		Saat iki buçuk = half past two.
+Izmir 1	çeyrek	quarter	num	-
+Izmir 1	erken	early	adv	иртә
+Izmir 1	geç	late	adv
+Izmir 1	öğle	noon	noun
+Izmir 1	gece	night	noun	төн
+Izmir 1	zaman	time	noun	заман
+Izmir 1	randevu	appointment	noun
+Izmir 2	yürüyüş	a walk, a stroll	noun
+Izmir 2	gün batımı	sunset	noun
+Izmir 2	bisiklet	bicycle	noun	велосипед
+Izmir 2	park	park	noun	парк
+Izmir 2	dondurma	ice cream	noun
+Izmir 2	müzik	music	noun	музыка
+Izmir 2	dans	dance	noun	-
+Izmir 2	arkadaş	friend	noun	иптәш
+Izmir 2	tatil	holiday	noun
+Izmir 2	deniz kenarı	seaside	noun		İzmir people call their seaside promenade the Kordon.
+Izmir 3	dükkân	shop	noun	кибет
+Izmir 3	satıcı	seller	noun
+Izmir 3	müşteri	customer	noun
+Izmir 3	torba	bag	noun
+Izmir 3	kilo	kilo	noun	кило
+Izmir 3	taze	fresh	adj
+Izmir 3	zeytin	olive	noun	зәйтүн
+Izmir 3	üzüm	grape	noun	йөзем
+Izmir 3	incir	fig	noun	инҗир
+Izmir 3	pazarlık	bargaining	noun
+Trabzon 1	yayla	high summer pasture	noun
+Trabzon 1	sis	fog	noun
+Trabzon 1	fındık	hazelnut	noun
+Trabzon 1	hamsi	anchovy	noun
+Trabzon 1	tepe	hill	noun	тау
+Trabzon 1	dere	stream	noun
+Trabzon 1	köy	village	noun	авыл
+Trabzon 1	kemençe	kemenche (Black Sea fiddle)	noun
+Trabzon 1	horon	horon (Black Sea circle dance)	noun
+Trabzon 1	yeşillik	greenery	noun
+Trabzon 2	manastır	monastery	noun
+Trabzon 2	kaya	rock, cliff face	noun	кыя
+Trabzon 2	uçurum	cliff, precipice	noun
+Trabzon 2	mum	candle	noun	-
+Trabzon 2	sessizlik	silence	noun	тынлык
+Trabzon 2	dua	prayer	noun	дога
+Trabzon 2	inanç	faith, belief	noun
+Trabzon 2	saygı	respect	noun
+Trabzon 2	merdiven	stairs, ladder	noun
+Trabzon 2	vadi	valley	noun	-
+Batman 1	baraj	dam	noun
+Batman 1	mağara	cave	noun	мәгарә
+Batman 1	taşımak	to carry, to move	verb	ташу
+Batman 1	göç	migration, moving away	noun	күч
+Batman 1	hatıra	keepsake, memory	noun	хатирә
+Batman 1	kaybetmek	to lose	verb
+Batman 1	korumak	to protect	verb	саклау
+Batman 1	sel	flood	noun
+Batman 1	yükselmek	to rise	verb
+Batman 1	anı	a memory (of a moment)	noun
+Batman 2	petrol	oil, petroleum	noun	нефть
+Batman 2	Türkçe	Turkish (language)	noun
+Batman 2	Kürtçe	Kurdish (language)	noun
+Batman 2	Arapça	Arabic (language)	noun
+Batman 2	misafir	guest	noun	кунак
+Batman 2	misafirperverlik	hospitality	noun
+Batman 2	kilim	kilim, woven rug	noun
+Batman 2	bahçe	garden	noun	бакча
+Batman 2	nar	pomegranate	noun	анар
+Batman 2	dut	mulberry	noun	тут
+Sinop 1	fıçı	barrel	noun
+Sinop 1	fener	lantern	noun
+Sinop 1	sade	simple, plain	adj	гади
+Sinop 1	özgür	free	adj
+Sinop 1	mutluluk	happiness	noun	бәхет
+Sinop 1	yeterli	enough	adj
+Sinop 1	gölge	shade, shadow	noun	күләгә
+Sinop 1	dürüst	honest	adj
+Sinop 1	insan	human being, person	noun	кеше
+Sinop 1	akıl	reason, mind	noun	акыл
+Sinop 2	deniz feneri	lighthouse	noun	маяк
+Sinop 2	ışık	light	noun	яктылык
+Sinop 2	karanlık	darkness	noun	караңгылык
+Sinop 2	ufuk	horizon	noun	офык
+Sinop 2	kuzey	north	noun	төньяк
+Sinop 2	güney	south	noun	көньяк
+Sinop 2	doğu	east	noun	көнчыгыш
+Sinop 2	batı	west	noun	көнбатыш
+Sinop 2	yön	direction	noun	юнәлеш
+Sinop 2	pusula	compass	noun
+Sinop 3	sulh	peace (formal, older word)	noun		Atatürk's saying: "Yurtta sulh, cihanda sulh" (peace at home, peace in the world).
+Sinop 3	uzlaşma	reconciliation, agreement	noun
+Sinop 3	affetmek	to forgive	verb
+Sinop 3	barışmak	to make peace, to make up	verb
+Sinop 3	el ele	hand in hand	expr
+Sinop 3	birlikte	together	adv	бергә
+Sinop 3	sonsuz	endless	adj
+Sinop 3	söz	promise; word	noun	сүз
+Sinop 3	kucaklamak	to embrace	verb
+Sinop 3	gül	rose	noun	гөл	The last word of the walk, and the palace's codename: Gül.
