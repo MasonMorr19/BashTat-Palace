@@ -45,7 +45,9 @@ the language most of it was in.
 | BA | `AigizK/GigaAM-Bashkir-CV25-ONNX` INT8 | MIT | WER 7.8% on Common Voice 25 test |
 | TT | `AigizK/wav2vec2-large-mms-1b-tatar-v2` (only with `--tatar`) | CC-BY-NC-4.0 | WER 10.3% (eval set not named) |
 | TL / TR | `Systran/faster-whisper-small` (`--lang tl` / `--lang tr`), one language, no judge | MIT | Whisper small; weaker than the GigaAM models, fine for clear speech |
+| TL / TR, better | `mobiuslabsgmbh/faster-whisper-large-v3-turbo` (`--whisper-model large-v3-turbo`, ~1.6 GB) | MIT | more accurate than small, but ~6x slower than real time on the laptop: for recordings |
 | English | `facebook/nllb-200-distilled-600M` (`--translate nllb`, default) | CC-BY-NC-4.0 | knows Bashkir, Tatar, Russian, Tagalog, Turkish |
+| English, better | `facebook/nllb-200-distilled-1.3B` (`--translate nllb-1.3b`, ~5.5 GB) | CC-BY-NC-4.0 | better Bashkir English, about twice as slow |
 | (BA fallback) | `gigaam-multilingual-ctc` + the Kazakh→Bashkir corrector from [Turkic-Languages-Audio-to-Text-Transcription](https://github.com/MasonMorr19/Turkic-Languages-Audio-to-Text-Transcription) | MIT | used only if the Bashkir model is missing |
 
 Those scores are for clean read speech. TV (music under the voice, two people
@@ -58,6 +60,7 @@ test measures.
 py -m pip install -r tools/live_subs/requirements.txt
 py tools/live_subs/live_subs.py --download          # once, about 0.5 GB
 py tools/live_subs/live_subs.py --download-translator   # once, about 2.5 GB (English line)
+py tools/live_subs/live_subs.py --download-translator --translate nllb-1.3b   # the better one, 5.5 GB
 
 py tools/live_subs/live_subs.py --loopback --prior ba         # caption VLC's sound
 py tools/live_subs/live_subs.py --mic --prior ba              # the microphone hears the speakers
@@ -132,7 +135,20 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
   Tagalog, Turkish. `--out` picks another folder.
 * **Tagalog and Turkish**: the GigaAM engines don't know them, so `--lang tl`
   or `--lang tr` uses faster-whisper "small" with the language fixed: no
-  language judging, just captions in that language plus English.
+  language judging, just captions in that language plus English. "small" keeps
+  up live. `--whisper-model large-v3-turbo` is more accurate but on the laptop
+  takes ~37 s per 6 s of speech, so use it on a recording (`--file`,
+  `--youtube --ahead`) left to run.
+
+Laptop comparison, 2026-12-13 (Diwa Tagalog clips; Bashkir palace lines):
+
+| | small / NLLB 600M | turbo / NLLB 1.3B |
+|---|---|---|
+| "namatay si Quezon noong 1944…" | "Kezon noong 1,000, siya na daan at 4 naputapat…" | "Quezon noong 1144…" (only the year wrong) |
+| Whisper time per 6 s clip | ~7.7 s | ~38 s |
+| "…башҡорт уҡсылары полкының әләме" | "Regiment of Barshigs" | "Flag of the … Bashkir Archery Regiment" |
+| "кешеләр тәндәр менән түгел ә изге эштәре менән…" | "men who live forever by good works…" | "people live forever by doing good works, not by living in the flesh" |
+| NLLB time per line | 3.2 s | 5.8 s |
 * If the CPU falls behind, the oldest pieces are skipped so captions stay live,
   and the count is printed at the end.
 

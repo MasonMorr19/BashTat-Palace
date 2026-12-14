@@ -529,5 +529,15 @@ class PacedTest(unittest.TestCase):
         self.assertEqual(slept, [])
 
 
+class BiggerModelsTest(unittest.TestCase):
+    """The bigger translator and Whisper are options; the light ones stay the default."""
+
+    def test_translator_choices(self):
+        import translate
+        self.assertEqual(translate.NLLB_MODELS["nllb"], "facebook/nllb-200-distilled-600M")
+        self.assertEqual(translate.NLLB_MODELS["nllb-1.3b"], "facebook/nllb-200-distilled-1.3B")
+        self.assertIsNone(translate.make_translator("none"))
+
+
 if __name__ == "__main__":
     unittest.main()
