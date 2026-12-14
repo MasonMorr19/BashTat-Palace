@@ -211,9 +211,25 @@ def places():
     return {"bashkir": bak, "tatar": tat}
 
 
+def open_data(palace):
+    """Open lexicon + example sentences (tools/import_open.py), compact for the page:
+    entries [w, en, pos, src], sentences [t, en, url], sources {key: {name, licence, url}}."""
+    lex = read_opt(ROOT / "app" / "data" / palace / "lexicon.json")
+    ex = read_opt(ROOT / "app" / "data" / palace / "examples.json")
+    sources = {**lex.get("sources", {}), **ex.get("sources", {})}
+    return {"entries": [[e["w"], e["en"], e.get("pos", ""), e["src"]] for e in lex.get("entries", [])],
+            "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"]] for x in ex.get("sentences", [])],
+            "sources": sources}
+
+
+def read_opt(path):
+    return read(path) if path.is_file() else {}
+
+
 def build():
     data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()], "verblab": verblab(), "tv": tv(),
-            "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX}}
+            "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
+            "open": {p: open_data(p) for p in CLIP_INDEX}}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from both palaces. Do not edit by hand.\n" \
