@@ -1,0 +1,221 @@
+{
+ "about": "Pook: small real places inside a wing of the Tatar palace, each with three rooms (Керү entrance, Үзәк centre, Күренеш view). Hand-kept. Facts are short, in our own words, with sources; coordinates only where a source gives them. 'unsure' marks what still needs checking. Where a place has a history of conquest, its last room ends on a peace word.",
+ "pook": [
+  {
+   "id": "kazan_kremlin",
+   "locus": "Landmarks",
+   "name": "Казан Кремле",
+   "en": "Kazan Kremlin",
+   "kind": "fortress",
+   "lat": 55.7995,
+   "lon": 49.1065,
+   "facts": [
+    "A UNESCO World Heritage Site since 2000: the only surviving Tatar fortress in Russia that still shows its old town plan.",
+    "The Qol Şärif mosque is new, built on the site of a mosque destroyed in 1552; the leaning Söyembikä tower is about 57 m tall."
+   ],
+   "sources": [
+    "https://whc.unesco.org/en/list/980",
+    "https://www.themoscowtimes.com/2018/06/01/4-of-kazans-must-see-sights-a61906"
+   ],
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "манара",
+     "en": "tower, minaret",
+     "sentence": "Монда манара бар.",
+     "sentence_en": "There is a tower here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "мәчет",
+     "en": "mosque",
+     "sentence": "Монда мәчет бар.",
+     "sentence_en": "There is a mosque here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "тарих",
+     "en": "history",
+     "sentence": "Монда тарих бар.",
+     "sentence_en": "There is history here."
+    }
+   ]
+  },
+  {
+   "id": "kazan_old_quarter",
+   "locus": "Landmarks",
+   "name": "Иске Татар бистәсе",
+   "en": "Old Tatar Quarter",
+   "kind": "quarter",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Grew on the shore of Lake Kaban after 1552, when Tatars were moved outside the city walls.",
+    "Its Märcani mosque (1770) was the first stone mosque built there, after Catherine II's visit of 1767."
+   ],
+   "sources": [
+    "https://www.advantour.com/russia/kazan/staro-tatarskaya-sloboda.htm",
+    "https://www.themoscowtimes.com/2018/06/01/4-of-kazans-must-see-sights-a61906"
+   ],
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "урам",
+     "en": "street",
+     "sentence": "Монда урам бар.",
+     "sentence_en": "There is a street here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "күл",
+     "en": "lake",
+     "sentence": "Монда күл бар.",
+     "sentence_en": "There is a lake here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "бакча",
+     "en": "garden",
+     "sentence": "Монда бакча бар.",
+     "sentence_en": "There is a garden here."
+    }
+   ]
+  },
+  {
+   "id": "bolgar",
+   "locus": "Cities & water",
+   "name": "Болгар",
+   "en": "Bolgar",
+   "kind": "ancient city",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A city of the Volga Bulgars on the Volga, south of where the Kama joins it; a UNESCO World Heritage Site since 2014.",
+    "It recalls the year 922, when the Volga Bulgars adopted Islam; it was also the first capital of the Golden Horde in the 13th century."
+   ],
+   "sources": [
+    "https://whc.unesco.org/en/list/981"
+   ],
+   "unsure": "one source so far; coordinates still to add",
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "тарих",
+     "en": "history",
+     "sentence": "Монда тарих бар.",
+     "sentence_en": "There is history here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "елга",
+     "en": "river",
+     "sentence": "Монда елга бар.",
+     "sentence_en": "There is a river here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "таш",
+     "en": "stone",
+     "sentence": "Монда таш бар.",
+     "sentence_en": "There is stone here."
+    }
+   ]
+  },
+  {
+   "id": "sviyazhsk",
+   "locus": "Cities & water",
+   "name": "Зөя",
+   "en": "Sviyazhsk island",
+   "kind": "island town",
+   "lat": 55.7703,
+   "lon": 48.6528,
+   "facts": [
+    "A town-island where the Volga, Sviyaga and Shchuka rivers meet, founded in 1551 as an outpost against the Kazan Khanate.",
+    "Its Assumption Cathedral and Monastery, with rare frescoes, became a UNESCO World Heritage Site in 2017."
+   ],
+   "sources": [
+    "https://whc.unesco.org/en/list/1525"
+   ],
+   "unsure": "one source so far",
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "елга",
+     "en": "river",
+     "sentence": "Монда елга бар.",
+     "sentence_en": "There is a river here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "су",
+     "en": "water",
+     "sentence": "Монда су бар.",
+     "sentence_en": "There is water here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "тынычлык",
+     "en": "peace, calm",
+     "sentence": "Монда тынычлык бар.",
+     "sentence_en": "There is peace here."
+    }
+   ]
+  },
+  {
+   "id": "yelabuga_fort",
+   "locus": "Cities & water",
+   "name": "Алабуга каласы",
+   "en": "Devil's hillfort, Yelabuga",
+   "kind": "hillfort",
+   "lat": null,
+   "lon": null,
+   "unsure": "Tatar name: check; it is also called Шайтан каласы",
+   "facts": [
+    "On a high bank where the Toima joins the Kama, above the town of Yelabuga.",
+    "Its surviving stone tower goes back to the Volga Bulgars and was restored in the 1860s."
+   ],
+   "sources": [
+    "https://geomerid.com/en/place/devil-s-hillfort-elabuga-dostoprimechatelnosti/overview",
+    "https://www.rbth.com/articles/2011/03/30/elabuga_merchant_gem_on_the_kama_river_12344"
+   ],
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "тау",
+     "en": "mountain, hill",
+     "sentence": "Монда тау бар.",
+     "sentence_en": "There is a mountain here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "елга",
+     "en": "river",
+     "sentence": "Монда елга бар.",
+     "sentence_en": "There is a river here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "манара",
+     "en": "tower, minaret",
+     "sentence": "Монда манара бар.",
+     "sentence_en": "There is a tower here."
+    }
+   ]
+  }
+ ]
+}

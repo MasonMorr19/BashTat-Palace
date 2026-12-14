@@ -84,7 +84,27 @@
       h += '<div class="wing" data-station="' + esc(s.id) + '"><h3>' + (lit[s.id] ? "🏮 " : "") + esc(s.title) + "</h3><p>" +
         s.words.length + " words</p></div>";
     });
-    return h + "</div>";
+    return h + "</div>" + viewPook(w);
+  }
+
+  // 🏡 Pook: small real places inside this locus, each with three rooms (entrance, centre, view)
+  function viewPook(w) {
+    if (!w.pook || !w.pook.length) return "";
+    var h = "<h3>🏡 Places within " + esc(w.name.split(" – ")[0]) + "</h3>";
+    w.pook.forEach(function (x) {
+      h += '<div class="pook"><h4><button class="cell" data-say="' + esc(x.name) + '">' + esc(x.name) + "</button> " + esc(x.en) +
+        ' <span class="meta">' + esc(x.kind) + "</span></h4>" +
+        "<ul>" + x.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
+        '<table class="rooms"><tr><th>Room</th><th>Word</th><th>Say it here</th></tr>' + x.rooms.map(function (r) {
+          return "<tr><td>" + esc(r.room) + ' <span class="meta">' + esc(r.room_en) + "</span></td>" +
+            '<td><button class="cell" data-say="' + esc(r.word) + '">' + esc(r.word) + '</button> <span class="en">' + esc(r.en) + "</span></td>" +
+            '<td><button class="cell" data-say="' + esc(r.sentence) + '">' + esc(r.sentence) + '</button> <span class="en">' + esc(r.sentence_en) + "</span></td></tr>";
+        }).join("") + "</table>" +
+        (x.unsure ? '<p class="meta">To check: ' + esc(x.unsure) + "</p>" : "") +
+        '<p class="meta">Sources: ' + x.sources.map(function (u, i) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (i + 1) + "</a>"; }).join(" · ") +
+        (x.lat == null ? " · not on the map yet (no checked coordinates)" : "") + "</p></div>";
+    });
+    return h;
   }
 
   function viewStation(p, w, s) {
@@ -574,11 +594,14 @@
     }).join("");
     if (ent.length) h += "<h3>Dictionary</h3>" + ent.slice(0, 80).map(function (e) {
       return '<div class="drow"><button class="cell" data-say="' + esc(e[0]) + '">' + esc(e[0]) + '</button> <span class="en">' + esc(e[1]) + "</span>" +
-        (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") + ' <span class="chip">' + esc(src(e[3])) + "</span></div>";
+        (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") +
+        (e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin; not checked yet">via ' +
+          (p.id === "tatar" ? "Bashkir" : "Tatar") + " twin " + esc(e[4]) + "</span>" : ' <span class="chip">' + esc(src(e[3])) + "</span>") + "</div>";
     }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
     if (sen.length) h += "<h3>Example sentences</h3>" + sen.slice(0, 30).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
-        (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : "") + "</div></div>";
+        (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : ' <span class="meta">' + esc(src(x[3])) + "</span>") + "</div>" +
+        (x[4] ? '<div class="meta">' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin: <span lang="' + (p.id === "tatar" ? "ba" : "tt") + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
     }).join("");
     if (q && !own.length && !ent.length && !sen.length) h += '<p class="meta">Nothing found for “' + esc(state.dq) + "”.</p>";
     var cred = Object.keys(o.sources).map(function (k) { var s = o.sources[k];

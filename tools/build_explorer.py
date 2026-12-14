@@ -109,11 +109,25 @@ def bashkir():
         wings.append({
             "id": loc["id"], "name": loc.get("display_name", name), "symbol": loc.get("symbol", ""),
             "about": desc.get("long") or desc.get("short", ""), "stations": stations,
+            "pook": [x for x in pook("bashkir") if x["locus"] == loc["id"]],
         })
     return {
         "id": "bashkir", "name": "Bashkir palace", "native": "Башҡорт",
         "clipBase": BAK_AUDIO, "wings": wings,
     }
+
+
+def pook(palace):
+    """Pook (small real places inside a locus, three rooms each) from app/data/<palace>/pook.json."""
+    clips = read_opt(ROOT / CLIP_INDEX[palace] / "index.json") if palace in CLIP_INDEX else {}
+    out = []
+    for x in read_opt(ROOT / "app" / "data" / palace / "pook.json").get("pook", []):
+        rooms = [{**r, "beats": beats(r["word"]),
+                  "clip": clip_key(r["word"]) if clip_key(r["word"]) in clips else "",
+                  "sclip": clip_key(r["sentence"]) if clip_key(r["sentence"]) in clips else ""}
+                 for r in x["rooms"]]
+        out.append({**x, "rooms": rooms})
+    return out
 
 
 def tatar():
@@ -135,7 +149,7 @@ def tatar():
         zone = s.get("zone", "Other")
         if zone not in wings:
             wings[zone] = {"id": "zone_" + clip_key(zone)[:8], "name": zone, "symbol": "", "about": "",
-                           "stations": []}
+                           "stations": [], "pook": [x for x in pook("tatar") if x["locus"] == zone]}
             order.append(zone)
         wings[zone]["stations"].append({
             "id": s["id"], "title": f'{s["locus"]} · {s.get("locus_en", "")}',
@@ -208,17 +222,48 @@ def places():
             "note": c.get("description") or c.get("type", "")}
            for c in geo.get("cities", []) + geo.get("landmarks", []) if "lat" in c and "lon" in c]
     tat = read(ROOT / "app" / "data" / "tatar" / "places.json")["places"]
+    for pal, pts in (("bashkir", bak), ("tatar", tat)):
+        pts += [{"name": x["en"], "native": x["name"], "lat": x["lat"], "lon": x["lon"], "kind": "pook",
+                 "icon": "🏡", "note": " ".join(x["facts"][:1])} for x in pook(pal) if x.get("lat") is not None]
     return {"bashkir": bak, "tatar": tat}
+
+
+OTHER = {"bashkir": "tatar", "tatar": "bashkir"}
+
+
+def glosses(palace):
+    """English meanings we already hold for a palace's words: open lexicon + the palace's own words."""
+    out = {}
+    for e in read_opt(ROOT / "app" / "data" / palace / "lexicon.json").get("entries", []):
+        out.setdefault(e["w"].lower(), e["en"])
+    for w in read_opt(ROOT / "app" / "data" / palace / "words.json") or []:
+        if w.get("english"):
+            out.setdefault(norm(w["bashkir"]).lower(), w["english"])
+    return out
 
 
 def open_data(palace):
     """Open lexicon + example sentences (tools/import_open.py), compact for the page:
-    entries [w, en, pos, src], sentences [t, en, url], sources {key: {name, licence, url}}."""
+    entries [w, en, pos, src, via], sentences [t, en, url, src, twin], sources {key: {name, licence, url}}.
+    Words that only the OTHER palace has a meaning for borrow it through their Apertium twin
+    (src "twin", via = the twin word), marked unchecked on the page."""
     lex = read_opt(ROOT / "app" / "data" / palace / "lexicon.json")
     ex = read_opt(ROOT / "app" / "data" / palace / "examples.json")
+    twins = read_opt(ROOT / "app" / "data" / "net" / "twins.json")
     sources = {**lex.get("sources", {}), **ex.get("sources", {})}
-    return {"entries": [[e["w"], e["en"], e.get("pos", ""), e["src"]] for e in lex.get("entries", [])],
-            "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"]] for x in ex.get("sentences", [])],
+    entries = [[e["w"], e["en"], e.get("pos", ""), e["src"], ""] for e in lex.get("entries", [])]
+    have = {e[0].lower() for e in entries} | set(glosses(palace))
+    other = glosses(OTHER[palace])
+    side = 0 if palace == "tatar" else 1
+    for pair in twins.get("pairs", []):
+        mine, theirs, pos = pair[side], pair[1 - side], pair[2]
+        if mine.lower() not in have and theirs.lower() in other:
+            entries.append([mine, other[theirs.lower()], pos, "twin", theirs])
+            have.add(mine.lower())
+    if twins and any(e[3] == "twin" for e in entries):
+        sources["twin"] = twins["source"]
+    return {"entries": entries,
+            "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
             "sources": sources}
 
 

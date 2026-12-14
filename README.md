@@ -232,10 +232,19 @@ The browser app has a **📖 Dictionary** tab in both palaces. A search shows yo
 | Google SMOL / GATITOS | about 4,000 English to Bashkir words and phrases | CC BY 4.0 |
 | Wiktionary via kaikki.org | Bashkir and Tatar entries with part of speech | CC BY-SA 4.0 |
 | Tatoeba | Bashkir and Tatar sentences with English translations (each links back) | CC BY 2.0 FR |
+| FLORES+ (gated: accept its terms on Hugging Face once) | 1,635 Bashkir and 1,643 Tatar sentences (dev + devtest), the same line in Bashkir, Tatar and English; each shows its twin. Peace first: news lines about killing, bombs or war are left out (`calm()` in the import) | CC BY-SA 4.0 |
 
-Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
+Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`, `open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
 
 ## Bashkir clips with your voice rules
 
 `tools/bashkir_voice/rerecord_bak.py` re-records the 1,475 Bashkir palace clips with the two rules the Tatar clips already follow: **crisp endings** (a single word in beats, ба-тыр, plus 0.3 s of silence so the last sound is heard) and the **Russian voice** for single letters, the loans in `tools/bashkir_voice/russian_voice.txt` and texts with ц щ ё ъ. Same texts and file names as before, so every page plays the new clips at once. It runs on the laptop in chunks of 250, skips clips already marked `"crisp": true`, and pauses at a `STOP` file in `palaces/bashkir/app/audio_bak/`.
+
+## BashTat Net: Tatar and Bashkir twins
+
+`app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
+
+## 🏡 Pook: places within a locus
+
+Like the barangay and nayon of Diwa ng Tahanan, a **pook** is a small real place inside a locus, with three rooms: **Инеү** (entrance), **Үҙәк** (centre) and **Күренеш** (view). Each room holds one palace word and a short line, "Бында … бар." (There is … here), with 🔊. The Bashkir palace starts with 8 pook: the Salawat Yulayev Monument (Ufa), Toratau and Yuraktau (Three Shikhans), the Shulgan-Tash cave and the wild-hive forest of the Burzyan bee, the Yamantau summit and the South Ural reserve, and Iremel (Beloretsk). They are hand-kept in `app/data/bashkir/pook.json`. Facts are short, in our own words, with sources linked. Coordinates are added only where a source gives them, and those places appear as gold dots on the Map. `unsure` marks what a speaker should check. The Tatar palace has 5 pook (rooms **Керү**, **Үзәк**, **Күренеш**; line "Монда … бар."): the Kazan Kremlin and the Old Tatar Quarter under Landmarks, and Bolgar, Sviyazhsk (Зөя) and the Yelabuga hillfort under Cities & water (`app/data/tatar/pook.json`). Where a place has a history of conquest, its last room ends on a peace word. Open a wing in the browser app to see its pook.
 
