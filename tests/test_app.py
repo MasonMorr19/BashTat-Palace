@@ -38,7 +38,7 @@ class EveryRoom(unittest.TestCase):
     def test_bashkort_mind(self):
         rooms = self.walk("bashkir")
         self.assertTrue(any("Golden Light" in r for r in rooms))
-        self.assertFalse(any("Verb Lab" in r for r in rooms))
+        self.assertFalse(any("Verb Lab" in r or "Şiir ve Şarkı" in r for r in rooms))
 
     def test_tatar_mind(self):
         rooms = self.walk("tatar")
@@ -49,6 +49,7 @@ class EveryRoom(unittest.TestCase):
         rooms = self.walk("turkish")
         self.assertTrue(any("TürkNet" in r for r in rooms))
         self.assertFalse(any("Verb Lab" in r or "Golden Light" in r or "Сәлам" in r for r in rooms))
+        self.assertTrue(any("Şiir ve Şarkı" in r for r in rooms) and any("Pook places" in r for r in rooms))
 
     def test_selam_course_room(self):
         at = self.open()

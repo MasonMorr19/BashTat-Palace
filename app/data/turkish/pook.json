@@ -479,6 +479,94 @@
      "sentence_en": "There is peace here."
     }
    ]
+  },
+  {
+   "id": "duzce_konuralp",
+   "locus": "Duzce",
+   "name": "Konuralp (Prusias ad Hypium)",
+   "en": "Konuralp, the Roman city of Düzce",
+   "kind": "ancient city",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Konuralp, 8 km north of Düzce, was the Roman city of Prusias ad Hypium.",
+    "Düzce became Turkey's 81st province in 1999, after the August and November earthquakes, so that the region could be rebuilt."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/D%C3%BCzce",
+    "https://duzce.goturkiye.com/see"
+   ],
+   "unsure": "the province detail is from one source so far; coordinates still to add",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "tiyatro",
+     "en": "theatre",
+     "sentence": "Burada tiyatro var.",
+     "sentence_en": "There is a theatre here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "heykel",
+     "en": "statue",
+     "sentence": "Burada heykel var.",
+     "sentence_en": "There is a statue here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "mahalle",
+     "en": "neighbourhood",
+     "sentence": "Burada mahalle var.",
+     "sentence_en": "There is a neighbourhood here."
+    }
+   ]
+  },
+  {
+   "id": "agri_dagi",
+   "locus": "Agri",
+   "name": "Ağrı Dağı",
+   "en": "Mount Ararat (Ağrı Dağı, Masis, Çiyayê Agirî)",
+   "kind": "mountain",
+   "lat": 39.7019,
+   "lon": 44.2983,
+   "facts": [
+    "Turkey's highest mountain, about 5,137 m, between Ağrı and Iğdır provinces near the borders with Iran, Armenia and Nakhchivan.",
+    "One mountain, many names: Ağrı Dağı in Turkish, Masis in Armenian (it is Armenia's national symbol), Çiyayê Agirî in Kurdish. Tradition links it to Noah's ark."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Ararat"
+   ],
+   "unsure": "one source so far",
+   "note": "Many peoples hold this mountain dear, and its history includes grief. Name each people's word for it in their own terms, and end on peace.",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "zirve",
+     "en": "summit",
+     "sentence": "Burada zirve var.",
+     "sentence_en": "There is a summit here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "buzul",
+     "en": "glacier",
+     "sentence": "Burada buzul var.",
+     "sentence_en": "There is a glacier here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "barış",
+     "en": "peace",
+     "sentence": "Burada barış var.",
+     "sentence_en": "There is peace here."
+    }
+   ]
   }
  ]
 }
