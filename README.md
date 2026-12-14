@@ -47,6 +47,11 @@ engine also matches your own Super Guide and Studio charts form for form (89 set
 your Verb Volvelle (224 of 224) and your worksheet engine (574 of 576), and its "will"
 and future rules follow Burbiel's *Tatar Grammar* (§968-971), used to check, not copied.
 
+**Look:** warm paper background, a header band in each palace's colours (Bashkir green → blue,
+Tatar red → green) with a gold stripe, pill buttons, big word cards, and a Verb Lab chart whose
+first column and top row stay put when you scroll. CSS only (`explorer/style.css`), no fonts or
+images to download.
+
 **Verb Lab · 📇 Worksheet (the default view):** laid out like your Master Conjugation Worksheet:
 one card per verb (back-vowel verbs green, front gold, compounds plum), tense tabs on each card,
 \+ affirmative / − negative columns, category chips, search, 👁 Practice (every form hidden until you
