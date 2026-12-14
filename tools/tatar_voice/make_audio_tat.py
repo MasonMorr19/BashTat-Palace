@@ -262,7 +262,9 @@ def main(argv=None):
     OUT.mkdir(parents=True, exist_ok=True)
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
-    todo = [t for t in texts if not (OUT / f"{key(t)}.mp3").exists()]
+    # done = the mp3 exists AND the index knows its text (the browser page finds clips by text);
+    # an mp3 left without an index entry (window closed mid-chunk) is simply made again
+    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index)]
     print(f"{len(texts)} Tatar texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
     russian = set() if a.no_russian else russian_words() | guide_loans()
     if a.list:

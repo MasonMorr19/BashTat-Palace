@@ -1,12 +1,14 @@
-# Puts BashTat shortcuts on the Desktop: the app, the one-file browser app, and live captions.
-# Run once: right-click > Run with PowerShell. Safe to run again (it replaces the same three shortcuts).
+# Puts BashTat shortcuts on the Desktop: the app, the one-file browser app, and live captions, and recording the missing audio.
+# Run once: right-click > Run with PowerShell. Safe to run again (it replaces the same shortcuts).
 $here = $PSScriptRoot
 $desk = [Environment]::GetFolderPath('Desktop')
 $shell = New-Object -ComObject WScript.Shell
 $items = @(
     @{ Name = 'BashTat app';      Target = Join-Path $here 'run_app.bat' },
     @{ Name = 'BashTat browser';  Target = Join-Path $here 'open_browser_app.bat' },
-    @{ Name = 'BashTat captions'; Target = Join-Path $here 'run_captions.bat' }
+    @{ Name = 'BashTat captions'; Target = Join-Path $here 'run_captions.bat' },
+    @{ Name = 'BashTat record audio'; Target = Join-Path $here 'record_audio.bat' },
+    @{ Name = 'BashTat stop recording'; Target = Join-Path $here 'stop_recording.bat' }
 )
 foreach ($i in $items) {
     $lnk = $shell.CreateShortcut((Join-Path $desk ($i.Name + '.lnk')))

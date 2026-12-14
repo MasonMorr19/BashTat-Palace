@@ -129,14 +129,21 @@ def areas(palace: str) -> dict[str, list[str]]:
 
 
 def have(palace: str) -> set[str]:
+    """Clips that play everywhere: the mp3 exists and index.json knows its text."""
     folder = ROOT / B.CLIP_INDEX[palace]
-    return {f.stem for f in folder.glob("*.mp3")}
+    idx = folder / "index.json"
+    known = set(json.loads(idx.read_text(encoding="utf-8"))) if idx.is_file() else set()
+    return {f.stem for f in folder.glob("*.mp3")} & known
 
 
 def missing(palace: str, include=None) -> list[str]:
-    """Texts with no clip, in area order, each once. include: area names (default: all but OPTIONAL)."""
+    """Texts with no clip, in area order, each once. include: area names (default: all but OPTIONAL;
+    "all" = every area, the big optional ones too)."""
     got, out, seen = have(palace), [], set()
-    for name, texts in areas(palace).items():
+    every = areas(palace)
+    if include is not None and "all" in include:
+        include = set(every)
+    for name, texts in every.items():
         if (include is None and name in OPTIONAL) or (include is not None and name not in include):
             continue
         for t in texts:
