@@ -84,7 +84,27 @@
       h += '<div class="wing" data-station="' + esc(s.id) + '"><h3>' + (lit[s.id] ? "🏮 " : "") + esc(s.title) + "</h3><p>" +
         s.words.length + " words</p></div>";
     });
-    return h + "</div>";
+    return h + "</div>" + viewPook(w);
+  }
+
+  // 🏡 Pook: small real places inside this locus, each with three rooms (entrance, centre, view)
+  function viewPook(w) {
+    if (!w.pook || !w.pook.length) return "";
+    var h = "<h3>🏡 Places within " + esc(w.name.split(" – ")[0]) + "</h3>";
+    w.pook.forEach(function (x) {
+      h += '<div class="pook"><h4><button class="cell" data-say="' + esc(x.name) + '">' + esc(x.name) + "</button> " + esc(x.en) +
+        ' <span class="meta">' + esc(x.kind) + "</span></h4>" +
+        "<ul>" + x.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
+        '<table class="rooms"><tr><th>Room</th><th>Word</th><th>Say it here</th></tr>' + x.rooms.map(function (r) {
+          return "<tr><td>" + esc(r.room) + ' <span class="meta">' + esc(r.room_en) + "</span></td>" +
+            '<td><button class="cell" data-say="' + esc(r.word) + '">' + esc(r.word) + '</button> <span class="en">' + esc(r.en) + "</span></td>" +
+            '<td><button class="cell" data-say="' + esc(r.sentence) + '">' + esc(r.sentence) + '</button> <span class="en">' + esc(r.sentence_en) + "</span></td></tr>";
+        }).join("") + "</table>" +
+        (x.unsure ? '<p class="meta">To check: ' + esc(x.unsure) + "</p>" : "") +
+        '<p class="meta">Sources: ' + x.sources.map(function (u, i) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (i + 1) + "</a>"; }).join(" · ") +
+        (x.lat == null ? " · not on the map yet (no checked coordinates)" : "") + "</p></div>";
+    });
+    return h;
   }
 
   function viewStation(p, w, s) {

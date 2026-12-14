@@ -36,7 +36,7 @@
       ((opt.places || {})[pal] || []).forEach(function (pl, i) {
         var mine = pal === home, big = pl.kind === "city" && /Ufa|Kazan/.test(pl.name);
         var m = L.circleMarker([pl.lat, pl.lon], {
-          radius: mine ? (big ? 8 : 6) : 4, color: "#fff", weight: 1.5, fillColor: pl.kind === "landmark" ? "#b7892f" : COLORS[pal], fillOpacity: mine ? 1 : 0.6
+          radius: mine ? (big ? 8 : 6) : 4, color: "#fff", weight: 1.5, fillColor: pl.kind === "landmark" || pl.kind === "pook" ? "#b7892f" : COLORS[pal], fillOpacity: mine ? 1 : 0.6
         }).addTo(map);
         m.bindPopup('<div class="mpop"><b lang="' + (pal === "tatar" ? "tt" : "ba") + '">' + esc(pl.icon || "") + " " + esc(pl.native) + "</b> " +
           (pl.native ? '<button data-say="' + esc(pl.native) + '">🔊</button>' : "") + "<br>" + esc(pl.name) +
