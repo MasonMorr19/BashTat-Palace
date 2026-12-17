@@ -12,7 +12,8 @@ import rerecord_bak as r  # noqa: E402
 class Rerecord(unittest.TestCase):
     def test_same_texts_as_the_existing_clips(self):
         index = json.loads((r.OUT / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual({r.key(t) for t in r.collect(r.APP)}, set(index))
+        # every palace text has a clip; the index may hold more (--gaps adds pook, Dictionary, sentences)
+        self.assertLessEqual({r.key(t) for t in r.collect(r.APP)}, set(index))
 
     def test_russian_voice_rule(self):
         rus = r.russian_words()
