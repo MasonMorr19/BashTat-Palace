@@ -9,6 +9,7 @@ $items = @(
     @{ Name = 'BashTat captions'; Target = Join-Path $here 'run_captions.bat' },
     @{ Name = 'BashTat record audio'; Target = Join-Path $here 'record_audio.bat' },
     @{ Name = 'BashTat stop recording'; Target = Join-Path $here 'stop_recording.bat' },
+    @{ Name = 'BashTat push recordings'; Target = Join-Path $here 'push_recordings.bat' },
     @{ Name = 'Gul build (Turkish)'; Target = Join-Path $here 'build_turkish.bat' }
 )
 foreach ($i in $items) {
