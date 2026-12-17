@@ -8,10 +8,10 @@
 
 **🌹 Turkish Mind (Gül)** (new, December 2026) walks İstanbul → Kocaeli → Düzce → Bursa → Troy → İzmir → Konya → Ankara →
 Batman → Ağrı Dağı → Trabzon → Kazan → Sinop: 13 loci, 44 stations, 440 words, 290 of them with their Tatar equivalent,
-thirteen pook places (room 📍 Pook places), and a 🎶 Şiir ve Şarkı room of songs and poets ("Burada … var."). Kazan is the bridge to Tatar Mind; Sinop is the special last place, the
+thirteen pook places (room 📍 Pook places), a 🎶 Şiir ve Şarkı room of songs and poets, and a 📇 Verb Sheet (45 verbs × 7 tenses, filled in from the vault) ("Burada … var."). Kazan is the bridge to Tatar Mind; Sinop is the special last place, the
 harbour of peace, where the walk ends on *gül* (rose). It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
 its own Verb Lab, dictionary, StoryMap, recorded voice and browser tab come next. Its master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Vault/`, start at *00 Gül*): edit it, then run
-`python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py`. Details: [`palaces/turkish/README.md`](palaces/turkish/README.md). Plan for the next steps (Verb Lab, dictionary, StoryMap, voice, browser tab) with layouts: [`docs/turkish-plan.md`](docs/turkish-plan.md).
+`python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py` (or double-click `build_turkish.bat`, which does both, checks, and starts the app). Details: [`palaces/turkish/README.md`](palaces/turkish/README.md). Plan for the next steps (Verb Lab, dictionary, StoryMap, voice, browser tab) with layouts: [`docs/turkish-plan.md`](docs/turkish-plan.md).
 
 ```
 pip install -r requirements.txt
@@ -123,7 +123,8 @@ speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 | `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
 | `record_audio.bat` | Records every Bashkir and Tatar text that has no clip yet, offline, and carries on where it stopped (see Audio gaps below) |
 | `stop_recording.bat` | Pauses `record_audio.bat` at its next save point |
-| `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser", "BashTat captions", "BashTat record audio" and "BashTat stop recording" shortcuts on the Desktop |
+| `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
+| `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser", "BashTat captions", "BashTat record audio", "BashTat stop recording" and "BashTat push recordings" shortcuts on the Desktop (plus "Gul build (Turkish)") |
 
 ## Layout
 
@@ -274,7 +275,7 @@ python tools/bashkir_voice/rerecord_bak.py --gaps
 python tools/tatar_voice/make_audio_tat.py --gaps dictionary sentences   # later: about 11,800 more
 ```
 
-**Record them yourself, offline:** double-click **`record_audio.bat`** (or the Desktop shortcut "BashTat record audio" after running `make_shortcuts.ps1` again). It shows what is missing, asks 1 (the gaps, about 4 hours) or 2 (the Dictionary and sentences too, overnight), and uses only the voices already on the PC (`HF_HUB_OFFLINE=1`). To stop at a good point, double-click **`stop_recording.bat`**: it pauses at the next save, every 100 clips (1-3 minutes). Closing the window is safe too: a clip is only counted once both the mp3 and its line in `index.json` exist, so anything half-done is made again next time. At the end it rebuilds the browser page so the new clips play there, and shows the table again. Then type "push" in the BashTat thread.
+**Record them yourself, offline:** double-click **`record_audio.bat`** (or the Desktop shortcut "BashTat record audio" after running `make_shortcuts.ps1` again). It shows what is missing, asks 1 (the gaps, about 4 hours) or 2 (the Dictionary and sentences too, overnight), and uses only the voices already on the PC (`HF_HUB_OFFLINE=1`). To stop at a good point, double-click **`stop_recording.bat`**: it pauses at the next save, every 100 clips (1-3 minutes). Closing the window is safe too: a clip is only counted once both the mp3 and its line in `index.json` exist, so anything half-done is made again next time. At the end it rebuilds the browser page so the new clips play there, and shows the table again. To put the clips on GitHub, double-click **`push_recordings.bat`** ("BashTat push recordings"): it fetches main, copies only the clips main does not have yet into a fresh copy (merging the two `index.json` files), rebuilds the browser page, runs the checks, pushes a new `recordings-<date>-<time>` branch and opens GitHub's "create pull request" page. Or type "push" in the BashTat thread.
 
 Until a clip exists, 🔊 falls back to the browser's Russian voice.
 

@@ -4,7 +4,7 @@ Open `palaces/turkish/Türkiye Vault/` in Obsidian. Start at "00 Gül". One note
 per pook place and per song. A note's Properties (frontmatter, one JSON value per line) hold its fields;
 everything under "## My notes" is yours: export never touches it, build ignores it.
 
-    python tools/turkish_vault.py build    # vault -> words.tsv, stations.json, pook.json, songs.json
+    python tools/turkish_vault.py build    # vault -> words.tsv, stations.json, verbs.json, pook.json, songs.json
     python tools/turkish_vault.py check    # fail if any of those is out of date with the vault
     python tools/turkish_vault.py export   # those files -> vault (first time, or to pull in edits)
 
@@ -25,7 +25,14 @@ VAULT = PAL / "Türkiye Vault"
 TSV = PAL / "words.tsv"
 STATIONS = PAL / "stations.json"
 DATA = ROOT / "app" / "data" / "turkish"
-POOK, SONGS = DATA / "pook.json", DATA / "songs.json"
+POOK, SONGS, VERBS = DATA / "pook.json", DATA / "songs.json", DATA / "verbs.json"
+# The verb sheet: one note per verb in verbs/, a table per tense that you fill in Obsidian.
+TENSES = [("present", "Şimdiki zaman", "Present", "-iyor"), ("past", "Görülen geçmiş", "Past", "-di"),
+          ("heard", "Duyulan geçmiş", "Past (heard)", "-miş"), ("future", "Gelecek zaman", "Future", "-ecek"),
+          ("aorist", "Geniş zaman", "Will / may", "-ir / -er"), ("if", "Şart", "If", "-se"),
+          ("command", "Emir", "Command", "—")]
+PERSONS = ["ben", "sen", "o", "biz", "siz", "onlar"]
+EMPTY = "…"
 MINE = "## My notes"
 GEN_START, GEN_END = "<!-- generated: edit the Properties above, not this block -->", "<!-- /generated -->"
 BAD = re.compile(r'[*"\\/<>:|?#^\[\]]')
@@ -141,6 +148,12 @@ def export():
         meta = {"type": "song", "order": n, **x, "tags": ["tr/song"]}
         write_note(VAULT / "songs" / f"{safe(x['title'])} ({safe(x['singer'])}).md", meta,
                    song_body(x, names.get(x["locus"], "")))
+    for r in rows:
+        if r["pos"] == "verb":
+            f = VAULT / "verbs" / f"{safe(r['turkish'])} (fiil).md"
+            if not f.exists():                       # never overwrite a sheet you have filled in
+                f.parent.mkdir(parents=True, exist_ok=True)
+                f.write_text(verb_sheet(r), encoding="utf-8", newline="\n")
     about = {"stations": st["about"], "pook": pook["about"], "songs": songs["about"]}
     (VAULT / "_data").mkdir(parents=True, exist_ok=True)
     (VAULT / "_data" / "about.md").write_text(
@@ -189,6 +202,40 @@ def song_body(x: dict, locus_note: str) -> str:
     return "\n".join(lines)
 
 
+def verb_sheet(r: dict) -> str:
+    meta = {"type": "verb", "infinitive": r["turkish"], "english": r["english"], "station": r["station"],
+            "tags": ["tr/verb-sheet"]}
+    lines = [f"# {r['turkish']} · {r['english']}", "",
+             f"Word note: [[{safe(r['turkish'])}]]. Fill each table: + is yes, − is no. "
+             f"Leave {EMPTY} where you are not sure yet. Then run build_turkish.bat.", ""]
+    for key, tr, en, suf in TENSES:
+        lines += [f"## {tr} · {en} ({suf})", "", "| | + yes | − no |", "|---|---|---|"]
+        lines += [f"| {p} | {EMPTY} | {EMPTY} |" for p in PERSONS] + [""]
+    lines += [MINE, ""]
+    return front(meta) + "\n" + "\n".join(lines)
+
+
+def read_sheet(f: Path, meta: dict) -> dict:
+    """A verb note -> {infinitive, english, station, tenses: [{key, tr, en, suffix, rows: [[person, yes, no]]}]}."""
+    text = f.read_text(encoding="utf-8")
+    text = text.split(MINE)[0]
+    heads = {f"{tr} · {en} ({suf})": (key, tr, en, suf) for key, tr, en, suf in TENSES}
+    tenses, cur = [], None
+    for line in text.splitlines():
+        if line.startswith("## "):
+            h = line[3:].strip()
+            assert h in heads, f"{f.name}: unknown heading {h!r} (keep the tense headings as they are)"
+            key, tr, en, suf = heads[h]
+            cur = {"key": key, "tr": tr, "en": en, "suffix": suf, "rows": []}
+            tenses.append(cur)
+        elif cur is not None and line.startswith("|") and not line.startswith("|---") and "+ yes" not in line:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            assert len(cells) == 3, f"{f.name}: a row needs person | yes | no, got {line!r}"
+            cur["rows"].append([c or EMPTY for c in cells])
+    assert [t["key"] for t in tenses] == [t[0] for t in TENSES], f"{f.name}: the seven tense tables must stay in order"
+    return {"infinitive": meta["infinitive"], "english": meta["english"], "station": meta["station"], "tenses": tenses}
+
+
 def hub(loci, names):
     lines = [f"# {HUB} — the rose", "",
              "Start here. Turkish Mind's walk goes round Türkiye, crosses the Black Sea to Kazan (Tatar Mind) "
@@ -196,8 +243,9 @@ def hub(loci, names):
     lines += [f"{n}. [[{names[l['key']]}]] · {l['short']}" for n, l in enumerate(loci, 1)]
     lines += ["", "## Rooms of the vault", "", "- words/: one note per word", "- loci/: one note per locus, with its stations",
               "- pook/: one real place per locus, three rooms each", "- songs/: songs and poet-singers (never full lyrics)",
+              "- verbs/: the verb sheet, one note per verb, a table per tense to fill in",
               "", "To change the app: edit a note's Properties, then run `python tools/turkish_vault.py build` "
-              "and `python tools/build_turkish_mind.py`."]
+              "and `python tools/build_turkish_mind.py`, or double-click build_turkish.bat (it does both and checks)."]
     (VAULT / f"{HUB}.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
@@ -235,7 +283,13 @@ def build() -> dict[Path, str]:
     pook = [strip(m) for _, m in sorted(read_notes("pook"), key=lambda x: x[1]["order"])]
     songs = [strip(m) for _, m in sorted(read_notes("songs"), key=lambda x: x[1]["order"])]
     dump = lambda o: json.dumps(o, ensure_ascii=False, indent=1) + "\n"  # noqa: E731
-    return {TSV: "\n".join(lines) + "\n", STATIONS: dump(st),
+    sheets = [read_sheet(f, m) for f, m in read_notes("verbs")]
+    order = {w: i for i, w in enumerate(l.split("\t")[1] for l in lines[1:])}
+    sheets.sort(key=lambda v: order.get(v["infinitive"], 10**6))
+    filled = sum(1 for v in sheets for t in v["tenses"] for r in t["rows"] for c in r[1:] if c != EMPTY)
+    verbs = {"about": "Turkish verb sheet, built from Türkiye Vault/verbs/ (fill the tables in Obsidian). "
+                      f"{EMPTY} = not filled in yet.", "filled": filled, "verbs": sheets}
+    return {TSV: "\n".join(lines) + "\n", STATIONS: dump(st), VERBS: dump(verbs),
             POOK: dump({"about": about["pook"], "pook": pook}), SONGS: dump({"about": about["songs"], "songs": songs})}
 
 
@@ -251,7 +305,9 @@ def main(argv=None):
         if stale:
             sys.exit("out of date with the Türkiye Vault (run tools/turkish_vault.py build): " + ", ".join(stale))
         n = sum(1 for _ in (VAULT / "words").glob("*.md"))
-        print(f"words.tsv, stations.json, pook.json and songs.json match the Türkiye Vault ({n} word notes)")
+        v = sum(1 for _ in (VAULT / "verbs").glob("*.md"))
+        print(f"words.tsv, stations.json, verbs.json, pook.json and songs.json match the Türkiye Vault "
+              f"({n} word notes, {v} verb sheets)")
         return 0
     for p, t in files.items():
         p.write_text(t, encoding="utf-8", newline="\n")
