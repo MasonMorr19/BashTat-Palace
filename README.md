@@ -124,6 +124,7 @@ speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 | `record_audio.bat` | Records every Bashkir and Tatar text that has no clip yet, offline, and carries on where it stopped (see Audio gaps below) |
 | `stop_recording.bat` | Pauses `record_audio.bat` at its next save point |
 | `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
+| `fix_letters.bat` | Fixes how the offline voices say ң (Tatar, Bashkir) and ҙ (Bashkir): a 10-minute listen test, your pick per letter, then an offline re-record of every clip with that letter (stop/resume safe). See "Fixing ң and ҙ" below |
 | `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser", "BashTat captions", "BashTat record audio", "BashTat stop recording" and "BashTat push recordings" shortcuts on the Desktop (plus "Gul build (Turkish)") |
 
 ## Layout
@@ -276,6 +277,18 @@ python tools/tatar_voice/make_audio_tat.py --gaps dictionary sentences   # later
 ```
 
 **Record them yourself, offline:** double-click **`record_audio.bat`** (or the Desktop shortcut "BashTat record audio" after running `make_shortcuts.ps1` again). It shows what is missing, asks 1 (the gaps, about 4 hours) or 2 (the Dictionary and sentences too, overnight), and uses only the voices already on the PC (`HF_HUB_OFFLINE=1`). To stop at a good point, double-click **`stop_recording.bat`**: it pauses at the next save, every 100 clips (1-3 minutes). Closing the window is safe too: a clip is only counted once both the mp3 and its line in `index.json` exist, so anything half-done is made again next time. At the end it rebuilds the browser page so the new clips play there, and shows the table again. To put the clips on GitHub, double-click **`push_recordings.bat`** ("BashTat push recordings"): it fetches main, copies only the clips main does not have yet into a fresh copy (merging the two `index.json` files), rebuilds the browser page, runs the checks, pushes a new `recordings-<date>-<time>` branch and opens GitHub's "create pull request" page. Or type "push" in the BashTat thread.
+
+### Fixing ң and ҙ
+
+The Meta MMS voices often blur **ң** (the "ng" of *sing*) and **ҙ** (the "th" of *this*); the fine-tuned Tatar voice's model card says a native speaker rarely heard the right sound from MMS. Recording the same text again with the same voice gives the same clip, so **`fix_letters.bat`** ("BashTat fix letters") tries real fixes and lets your ear choose:
+
+| Letter | Fixes to compare |
+|---|---|
+| Tatar ң (5,603 clips) | `now` (keep) · `fine` (fine-tuned voice [Kiraminev/mms-tts-tat-tatartts-120m](https://huggingface.co/Kiraminev/mms-tts-tat-tatartts-120m), CC BY-NC 4.0, a one-time 145 MB download) · `ng` (spelled нг) · `slow` (25% slower) |
+| Bashkir ң (1,511) | `now` · `ng` · `slow` |
+| Bashkir ҙ (2,269) | `now` · `z` (spelled з) · `slow` |
+
+Choose 1: it makes about 80 test clips and opens `palaces/letter_test/index.html` (local only), one row per word and one column per fix; then you type your pick for each letter, and it re-records every clip with that letter (about 8,400 clips, 6-8 hours offline, single words first). Stop with `stop_recording.bat`; choose 2 later to carry on (a clip whose `index.json` entry already has the same `"fix"` is skipped). Then `push_recordings.bat` puts the changed clips on GitHub. Engine: `tools/letter_fix.py` (`count | download | test | choose | record`).
 
 Until a clip exists, 🔊 falls back to the browser's Russian voice.
 

@@ -83,7 +83,8 @@ def mms_clip(text: str):
 def generate_audio_with_retry(text: str, slow: bool = True, language: str = 'ru') -> bytes:
     """
     Audio for Bashkir text: the recorded Bashkir voice when there is a clip,
-    otherwise gTTS (a Russian voice, an approximation) with retry logic and caching.
+    otherwise gTTS in the palace's language (Russian for Bashkir and Tatar, an approximation;
+    Turkish for Turkish Mind) with retry logic and caching.
 
     Uses exponential backoff: 2s, 4s, 8s, 16s delays between retries.
     Returns audio bytes or None if generation fails.
@@ -93,6 +94,8 @@ def generate_audio_with_retry(text: str, slow: bool = True, language: str = 'ru'
         return clip
     if not AUDIO_AVAILABLE:
         return None
+    if language == 'ru':
+        language = P()["tts"]  # Turkish Mind: Google's Turkish voice, never the Russian one
 
     config = RetryConfig(
         max_retries=4,
@@ -101,7 +104,8 @@ def generate_audio_with_retry(text: str, slow: bool = True, language: str = 'ru'
     )
 
     # Create a cached filename based on text hash
-    text_hash = hashlib.md5(text.encode('utf-8')).hexdigest()
+    # the voice's language is part of the key: the same spelling must not reuse another voice's file
+    text_hash = hashlib.md5(f"{language}|{text}".encode('utf-8')).hexdigest()
     cache_file = AUDIO_CACHE_DIR / f"{text_hash}.mp3"
 
     # Return cached version if available
