@@ -1704,11 +1704,12 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     var seen = {}, own = q ? allWords(p).filter(function (w) {
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
     var ent = q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
-    var sen = q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences.slice(0, 10);
+    var sen = q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
+    var PER = 50, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + o.entries.length + " open dictionary entries · " + o.sentences.length + " example sentences" +
-      (q ? "" : " · type to search; showing the first few") + "</p>";
+      (q ? "" : " · type to search, or page through every sentence below") + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, 30).map(function (w) {
       return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + (p.id === "tatar" ? "tt" : "ba") + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
@@ -1719,11 +1720,16 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
         (e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin; not checked yet">via ' +
           (p.id === "tatar" ? "Bashkir" : "Tatar") + " twin " + esc(e[4]) + "</span>" : ' <span class="chip">' + esc(src(e[3])) + "</span>") + "</div>";
     }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
-    if (sen.length) h += "<h3>Example sentences</h3>" + sen.slice(0, 30).map(function (x) {
+    function pager() {
+      return pages < 2 ? "" : '<p class="meta pager"><button class="pill" data-dpage="' + Math.max(0, pg - 1) + '"' + (pg ? "" : " disabled") + '>‹ Back</button> ' +
+        "Sentences " + (pg * PER + 1) + "–" + Math.min(sen.length, (pg + 1) * PER) + " of " + sen.length +
+        ' <button class="pill" data-dpage="' + Math.min(pages - 1, pg + 1) + '"' + (pg < pages - 1 ? "" : " disabled") + ">Next ›</button></p>";
+    }
+    if (sen.length) h += "<h3>Example sentences</h3>" + pager() + sen.slice(pg * PER, (pg + 1) * PER).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
         (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : ' <span class="meta">' + esc(src(x[3])) + "</span>") + "</div>" +
         (x[4] ? '<div class="meta">' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin: <span lang="' + (p.id === "tatar" ? "ba" : "tt") + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
-    }).join("");
+    }).join("") + (sen.length ? pager() : "");
     if (q && !own.length && !ent.length && !sen.length) h += '<p class="meta">Nothing found for “' + esc(state.dq) + "”.</p>";
     var cred = Object.keys(o.sources).map(function (k) { var s = o.sources[k];
       return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a> (" + esc(s.licence) + ")"; });
@@ -1777,12 +1783,13 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage]");
     if (!t) return;
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
+    if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
     else if (t.id === "flip") { state.flip = true; render(); return; }
@@ -1798,7 +1805,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   });
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
-    if (e.target.id === "dq") { state.dq = e.target.value; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
+    if (e.target.id === "dq") { state.dq = e.target.value; state.dpage = 0; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }

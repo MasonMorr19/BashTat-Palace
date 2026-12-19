@@ -942,6 +942,7 @@ pages = [
     "🔤 Alphabet",
     "✍️ Sentence Builder",
     "🔊 Audio Dictionary",
+    "💬 Example Sentences",
     "🔄 Review",
     "🕸️ BashkortNet Explorer",
     "📖 Cultural Context",
@@ -4294,6 +4295,31 @@ elif "Pook places" in selected_page:
             if x.get("unsure"):
                 st.warning("Still to check: " + x["unsure"])
             st.caption("Sources: " + " · ".join(x["sources"]))
+
+# === PAGE: EXAMPLE SENTENCES (open sentences: Tatoeba, FLORES+) ===
+elif "Example Sentences" in selected_page:
+    st.title("💬 Example Sentences")
+    ex = _load_json(current_palace(), "examples.json", {"sentences": [], "sources": {}})
+    sents, srcs = ex.get("sentences", []), ex.get("sources", {})
+    if not sents:
+        st.info(f"No open example sentences for {P()['name']} yet.")
+    else:
+        q = st.text_input(f"Search {LANG} or English", key="ex_q", placeholder="Type a word...").strip().lower()
+        hits = [x for x in sents if not q or q in x["t"].lower() or q in x.get("en", "").lower()]
+        per = 25
+        pages_n = max(1, -(-len(hits) // per))
+        st.caption(f"{len(hits):,} of {len(sents):,} sentences · {per} a page · 🔊 plays the recorded voice")
+        pg = st.number_input("Page", 1, pages_n, 1, key=f"ex_pg_{q}") - 1
+        for i, x in enumerate(hits[pg * per:(pg + 1) * per]):
+            c1, c2 = st.columns([1, 12])
+            with c1:
+                if st.button("🔊", key=f"ex_{pg}_{i}"):
+                    play_audio(x["t"])
+            with c2:
+                st.markdown(f"<div style='font-size:1.3em'>{x['t']}</div>", unsafe_allow_html=True)
+                src = srcs.get(x.get("src"), {}).get("name", x.get("src", ""))
+                st.caption(f"{x.get('en', '')} · {src}")
+        st.caption("Sources: " + " · ".join(f"[{v['name']}]({v['url']}) ({v['licence']})" for v in srcs.values()))
 
 # === PAGE: WORLD TV ===
 elif "World TV" in selected_page:
