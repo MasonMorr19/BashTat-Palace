@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BashTat Net · one sky over every Mind</title>
+<!-- Template for web/net.html: tools/build_net.py puts the graph where NET_DATA stands. Works offline. -->
+<style>
+  :root { --bg:#0f1420; --panel:#172033; --ink:#eef0f5; --muted:#9aa3b5; --gold:#d9b15f; --line:#2b3650; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.5 system-ui, "Segoe UI", sans-serif; }
+  header { padding:16px 22px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; }
+  h1 { margin:0; font-size:1.4rem; color:var(--gold); font-weight:600; }
+  .muted { color:var(--muted); font-size:.9rem; }
+  input { font-size:1.1rem; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#0b101a; color:var(--ink); min-width:260px; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,420px); gap:16px; padding:16px 22px; }
+  @media (max-width:900px) { main { grid-template-columns:1fr; } }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; }
+  svg { width:100%; height:auto; display:block; }
+  .chip { display:inline-block; margin:3px 4px 3px 0; padding:4px 10px; border-radius:999px; border:1px solid var(--line); cursor:pointer; background:#0b101a; font-size:1rem; }
+  .chip:hover { border-color:var(--gold); }
+  .k { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); margin-top:12px; }
+  .legend span { display:inline-block; margin-right:12px; font-size:.85rem; }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:4px; vertical-align:middle; }
+  #hits button { display:block; width:100%; text-align:left; margin:2px 0; padding:6px 10px; border-radius:8px; border:1px solid transparent; background:none; color:var(--ink); font-size:1rem; cursor:pointer; }
+  #hits button:hover { border-color:var(--line); background:#0b101a; }
+  text { font-family: system-ui, "Segoe UI", sans-serif; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🕸️ BashTat Net</h1>
+  <input id="q" placeholder="Search a word: сәлам, ат, selam, horse…" autocomplete="off">
+  <span class="muted" id="stats"></span>
+</header>
+<main>
+  <div class="panel"><svg id="g" viewBox="0 0 900 640" role="img" aria-label="The chosen word and its neighbours"></svg>
+    <p class="legend" id="legend"></p></div>
+  <div class="panel"><div id="hits"></div><div id="info"></div></div>
+</main>
+<script>
+const NET = /*NET_DATA*/null;
+const LANG = { ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay' };
+const COLOR = { ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff' };
+const EDGE = { twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', rel: 'BashkortNet relation' };
+const byId = new Map(NET.nodes.map((n) => [n.id, n]));
+const adj = new Map();
+NET.edges.forEach((e) => { [[e.a, e.b], [e.b, e.a]].forEach(([x, y]) => { if (!adj.has(x)) adj.set(x, []); adj.get(x).push({ to: y, e }); }); });
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const colorOf = (n) => COLOR[n.kind === 'word' ? n.lang : n.kind] || '#ccc';
+const labelOf = (n) => n.kind === 'word' ? `${n.text}` : n.text;
+document.getElementById('stats').textContent = `${NET.counts.nodes} nodes · ${NET.counts.edges} links · OCM floor: ` + Object.entries(NET.counts.ocm_floor).map(([k, v]) => `${k} ${v}`).join(', ');
+document.getElementById('legend').innerHTML = Object.entries({ Bashkir: COLOR.ba, Tatar: COLOR.tt, Turkish: COLOR.tr, Tagalog: COLOR.tl, Station: COLOR.station, Locus: COLOR.locus, 'OCM theme': COLOR.ocm, Root: COLOR.root }).map(([k, c]) => `<span><i class="dot" style="background:${c}"></i>${k}</span>`).join('');
+
+function show(id) {
+  const n = byId.get(id); if (!n) return;
+  location.hash = encodeURIComponent(id);
+  const nb = (adj.get(id) || []).slice(0, 36);
+  const W = 900, H = 640, cx = W / 2, cy = H / 2, R = Math.min(250, 120 + nb.length * 6);
+  let s = '';
+  nb.forEach((x, i) => {
+    const a = (i / Math.max(1, nb.length)) * Math.PI * 2 - Math.PI / 2, px = cx + R * Math.cos(a), py = cy + R * Math.sin(a);
+    const m = byId.get(x.to), dash = x.e.kind === 'twin' && x.e.verified === false ? ' stroke-dasharray="6 5"' : '';
+    s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" stroke="#3a4766" stroke-width="2"${dash}/>`;
+    s += `<g style="cursor:pointer" data-id="${esc(x.to)}"><circle cx="${px}" cy="${py}" r="9" fill="${colorOf(m)}"/>`
+      + `<text x="${px}" y="${py + (py < cy ? -16 : 26)}" text-anchor="middle" fill="#eef0f5" font-size="17">${esc(labelOf(m)).slice(0, 26)}</text>`
+      + `<text x="${px}" y="${py + (py < cy ? -34 : 44)}" text-anchor="middle" fill="#9aa3b5" font-size="12">${esc(x.e.rel || x.e.kind)}</text></g>`;
+  });
+  s += `<circle cx="${cx}" cy="${cy}" r="16" fill="${colorOf(n)}"/><text x="${cx}" y="${cy - 26}" text-anchor="middle" fill="#d9b15f" font-size="24" font-weight="600">${esc(labelOf(n))}</text>`;
+  if (n.gloss) s += `<text x="${cx}" y="${cy + 40}" text-anchor="middle" fill="#9aa3b5" font-size="15">${esc(n.gloss).slice(0, 40)}</text>`;
+  const svg = document.getElementById('g'); svg.innerHTML = s;
+  svg.querySelectorAll('[data-id]').forEach((g) => { g.onclick = () => show(g.dataset.id); });
+  const groups = {};
+  (adj.get(id) || []).forEach((x) => { const k = x.e.rel ? 'rel · ' + x.e.rel : x.e.kind; (groups[k] = groups[k] || []).push(x); });
+  document.getElementById('info').innerHTML = `<p class="k">${esc(n.kind === 'word' ? LANG[n.lang] || n.lang : n.kind)}${n.palace ? ' · in a palace' : ''}</p>
+    <h2 style="margin:4px 0">${esc(labelOf(n))}</h2><p class="muted">${esc(n.gloss || '')}</p>`
+    + Object.entries(groups).map(([k, xs]) => `<p class="k">${esc(EDGE[k] || k)} (${xs.length})</p>` + xs.map((x) => {
+      const m = byId.get(x.to);
+      const note = x.e.via ? ` · via ${x.e.via}` : (x.e.source ? ` · ${x.e.source}` : '');
+      return `<span class="chip" data-id="${esc(x.to)}" title="${esc(note)}">${esc(labelOf(m))}${m.kind === 'word' && m.lang !== n.lang ? ' <small class="muted">' + esc(LANG[m.lang] || m.lang) + '</small>' : ''}</span>`;
+    }).join('')).join('')
+    + '<p class="muted" style="margin-top:14px">Dashed lines are twins from Apertium, a machine dictionary: likely, not checked. A theme marked “via” was inherited from a twin or the same English gloss.</p>';
+  document.querySelectorAll('#info [data-id]').forEach((c) => { c.onclick = () => show(c.dataset.id); });
+}
+const words = NET.nodes.filter((n) => n.kind !== 'station');
+document.getElementById('q').oninput = (ev) => {
+  const q = ev.target.value.trim().toLowerCase();
+  const hits = q ? words.filter((n) => (n.text || '').toLowerCase().includes(q) || (n.gloss || '').toLowerCase().includes(q)).sort((a, b) => (b.palace ? 1 : 0) - (a.palace ? 1 : 0)).slice(0, 12) : [];
+  document.getElementById('hits').innerHTML = hits.map((n) => `<button data-id="${esc(n.id)}"><i class="dot" style="background:${colorOf(n)}"></i>${esc(labelOf(n))} <span class="muted">${esc(n.gloss || '')}</span></button>`).join('');
+  document.querySelectorAll('#hits [data-id]').forEach((b) => { b.onclick = () => show(b.dataset.id); });
+};
+show(decodeURIComponent(location.hash.slice(1)) || 'root:s-l-m');
+</script>
+</body>
+</html>

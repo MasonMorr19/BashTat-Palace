@@ -1,0 +1,266 @@
+#!/usr/bin/env python3
+"""BashTat Net: one offline graph for every Mind (Bashkort, Tatar, Turkish).
+
+Reads the palace data and writes, never by hand:
+  net/bashtat_net.json   the graph (the offline master): nodes + edges
+  net/bashtat_net.cypher the same graph as Cypher MERGE statements, for Neo4j (optional)
+  web/net.html           a one-file offline viewer (no internet, no server)
+
+Nodes (id = kind:...):
+  word    "<lang>:<text>"             a word in one language; palace=True if a palace station holds it
+  station "st:<palace>:<locus>:<n>"   a palace station
+  locus   "locus:<palace>:<locus>"
+  ocm     "ocm:<code>"                an Outline of Cultural Materials theme
+  root    "root:<id>"                 a root shared across languages (net/roots.json)
+
+Edges (a -> b, kind):
+  at      word -> station    the word lives at this station
+  in      station -> locus
+  twin    tt <-> ba, tr <-> tt   Apertium equivalents: machine data, verified=False until two sources
+  theme   word -> ocm        Bashkir codes come from the palace; Tatar and Turkish codes are
+                             inherited from a twin, else an identical English gloss, else the
+                             station's hand-kept theme (net/station_ocm.json), and say so in 'via'
+  root    word -> root       hand-kept, sourced (net/roots.json)
+  rel     ba word -> ba word BashkortNet relations (ISA, HAS_PART ...) from the Bashkir palace; 'rel' names the type
+
+python3 tools/build_net.py           build
+python3 tools/build_net.py --check   fail if the files are not what the build would write
+"""
+import argparse
+import html
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "app" / "data"
+PALACES = [("bashkir", "ba"), ("tatar", "tt"), ("turkish", "tr")]
+LANG_NAME = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "tl": "Tagalog"}
+OUT_JSON = ROOT / "net" / "bashtat_net.json"
+OUT_CYPHER = ROOT / "net" / "bashtat_net.cypher"
+OUT_HTML = ROOT / "web" / "net.html"
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def key(text):
+    """Match words the way a reader would: case and stress marks ignored."""
+    return re.sub(r"\s+", " ", str(text).strip().lower().replace("\u0301", ""))
+
+
+def gloss_key(text):
+    return re.sub(r"^(to |a |an |the )", "", key(re.sub(r"\(.*?\)", "", str(text)))).strip(" .,;")
+
+
+def build(root=ROOT):
+    data = root / "app" / "data"
+    nodes, edges = {}, []
+    seen_edges = set()
+
+    def node(nid, **attrs):
+        if nid not in nodes:
+            nodes[nid] = {"id": nid, **attrs}
+        else:
+            for k, v in attrs.items():
+                if v and not nodes[nid].get(k):
+                    nodes[nid][k] = v
+        return nid
+
+    def edge(a, b, kind, **attrs):
+        sig = (a, b, kind, attrs.get("rel", ""))
+        if kind in ("twin",):
+            sig = (min(a, b), max(a, b), kind, "")
+        if sig in seen_edges or a == b:
+            return
+        seen_edges.add(sig)
+        edges.append({"a": a, "b": b, "kind": kind, **attrs})
+
+    def word(lang, text, gloss="", palace=False):
+        return node(f"{lang}:{key(text)}", kind="word", lang=lang, text=str(text).strip(), gloss=gloss or "", palace=palace)
+
+    labels = load(data / "bashkir" / "ocm_mapping.json").get("ocm_labels", {})
+
+    # 1. palace words, stations, loci
+    words = {}
+    for palace, lang in PALACES:
+        loci = load(data / palace / "loci.json")
+        rows = load(data / palace / "words.json")
+        words[palace] = rows
+        for w in rows:
+            text = w.get("bashkir") or ""
+            if not text.strip():
+                continue
+            wid = word(lang, text, w.get("english", ""), palace=True)
+            nodes[wid]["palace"] = True
+            mp = w.get("memory_palace") or {}
+            locus, n = mp.get("locus"), mp.get("station")
+            if locus:
+                lid = node(f"locus:{palace}:{locus}", kind="locus", palace_id=palace,
+                           text=(loci.get(locus) or {}).get("display_name") or locus)
+                if n is not None:
+                    sname = ""
+                    for st in (loci.get(locus) or {}).get("stations", []) or []:
+                        if st.get("number") == n:
+                            sname = st.get("name", "")
+                    sid = node(f"st:{palace}:{locus}:{n}", kind="station", palace_id=palace,
+                               text=f"{locus} {n}" + (f" · {sname}" if sname else ""))
+                    edge(wid, sid, "at")
+                    edge(sid, lid, "in")
+            if lang == "ba":
+                for code in (w.get("cultural_context") or {}).get("ocm_codes") or []:
+                    oid = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
+                    edge(wid, oid, "theme", via="Bashkir palace")
+                for rel, targets in ((w.get("bashkortnet") or {}).get("relations") or {}).items():
+                    for t in targets or []:
+                        t = t.get("target", "") if isinstance(t, dict) else str(t)
+                        m = re.match(r"^\s*(.+?)\s*(?:\((.+)\))?\s*$", t)
+                        if not m or not m.group(1):
+                            continue
+                        tid = word("ba", m.group(1), m.group(2) or "")
+                        edge(wid, tid, "rel", rel=rel)
+
+    # 2. twins (Apertium): only pairs that touch a palace word, so the graph stays readable
+    def twins(path, la, lb):
+        if not path.exists():
+            return
+        for a_text, b_text, *pos in load(path).get("pairs", []):
+            ida, idb = f"{la}:{key(a_text)}", f"{lb}:{key(b_text)}"
+            if (nodes.get(ida) or {}).get("palace") or (nodes.get(idb) or {}).get("palace"):
+                word(la, a_text)
+                word(lb, b_text)
+                edge(ida, idb, "twin", source="Apertium", verified=False, pos=(pos[0] if pos else ""))
+
+    twins(data / "net" / "twins.json", "tt", "ba")
+    twins(data / "net" / "twins_tur_tat.json", "tr", "tt")
+    for w in words["turkish"]:  # the Turkish word list's own Tatar twin column
+        if w.get("tatar_twin") and w.get("bashkir"):
+            a = word("tr", w["bashkir"], w.get("english", ""), palace=True)
+            b = word("tt", w["tatar_twin"])
+            edge(a, b, "twin", source=w.get("twin_source") or "Turkish Mind word list", verified=False)
+
+    # 3. OCM floor: Tatar and Turkish words inherit themes from a twin, else from the same English gloss
+    themes = defaultdict(set)
+    for e in edges:
+        if e["kind"] == "theme":
+            themes[e["a"]].add(e["b"])
+    by_gloss = defaultdict(set)
+    for nid, n in nodes.items():
+        if n.get("lang") == "ba" and themes.get(nid):
+            by_gloss[gloss_key(n.get("gloss", ""))] |= themes[nid]
+    so_file = root / "net" / "station_ocm.json"
+    station_ocm = load(so_file).get("stations", {}) if so_file.exists() else {}
+    twin_of = defaultdict(set)
+    for e in edges:
+        if e["kind"] == "twin":
+            twin_of[e["a"]].add(e["b"])
+            twin_of[e["b"]].add(e["a"])
+    for lang in ("tt", "tr"):  # Tatar first, so Turkish can inherit through a Tatar twin
+        for nid, n in sorted(nodes.items()):
+            if n.get("kind") != "word" or n.get("lang") != lang or not n.get("palace"):
+                continue
+            got = {}
+            for t in sorted(twin_of[nid]):
+                for o in sorted(themes.get(t, ())):
+                    got.setdefault(o, f"twin {nodes[t]['lang']}:{nodes[t]['text']}")
+            if not got and n.get("gloss") and gloss_key(n["gloss"]) in by_gloss:
+                for o in sorted(by_gloss[gloss_key(n["gloss"])]):
+                    got.setdefault(o, f"same English gloss '{gloss_key(n['gloss'])}'")
+            if not got:  # last: the station's hand-kept theme (net/station_ocm.json)
+                for st in sorted(e["b"] for e in edges if e["a"] == nid and e["kind"] == "at"):
+                    _, pal, locus, num = st.split(":", 3)
+                    for code in station_ocm.get(pal, {}).get(locus, {}).get(str(num), []):
+                        o = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
+                        got.setdefault(o, "station " + nodes[st]["text"])
+            for o, via in got.items():
+                edge(nid, o, "theme", via=via)
+                themes[nid].add(o)
+
+    # 4. roots that cross the Minds (hand-kept, sourced)
+    roots_file = root / "net" / "roots.json"
+    if roots_file.exists():
+        for r in load(roots_file).get("roots", []):
+            rid = node(f"root:{r['id']}", kind="root", text=r["name"], gloss=r.get("gloss", ""))
+            for w in r.get("words", []):
+                wid = word(w["lang"], w["text"], w.get("gloss", ""))
+                edge(wid, rid, "root", source=w.get("source", ""))
+
+    nodes_out = sorted(nodes.values(), key=lambda n: n["id"])
+    edges_out = sorted(edges, key=lambda e: (e["kind"], e["a"], e["b"], e.get("rel", "")))
+    counts = defaultdict(int)
+    for e in edges_out:
+        counts[e["kind"]] += 1
+    themed = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace") and themes.get(n["id"]))
+              for _, lang in PALACES}
+    total = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace")) for _, lang in PALACES}
+    return {
+        "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. "
+                 "Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
+        "counts": {"nodes": len(nodes_out), "edges": len(edges_out), "by_kind": dict(sorted(counts.items())),
+                   "ocm_floor": {LANG_NAME[l]: f"{themed[l]}/{total[l]}" for _, l in PALACES}},
+        "nodes": nodes_out,
+        "edges": edges_out,
+    }
+
+
+def cypher(g):
+    def lit(v):
+        if isinstance(v, bool):
+            return "true" if v else "false"
+        return "'" + str(v).replace("\\", "\\\\").replace("'", "\\'") + "'"
+
+    label = {"word": "Word", "station": "Station", "locus": "Locus", "ocm": "Theme", "root": "Root"}
+    out = ["// BashTat Net for Neo4j, made by tools/build_net.py. Paste into Neo4j Browser or run with cypher-shell.",
+           "// The offline master is net/bashtat_net.json; this file is only a copy.",
+           "CREATE CONSTRAINT node_id IF NOT EXISTS FOR (n:Node) REQUIRE n.id IS UNIQUE;"]
+    for n in g["nodes"]:
+        props = ", ".join(f"{k}: {lit(v)}" for k, v in n.items() if k != "id" and v not in ("", None))
+        out.append(f"MERGE (n:Node:{label.get(n['kind'], 'Node')} {{id: {lit(n['id'])}}})" + (f" SET n += {{{props}}};" if props else ";"))
+    for e in g["edges"]:
+        rel = (e.get("rel") or e["kind"]).upper().replace(" ", "_")
+        props = ", ".join(f"{k}: {lit(v)}" for k, v in e.items() if k not in ("a", "b", "kind") and v not in ("", None))
+        out.append(f"MATCH (a:Node {{id: {lit(e['a'])}}}), (b:Node {{id: {lit(e['b'])}}}) MERGE (a)-[r:{rel}]->(b)"
+                   + (f" SET r += {{{props}}};" if props else ";"))
+    return "\n".join(out) + "\n"
+
+
+def viewer(g):
+    tpl = (ROOT / "net" / "viewer.html").read_text(encoding="utf-8")
+    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"]},
+                         ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return tpl.replace("/*NET_DATA*/null", payload)
+
+
+def outputs(root=ROOT):
+    g = build(root)
+    return {OUT_JSON: json.dumps(g, ensure_ascii=False, indent=1) + "\n", OUT_CYPHER: cypher(g), OUT_HTML: viewer(g)}, g
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args(argv)
+    files, g = outputs()
+    c = g["counts"]
+    print(f"BashTat Net: {c['nodes']} nodes, {c['edges']} edges · " + ", ".join(f"{k} {v}" for k, v in c["by_kind"].items()))
+    print("  OCM floor (palace words with a theme): " + ", ".join(f"{k} {v}" for k, v in c["ocm_floor"].items()))
+    if a.check:
+        stale = [p.relative_to(ROOT).as_posix() for p, text in files.items()
+                 if not p.exists() or p.read_text(encoding="utf-8") != text]
+        if stale:
+            print("  out of date: " + ", ".join(stale) + " (run python3 tools/build_net.py)")
+            return 1
+        print("  files are up to date")
+        return 0
+    for p, text in files.items():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text, encoding="utf-8")
+        print(f"  wrote {p.relative_to(ROOT).as_posix()} ({len(text.encode('utf-8')) // 1024} KB)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

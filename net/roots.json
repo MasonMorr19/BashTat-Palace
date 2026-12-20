@@ -1,0 +1,20 @@
+{
+  "about": "Hand-kept word roots that cross the Minds. Each root lists its words by language and the sources that tie them to it. tools/build_net.py turns them into 'root' nodes and edges. Add a word only with a source; a look-alike that is NOT from the root goes under false_twins.",
+  "roots": [
+    {
+      "id": "s-l-m",
+      "name": "S-L-M",
+      "gloss": "peace, safety, wholeness (Arabic salām, salāma)",
+      "words": [
+        {"lang": "tt", "text": "сәлам", "gloss": "greeting, hello", "source": "Wiktionary: Tatar сәлам, from Arabic سَلَام 'peace'"},
+        {"lang": "ba", "text": "сәләм", "gloss": "greeting", "source": "Wiktionary: Bashkir сәләм, from Arabic سَلَام"},
+        {"lang": "tr", "text": "selam", "gloss": "greeting, hello", "source": "Wiktionary: Turkish selam, from Ottoman, from Arabic سَلَام (likely via Persian)"},
+        {"lang": "tr", "text": "selamet", "gloss": "safety, well-being", "source": "Wiktionary: Turkish selamet, from Ottoman سلامت"},
+        {"lang": "tl", "text": "salamat", "gloss": "thanks", "source": "Wiktionary: Tagalog salamat, from Malay selamat (from Arabic salāma); Arab News on Arabic words in Filipino"}
+      ],
+      "false_twins": [
+        {"lang": "ms", "text": "selam", "gloss": "to dive", "source": "Wiktionary: Malay selam, from Proto-Malayo-Polynesian *selem 'sink', not Arabic"}
+      ]
+    }
+  ]
+}

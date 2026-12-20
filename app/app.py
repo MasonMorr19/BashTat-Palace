@@ -2966,6 +2966,25 @@ elif any(n in selected_page for n in NET_NAME.values()):
     st.title(f"🕸️ {NET_NAME[current_palace()]} Explorer (Semantic Network)")
     st.markdown(f"*Explore the semantic network connecting {LANG} words with OCM cultural classifications.*")
 
+    # One Net for every Mind: the offline graph made by tools/build_net.py (net/bashtat_net.json is the master)
+    net_page = ROOT_DIR / "web" / "net.html"
+    with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish)", expanded=True):
+        st.markdown("Search any word to see its twins in the other languages, its palace station, its OCM themes "
+                    "and roots shared across the Minds, such as **S-L-M** (*сәлам*, *сәләм*, *selam*, *salamat*). "
+                    "Dashed twin lines come from Apertium, a machine dictionary, so they are likely, not checked. "
+                    "Everything works offline; Neo4j is optional.")
+        if net_page.is_file():
+            import streamlit.components.v1 as components
+            components.html(net_page.read_text(encoding="utf-8"), height=760, scrolling=True)
+            c1, c2, c3 = st.columns(3)
+            c1.download_button("⬇️ Offline viewer (net.html)", net_page.read_bytes(), "bashtat_net.html", "text/html")
+            for col, name, mime in ((c2, "bashtat_net.json", "application/json"), (c3, "bashtat_net.cypher", "text/plain")):
+                f = ROOT_DIR / "net" / name
+                if f.is_file():
+                    col.download_button(f"⬇️ {name}", f.read_bytes(), name, mime)
+        else:
+            st.info("Run `python3 tools/build_net.py` to make the graph.")
+
     # Load OCM data
     ocm_data = load_ocm_mapping()
     ocm_labels = ocm_data.get('ocm_labels', {})
