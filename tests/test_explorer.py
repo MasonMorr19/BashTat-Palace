@@ -151,6 +151,10 @@ class Explorer(unittest.TestCase):
         self.assertEqual([b["name"] for b in r["birds"]["birds"]], ["Eagle", "Crow", "Anqa", "Ringdove"])
         for q in r["birds"]["quiz"]:
             self.assertIn(q["correct"], q["options"])
+        self.assertEqual(len(r["epic"]["chapters"]), 10)
+        self.assertEqual(len(r["culture"]["words"]), len(json.loads((ROOT / "app/data/bashkir/words.json").read_text(encoding="utf-8"))))
+        for k in ("proverbs", "timeline", "facts"):
+            self.assertTrue(r["truth"][k], k)
 
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
