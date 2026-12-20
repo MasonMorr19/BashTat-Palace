@@ -213,11 +213,32 @@ def rooms():
     songs = read_opt(ROOT / "app" / "data" / "turkish" / "songs.json")
     gl = read_opt(ROOT / "app" / "data" / "bashkir" / "golden_light_data.json")
     abc = gl.get("alphabet", {})
+    epic = read_opt(ROOT / "app" / "data" / "bashkir" / "ural_batyr_epic.json")
     return {"trVerbs": {"filled": tr_verbs.get("filled", 0), "verbs": tr_verbs.get("verbs", [])},
             "songs": songs.get("songs", []),
             "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")},
             "golden": gl.get("golden_light", {}), "independence": gl.get("independence", {}),
-            "birds": read_opt(ROOT / "app" / "data" / "bashkir" / "four_birds.json")}
+            "birds": read_opt(ROOT / "app" / "data" / "bashkir" / "four_birds.json"),
+            "epic": epic,
+            "culture": culture(),
+            "truth": {"proverbs": gl.get("proverbs") or epic.get("proverbs", []),
+                      "timeline": gl.get("timeline") or epic.get("timeline", []),
+                      "facts": epic.get("cultural_facts", [])}}
+
+
+def culture():
+    """📖 Cultural Context (Bashkort Mind): each word's OCM codes, significance, sources and any
+    sensitivity note (palaces/bashkir words.json + ocm_mapping.json), as the Streamlit room reads them."""
+    ocm = read_opt(ROOT / "app" / "data" / "bashkir" / "ocm_mapping.json")
+    words = read_opt(ROOT / "app" / "data" / "bashkir" / "words.json") or []
+    to_ocm = ocm.get("bashkir_to_ocm", {})
+    out = []
+    for w in words:
+        c = w.get("cultural_context", {})
+        codes = sorted({str(x) for x in to_ocm.get(w["bashkir"], []) + c.get("ocm_codes", [])})
+        out.append({"w": w["bashkir"], "en": w.get("english", ""), "codes": codes, "own": [str(x) for x in c.get("ocm_codes", [])],
+                    "sig": c.get("significance", ""), "src": c.get("sources", []), "sens": c.get("sensitivity", {})})
+    return {"labels": ocm.get("ocm_labels", {}), "groups": ocm.get("thematic_groups", {}), "words": out}
 
 
 def tv():

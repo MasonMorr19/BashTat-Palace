@@ -137,7 +137,10 @@ the offline zip carries it), 📺 TV & World TV and 📻 Radio & podcasts (what
 songs without lyrics), 📥 Study files, and the Bashkort Mind's ✨ Golden Light (the
 legacy proverb and the 10 Ural-Batyr stations), ⚖️ Independence (the twelve reasons)
 and 📚 Four Birds (birds, quiz, Kierkegaard and Wittgenstein; its data now lives in
-`app/data/bashkir/four_birds.json`, read by both apps); the sidebar
+`app/data/bashkir/four_birds.json`, read by both apps), ⚔️ Ural-Batyr Epic (10 chapters:
+story, memory palace, vocabulary, unveiling), 📖 Cultural Context (the 190 words by word,
+by OCM code or by theme) and 🌟 Truth Unveiled (proverbs, timeline, cultural facts and the
+duality); the sidebar
 lists the rooms still in the Streamlit app, which move over in the next PRs.
 
 | File | What it does |
