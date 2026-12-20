@@ -217,6 +217,7 @@
     c.box = how === "good" ? Math.min(5, c.box + 1) : 1;
     c.next = today() + (how === "good" ? DAYS[c.box] : 0);
     r[k] = c; rsave(r); state.flip = false;
+    var jg = jstore(); jg.reviews++; jg.days[isoDay()] = 1; jsave(jg);
     recent.push(k); if (recent.length > 2) recent.shift();
   }
 
@@ -247,7 +248,11 @@
       toast("No recording of this yet, and this browser has no " + lv.voiceName + " voice to read it. Add one in Windows: Settings › Time & language › Speech.");
       if (!window.speechSynthesis) return;
     }
-    var u = new SpeechSynthesisUtterance(text); u.lang = lv.voice; u.rate = 0.85;
+    sayVoice(text);
+  }
+  function sayVoice(text, rate) {
+    if (!window.speechSynthesis) { toast("This browser has no voice to read it."); return; }
+    var u = new SpeechSynthesisUtterance(text); u.lang = L().voice; u.rate = rate || settings().rate;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
   function toast(msg) {
@@ -708,13 +713,480 @@
     return h;
   }
 
+  // ---- 📇 Verb Sheet (Turkish Mind): one card per verb, a tab per tense, + and − per person ----
+  function viewTrVerbs() {
+    var V = (D.rooms || {}).trVerbs || { verbs: [] }, q = (state.tvq || "").trim().toLowerCase();
+    var total = 0; V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
+    var verbs = V.verbs.filter(function (v) { return !q || v.infinitive.toLowerCase().indexOf(q) >= 0 || v.english.toLowerCase().indexOf(q) >= 0; });
+    state.tvt = state.tvt || {};
+    return '<p class="meta">One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in Obsidian ' +
+      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in.</p>" +
+      '<input class="search" id="tvq" placeholder="Search a verb (Turkish or English)" value="' + esc(state.tvq || "") + '">' +
+      '<div class="vgrid">' + verbs.map(function (v) {
+        var cur = state.tvt[v.infinitive] || v.tenses[0].key, t = v.tenses.filter(function (x) { return x.key === cur; })[0] || v.tenses[0];
+        return '<div class="vbox"><div class="vinf"><button class="cell" data-say="' + esc(v.infinitive) + '">' + esc(v.infinitive) + "</button></div>" +
+          '<div class="meta">' + esc(v.english) + " · " + esc(v.station) + "</div>" +
+          '<div class="ttabs">' + v.tenses.map(function (x) {
+            return '<button class="pill" data-tvt="' + esc(v.infinitive) + "|" + esc(x.key) + '" aria-pressed="' + (x.key === t.key) + '">' + esc(x.en) + "</button>"; }).join("") + "</div>" +
+          '<div class="meta">' + esc(t.tr) + " · " + esc(t.suffix) + "</div>" +
+          '<table class="vt"><tr><th></th><th class="y">+ yes</th><th class="n">− no</th></tr>' + t.rows.map(function (r) {
+            return '<tr><td class="meta">' + esc(r[0]) + '</td><td class="y"><button class="cell" data-say="' + esc(r[1]) + '">' + esc(r[1]) +
+              '</button></td><td class="n"><button class="cell" data-say="' + esc(r[2]) + '">' + esc(r[2]) + "</button></td></tr>"; }).join("") + "</table></div>";
+      }).join("") + "</div>";
+  }
+
+  // ---- 🎶 Şiir ve Şarkı (Turkish Mind): songs and poet-singers of the walk. No lyrics (they belong to their writers). ----
+  function viewSongs(p) {
+    var S = (D.rooms || {}).songs || [];
+    var where = {}; p.wings.forEach(function (w) { where[w.name.split(" – ")[0]] = w.name; });
+    return '<p class="meta">Songs and poet-singers tied to the places of the walk: title, who sings, who wrote it and our own one-line summary. Follow the links to hear them. No full lyrics here.</p>' +
+      S.map(function (x) {
+        return '<div class="panel"><div class="big"><button class="cell" data-say="' + esc(x.title) + '">🎵 ' + esc(x.title) + "</button></div>" +
+          "<p><b>Sung by</b> " + esc(x.singer) + "<br><b>Written by</b> " + esc(x.writer) + (x.album ? "<br><b>Album</b> " + esc(x.album) + " (" + esc(x.year) + ")" : "") +
+          (x.locus ? '<br><span class="meta">' + esc(where[x.locus] || x.locus) + "</span>" : "") + "</p><p><i>" + esc(x.summary) + "</i></p>" +
+          (x.words && x.words.length ? "<p><b>Words from the palace:</b> " + x.words.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '">' + esc(w) + "</button>"; }).join(" · ") + "</p>" : "") +
+          '<p class="meta">Sources: ' + (x.sources || []).map(function (u, i) { return /^https?:/.test(u) ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (i + 1) + "</a>" : esc(u); }).join(" · ") + "</p>" +
+          (x.unsure ? '<p class="warn">⚠️ Still to check: ' + esc(x.unsure) + "</p>" : "") + "</div>";
+      }).join("");
+  }
+
+  // ---- 🔤 Alphabet (Bashkort Mind): the 42 letters, the 9 that Russian lacks ----
+  function viewAlphabet() {
+    var A = (D.rooms || {}).alphabet || {}, SPECIAL = "ӘӨҮҒҠҢҘҪҺ";
+    var IPA = { "Ә": "/æ/ · a in cat", "Ө": "/ø/ · German ö", "Ү": "/y/ · German ü", "Ғ": "/ʁ/ · a soft gh", "Ҡ": "/q/ · a k deep in the throat",
+      "Ң": "/ŋ/ · ng in sing", "Ҙ": "/ð/ · th in this", "Ҫ": "/θ/ · th in think", "Һ": "/h/ · h in house" };
+    return '<p class="meta">' + esc(A.description || "") + "</p><h3>📍 The complete alphabet (" + (A.full_alphabet || []).length + " letters)</h3>" +
+      '<div class="abc">' + (A.full_alphabet || []).map(function (l) { return '<span class="' + (SPECIAL.indexOf(l) >= 0 ? "sp" : "") + '">' + esc(l) + "</span>"; }).join("") + "</div>" +
+      '<p class="meta"><span class="abc-key">green</span> = the special Bashkir letters that Russian does not have</p>' +
+      "<h3>🌟 The 9 special letters</h3>" + (A.special_letters || []).map(function (x) {
+        var ex = String(x.example || "").split(" ")[0];
+        return '<div class="panel abcrow"><span class="abcbig">' + esc(x.letter) + "</span><div><b>" + esc(x.name) + "</b> · " + esc(IPA[x.letter] || "") +
+          "<br>🔊 " + esc(x.sound) + '<br>📍 Example: <button class="cell" data-say="' + esc(ex) + '" lang="ba">' + esc(x.example) + "</button></div></div>";
+      }).join("");
+  }
+
+  // ---- ✨ Golden Light (Алтын Яҡты): the legacy proverb and the 10 stations of the Ural-Batyr walk ----
+  var GLC = { emerald: "#00AF66", sky: "#0066B3", blue: "#0044AA", amber: "#d4af37", red: "#cc3333", purple: "#8B5CF6", orange: "#F97316", cyan: "#06B6D4", slate: "#64748B" };
+  function viewGolden() {
+    var G = (D.rooms || {}).golden || {}, T = G.title || {}, P = G.legacy_proverb || {}, S = G.memory_palace_stations || [];
+    var i = Math.max(0, Math.min(S.length - 1, state.gl || 0)), x = S[i] || {}, col = GLC[x.color] || "#00AF66";
+    return '<p class="meta"><i>' + esc(T.subtitle_bashkir || "") + "</i><br><i>" + esc(T.subtitle_english || "") + "</i></p>" +
+      '<div class="proverb"><h3>🌟 The Legacy Proverb 🌟</h3><p class="pb"><button class="cell" data-say="' + esc(P.bashkir) + '" lang="ba">“' + esc(P.bashkir) + "”</button></p>" +
+      '<p class="pe">“' + esc(P.english) + '”</p><p class="meta">🇷🇺 ' + esc(P.russian) + "<br>[" + esc(P.phonetic) + "]</p></div>" +
+      "<p><i>This proverb anchors the Ural-Batyr mythology. When the hero Ural poured the waters of life for all rather than drinking them himself, he showed this truth: we live on through what we give. The sesen storytellers have passed it down for generations.</i></p>" +
+      "<h3>🏰 The Memory Palace of the Ural-Batyr Epic</h3>" +
+      '<div class="glnav">' + S.map(function (y, j) { return '<button class="pill" data-gl="' + j + '" aria-pressed="' + (j === i) + '" title="' + esc(y.title) + '">' + esc(y.icon || "📍") + "</button>"; }).join("") + "</div>" +
+      (S.length ? '<div class="panel" style="border-left:6px solid ' + col + '"><div class="glhead"><span class="big">' + esc(x.icon) + '</span><span class="chip" style="background:' + col + ';color:#fff">Station ' + esc(x.id) + "</span></div>" +
+        '<h2 style="color:' + col + '">' + esc(x.title) + '</h2><p class="big"><button class="cell" data-say="' + esc(x.bashkir) + '" lang="ba">' + esc(x.bashkir) + "</button></p><p>" + esc(x.summary) + "</p>" +
+        '<div class="two"><div class="panel"><h4>🔑 Memory peg</h4><p><code>' + esc(x.memory_peg) + '</code></p></div><div class="panel"><h4>🎨 Picture it</h4><p>' + esc(x.memory_image) + "</p></div></div>" +
+        '<h4>📚 Station vocabulary</h4><div class="grid">' + (x.vocab || []).map(function (v) {
+          return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(v.bashkir) + '" lang="ba">' + esc(v.bashkir) + '</button></div><div class="meta">[' + esc(v.phonetic) + ']</div><div class="en">' + esc(v.english) + "</div></div>"; }).join("") + "</div>" +
+        '<div class="row"><button class="pill" data-gl="' + (i - 1) + '"' + (i ? "" : " disabled") + '>← Previous station</button> <button class="pill" data-gl="' + (i + 1) + '"' + (i < S.length - 1 ? "" : " disabled") + ">Next station →</button></div></div>" : "");
+  }
+
+  // ---- ⚖️ Independence (Бәйһеҙлек): the twelve reasons, as the Streamlit room shows them ----
+  function viewIndependence() {
+    var I = (D.rooms || {}).independence || {}, T = I.title || {};
+    return "<h3>" + esc(T.subtitle || "") + '</h3><p class="meta"><i>By ' + esc(I.author || "") + " — " + esc(I.organization || "") + "</i></p>" +
+      '<div class="scroll"><div class="big">📜⚖️📜</div><h3>A Declaration of Rights</h3><p><i>“International law supports self-determination for peoples under colonial rule.”</i></p></div>' +
+      '<h3>The Twelve Reasons</h3><div class="two">' + (I.reasons || []).map(function (r) {
+        return '<div class="panel reason"><div class="glhead"><span class="big">' + esc(r.icon) + '</span><span class="chip">Reason ' + esc(r.id) + "</span></div><h4>" + esc(r.title) + "</h4><p>" + esc(r.description) + '</p><p class="meta">🏷️ <button class="cell" data-say="' + esc(r.bashkir_term) + '" lang="ba">' + esc(r.bashkir_term) + "</button></p></div>";
+      }).join("") + '</div><div class="scroll"><p class="big">📜 ⚖️ 📜</p><p><b><button class="cell" data-say="Халыҡ көсө — таш тишә" lang="ba">“Халыҡ көсө — таш тишә”</button></b><br><i>The people\'s strength pierces stone.</i></p></div>';
+  }
+
+  // ---- 📚 Four Birds of Ibn Arabi (app/data/bashkir/four_birds.json, shared with Streamlit) ----
+  function viewBirds() {
+    var B = (D.rooms || {}).birds || {}, K = B.kierkegaard || {}, W = B.wittgenstein || {};
+    state.quiz = state.quiz || {};
+    return '<p class="meta"><i>Understanding the cosmological framework of your learning journey.</i></p>' + (B.birds || []).map(function (b) {
+      return '<div class="panel bird ' + esc(b.color) + '"><h3>' + esc(b.symbol) + " " + esc(b.name) + " — " + esc(b.english) + "</h3><p><i>Arabic: " + esc(b.arabic) + "</i></p>" +
+        "<p><b>Domain:</b> " + esc(b.domain) + "<br><b>Location:</b> " + esc(b.locus) + "</p><p>" + esc(b.description) + "</p><p><b>Key vocabulary:</b> " +
+        b.vocabulary.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '" lang="ba">' + esc(w) + "</button>"; }).join(" ") + "</p></div>";
+    }).join("") + "<h3>🎯 Test your understanding</h3>" + (B.quiz || []).map(function (q, i) {
+      var a = state.quiz[i];
+      return '<div class="panel"><p><b>' + esc(q.question) + '</b></p><div class="row">' + q.options.map(function (o) {
+        var cls = a == null ? "" : o === q.correct ? " good" : o === a ? " bad" : "";
+        return '<button class="pill' + cls + '" data-quiz="' + i + "|" + esc(o) + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
+        (a == null ? "" : "<p>" + (a === q.correct ? "✅ Correct!" : "❌ The correct answer is: " + esc(q.correct)) + "</p>") + "</div>";
+    }).join("") + "<h3>🔄 Parallel frameworks: Ibn Arabi and Kierkegaard</h3>" +
+      '<div class="scroll"><i>“' + esc(K.quote) + "”</i><br>— " + esc(K.source) + "</div>" +
+      '<div class="two"><div><h4>Ibn Arabi\'s Four Birds</h4><ol>' + (B.birds || []).map(function (b) { return "<li>" + esc(b.symbol) + " <b>" + esc(b.name) + "</b> — " + esc(b.english) + "</li>"; }).join("") + "</ol></div>" +
+      "<div><h4>Kierkegaard's Three Stages</h4><ol>" + (K.stages || []).map(function (s) { return "<li>" + esc(s[0]) + " <b>" + esc(s[1]) + "</b> — " + esc(s[2]) + "</li>"; }).join("") + "</ol><p><i>“" + esc(K.choosing) + "”</i></p></div></div>" +
+      '<h3>The integration for language learning</h3><table class="tbl"><tr><th>Bird</th><th>Kierkegaard stage</th><th>Learning mode</th><th>Your task</th></tr>' +
+      (B.integration || []).map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</table>" +
+      '<div class="scroll" style="border-color:#cc3333"><h4>🔇 The limit of language (Wittgenstein)</h4><p><i>“' + esc(W.quote) + "”</i> — " + esc(W.source) + "</p><p>" + esc(W.note) + '</p><p class="big">🔥🕊️</p></div>';
+  }
+
+  // ---- ⚔️ Ural-Batyr Epic: ten chapters, each with its story, memory palace, words and unveiling ----
+  function viewEpic() {
+    var E = (D.rooms || {}).epic || {}, C = E.chapters || [], P = E.legacy_proverb || {};
+    var i = Math.max(0, Math.min(C.length - 1, state.ch || 0)), c = C[i] || {}, tab = state.chtab || "story", m = c.memory_palace || {};
+    var TABS = [["story", "📜 Story"], ["palace", "🧠 Memory Palace"], ["vocab", "📚 Vocabulary"], ["unveil", "🌟 Unveiling"]];
+    var body = tab === "story" ? "<h3>The Tale</h3>" + String(c.text || "").split(/\n\n+/).filter(function (x) { return x.trim(); }).map(function (x) { return "<p><i>" + esc(x.trim()) + "</i></p>"; }).join("") :
+      tab === "palace" ? '<h3>🧠 Method of Loci</h3><div class="panel"><h4>🔑 Memory peg</h4><p class="big"><code>' + esc(m.peg) + '</code></p></div><div class="panel"><h4>🎨 Picture it</h4><p>' + esc(m.image) + '</p></div><p class="callout"><b>Technique:</b> ' + esc(m.technique) + "</p>" :
+      tab === "vocab" ? '<h3>📚 Chapter vocabulary</h3><div class="grid">' + (c.vocabulary || []).map(function (v) {
+          return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(v.bashkir) + '" lang="ba">' + esc(v.bashkir) + '</button></div><div class="meta">[' + esc(v.phonetic) + ']</div><div class="en">' + esc(v.english) + "</div></div>"; }).join("") + "</div>" :
+      '<h3>🌟 The Unveiling</h3><div class="scroll" style="text-align:left"><p>' + esc(c.unveiling) + "</p></div>" +
+        (String(c.id) === "1" ? "<p><b>The duality of twins:</b> like Ural and Shulgen, twins carry the potential for both paths. One may seek the light, another may guard the depths. Both are needed: the hero who gives and the guardian who keeps memory in the dark.</p>" : "");
+    return '<p class="meta"><i>The founding myth of the Bashkir people: 4,576 lines of heroic legend.</i></p>' +
+      '<div class="scroll"><p class="big">✨ <b><button class="cell" data-say="' + esc(P.bashkir) + '" lang="ba">' + esc(P.bashkir) + "</button></b></p><p>" + esc(P.english) + '</p><p class="meta">[' + esc(P.phonetic) + "]</p></div>" +
+      "<h3>📖 The ten chapters</h3>" + '<div class="glnav">' + C.map(function (y, j) { return '<button class="pill" data-ch="' + j + '" aria-pressed="' + (j === i) + '" title="' + esc(y.title) + '">' + esc(y.icon || "📖") + "</button>"; }).join("") + "</div>" +
+      '<div class="panel bird ' + esc(String(c.bird || "").toLowerCase()) + '"><h2>' + esc(c.icon) + " Chapter " + esc(c.id) + ": " + esc(c.title) + '</h2><p class="big"><i><button class="cell" data-say="' + esc(c.bashkir) + '" lang="ba">' + esc(c.bashkir) + "</button></i></p>" +
+      "<p><b>Bird guide:</b> " + esc(c.bird) + " · <b>Theme:</b> " + esc(c.summary) + "</p></div>" +
+      '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-chtab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body +
+      '<div class="row" style="display:flex;justify-content:space-between;align-items:center"><button class="pill" data-ch="' + (i - 1) + '"' + (i ? "" : " disabled") + '>← Previous chapter</button><b>Chapter ' + (i + 1) + " of " + C.length +
+      '</b><button class="pill" data-ch="' + (i + 1) + '"' + (i < C.length - 1 ? "" : " disabled") + ">Next chapter →</button></div>";
+  }
+
+  // ---- 📖 Cultural Context (Bashkort Mind): eHRAF OCM classifications behind each word ----
+  function viewCulture() {
+    var K = (D.rooms || {}).culture || { labels: {}, groups: {}, words: [] }, L_ = K.labels, tab = state.cctab || "word";
+    var TABS = [["word", "📄 Browse by word"], ["ocm", "📊 Browse by OCM"], ["theme", "🎨 Thematic groups"]];
+    var h = '<p class="meta"><i>The anthropological depth behind each word, with eHRAF 2021 OCM classifications.</i></p>' +
+      '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-cctab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>";
+    var en = {}; K.words.forEach(function (w) { en[w.w] = w.en; });
+    if (tab === "word") {
+      var cur = K.words.filter(function (w) { return w.w === state.ccw; })[0] || K.words[0] || {};
+      h += '<label>Choose a word: <select id="ccw">' + K.words.map(function (w) { return '<option value="' + esc(w.w) + '"' + (w.w === cur.w ? " selected" : "") + ">" + esc(w.w) + " (" + esc(w.en) + ")</option>"; }).join("") + "</select></label>" +
+        '<label class="small" style="margin-left:14px"><input type="checkbox" id="ccsens"' + (state.ccsens ? " checked" : "") + "> 🔓 Show sensitive sources</label>" +
+        '<h2><button class="cell" data-say="' + esc(cur.w) + '" lang="ba">' + esc(cur.w) + "</button> — " + esc(cur.en) + "</h2>" +
+        ((cur.codes || []).length ? "<h3>🏷️ OCM categories (eHRAF 2021)</h3><ul>" + cur.codes.map(function (c) { return "<li><b>" + esc(c) + "</b>: " + esc(L_[c] || "Category " + c) + "</li>"; }).join("") + "</ul>" : "") +
+        (cur.sig ? '<h3>📜 Cultural significance</h3><div class="scroll" style="text-align:left">' + esc(cur.sig) + "</div>" : "") +
+        ((cur.src || []).length ? "<h3>📚 Sources</h3><ul>" + cur.src.map(function (x) { return "<li>" + (typeof x === "object" ? esc(x.author) + " (" + esc(x.year) + "). <i>" + esc(x.title) + "</i>" : esc(x)) + "</li>"; }).join("") + "</ul>" : "") +
+        (cur.sens && cur.sens.has_sensitive_context && state.ccsens ? '<h3>⚠️ Sensitivity context</h3><p class="warn">' + esc(cur.sens.note || "This topic has sensitive political context.") + "</p>" : "");
+    } else if (tab === "ocm") {
+      var codes = []; K.words.forEach(function (w) { w.own.forEach(function (c) { if (codes.indexOf(c) < 0) codes.push(c); }); }); codes.sort();
+      var sel = codes.indexOf(state.ccode) >= 0 ? state.ccode : codes[0];
+      h += '<label>OCM category: <select id="ccode">' + codes.map(function (c) { return '<option value="' + esc(c) + '"' + (c === sel ? " selected" : "") + ">" + esc(c) + ": " + esc(L_[c] || "Unknown") + "</option>"; }).join("") + "</select></label>" +
+        "<h3>" + esc(L_[sel] || "Category " + sel) + "</h3><ul>" + K.words.filter(function (w) { return w.own.indexOf(sel) >= 0; }).map(function (w) {
+          return '<li><button class="cell" data-say="' + esc(w.w) + '" lang="ba">' + esc(w.w) + "</button> (" + esc(w.en) + ")</li>"; }).join("") + "</ul>";
+    } else {
+      h += Object.keys(K.groups).map(function (k) {
+        var g = K.groups[k];
+        return "<details><summary>🎨 " + esc(g.display_name || k.replace(/_/g, " ")) + "</summary>" +
+          ((g.ocm_codes || []).length ? "<p><b>OCM codes:</b> " + g.ocm_codes.map(function (c) { return esc(c) + ": " + esc(L_[c] || "Unknown"); }).join(", ") + "</p>" : "") +
+          "<p><b>Words:</b> " + (g.words || []).map(function (w) { return '<button class="cell" data-say="' + esc(w) + '" lang="ba">' + esc(w) + "</button>" + (en[w] ? " (" + esc(en[w]) + ")" : ""); }).join(" | ") + "</p></details>";
+      }).join("") || "<p>No thematic groups defined yet.</p>";
+    }
+    return h;
+  }
+
+  // ---- 🌟 Truth Unveiled: proverbs, timeline, cultural facts and the duality of Ural and Shulgen ----
+  function viewTruth() {
+    var jt = jstore(); if (!jt.truth) { jt.truth = isoDay(); jsave(jt); }
+    var T = (D.rooms || {}).truth || {}, G = (D.rooms || {}).golden || {}, P = G.legacy_proverb || {}, tab = state.tutab || "prov";
+    var TABS = [["prov", "📜 Proverbs"], ["time", "⏳ Timeline"], ["facts", "📍 Cultural Facts"], ["dual", "🔥 The Duality"]];
+    function filt(list, key, id, dflt) {
+      var cats = []; list.forEach(function (x) { var c = x[key] || dflt; if (cats.indexOf(c) < 0) cats.push(c); });
+      var cur = state[id] || "All";
+      return { html: '<label>Filter by theme: <select id="' + id + '"><option>All</option>' + cats.map(function (c) { return "<option" + (c === cur ? " selected" : "") + ">" + esc(c) + "</option>"; }).join("") + "</select></label>",
+        list: list.filter(function (x) { return cur === "All" || (x[key] || dflt) === cur; }) };
+    }
+    var body;
+    if (tab === "prov") {
+      var f = filt(T.proverbs || [], "category", "tuprov", "General");
+      body = "<h3>📜 Bashkir proverbs — Мәҡәлдәр</h3>" + f.html + f.list.map(function (x) {
+        return '<div class="panel" style="border-left:5px solid #d4af37"><span class="chip" style="background:#d4af37">' + esc(x.category || "General") + '</span><p class="big"><button class="cell" data-say="' + esc(x.bashkir) + '" lang="ba">' + esc(x.bashkir) + "</button></p><p>🇷🇺 " + esc(x.russian) + "</p><p>🇬🇧 " + esc(x.english) + "</p></div>"; }).join("");
+    } else if (tab === "time") {
+      body = "<h3>⏳ Historical timeline — Тарих юлы</h3>" + (T.timeline || []).map(function (x) { return '<div class="tl"><b>' + esc(x.year) + "</b><span>" + esc(x.event) + "</span></div>"; }).join("");
+    } else if (tab === "facts") {
+      var CC = { history: "#0066B3", culture: "#00AF66", geography: "#d4af37", language: "#cc3333" }, g = filt(T.facts || [], "category", "tufact", "general");
+      body = "<h3>📍 Cultural facts — Мәҙәниәт</h3>" + g.html + g.list.map(function (x) {
+        return '<div class="panel"><div class="glhead"><span class="chip" style="background:' + (CC[x.category] || "#666") + '">' + esc(String(x.category || "general").toUpperCase()) + '</span><span class="meta">' + esc(x.year || "") + '</span></div><h4 style="color:#00af66">' + esc(x.title) + "</h4><p>" + esc(x.content) + "</p></div>"; }).join("");
+    } else {
+      body = '<h3>🔥 The duality: Ural and Shulgen</h3><div class="two"><div class="panel bird eagle"><h3>⛰️ URAL</h3><p><b>The path of light</b></p><p><b>Choice:</b> sacrifice for all<br><b>Symbol:</b> the mountains<br><b>Legacy:</b> eternal protection</p>' +
+        "<p><i>“I am not dying; I am becoming something greater. These mountains will be my body, and I will protect our people forever.”</i></p><p><b>Lesson:</b> true immortality comes through selfless action. The hero who gives everything gains everything.</p></div>" +
+        '<div class="panel bird crow"><h3>🌊 SHULGEN</h3><p><b>The path of depth</b></p><p><b>Choice:</b> power over love<br><b>Symbol:</b> the cave<br><b>Legacy:</b> guardian of memory</p>' +
+        "<p><i>“Brother... I see now what I became. Forgive me...”</i> — Shulgen's last words</p><p><b>Redemption:</b> Shulgan-Tash cave holds paintings about 16,000 years old. The one who fell guards the ancient memory in the dark.</p></div></div>" +
+        "<h3>The unity of opposites</h3><p>In Bashkir philosophy, Ural and Shulgen are not simply good and evil: they are complementary forces. The mountains rise into light; the caves descend into memory. Both are needed.</p>" +
+        "<p><b>For twins:</b> you carry both paths within you. One may be called to shine in the world; another to preserve and protect from the depths. Neither path is lesser. Together you form something whole, like the mountains and the caves of Bashkortostan.</p>" +
+        '<p><i>“<button class="cell" data-say="Батыр үлмәй, аты ҡала" lang="ba">Батыр үлмәй, аты ҡала</button>”</i> — the hero doesn\'t die, his name remains.</p>' +
+        '<div class="scroll"><p>⛰️ The Ural Mountains are Ural-Batyr\'s body.<br>🌊 Shulgan-Tash cave holds Shulgen\'s memory.<br>🌟 Together, they are Bashkortostan.</p></div>';
+    }
+    return '<p class="meta"><i>The Golden Light: proverbs, timeline and the deeper knowledge.</i></p>' +
+      '<div class="scroll" style="border-color:#d4af37"><h3 style="color:#b8860b">✨ Алтын Яҡты — Golden Light ✨</h3><p class="big"><b><button class="cell" data-say="' + esc(P.bashkir) + '" lang="ba">“' + esc(P.bashkir) + "”</button></b></p><p><i>“" + esc(P.english) + '”</i></p><p class="meta">[' + esc(P.phonetic) + "]</p></div>" +
+      '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-tutab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body;
+  }
+
+  // ---- 📥 Study files: take BashTat with you ----
+  function viewStudy() {
+    var one = HOSTED ? D.raw + "web/bashtat.html" : (CLIPROOT === "../" ? "../web/bashtat.html" : "bashtat.html");
+    return '<div class="panel"><h4>One file</h4><p><a class="pill" href="' + esc(one) + '" download>⬇️ bashtat.html</a> runs in any browser with no install: ' +
+      "every palace, the walk, word cards, Review, the dictionaries and sentences. Clips play from next to it or online.</p></div>" +
+      '<div class="panel"><h4>Everything offline, Anki and print</h4><p>These are made on the PC from the repo folder:</p><ul>' +
+      "<li><b>Zip with every clip</b> (Bashkir, Tatar, Turkish): <code>python -c \"import sys; sys.path.insert(0,'tools'); import build_explorer as b; open('BashTat.zip','wb').write(b.study_zip())\"</code></li>" +
+      "<li><b>Anki deck</b> (three sub-decks): <code>python tools/build_anki.py</code></li>" +
+      "<li><b>Study PDF</b> with a ▶ link and QR code per word: <code>python tools/build_pdf.py</code></li></ul>" +
+      '<p class="meta">The old Streamlit app still has one-click buttons for these until this room gets them.</p></div>';
+  }
+
   // The rooms, in the Streamlit app's order and with its names; [id, label, only these palaces]
+  // ---- 🧘 Sacred Practice, 📈 Your Journey (every Mind) and 📚 The Eleven Pillars (Bashkort Mind).
+  // Lists come from app/data/shared/practice.json, the same file the Streamlit rooms read.
+  // Your progress here stays in this browser (localStorage "bashtat-journey-v1"). ----
+  var JKEY = "bashtat-journey-v1", LANGNAME = { bashkir: "Bashkir", tatar: "Tatar", turkish: "Turkish" };
+  function jstore() { try { var j = JSON.parse(localStorage.getItem(JKEY) || "{}"); } catch (e) { j = {}; }
+    j.reviews = j.reviews || 0; j.days = j.days || {}; j.refl = j.refl || []; j.logi = j.logi || []; j.practices = j.practices || 0; j.ms = j.ms || {}; return j; }
+  function jsave(j) { try { localStorage.setItem(JKEY, JSON.stringify(j)); } catch (e) { /* private mode */ } }
+  function isoDay() { return new Date().toISOString().slice(0, 10); }
+  function lname(p) { return LANGNAME[(p || palace()).id] || "Bashkir"; }
+  function PR() { return (D.rooms || {}).practice || {}; }
+  function mastered(p) { var r = rstore(); return allWords(p).filter(function (w) { var c = r[cardKey(p, w)]; return c && c.box >= 3; }).length; }
+  function quote(lines) { return '<div class="scroll"><p><i>' + lines.join("</i></p><p><i>") + "</i></p></div>"; }
+  function bar(f) { return '<div class="bar"><div style="width:' + Math.round(Math.max(0, Math.min(1, f)) * 100) + '%"></div></div>'; }
+  var timer = null;
+  function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+  // A guided timer: steps = [[text, seconds], ...]; the bar and text live in #ptimer.
+  function runTimer(steps, done) {
+    stopTimer();
+    var total = steps.reduce(function (a, s) { return a + s[1]; }, 0), t = 0;
+    function show() {
+      var el = document.getElementById("ptimer"); if (!el) { stopTimer(); return; }
+      var acc = 0, txt = steps[steps.length - 1][0];
+      for (var i = 0; i < steps.length; i++) { if (t < acc + steps[i][1]) { txt = steps[i][0]; break; } acc += steps[i][1]; }
+      el.innerHTML = "<p><b>" + esc(txt) + "</b></p>" + bar(t / total) + '<p class="meta">' + (total - t) + " s left</p>";
+    }
+    show();
+    timer = setInterval(function () {
+      t++;
+      if (t >= total) { stopTimer(); var el = document.getElementById("ptimer"); if (el) { el.innerHTML = '<p class="ok">' + esc(done) + "</p>" + bar(1); } var j = jstore(); j.practices++; jsave(j); return; }
+      show();
+    }, 1000);
+  }
+  function viewSacred(p) {
+    var tab = state.sptab || "breath", lang = lname(p), j = jstore(), P = PR();
+    var TABS = [["breath", "🌬️ Breathing Practice"], ["logi", "🛡️ Logismoi Awareness"], ["silence", "🤫 The Silence"], ["self", "📿 Self-Acting Progress"]];
+    var body;
+    if (tab === "breath") {
+      var ws = allWords(p).slice(0, 20), cur = ws.filter(function (w) { return w.w === state.spw; })[0] || ws[0] || { w: "", en: "" };
+      body = "<h3>🌬️ Breathing Practice</h3><p><i>Adapted from the Hesychastic tradition of the Way of a Pilgrim</i></p>" +
+        "<blockquote>“Sit down alone and in silence. Lower your head, shut your eyes, breathe out gently, and imagine yourself looking into your own heart.” — Saint Simeon the New Theologian</blockquote>" +
+        "<ol><li><b>Inhale (4 counts):</b> see the " + esc(lang) + " word in your mind</li><li><b>Hold (2 counts):</b> feel its meaning settle in your heart</li>" +
+        "<li><b>Exhale (4 counts):</b> speak the word aloud</li><li><b>Rest (2 counts):</b> let it settle like snow on Yamantau</li></ol>" +
+        '<label>Choose a word to practise: <select id="spw">' + ws.map(function (w) { return "<option" + (w.w === cur.w ? " selected" : "") + ">" + esc(w.w) + "</option>"; }).join("") + "</select></label>" +
+        '<div class="panel" style="text-align:center"><p class="big" style="font-size:2.5rem"><button class="cell" data-say="' + esc(cur.w) + '">' + esc(cur.w) + "</button></p><p>" + esc(cur.en) + "</p></div>" +
+        '<button class="btn" id="spbreath">🌬️ Begin 24-second breathing practice</button><div id="ptimer"></div>';
+    } else if (tab === "logi") {
+      var counts = {}; j.logi.forEach(function (x) { counts[x.x] = (counts[x.x] || 0) + 1; });
+      var top = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 5);
+      body = "<h3>🛡️ Logismoi Awareness</h3><p><i>From the Athonite tradition of Father Maximos</i></p>" +
+        "<blockquote>“Logismoi are like airplanes. If there's no airport, they can't land. If we don't allow a logismos to land inside the depths of our hearts and minds, even if it bothers us, we should never be afraid of it.” — Father Maximos</blockquote>" +
+        "<p><b>What are logismoi?</b> Thoughts of special quality and power: not ordinary thoughts but penetrating forces that can pull us away from practice. In language learning, they are the distractions that pull us away from focused study.</p>" +
+        "<p><b>The five stages of a logismos:</b></p><ol><li><b>Assault:</b> the thought first attacks (“Check your phone”)</li><li><b>Interaction:</b> you begin to engage with it</li><li><b>Consent:</b> you accept the distraction</li><li><b>Captivity:</b> the distraction takes residence</li><li><b>Passion:</b> it becomes habitual</li></ol>" +
+        "<p><b>Way through:</b> Notice → Refuse → Return to practice</p><hr><h4>📝 Track your logismoi</h4>" +
+        '<label>What distracted you today? <select id="splogi">' + (P.distractions || []).map(function (d) { return "<option>" + esc(d) + "</option>"; }).join("") + "</select></label> " +
+        '<label>Notes (optional): <input id="splnote" type="text"></label> <button class="btn" id="splsave">Record logismos</button>' +
+        (state.spmsg ? '<p class="ok">' + esc(state.spmsg) + "</p>" : "") +
+        (top.length ? "<h4>Your logismoi patterns</h4><ul>" + top.map(function (k) { return "<li><b>" + esc(k) + "</b>: " + counts[k] + " times</li>"; }).join("") + "</ul>" : "");
+    } else if (tab === "silence") {
+      body = "<h3>🤫 The Silence</h3><p><i>From Wittgenstein and the apophatic tradition</i></p>" +
+        "<blockquote>“Whereof one cannot speak, thereof one must be silent.” — Wittgenstein, Tractatus 7</blockquote>" +
+        "<blockquote>“There are indeed, things that are inexpressible. They show themselves. That is the mystical.” — Wittgenstein, Tractatus 6.522</blockquote>" +
+        "<p><b>The practice of unknowing.</b> Some things cannot be learned through words alone. The deepest knowledge of a language comes not from definitions but from <i>dwelling</i> in it.</p>" +
+        "<p>Tyler names six “strategies of unknowing”:</p><ol><li>Direction of locution (speaking to oneself)</li><li>Contradiction (holding paradoxes)</li><li>Avoiding conclusions (remaining open)</li><li>Disorientation (breaking expectations)</li><li>Humour (lightness amid depth)</li><li>Ordinary speech (simplicity)</li></ol>" +
+        "<p>Sit for 2 minutes in silence. Let " + esc(lang) + " words arise naturally. Do not force them. Simply be present.</p>" +
+        '<button class="btn" id="spsilence">🤫 Begin 2-minute silence</button><div id="ptimer"></div>';
+    } else {
+      var m = mastered(p), st = m < 50 ? ["🌱 Beginning", "Each word requires conscious effort. This is normal.", m / 50] : m < 200 ? ["🌿 Ease", "Words are becoming familiar. Practice is easier.", (m - 50) / 150] :
+        m < 500 ? ["🌳 Delight", "You find joy in simple sentences. Keep going!", (m - 200) / 300] : ["🌟 Self-Acting", lang + " is becoming part of you.", 1];
+      body = "<h3>📿 Self-Acting Progress</h3><p><i>From the Way of a Pilgrim</i></p><p>The Pilgrim describes a progression in prayer practice:</p>" +
+        '<table class="vt"><tr><th>Stage</th><th>Prayers a day</th><th>Experience</th></tr><tr><td>Beginning</td><td>3,000</td><td>“Effort required”</td></tr><tr><td>Ease</td><td>6,000</td><td>“Became easy and pleasant”</td></tr><tr><td>Delight</td><td>12,000</td><td>“Joy and delight”</td></tr><tr><td>Self-Acting</td><td>Continuous</td><td>“The prayer filled my consciousness”</td></tr></table>' +
+        "<p><b>Applied to language learning:</b></p>" +
+        '<table class="vt"><tr><th>Stage</th><th>Words mastered</th><th>Reviews</th><th>Experience</th></tr><tr><td>Beginning</td><td>0–50</td><td>0–100</td><td>Conscious effort</td></tr><tr><td>Ease</td><td>50–200</td><td>100–500</td><td>Growing comfort</td></tr><tr><td>Delight</td><td>200–500</td><td>500–2,000</td><td>Joy in simple sentences</td></tr><tr><td>Self-Acting</td><td>500+</td><td>2,000+</td><td>' + esc(lang) + " arises naturally</td></tr></table>" +
+        '<div class="panel"><h3>' + st[0] + "</h3><p>" + esc(st[1]) + "</p><p><b>Words mastered</b> (box 3 or higher in 🔄 Review): " + m + "</p><p><b>Total reviews:</b> " + j.reviews + "</p><p><b>Sacred practices:</b> " + j.practices + "</p>" + bar(st[2]) + "</div>" +
+        "<blockquote>“I spent the entire summer continuously repeating the Jesus Prayer… all thoughts seemed to vanish on their own… without any effort.” — The Pilgrim</blockquote>" +
+        "<p><i>Your goal: when " + esc(lang) + " words arise naturally, without effort, you will have reached self-acting fluency.</i></p>";
+    }
+    return '<p class="meta"><i>Contemplative exercises for language learning transformation</i></p>' +
+      quote(["“May the remembrance of Jesus unite with your breathing.” — Saint John of the Ladder", "“The prayer alone filled my consciousness.” — The Way of a Pilgrim"]) +
+      '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-sptab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body;
+  }
+  function viewJourney(p) {
+    var j = jstore(), lang = lname(p), m = mastered(p), lit = store(), P = PR();
+    var stations = 0; p.wings.forEach(function (w) { w.stations.forEach(function (s) { if (lit[s.id]) stations++; }); });
+    var days = Object.keys(j.days).length;
+    var aes = Math.min(100, m * 2 + stations * 5), eth = Math.min(100, Math.floor(j.reviews / 5) + days * 3),
+      rel = Math.min(100, (j.truth ? 50 : 0) + j.refl.length * 10 + Math.floor(m / 5));
+    var stage = rel >= 50 ? ["🟣 Religious (Identity Seeker)", "Faith is: that the self in being itself and in wanting to be itself is grounded transparently in God."] :
+      eth >= 50 ? ["🟡 Ethical (Committed Learner)", "The act of choosing is a literal and strict expression of the ethical."] :
+      ["🔵 Aesthetic (Curious Explorer)", "The aesthetic factor in a person is that by which he is immediately what he is."];
+    var now = isoDay(), MS = [["first_word", "🌱 First word mastered", m >= 1], ["first_lantern", "🏮 First lantern lit", stations >= 1], ["truth", "🌟 Truth Unveiled visited", !!j.truth],
+      ["fifty", "🌿 50 words mastered", m >= 50], ["hundred", "🌳 100 words mastered", m >= 100], ["two_hundred", "🏔️ 200 words mastered", m >= 200], ["five_hundred", "⭐ 500 words mastered", m >= 500]];
+    var changed = false; MS.forEach(function (x) { if (x[2] && !j.ms[p.id + ":" + x[0]]) { j.ms[p.id + ":" + x[0]] = now; changed = true; } });
+    if (changed) jsave(j);
+    var prompts = (P.prompts || [""]).map(function (s) { return s.replace(/\{lang\}/g, lang); }), today = prompts[new Date().getDate() % prompts.length];
+    function col(cls, head, sub, score, items) {
+      return '<div class="panel bird ' + cls + '"><h4>' + head + "</h4><p><i>" + sub + "</i></p>" + bar(score / 100) + "<p><b>" + score + "%</b> complete</p><ul>" +
+        items.map(function (x) { return "<li>" + esc(x[0]) + " " + (x[1] ? "✓" : "○") + "</li>"; }).join("") + "</ul></div>";
+    }
+    return '<p class="meta"><i>Track your progression through the stages of learning</i></p>' +
+      quote(["“The question is, under what categories one wants to contemplate the entire world and would oneself live.” — Kierkegaard, Either/Or"]) +
+      "<h3>Current stage: " + stage[0] + "</h3><p><i>“" + esc(stage[1]) + "”</i> — Kierkegaard</p><hr><h3>The three stages</h3>" +
+      '<div class="three">' +
+      col("eagle", "🔵 AESTHETIC", "Curiosity &amp; exploration", aes, [["Light a lantern in the Palace", stations >= 1], ["Try a Sacred Practice", j.practices >= 1], ["Master 10 words", m >= 10]]) +
+      col("ringdove", "🟡 ETHICAL", "Commitment &amp; duty", eth, [["Daily practice (50 reviews)", j.reviews >= 50], ["100+ reviews", j.reviews >= 100], ["Build 5 sentences", bstore().length >= 5]]) +
+      col("anqa", "🟣 RELIGIOUS", "Identity &amp; transformation", rel, [["Truth Unveiled", !!j.truth], ["Reflect on your journey (3)", j.refl.length >= 3], ["500+ words", m >= 500]]) + "</div>" +
+      '<p class="meta">Counted in this browser: ' + m + " words mastered (box 3+ in 🔄 Review), " + stations + " lanterns lit, " + j.reviews + " reviews on " + days + " days.</p><hr>" +
+      "<h3>📝 Reflection journal</h3><p><i>“Choose, and you shall see what validity there is in it.”</i> — Kierkegaard</p><p><b>Today's prompt:</b> <i>" + esc(today) + "</i></p>" +
+      '<textarea id="jrefl" rows="6" style="width:100%"></textarea><p><button class="btn" id="jsave" data-prompt="' + esc(today) + '">Save reflection</button></p>' +
+      (state.jmsg ? '<p class="ok">' + esc(state.jmsg) + "</p>" : "") +
+      (j.refl.length ? "<details><summary>📖 Previous reflections (" + j.refl.length + ")</summary>" + j.refl.slice(-10).reverse().map(function (e) {
+        return "<p><b>" + esc(e.d) + "</b> — <i>" + esc(e.p) + "</i></p><blockquote>" + esc(e.t) + "</blockquote>"; }).join("") + "</details>" : "") +
+      "<hr><h3>🎯 Milestones</h3>" + MS.map(function (x) { var d = j.ms[p.id + ":" + x[0]]; return "<p>" + (d ? "✅ <b>" + esc(x[1]) + "</b> — " + esc(d) : "⬜ " + esc(x[1]) + " — <i>not yet</i>") + "</p>"; }).join("");
+  }
+  function viewPillars() {
+    var P = PR();
+    var LAYERS = [["7", "IMAGINATIVE EMBODIMENT (Le Guin)", "The memory palace itself: maps, journeys"], ["6", "CULTURAL PATHOLOGY DIAGNOSIS (Coombes/Dalrymple)", "What NOT to do; why Bashkir preservation matters"],
+      ["5", "LIFEWORLD ANCHORING (Eriksen, Kirsch)", "Bashkir communities, indigenous self-determination"], ["4", "MYSTICAL & INEFFABLE (Tyler, Wittgenstein, Ibn Arabi)", "What can only be SHOWN, not said"],
+      ["3", "EXISTENTIAL COMMITMENT (Kierkegaard)", "Knowledge is LIVED, not just understood"], ["2", "PHILOSOPHICAL FOUNDATIONS (Plato)", "Archetypal questions; dialogical inquiry"],
+      ["1", "LOGICAL CRITERIA (Hurley, Wittgenstein)", "What counts as valid knowledge; limits of language"]];
+    return '<p class="meta"><i>The epistemological foundation of the Bashkir Memory Palace</i></p>' +
+      quote(["“This is not a random library but a blueprint for ethical, rigorous, responsive knowledge preservation.” — The Epistemology Blueprint"]) +
+      "<p>This app draws on <b>14 foundational texts</b> organised into a seven-layer system. This page explains the foundations, so you understand not just <i>what</i> you're learning but <i>how</i> the system is designed to help you learn.</p><hr>" +
+      "<h3>The seven-layer architecture</h3>" + LAYERS.map(function (l) { return '<div class="panel" style="padding:8px 14px;margin:6px 0"><b>Layer ' + l[0] + " · " + esc(l[1]) + '</b><br><span class="meta">→ ' + esc(l[2]) + "</span></div>"; }).join("") +
+      "<hr><h3>The eleven works</h3>" + (P.works || []).map(function (w) {
+        return "<details><summary>" + esc(w.icon) + " " + esc(w.title) + " — " + esc(w.author) + "</summary><p><b>Layer:</b> " + esc(w.layer) + "</p><p><b>Function:</b> " + esc(w.function) + "</p><p><b>Key concept:</b> <i>" + esc(w.key_concept) + "</i></p></details>"; }).join("") +
+      "<hr><h3>The three mystical texts (additional)</h3>" + (P.mystical || []).map(function (t) {
+        return "<details><summary>" + esc(t.icon) + " " + esc(t.title) + " — " + esc(t.tradition) + "</summary><p><b>Contribution:</b> " + esc(t.contribution) + "</p></details>"; }).join("") +
+      "<hr><h3>How they work together</h3><p>The 14 texts form a <b>mutually constraining system</b>:</p><ol>" +
+      "<li><b>Logic (Hurley, Wittgenstein)</b> provides precision and marks where language fails</li><li><b>Philosophy (Plato, Kierkegaard)</b> poses eternal questions and demands lived commitment</li>" +
+      "<li><b>Mysticism (Tyler, Ibn Arabi, Pilgrim, Maximos)</b> engages the transcendent through practice</li><li><b>Anthropology (Eriksen, Kirsch)</b> grounds everything in actual communities</li>" +
+      "<li><b>Ethics (Coombes/Dalrymple)</b> diagnoses failure and motivates better design</li><li><b>Imagination (Le Guin)</b> embodies it all in navigable worlds</li></ol>" +
+      "<p><b>The result is a learning system that is:</b></p><ul><li>✅ Philosophically rigorous</li><li>✅ Culturally respectful</li><li>✅ Pedagogically transformative</li><li>✅ Alert to power and pathology</li><li>✅ Open to the transcendent</li><li>✅ Navigable and alive</li></ul>" +
+      quote(["“The journey made within yourself leads to yourself.” — Ibn Arabi"]);
+  }
+
+  // ---- 📗 Сәлам course and 🎓 Lectures & Books (Tatar Mind) ----
+  // One question at a time, four options; the same rules as Streamlit's selam_quiz.
+  function mcq(key, items, promptOf, answerOf, intro) {
+    if (items.length < 2) return "<p>Not enough items here for a quiz.</p>";
+    var q = (state.mcq = state.mcq || {})[key] = (state.mcq[key] || { seed: 0, right: 0, asked: 0, said: null });
+    var seed = q.seed * 7919 + key.length * 31, pick = items[seed % items.length], ans = answerOf(pick);
+    var answers = []; items.forEach(function (i) { var a = answerOf(i); if (answers.indexOf(a) < 0) answers.push(a); });
+    var wrong = answers.filter(function (a) { return a !== ans; }), opts = [];
+    for (var i = 0; i < wrong.length && opts.length < 3; i++) opts.push(wrong[(seed + i * 5) % wrong.length]);
+    opts = opts.filter(function (o, k) { return opts.indexOf(o) === k; });
+    opts.splice(seed % (opts.length + 1), 0, ans);
+    return "<p>" + intro + '</p><h3 lang="tt">' + esc(promptOf(pick)) + '</h3><div class="row">' + opts.map(function (o) {
+      return '<button class="pill" data-mcq="' + esc(key) + '" data-ans="' + esc(o) + '" data-right="' + esc(ans) + '" data-tt="' + esc(pick.tt || "") + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
+      (q.said ? '<p class="' + (q.said[0] ? "ok" : "warn") + '">' + (q.said[0] ? "✅ Yes: " : "Not quite. It was: ") + esc(q.said[1]) + "</p>" : "") +
+      '<p class="meta">' + q.right + " of " + q.asked + " right this visit</p>";
+  }
+  function viewSelam() {
+    var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
+    if (!mods.length) return "<p>No Сәлам modules yet.</p>";
+    var mi = Math.min(state.selm || 0, mods.length - 1), mod = mods[mi], les = mod.lessons, li = Math.min(state.sell || 0, les.length - 1), l = les[li], tab = state.seltab || "words";
+    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["kem", "👤 Кем or Нәрсә?"]];
+    var body;
+    if (tab === "words") {
+      body = (l.rule ? '<p class="callout">' + esc(l.rule) + "</p>" : "") + '<div class="three">' + l.words.map(function (w) {
+        return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
+          (w.beats && w.beats !== w.tt ? '<div class="beats">' + esc(w.beats) + "</div>" : "") + '<div class="en">' + esc(w.en) + (w.unsure ? " · <i>check with a native speaker</i>" : "") + "</div></div>"; }).join("") + "</div>" +
+        (l.frames && l.frames.length ? "<h4>Say it in a sentence</h4>" + l.frames.map(function (f) {
+          return '<p><button class="cell" data-say="' + esc(f.tt) + '" lang="tt"><b>' + esc(f.tt) + "</b></button><br>" + esc(f.en) + "</p>"; }).join("") : "");
+    } else if (tab === "sit") {
+      var sits = []; les.forEach(function (x) { (x.situations || []).forEach(function (y) { sits.push(y); }); });
+      body = mcq("sit" + mi, sits, function (x) { return x.en; }, function (x) { return x.tt; }, "Read the moment, then pick what you would say.");
+    } else if (tab === "quiz") {
+      body = mcq("q" + mi + "_" + li, l.words, function (w) { return w.tt; }, function (w) { return w.en; }, "What does it mean? Tap the English.");
+    } else {
+      var kk = []; les.forEach(function (x) { x.words.forEach(function (w) { if ("kem" in w) kk.push({ tt: w.tt, en: w.en, ans: w.kem ? "Кем? (who)" : "Нәрсә? (what)" }); }); });
+      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it? (Animals get кем? too.)");
+    }
+    return '<p class="meta"><i>Our own words and drills that follow the order of the <b>Сәлам</b> school course. The book\'s pages and its own audio are at <a href="https://selam.tatar/" target="_blank" rel="noopener">selam.tatar</a>.</i></p>' +
+      '<label>Module <select id="selm">' + mods.map(function (m, i) { return '<option value="' + i + '"' + (i === mi ? " selected" : "") + ">" + esc(m.title) + "</option>"; }).join("") + "</select></label> " +
+      '<label>Lesson <select id="sell">' + les.map(function (x, i) { return '<option value="' + i + '"' + (i === li ? " selected" : "") + ">" + esc(x.n + " " + x.tt + " · " + x.en) + "</option>"; }).join("") + "</select></label>" +
+      '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-seltab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body;
+  }
+  function viewLectures() {
+    var ICON = { lecture: "🎤", book: "📚", poem: "📜", image: "🖼️", text: "📰", slide: "🪧" };
+    return '<p class="meta"><i>From the Tatar Vault\'s media notes. Each one links to the words it carries.</i></p>' + ((D.rooms || {}).lectures || []).map(function (m) {
+      return "<details><summary>" + (ICON[m.type] || "📎") + " " + esc(m.title) + "</summary>" + (m.by ? "<p><i>" + esc(m.by) + "</i></p>" : "") +
+        "<p>" + esc(m.note || "") + "</p>" + (m.tatar && m.tatar.length ? "<p><b>Words:</b> " + m.tatar.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '" lang="tt">' + esc(w) + "</button>"; }).join(" · ") + "</p>" : "") +
+        (m.url ? '<p><a href="' + esc(m.url) + '" target="_blank" rel="noopener">Open</a></p>' : "") + "</details>"; }).join("");
+  }
+
+  // ---- ✍️ Sentence Builder (Bashkort Mind) and ⚙️ Settings (every Mind). The phrasebook and the
+  // settings stay in this browser (localStorage "bashtat-phrasebook-v1", "bashtat-settings-v1"). ----
+  var BKEY = "bashtat-phrasebook-v1", SKEY = "bashtat-settings-v1";
+  function bstore() { try { return JSON.parse(localStorage.getItem(BKEY) || "[]"); } catch (e) { return []; } }
+  function bsave(b) { try { localStorage.setItem(BKEY, JSON.stringify(b)); } catch (e) { /* private mode */ } }
+  function settings() { try { var s = JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) { s = {}; } s.rate = s.rate || 0.85; return s; }
+  function bankWord(w) { var B = ((D.rooms || {}).builder || {}).bank || [], hit = null; B.forEach(function (c) { c[1].forEach(function (x) { if (x.w === w) hit = x; }); }); return hit; }
+  // Play the recorded clip of each word, one after another (every Bashkir word has one).
+  function playWords(ws) {
+    var p = palace(), i = 0;
+    (function next() {
+      if (i >= ws.length) return;
+      var x = bankWord(ws[i++]);
+      if (!x || !x.clip) { next(); return; }
+      var urls = clipUrls(p, x.clip), a = new Audio(urls[0]);
+      a.onended = next; a.onerror = function () { if (urls[1]) { a = new Audio(urls[1]); a.onended = next; a.play().catch(next); } else next(); };
+      a.play().catch(a.onerror);
+    })();
+  }
+  // One MP3 made by joining the words' clips (MP3 frames join cleanly). Works on localhost (BashTat.bat).
+  function downloadWords(ws, name) {
+    var p = palace(), parts = ws.map(function (w) { var x = bankWord(w); return x && x.clip ? clipUrls(p, x.clip) : null; });
+    if (parts.some(function (u) { return !u; })) { toast("Some words have no recording, so there is no audio file to make."); return; }
+    function get(urls) { return fetch(urls[0]).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { if (!urls[1]) throw 0; return fetch(urls[1]).then(function (r) { if (!r.ok) throw 0; return r.blob(); }); }); }
+    Promise.all(parts.map(get)).then(function (blobs) {
+      var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(blobs, { type: "audio/mpeg" })); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    }).catch(function () { toast("The clips could not be read here. Open BashTat with BashTat.bat (localhost) and try again."); });
+  }
+  function viewBuilder() {
+    var B = (D.rooms || {}).builder || {}, bank = B.bank || [], cat = Math.min(state.bcat || 0, Math.max(0, bank.length - 1)), sent = state.bsent || [], book = bstore();
+    var h = '<p class="meta"><i>Make your own Bashkir sentences, hear them in the recorded voice, and save them as audio for poems or stories.</i></p>' +
+      '<h3>📍 Sentence patterns</h3><div class="three">' + (B.patterns || []).map(function (x) {
+        var ex = (x.examples || [{}])[0] || {};
+        return '<div class="panel"><b>' + esc(x.name) + "</b><p><code>" + esc(x.template) + "</code></p><p><i>" + esc(x.english_pattern) + "</i></p>" +
+          (ex.bashkir ? '<p class="meta">Ex: <button class="cell" data-say="' + esc(ex.bashkir) + '" lang="ba">' + esc(ex.bashkir) + "</button></p>" : "") + "</div>"; }).join("") + "</div><hr>" +
+      "<h3>🐦 Word bank</h3><p><i>Tap words to add them to your sentence. They are sorted by meaning (OCM codes first).</i></p>" +
+      '<div class="ttabs">' + bank.map(function (c, i) { return '<button class="pill" data-bcat="' + i + '" aria-pressed="' + (i === cat) + '">' + esc(c[0]) + " (" + c[1].length + ")</button>"; }).join("") + "</div>" +
+      '<div class="wbank">' + (bank[cat] ? bank[cat][1] : []).map(function (x) { return '<button class="pill" data-badd="' + esc(x.w) + '"><b>' + esc(x.w) + "</b><br><i>" + esc(x.en) + "</i></button>"; }).join("") + "</div><hr>" +
+      "<h3>📜 Your sentence</h3>";
+    if (sent.length) {
+      h += '<div class="panel"><p class="big">' + sent.map(function (w, i) { return '<button class="pill" data-bdel="' + i + '" title="Tap to take it out">' + esc(w) + " ✕</button>"; }).join(" ") + "</p>" +
+        '<p class="meta">Gloss: ' + esc(sent.map(function (w) { var x = bankWord(w); return x ? x.en : "?"; }).join(" | ")) + "</p></div>" +
+        '<div class="row"><button class="btn" id="bwords">🔊 Hear it (recorded words)</button> <button class="btn" id="bslow">🐢 Hear it slowly (browser voice)</button> <button class="btn" id="bsave">💾 Save to phrasebook</button> <button class="btn" id="bmp3">⬇️ Download audio (MP3)</button> <button class="btn" id="bclear">🗑️ Clear</button></div>' +
+        (state.bmsg ? '<p class="ok">' + esc(state.bmsg) + "</p>" : "") +
+        '<h3>📖 Grammar helper</h3><div class="callout"><p><b>Bashkir word order: Subject - Object - Verb (SOV)</b></p><p>Unlike English (I <i>see</i> the mountain), Bashkir puts the verb at the END:<br>Мин тауҙы <b>күрәм</b> (I mountain <b>see</b>)</p>' +
+        "<p><b>Case suffixes:</b> nominative (subject): no suffix · dative (to/for): -ға/-гә · accusative (object): -ны/-не · ablative (from): -дан/-дән</p></div>";
+    } else {
+      h += "<p><i>Tap words in the word bank to build your sentence.</i></p>";
+    }
+    if (book.length) {
+      h += "<hr><h3>📒 Your phrasebook (" + book.length + ")</h3>" + book.slice().reverse().map(function (x, ri) {
+        var i = book.length - 1 - ri;
+        return '<div class="panel"><b>' + esc(x.ba) + '</b><br><span class="meta">' + esc(x.gloss) + " · " + esc(x.d) + '</span><div class="row"><button class="btn" data-bplay="' + i + '">▶️ Play</button> <button class="btn" data-bdl="' + i + '">⬇️ Download</button> <button class="btn" data-brm="' + i + '">🗑️ Remove</button></div></div>'; }).join("");
+    }
+    return h;
+  }
+  function viewSettings(p) {
+    var s = settings(), j = jstore(), m = mastered(p), lang = lname(p);
+    var stage = m >= 500 && j.truth ? ["🟣 Religious (Identity Seeker)", "You're making " + lang + " part of who you are."] :
+      m >= 100 || j.reviews >= 200 ? ["🟡 Ethical (Committed Learner)", "You've chosen to commit. Daily practice is your path."] : ["🔵 Aesthetic (Curious Explorer)", "Exploration and curiosity drive you. Beautiful!"];
+    return "<h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
+      '<label>Browser voice speed <input type="range" id="srate" min="0.5" max="1.5" step="0.05" value="' + s.rate + '"> <b>' + s.rate.toFixed(2) + "</b></label>" +
+      '<p><button class="btn" data-say="' + esc({ bashkir: "Сәләм", tatar: "Сәлам", turkish: "Merhaba" }[p.id] || "Сәләм") + '">🔊 Try it</button></p>' +
+      "<h3>🔄 Your progress</h3><p>Everything you do here (lanterns, review boxes, Verb Lab scores, journey, phrasebook) is kept in this browser on this computer. Save a copy to move it to another computer or keep it safe.</p>" +
+      '<div class="row"><button class="btn" id="sexport">⬇️ Save my progress (JSON)</button> <label class="btn">⬆️ Load progress <input type="file" id="simport" accept=".json,application/json" hidden></label> <button class="btn" id="sreset">' +
+      (state.sresetArm ? "⚠️ Tap again to erase all progress" : "♻️ Reset all progress") + "</button></div>" + (state.smsg ? '<p class="ok">' + esc(state.smsg) + "</p>" : "") +
+      '<hr><h3>🎯 Your existential stage</h3><div class="panel"><h3>' + stage[0] + "</h3><p>" + esc(stage[1]) + "</p><hr><p><b>Words mastered:</b> " + m + "</p><p><b>Reviews completed:</b> " + j.reviews + "</p><p><b>Reflections written:</b> " + j.refl.length + "</p><p><b>Truth Unveiled:</b> " + (j.truth ? "✅ Yes" : "❌ Not yet") + "</p></div>" +
+      "<hr><h3>📖 About</h3><p><b>BashTat</b>: three Minds (Bashkort, Tatar, Turkish) in one memory palace app, drawing on:</p>" +
+      "<ul><li><b>🔢 Epistemology:</b> Wittgenstein's limits of language, Hurley's logic, Plato's dialogues</li><li><b>🙏 Theology:</b> Ibn Arabi's Four Birds, the Way of a Pilgrim, the Mountain of Silence</li>" +
+      "<li><b>⚖️ Existence:</b> Kierkegaard's three stages, Peter Tyler's mystical pedagogy</li><li><b>🤝 Anthropology:</b> Eriksen, Kirsch, OCM/eHRAF cultural codes</li>" +
+      "<li><b>🛠️ Tools:</b> the method of loci, Leitner boxes (1, 2, 4, 8, 16 days), the one offline Net, breathing and silence practice</li></ul>" +
+      "<blockquote>“Knowledge about others must be generated WITH them, not OF them.” — Stuart Kirsch, Engaged Anthropology</blockquote>" +
+      "<p>This app is made with respect for the cultural sovereignty of the people whose languages it teaches.</p>" +
+      quote(["“The journey made within yourself leads to yourself.” — Ibn Arabi, Secrets of Voyaging"]);
+  }
+
   var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
-    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["pook", "📍 Pook places"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"]];
-  var LATER = ["✨ Golden Light", "⚖️ Independence", "📚 Four Birds", "⚔️ Ural-Batyr Epic", "🔤 Alphabet", "✍️ Sentence Builder",
-    "📖 Cultural Context", "🌟 Truth Unveiled", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
-    "📗 Сәлам course", "🎓 Lectures & Books", "📇 Verb Sheet", "🎶 Şiir ve Şarkı", "📥 Study files", "⚙️ Settings"];
+    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
+    ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
+    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "📍 Pook places"],
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -727,12 +1199,11 @@
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
       return '<button data-tab="' + t[0] + '" aria-pressed="' + (t[0] === state.tab) + '">' + t[1] + "</button>";
     }).join("");
-    document.getElementById("later").innerHTML = '<details class="small"><summary>Still in the Streamlit app (' + LATER.length + ")</summary><p>" +
-      LATER.map(esc).join(" · ") + "</p><p>These rooms move here in the next batches.</p></details>";
     var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -750,13 +1221,43 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset");
     if (!t) return;
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
+    if (t.dataset.ch != null) { state.ch = +t.dataset.ch; render(); return; }
+    if (t.dataset.chtab) { state.chtab = t.dataset.chtab; render(); return; }
+    if (t.dataset.tutab) { state.tutab = t.dataset.tutab; render(); return; }
+    if (t.dataset.bcat != null) { state.bcat = +t.dataset.bcat; render(); return; }
+    if (t.dataset.badd) { (state.bsent = state.bsent || []).push(t.dataset.badd); state.bmsg = ""; render(); return; }
+    if (t.dataset.bdel != null) { state.bsent.splice(+t.dataset.bdel, 1); render(); return; }
+    if (t.id === "bwords") { playWords(state.bsent || []); return; }
+    if (t.id === "bslow") { sayVoice(state.bsent.join(" "), 0.6); return; }
+    if (t.id === "bclear") { state.bsent = []; state.bmsg = ""; render(); return; }
+    if (t.id === "bsave") { var bb = bstore(); bb.push({ ba: state.bsent.join(" "), words: state.bsent.slice(), gloss: state.bsent.map(function (w) { var x = bankWord(w); return x ? x.en : "?"; }).join(" | "), d: isoDay() }); bsave(bb); state.bmsg = "Saved to your phrasebook."; render(); return; }
+    if (t.id === "bmp3") { downloadWords(state.bsent, "bashkir_sentence.mp3"); return; }
+    if (t.dataset.bplay != null) { playWords(bstore()[+t.dataset.bplay].words || []); return; }
+    if (t.dataset.bdl != null) { downloadWords(bstore()[+t.dataset.bdl].words || [], "sentence_" + (+t.dataset.bdl + 1) + ".mp3"); return; }
+    if (t.dataset.brm != null) { var br = bstore(); br.splice(+t.dataset.brm, 1); bsave(br); render(); return; }
+    if (t.id === "sexport") { var dump = {}; for (var si = 0; si < localStorage.length; si++) { var sk = localStorage.key(si); if (sk.indexOf("bashtat-") === 0) dump[sk] = localStorage.getItem(sk); }
+      var sa = document.createElement("a"); sa.href = URL.createObjectURL(new Blob([JSON.stringify(dump, null, 1)], { type: "application/json" })); sa.download = "bashtat_progress_" + isoDay() + ".json"; document.body.appendChild(sa); sa.click(); sa.remove(); return; }
+    if (t.id === "sreset") { if (!state.sresetArm) { state.sresetArm = true; state.smsg = ""; render(); return; }
+      Object.keys(localStorage).filter(function (k) { return k.indexOf("bashtat-") === 0 && k !== SKEY; }).forEach(function (k) { localStorage.removeItem(k); }); state.sresetArm = false; state.smsg = "Progress reset. Your settings are kept."; render(); return; }
+    if (t.dataset.seltab) { state.seltab = t.dataset.seltab; render(); return; }
+    if (t.dataset.mcq) { var mq = state.mcq[t.dataset.mcq], okq = t.dataset.ans === t.dataset.right; mq.asked++; if (okq) mq.right++; mq.said = [okq, t.dataset.right]; mq.seed++; render(); if (t.dataset.tt) say(t.dataset.tt); return; }
+    if (t.dataset.sptab) { stopTimer(); state.sptab = t.dataset.sptab; state.spmsg = ""; render(); return; }
+    if (t.id === "spbreath") { var ph = [["Inhale… see the word", 4], ["Hold… feel its meaning", 2], ["Exhale… speak it aloud", 4], ["Rest… let it settle", 2]]; runTimer(ph.concat(ph), "✨ Practice complete. The word is settling into your heart."); return; }
+    if (t.id === "spsilence") { runTimer([["Enter the silence…", 30], ["Let thoughts pass like clouds…", 30], ["If a " + lname() + " word arises, welcome it…", 30], ["Dwell in the space between words…", 30]], "✨ Practice complete. The silence continues within you."); return; }
+    if (t.id === "splsave") { var jl = jstore(); jl.logi.push({ d: isoDay(), x: document.getElementById("splogi").value, n: document.getElementById("splnote").value }); jsave(jl); state.spmsg = "Recorded. Awareness is the first step to freedom."; render(); return; }
+    if (t.id === "jsave") { var tx = document.getElementById("jrefl").value.trim(); if (tx) { var jr = jstore(); jr.refl.push({ d: isoDay(), p: t.dataset.prompt, t: tx }); jsave(jr); state.jmsg = "Reflection saved!"; } else { state.jmsg = "Please write something before saving."; } render(); return; }
+    if (t.dataset.cctab) { state.cctab = t.dataset.cctab; render(); return; }
+    if (t.dataset.gl != null) { state.gl = +t.dataset.gl; render(); return; }
+    if (t.dataset.quiz) { var qa = t.dataset.quiz.split("|"); state.quiz = state.quiz || {}; state.quiz[qa[0]] = qa.slice(1).join("|"); render(); return; }
+    if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
+    stopTimer(); state.jmsg = ""; state.sresetArm = false; state.smsg = "";
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
     else if (t.id === "flip") { state.flip = true; render(); return; }
@@ -773,11 +1274,21 @@
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
     if (e.target.id === "dq") { state.dq = e.target.value; state.dpage = 0; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
+    if (e.target.id === "tvq") { state.tvq = e.target.value; render(); var tq = document.getElementById("tvq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
   });
   document.addEventListener("change", function (e) {
+    if (e.target.id === "tuprov" || e.target.id === "tufact") { state[e.target.id] = e.target.value; render(); }
+    if (e.target.id === "ccw") { state.ccw = e.target.value; render(); }
+    if (e.target.id === "spw") { state.spw = e.target.value; render(); }
+    if (e.target.id === "srate") { var st0 = settings(); st0.rate = +e.target.value; try { localStorage.setItem(SKEY, JSON.stringify(st0)); } catch (er) { /* private mode */ } render(); }
+    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
+    if (e.target.id === "selm") { state.selm = +e.target.value; state.sell = 0; render(); }
+    if (e.target.id === "sell") { state.sell = +e.target.value; render(); }
+    if (e.target.id === "ccode") { state.ccode = e.target.value; render(); }
+    if (e.target.id === "ccsens") { state.ccsens = e.target.checked; render(); }
     if (e.target.id === "vpick") { state.verb = e.target.value; render(); }
     if (e.target.id === "vneg") { state.neg = e.target.checked; render(); }
   });

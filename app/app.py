@@ -306,6 +306,10 @@ def _load_json(palace: str, name: str, default=None):
         return json.load(f)
 
 
+# Shared with the browser app: Sacred Practice, Your Journey, The Eleven Pillars.
+_PRACTICE = _load_json("shared", "practice.json", {"distractions": [], "prompts": [""], "works": [], "mystical": []})
+
+
 # --- Data Loading ---
 def load_words():
     """Load vocabulary data."""
@@ -1459,64 +1463,8 @@ elif "Four Birds" in selected_page:
     st.title("📚 The Four Birds of Ibn Arabi")
     st.markdown("*Understanding the cosmological framework of your learning journey.*")
 
-    birds = [
-        {
-            "name": "Eagle",
-            "arabic": "العقل الأول",
-            "english": "First Intellect",
-            "symbol": "🦅",
-            "color": "eagle",
-            "locus": "Ufa",
-            "domain": "Civic & Legal Knowledge",
-            "description": """The Eagle represents the First Intellect (al-'Aql al-Awwal) —
-            the primordial light of knowledge from which all understanding flows.
-            At Ufa, we encounter constitutional knowledge, legal rights, and civic identity.
-            The Eagle sees the whole landscape from above; it knows the law that governs.""",
-            "vocabulary": ["Башҡортостан", "халыҡ", "иркенлек", "тел", "конституция"]
-        },
-        {
-            "name": "Crow",
-            "arabic": "الجسم الكلي",
-            "english": "Universal Body",
-            "symbol": "🐦‍⬛",
-            "color": "crow",
-            "locus": "Shulgan-Tash",
-            "domain": "Ancestral Memory & Nature",
-            "description": """The Crow represents Universal Body (al-Jism al-Kulli) —
-            matter infused with spirit, darkness containing light. In the cave's depths,
-            we find manifestation: the physical traces of spiritual vision painted on stone.
-            The Crow guards what was; it remembers what others forget.""",
-            "vocabulary": ["ҡояш", "ай", "таш", "һыу", "йылға", "Ағиҙел"]
-        },
-        {
-            "name": "Anqa",
-            "arabic": "الهيولى",
-            "english": "Prime Matter",
-            "symbol": "🔥🕊️",
-            "color": "anqa",
-            "locus": "Yamantau",
-            "domain": "Potential & Transformation",
-            "description": """The Anqa represents Prime Matter (al-Hayūlā) —
-            pure potentiality, the 'name without a body.' Like the mythical phoenix,
-            it exists in the realm of possibility. At Yamantau ('Bad Mountain'),
-            danger and transformation intertwine. From difficulty comes growth.""",
-            "vocabulary": ["тау", "ел", "урман", "ҡурҡыныс", "күл", "яман", "ҙур"]
-        },
-        {
-            "name": "Ringdove",
-            "arabic": "النفس الكلية",
-            "english": "Universal Soul",
-            "symbol": "🕊️",
-            "color": "ringdove",
-            "locus": "Beloretsk & Bizhbulyak",
-            "domain": "Daily Life & Community",
-            "description": """The Ringdove represents Universal Soul (al-Nafs al-Kulliyya) —
-            the receptive, nurturing principle that brings potential into form.
-            At Beloretsk, raw ore becomes steel through patient work.
-            At Bizhbulyak, family, food, and music create the texture of daily life.""",
-            "vocabulary": ["эш", "болат", "оҫта", "бал", "ата", "әсә", "өй", "ҡурай", "ат"]
-        }
-    ]
+    _fb = _load_json("bashkir", "four_birds.json", {"birds": [], "quiz": []})
+    birds = _fb["birds"]  # app/data/bashkir/four_birds.json, shared with the browser app
 
     for bird in birds:
         st.markdown(f"""
@@ -1534,23 +1482,7 @@ elif "Four Birds" in selected_page:
     st.markdown("---")
     st.markdown("### 🎯 Test Your Understanding")
 
-    quiz_questions = [
-        {
-            "question": "Which bird represents civic knowledge and legal rights?",
-            "options": ["Crow", "Eagle", "Anqa", "Ringdove"],
-            "correct": "Eagle"
-        },
-        {
-            "question": "At which location would you find the Crow?",
-            "options": ["Ufa", "Shulgan-Tash", "Yamantau", "Beloretsk"],
-            "correct": "Shulgan-Tash"
-        },
-        {
-            "question": "Which bird represents transformation and potential?",
-            "options": ["Eagle", "Crow", "Anqa", "Ringdove"],
-            "correct": "Anqa"
-        }
-    ]
+    quiz_questions = _fb["quiz"]
 
     for i, q in enumerate(quiz_questions):
         answer = st.radio(q["question"], q["options"], key=f"quiz_{i}")
@@ -3615,17 +3547,7 @@ elif "Sacred Practice" in selected_page:
         st.markdown("---")
         st.markdown("#### 📝 Track Your Logismoi")
         
-        common_distractions = [
-            "Phone/notifications",
-            "Other tasks calling",
-            "Feeling overwhelmed",
-            "Boredom",
-            "Self-doubt ('This is too hard')",
-            "Perfectionism ('I need to understand everything')",
-            "Physical discomfort",
-            "External noise",
-            "Other"
-        ]
+        common_distractions = _PRACTICE["distractions"]
         
         distraction = st.selectbox("What distracted you today?", common_distractions)
         notes = st.text_input("Notes (optional):")
@@ -3862,16 +3784,7 @@ elif "Your Journey" in selected_page:
     st.markdown("### 📝 Reflection Journal")
     st.markdown("*\"Choose, and you shall see what validity there is in it.\"* — Kierkegaard")
     
-    prompts = [
-        f"Why are you learning {LANG}? What do you hope to become?",
-        "What word has surprised you or moved you recently?",
-        "What is the hardest part of this journey? What keeps you going?",
-        f"How has your understanding of {LANG} culture changed?",
-        f"If you could speak {LANG} fluently tomorrow, what would you do first?",
-        "What does 'Батыр үлмәй, аты қала' (The hero doesn't die, his name remains) mean to you?",
-        f"Describe a moment when a {LANG} word suddenly 'clicked' for you.",
-        "What would you tell someone just beginning this journey?"
-    ]
+    prompts = [x.replace("{lang}", LANG) for x in _PRACTICE["prompts"]]
     
     today_prompt = prompts[datetime.now().day % len(prompts)]
     
@@ -3987,96 +3900,7 @@ elif "Eleven Pillars" in selected_page:
     st.markdown("---")
     st.markdown("### The Eleven Works")
     
-    works = [
-        {
-            "title": "A Concise Introduction to Logic",
-            "author": "Patrick Hurley",
-            "layer": "Layer 1: Logical Criteria",
-            "icon": "🔢",
-            "function": "Establishes what counts as valid reasoning and good arguments.",
-            "key_concept": "Validity, soundness, fallacies, probability, causality"
-        },
-        {
-            "title": "Tractatus Logico-Philosophicus",
-            "author": "Ludwig Wittgenstein",
-            "layer": "Layer 1: Logical Criteria",
-            "icon": "🔇",
-            "function": "Defines the limits of what language can express.",
-            "key_concept": "\"Whereof one cannot speak, thereof one must be silent.\""
-        },
-        {
-            "title": "Complete Works (The Republic, etc.)",
-            "author": "Plato",
-            "layer": "Layer 2: Philosophical Foundations",
-            "icon": "💭",
-            "function": "Provides archetypal questions and the dialogical method.",
-            "key_concept": "Forms, the soul, justice, the Socratic method"
-        },
-        {
-            "title": "Either/Or",
-            "author": "Søren Kierkegaard",
-            "layer": "Layer 3: Existential Commitment",
-            "icon": "⚖️",
-            "function": "Models how meaning is lived through choice.",
-            "key_concept": "Aesthetic, ethical, and religious stages; the leap"
-        },
-        {
-            "title": "Fear and Trembling / Sickness Unto Death",
-            "author": "Søren Kierkegaard",
-            "layer": "Layer 3: Existential Commitment",
-            "icon": "🙏",
-            "function": "Explores faith as existential risk and despair as spiritual sickness.",
-            "key_concept": "The Knight of Faith, the absurd, despair"
-        },
-        {
-            "title": "The Return to the Mystical",
-            "author": "Peter Tyler",
-            "layer": "Layer 4: Mystical & Ineffable",
-            "icon": "✨",
-            "function": "Operationalizes Wittgenstein's saying/showing distinction in mystical practice.",
-            "key_concept": "Strategies of unknowing, performative discourse, affective transformation"
-        },
-        {
-            "title": "Small Places, Large Issues",
-            "author": "Thomas Hylland Eriksen",
-            "layer": "Layer 5: Lifeworld Anchoring",
-            "icon": "🌍",
-            "function": "Grounds knowledge in comparative cultural study.",
-            "key_concept": "Ethnography, culture, power, globalization, decolonization"
-        },
-        {
-            "title": "Engaged Anthropology",
-            "author": "Stuart Kirsch",
-            "layer": "Layer 5: Lifeworld Anchoring",
-            "icon": "🤝",
-            "function": "Models anthropology as advocacy and political practice.",
-            "key_concept": "Indigenous rights, community protocols, self-determination"
-        },
-        {
-            "title": "What is Wrong with Us?",
-            "author": "Coombes & Dalrymple",
-            "layer": "Layer 6: Cultural Pathology",
-            "icon": "⚠️",
-            "function": "Diagnoses cultural failures and motivates better systems.",
-            "key_concept": "Loss of scale, architectural hubris, ethical design"
-        },
-        {
-            "title": "Aardzee / The Left Hand of Darkness",
-            "author": "Ursula K. Le Guin",
-            "layer": "Layer 7: Imaginative Embodiment",
-            "icon": "🗺️",
-            "function": "Demonstrates how knowledge can be embodied in navigable worlds.",
-            "key_concept": "World-building, maps, thought experiments, multiple perspectives"
-        },
-        {
-            "title": "A Companion to Kierkegaard",
-            "author": "Jon Stewart (ed.)",
-            "layer": "Layer 3: Existential Commitment",
-            "icon": "📖",
-            "function": "Scholarly integration of Kierkegaard into modern thought.",
-            "key_concept": "Immortality as task, faith as second immediacy"
-        }
-    ]
+    works = _PRACTICE["works"]
     
     for work in works:
         with st.expander(f"{work['icon']} {work['title']} — {work['author']}"):
@@ -4087,26 +3911,7 @@ elif "Eleven Pillars" in selected_page:
     st.markdown("---")
     st.markdown("### The Three Mystical Texts (Additional)")
     
-    mystical_texts = [
-        {
-            "title": "The Way of a Pilgrim",
-            "tradition": "Hesychasm (Russian Orthodox)",
-            "icon": "🚶",
-            "contribution": "The Jesus Prayer method, self-acting prayer, breathing practices"
-        },
-        {
-            "title": "The Mountain of Silence",
-            "tradition": "Athonite Christianity",
-            "icon": "🏔️",
-            "contribution": "Father Maximos teachings, Theosis, logismoi, eldership"
-        },
-        {
-            "title": "Secrets of Voyaging (Kitāb al-Isfār)",
-            "tradition": "Sufism (Ibn Arabi)",
-            "icon": "🕊️",
-            "contribution": "The Four Birds framework, kashf (unveiling), spiritual voyaging"
-        }
-    ]
+    mystical_texts = _PRACTICE["mystical"]
     
     for text in mystical_texts:
         with st.expander(f"{text['icon']} {text['title']} — {text['tradition']}"):

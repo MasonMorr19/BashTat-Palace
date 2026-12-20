@@ -37,8 +37,9 @@ review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
 list). The app's "📥 Study files" room downloads it, or a zip with every clip
 (Bashkir, Tatar and Turkish) beside it for no internet at all. The Anki deck has a
 Turkish Mind sub-deck and the study PDF a Turkish Mind part. **This browser app is
-becoming the one BashTat app** (user's choice, 2026-12-20): the Streamlit rooms move
-into it in batches, with the Streamlit look, and Streamlit stays until it is empty.
+the one BashTat app** (user's choice, 2026-12-20): every Streamlit room has moved into
+it (PRs 66-77), with the Streamlit look. The Streamlit app still runs and stays until
+you decide to retire it.
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
@@ -127,12 +128,31 @@ It is the browser app laid out like the Streamlit app: a sidebar with the palace
 (stations lit) and 🎯 Today (words to review), and the room on the right under a big
 title. Because it is served from the repo folder, every clip and every picture you
 painted (`palaces/<palace>/pictures/`) shows, with no internet. On a phone-sized window
-the sidebar folds behind ☰. Rooms here so far: Palace, Audio Dictionary, Example
+the sidebar folds behind ☰. Rooms: Palace, Audio Dictionary, Example
 Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 📍 Pook
 places (every small place, all wings), 🕸️ Net Explorer (`web/net.html` inside the page;
 the offline zip carries it), 📺 TV & World TV and 📻 Radio & podcasts (what
-`find_media.py` found and checked on the PC, played right in the page); the sidebar
-lists the rooms still in the Streamlit app, which move over in the next PRs.
+`find_media.py` found and checked on the PC, played right in the page), 🔤 Alphabet
+(Bashkir: 42 letters, the 9 special ones with sound and example), 📇 Verb Sheet and
+🎶 Şiir ve Şarkı (Turkish: 46 verb cards, a tab per tense, three columns on a desktop;
+songs without lyrics), 📥 Study files, and the Bashkort Mind's ✨ Golden Light (the
+legacy proverb and the 10 Ural-Batyr stations), ⚖️ Independence (the twelve reasons)
+and 📚 Four Birds (birds, quiz, Kierkegaard and Wittgenstein; its data now lives in
+`app/data/bashkir/four_birds.json`, read by both apps), ⚔️ Ural-Batyr Epic (10 chapters:
+story, memory palace, vocabulary, unveiling), 📖 Cultural Context (the 190 words by word,
+by OCM code or by theme) and 🌟 Truth Unveiled (proverbs, timeline, cultural facts and the
+duality); in every Mind 🧘 Sacred Practice (breathing and silence timers, a logismoi log,
+self-acting progress) and 📈 Your Journey (Kierkegaard's three stages from your review cards,
+lanterns and days, a reflection journal and milestones, all kept in this browser), plus the
+Bashkort Mind's 📚 The Eleven Pillars (the seven layers and the works). Their lists live in
+`app/data/shared/practice.json`, read by both apps. The Tatar Mind also has 📗 Сәлам course
+(modules and lessons, word cards with beats, and the What do you say? / meaning / Кем or Нәрсә?
+quizzes) and 🎓 Lectures & Books (the Tatar Vault's media notes). The Bashkort Mind's
+✍️ Sentence Builder has the patterns, a word bank sorted like Streamlit's (part of speech,
+then OCM code, then keywords), tap-to-remove words, 🔊 the sentence in the recorded voice
+word by word, ⬇️ an MP3 made by joining the word clips (open with BashTat.bat), and a
+phrasebook. ⚙️ Settings (every Mind) sets the browser voice speed, saves or loads all your
+progress as one JSON file, resets it (tap twice), and shows your stage and the About text.
 
 | File | What it does |
 |------|--------------|
