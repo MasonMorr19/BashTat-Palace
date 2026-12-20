@@ -10,12 +10,14 @@ and the same prompts (app/data/paint/prompts.json), so a picture made here and o
 paint app are the same. Pictures you already made (or repainted by hand) are never overwritten.
 
 To pause: double-click stop_painting.bat (it stops after the current picture). Run again to carry
-on; it starts where it stopped. Pictures go to palaces/<palace>/pictures/<id>.jpg, where the
+on; it starts where it stopped. A live gallery (palaces/painting_now.html) opens in your browser:
+the picture being painted with its prompt, then every finished picture, newest first. Pictures go to palaces/<palace>/pictures/<id>.jpg, where the
 palace walk (Streamlit and the browser page) shows them at each station and pook room.
 """
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import sys
@@ -26,6 +28,44 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import paint  # noqa: E402
 
 STOP = paint.ROOT / "palaces" / "STOP_PAINT"
+LIVE = "palaces/painting_now.html"
+
+
+def live_page(items: list, now: dict | None, line: str) -> Path:
+    """Write the live gallery (palaces/painting_now.html, reloads every 5 s): the picture being
+    painted with its prompt, then every finished picture, newest first. Works offline."""
+    root = paint.ROOT / "palaces"
+    made = []
+    for it in items:
+        f = root / it["palace"] / "pictures" / f"{it['id']}.jpg"
+        if f.is_file():
+            made.append((f.stat().st_mtime, it))
+    made.sort(key=lambda x: -x[0])
+    e = html.escape
+    cards = "".join(
+        f'<figure><img src="{e(it["palace"])}/pictures/{e(it["id"])}.jpg?{int(t)}" loading="lazy">'
+        f'<figcaption><b>{e(it["palace"].title())}</b> · {e(it["title"])}</figcaption></figure>'
+        for t, it in made)
+    head = (f'<div class="now"><div class="spin"></div><div><h2>Painting now: {e(now["title"])}</h2>'
+            f'<p>{e(now["palace"].title())} · {e(now["kind"])} · <i>{e(now["prompt"])}</i></p></div></div>'
+            if now else "<div class='now'><h2>Not painting right now</h2></div>")
+    refresh = '<meta http-equiv="refresh" content="5">' if now else ""
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8">{refresh}<title>BashTat painting</title>
+<style>body{{font-family:system-ui,sans-serif;background:#f6f1e7;margin:0;padding:20px 28px;color:#222}}
+h1{{margin:0 0 6px}} .line{{color:#555;margin:0 0 14px}}
+.now{{display:flex;gap:16px;align-items:center;background:#fff;border-left:6px solid #c0392b;border-radius:12px;padding:14px 18px;margin-bottom:18px;box-shadow:0 2px 8px #0002}}
+.now h2{{margin:0 0 4px;font-size:1.25em}} .now p{{margin:0}}
+.spin{{width:34px;height:34px;border:5px solid #eee;border-top-color:#c0392b;border-radius:50%;animation:s 1s linear infinite;flex:none}}
+@keyframes s{{to{{transform:rotate(360deg)}}}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}}
+figure{{margin:0;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 6px #0002}}
+figure img{{width:100%;display:block;aspect-ratio:1}} figcaption{{padding:8px 10px;font-size:.9em}}
+figure:first-child{{outline:3px solid #d4a017}}</style></head><body>
+<h1>🎨 BashTat painting</h1><p class="line">{e(line)}</p>{head}
+<div class="grid">{cards}</div></body></html>"""
+    out = paint.ROOT / LIVE
+    out.write_text(page, encoding="utf-8")
+    return out
 
 
 def todo(items: list, palace: str | None) -> list:
@@ -60,21 +100,30 @@ def main(argv=None):
         print("Nothing to paint. All pictures are made.")
         return
     STOP.unlink(missing_ok=True)
+    first = live_page(data["items"], left[0], "Loading the painter (about a minute the first time)...")
+    if "--no-browser" not in (argv or sys.argv[1:]) and not a.limit:
+        import webbrowser
+        webbrowser.open(first.as_uri())
+        print(f"Live gallery: {first} (reloads every 5 s)")
     print("Loading the painter (about a minute the first time)...")
     times = []
     for n, it in enumerate(left, 1):
         if STOP.is_file():
             STOP.unlink(missing_ok=True)
+            live_page(data["items"], None, f"Paused after {n - 1} pictures. Run paint_all.bat again to carry on.")
             print("Paused (stop_painting.bat). Run paint_all.bat again to carry on.")
             return
+        if n > 1:
+            live_page(data["items"], it, line)
         idx = paint.read_index(it["palace"])
         prompt = idx.get(it["id"], {}).get("prompt", it["prompt"])
         t0 = time.time()
         paint.paint(it, prompt, "local", False, data["style"], data["negative"])
         times.append(time.time() - t0)
         avg = sum(times[-10:]) / len(times[-10:])
-        print(f"{n:,} of {len(left):,} done | {avg:.0f} s a picture | about {hm(avg * (len(left) - n))} left"
-              f" | {it['palace']}: {it['title']}", flush=True)
+        line = f"{n:,} of {len(left):,} done | {avg:.0f} s a picture | about {hm(avg * (len(left) - n))} left"
+        print(f"{line} | {it['palace']}: {it['title']}", flush=True)
+    live_page(data["items"], None, f"Done: all {len(left):,} pictures painted.")
     print("done: every picture is painted. Open the palace walk to see them.")
 
 
