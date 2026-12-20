@@ -21,6 +21,13 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  // What each palace speaks: its language code, the browser voice to fall back on, its twin.
+  var LANGS = {
+    bashkir: { code: "ba", voice: "ru-RU", voiceName: "Russian", mind: "Bashkort Mind", land: "Bashkortostan", twin: "Tatar", twinCode: "tt" },
+    tatar: { code: "tt", voice: "ru-RU", voiceName: "Russian", mind: "Tatar Mind", land: "Tatarstan", twin: "Bashkir", twinCode: "ba" },
+    turkish: { code: "tr", voice: "tr-TR", voiceName: "Turkish", mind: "Turkish Mind", land: "Türkiye", twin: "", twinCode: "" }
+  };
+  function L(p) { return LANGS[(p || palace()).id] || LANGS.bashkir; }
   function palace() { return D.palaces.filter(function (p) { return p.id === state.palace; })[0]; }
   function findWing(p, id) { return p.wings.filter(function (w) { return w.id === id; })[0]; }
   function findStation(w, id) { return w.stations.filter(function (s) { return s.id === id; })[0]; }
@@ -52,7 +59,7 @@
     var btn = x.clip
       ? '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>'
       : '<button class="btn play" disabled title="No recorded clip yet">▶ No clip yet</button>';
-    return '<div class="word"><div class="w" lang="' + (p.id === "bashkir" ? "ba" : "tt") + '">' + esc(x.w) + "</div>" +
+    return '<div class="word"><div class="w" lang="' + L(p).code + '">' + esc(x.w) + "</div>" +
       (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "") +
       '<div class="en">' + esc(x.en || "") + "</div>" +
       (x.ipa || x.pos ? '<div class="meta">' + esc([x.ipa, x.pos].filter(Boolean).join(" · ")) + "</div>" : "") +
@@ -225,11 +232,12 @@
     var p = palace(), map = (D.clips || {})[p.id] || {}, k = map[tidy(text)];
     if (k) { play(p, k); return; }
     var voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
-    if (!window.speechSynthesis || (voices.length && !voices.some(function (v) { return /^ru/i.test(v.lang); }))) {
-      toast("No recording of this yet, and this browser has no Russian voice to read it. Add one in Windows: Settings › Time & language › Speech.");
+    var lv = L(p);
+    if (!window.speechSynthesis || (voices.length && !voices.some(function (v) { return v.lang.slice(0, 2).toLowerCase() === lv.voice.slice(0, 2); }))) {
+      toast("No recording of this yet, and this browser has no " + lv.voiceName + " voice to read it. Add one in Windows: Settings › Time & language › Speech.");
       if (!window.speechSynthesis) return;
     }
-    var u = new SpeechSynthesisUtterance(text); u.lang = "ru-RU"; u.rate = 0.85;
+    var u = new SpeechSynthesisUtterance(text); u.lang = lv.voice; u.rate = 0.85;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
   function toast(msg) {
@@ -576,9 +584,9 @@
   // ---- Map: offline outlines (explorer/map.js), this palace's towns and landmarks. ----
   function viewMap(p) {
     var own = (D.places || {})[p.id] || [];
-    return '<p class="meta">' + (p.id === "tatar" ? "Tatarstan" : "Bashkortostan") + " with its neighbours and rivers. Works offline: no web map tiles. Tap a dot or a name.</p>" +
+    return '<p class="meta">' + L(p).land + " with its neighbours and rivers. Works offline: no web map tiles. Tap a dot or a name.</p>" +
       '<div id="map"></div><div class="places">' + own.map(function (pl, i) {
-        return '<button data-mplace="' + p.id + ":" + i + '"><span lang="' + (p.id === "tatar" ? "tt" : "ba") + '">' + esc((pl.icon ? pl.icon + " " : "") + (pl.native || pl.name)) + "</span> · " + esc(pl.name) + "</button>";
+        return '<button data-mplace="' + p.id + ":" + i + '"><span lang="' + L(p).code + '">' + esc((pl.icon ? pl.icon + " " : "") + (pl.native || pl.name)) + "</span> · " + esc(pl.name) + "</button>";
       }).join("") + "</div>";
   }
 
@@ -593,30 +601,35 @@
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
     var ent = q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
     var sen = q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
-    var PER = 50, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
+    var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + o.entries.length + " open dictionary entries · " + o.sentences.length + " example sentences" +
-      (q ? "" : " · type to search, or page through every sentence below") + "</p>";
+      (q ? "" : " · type to search, or page through every sentence below") +
+      (sen.length ? ' · <a href="#sents" class="pill">💬 Jump to the sentences</a>' : "") + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, 30).map(function (w) {
-      return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + (p.id === "tatar" ? "tt" : "ba") + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
+      return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + L(p).code + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
     }).join("");
     if (ent.length) h += "<h3>Dictionary</h3>" + ent.slice(0, 80).map(function (e) {
       return '<div class="drow"><button class="cell" data-say="' + esc(e[0]) + '">' + esc(e[0]) + '</button> <span class="en">' + esc(e[1]) + "</span>" +
         (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") +
-        (e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin; not checked yet">via ' +
-          (p.id === "tatar" ? "Bashkir" : "Tatar") + " twin " + esc(e[4]) + "</span>" : ' <span class="chip">' + esc(src(e[3])) + "</span>") + "</div>";
+        (e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + L(p).twin + ' twin; not checked yet">via ' +
+          L(p).twin + " twin " + esc(e[4]) + "</span>" : ' <span class="chip">' + esc(src(e[3])) + "</span>") + "</div>";
     }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
+    state.dpages = pages;
     function pager() {
-      return pages < 2 ? "" : '<p class="meta pager"><button class="pill" data-dpage="' + Math.max(0, pg - 1) + '"' + (pg ? "" : " disabled") + '>‹ Back</button> ' +
-        "Sentences " + (pg * PER + 1) + "–" + Math.min(sen.length, (pg + 1) * PER) + " of " + sen.length +
-        ' <button class="pill" data-dpage="' + Math.min(pages - 1, pg + 1) + '"' + (pg < pages - 1 ? "" : " disabled") + ">Next ›</button></p>";
+      function b(to, label, on, tip) { return '<button class="pill" data-dpage="' + to + '"' + (on ? "" : " disabled") + ' title="' + tip + '">' + label + "</button>"; }
+      return pages < 2 ? "" : '<p class="meta pager">' + b(0, "⏮", pg, "First page") + " " + b(Math.max(0, pg - 1), "‹ Back", pg, "Back (← key)") +
+        ' Page <input class="pgbox" type="number" min="1" max="' + pages + '" value="' + (pg + 1) + '" aria-label="Page number"> of ' + pages +
+        " · sentences " + (pg * PER + 1) + "–" + Math.min(sen.length, (pg + 1) * PER) + " of " + sen.length.toLocaleString() + " " +
+        b(Math.min(pages - 1, pg + 1), "Next ›", pg < pages - 1, "Next (→ key)") + " " + b(pages - 1, "⏭", pg < pages - 1, "Last page") + " " +
+        b(Math.floor(Math.random() * pages), "🎲", true, "A random page") + "</p>";
     }
-    if (sen.length) h += "<h3>Example sentences</h3>" + pager() + sen.slice(pg * PER, (pg + 1) * PER).map(function (x) {
+    if (sen.length) h += '<h3 id="sents">Example sentences</h3>' + pager() + sen.slice(pg * PER, (pg + 1) * PER).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
         (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : ' <span class="meta">' + esc(src(x[3])) + "</span>") + "</div>" +
-        (x[4] ? '<div class="meta">' + (p.id === "tatar" ? "Bashkir" : "Tatar") + ' twin: <span lang="' + (p.id === "tatar" ? "ba" : "tt") + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
+        (x[4] ? '<div class="meta">' + L(p).twin + ' twin: <span lang="' + L(p).twinCode + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
     }).join("") + (sen.length ? pager() : "");
     if (q && !own.length && !ent.length && !sen.length) h += '<p class="meta">Nothing found for “' + esc(state.dq) + "”.</p>";
     var cred = Object.keys(o.sources).map(function (k) { var s = o.sources[k];
@@ -637,7 +650,7 @@
     }
     var h = '<div class="panel">Most streams open in VLC (copy the link: Media › Open Network Stream). ' +
       "Live subtitles for Bashkir, Tatar and Russian run on the laptop: tools/live_subs.</div>";
-    h += "<h3>" + esc(p.id === "tatar" ? "Tatar Mind" : "Bashkort Mind") + '</h3><div class="grid">' + own.map(card).join("") + "</div>";
+    h += "<h3>" + esc(L(p).mind) + '</h3>' + (own.length ? '<div class="grid">' + own.map(card).join("") + "</div>" : '<p class="meta">No ' + esc(L(p).mind) + " channels in the list yet. World TV is below.</p>");
     var groups = [];
     world.forEach(function (c) { if (groups.indexOf(c.group) < 0) groups.push(c.group); });
     groups.forEach(function (g) {
@@ -654,8 +667,8 @@
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.native) + " · " + esc(x.name) + "</button>";
     }).join("");
     var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["dict", "📖 Dictionary"], ["map", "🗺️ Map"], ["tv", "📺 TV"]]
-      .filter(function (t) { return (t[0] !== "verbs" && t[0] !== "grammar") || p.id === "tatar"; });
-    if ((state.tab === "verbs" || state.tab === "grammar") && p.id !== "tatar") state.tab = "palace";
+      .filter(function (t) { return ((t[0] !== "verbs" && t[0] !== "grammar") || p.id === "tatar") && (t[0] !== "map" || p.id !== "turkish"); });
+    if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
       return '<button data-tab="' + t[0] + '" aria-pressed="' + (t[0] === state.tab) + '">' + t[1] + "</button>";
     }).join("");
@@ -665,7 +678,7 @@
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), n = Object.keys(lit).length;
-    document.getElementById("lanterns").textContent = n ? "🏮 " + n + " lantern" + (n > 1 ? "s" : "") + " lit across both palaces" : "No lanterns lit yet. No rush.";
+    document.getElementById("lanterns").textContent = n ? "🏮 " + n + " lantern" + (n > 1 ? "s" : "") + " lit across the palaces" : "No lanterns lit yet. No rush.";
     var q = document.getElementById("q");
     if (q && state.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
   }
@@ -701,6 +714,23 @@
   document.addEventListener("change", function (e) {
     if (e.target.id === "vpick") { state.verb = e.target.value; render(); }
     if (e.target.id === "vneg") { state.neg = e.target.checked; render(); }
+  });
+  // Example sentences: type a page number, or flip with the ← → keys (not while typing)
+  document.addEventListener("change", function (e) {
+    if (e.target.classList && e.target.classList.contains("pgbox")) {
+      var n = Math.max(1, Math.min(state.dpages || 1, parseInt(e.target.value, 10) || 1));
+      state.dpage = n - 1; render(); window.scrollTo(0, 0);
+    }
+  });
+  document.addEventListener("keydown", function (e) {
+    if (state.tab !== "dict" || !state.dpages || state.dpages < 2 || e.altKey || e.ctrlKey || e.metaKey) return;
+    var tag = (e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select") return;
+    var pg = state.dpage || 0;
+    if (e.key === "ArrowRight" && pg < state.dpages - 1) state.dpage = pg + 1;
+    else if (e.key === "ArrowLeft" && pg > 0) state.dpage = pg - 1;
+    else return;
+    e.preventDefault(); render(); window.scrollTo(0, 0);
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   render();

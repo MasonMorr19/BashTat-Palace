@@ -32,10 +32,13 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
 
 **BashTat in one file:** `web/bashtat.html` runs in any browser with no install
-(both palaces, the walk, word cards with beats and Listen, a gentle Leitner
+(all three palaces: Bashkort, Tatar and Turkish Mind; the walk, word cards with beats and Listen, a gentle Leitner
 review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
 list). The app's "📥 Study files" room downloads it, or a zip with every clip
-beside it for no internet at all.
+(Bashkir, Tatar and Turkish) beside it for no internet at all. The Anki deck has a
+Turkish Mind sub-deck and the study PDF a Turkish Mind part. **This browser app is
+becoming the one BashTat app** (user's choice, 2026-12-20): the Streamlit rooms move
+into it in batches, with the Streamlit look, and Streamlit stays until it is empty.
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
@@ -240,7 +243,7 @@ The originals keep working. Each import records the source commit in `PROVENANCE
 
 ## 📖 Dictionary and open sources
 
-The browser app has a **📖 Dictionary** tab in both palaces. A search shows your palace words first, then open dictionary entries and example sentences, each with its source, and a 🔊 that plays the recording when there is one. The entries come from `app/data/<palace>/lexicon.json` and `examples.json`, made on the laptop by `tools/import_open.py` from sources whose licences allow a public repo:
+The browser app has a **📖 Dictionary** tab in every palace. **Example sentences come 75 a page** (browser and Streamlit): ⏮ first, ‹ back, a page box to type any page, next ›, ⏭ last and 🎲 a random page; in the browser the ← → keys flip pages too, and "💬 Jump to the sentences" skips the dictionary list. A search shows your palace words first, then open dictionary entries and example sentences, each with its source, and a 🔊 that plays the recording when there is one. The entries come from `app/data/<palace>/lexicon.json` and `examples.json`, made on the laptop by `tools/import_open.py` from sources whose licences allow a public repo:
 
 | Source | What | Licence |
 |---|---|---|

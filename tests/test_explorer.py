@@ -135,9 +135,17 @@ class Explorer(unittest.TestCase):
         build_pdf.build(buf2)
         self.assertEqual(pdf, buf2.getvalue())  # same input, same bytes
 
-    def test_both_palaces_present(self):
+    def test_three_palaces_present(self):
         ids = [p["id"] for p in data()["palaces"]]
-        self.assertEqual(ids, ["bashkir", "tatar"])
+        self.assertEqual(ids, ["bashkir", "tatar", "turkish"])
+
+    def test_turkish_stations_keep_their_own_words(self):
+        """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
+        tr = data()["palaces"][2]
+        n = sum(len(s["words"]) for w in tr["wings"] for s in w["stations"])
+        self.assertEqual(n, len(json.loads((ROOT / "app/data/turkish/words.json").read_text(encoding="utf-8"))))
+        self.assertTrue(all(x["clip"] for w in tr["wings"] for s in w["stations"] for x in s["words"]))
+        self.assertEqual(data()["open"]["turkish"]["sentences"][0][0], "Bu kitap.")
 
 
 if __name__ == "__main__":

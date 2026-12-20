@@ -4,7 +4,7 @@
     python tools/build_anki.py              # writes BashTat.apkg here (git-ignored)
     python tools/build_anki.py out.apkg
 
-Two sub-decks, "BashTat::Bashkort Mind" and "BashTat::Tatar Mind", in walk
+Three sub-decks, "BashTat::Bashkort Mind", "::Tatar Mind" and "::Turkish Mind", in walk
 order. Each note makes two cards: word -> meaning, and meaning -> word.
 Fields: Word, Beats, Meaning, Note, Audio, Palace, Place (wing › station).
 Ids are fixed, so importing a newer deck updates your cards instead of
@@ -22,9 +22,9 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DECK_IDS = {"bashkir": 1_734_100_001, "tatar": 1_734_100_002}
+DECK_IDS = {"bashkir": 1_734_100_001, "tatar": 1_734_100_002, "turkish": 1_734_100_003}
 MODEL_ID = 1_734_100_010
-NAMES = {"bashkir": "Bashkort Mind", "tatar": "Tatar Mind"}
+NAMES = {"bashkir": "Bashkort Mind", "tatar": "Tatar Mind", "turkish": "Turkish Mind"}
 
 CSS = """.card { font-family: system-ui, "Segoe UI", "Noto Sans", sans-serif; font-size: 22px;
   text-align: center; color: #1f2328; background: #fbfaf7; }

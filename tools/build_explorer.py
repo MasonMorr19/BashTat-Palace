@@ -23,8 +23,9 @@ OUT = ROOT / "explorer" / "data.js"
 RAW = "https://raw.githubusercontent.com/MasonMorr19/BashTat-Palace/main/"
 BAK_AUDIO = "palaces/bashkir/app/audio_bak/"
 TAT_AUDIO = "palaces/tatar/audio_tat/"
+TR_AUDIO = "palaces/turkish/audio_tr/"
 
-VOWELS = set("аәеёиоөуүыэюяАӘЕЁИОӨУҮЫЭЮЯ")
+VOWELS = set("аәеёиоөуүыэюяАӘЕЁИОӨУҮЫЭЮЯ" "aeıioöuüâîûAEIİOÖUÜÂÎÛ")  # Cyrillic + Turkish Latin
 SIGNS = set("ьъЬЪ")
 GLIDES = set("уүУҮ")
 
@@ -78,9 +79,19 @@ def read(path):
 
 
 def bashkir():
-    loci = read("palaces/bashkir/app/data/loci.json")
-    words = read("palaces/bashkir/app/data/words.json")
-    clips = read(BAK_AUDIO + "index.json")
+    return loci_palace("bashkir", "Bashkir palace", "Башҡорт", "palaces/bashkir/app/data/", BAK_AUDIO)
+
+
+def turkish():
+    """Turkish Mind (Gül): same loci/words format as the Bashkir app, kept in app/data/turkish."""
+    return loci_palace("turkish", "Turkish palace", "Türkçe", "app/data/turkish/", TR_AUDIO, by_station=True)
+
+
+def loci_palace(pid, title, native, data, audio, by_station=False):
+    """A palace in the enhanced-app format: loci.json (stations) + words.json ("bashkir" = the word)."""
+    loci = read(data + "loci.json")
+    words = read(data + "words.json")
+    clips = read(audio + "index.json")
     known = {w["bashkir"]: w for w in words}
 
     def card(w):
@@ -96,7 +107,9 @@ def bashkir():
     for name, loc in loci.items():
         stations = []
         for s in loc.get("stations", []):
-            mine = [card(w) for w in words if w.get("memory_palace", {}).get("locus") == name]
+            # by_station (Turkish): each station shows the words it lists; Bashkir shows its locus's words
+            own = [card(known[x]) for x in s.get("words", []) if x in known] if by_station else []
+            mine = own or [card(w) for w in words if w.get("memory_palace", {}).get("locus") == name]
             listed = [x for x in s.get("words", []) if x not in known]
             stations.append({
                 "id": s["id"], "title": s.get("display_name") or s.get("name", ""),
@@ -109,12 +122,9 @@ def bashkir():
         wings.append({
             "id": loc["id"], "name": loc.get("display_name", name), "symbol": loc.get("symbol", ""),
             "about": desc.get("long") or desc.get("short", ""), "stations": stations,
-            "pook": [x for x in pook("bashkir") if x["locus"] == loc["id"]],
+            "pook": [x for x in pook(pid) if x["locus"] in (loc["id"], name)],
         })
-    return {
-        "id": "bashkir", "name": "Bashkir palace", "native": "Башҡорт",
-        "clipBase": BAK_AUDIO, "wings": wings,
-    }
+    return {"id": pid, "name": title, "native": native, "clipBase": audio, "wings": wings}
 
 
 def pook(palace):
@@ -186,13 +196,13 @@ def verblab():
 def tv():
     """Channel cards: each palace's own, plus World TV (app/data/*/channels.json)."""
     out = {}
-    for name in ("bashkir", "tatar", "world"):
-        cards = read(ROOT / "app" / "data" / name / "channels.json")
+    for name in ("bashkir", "tatar", "turkish", "world"):
+        cards = read_opt(ROOT / "app" / "data" / name / "channels.json") or []
         out[name] = [{k: c.get(k, "") for k in TV_KEEP} for c in cards]
     return out
 
 
-CLIP_INDEX = {"bashkir": BAK_AUDIO, "tatar": TAT_AUDIO}
+CLIP_INDEX = {"bashkir": BAK_AUDIO, "tatar": TAT_AUDIO, "turkish": TR_AUDIO}
 
 
 def clip_map(palace):
@@ -225,7 +235,9 @@ def places():
     for pal, pts in (("bashkir", bak), ("tatar", tat)):
         pts += [{"name": x["en"], "native": x["name"], "lat": x["lat"], "lon": x["lon"], "kind": "pook",
                  "icon": "🏡", "note": " ".join(x["facts"][:1])} for x in pook(pal) if x.get("lat") is not None]
-    return {"bashkir": bak, "tatar": tat}
+    tur = [{"name": x["en"], "native": x["name"], "lat": x["lat"], "lon": x["lon"], "kind": "pook",
+            "icon": "🏡", "note": " ".join(x["facts"][:1])} for x in pook("turkish") if x.get("lat") is not None]
+    return {"bashkir": bak, "tatar": tat, "turkish": tur}
 
 
 OTHER = {"bashkir": "tatar", "tatar": "bashkir"}
@@ -253,7 +265,9 @@ def open_data(palace):
     sources = {**lex.get("sources", {}), **ex.get("sources", {})}
     entries = [[e["w"], e["en"], e.get("pos", ""), e["src"], ""] for e in lex.get("entries", [])]
     have = {e[0].lower() for e in entries} | set(glosses(palace))
-    other = glosses(OTHER[palace])
+    if palace not in OTHER:  # the Bashkir-Tatar twins file has no Turkish side
+        twins = {}
+    other = glosses(OTHER[palace]) if palace in OTHER else {}
     side = 0 if palace == "tatar" else 1
     for pair in twins.get("pairs", []):
         mine, theirs, pos = pair[side], pair[1 - side], pair[2]
@@ -272,7 +286,7 @@ def read_opt(path):
 
 
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar()], "verblab": verblab(), "tv": tv(),
+    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(),
             "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX}}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
@@ -342,7 +356,7 @@ def study_zip() -> bytes:
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:  # mp3s don't shrink
         z.writestr("BashTat/bashtat.html", inline_page(hosted=False))
-        for base in (BAK_AUDIO, TAT_AUDIO):
+        for base in (BAK_AUDIO, TAT_AUDIO, TR_AUDIO):
             for f in sorted((ROOT / base).glob("*.mp3")):
                 z.write(f, "BashTat/" + base + f.name)
     return buf.getvalue()
@@ -355,7 +369,7 @@ def main():
             sys.exit("explorer/data.js is out of date: run python tools/build_explorer.py")
         if not WEB.is_file() or WEB.read_text(encoding="utf-8") != inline_page(hosted=False):
             sys.exit("web/bashtat.html is out of date: run python tools/build_explorer.py")
-        print("explorer/data.js and web/bashtat.html match both palaces")
+        print("explorer/data.js and web/bashtat.html match the three palaces")
         return
     OUT.write_text(text, encoding="utf-8")
     WEB.parent.mkdir(exist_ok=True)

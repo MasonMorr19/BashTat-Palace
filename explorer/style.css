@@ -208,3 +208,9 @@ main > .panel:first-of-type { border-left:6px solid var(--gold); font-size:1.05r
 /* Pictures painted by tools/paint: station picture and pook room thumbnails */
 img.pic { display: block; width: 100%; max-width: 520px; border-radius: 12px; margin: 0 0 12px; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
 img.pic.small { width: 120px; max-width: 120px; margin: 0 0 6px; border-radius: 8px; }
+
+/* Example-sentence pager: a page box between the arrows */
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pager .pgbox { width: 4.5em; font-size: 1rem; padding: 4px 6px; border-radius: 8px; border: 1px solid #c9bfa8; text-align: center; }
+/* Turkish Mind (Gül): rose red into Aegean blue */
+body.turkish { --accent:#a3203a; --accent2:#1f5f8b; }
