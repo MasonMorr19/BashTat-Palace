@@ -201,7 +201,9 @@ def write_m3u(rows: list[dict]):
     for lang in LANGS:
         mine = [t for t in rows if t["lang"] == lang]
         if mine:
-            body = "#EXTM3U\n" + "".join(f'#EXTINF:-1 group-title="{lang} (iptv-org, found {dt.date.today()})",{t["name"]}\n{t["url"]}\n'
+            code = {"tatar": "tt", "bashkir": "ba", "turkish": "tr"}[lang]
+            group = f"{lang.title()} TV (iptv-org)"
+            body = "#EXTM3U\n" + "".join(f'#EXTINF:-1 tvg-language="{code}" group-title="{group}",{t["name"]}\n{t["url"]}\n'
                                          for t in mine)
             (ROOT / "playlists" / f"found_{lang}.m3u").write_text(body, encoding="utf-8")
 
