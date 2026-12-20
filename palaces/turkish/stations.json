@@ -42,6 +42,12 @@
      "display_name": "Çay bahçesi – Tea garden",
      "opening": "Nasılsınız? (How are you?)",
      "closing": "Bir çay, lütfen. (A tea, please.)"
+    },
+    {
+     "name": "Ayasofya and Süleymaniye",
+     "display_name": "Ayasofya ve Süleymaniye – domes and minarets",
+     "opening": "Bakın, kubbe! (Look, a dome!)",
+     "closing": "Avluda sessizlik var. (There is quiet in the courtyard.)"
     }
    ]
   },
@@ -126,6 +132,12 @@
      "display_name": "Mutfak – Kitchen",
      "opening": "Afiyet olsun! (Enjoy your meal!)",
      "closing": "Bir bardak su, lütfen. (A glass of water, please.)"
+    },
+    {
+     "name": "Ulu Cami",
+     "display_name": "Ulu Cami – the Great Mosque of twenty domes",
+     "opening": "Yirmi kubbe! (Twenty domes!)",
+     "closing": "Halının üstünde huzur. (Calm on the carpet.)"
     }
    ]
   },
@@ -172,6 +184,12 @@
      "display_name": "Kemeraltı Çarşısı – Kemeraltı market",
      "opening": "Bir kilo üzüm, lütfen. (A kilo of grapes, please.)",
      "closing": "Zeytinler çok taze. (The olives are very fresh.)"
+    },
+    {
+     "name": "Three houses of Kemeraltı",
+     "display_name": "Kemeraltı – mosque, synagogue and church",
+     "opening": "Cuma cami, cumartesi sinagog, pazar kilise. (Friday the mosque, Saturday the synagogue, Sunday the church.)",
+     "closing": "Komşular bayramda buluşur. (Neighbours meet at the festival.)"
     }
    ]
   },
@@ -216,6 +234,12 @@
      "display_name": "Bağlaçlar – Joining words",
      "opening": "Şimdi değil, sonra. (Not now, later.)",
      "closing": "Belki yarın. (Maybe tomorrow.)"
+    },
+    {
+     "name": "Alaeddin Hill",
+     "display_name": "Alaeddin Tepesi – the dervish and the reed flute",
+     "opening": "Ney çalıyor. (The reed flute is playing.)",
+     "closing": "Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)"
     }
    ]
   },
@@ -260,6 +284,12 @@
      "display_name": "Küçük kelimeler – Little words",
      "opening": "Ben, sen, o; biz, siz, onlar.",
      "closing": "Evet, bu benim. (Yes, this is mine.)"
+    },
+    {
+     "name": "Hacı Bayram and the Temple of Augustus",
+     "display_name": "Hacı Bayram – a mosque beside a Roman temple",
+     "opening": "Cami ile tapınak yan yana. (The mosque and the temple side by side.)",
+     "closing": "Taşlar tarihi anlatır. (The stones tell history.)"
     }
    ]
   },
@@ -300,6 +330,12 @@
      "display_name": "Şarkı durağı – Song station",
      "opening": "Bir türkü dinleyelim. (Let's listen to a folk song.)",
      "closing": "Ses dağdan dağa gider. (The voice goes from mountain to mountain.)"
+    },
+    {
+     "name": "İshak Paşa Palace",
+     "display_name": "İshak Paşa Sarayı – the palace below Ararat",
+     "opening": "Saray dağın eteğinde. (The palace is at the foot of the mountain.)",
+     "closing": "Konuk odası sıcak. (The guest room is warm.)"
     }
    ]
   },
@@ -320,6 +356,12 @@
      "display_name": "Sümela Manastırı – Sümela Monastery",
      "opening": "Burada sessizlik var. (There is silence here.)",
      "closing": "Saygı ile bak. (Look with respect.)"
+    },
+    {
+     "name": "Ayasofya of Trabzon",
+     "display_name": "Trabzon Ayasofyası – frescoes by the sea",
+     "opening": "Duvarda melek var. (There is an angel on the wall.)",
+     "closing": "Çan sesi denize gider. (The sound of the bell goes to the sea.)"
     }
    ]
   },
@@ -340,6 +382,12 @@
      "display_name": "İkiz sayılar – Twin numbers",
      "opening": "kırk / кырык, otuz / утыз, bin / мең.",
      "closing": "Yüz yıl barış. (A hundred years of peace.)"
+    },
+    {
+     "name": "Kul Şerif and the Cathedral",
+     "display_name": "Kul Şerif ve Katedral – side by side in the Kremlin",
+     "opening": "Mavi kubbe, altın kubbe. (A blue dome, a golden dome.)",
+     "closing": "Yan yana, barış içinde. (Side by side, in peace.)"
     }
    ]
   },
@@ -349,6 +397,12 @@
    "symbol": "🕊️",
    "short": "The special last place: Diogenes' simple life, the lighthouse, and the closing vows of peace. The walk ends on gül (rose).",
    "stations": [
+    {
+     "name": "Fortress and prison museum",
+     "display_name": "Sinop Kalesi – from prison to museum",
+     "opening": "Kalenin surları denize bakar. (The fortress walls look at the sea.)",
+     "closing": "Kapılar açık: özgürlük. (The doors are open: freedom.)"
+    },
     {
      "name": "Diogenes' barrel",
      "display_name": "Diyojen'in fıçısı – Diogenes' barrel",
