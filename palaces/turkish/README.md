@@ -84,6 +84,7 @@ some are true cognates (kız / кыз, yol / юл), some are only translations (
 - Dictionary and example sentences (Tatoeba, Wiktionary, FLORES+), downloaded on the laptop
 - Turkish Verb Lab: its own engine (vowel harmony) that fills the verb sheet, and the worksheet modes of the Tatar one
   (the 📇 Verb Sheet room already shows the sheet in three columns; see `docs/turkish-plan.md`)
+- Offline clips: `python tools/turkish_voice/make_audio_tr.py --limit 20` (MMS Turkish voice, CC BY-NC) writes `audio_tr/<key>.mp3`; `stop_recording.bat` pauses it.
 - Recorded clips (Edge Turkish voices Emel and Ahmet) in `audio_tr/`. Until then gTTS's Turkish voice speaks
 - A Turkish tab in the browser app (`web/bashtat.html`)
 

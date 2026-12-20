@@ -27,7 +27,7 @@ import webbrowser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CLIP_DIRS = ["palaces/tatar/audio_tat", "palaces/bashkir/app/audio_bak"]
+CLIP_DIRS = ["palaces/tatar/audio_tat", "palaces/bashkir/app/audio_bak", "palaces/turkish/audio_tr"]
 REPO_URL = "https://github.com/MasonMorr19/BashTat-Palace"
 
 
@@ -117,7 +117,8 @@ def main(argv=None):
         run([py, "tools/build_explorer.py"], work)
         run([py, "tools/build_explorer.py", "--check"], work)
         run([py, "tools/check.py"], work)
-        run(["git", "add", "-A", *CLIP_DIRS, "explorer/data.js", "web/bashtat.html"], work)
+        dirs = [d for d in CLIP_DIRS if (work / d).is_dir()]   # a palace with no clips yet has no folder
+        run(["git", "add", "-A", *dirs, "explorer/data.js", "web/bashtat.html"], work)
         msg = (f"Recordings from this PC ({time.strftime('%Y-%m-%d')}): {total:,} clips\n\n"
                + "\n".join(f"{n} in {d}" for d, n in counts.items()))
         run(["git", "commit", "-q", "-m", msg], work)
