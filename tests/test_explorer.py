@@ -157,11 +157,25 @@ class Explorer(unittest.TestCase):
             self.assertTrue(r["truth"][k], k)
         self.assertEqual(len(r["practice"]["works"]), 11)
         self.assertEqual(len(r["practice"]["mystical"]), 3)
+        self.assertTrue(all("{lang}" in x or "{" not in x for x in r["practice"]["prompts"]))
         selam = json.loads((ROOT / "app/data/tatar/selam.json").read_text(encoding="utf-8"))
         self.assertEqual([len(m["lessons"]) for m in r["selam"]["modules"]], [len(m["lessons"]) for m in selam["modules"]])
         self.assertTrue(all(w["beats"] for m in r["selam"]["modules"] for l in m["lessons"] for w in l["words"]))
         self.assertEqual(len(r["lectures"]), len(json.loads((ROOT / "app/data/tatar/media.json").read_text(encoding="utf-8"))))
-        self.assertTrue(all("{lang}" in x or "{" not in x for x in r["practice"]["prompts"]))
+        bank = [x for c in r["builder"]["bank"] for x in c[1]]
+        self.assertEqual(len(bank), len(json.loads((ROOT / "app/data/bashkir/words.json").read_text(encoding="utf-8"))))
+        self.assertTrue(all(x["clip"] for x in bank))
+        self.assertEqual(len(r["builder"]["patterns"]), 5)
+
+    def test_every_streamlit_room_is_in_the_browser_app(self):
+        """The one app: each Streamlit room name has a browser room (Media became TV & World TV and Radio & podcasts)."""
+        app = (ROOT / "explorer/app.js").read_text(encoding="utf-8")
+        for name in ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet", "Sentence Builder",
+                     "Audio Dictionary", "Review", "Net Explorer", "Cultural Context", "Truth Unveiled", "Sacred Practice",
+                     "Your Journey", "Eleven Pillars", "Verb Lab", "Сәлам course", "Lectures & Books", "Verb Sheet",
+                     "Şiir ve Şarkı", "Pook places", "Example Sentences", "World TV", "Radio & podcasts", "Study files", "Settings"):
+            self.assertIn(name, app)
+        self.assertNotIn("LATER", app)
 
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
