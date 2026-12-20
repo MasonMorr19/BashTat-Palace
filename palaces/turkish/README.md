@@ -86,3 +86,11 @@ some are true cognates (kız / кыз, yol / юл), some are only translations (
   (the 📇 Verb Sheet room already shows the sheet in three columns; see `docs/turkish-plan.md`)
 - Recorded clips (Edge Turkish voices Emel and Ahmet) in `audio_tr/`. Until then gTTS's Turkish voice speaks
 - A Turkish tab in the browser app (`web/bashtat.html`)
+
+## Verb sheets are filled by the engine
+
+`tools/turkish_verbs.py` writes every `…` cell of the 45 sheets in `Türkiye Vault/verbs/` (7 tenses, yes and no, 6 persons: 3,780 forms) by rule: vowel harmony, d/t, git-/et- softening (gidiyor, kaybeder), ye-/de- (yiyor), the 13 aorist -ir verbs (alır, gelir), future k/ğ (geleceğim). It never overwrites a cell you typed, so correct any form by ear in Obsidian and run `build_turkish.bat`. Checked against 28 known forms in `tests/test_turkish_verbs.py`. `python tools/turkish_verbs.py yürümek` prints any verb.
+
+## Open words and sentences
+
+`tools/import_open.py` now reads Turkish too: Wiktionary via kaikki.org (`kaikki/turkish.jsonl`), Tatoeba (`tatoeba/tur_sentences.tsv`; the 12,000 shortest lines with a palace word first) and FLORES+ `tur_Latn` with its Tatar twin. The files are downloaded on the PC into `open_data/`.

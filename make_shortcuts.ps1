@@ -11,6 +11,8 @@ $items = @(
     @{ Name = 'BashTat stop recording'; Target = Join-Path $here 'stop_recording.bat' },
     @{ Name = 'BashTat push recordings'; Target = Join-Path $here 'push_recordings.bat' },
     @{ Name = 'BashTat fix letters'; Target = Join-Path $here 'fix_letters.bat' },
+    @{ Name = 'BashTat find media'; Target = Join-Path $here 'find_media.bat' },
+    @{ Name = 'BashTat paint'; Target = Join-Path $here 'paint.bat' },
     @{ Name = 'Gul build (Turkish)'; Target = Join-Path $here 'build_turkish.bat' }
 )
 foreach ($i in $items) {

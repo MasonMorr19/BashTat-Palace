@@ -14,77 +14,77 @@ Word note: [[vermek]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | veriyorum | vermiyorum |
+| sen | veriyorsun | vermiyorsun |
+| o | veriyor | vermiyor |
+| biz | veriyoruz | vermiyoruz |
+| siz | veriyorsunuz | vermiyorsunuz |
+| onlar | veriyorlar | vermiyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | verdim | vermedim |
+| sen | verdin | vermedin |
+| o | verdi | vermedi |
+| biz | verdik | vermedik |
+| siz | verdiniz | vermediniz |
+| onlar | verdiler | vermediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | vermişim | vermemişim |
+| sen | vermişsin | vermemişsin |
+| o | vermiş | vermemiş |
+| biz | vermişiz | vermemişiz |
+| siz | vermişsiniz | vermemişsiniz |
+| onlar | vermişler | vermemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | vereceğim | vermeyeceğim |
+| sen | vereceksin | vermeyeceksin |
+| o | verecek | vermeyecek |
+| biz | vereceğiz | vermeyeceğiz |
+| siz | vereceksiniz | vermeyeceksiniz |
+| onlar | verecekler | vermeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | veririm | vermem |
+| sen | verirsin | vermezsin |
+| o | verir | vermez |
+| biz | veririz | vermeyiz |
+| siz | verirsiniz | vermezsiniz |
+| onlar | verirler | vermezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | versem | vermesem |
+| sen | versen | vermesen |
+| o | verse | vermese |
+| biz | versek | vermesek |
+| siz | verseniz | vermeseniz |
+| onlar | verseler | vermeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | vereyim | vermeyeyim |
+| sen | ver | verme |
+| o | versin | vermesin |
+| biz | verelim | vermeyelim |
+| siz | verin | vermeyin |
+| onlar | versinler | vermesinler |
 
 ## My notes

@@ -14,77 +14,77 @@ Word note: [[kaybetmek]]. Fill each table: + is yes, − is no. Leave … where 
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybediyorum | kaybetmiyorum |
+| sen | kaybediyorsun | kaybetmiyorsun |
+| o | kaybediyor | kaybetmiyor |
+| biz | kaybediyoruz | kaybetmiyoruz |
+| siz | kaybediyorsunuz | kaybetmiyorsunuz |
+| onlar | kaybediyorlar | kaybetmiyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybettim | kaybetmedim |
+| sen | kaybettin | kaybetmedin |
+| o | kaybetti | kaybetmedi |
+| biz | kaybettik | kaybetmedik |
+| siz | kaybettiniz | kaybetmediniz |
+| onlar | kaybettiler | kaybetmediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybetmişim | kaybetmemişim |
+| sen | kaybetmişsin | kaybetmemişsin |
+| o | kaybetmiş | kaybetmemiş |
+| biz | kaybetmişiz | kaybetmemişiz |
+| siz | kaybetmişsiniz | kaybetmemişsiniz |
+| onlar | kaybetmişler | kaybetmemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybedeceğim | kaybetmeyeceğim |
+| sen | kaybedeceksin | kaybetmeyeceksin |
+| o | kaybedecek | kaybetmeyecek |
+| biz | kaybedeceğiz | kaybetmeyeceğiz |
+| siz | kaybedeceksiniz | kaybetmeyeceksiniz |
+| onlar | kaybedecekler | kaybetmeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybederim | kaybetmem |
+| sen | kaybedersin | kaybetmezsin |
+| o | kaybeder | kaybetmez |
+| biz | kaybederiz | kaybetmeyiz |
+| siz | kaybedersiniz | kaybetmezsiniz |
+| onlar | kaybederler | kaybetmezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybetsem | kaybetmesem |
+| sen | kaybetsen | kaybetmesen |
+| o | kaybetse | kaybetmese |
+| biz | kaybetsek | kaybetmesek |
+| siz | kaybetseniz | kaybetmeseniz |
+| onlar | kaybetseler | kaybetmeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kaybedeyim | kaybetmeyeyim |
+| sen | kaybet | kaybetme |
+| o | kaybetsin | kaybetmesin |
+| biz | kaybedelim | kaybetmeyelim |
+| siz | kaybedin | kaybetmeyin |
+| onlar | kaybetsinler | kaybetmesinler |
 
 ## My notes

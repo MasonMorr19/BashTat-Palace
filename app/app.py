@@ -959,6 +959,7 @@ pages = [
     "🎶 Şiir ve Şarkı",
     "📍 Pook places",
     "🌍 World TV",
+    "📻 Radio & podcasts",
     "📥 Study files",
     "⚙️ Settings"
 ]
@@ -4327,6 +4328,40 @@ elif "World TV" in selected_page:
     st.markdown("*Russian regions, Turkic-speaking channels (Sakha, Turkish Cyprus) and the wider world, "
                 "from your own playlists. Open a playlist in VLC to watch.*")
     world_room()
+
+# === PAGE: RADIO & PODCASTS (found by tools/find_media.py on the PC) ===
+elif "Radio & podcasts" in selected_page:
+    st.title(f"📻 Radio & podcasts in {LANG}")
+    mf = _load_json("world", "media_found.json", {})
+    if not mf:
+        st.info("Nothing found yet. On the PC, double-click **find_media.bat** (\"BashTat find media\"): it searches "
+                "open radio and podcast directories in Tatar, Bashkir and Turkish words and keeps only what plays.")
+    else:
+        lang = current_palace()
+        radios = [r for r in mf.get("radio", []) if r["lang"] == lang]
+        pods = [p_ for p_ in mf.get("podcasts", []) if p_["lang"] == lang]
+        st.caption(f"Checked on {mf.get('checked', '?')} from your PC · {len(radios)} stations · {len(pods)} podcasts · "
+                   "✍️ = written in this language's own letters")
+        t1, t2 = st.tabs([f"📻 Radio ({len(radios)})", f"🎙️ Podcasts ({len(pods)})"])
+        with t1:
+            for i, r in enumerate(radios[:80]):
+                with st.expander(("✍️ " if r.get("flag") else "") + r["name"]):
+                    st.audio(r["url"])
+                    st.caption(" · ".join(x for x in [r.get("country", ""), r.get("codec", ""),
+                                                      f"{r.get('bitrate', 0)} kbps" if r.get("bitrate") else "",
+                                                      r.get("tags", "")[:80]] if x))
+                    if r.get("homepage"):
+                        st.markdown(f"[Station page]({r['homepage']})")
+        with t2:
+            for i, p_ in enumerate(pods[:80]):
+                with st.expander(("✍️ " if p_.get("flag") else "") + f"{p_['title']} · {p_.get('author', '')}"):
+                    if p_.get("about"):
+                        st.caption(p_["about"])
+                    for e in p_.get("episodes", [])[:5]:
+                        st.markdown(f"**{e['title']}** · {e.get('date', '')}")
+                        st.audio(e["url"])
+                    if p_.get("page"):
+                        st.markdown(f"[All episodes]({p_['page']})")
 
 # === PAGE: STUDY FILES (take BashTat with you) ===
 elif "Study files" in selected_page:

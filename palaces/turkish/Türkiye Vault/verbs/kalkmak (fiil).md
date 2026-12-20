@@ -14,77 +14,77 @@ Word note: [[kalkmak]]. Fill each table: + is yes, − is no. Leave … where yo
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalkıyorum | kalkmıyorum |
+| sen | kalkıyorsun | kalkmıyorsun |
+| o | kalkıyor | kalkmıyor |
+| biz | kalkıyoruz | kalkmıyoruz |
+| siz | kalkıyorsunuz | kalkmıyorsunuz |
+| onlar | kalkıyorlar | kalkmıyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalktım | kalkmadım |
+| sen | kalktın | kalkmadın |
+| o | kalktı | kalkmadı |
+| biz | kalktık | kalkmadık |
+| siz | kalktınız | kalkmadınız |
+| onlar | kalktılar | kalkmadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalkmışım | kalkmamışım |
+| sen | kalkmışsın | kalkmamışsın |
+| o | kalkmış | kalkmamış |
+| biz | kalkmışız | kalkmamışız |
+| siz | kalkmışsınız | kalkmamışsınız |
+| onlar | kalkmışlar | kalkmamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalkacağım | kalkmayacağım |
+| sen | kalkacaksın | kalkmayacaksın |
+| o | kalkacak | kalkmayacak |
+| biz | kalkacağız | kalkmayacağız |
+| siz | kalkacaksınız | kalkmayacaksınız |
+| onlar | kalkacaklar | kalkmayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalkarım | kalkmam |
+| sen | kalkarsın | kalkmazsın |
+| o | kalkar | kalkmaz |
+| biz | kalkarız | kalkmayız |
+| siz | kalkarsınız | kalkmazsınız |
+| onlar | kalkarlar | kalkmazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalksam | kalkmasam |
+| sen | kalksan | kalkmasan |
+| o | kalksa | kalkmasa |
+| biz | kalksak | kalkmasak |
+| siz | kalksanız | kalkmasanız |
+| onlar | kalksalar | kalkmasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | kalkayım | kalkmayayım |
+| sen | kalk | kalkma |
+| o | kalksın | kalkmasın |
+| biz | kalkalım | kalkmayalım |
+| siz | kalkın | kalkmayın |
+| onlar | kalksınlar | kalkmasınlar |
 
 ## My notes

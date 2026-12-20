@@ -14,77 +14,77 @@ Word note: [[oturmak]]. Fill each table: + is yes, − is no. Leave … where yo
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | oturuyorum | oturmuyorum |
+| sen | oturuyorsun | oturmuyorsun |
+| o | oturuyor | oturmuyor |
+| biz | oturuyoruz | oturmuyoruz |
+| siz | oturuyorsunuz | oturmuyorsunuz |
+| onlar | oturuyorlar | oturmuyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | oturdum | oturmadım |
+| sen | oturdun | oturmadın |
+| o | oturdu | oturmadı |
+| biz | oturduk | oturmadık |
+| siz | oturdunuz | oturmadınız |
+| onlar | oturdular | oturmadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | oturmuşum | oturmamışım |
+| sen | oturmuşsun | oturmamışsın |
+| o | oturmuş | oturmamış |
+| biz | oturmuşuz | oturmamışız |
+| siz | oturmuşsunuz | oturmamışsınız |
+| onlar | oturmuşlar | oturmamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | oturacağım | oturmayacağım |
+| sen | oturacaksın | oturmayacaksın |
+| o | oturacak | oturmayacak |
+| biz | oturacağız | oturmayacağız |
+| siz | oturacaksınız | oturmayacaksınız |
+| onlar | oturacaklar | oturmayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | otururum | oturmam |
+| sen | oturursun | oturmazsın |
+| o | oturur | oturmaz |
+| biz | otururuz | oturmayız |
+| siz | oturursunuz | oturmazsınız |
+| onlar | otururlar | oturmazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | otursam | oturmasam |
+| sen | otursan | oturmasan |
+| o | otursa | oturmasa |
+| biz | otursak | oturmasak |
+| siz | otursanız | oturmasanız |
+| onlar | otursalar | oturmasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | oturayım | oturmayayım |
+| sen | otur | oturma |
+| o | otursun | oturmasın |
+| biz | oturalım | oturmayalım |
+| siz | oturun | oturmayın |
+| onlar | otursunlar | oturmasınlar |
 
 ## My notes

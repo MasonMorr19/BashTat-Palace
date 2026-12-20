@@ -1,4 +1,4 @@
-"""Bring OPEN dictionary entries and example sentences into BashTat (Bashkir and Tatar).
+"""Bring OPEN dictionary entries and example sentences into BashTat (Bashkir, Tatar and Turkish).
 
 Runs on the laptop (huggingface.co, tatoeba.org and kaikki.org are reachable there, not from
 the cloud). Download the sources into one folder OUTSIDE the repo, then:
@@ -12,11 +12,12 @@ licence so the app can credit it:
   open_data/smol/en_ba.jsonl         Google SMOL / GATITOS, English -> Bashkir lexicon (CC BY 4.0)
   open_data/kaikki/bashkir.jsonl     Wiktionary via kaikki.org, Bashkir words  (CC BY-SA 4.0)
   open_data/kaikki/tatar.jsonl       Wiktionary via kaikki.org, Tatar words    (CC BY-SA 4.0)
-  open_data/tatoeba/bak_sentences.tsv, tat_sentences.tsv, eng_sentences.tsv, links.csv
+  open_data/kaikki/turkish.jsonl     Wiktionary via kaikki.org, Turkish words  (CC BY-SA 4.0)
+  open_data/tatoeba/bak_sentences.tsv, tat_sentences.tsv, tur_sentences.tsv, eng_sentences.tsv, links.csv
                                      Tatoeba sentences + English translations  (CC BY 2.0 FR)
-  open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl
+  open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,tur_Latn,eng_Latn}.jsonl
                                      FLORES+ (gated: accept its terms on Hugging Face first):
-                                     the same sentence in Bashkir, Tatar and English (CC BY-SA 4.0)
+                                     the same sentence in Bashkir, Tatar, Turkish and English (CC BY-SA 4.0)
 
 A missing file is skipped with a note, so the import can grow source by source. Copyrighted
 corpora (the Leipzig news collection, books, dictionaries) are NEVER read here: they stay on
@@ -33,9 +34,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "app" / "data"
-PALACES = {"bashkir": ("bak", "ba", "bashkir.jsonl"), "tatar": ("tat", "tt", "tatar.jsonl")}
+PALACES = {"bashkir": ("bak", "ba", "bashkir.jsonl"), "tatar": ("tat", "tt", "tatar.jsonl"),
+           "turkish": ("tur", "tr", "turkish.jsonl")}
+LANG = {"bashkir": "Bashkir", "tatar": "Tatar", "turkish": "Turkish"}
+TURKISH_CAP = 12000        # Tatoeba has ~700k Turkish lines: keep the short ones with palace words first
 CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһҘҙҪҫҠҡҒғ]")
 LATIN = re.compile(r"[A-Za-z]")
+TURK = re.compile(r"[A-Za-zÇçĞğİıÖöŞşÜü]")
+
+
+def script_ok(t: str, palace: str = "") -> bool:
+    """Turkish is written in Latin letters, Bashkir and Tatar in Cyrillic: never mixed."""
+    if palace == "turkish":
+        return bool(TURK.search(t)) and not CYR.search(t)
+    return bool(CYR.search(t)) and not LATIN.search(t)
 MAX_EXAMPLE = 120          # characters: learning sentences, not paragraphs
 
 SOURCES = {
@@ -48,7 +60,8 @@ SOURCES = {
     "flores": {"name": "FLORES+ (Open Language Data Initiative)", "licence": "CC BY-SA 4.0",
                "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus"},
 }
-FLORES = {"bashkir": "bak_Cyrl", "tatar": "tat_Cyrl"}
+FLORES = {"bashkir": "bak_Cyrl", "tatar": "tat_Cyrl", "turkish": "tur_Latn"}
+TWIN_OF = {"bashkir": "tatar", "tatar": "bashkir", "turkish": "tatar"}
 MAX_FLORES = 220           # FLORES lines are longer (encyclopedia and news style)
 # Peace first: FLORES+ holds news lines about killings, bombs and war. The palace keeps
 # the calm ones; a line whose English matches this list is left out.
@@ -92,7 +105,7 @@ def smol_lexicon(src: Path) -> list[dict]:
     return out
 
 
-def kaikki_lexicon(src: Path, fname: str, lang: str) -> list[dict]:
+def kaikki_lexicon(src: Path, fname: str, lang: str, palace: str = "") -> list[dict]:
     """kaikki.org lines: {"word", "pos", "lang", "senses": [{"glosses": [...]}, ...]}."""
     f = src / "kaikki" / fname
     if not f.is_file():
@@ -108,12 +121,12 @@ def kaikki_lexicon(src: Path, fname: str, lang: str) -> list[dict]:
             for g in s.get("glosses", [])[:1]:
                 if g not in gl:
                     gl.append(norm(g))
-        if w and CYR.search(w) and not LATIN.search(w) and gl:
+        if w and script_ok(w, palace) and gl:
             out.append({"w": w, "en": "; ".join(gl[:3]), "pos": row.get("pos", ""), "src": "wiktionary"})
     return out
 
 
-def tatoeba_examples(src: Path, code: str) -> list[dict]:
+def tatoeba_examples(src: Path, code: str, palace: str = "") -> list[dict]:
     """Sentences in `code` that have an English translation (links.csv: id <tab> id)."""
     d = src / "tatoeba"
     own, eng, links = d / f"{code}_sentences.tsv", d / "eng_sentences.tsv", d / "links.csv"
@@ -139,7 +152,7 @@ def tatoeba_examples(src: Path, code: str) -> list[dict]:
     out = []
     for sid, text in mine.items():
         ens = [en[e] for e in pairs.get(sid, []) if e in en]
-        if ens and len(text) <= MAX_EXAMPLE and not LATIN.search(text):
+        if ens and len(text) <= MAX_EXAMPLE and script_ok(text, palace):
             out.append({"t": text, "en": ens[0], "src": "tatoeba", "id": int(sid),
                         "url": f"https://tatoeba.org/sentences/show/{sid}"})
     return out
@@ -149,7 +162,7 @@ def flores_examples(src: Path, palace: str) -> list[dict]:
     """FLORES+ jsonl rows {"id", "text", ...}; the same id is the same sentence in every language.
     Each row gets its English and its twin in the other palace's language."""
     d = src / "flores"
-    other = FLORES["tatar" if palace == "bashkir" else "bashkir"]
+    other = FLORES[TWIN_OF[palace]]
     out = []
     for split in ("dev", "devtest"):
         files = {k: d / split / f"{k}.jsonl" for k in (FLORES[palace], other, "eng_Latn")}
@@ -159,9 +172,19 @@ def flores_examples(src: Path, palace: str) -> list[dict]:
         rows = {k: {r["id"]: norm(r["text"]) for r in read_jsonl(f)} for k, f in files.items()}
         for i, t in rows[FLORES[palace]].items():
             en, tw = rows["eng_Latn"].get(i), rows[other].get(i, "")
-            if en and calm(en) and len(t) <= MAX_FLORES and not LATIN.search(t):
+            if en and calm(en) and len(t) <= MAX_FLORES and script_ok(t, palace):
                 out.append({"t": t, "en": en, "src": "flores", "id": f"{split}-{i}", "twin": tw, "url": ""})
     return out
+
+
+def turkish_pick(rows: list[dict], cap: int = TURKISH_CAP) -> list[dict]:
+    """Keep the Turkish lines a learner meets first: those with a palace word, then the shortest."""
+    f = DATA / "turkish" / "words.json"
+    words = {w["bashkir"].lower() for w in json.loads(f.read_text(encoding="utf-8"))} if f.is_file() else set()
+    def score(r):
+        toks = set(re.findall(r"\w+", r["t"].lower()))
+        return (not (toks & words), len(r["t"]), r["id"])
+    return sorted(rows, key=score)[:cap]
 
 
 def dedupe(rows: list[dict], key) -> list[dict]:
@@ -177,11 +200,13 @@ def dedupe(rows: list[dict], key) -> list[dict]:
 def build(src: Path) -> dict[Path, str]:
     files = {}
     for palace, (code, _iso, kfile) in PALACES.items():
-        lang = "Bashkir" if palace == "bashkir" else "Tatar"
-        lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang)
+        lang = LANG[palace]
+        lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang, palace)
         lex = dedupe(lex, lambda r: (r["w"].lower(), r["en"].lower()))
         lex.sort(key=lambda r: (r["w"].lower(), r["src"], r["en"]))
-        ex = dedupe(tatoeba_examples(src, code), lambda r: r["t"])
+        ex = dedupe(tatoeba_examples(src, code, palace), lambda r: r["t"])
+        if palace == "turkish":
+            ex = turkish_pick(ex)
         ex.sort(key=lambda r: r["id"])
         ex += dedupe(flores_examples(src, palace), lambda r: r["t"])
         used = sorted({r["src"] for r in lex} | {r["src"] for r in ex})

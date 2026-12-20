@@ -14,77 +14,77 @@ Word note: [[taşımak]]. Fill each table: + is yes, − is no. Leave … where 
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşıyorum | taşımıyorum |
+| sen | taşıyorsun | taşımıyorsun |
+| o | taşıyor | taşımıyor |
+| biz | taşıyoruz | taşımıyoruz |
+| siz | taşıyorsunuz | taşımıyorsunuz |
+| onlar | taşıyorlar | taşımıyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşıdım | taşımadım |
+| sen | taşıdın | taşımadın |
+| o | taşıdı | taşımadı |
+| biz | taşıdık | taşımadık |
+| siz | taşıdınız | taşımadınız |
+| onlar | taşıdılar | taşımadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşımışım | taşımamışım |
+| sen | taşımışsın | taşımamışsın |
+| o | taşımış | taşımamış |
+| biz | taşımışız | taşımamışız |
+| siz | taşımışsınız | taşımamışsınız |
+| onlar | taşımışlar | taşımamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşıyacağım | taşımayacağım |
+| sen | taşıyacaksın | taşımayacaksın |
+| o | taşıyacak | taşımayacak |
+| biz | taşıyacağız | taşımayacağız |
+| siz | taşıyacaksınız | taşımayacaksınız |
+| onlar | taşıyacaklar | taşımayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşırım | taşımam |
+| sen | taşırsın | taşımazsın |
+| o | taşır | taşımaz |
+| biz | taşırız | taşımayız |
+| siz | taşırsınız | taşımazsınız |
+| onlar | taşırlar | taşımazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşısam | taşımasam |
+| sen | taşısan | taşımasan |
+| o | taşısa | taşımasa |
+| biz | taşısak | taşımasak |
+| siz | taşısanız | taşımasanız |
+| onlar | taşısalar | taşımasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | taşıyayım | taşımayayım |
+| sen | taşı | taşıma |
+| o | taşısın | taşımasın |
+| biz | taşıyalım | taşımayalım |
+| siz | taşıyın | taşımayın |
+| onlar | taşısınlar | taşımasınlar |
 
 ## My notes

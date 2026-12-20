@@ -14,77 +14,77 @@ Word note: [[okumak]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okuyorum | okumuyorum |
+| sen | okuyorsun | okumuyorsun |
+| o | okuyor | okumuyor |
+| biz | okuyoruz | okumuyoruz |
+| siz | okuyorsunuz | okumuyorsunuz |
+| onlar | okuyorlar | okumuyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okudum | okumadım |
+| sen | okudun | okumadın |
+| o | okudu | okumadı |
+| biz | okuduk | okumadık |
+| siz | okudunuz | okumadınız |
+| onlar | okudular | okumadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okumuşum | okumamışım |
+| sen | okumuşsun | okumamışsın |
+| o | okumuş | okumamış |
+| biz | okumuşuz | okumamışız |
+| siz | okumuşsunuz | okumamışsınız |
+| onlar | okumuşlar | okumamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okuyacağım | okumayacağım |
+| sen | okuyacaksın | okumayacaksın |
+| o | okuyacak | okumayacak |
+| biz | okuyacağız | okumayacağız |
+| siz | okuyacaksınız | okumayacaksınız |
+| onlar | okuyacaklar | okumayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okurum | okumam |
+| sen | okursun | okumazsın |
+| o | okur | okumaz |
+| biz | okuruz | okumayız |
+| siz | okursunuz | okumazsınız |
+| onlar | okurlar | okumazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okusam | okumasam |
+| sen | okusan | okumasan |
+| o | okusa | okumasa |
+| biz | okusak | okumasak |
+| siz | okusanız | okumasanız |
+| onlar | okusalar | okumasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | okuyayım | okumayayım |
+| sen | oku | okuma |
+| o | okusun | okumasın |
+| biz | okuyalım | okumayalım |
+| siz | okuyun | okumayın |
+| onlar | okusunlar | okumasınlar |
 
 ## My notes

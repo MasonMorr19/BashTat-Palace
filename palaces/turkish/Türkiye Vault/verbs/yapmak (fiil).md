@@ -14,77 +14,77 @@ Word note: [[yapmak]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yapıyorum | yapmıyorum |
+| sen | yapıyorsun | yapmıyorsun |
+| o | yapıyor | yapmıyor |
+| biz | yapıyoruz | yapmıyoruz |
+| siz | yapıyorsunuz | yapmıyorsunuz |
+| onlar | yapıyorlar | yapmıyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yaptım | yapmadım |
+| sen | yaptın | yapmadın |
+| o | yaptı | yapmadı |
+| biz | yaptık | yapmadık |
+| siz | yaptınız | yapmadınız |
+| onlar | yaptılar | yapmadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yapmışım | yapmamışım |
+| sen | yapmışsın | yapmamışsın |
+| o | yapmış | yapmamış |
+| biz | yapmışız | yapmamışız |
+| siz | yapmışsınız | yapmamışsınız |
+| onlar | yapmışlar | yapmamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yapacağım | yapmayacağım |
+| sen | yapacaksın | yapmayacaksın |
+| o | yapacak | yapmayacak |
+| biz | yapacağız | yapmayacağız |
+| siz | yapacaksınız | yapmayacaksınız |
+| onlar | yapacaklar | yapmayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yaparım | yapmam |
+| sen | yaparsın | yapmazsın |
+| o | yapar | yapmaz |
+| biz | yaparız | yapmayız |
+| siz | yaparsınız | yapmazsınız |
+| onlar | yaparlar | yapmazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yapsam | yapmasam |
+| sen | yapsan | yapmasan |
+| o | yapsa | yapmasa |
+| biz | yapsak | yapmasak |
+| siz | yapsanız | yapmasanız |
+| onlar | yapsalar | yapmasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yapayım | yapmayayım |
+| sen | yap | yapma |
+| o | yapsın | yapmasın |
+| biz | yapalım | yapmayalım |
+| siz | yapın | yapmayın |
+| onlar | yapsınlar | yapmasınlar |
 
 ## My notes
