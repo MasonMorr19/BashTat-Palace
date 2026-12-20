@@ -140,7 +140,11 @@ and 📚 Four Birds (birds, quiz, Kierkegaard and Wittgenstein; its data now liv
 `app/data/bashkir/four_birds.json`, read by both apps), ⚔️ Ural-Batyr Epic (10 chapters:
 story, memory palace, vocabulary, unveiling), 📖 Cultural Context (the 190 words by word,
 by OCM code or by theme) and 🌟 Truth Unveiled (proverbs, timeline, cultural facts and the
-duality); the sidebar
+duality); in every Mind 🧘 Sacred Practice (breathing and silence timers, a logismoi log,
+self-acting progress) and 📈 Your Journey (Kierkegaard's three stages from your review cards,
+lanterns and days, a reflection journal and milestones, all kept in this browser), plus the
+Bashkort Mind's 📚 The Eleven Pillars (the seven layers and the works). Their lists live in
+`app/data/shared/practice.json`, read by both apps; the sidebar
 lists the rooms still in the Streamlit app, which move over in the next PRs.
 
 | File | What it does |

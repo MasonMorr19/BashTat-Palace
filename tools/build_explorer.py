@@ -220,6 +220,7 @@ def rooms():
             "golden": gl.get("golden_light", {}), "independence": gl.get("independence", {}),
             "birds": read_opt(ROOT / "app" / "data" / "bashkir" / "four_birds.json"),
             "epic": epic,
+            "practice": read_opt(ROOT / "app" / "data" / "shared" / "practice.json"),
             "culture": culture(),
             "truth": {"proverbs": gl.get("proverbs") or epic.get("proverbs", []),
                       "timeline": gl.get("timeline") or epic.get("timeline", []),

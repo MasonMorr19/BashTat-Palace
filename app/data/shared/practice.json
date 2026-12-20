@@ -1,0 +1,134 @@
+{
+ "distractions": [
+  "Phone/notifications",
+  "Other tasks calling",
+  "Feeling overwhelmed",
+  "Boredom",
+  "Self-doubt ('This is too hard')",
+  "Perfectionism ('I need to understand everything')",
+  "Physical discomfort",
+  "External noise",
+  "Other"
+ ],
+ "works": [
+  {
+   "title": "A Concise Introduction to Logic",
+   "author": "Patrick Hurley",
+   "layer": "Layer 1: Logical Criteria",
+   "icon": "🔢",
+   "function": "Establishes what counts as valid reasoning and good arguments.",
+   "key_concept": "Validity, soundness, fallacies, probability, causality"
+  },
+  {
+   "title": "Tractatus Logico-Philosophicus",
+   "author": "Ludwig Wittgenstein",
+   "layer": "Layer 1: Logical Criteria",
+   "icon": "🔇",
+   "function": "Defines the limits of what language can express.",
+   "key_concept": "\"Whereof one cannot speak, thereof one must be silent.\""
+  },
+  {
+   "title": "Complete Works (The Republic, etc.)",
+   "author": "Plato",
+   "layer": "Layer 2: Philosophical Foundations",
+   "icon": "💭",
+   "function": "Provides archetypal questions and the dialogical method.",
+   "key_concept": "Forms, the soul, justice, the Socratic method"
+  },
+  {
+   "title": "Either/Or",
+   "author": "Søren Kierkegaard",
+   "layer": "Layer 3: Existential Commitment",
+   "icon": "⚖️",
+   "function": "Models how meaning is lived through choice.",
+   "key_concept": "Aesthetic, ethical, and religious stages; the leap"
+  },
+  {
+   "title": "Fear and Trembling / Sickness Unto Death",
+   "author": "Søren Kierkegaard",
+   "layer": "Layer 3: Existential Commitment",
+   "icon": "🙏",
+   "function": "Explores faith as existential risk and despair as spiritual sickness.",
+   "key_concept": "The Knight of Faith, the absurd, despair"
+  },
+  {
+   "title": "The Return to the Mystical",
+   "author": "Peter Tyler",
+   "layer": "Layer 4: Mystical & Ineffable",
+   "icon": "✨",
+   "function": "Operationalizes Wittgenstein's saying/showing distinction in mystical practice.",
+   "key_concept": "Strategies of unknowing, performative discourse, affective transformation"
+  },
+  {
+   "title": "Small Places, Large Issues",
+   "author": "Thomas Hylland Eriksen",
+   "layer": "Layer 5: Lifeworld Anchoring",
+   "icon": "🌍",
+   "function": "Grounds knowledge in comparative cultural study.",
+   "key_concept": "Ethnography, culture, power, globalization, decolonization"
+  },
+  {
+   "title": "Engaged Anthropology",
+   "author": "Stuart Kirsch",
+   "layer": "Layer 5: Lifeworld Anchoring",
+   "icon": "🤝",
+   "function": "Models anthropology as advocacy and political practice.",
+   "key_concept": "Indigenous rights, community protocols, self-determination"
+  },
+  {
+   "title": "What is Wrong with Us?",
+   "author": "Coombes & Dalrymple",
+   "layer": "Layer 6: Cultural Pathology",
+   "icon": "⚠️",
+   "function": "Diagnoses cultural failures and motivates better systems.",
+   "key_concept": "Loss of scale, architectural hubris, ethical design"
+  },
+  {
+   "title": "Aardzee / The Left Hand of Darkness",
+   "author": "Ursula K. Le Guin",
+   "layer": "Layer 7: Imaginative Embodiment",
+   "icon": "🗺️",
+   "function": "Demonstrates how knowledge can be embodied in navigable worlds.",
+   "key_concept": "World-building, maps, thought experiments, multiple perspectives"
+  },
+  {
+   "title": "A Companion to Kierkegaard",
+   "author": "Jon Stewart (ed.)",
+   "layer": "Layer 3: Existential Commitment",
+   "icon": "📖",
+   "function": "Scholarly integration of Kierkegaard into modern thought.",
+   "key_concept": "Immortality as task, faith as second immediacy"
+  }
+ ],
+ "mystical": [
+  {
+   "title": "The Way of a Pilgrim",
+   "tradition": "Hesychasm (Russian Orthodox)",
+   "icon": "🚶",
+   "contribution": "The Jesus Prayer method, self-acting prayer, breathing practices"
+  },
+  {
+   "title": "The Mountain of Silence",
+   "tradition": "Athonite Christianity",
+   "icon": "🏔️",
+   "contribution": "Father Maximos teachings, Theosis, logismoi, eldership"
+  },
+  {
+   "title": "Secrets of Voyaging (Kitāb al-Isfār)",
+   "tradition": "Sufism (Ibn Arabi)",
+   "icon": "🕊️",
+   "contribution": "The Four Birds framework, kashf (unveiling), spiritual voyaging"
+  }
+ ],
+ "prompts": [
+  "Why are you learning {lang}? What do you hope to become?",
+  "What word has surprised you or moved you recently?",
+  "What is the hardest part of this journey? What keeps you going?",
+  "How has your understanding of {lang} culture changed?",
+  "If you could speak {lang} fluently tomorrow, what would you do first?",
+  "What does 'Батыр үлмәй, аты қала' (The hero doesn't die, his name remains) mean to you?",
+  "Describe a moment when a {lang} word suddenly 'clicked' for you.",
+  "What would you tell someone just beginning this journey?"
+ ],
+ "_about": "Shared by the browser app (explorer/app.js) and Streamlit (app/app.py): Sacred Practice, Your Journey, The Eleven Pillars. {lang} = the palace's language."
+}
