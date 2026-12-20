@@ -64,6 +64,12 @@ class TestPaintAll(unittest.TestCase):
                 paint_all.main(["--palace", "tatar", "--limit", "2"])
                 self.assertEqual(len(made), 2)
                 self.assertEqual(len(paint_all.todo(items, "tatar")), len(left) - 2)
+                page = (Path(tmp) / paint_all.LIVE).read_text(encoding="utf-8")
+                self.assertIn("Done: all 2 pictures painted.", page)
+                self.assertEqual(page.count("<figure>"), 3)
+                live = paint_all.live_page(items, left[0], "1 of 9 done").read_text(encoding="utf-8")
+                self.assertIn("Painting now: " + left[0]["title"].replace("'", "&#x27;"), live)
+                self.assertIn('http-equiv="refresh"', live)
             finally:
                 paint.ROOT, paint_all.STOP = old_root, old_stop
                 paint._painters.clear()
