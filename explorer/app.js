@@ -760,6 +760,58 @@
       }).join("");
   }
 
+  // ---- ✨ Golden Light (Алтын Яҡты): the legacy proverb and the 10 stations of the Ural-Batyr walk ----
+  var GLC = { emerald: "#00AF66", sky: "#0066B3", blue: "#0044AA", amber: "#d4af37", red: "#cc3333", purple: "#8B5CF6", orange: "#F97316", cyan: "#06B6D4", slate: "#64748B" };
+  function viewGolden() {
+    var G = (D.rooms || {}).golden || {}, T = G.title || {}, P = G.legacy_proverb || {}, S = G.memory_palace_stations || [];
+    var i = Math.max(0, Math.min(S.length - 1, state.gl || 0)), x = S[i] || {}, col = GLC[x.color] || "#00AF66";
+    return '<p class="meta"><i>' + esc(T.subtitle_bashkir || "") + "</i><br><i>" + esc(T.subtitle_english || "") + "</i></p>" +
+      '<div class="proverb"><h3>🌟 The Legacy Proverb 🌟</h3><p class="pb"><button class="cell" data-say="' + esc(P.bashkir) + '" lang="ba">“' + esc(P.bashkir) + "”</button></p>" +
+      '<p class="pe">“' + esc(P.english) + '”</p><p class="meta">🇷🇺 ' + esc(P.russian) + "<br>[" + esc(P.phonetic) + "]</p></div>" +
+      "<p><i>This proverb anchors the Ural-Batyr mythology. When the hero Ural poured the waters of life for all rather than drinking them himself, he showed this truth: we live on through what we give. The sesen storytellers have passed it down for generations.</i></p>" +
+      "<h3>🏰 The Memory Palace of the Ural-Batyr Epic</h3>" +
+      '<div class="glnav">' + S.map(function (y, j) { return '<button class="pill" data-gl="' + j + '" aria-pressed="' + (j === i) + '" title="' + esc(y.title) + '">' + esc(y.icon || "📍") + "</button>"; }).join("") + "</div>" +
+      (S.length ? '<div class="panel" style="border-left:6px solid ' + col + '"><div class="glhead"><span class="big">' + esc(x.icon) + '</span><span class="chip" style="background:' + col + ';color:#fff">Station ' + esc(x.id) + "</span></div>" +
+        '<h2 style="color:' + col + '">' + esc(x.title) + '</h2><p class="big"><button class="cell" data-say="' + esc(x.bashkir) + '" lang="ba">' + esc(x.bashkir) + "</button></p><p>" + esc(x.summary) + "</p>" +
+        '<div class="two"><div class="panel"><h4>🔑 Memory peg</h4><p><code>' + esc(x.memory_peg) + '</code></p></div><div class="panel"><h4>🎨 Picture it</h4><p>' + esc(x.memory_image) + "</p></div></div>" +
+        '<h4>📚 Station vocabulary</h4><div class="grid">' + (x.vocab || []).map(function (v) {
+          return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(v.bashkir) + '" lang="ba">' + esc(v.bashkir) + '</button></div><div class="meta">[' + esc(v.phonetic) + ']</div><div class="en">' + esc(v.english) + "</div></div>"; }).join("") + "</div>" +
+        '<div class="row"><button class="pill" data-gl="' + (i - 1) + '"' + (i ? "" : " disabled") + '>← Previous station</button> <button class="pill" data-gl="' + (i + 1) + '"' + (i < S.length - 1 ? "" : " disabled") + ">Next station →</button></div></div>" : "");
+  }
+
+  // ---- ⚖️ Independence (Бәйһеҙлек): the twelve reasons, as the Streamlit room shows them ----
+  function viewIndependence() {
+    var I = (D.rooms || {}).independence || {}, T = I.title || {};
+    return "<h3>" + esc(T.subtitle || "") + '</h3><p class="meta"><i>By ' + esc(I.author || "") + " — " + esc(I.organization || "") + "</i></p>" +
+      '<div class="scroll"><div class="big">📜⚖️📜</div><h3>A Declaration of Rights</h3><p><i>“International law supports self-determination for peoples under colonial rule.”</i></p></div>' +
+      '<h3>The Twelve Reasons</h3><div class="two">' + (I.reasons || []).map(function (r) {
+        return '<div class="panel reason"><div class="glhead"><span class="big">' + esc(r.icon) + '</span><span class="chip">Reason ' + esc(r.id) + "</span></div><h4>" + esc(r.title) + "</h4><p>" + esc(r.description) + '</p><p class="meta">🏷️ <button class="cell" data-say="' + esc(r.bashkir_term) + '" lang="ba">' + esc(r.bashkir_term) + "</button></p></div>";
+      }).join("") + '</div><div class="scroll"><p class="big">📜 ⚖️ 📜</p><p><b><button class="cell" data-say="Халыҡ көсө — таш тишә" lang="ba">“Халыҡ көсө — таш тишә”</button></b><br><i>The people\'s strength pierces stone.</i></p></div>';
+  }
+
+  // ---- 📚 Four Birds of Ibn Arabi (app/data/bashkir/four_birds.json, shared with Streamlit) ----
+  function viewBirds() {
+    var B = (D.rooms || {}).birds || {}, K = B.kierkegaard || {}, W = B.wittgenstein || {};
+    state.quiz = state.quiz || {};
+    return '<p class="meta"><i>Understanding the cosmological framework of your learning journey.</i></p>' + (B.birds || []).map(function (b) {
+      return '<div class="panel bird ' + esc(b.color) + '"><h3>' + esc(b.symbol) + " " + esc(b.name) + " — " + esc(b.english) + "</h3><p><i>Arabic: " + esc(b.arabic) + "</i></p>" +
+        "<p><b>Domain:</b> " + esc(b.domain) + "<br><b>Location:</b> " + esc(b.locus) + "</p><p>" + esc(b.description) + "</p><p><b>Key vocabulary:</b> " +
+        b.vocabulary.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '" lang="ba">' + esc(w) + "</button>"; }).join(" ") + "</p></div>";
+    }).join("") + "<h3>🎯 Test your understanding</h3>" + (B.quiz || []).map(function (q, i) {
+      var a = state.quiz[i];
+      return '<div class="panel"><p><b>' + esc(q.question) + '</b></p><div class="row">' + q.options.map(function (o) {
+        var cls = a == null ? "" : o === q.correct ? " good" : o === a ? " bad" : "";
+        return '<button class="pill' + cls + '" data-quiz="' + i + "|" + esc(o) + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
+        (a == null ? "" : "<p>" + (a === q.correct ? "✅ Correct!" : "❌ The correct answer is: " + esc(q.correct)) + "</p>") + "</div>";
+    }).join("") + "<h3>🔄 Parallel frameworks: Ibn Arabi and Kierkegaard</h3>" +
+      '<div class="scroll"><i>“' + esc(K.quote) + "”</i><br>— " + esc(K.source) + "</div>" +
+      '<div class="two"><div><h4>Ibn Arabi\'s Four Birds</h4><ol>' + (B.birds || []).map(function (b) { return "<li>" + esc(b.symbol) + " <b>" + esc(b.name) + "</b> — " + esc(b.english) + "</li>"; }).join("") + "</ol></div>" +
+      "<div><h4>Kierkegaard's Three Stages</h4><ol>" + (K.stages || []).map(function (s) { return "<li>" + esc(s[0]) + " <b>" + esc(s[1]) + "</b> — " + esc(s[2]) + "</li>"; }).join("") + "</ol><p><i>“" + esc(K.choosing) + "”</i></p></div></div>" +
+      '<h3>The integration for language learning</h3><table class="tbl"><tr><th>Bird</th><th>Kierkegaard stage</th><th>Learning mode</th><th>Your task</th></tr>' +
+      (B.integration || []).map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</table>" +
+      '<div class="scroll" style="border-color:#cc3333"><h4>🔇 The limit of language (Wittgenstein)</h4><p><i>“' + esc(W.quote) + "”</i> — " + esc(W.source) + "</p><p>" + esc(W.note) + '</p><p class="big">🔥🕊️</p></div>';
+  }
+
   // ---- 📥 Study files: take BashTat with you ----
   function viewStudy() {
     var one = HOSTED ? D.raw + "web/bashtat.html" : (CLIPROOT === "../" ? "../web/bashtat.html" : "bashtat.html");
@@ -774,10 +826,11 @@
 
   // The rooms, in the Streamlit app's order and with its names; [id, label, only these palaces]
   var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
-    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]],
+    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]],
+    ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "📍 Pook places"],
     ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["study", "📥 Study files"]];
-  var LATER = ["✨ Golden Light", "⚖️ Independence", "📚 Four Birds", "⚔️ Ural-Batyr Epic", "✍️ Sentence Builder",
+  var LATER = ["⚔️ Ural-Batyr Epic", "✍️ Sentence Builder",
     "📖 Cultural Context", "🌟 Truth Unveiled", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
     "📗 Сәлам course", "🎓 Lectures & Books", "⚙️ Settings"];
   function render() {
@@ -798,7 +851,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -816,12 +869,14 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz]");
     if (!t) return;
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
+    if (t.dataset.gl != null) { state.gl = +t.dataset.gl; render(); return; }
+    if (t.dataset.quiz) { var qa = t.dataset.quiz.split("|"); state.quiz = state.quiz || {}; state.quiz[qa[0]] = qa.slice(1).join("|"); render(); return; }
     if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }

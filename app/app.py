@@ -1459,64 +1459,8 @@ elif "Four Birds" in selected_page:
     st.title("📚 The Four Birds of Ibn Arabi")
     st.markdown("*Understanding the cosmological framework of your learning journey.*")
 
-    birds = [
-        {
-            "name": "Eagle",
-            "arabic": "العقل الأول",
-            "english": "First Intellect",
-            "symbol": "🦅",
-            "color": "eagle",
-            "locus": "Ufa",
-            "domain": "Civic & Legal Knowledge",
-            "description": """The Eagle represents the First Intellect (al-'Aql al-Awwal) —
-            the primordial light of knowledge from which all understanding flows.
-            At Ufa, we encounter constitutional knowledge, legal rights, and civic identity.
-            The Eagle sees the whole landscape from above; it knows the law that governs.""",
-            "vocabulary": ["Башҡортостан", "халыҡ", "иркенлек", "тел", "конституция"]
-        },
-        {
-            "name": "Crow",
-            "arabic": "الجسم الكلي",
-            "english": "Universal Body",
-            "symbol": "🐦‍⬛",
-            "color": "crow",
-            "locus": "Shulgan-Tash",
-            "domain": "Ancestral Memory & Nature",
-            "description": """The Crow represents Universal Body (al-Jism al-Kulli) —
-            matter infused with spirit, darkness containing light. In the cave's depths,
-            we find manifestation: the physical traces of spiritual vision painted on stone.
-            The Crow guards what was; it remembers what others forget.""",
-            "vocabulary": ["ҡояш", "ай", "таш", "һыу", "йылға", "Ағиҙел"]
-        },
-        {
-            "name": "Anqa",
-            "arabic": "الهيولى",
-            "english": "Prime Matter",
-            "symbol": "🔥🕊️",
-            "color": "anqa",
-            "locus": "Yamantau",
-            "domain": "Potential & Transformation",
-            "description": """The Anqa represents Prime Matter (al-Hayūlā) —
-            pure potentiality, the 'name without a body.' Like the mythical phoenix,
-            it exists in the realm of possibility. At Yamantau ('Bad Mountain'),
-            danger and transformation intertwine. From difficulty comes growth.""",
-            "vocabulary": ["тау", "ел", "урман", "ҡурҡыныс", "күл", "яман", "ҙур"]
-        },
-        {
-            "name": "Ringdove",
-            "arabic": "النفس الكلية",
-            "english": "Universal Soul",
-            "symbol": "🕊️",
-            "color": "ringdove",
-            "locus": "Beloretsk & Bizhbulyak",
-            "domain": "Daily Life & Community",
-            "description": """The Ringdove represents Universal Soul (al-Nafs al-Kulliyya) —
-            the receptive, nurturing principle that brings potential into form.
-            At Beloretsk, raw ore becomes steel through patient work.
-            At Bizhbulyak, family, food, and music create the texture of daily life.""",
-            "vocabulary": ["эш", "болат", "оҫта", "бал", "ата", "әсә", "өй", "ҡурай", "ат"]
-        }
-    ]
+    _fb = _load_json("bashkir", "four_birds.json", {"birds": [], "quiz": []})
+    birds = _fb["birds"]  # app/data/bashkir/four_birds.json, shared with the browser app
 
     for bird in birds:
         st.markdown(f"""
@@ -1534,23 +1478,7 @@ elif "Four Birds" in selected_page:
     st.markdown("---")
     st.markdown("### 🎯 Test Your Understanding")
 
-    quiz_questions = [
-        {
-            "question": "Which bird represents civic knowledge and legal rights?",
-            "options": ["Crow", "Eagle", "Anqa", "Ringdove"],
-            "correct": "Eagle"
-        },
-        {
-            "question": "At which location would you find the Crow?",
-            "options": ["Ufa", "Shulgan-Tash", "Yamantau", "Beloretsk"],
-            "correct": "Shulgan-Tash"
-        },
-        {
-            "question": "Which bird represents transformation and potential?",
-            "options": ["Eagle", "Crow", "Anqa", "Ringdove"],
-            "correct": "Anqa"
-        }
-    ]
+    quiz_questions = _fb["quiz"]
 
     for i, q in enumerate(quiz_questions):
         answer = st.radio(q["question"], q["options"], key=f"quiz_{i}")

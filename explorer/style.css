@@ -278,3 +278,14 @@ table.vt { table-layout:fixed; } table.vt td:first-child, table.vt th:first-chil
 .picbox .rot { position: absolute; right: 8px; top: 8px; padding: 4px 9px; opacity: .85; }
 .picbox:has(img.small) { width: 120px; }
 .picbox:has(img.small) .rot { right: 2px; top: 2px; padding: 1px 5px; font-size: 12px; }
+/* Golden Light, Independence, Four Birds */
+.proverb { background:linear-gradient(135deg,#d4af37 0%,#f4e4bc 50%,#d4af37 100%); padding:26px; border-radius:15px; text-align:center; margin:18px 0; border:3px solid #8b7355; }
+.proverb h3 { margin:0 0 10px; color:#2d1f10; } .proverb .pb .cell { font-size:1.45rem; font-weight:700; color:#2d1f10; } .proverb .pe { font-size:1.15rem; font-style:italic; color:#4a3728; }
+.glnav { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 14px; } .glnav .pill { font-size:1.4rem; } .glnav .pill[aria-pressed=true] { border-color:var(--accent); box-shadow:0 0 0 2px var(--accent); }
+.glhead { display:flex; justify-content:space-between; align-items:center; } .chip { display:inline-block; padding:3px 12px; border-radius:20px; background:#8b7355; color:#fff; font-size:.85rem; }
+.two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; } @media (max-width:800px) { .two { grid-template-columns:1fr; } }
+.scroll { background:linear-gradient(135deg,#f5f5dc 0%,#ede6cc 100%); padding:20px; border-radius:15px; margin:18px 0; border:2px solid #8b7355; text-align:center; }
+.reason { border-left:5px solid #8b7355; } .reason h4 { color:#00af66; margin:6px 0; }
+.bird { border-left:6px solid #888; } .bird.eagle { border-left-color:#b8860b; } .bird.crow { border-left-color:#333; } .bird.anqa { border-left-color:#e25822; } .bird.ringdove { border-left-color:#7b9acc; }
+.pill.good { background:#00af66; color:#fff; border-color:#00af66; } .pill.bad { background:#ffe3e3; border-color:#e88; }
+table.tbl { border-collapse:collapse; width:100%; } table.tbl td, table.tbl th { border:1px solid #d6d9e0; padding:6px 8px; text-align:left; }
