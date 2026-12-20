@@ -275,7 +275,8 @@ def show_picture(pid: str, caption: str = "", width: int | None = None):
     """Picture painted for a station or pook room (tools/paint), if it exists: palaces/<p>/pictures/<pid>.jpg."""
     f = ROOT_DIR / "palaces" / current_palace() / "pictures" / f"{current_palace()}-{pid}.jpg"
     if f.is_file():
-        st.image(str(f), caption=caption or None, width=width)
+        # Streamlit 1.5x refuses width=None: pass a width only when one is asked for
+        st.image(str(f), caption=caption or None, **({"width": width} if width else {}))
 
 
 @st.cache_data
