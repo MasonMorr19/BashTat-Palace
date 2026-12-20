@@ -43,3 +43,34 @@ class TestPaint(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPaintAll(unittest.TestCase):
+    def test_paints_only_missing_and_stops(self):
+        import paint_all
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            old_root, old_stop = paint.ROOT, paint_all.STOP
+            paint.ROOT, paint_all.STOP = Path(tmp), Path(tmp) / "palaces" / "STOP_PAINT"
+            made = []
+            paint._painters["local"] = lambda p, n, s: (made.append(p), Image.new("RGB", (8, 8)))[1]
+            try:
+                (Path(tmp) / "palaces/tatar/pictures").mkdir(parents=True)
+                (Path(tmp) / "palaces/tatar/pictures/tatar-st_kul_sharif.jpg").write_bytes(b"x")
+                items = json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"]
+                left = paint_all.todo(items, "tatar")
+                self.assertNotIn("tatar-st_kul_sharif", [i["id"] for i in left])
+                self.assertEqual(len(left), sum(i["palace"] == "tatar" for i in items) - 1)
+                paint_all.main(["--palace", "tatar", "--limit", "2"])
+                self.assertEqual(len(made), 2)
+                self.assertEqual(len(paint_all.todo(items, "tatar")), len(left) - 2)
+            finally:
+                paint.ROOT, paint_all.STOP = old_root, old_stop
+                paint._painters.clear()
+
+    def test_walk_shows_pictures(self):
+        app = (ROOT / "app" / "app.py").read_text(encoding="utf-8")
+        self.assertIn('show_picture(station.get("id", selected_locus)', app)
+        self.assertIn("show_picture(f\"pk-{x['id']}-", app)
+        js = (ROOT / "explorer" / "app.js").read_text(encoding="utf-8")
+        self.assertIn('h += picture(p, s.id);', js)

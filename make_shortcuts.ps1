@@ -13,6 +13,8 @@ $items = @(
     @{ Name = 'BashTat fix letters'; Target = Join-Path $here 'fix_letters.bat' },
     @{ Name = 'BashTat find media'; Target = Join-Path $here 'find_media.bat' },
     @{ Name = 'BashTat paint'; Target = Join-Path $here 'paint.bat' },
+    @{ Name = 'BashTat paint all pictures'; Target = Join-Path $here 'paint_all.bat' },
+    @{ Name = 'BashTat stop painting'; Target = Join-Path $here 'stop_painting.bat' },
     @{ Name = 'Gul build (Turkish)'; Target = Join-Path $here 'build_turkish.bat' }
 )
 foreach ($i in $items) {
