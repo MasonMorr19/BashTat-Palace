@@ -1,0 +1,434 @@
+{
+ "tatar-pk-bolgar-centre": {
+  "made": "2026-12-20 05:00",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, centre view, There is a river here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 119316947,
+  "title": "Болгар · Үзәк"
+ },
+ "tatar-pk-bolgar-entrance": {
+  "made": "2026-12-20 04:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, entrance view, There is history here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 1505944820,
+  "title": "Болгар · Керү"
+ },
+ "tatar-pk-bolgar-view": {
+  "made": "2026-12-20 05:00",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, view view, There is stone here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 158678315,
+  "title": "Болгар · Күренеш"
+ },
+ "tatar-pk-kazan_kremlin-centre": {
+  "made": "2026-12-20 04:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, centre view, There is a mosque here",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1640378722,
+  "title": "Казан Кремле · Үзәк"
+ },
+ "tatar-pk-kazan_kremlin-entrance": {
+  "made": "2026-12-20 04:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, entrance view, There is a tower here",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1140489628,
+  "title": "Казан Кремле · Керү"
+ },
+ "tatar-pk-kazan_kremlin-view": {
+  "made": "2026-12-20 04:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, view view, There is history here",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 559784490,
+  "title": "Казан Кремле · Күренеш"
+ },
+ "tatar-pk-kazan_old_quarter-centre": {
+  "made": "2026-12-20 04:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, centre view, There is a lake here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 32452316,
+  "title": "Иске Татар бистәсе · Үзәк"
+ },
+ "tatar-pk-kazan_old_quarter-entrance": {
+  "made": "2026-12-20 04:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, entrance view, There is a street here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 125719789,
+  "title": "Иске Татар бистәсе · Керү"
+ },
+ "tatar-pk-kazan_old_quarter-view": {
+  "made": "2026-12-20 04:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, view view, There is a garden here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 725643367,
+  "title": "Иске Татар бистәсе · Күренеш"
+ },
+ "tatar-pk-sviyazhsk-centre": {
+  "made": "2026-12-20 05:01",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, centre view, There is water here",
+  "reroll": 0,
+  "seconds": 27,
+  "seed": 1519257204,
+  "title": "Зөя · Үзәк"
+ },
+ "tatar-pk-sviyazhsk-entrance": {
+  "made": "2026-12-20 05:01",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, entrance view, There is a river here",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 984237478,
+  "title": "Зөя · Керү"
+ },
+ "tatar-pk-sviyazhsk-view": {
+  "made": "2026-12-20 05:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, view view, There is peace here",
+  "reroll": 0,
+  "seconds": 27,
+  "seed": 96119508,
+  "title": "Зөя · Күренеш"
+ },
+ "tatar-pk-yelabuga_fort-centre": {
+  "made": "2026-12-20 05:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, centre view, There is a river here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 1796803053,
+  "title": "Алабуга каласы · Үзәк"
+ },
+ "tatar-pk-yelabuga_fort-entrance": {
+  "made": "2026-12-20 05:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, entrance view, There is a mountain here",
+  "reroll": 0,
+  "seconds": 27,
+  "seed": 877047748,
+  "title": "Алабуга каласы · Керү"
+ },
+ "tatar-pk-yelabuga_fort-view": {
+  "made": "2026-12-20 05:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, view view, There is a tower here",
+  "reroll": 0,
+  "seconds": 28,
+  "seed": 1816029061,
+  "title": "Алабуга каласы · Күренеш"
+ },
+ "tatar-st_ashkhana": {
+  "made": "2026-12-20 04:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Canteen, Use cases, with soup, meal, meat, bread",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1903755724,
+  "title": "Ашханә – The Canteen"
+ },
+ "tatar-st_bauman": {
+  "made": "2026-12-20 04:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bauman Street, Landmarks, with street, store, shop, to go / to ride",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1776529524,
+  "title": "Бауман урамы – Bauman Street"
+ },
+ "tatar-st_body": {
+  "made": "2026-12-20 04:46",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Body, Body, with head, eye, ear",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1001599047,
+  "title": "Тән – The Body"
+ },
+ "tatar-st_body_goals": {
+  "made": "2026-12-20 04:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Getting-Healthy Room, Health, with body, body, figure, healthy, strong",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 676080063,
+  "title": "Тазару бүлмәсе – The Getting-Healthy Room"
+ },
+ "tatar-st_calendar": {
+  "made": "2026-12-20 04:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Calendar Room, Time, with Monday, Tuesday, Wednesday",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 408403649,
+  "title": "Календарь бүлмәсе – The Calendar Room"
+ },
+ "tatar-st_chay_table": {
+  "made": "2026-12-20 04:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Çäy Table, Use cases, with tea, honey, çäk-çäk",
+  "reroll": 0,
+  "seconds": 30,
+  "seed": 1186824163,
+  "title": "Чәй табыны – The Çäy Table"
+ },
+ "tatar-st_connector_corner": {
+  "made": "2026-12-20 04:49",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Connector Corner, Grammar",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1504834385,
+  "title": "Бәйләгечләр почмагы – The Connector Corner"
+ },
+ "tatar-st_conversation": {
+  "made": "2026-12-20 04:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Conversation Gate, Use cases, with tennis, music, song",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1100976836,
+  "title": "Сөйләшү капкасы – The Conversation Gate"
+ },
+ "tatar-st_crossroads": {
+  "made": "2026-12-20 04:46",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Crossroads, Direction, with right, left, straight",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 810126807,
+  "title": "Юл чаты – The Crossroads"
+ },
+ "tatar-st_family_hearth": {
+  "made": "2026-12-20 04:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Family Hearth, People, with grandfather, grandmother, father",
+  "reroll": 0,
+  "seconds": 30,
+  "seed": 951016272,
+  "title": "Гаилә учагы – The Family Hearth"
+ },
+ "tatar-st_forest_hiking": {
+  "made": "2026-12-20 04:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Forest Room, Nature, with forest, hiking, ask",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 18041138,
+  "title": "Урман бүлмәсе – The Forest Room"
+ },
+ "tatar-st_friends_gifts": {
+  "made": "2026-12-20 04:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Friendship Room, People, with friend, gift, day",
+  "reroll": 0,
+  "seconds": 30,
+  "seed": 1181947592,
+  "title": "Дуслык бүлмәсе – The Friendship Room"
+ },
+ "tatar-st_future_window": {
+  "made": "2026-12-20 04:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Window of the Future, Time, with be, become, to go / to ride, come",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 896376472,
+  "title": "Киләчәк тәрәзәсе – The Window of the Future"
+ },
+ "tatar-st_goals_university": {
+  "made": "2026-12-20 04:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Goals Room, Time, with try, make an effort, work, do, account",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1574228273,
+  "title": "Максат бүлмәсе – The Goals Room"
+ },
+ "tatar-st_head_room": {
+  "made": "2026-12-20 04:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Head Room, Emotion, with head",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 314342215,
+  "title": "Баш бүлмәсе – The Head Room"
+ },
+ "tatar-st_heart_room": {
+  "made": "2026-12-20 04:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Heart Room, Emotion, with heart, love, miss, long for",
+  "reroll": 0,
+  "seconds": 30,
+  "seed": 1853344363,
+  "title": "Йөрәк бүлмәсе – The Heart Room"
+ },
+ "tatar-st_home_room": {
+  "made": "2026-12-20 04:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Inside the House, Description, with room, table, chair",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1811388429,
+  "title": "Өй эче – Inside the House"
+ },
+ "tatar-st_kul_sharif": {
+  "made": "2026-12-20 04:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kul Sharif Mosque, Landmarks, with mosque, enter, go in, Kazan",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1916592598,
+  "title": "Кол Шәриф – Kul Sharif Mosque"
+ },
+ "tatar-st_lecture_hall": {
+  "made": "2026-12-20 04:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Lecture Hall, Civic places, with language, tongue, memory, a people, the folk",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1606893582,
+  "title": "Лекция залы – The Lecture Hall"
+ },
+ "tatar-st_library": {
+  "made": "2026-12-20 04:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Library, Civic places, with book, writer, story",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 786013809,
+  "title": "Китапханә – The Library"
+ },
+ "tatar-st_market": {
+  "made": "2026-12-20 04:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Market, Use cases, with money, ruble, price",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1537272053,
+  "title": "Базар – The Market"
+ },
+ "tatar-st_paint_room": {
+  "made": "2026-12-20 04:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Color Room, Description, with white, black, red",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 850355209,
+  "title": "Төсләр бүлмәсе – The Color Room"
+ },
+ "tatar-st_permission_room": {
+  "made": "2026-12-20 04:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Permission Room, Family, with permission, do, make, listen",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1161994897,
+  "title": "Рөхсәт бүлмәсе – The Permission Room"
+ },
+ "tatar-st_pharmacy": {
+  "made": "2026-12-20 04:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Pharmacy, Health, with pharmacy, medicine, stomach",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 180204995,
+  "title": "Даруханә – The Pharmacy"
+ },
+ "tatar-st_question_corner": {
+  "made": "2026-12-20 04:49",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Question Corner, Grammar",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1112951817,
+  "title": "Сорау почмагы – The Question Corner"
+ },
+ "tatar-st_question_words": {
+  "made": "2026-12-20 04:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Question Words Room, Grammar",
+  "reroll": 0,
+  "seconds": 30,
+  "seed": 1842605837,
+  "title": "Сорау сүзләре – The Question Words Room"
+ },
+ "tatar-st_soyembika": {
+  "made": "2026-12-20 04:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Söyembikä Tower, Landmarks, with tower, minaret, kalfak, grandmother",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1337519758,
+  "title": "Сөембикә манарасы – Söyembikä Tower"
+ },
+ "tatar-st_symptoms": {
+  "made": "2026-12-20 04:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Symptoms Room, Health, with head, tooth, stomach",
+  "reroll": 0,
+  "seconds": 30,
+  "seed": 1592502739,
+  "title": "Симптомнар бүлмәсе – The Symptoms Room"
+ },
+ "tatar-st_time_road": {
+  "made": "2026-12-20 04:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Road of Time, Time, with day, week, month",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1032970630,
+  "title": "Вакыт юлы – The Road of Time"
+ },
+ "tatar-st_train_ufa": {
+  "made": "2026-12-20 04:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ufa Train, Use cases, with train, train station, ticket",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1990974232,
+  "title": "Уфа поезды – The Ufa Train"
+ },
+ "tatar-st_ufa_gate": {
+  "made": "2026-12-20 04:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ufa Gate, Cities & water, with Ufa, house, home, sell",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1743373043,
+  "title": "Уфа капкасы – The Ufa Gate"
+ },
+ "tatar-st_ufa_monument": {
+  "made": "2026-12-20 04:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Salavat Yulaev Monument, Cities & water, with to go / to ride, horse",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1134818358,
+  "title": "Салават Юлаев һәйкәле – Salavat Yulaev Monument (Ufa)"
+ },
+ "tatar-st_weather": {
+  "made": "2026-12-20 04:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Weather Room, Nature, with snow, warm, August",
+  "reroll": 0,
+  "seconds": 29,
+  "seed": 1751295088,
+  "title": "Көн торышы бүлмәсе – The Weather Room"
+ }
+}
