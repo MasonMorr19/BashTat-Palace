@@ -131,7 +131,10 @@ the sidebar folds behind ☰. Rooms here so far: Palace, Audio Dictionary, Examp
 Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 📍 Pook
 places (every small place, all wings), 🕸️ Net Explorer (`web/net.html` inside the page;
 the offline zip carries it), 📺 TV & World TV and 📻 Radio & podcasts (what
-`find_media.py` found and checked on the PC, played right in the page); the sidebar
+`find_media.py` found and checked on the PC, played right in the page), 🔤 Alphabet
+(Bashkir: 42 letters, the 9 special ones with sound and example), 📇 Verb Sheet and
+🎶 Şiir ve Şarkı (Turkish: 46 verb cards, a tab per tense, three columns on a desktop;
+songs without lyrics) and 📥 Study files; the sidebar
 lists the rooms still in the Streamlit app, which move over in the next PRs.
 
 | File | What it does |
