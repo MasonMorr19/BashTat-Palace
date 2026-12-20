@@ -222,6 +222,7 @@ def rooms():
             "epic": epic,
             "practice": read_opt(ROOT / "app" / "data" / "shared" / "practice.json"),
             "selam": selam(),
+            "peace": peace_gate(),
             "builder": builder(),
             "lectures": read_opt(ROOT / "app" / "data" / "tatar" / "media.json") or [],
             "culture": culture(),
@@ -264,6 +265,22 @@ def builder():
             k = clip_key(ba)
             bank[cat].append({"w": ba, "en": w.get("english", "?"), "clip": k if k in clips else ""})
     return {"patterns": pat.get("patterns", [])[:5], "bank": [[k, v] for k, v in bank.items() if v]}
+
+
+def peace_gate():
+    """The Peace Gate (app/data/shared/peace_gate.json): four doors, each with the clip key for
+    its word and example when this palace has them recorded."""
+    d = read_opt(ROOT / "app" / "data" / "shared" / "peace_gate.json")
+    maps = {}
+    for x in d.get("doors", []):
+        p = x.get("palace")
+        if p:
+            m = maps.setdefault(p, clip_map(p))
+            x["clip"] = m.get(norm(x["w"]), "")
+            x["exclip"] = m.get(norm(x["ex"]), "")
+            x["rootclip"] = m.get(norm(x["root"]), "")
+    assert not d or len(d["doors"]) == 4, "the Peace Gate has four doors"
+    return d
 
 
 def selam():

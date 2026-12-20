@@ -130,7 +130,9 @@ title. Because it is served from the repo folder, every clip and every picture y
 painted (`palaces/<palace>/pictures/`) shows, with no internet. On a phone-sized window
 the sidebar folds behind ☰. Rooms: Palace, Audio Dictionary, Example
 Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 📍 Pook
-places (every small place, all wings), 🕸️ Net Explorer (`web/net.html` inside the page;
+places (every small place, all wings), 🕊️ Peace Gate (all three Minds: тынычлык, тыныслыҡ, barış and
+Tagalog kapayapaan, each with its root, ending, a sentence, recordings and two sources;
+data in `app/data/shared/peace_gate.json`), 🕸️ Net Explorer (`web/net.html` inside the page;
 the offline zip carries it), 📺 TV & World TV and 📻 Radio & podcasts (what
 `find_media.py` found and checked on the PC, played right in the page), 🔤 Alphabet
 (Bashkir: 42 letters, the 9 special ones with sound and example), 📇 Verb Sheet and
