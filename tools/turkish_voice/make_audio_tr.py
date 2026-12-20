@@ -252,8 +252,12 @@ def main(argv=None):
                     c.mux(p)
             index[key(t)] = {"text": t, "said": say, "voice": a.model, "crisp": not a.no_crisp}
             made += 1
-        if n % 25 == 0:
-            print(f"  {n}/{len(todo)}  {t}")
+        if n % 10 == 0 or n == len(todo):
+            el = time.time() - start
+            left = el / n * (len(todo) - n)
+            print(f"  {len(texts) - len(todo) + n:,} of {len(texts):,} done ({n:,} this run) | "
+                  f"{el / n:.1f} s a clip | about {int(left // 3600)} h {int(left % 3600 // 60)} min left | {t[:40]}",
+                  flush=True)
         if n % a.chunk == 0 or n == len(todo):
             save_index(index)
             letters_page(texts, {p.stem for p in OUT.glob("*.mp3")})
