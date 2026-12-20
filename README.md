@@ -12,6 +12,7 @@ thirteen pook places (room 📍 Pook places), a 🎶 Şiir ve Şarkı room of so
 harbour of peace, where the walk ends on *gül* (rose). It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
 its own Verb Lab, dictionary, StoryMap, recorded voice and browser tab come next. Its master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Vault/`, start at *00 Gül*): edit it, then run
 `python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py` (or double-click `build_turkish.bat`, which does both, checks, and starts the app). Details: [`palaces/turkish/README.md`](palaces/turkish/README.md). Plan for the next steps (Verb Lab, dictionary, StoryMap, voice, browser tab) with layouts: [`docs/turkish-plan.md`](docs/turkish-plan.md).
+Working offline (commit now, push later), the painter, and which Hugging Face models help: [`docs/offline-and-huggingface.md`](docs/offline-and-huggingface.md).
 
 ```
 pip install -r requirements.txt
