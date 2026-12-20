@@ -1072,6 +1072,29 @@
       (q.said ? '<p class="' + (q.said[0] ? "ok" : "warn") + '">' + (q.said[0] ? "✅ Yes: " : "Not quite. It was: ") + esc(q.said[1]) + "</p>" : "") +
       '<p class="meta">' + q.right + " of " + q.asked + " right this visit</p>";
   }
+  // 🕊️ Peace Gate: one word for peace in each Mind (app/data/shared/peace_gate.json).
+  function viewPeace() {
+    var G = (D.rooms || {}).peace || {}, doors = G.doors || [];
+    if (!doors.length) return "<p>No Peace Gate data yet.</p>";
+    function btn(d, key, label) { return key ? ' <button class="btn play" data-pgclip="' + esc(d.palace + "|" + key) + '">▶ ' + label + "</button>" : ""; }
+    var cards = doors.map(function (d) {
+      return '<div class="card"><h3>' + esc(d.lang) + '</h3><p class="big"><b>' + esc(d.w) + "</b>" + btn(d, d.clip, "Listen") + "</p>" +
+        "<p><b>" + esc(d.root) + "</b> (" + esc(d.rootmean) + ")" + btn(d, d.rootclip !== d.clip ? d.rootclip : "", "root") + " + <b>" + esc(d.affix) + "</b></p>" +
+        "<p><i>" + esc(d.ex) + "</i>" + btn(d, d.exclip, "sentence") + "<br>" + esc(d.en) + '</p><p class="meta">Sources: ' + esc(d.src) + "</p>" +
+        (d.palace ? "" : '<p class="meta">This door opens onto the sister palace, Diwa ng Tahanan (Tagalog).</p>') + "</div>";
+    }).join("");
+    // Quiz: build each word from its root and ending, then find the one that is not built from "calm".
+    var built = doors.filter(function (d) { return d.affix !== "(none)"; }), qi = state.pgq || 0, ask, right;
+    var opts = doors.map(function (d) { return d.w; });
+    if (qi < built.length) { right = built[qi].w; ask = "<b>" + esc(built[qi].root) + "</b> (calm) + <b>" + esc(built[qi].affix) + "</b> = ?"; }
+    else { right = doors.filter(function (d) { return d.affix === "(none)"; })[0].w; ask = "Which peace word is NOT built from a word for calm?"; }
+    var quiz = qi > built.length ? '<p class="ok">🕊️ All four doors are open: ' + opts.map(esc).join(" · ") + '</p><button class="btn" data-pg="again">Again</button>' :
+      "<p>" + ask + '</p><div class="row">' + opts.map(function (o) { return '<button class="pill" data-pg="' + esc(o) + '" data-right="' + esc(right) + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
+      (state.pgSaid ? '<p class="' + (state.pgSaid[0] ? "ok" : "warn") + '">' + (state.pgSaid[0] ? "✅ Yes." : "Not quite. It was " + esc(state.pgSaid[1]) + ".") + "</p>" : "");
+    return "<h2>🕊️ Peace Gate</h2><p>Four doors, one word for peace in each Mind. Three are built the same way: a word for <b>calm</b> plus an ending that turns a quality into a thing. One is not.</p>" +
+      '<div class="three" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + cards + "</div><h3>The sound bridge</h3><p>" + esc(G.bridge) + "</p><h3>The counterexample</h3><p>" + esc(G.counter) + "</p>" +
+      "<h3>Open the doors</h3>" + quiz + '<p class="meta">Every walk ends here, on a word for peace: ' + opts.map(esc).join(" · ") + ".</p>";
+  }
   function viewSelam() {
     var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
     if (!mods.length) return "<p>No Сәлам modules yet.</p>";
@@ -1186,7 +1209,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "📍 Pook places"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1203,7 +1226,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -1221,8 +1244,14 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip]");
     if (!t) return;
+    if (t.dataset.pgclip) { var pc = t.dataset.pgclip.split("|"), pp = D.palaces.filter(function (x) { return x.id === pc[0]; })[0]; if (pp) play(pp, pc[1]); return; }
+    if (t.dataset.pg) {
+      if (t.dataset.pg === "again") { state.pgq = 0; state.pgSaid = null; }
+      else { var ok = t.dataset.pg === t.dataset.right; state.pgSaid = [ok, t.dataset.right]; if (ok) state.pgq = (state.pgq || 0) + 1; }
+      render(); return;
+    }
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
     if (vc === false) return;

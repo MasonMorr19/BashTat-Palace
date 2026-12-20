@@ -139,6 +139,17 @@ class Explorer(unittest.TestCase):
         ids = [p["id"] for p in data()["palaces"]]
         self.assertEqual(ids, ["bashkir", "tatar", "turkish"])
 
+    def test_peace_gate_four_doors(self):
+        """Four peace words, two sources each, one counterexample, and the BashTat words have clips."""
+        doors = data()["rooms"]["peace"]["doors"]
+        self.assertEqual([d["w"] for d in doors], ["kapayapaan", "тынычлык", "тыныслыҡ", "barış"])
+        for d in doors:
+            self.assertGreaterEqual(len(d["src"].split(" · ")), 2, d["w"])
+            if d["palace"]:
+                self.assertTrue(d["clip"], d["w"] + " has no recording")
+        self.assertEqual(sum(d["affix"] == "(none)" for d in doors), 1)
+        self.assertNotIn("Rose", json.dumps(doors, ensure_ascii=False))  # public repo
+
     def test_moved_rooms_have_their_data(self):
         """Rooms moved from Streamlit carry the same data: Turkish verb sheets, songs, the Bashkir alphabet."""
         r = data()["rooms"]

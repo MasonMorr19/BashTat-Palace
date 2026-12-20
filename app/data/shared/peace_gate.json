@@ -1,0 +1,19 @@
+{
+  "about": "The Peace Gate: one word for peace in each Mind, each built (or not) from a word for calm. Hand-kept; every row has two sources. The Tagalog door links to the sister palace Diwa ng Tahanan.",
+  "doors": [
+    {"palace": "", "lang": "Tagalog", "w": "kapayapaan", "root": "payapa", "affix": "ka- … -an", "rootmean": "calm, peaceful",
+     "ex": "Nais nating lahat ang kapayapaan.", "en": "We all wished for peace.",
+     "src": "Wiktionary kapayapaan (ka- + payapa + -an; cites KWF Diksiyonaryo) · Tatoeba 1659654"},
+    {"palace": "tatar", "lang": "Tatar", "w": "тынычлык", "root": "тыныч", "affix": "-лык", "rootmean": "calm, quiet (Син бик тыныч. You're very calm.)",
+     "ex": "Һәркем тотрыклы тынычлык тели.", "en": "Everyone wants a sustainable peace.",
+     "src": "Tatoeba 14144654 and 13302835 · Apertium Tatar–Bashkir dictionary (тынычлык = тыныслыҡ)"},
+    {"palace": "bashkir", "lang": "Bashkir", "w": "тыныслыҡ", "root": "тыныс", "affix": "-лыҡ", "rootmean": "calm, quiet; peaceful",
+     "ex": "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.", "en": "England had experienced a long period of peace after the reconquest of the Danelaw.",
+     "src": "Wiktionary тыныслыҡ (тыныс + -лыҡ: calmness, peace) · Google SMOL (peace) · FLORES+ dev-381"},
+    {"palace": "turkish", "lang": "Turkish", "w": "barış", "root": "barış", "affix": "(none)", "rootmean": "peace, reconciliation, from Proto-Turkic *baŕ",
+     "ex": "Sevgi ve barış.", "en": "Love and peace.",
+     "src": "Wiktionary barış (after Tekin 1979; cites TDK) · Tatoeba 1086706"}
+  ],
+  "bridge": "Tatar ч ↔ Bashkir с, and к ↔ ҡ: тыныч ↔ тыныс, -лык ↔ -лыҡ. Same calm, two spellings.",
+  "counter": "Turkish barış is not built from a word for calm. It is its own old word (barışmak = to make peace), so the pattern 'calm + ending' has a counterexample."
+}
