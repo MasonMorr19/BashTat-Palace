@@ -14,77 +14,77 @@ Word note: [[anlamak]]. Fill each table: + is yes, − is no. Leave … where yo
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anlıyorum | anlamıyorum |
+| sen | anlıyorsun | anlamıyorsun |
+| o | anlıyor | anlamıyor |
+| biz | anlıyoruz | anlamıyoruz |
+| siz | anlıyorsunuz | anlamıyorsunuz |
+| onlar | anlıyorlar | anlamıyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anladım | anlamadım |
+| sen | anladın | anlamadın |
+| o | anladı | anlamadı |
+| biz | anladık | anlamadık |
+| siz | anladınız | anlamadınız |
+| onlar | anladılar | anlamadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anlamışım | anlamamışım |
+| sen | anlamışsın | anlamamışsın |
+| o | anlamış | anlamamış |
+| biz | anlamışız | anlamamışız |
+| siz | anlamışsınız | anlamamışsınız |
+| onlar | anlamışlar | anlamamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anlayacağım | anlamayacağım |
+| sen | anlayacaksın | anlamayacaksın |
+| o | anlayacak | anlamayacak |
+| biz | anlayacağız | anlamayacağız |
+| siz | anlayacaksınız | anlamayacaksınız |
+| onlar | anlayacaklar | anlamayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anlarım | anlamam |
+| sen | anlarsın | anlamazsın |
+| o | anlar | anlamaz |
+| biz | anlarız | anlamayız |
+| siz | anlarsınız | anlamazsınız |
+| onlar | anlarlar | anlamazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anlasam | anlamasam |
+| sen | anlasan | anlamasan |
+| o | anlasa | anlamasa |
+| biz | anlasak | anlamasak |
+| siz | anlasanız | anlamasanız |
+| onlar | anlasalar | anlamasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | anlayayım | anlamayayım |
+| sen | anla | anlama |
+| o | anlasın | anlamasın |
+| biz | anlayalım | anlamayalım |
+| siz | anlayın | anlamayın |
+| onlar | anlasınlar | anlamasınlar |
 
 ## My notes

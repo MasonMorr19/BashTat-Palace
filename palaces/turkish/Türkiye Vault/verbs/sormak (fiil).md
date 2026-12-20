@@ -14,77 +14,77 @@ Word note: [[sormak]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | soruyorum | sormuyorum |
+| sen | soruyorsun | sormuyorsun |
+| o | soruyor | sormuyor |
+| biz | soruyoruz | sormuyoruz |
+| siz | soruyorsunuz | sormuyorsunuz |
+| onlar | soruyorlar | sormuyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sordum | sormadım |
+| sen | sordun | sormadın |
+| o | sordu | sormadı |
+| biz | sorduk | sormadık |
+| siz | sordunuz | sormadınız |
+| onlar | sordular | sormadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sormuşum | sormamışım |
+| sen | sormuşsun | sormamışsın |
+| o | sormuş | sormamış |
+| biz | sormuşuz | sormamışız |
+| siz | sormuşsunuz | sormamışsınız |
+| onlar | sormuşlar | sormamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | soracağım | sormayacağım |
+| sen | soracaksın | sormayacaksın |
+| o | soracak | sormayacak |
+| biz | soracağız | sormayacağız |
+| siz | soracaksınız | sormayacaksınız |
+| onlar | soracaklar | sormayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sorarım | sormam |
+| sen | sorarsın | sormazsın |
+| o | sorar | sormaz |
+| biz | sorarız | sormayız |
+| siz | sorarsınız | sormazsınız |
+| onlar | sorarlar | sormazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sorsam | sormasam |
+| sen | sorsan | sormasan |
+| o | sorsa | sormasa |
+| biz | sorsak | sormasak |
+| siz | sorsanız | sormasanız |
+| onlar | sorsalar | sormasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sorayım | sormayayım |
+| sen | sor | sorma |
+| o | sorsun | sormasın |
+| biz | soralım | sormayalım |
+| siz | sorun | sormayın |
+| onlar | sorsunlar | sormasınlar |
 
 ## My notes

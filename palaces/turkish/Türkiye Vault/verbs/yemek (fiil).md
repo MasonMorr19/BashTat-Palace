@@ -14,77 +14,77 @@ Word note: [[yemek]]. Fill each table: + is yes, − is no. Leave … where you 
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yiyorum | yemiyorum |
+| sen | yiyorsun | yemiyorsun |
+| o | yiyor | yemiyor |
+| biz | yiyoruz | yemiyoruz |
+| siz | yiyorsunuz | yemiyorsunuz |
+| onlar | yiyorlar | yemiyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yedim | yemedim |
+| sen | yedin | yemedin |
+| o | yedi | yemedi |
+| biz | yedik | yemedik |
+| siz | yediniz | yemediniz |
+| onlar | yediler | yemediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yemişim | yememişim |
+| sen | yemişsin | yememişsin |
+| o | yemiş | yememiş |
+| biz | yemişiz | yememişiz |
+| siz | yemişsiniz | yememişsiniz |
+| onlar | yemişler | yememişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yiyeceğim | yemeyeceğim |
+| sen | yiyeceksin | yemeyeceksin |
+| o | yiyecek | yemeyecek |
+| biz | yiyeceğiz | yemeyeceğiz |
+| siz | yiyeceksiniz | yemeyeceksiniz |
+| onlar | yiyecekler | yemeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yerim | yemem |
+| sen | yersin | yemezsin |
+| o | yer | yemez |
+| biz | yeriz | yemeyiz |
+| siz | yersiniz | yemezsiniz |
+| onlar | yerler | yemezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yesem | yemesem |
+| sen | yesen | yemesen |
+| o | yese | yemese |
+| biz | yesek | yemesek |
+| siz | yeseniz | yemeseniz |
+| onlar | yeseler | yemeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yiyeyim | yemeyeyim |
+| sen | ye | yeme |
+| o | yesin | yemesin |
+| biz | yiyelim | yemeyelim |
+| siz | yiyin | yemeyin |
+| onlar | yesinler | yemesinler |
 
 ## My notes

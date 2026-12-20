@@ -14,77 +14,77 @@ Word note: [[yürümek]]. Fill each table: + is yes, − is no. Leave … where 
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürüyorum | yürümüyorum |
+| sen | yürüyorsun | yürümüyorsun |
+| o | yürüyor | yürümüyor |
+| biz | yürüyoruz | yürümüyoruz |
+| siz | yürüyorsunuz | yürümüyorsunuz |
+| onlar | yürüyorlar | yürümüyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürüdüm | yürümedim |
+| sen | yürüdün | yürümedin |
+| o | yürüdü | yürümedi |
+| biz | yürüdük | yürümedik |
+| siz | yürüdünüz | yürümediniz |
+| onlar | yürüdüler | yürümediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürümüşüm | yürümemişim |
+| sen | yürümüşsün | yürümemişsin |
+| o | yürümüş | yürümemiş |
+| biz | yürümüşüz | yürümemişiz |
+| siz | yürümüşsünüz | yürümemişsiniz |
+| onlar | yürümüşler | yürümemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürüyeceğim | yürümeyeceğim |
+| sen | yürüyeceksin | yürümeyeceksin |
+| o | yürüyecek | yürümeyecek |
+| biz | yürüyeceğiz | yürümeyeceğiz |
+| siz | yürüyeceksiniz | yürümeyeceksiniz |
+| onlar | yürüyecekler | yürümeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürürüm | yürümem |
+| sen | yürürsün | yürümezsin |
+| o | yürür | yürümez |
+| biz | yürürüz | yürümeyiz |
+| siz | yürürsünüz | yürümezsiniz |
+| onlar | yürürler | yürümezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürüsem | yürümesem |
+| sen | yürüsen | yürümesen |
+| o | yürüse | yürümese |
+| biz | yürüsek | yürümesek |
+| siz | yürüseniz | yürümeseniz |
+| onlar | yürüseler | yürümeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | yürüyeyim | yürümeyeyim |
+| sen | yürü | yürüme |
+| o | yürüsün | yürümesin |
+| biz | yürüyelim | yürümeyelim |
+| siz | yürüyün | yürümeyin |
+| onlar | yürüsünler | yürümesinler |
 
 ## My notes

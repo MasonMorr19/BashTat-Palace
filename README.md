@@ -125,6 +125,8 @@ speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 | `stop_recording.bat` | Pauses `record_audio.bat` at its next save point |
 | `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
 | `fix_letters.bat` | Fixes how the offline voices say ң (Tatar, Bashkir) and ҙ (Bashkir): a 10-minute listen test, your pick per letter, then an offline re-record of every clip with that letter (stop/resume safe). See "Fixing ң and ҙ" below |
+| `find_media.bat` | Searches open radio, podcast and TV directories (radio-browser.info, Apple Podcasts search, iptv-org) in Tatar, Bashkir and Turkish words, keeps only what plays from your PC, and writes `app/data/world/media_found.json` (room 📻 Radio & podcasts) and `playlists/found_<lang>.m3u` (World TV, VLC) |
+| `paint.bat` | The paint app (http://127.0.0.1:8766): a picture for every station and pook room of the three Minds (`app/data/paint/prompts.json`, 163 prompts). Paint on the PC (SD-Turbo, offline) or online (FLUX.1-schnell on your free Hugging Face minutes); edit the prompt, 🔁 for another try. Pictures stay in `palaces/<palace>/pictures/` |
 | `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser", "BashTat captions", "BashTat record audio", "BashTat stop recording" and "BashTat push recordings" shortcuts on the Desktop (plus "Gul build (Turkish)") |
 
 ## Layout

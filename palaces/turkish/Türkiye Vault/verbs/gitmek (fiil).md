@@ -14,77 +14,77 @@ Word note: [[gitmek]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | gidiyorum | gitmiyorum |
+| sen | gidiyorsun | gitmiyorsun |
+| o | gidiyor | gitmiyor |
+| biz | gidiyoruz | gitmiyoruz |
+| siz | gidiyorsunuz | gitmiyorsunuz |
+| onlar | gidiyorlar | gitmiyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | gittim | gitmedim |
+| sen | gittin | gitmedin |
+| o | gitti | gitmedi |
+| biz | gittik | gitmedik |
+| siz | gittiniz | gitmediniz |
+| onlar | gittiler | gitmediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | gitmişim | gitmemişim |
+| sen | gitmişsin | gitmemişsin |
+| o | gitmiş | gitmemiş |
+| biz | gitmişiz | gitmemişiz |
+| siz | gitmişsiniz | gitmemişsiniz |
+| onlar | gitmişler | gitmemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | gideceğim | gitmeyeceğim |
+| sen | gideceksin | gitmeyeceksin |
+| o | gidecek | gitmeyecek |
+| biz | gideceğiz | gitmeyeceğiz |
+| siz | gideceksiniz | gitmeyeceksiniz |
+| onlar | gidecekler | gitmeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | giderim | gitmem |
+| sen | gidersin | gitmezsin |
+| o | gider | gitmez |
+| biz | gideriz | gitmeyiz |
+| siz | gidersiniz | gitmezsiniz |
+| onlar | giderler | gitmezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | gitsem | gitmesem |
+| sen | gitsen | gitmesen |
+| o | gitse | gitmese |
+| biz | gitsek | gitmesek |
+| siz | gitseniz | gitmeseniz |
+| onlar | gitseler | gitmeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | gideyim | gitmeyeyim |
+| sen | git | gitme |
+| o | gitsin | gitmesin |
+| biz | gidelim | gitmeyelim |
+| siz | gidin | gitmeyin |
+| onlar | gitsinler | gitmesinler |
 
 ## My notes

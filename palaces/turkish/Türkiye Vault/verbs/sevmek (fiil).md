@@ -14,77 +14,77 @@ Word note: [[sevmek]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | seviyorum | sevmiyorum |
+| sen | seviyorsun | sevmiyorsun |
+| o | seviyor | sevmiyor |
+| biz | seviyoruz | sevmiyoruz |
+| siz | seviyorsunuz | sevmiyorsunuz |
+| onlar | seviyorlar | sevmiyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sevdim | sevmedim |
+| sen | sevdin | sevmedin |
+| o | sevdi | sevmedi |
+| biz | sevdik | sevmedik |
+| siz | sevdiniz | sevmediniz |
+| onlar | sevdiler | sevmediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sevmişim | sevmemişim |
+| sen | sevmişsin | sevmemişsin |
+| o | sevmiş | sevmemiş |
+| biz | sevmişiz | sevmemişiz |
+| siz | sevmişsiniz | sevmemişsiniz |
+| onlar | sevmişler | sevmemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | seveceğim | sevmeyeceğim |
+| sen | seveceksin | sevmeyeceksin |
+| o | sevecek | sevmeyecek |
+| biz | seveceğiz | sevmeyeceğiz |
+| siz | seveceksiniz | sevmeyeceksiniz |
+| onlar | sevecekler | sevmeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | severim | sevmem |
+| sen | seversin | sevmezsin |
+| o | sever | sevmez |
+| biz | severiz | sevmeyiz |
+| siz | seversiniz | sevmezsiniz |
+| onlar | severler | sevmezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sevsem | sevmesem |
+| sen | sevsen | sevmesen |
+| o | sevse | sevmese |
+| biz | sevsek | sevmesek |
+| siz | sevseniz | sevmeseniz |
+| onlar | sevseler | sevmeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | seveyim | sevmeyeyim |
+| sen | sev | sevme |
+| o | sevsin | sevmesin |
+| biz | sevelim | sevmeyelim |
+| siz | sevin | sevmeyin |
+| onlar | sevsinler | sevmesinler |
 
 ## My notes

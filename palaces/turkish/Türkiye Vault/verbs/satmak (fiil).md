@@ -14,77 +14,77 @@ Word note: [[satmak]]. Fill each table: + is yes, − is no. Leave … where you
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | satıyorum | satmıyorum |
+| sen | satıyorsun | satmıyorsun |
+| o | satıyor | satmıyor |
+| biz | satıyoruz | satmıyoruz |
+| siz | satıyorsunuz | satmıyorsunuz |
+| onlar | satıyorlar | satmıyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | sattım | satmadım |
+| sen | sattın | satmadın |
+| o | sattı | satmadı |
+| biz | sattık | satmadık |
+| siz | sattınız | satmadınız |
+| onlar | sattılar | satmadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | satmışım | satmamışım |
+| sen | satmışsın | satmamışsın |
+| o | satmış | satmamış |
+| biz | satmışız | satmamışız |
+| siz | satmışsınız | satmamışsınız |
+| onlar | satmışlar | satmamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | satacağım | satmayacağım |
+| sen | satacaksın | satmayacaksın |
+| o | satacak | satmayacak |
+| biz | satacağız | satmayacağız |
+| siz | satacaksınız | satmayacaksınız |
+| onlar | satacaklar | satmayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | satarım | satmam |
+| sen | satarsın | satmazsın |
+| o | satar | satmaz |
+| biz | satarız | satmayız |
+| siz | satarsınız | satmazsınız |
+| onlar | satarlar | satmazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | satsam | satmasam |
+| sen | satsan | satmasan |
+| o | satsa | satmasa |
+| biz | satsak | satmasak |
+| siz | satsanız | satmasanız |
+| onlar | satsalar | satmasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | satayım | satmayayım |
+| sen | sat | satma |
+| o | satsın | satmasın |
+| biz | satalım | satmayalım |
+| siz | satın | satmayın |
+| onlar | satsınlar | satmasınlar |
 
 ## My notes

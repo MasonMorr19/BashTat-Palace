@@ -14,77 +14,77 @@ Word note: [[dönmek]]. Fill each table: + is yes, − is no. Leave … where yo
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | dönüyorum | dönmüyorum |
+| sen | dönüyorsun | dönmüyorsun |
+| o | dönüyor | dönmüyor |
+| biz | dönüyoruz | dönmüyoruz |
+| siz | dönüyorsunuz | dönmüyorsunuz |
+| onlar | dönüyorlar | dönmüyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | döndüm | dönmedim |
+| sen | döndün | dönmedin |
+| o | döndü | dönmedi |
+| biz | döndük | dönmedik |
+| siz | döndünüz | dönmediniz |
+| onlar | döndüler | dönmediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | dönmüşüm | dönmemişim |
+| sen | dönmüşsün | dönmemişsin |
+| o | dönmüş | dönmemiş |
+| biz | dönmüşüz | dönmemişiz |
+| siz | dönmüşsünüz | dönmemişsiniz |
+| onlar | dönmüşler | dönmemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | döneceğim | dönmeyeceğim |
+| sen | döneceksin | dönmeyeceksin |
+| o | dönecek | dönmeyecek |
+| biz | döneceğiz | dönmeyeceğiz |
+| siz | döneceksiniz | dönmeyeceksiniz |
+| onlar | dönecekler | dönmeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | dönerim | dönmem |
+| sen | dönersin | dönmezsin |
+| o | döner | dönmez |
+| biz | döneriz | dönmeyiz |
+| siz | dönersiniz | dönmezsiniz |
+| onlar | dönerler | dönmezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | dönsem | dönmesem |
+| sen | dönsen | dönmesen |
+| o | dönse | dönmese |
+| biz | dönsek | dönmesek |
+| siz | dönseniz | dönmeseniz |
+| onlar | dönseler | dönmeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | döneyim | dönmeyeyim |
+| sen | dön | dönme |
+| o | dönsün | dönmesin |
+| biz | dönelim | dönmeyelim |
+| siz | dönün | dönmeyin |
+| onlar | dönsünler | dönmesinler |
 
 ## My notes

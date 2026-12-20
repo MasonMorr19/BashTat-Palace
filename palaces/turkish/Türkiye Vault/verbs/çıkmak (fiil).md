@@ -14,77 +14,77 @@ Word note: [[çıkmak]]. Fill each table: + is yes, − is no. Leave … where y
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıkıyorum | çıkmıyorum |
+| sen | çıkıyorsun | çıkmıyorsun |
+| o | çıkıyor | çıkmıyor |
+| biz | çıkıyoruz | çıkmıyoruz |
+| siz | çıkıyorsunuz | çıkmıyorsunuz |
+| onlar | çıkıyorlar | çıkmıyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıktım | çıkmadım |
+| sen | çıktın | çıkmadın |
+| o | çıktı | çıkmadı |
+| biz | çıktık | çıkmadık |
+| siz | çıktınız | çıkmadınız |
+| onlar | çıktılar | çıkmadılar |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıkmışım | çıkmamışım |
+| sen | çıkmışsın | çıkmamışsın |
+| o | çıkmış | çıkmamış |
+| biz | çıkmışız | çıkmamışız |
+| siz | çıkmışsınız | çıkmamışsınız |
+| onlar | çıkmışlar | çıkmamışlar |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıkacağım | çıkmayacağım |
+| sen | çıkacaksın | çıkmayacaksın |
+| o | çıkacak | çıkmayacak |
+| biz | çıkacağız | çıkmayacağız |
+| siz | çıkacaksınız | çıkmayacaksınız |
+| onlar | çıkacaklar | çıkmayacaklar |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıkarım | çıkmam |
+| sen | çıkarsın | çıkmazsın |
+| o | çıkar | çıkmaz |
+| biz | çıkarız | çıkmayız |
+| siz | çıkarsınız | çıkmazsınız |
+| onlar | çıkarlar | çıkmazlar |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıksam | çıkmasam |
+| sen | çıksan | çıkmasan |
+| o | çıksa | çıkmasa |
+| biz | çıksak | çıkmasak |
+| siz | çıksanız | çıkmasanız |
+| onlar | çıksalar | çıkmasalar |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | çıkayım | çıkmayayım |
+| sen | çık | çıkma |
+| o | çıksın | çıkmasın |
+| biz | çıkalım | çıkmayalım |
+| siz | çıkın | çıkmayın |
+| onlar | çıksınlar | çıkmasınlar |
 
 ## My notes

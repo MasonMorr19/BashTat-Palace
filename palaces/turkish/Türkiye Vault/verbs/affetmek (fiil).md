@@ -14,77 +14,77 @@ Word note: [[affetmek]]. Fill each table: + is yes, − is no. Leave … where y
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affediyorum | affetmiyorum |
+| sen | affediyorsun | affetmiyorsun |
+| o | affediyor | affetmiyor |
+| biz | affediyoruz | affetmiyoruz |
+| siz | affediyorsunuz | affetmiyorsunuz |
+| onlar | affediyorlar | affetmiyorlar |
 
 ## Görülen geçmiş · Past (-di)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affettim | affetmedim |
+| sen | affettin | affetmedin |
+| o | affetti | affetmedi |
+| biz | affettik | affetmedik |
+| siz | affettiniz | affetmediniz |
+| onlar | affettiler | affetmediler |
 
 ## Duyulan geçmiş · Past (heard) (-miş)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affetmişim | affetmemişim |
+| sen | affetmişsin | affetmemişsin |
+| o | affetmiş | affetmemiş |
+| biz | affetmişiz | affetmemişiz |
+| siz | affetmişsiniz | affetmemişsiniz |
+| onlar | affetmişler | affetmemişler |
 
 ## Gelecek zaman · Future (-ecek)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affedeceğim | affetmeyeceğim |
+| sen | affedeceksin | affetmeyeceksin |
+| o | affedecek | affetmeyecek |
+| biz | affedeceğiz | affetmeyeceğiz |
+| siz | affedeceksiniz | affetmeyeceksiniz |
+| onlar | affedecekler | affetmeyecekler |
 
 ## Geniş zaman · Will / may (-ir / -er)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affederim | affetmem |
+| sen | affedersin | affetmezsin |
+| o | affeder | affetmez |
+| biz | affederiz | affetmeyiz |
+| siz | affedersiniz | affetmezsiniz |
+| onlar | affederler | affetmezler |
 
 ## Şart · If (-se)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affetsem | affetmesem |
+| sen | affetsen | affetmesen |
+| o | affetse | affetmese |
+| biz | affetsek | affetmesek |
+| siz | affetseniz | affetmeseniz |
+| onlar | affetseler | affetmeseler |
 
 ## Emir · Command (—)
 
 | | + yes | − no |
 |---|---|---|
-| ben | … | … |
-| sen | … | … |
-| o | … | … |
-| biz | … | … |
-| siz | … | … |
-| onlar | … | … |
+| ben | affedeyim | affetmeyeyim |
+| sen | affet | affetme |
+| o | affetsin | affetmesin |
+| biz | affedelim | affetmeyelim |
+| siz | affedin | affetmeyin |
+| onlar | affetsinler | affetmesinler |
 
 ## My notes
