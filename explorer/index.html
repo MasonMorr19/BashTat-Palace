@@ -8,16 +8,27 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <h1>БашТат <small>BashTat</small></h1>
-  <nav id="switch" aria-label="Choose a palace"></nav>
-  <nav id="tabs" aria-label="Rooms"></nav>
-</header>
+<!-- Laid out like the Streamlit app (user's choice, 2026-12-20): a sidebar with the palace switch,
+     the room list and progress, and the room on the right. Runs offline, no Streamlit needed. -->
+<button id="menu" aria-label="Show or hide the sidebar" aria-expanded="false">☰</button>
+<aside class="side" id="side">
+  <h1 class="brand">🏰 БашТат · BashTat</h1>
+  <p class="sideh">Palace</p>
+  <nav id="switch" class="radios" aria-label="Choose a palace"></nav>
+  <hr>
+  <p class="sideh">Navigate</p>
+  <nav id="tabs" class="radios" aria-label="Rooms"></nav>
+  <div id="later"></div>
+  <hr>
+  <p class="sideh">📊 Progress</p>
+  <div class="bar"><div id="barfill"></div></div>
+  <p id="lanterns"></p>
+  <p class="sideh">🎯 Today</p>
+  <div id="today" class="metric"></div>
+  <hr>
+  <label class="small"><input type="checkbox" id="beatsToggle" checked> Show beats (hard words in chunks)</label>
+</aside>
 <main id="main"></main>
-<footer class="foot">
-  <span id="lanterns"></span>
-  <label><input type="checkbox" id="beatsToggle" checked> Show beats (hard words in chunks)</label>
-</footer>
 <script src="data.js"></script>
 <script src="verbs.js"></script>
 <script src="cases.js"></script>
