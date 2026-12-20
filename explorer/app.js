@@ -661,12 +661,50 @@
     return h;
   }
 
+  // ---- 📍 Pook places: every small real place in this palace, wing by wing ----
+  function viewPookAll(p) {
+    var h = "", n = 0;
+    p.wings.forEach(function (w) { if (w.pook && w.pook.length) { n += w.pook.length; h += viewPook(p, w); } });
+    return '<p class="meta">' + n + " places within the loci, three rooms each: the word you meet there and a line to say in it.</p>" +
+      (h || '<div class="panel">No pook places in this palace yet.</div>');
+  }
+
+  // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
+  function viewNet() {
+    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
+    return '<p class="meta">One graph for all three Minds: words, their twins, the S-L-M peace root and the OCM themes. ' +
+      'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
+      '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';
+  }
+
+  // ---- 📻 Radio & podcasts: found and checked on the PC by tools/find_media.py ----
+  function viewRadio(p) {
+    var m = D.media || { radio: [], podcasts: [] }, lang = p.id;
+    var radio = m.radio.filter(function (r) { return r.lang === lang; }), pods = m.podcasts.filter(function (x) { return x.lang === lang; });
+    if (!radio.length && !pods.length) return '<div class="panel">Nothing found yet. On the PC, double-click find_media.bat: it searches open radio and podcast directories and keeps only what plays.</div>';
+    var h = '<p class="meta">Checked on ' + esc(m.checked || "?") + " from your PC · " + radio.length + " stations · " + pods.length + " podcasts · ✍️ = written in this language's own letters</p>";
+    h += "<h3>📻 Radio (" + radio.length + ")</h3>" + radio.slice(0, 80).map(function (r) {
+      return "<details><summary>" + (r.flag ? "✍️ " : "") + esc(r.name) + "</summary>" +
+        '<audio controls preload="none" src="' + esc(r.url) + '"></audio><p class="meta">' +
+        esc([r.country, r.codec, r.bitrate ? r.bitrate + " kbps" : "", String(r.tags || "").slice(0, 80)].filter(Boolean).join(" · ")) +
+        (r.homepage ? ' · <a href="' + esc(r.homepage) + '" target="_blank" rel="noopener">Station page</a>' : "") + "</p></details>";
+    }).join("");
+    h += "<h3>🎙️ Podcasts (" + pods.length + ")</h3>" + pods.slice(0, 80).map(function (x) {
+      return "<details><summary>" + (x.flag ? "✍️ " : "") + esc(x.title) + (x.author ? " · " + esc(x.author) : "") + "</summary>" +
+        (x.about ? '<p class="meta">' + esc(x.about) + "</p>" : "") +
+        x.episodes.map(function (e) { return "<p><b>" + esc(e.title) + "</b> · " + esc(e.date) + '<br><audio controls preload="none" src="' + esc(e.url) + '"></audio></p>'; }).join("") +
+        (x.page ? '<p><a href="' + esc(x.page) + '" target="_blank" rel="noopener">All episodes</a></p>' : "") + "</details>";
+    }).join("");
+    return h;
+  }
+
   // The rooms, in the Streamlit app's order and with its names; [id, label, only these palaces]
   var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
-    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["tv", "📺 TV"]];
+    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["pook", "📍 Pook places"],
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"]];
   var LATER = ["✨ Golden Light", "⚖️ Independence", "📚 Four Birds", "⚔️ Ural-Batyr Epic", "🔤 Alphabet", "✍️ Sentence Builder",
-    "🕸️ Net Explorer", "📖 Cultural Context", "🌟 Truth Unveiled", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
-    "📗 Сәлам course", "🎓 Lectures & Books", "📇 Verb Sheet", "🎶 Şiir ve Şarkı", "🌍 World TV", "📻 Radio & podcasts", "📥 Study files", "⚙️ Settings"];
+    "📖 Cultural Context", "🌟 Truth Unveiled", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
+    "📗 Сәлам course", "🎓 Lectures & Books", "📇 Verb Sheet", "🎶 Şiir ve Şarkı", "📥 Study files", "⚙️ Settings"];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -684,7 +722,7 @@
     var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
