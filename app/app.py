@@ -272,11 +272,29 @@ def P() -> dict:
 
 
 def show_picture(pid: str, caption: str = "", width: int | None = None):
-    """Picture painted for a station or pook room (tools/paint), if it exists: palaces/<p>/pictures/<pid>.jpg."""
-    f = ROOT_DIR / "palaces" / current_palace() / "pictures" / f"{current_palace()}-{pid}.jpg"
-    if f.is_file():
-        # Streamlit 1.5x refuses width=None: pass a width only when one is asked for
-        st.image(str(f), caption=caption or None, **({"width": width} if width else {}))
+    """Picture painted for a station or pook room (tools/paint), if it exists: palaces/<p>/pictures/<pid>.jpg.
+    Every repaint is kept as <pid>.vN.jpg; 🔁 rotates through them (a new picture each time helps memory)."""
+    d = ROOT_DIR / "palaces" / current_palace() / "pictures"
+    full = f"{current_palace()}-{pid}"
+    vs = sorted((f for f in d.glob(f"{full}.v*.jpg") if f.stem.rsplit(".v", 1)[1].isdigit()),
+                key=lambda f: int(f.stem.rsplit(".v", 1)[1])) if d.is_dir() else []
+    pics = vs or ([d / f"{full}.jpg"] if (d / f"{full}.jpg").is_file() else [])
+    if not pics:
+        return
+    key = f"pic_{full}"
+    k = st.session_state.get(key)
+    if k is None:  # start on the version chosen in the paint app (the one copied to <pid>.jpg)
+        main = d / f"{full}.jpg"
+        k = next((i for i, f in enumerate(pics) if main.is_file() and f.stat().st_size == main.stat().st_size
+                  and f.read_bytes() == main.read_bytes()), len(pics) - 1)
+    k %= len(pics)
+    # Streamlit 1.5x refuses width=None: pass a width only when one is asked for
+    st.image(str(pics[k]), caption=caption or None, **({"width": width} if width else {}))
+    if len(pics) > 1 and st.button(f"🔁 Other version ({k + 1} of {len(pics)})", key=f"{key}_btn"):
+        st.session_state[key] = k + 1
+        st.rerun()
+    st.markdown(f"<a href='http://127.0.0.1:8766/#{full}' target='_blank' style='font-size:.85em'>"
+                f"🎨 Repaint (BashTat paint must be open)</a>", unsafe_allow_html=True)
 
 
 @st.cache_data
