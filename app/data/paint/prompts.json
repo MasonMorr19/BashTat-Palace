@@ -292,6 +292,114 @@
    "seed": 1351592277
   },
   {
+   "id": "bashkir-pk-ufa_kurai-entrance",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Инеү",
+   "prompt": "A kurai maker's workshop, entrance view, There is a kurai here",
+   "seed": 1864132203
+  },
+  {
+   "id": "bashkir-pk-ufa_kurai-centre",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Үҙәк",
+   "prompt": "A kurai maker's workshop, centre view, There is a melody here",
+   "seed": 1251879876
+  },
+  {
+   "id": "bashkir-pk-ufa_kurai-view",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Күренеш",
+   "prompt": "A kurai maker's workshop, view view, There is a song here",
+   "seed": 1794363904
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-entrance",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Инеү",
+   "prompt": "National Museum: silver and coral ornaments, entrance view, There is a silver coin here",
+   "seed": 22819966
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-centre",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Үҙәк",
+   "prompt": "National Museum: silver and coral ornaments, centre view, There is coral here",
+   "seed": 1719168728
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-view",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Күренеш",
+   "prompt": "National Museum: silver and coral ornaments, view view, There is silver here",
+   "seed": 765524156
+  },
+  {
+   "id": "bashkir-pk-bizhbulyak_tirma-entrance",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Инеү",
+   "prompt": "A felt yurt, entrance view, There is felt here",
+   "seed": 1366929170
+  },
+  {
+   "id": "bashkir-pk-bizhbulyak_tirma-centre",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Үҙәк",
+   "prompt": "A felt yurt, centre view, There is a hearth here",
+   "seed": 9878128
+  },
+  {
+   "id": "bashkir-pk-bizhbulyak_tirma-view",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Күренеш",
+   "prompt": "A felt yurt, view view, There is a rug here",
+   "seed": 1715530948
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-entrance",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Инеү",
+   "prompt": "The Ural range of the Ural-batyr epic, entrance view, There is a storyteller here",
+   "seed": 334997198
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-centre",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Үҙәк",
+   "prompt": "The Ural range of the Ural-batyr epic, centre view, There is a hero here",
+   "seed": 1626227647
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-view",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Күренеш",
+   "prompt": "The Ural range of the Ural-batyr epic, view view, There is a spring here",
+   "seed": 1661496956
+  },
+  {
    "id": "tatar-st_kul_sharif",
    "palace": "tatar",
    "kind": "station",
@@ -724,6 +832,114 @@
    "seed": 1816029061
   },
   {
+   "id": "tatar-pk-kazan_ichigi-entrance",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Керү",
+   "prompt": "An ichigi workshop, entrance view, There is leather here",
+   "seed": 1998829420
+  },
+  {
+   "id": "tatar-pk-kazan_ichigi-centre",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Үзәк",
+   "prompt": "An ichigi workshop, centre view, There is a boot here",
+   "seed": 1234017533
+  },
+  {
+   "id": "tatar-pk-kazan_ichigi-view",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Күренеш",
+   "prompt": "An ichigi workshop, view view, There is a flower here",
+   "seed": 1102667392
+  },
+  {
+   "id": "tatar-pk-kazan_shamail-entrance",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Керү",
+   "prompt": "Shamail: calligraphy pictures, entrance view, There is a letter here",
+   "seed": 1220857573
+  },
+  {
+   "id": "tatar-pk-kazan_shamail-centre",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Үзәк",
+   "prompt": "Shamail: calligraphy pictures, centre view, There is colour here",
+   "seed": 1967033828
+  },
+  {
+   "id": "tatar-pk-kazan_shamail-view",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Күренеш",
+   "prompt": "Shamail: calligraphy pictures, view view, There is writing here",
+   "seed": 751031301
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-entrance",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Керү",
+   "prompt": "The Sabantuy field, entrance view, There is a spoon here",
+   "seed": 1252818100
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-centre",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Үзәк",
+   "prompt": "The Sabantuy field, centre view, There is an egg here",
+   "seed": 1042670852
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-view",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Күренеш",
+   "prompt": "The Sabantuy field, view view, There is wrestling here",
+   "seed": 730210331
+  },
+  {
+   "id": "tatar-pk-tukay_shurale-entrance",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Керү",
+   "prompt": "The forest of Tukay's Shurale, entrance view, There is a forest here",
+   "seed": 1090701395
+  },
+  {
+   "id": "tatar-pk-tukay_shurale-centre",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Үзәк",
+   "prompt": "The forest of Tukay's Shurale, centre view, There is a poem here",
+   "seed": 645497175
+  },
+  {
+   "id": "tatar-pk-tukay_shurale-view",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Күренеш",
+   "prompt": "The forest of Tukay's Shurale, view view, There is a finger here",
+   "seed": 1638327780
+  },
+  {
    "id": "turkish-st_tr_01",
    "palace": "turkish",
    "kind": "station",
@@ -790,54 +1006,54 @@
    "id": "turkish-st_tr_08",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Kocaeli",
-   "title": "İzmit Körfezi – Gulf of İzmit",
-   "prompt": "Gulf of İzmit, work and rebuilding, with factory, worker, salary, wages",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi – painting on water",
+   "prompt": "Ebru studio, the city on two seas, with paper marbling, trough, brush",
    "seed": 1920621885
   },
   {
    "id": "turkish-st_tr_09",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Kocaeli",
-   "title": "Depremden sonra – After the earthquake (1999)",
-   "prompt": "After the earthquake, work and rebuilding, with earthquake, help, to rescue, to save",
+   "locus": "Istanbul",
+   "title": "Kahvehane – a cup and forty years of friendship",
+   "prompt": "Coffeehouse, the city on two seas, with coffeehouse, small cup, foam",
    "seed": 741125885
   },
   {
    "id": "turkish-st_tr_10",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Duzce",
-   "title": "Konuralp – Prusias ad Hypium",
-   "prompt": "Konuralp, an old city and a new province, with ancient, theatre, column, pillar",
+   "locus": "Kocaeli",
+   "title": "İzmit Körfezi – Gulf of İzmit",
+   "prompt": "Gulf of İzmit, work and rebuilding, with factory, worker, salary, wages",
    "seed": 1398231775
   },
   {
    "id": "turkish-st_tr_11",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Duzce",
-   "title": "Yeni il – The new province",
-   "prompt": "The new province, an old city and a new province, with province, district, town hall, municipality",
+   "locus": "Kocaeli",
+   "title": "Depremden sonra – After the earthquake (1999)",
+   "prompt": "After the earthquake, work and rebuilding, with earthquake, help, to rescue, to save",
    "seed": 1391
   },
   {
    "id": "turkish-st_tr_12",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Bursa",
-   "title": "Hamam – Bathhouse",
-   "prompt": "Hamam, silk, mountain and kitchen, with head, finger, ear",
+   "locus": "Duzce",
+   "title": "Konuralp – Prusias ad Hypium",
+   "prompt": "Konuralp, an old city and a new province, with ancient, theatre, column, pillar",
    "seed": 1639085896
   },
   {
    "id": "turkish-st_tr_13",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Bursa",
-   "title": "Koza Han – the Silk Inn",
-   "prompt": "Koza Han, silk, mountain and kitchen, with silk, dress, clothes, shirt",
+   "locus": "Duzce",
+   "title": "Yeni il – The new province",
+   "prompt": "The new province, an old city and a new province, with province, district, town hall, municipality",
    "seed": 1448541103
   },
   {
@@ -845,8 +1061,8 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Bursa",
-   "title": "Uludağ – the Great Mountain",
-   "prompt": "Uludağ, silk, mountain and kitchen, with mountain, tree, forest",
+   "title": "Hamam – Bathhouse",
+   "prompt": "Hamam, silk, mountain and kitchen, with head, finger, ear",
    "seed": 427221600
   },
   {
@@ -854,8 +1070,8 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Bursa",
-   "title": "Cumalıkızık sokağı – Cumalıkızık lane",
-   "prompt": "Cumalıkızık lane, silk, mountain and kitchen, with weather, rain, snow",
+   "title": "Koza Han – the Silk Inn",
+   "prompt": "Koza Han, silk, mountain and kitchen, with silk, dress, clothes, shirt",
    "seed": 1871735868
   },
   {
@@ -863,8 +1079,8 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Bursa",
-   "title": "Köy avlusu – Village yard",
-   "prompt": "Village yard, silk, mountain and kitchen, with cat, dog, donkey",
+   "title": "Uludağ – the Great Mountain",
+   "prompt": "Uludağ, silk, mountain and kitchen, with mountain, tree, forest",
    "seed": 203383106
   },
   {
@@ -872,8 +1088,8 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Bursa",
-   "title": "Mutfak – Kitchen",
-   "prompt": "Kitchen, silk, mountain and kitchen, with bread, water, meat",
+   "title": "Cumalıkızık sokağı – Cumalıkızık lane",
+   "prompt": "Cumalıkızık lane, silk, mountain and kitchen, with weather, rain, snow",
    "seed": 1286977518
   },
   {
@@ -881,98 +1097,98 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Bursa",
-   "title": "Ulu Cami – the Great Mosque of twenty domes",
-   "prompt": "Ulu Cami, silk, mountain and kitchen, with calligraphy, carpet, imam",
+   "title": "Köy avlusu – Village yard",
+   "prompt": "Village yard, silk, mountain and kitchen, with cat, dog, donkey",
    "seed": 1821214696
   },
   {
    "id": "turkish-st_tr_19",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Troy",
-   "title": "Tahta at – The wooden horse",
-   "prompt": "The wooden horse, Troy, the story city, with legend, story, wood",
+   "locus": "Bursa",
+   "title": "Mutfak – Kitchen",
+   "prompt": "Kitchen, silk, mountain and kitchen, with bread, water, meat",
    "seed": 764736410
   },
   {
    "id": "turkish-st_tr_20",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Troy",
-   "title": "Kalıntılar – The ruins",
-   "prompt": "The ruins, Troy, the story city, with old, new, history",
+   "locus": "Bursa",
+   "title": "Ulu Cami – the Great Mosque of twenty domes",
+   "prompt": "Ulu Cami, silk, mountain and kitchen, with calligraphy, carpet, imam",
    "seed": 1636750165
   },
   {
    "id": "turkish-st_tr_21",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Izmir",
-   "title": "Konak Saat Kulesi – Konak Clock Tower",
-   "prompt": "Konak Clock Tower, clock, seaside and market, with hour, minute, half",
+   "locus": "Bursa",
+   "title": "İznik çini fırını – the blue tulip",
+   "prompt": "İznik tile kiln, silk, mountain and kitchen, with kiln, oven, glaze, clay",
    "seed": 1446482655
   },
   {
    "id": "turkish-st_tr_22",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Izmir",
-   "title": "Kordon – the seaside promenade",
-   "prompt": "Kordon, clock, seaside and market, with a walk, a stroll, sunset, bicycle",
+   "locus": "Bursa",
+   "title": "Karagöz ve Hacivat – shadows on the screen",
+   "prompt": "Karagöz shadow theatre, silk, mountain and kitchen, with puppet, curtain, screen, joke",
    "seed": 1532288829
   },
   {
    "id": "turkish-st_tr_23",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Izmir",
-   "title": "Kemeraltı Çarşısı – Kemeraltı market",
-   "prompt": "Kemeraltı, clock, seaside and market, with shop, seller, customer",
+   "locus": "Troy",
+   "title": "Tahta at – The wooden horse",
+   "prompt": "The wooden horse, Troy, the story city, with legend, story, wood",
    "seed": 1092779274
   },
   {
    "id": "turkish-st_tr_24",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Izmir",
-   "title": "Kemeraltı – mosque, synagogue and church",
-   "prompt": "Three houses of Kemeraltı, clock, seaside and market, with synagogue, rabbi, priest",
+   "locus": "Troy",
+   "title": "Kalıntılar – The ruins",
+   "prompt": "The ruins, Troy, the story city, with old, new, history",
    "seed": 779829773
   },
   {
    "id": "turkish-st_tr_25",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Konya",
-   "title": "Gül bahçesi – Rose garden",
-   "prompt": "Rose garden, heart and road, with peace, peace of mind, calm, love",
+   "locus": "Izmir",
+   "title": "Konak Saat Kulesi – Konak Clock Tower",
+   "prompt": "Konak Clock Tower, clock, seaside and market, with hour, minute, half",
    "seed": 209143443
   },
   {
    "id": "turkish-st_tr_26",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Konya",
-   "title": "Semahane – the hall of the turning",
-   "prompt": "Sema hall, heart and road, with happy, sad, tired",
+   "locus": "Izmir",
+   "title": "Kordon – the seaside promenade",
+   "prompt": "Kordon, clock, seaside and market, with a walk, a stroll, sunset, bicycle",
    "seed": 287309303
   },
   {
    "id": "turkish-st_tr_27",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Konya",
-   "title": "Kervan yolu – Caravan road",
-   "prompt": "Caravan road, heart and road, with to go, to come, to walk",
+   "locus": "Izmir",
+   "title": "Kemeraltı Çarşısı – Kemeraltı market",
+   "prompt": "Kemeraltı, clock, seaside and market, with shop, seller, customer",
    "seed": 1367610183
   },
   {
    "id": "turkish-st_tr_28",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Konya",
-   "title": "Gündelik hayat – Daily life",
-   "prompt": "Daily life, heart and road, with to eat, to drink, to sleep",
+   "locus": "Izmir",
+   "title": "Kemeraltı – mosque, synagogue and church",
+   "prompt": "Three houses of Kemeraltı, clock, seaside and market, with synagogue, rabbi, priest",
    "seed": 1456568658
   },
   {
@@ -980,8 +1196,8 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Konya",
-   "title": "Okuma odası – Reading room",
-   "prompt": "Reading room, heart and road, with to know, to think, to understand",
+   "title": "Gül bahçesi – Rose garden",
+   "prompt": "Rose garden, heart and road, with peace, peace of mind, calm, love",
    "seed": 1992192039
   },
   {
@@ -989,8 +1205,8 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Konya",
-   "title": "Bağlaçlar – Joining words",
-   "prompt": "Joining words, heart and road, with and, but, because",
+   "title": "Semahane – the hall of the turning",
+   "prompt": "Sema hall, heart and road, with happy, sad, tired",
    "seed": 1364643535
   },
   {
@@ -998,207 +1214,279 @@
    "palace": "turkish",
    "kind": "station",
    "locus": "Konya",
-   "title": "Alaeddin Tepesi – the dervish and the reed flute",
-   "prompt": "Alaeddin Hill, heart and road, with dervish, reed flute, whirling ceremony",
+   "title": "Kervan yolu – Caravan road",
+   "prompt": "Caravan road, heart and road, with to go, to come, to walk",
    "seed": 1909898956
   },
   {
    "id": "turkish-st_tr_32",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Aile sofrası – Family table",
-   "prompt": "Family table, home and family, with mother, father, brother, sister",
+   "locus": "Konya",
+   "title": "Gündelik hayat – Daily life",
+   "prompt": "Daily life, heart and road, with to eat, to drink, to sleep",
    "seed": 1437855168
   },
   {
    "id": "turkish-st_tr_33",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Apartman dairesi – Apartment",
-   "prompt": "Apartment, home and family, with house, home, room, kitchen",
+   "locus": "Konya",
+   "title": "Okuma odası – Reading room",
+   "prompt": "Reading room, heart and road, with to know, to think, to understand",
    "seed": 1917453877
   },
   {
    "id": "turkish-st_tr_34",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Kızılay saati – Kızılay clock",
-   "prompt": "Kızılay clock, home and family, with Monday, Tuesday, Wednesday",
+   "locus": "Konya",
+   "title": "Bağlaçlar – Joining words",
+   "prompt": "Joining words, heart and road, with and, but, because",
    "seed": 488828915
   },
   {
    "id": "turkish-st_tr_35",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Bozkır mevsimleri – Steppe seasons",
-   "prompt": "Steppe seasons, home and family, with spring, summer, autumn",
+   "locus": "Konya",
+   "title": "Alaeddin Tepesi – the dervish and the reed flute",
+   "prompt": "Alaeddin Hill, heart and road, with dervish, reed flute, whirling ceremony",
    "seed": 1201215319
   },
   {
    "id": "turkish-st_tr_36",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Üniversite kapısı – University gate",
-   "prompt": "University gate, home and family, with school, teacher, student",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı – hands on hips",
+   "prompt": "Kilim loom, heart and road, with loom, thread, yarn, knot",
    "seed": 372439860
   },
   {
    "id": "turkish-st_tr_37",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Küçük kelimeler – Little words",
-   "prompt": "Little words, home and family, with I, you, he, she, it",
+   "locus": "Konya",
+   "title": "Çatalhöyük – a town of roofs and ladders",
+   "prompt": "Çatalhöyük, heart and road, with mound, roof, bull",
    "seed": 1455295822
   },
   {
    "id": "turkish-st_tr_38",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Ankara",
-   "title": "Hacı Bayram – a mosque beside a Roman temple",
-   "prompt": "Hacı Bayram and the Temple of Augustus, home and family, with temple, inscription, emperor",
+   "locus": "Konya",
+   "title": "Akşehir – Nasreddin Hoca's laugh",
+   "prompt": "Nasreddin Hoca in Akşehir, heart and road, with short funny story, anecdote, quilted turban, cooking pot",
    "seed": 320476181
   },
   {
    "id": "turkish-st_tr_39",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Batman",
-   "title": "Hasankeyf – the old town on the Tigris (Dicle)",
-   "prompt": "Hasankeyf, Hasankeyf and many tongues, with dam, cave, to carry, to move",
+   "locus": "Ankara",
+   "title": "Aile sofrası – Family table",
+   "prompt": "Family table, home and family, with mother, father, brother, sister",
    "seed": 111123598
   },
   {
    "id": "turkish-st_tr_40",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Batman",
-   "title": "Misafir odası – The guest room",
-   "prompt": "The guest room, Hasankeyf and many tongues, with oil, petroleum, Turkish, Kurdish",
+   "locus": "Ankara",
+   "title": "Apartman dairesi – Apartment",
+   "prompt": "Apartment, home and family, with house, home, room, kitchen",
    "seed": 1520296453
   },
   {
    "id": "turkish-st_tr_41",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Agri",
-   "title": "Ağrı Dağı – Mount Ararat (Masis, Çiyayê Agirî)",
-   "prompt": "The mountain, one mountain, many names, with summit, glacier, height",
+   "locus": "Ankara",
+   "title": "Kızılay saati – Kızılay clock",
+   "prompt": "Kızılay clock, home and family, with Monday, Tuesday, Wednesday",
    "seed": 685309753
   },
   {
    "id": "turkish-st_tr_42",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Agri",
-   "title": "Şarkı durağı – Song station",
-   "prompt": "Song station, one mountain, many names, with song, folk song, voice",
+   "locus": "Ankara",
+   "title": "Bozkır mevsimleri – Steppe seasons",
+   "prompt": "Steppe seasons, home and family, with spring, summer, autumn",
    "seed": 1828263953
   },
   {
    "id": "turkish-st_tr_43",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Agri",
-   "title": "İshak Paşa Sarayı – the palace below Ararat",
-   "prompt": "İshak Paşa Palace, one mountain, many names, with palace, private family quarters, throne",
+   "locus": "Ankara",
+   "title": "Üniversite kapısı – University gate",
+   "prompt": "University gate, home and family, with school, teacher, student",
    "seed": 1272443349
   },
   {
    "id": "turkish-st_tr_44",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Trabzon",
-   "title": "Yayla – Highland pasture",
-   "prompt": "Highland pasture, Black Sea green, with high summer pasture, fog, hazelnut",
+   "locus": "Ankara",
+   "title": "Küçük kelimeler – Little words",
+   "prompt": "Little words, home and family, with I, you, he, she, it",
    "seed": 1371458595
   },
   {
    "id": "turkish-st_tr_45",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Trabzon",
-   "title": "Sümela Manastırı – Sümela Monastery",
-   "prompt": "Sümela, Black Sea green, with monastery, rock, cliff face, cliff, precipice",
+   "locus": "Ankara",
+   "title": "Hacı Bayram – a mosque beside a Roman temple",
+   "prompt": "Hacı Bayram and the Temple of Augustus, home and family, with temple, inscription, emperor",
    "seed": 1679699167
   },
   {
    "id": "turkish-st_tr_46",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Trabzon",
-   "title": "Trabzon Ayasofyası – frescoes by the sea",
-   "prompt": "Ayasofya of Trabzon, Black Sea green, with fresco, bell, cross",
+   "locus": "Batman",
+   "title": "Hasankeyf – the old town on the Tigris (Dicle)",
+   "prompt": "Hasankeyf, Hasankeyf and many tongues, with dam, cave, to carry, to move",
    "seed": 286165075
   },
   {
    "id": "turkish-st_tr_47",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Kazan",
-   "title": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)",
-   "prompt": "Twin words, across the sea to Tatar Mind, with road, way, girl, star",
+   "locus": "Batman",
+   "title": "Misafir odası – The guest room",
+   "prompt": "The guest room, Hasankeyf and many tongues, with oil, petroleum, Turkish, Kurdish",
    "seed": 1214296225
   },
   {
    "id": "turkish-st_tr_48",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Kazan",
-   "title": "İkiz sayılar – Twin numbers",
-   "prompt": "Twin numbers, across the sea to Tatar Mind, with twenty, thirty, forty",
+   "locus": "Agri",
+   "title": "Ağrı Dağı – Mount Ararat (Masis, Çiyayê Agirî)",
+   "prompt": "The mountain, one mountain, many names, with summit, glacier, height",
    "seed": 959033124
   },
   {
    "id": "turkish-st_tr_49",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Kazan",
-   "title": "Kul Şerif ve Katedral – side by side in the Kremlin",
-   "prompt": "Kul Şerif and the Cathedral, across the sea to Tatar Mind, with cathedral, side by side, unity",
+   "locus": "Agri",
+   "title": "Şarkı durağı – Song station",
+   "prompt": "Song station, one mountain, many names, with song, folk song, voice",
    "seed": 336817106
   },
   {
    "id": "turkish-st_tr_50",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Sinop",
-   "title": "Sinop Kalesi – from prison to museum",
-   "prompt": "Fortress and prison museum, the harbour of peace, with fortress, city wall, tower",
+   "locus": "Agri",
+   "title": "İshak Paşa Sarayı – the palace below Ararat",
+   "prompt": "İshak Paşa Palace, one mountain, many names, with palace, private family quarters, throne",
    "seed": 1982397013
   },
   {
    "id": "turkish-st_tr_51",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Sinop",
-   "title": "Diyojen'in fıçısı – Diogenes' barrel",
-   "prompt": "Diogenes' barrel, the harbour of peace, with barrel, lantern, simple, plain",
+   "locus": "Trabzon",
+   "title": "Yayla – Highland pasture",
+   "prompt": "Highland pasture, Black Sea green, with high summer pasture, fog, hazelnut",
    "seed": 265557151
   },
   {
    "id": "turkish-st_tr_52",
    "palace": "turkish",
    "kind": "station",
-   "locus": "Sinop",
-   "title": "Deniz feneri – The lighthouse",
-   "prompt": "The lighthouse, the harbour of peace, with lighthouse, light, darkness",
+   "locus": "Trabzon",
+   "title": "Sümela Manastırı – Sümela Monastery",
+   "prompt": "Sümela, Black Sea green, with monastery, rock, cliff face, cliff, precipice",
    "seed": 170357273
   },
   {
    "id": "turkish-st_tr_53",
    "palace": "turkish",
    "kind": "station",
+   "locus": "Trabzon",
+   "title": "Trabzon Ayasofyası – frescoes by the sea",
+   "prompt": "Ayasofya of Trabzon, Black Sea green, with fresco, bell, cross",
+   "seed": 1793293975
+  },
+  {
+   "id": "turkish-st_tr_54",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Kazan",
+   "title": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)",
+   "prompt": "Twin words, across the sea to Tatar Mind, with road, way, girl, star",
+   "seed": 987592319
+  },
+  {
+   "id": "turkish-st_tr_55",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Kazan",
+   "title": "İkiz sayılar – Twin numbers",
+   "prompt": "Twin numbers, across the sea to Tatar Mind, with twenty, thirty, forty",
+   "seed": 1468366209
+  },
+  {
+   "id": "turkish-st_tr_56",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Kazan",
+   "title": "Kul Şerif ve Katedral – side by side in the Kremlin",
+   "prompt": "Kul Şerif and the Cathedral, across the sea to Tatar Mind, with cathedral, side by side, unity",
+   "seed": 826887749
+  },
+  {
+   "id": "turkish-st_tr_57",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Kazan",
+   "title": "Keçe otağ – the felt tent of the Turkic peoples",
+   "prompt": "Felt yurt, across the sea to Tatar Mind, with felt, large tent, nomad",
+   "seed": 690981951
+  },
+  {
+   "id": "turkish-st_tr_58",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Sinop",
+   "title": "Sinop Kalesi – from prison to museum",
+   "prompt": "Fortress and prison museum, the harbour of peace, with fortress, city wall, tower",
+   "seed": 12387487
+  },
+  {
+   "id": "turkish-st_tr_59",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Sinop",
+   "title": "Diyojen'in fıçısı – Diogenes' barrel",
+   "prompt": "Diogenes' barrel, the harbour of peace, with barrel, lantern, simple, plain",
+   "seed": 1620131333
+  },
+  {
+   "id": "turkish-st_tr_60",
+   "palace": "turkish",
+   "kind": "station",
+   "locus": "Sinop",
+   "title": "Deniz feneri – The lighthouse",
+   "prompt": "The lighthouse, the harbour of peace, with lighthouse, light, darkness",
+   "seed": 1386724592
+  },
+  {
+   "id": "turkish-st_tr_61",
+   "palace": "turkish",
+   "kind": "station",
    "locus": "Sinop",
    "title": "Barış limanı – Harbour of peace",
    "prompt": "Harbour of peace, the harbour of peace, with peace, reconciliation, agreement, to forgive",
-   "seed": 1793293975
+   "seed": 35316584
   },
   {
    "id": "turkish-pk-istanbul_historic-entrance",
@@ -1820,6 +2108,222 @@
    "title": "Sinop Kalesi Cezaevi · Manzara",
    "prompt": "Sinop Fortress Prison, view view, There is freedom here",
    "seed": 927958605
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Giriş",
+   "prompt": "An ebru studio, entrance view, There is a drop here",
+   "seed": 1065327827
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Merkez",
+   "prompt": "An ebru studio, centre view, There is a marbled picture here",
+   "seed": 261342452
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Manzara",
+   "prompt": "An ebru studio, view view, There is a tulip here",
+   "seed": 129782902
+  },
+  {
+   "id": "turkish-pk-istanbul_kahvehane-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Giriş",
+   "prompt": "A coffeehouse, entrance view, There is a coffee pot here",
+   "seed": 582002365
+  },
+  {
+   "id": "turkish-pk-istanbul_kahvehane-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Merkez",
+   "prompt": "A coffeehouse, centre view, There is a cup here",
+   "seed": 1510753778
+  },
+  {
+   "id": "turkish-pk-istanbul_kahvehane-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Manzara",
+   "prompt": "A coffeehouse, view view, There is a conversation here",
+   "seed": 639230766
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Giriş",
+   "prompt": "An İznik tile kiln, entrance view, There is a clay here",
+   "seed": 1307951782
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Merkez",
+   "prompt": "An İznik tile kiln, centre view, There is a kiln here",
+   "seed": 206035798
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Manzara",
+   "prompt": "An İznik tile kiln, view view, There is a square tile here",
+   "seed": 427857143
+  },
+  {
+   "id": "turkish-pk-bursa_karagoz-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Giriş",
+   "prompt": "The Karagöz shadow theatre, entrance view, There is a screen here",
+   "seed": 167563845
+  },
+  {
+   "id": "turkish-pk-bursa_karagoz-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Merkez",
+   "prompt": "The Karagöz shadow theatre, centre view, There is a puppet here",
+   "seed": 1909718186
+  },
+  {
+   "id": "turkish-pk-bursa_karagoz-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Manzara",
+   "prompt": "The Karagöz shadow theatre, view view, There is an audience here",
+   "seed": 574371688
+  },
+  {
+   "id": "turkish-pk-konya_kilim-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Giriş",
+   "prompt": "A village kilim loom, entrance view, There is a wool here",
+   "seed": 1108874068
+  },
+  {
+   "id": "turkish-pk-konya_kilim-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Merkez",
+   "prompt": "A village kilim loom, centre view, There is a loom here",
+   "seed": 81122404
+  },
+  {
+   "id": "turkish-pk-konya_kilim-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Manzara",
+   "prompt": "A village kilim loom, view view, There is a motif here",
+   "seed": 891625337
+  },
+  {
+   "id": "turkish-pk-konya_catalhoyuk-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Giriş",
+   "prompt": "Çatalhöyük Neolithic town, entrance view, There is a roof here",
+   "seed": 1997616149
+  },
+  {
+   "id": "turkish-pk-konya_catalhoyuk-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Merkez",
+   "prompt": "Çatalhöyük Neolithic town, centre view, There is a wall painting here",
+   "seed": 1421413238
+  },
+  {
+   "id": "turkish-pk-konya_catalhoyuk-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Manzara",
+   "prompt": "Çatalhöyük Neolithic town, view view, There is a mound here",
+   "seed": 983049793
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Giriş",
+   "prompt": "Nasreddin Hodja's Akşehir, entrance view, There is a turban here",
+   "seed": 1424859153
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Merkez",
+   "prompt": "Nasreddin Hodja's Akşehir, centre view, There is an anecdote here",
+   "seed": 1570564339
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Manzara",
+   "prompt": "Nasreddin Hodja's Akşehir, view view, There is a witty remark here",
+   "seed": 1422223599
+  },
+  {
+   "id": "turkish-pk-kazan_otag-entrance",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Giriş",
+   "prompt": "The felt yurt, entrance view, There is a felt here",
+   "seed": 252523122
+  },
+  {
+   "id": "turkish-pk-kazan_otag-centre",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Merkez",
+   "prompt": "The felt yurt, centre view, There is a hearth here",
+   "seed": 471722947
+  },
+  {
+   "id": "turkish-pk-kazan_otag-view",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Manzara",
+   "prompt": "The felt yurt, view view, There is a smoke hole here",
+   "seed": 1831752325
   }
  ]
 }

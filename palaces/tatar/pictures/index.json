@@ -26,6 +26,69 @@
   "seed": 158678315,
   "title": "Болгар · Күренеш"
  },
+ "tatar-pk-kazan_ichigi-centre": {
+  "made": "2026-12-20 07:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, centre view, There is a boot here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1234017533,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Үзәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:48",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, centre view, There is a boot here",
+    "seed": 1234017533,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_ichigi-entrance": {
+  "made": "2026-12-20 07:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, entrance view, There is leather here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1998829420,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Керү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:48",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, entrance view, There is leather here",
+    "seed": 1998829420,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_ichigi-view": {
+  "made": "2026-12-20 07:49",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, view view, There is a flower here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1102667392,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:49",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, view view, There is a flower here",
+    "seed": 1102667392,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_kremlin-centre": {
   "made": "2026-12-20 04:57",
   "painter": "stabilityai/sd-turbo",
@@ -80,6 +143,132 @@
   "seed": 725643367,
   "title": "Иске Татар бистәсе · Күренеш"
  },
+ "tatar-pk-kazan_shamail-centre": {
+  "made": "2026-12-20 07:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, centre view, There is colour here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1967033828,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Үзәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:50",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, centre view, There is colour here",
+    "seed": 1967033828,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_shamail-entrance": {
+  "made": "2026-12-20 07:49",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, entrance view, There is a letter here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1220857573,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Керү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:49",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, entrance view, There is a letter here",
+    "seed": 1220857573,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_shamail-view": {
+  "made": "2026-12-20 07:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, view view, There is writing here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 751031301,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, view view, There is writing here",
+    "seed": 751031301,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-sabantuy_field-centre": {
+  "made": "2026-12-20 07:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, centre view, There is an egg here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1042670852,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Үзәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, centre view, There is an egg here",
+    "seed": 1042670852,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-sabantuy_field-entrance": {
+  "made": "2026-12-20 07:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, entrance view, There is a spoon here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1252818100,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Керү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, entrance view, There is a spoon here",
+    "seed": 1252818100,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-sabantuy_field-view": {
+  "made": "2026-12-20 07:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, view view, There is wrestling here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 730210331,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, view view, There is wrestling here",
+    "seed": 730210331,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-sviyazhsk-centre": {
   "made": "2026-12-20 05:01",
   "painter": "stabilityai/sd-turbo",
@@ -106,6 +295,69 @@
   "seconds": 27,
   "seed": 96119508,
   "title": "Зөя · Күренеш"
+ },
+ "tatar-pk-tukay_shurale-centre": {
+  "made": "2026-12-20 07:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, centre view, There is a poem here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 645497175,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Үзәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, centre view, There is a poem here",
+    "seed": 645497175,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-tukay_shurale-entrance": {
+  "made": "2026-12-20 07:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, entrance view, There is a forest here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1090701395,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Керү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, entrance view, There is a forest here",
+    "seed": 1090701395,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-tukay_shurale-view": {
+  "made": "2026-12-20 07:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, view view, There is a finger here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1638327780,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, view view, There is a finger here",
+    "seed": 1638327780,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-yelabuga_fort-centre": {
   "made": "2026-12-20 05:03",

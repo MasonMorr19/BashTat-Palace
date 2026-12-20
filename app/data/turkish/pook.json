@@ -995,6 +995,355 @@
      "sentence_en": "There is freedom here."
     }
    ]
+  },
+  {
+   "id": "istanbul_ebru",
+   "locus": "Istanbul",
+   "name": "Ebru atölyesi",
+   "en": "An ebru (marbling) studio",
+   "kind": "workshop",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Ebru, the Turkish art of marbling, was inscribed on UNESCO's Representative List in 2014.",
+    "Colours are dropped onto thickened water in a trough, shaped with brushes and combs, then lifted onto paper."
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/ebru-turkish-art-of-marbling-00644",
+    "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Turkey"
+   ],
+   "unsure": "a studio in general, not one named workshop",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "damla",
+     "en": "drop",
+     "sentence": "Burada damla var.",
+     "sentence_en": "There is a drop here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "ebru",
+     "en": "marbled picture",
+     "sentence": "Burada ebru var.",
+     "sentence_en": "There is a marbled picture here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "lale",
+     "en": "tulip",
+     "sentence": "Burada lale var.",
+     "sentence_en": "There is a tulip here."
+    }
+   ]
+  },
+  {
+   "id": "istanbul_kahvehane",
+   "locus": "Istanbul",
+   "name": "Kahvehane",
+   "en": "A coffeehouse",
+   "kind": "coffeehouse",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Turkish coffee culture and tradition was inscribed on UNESCO's Representative List in 2013.",
+    "Coffee is boiled in a small pot (cezve) and drunk slowly, a time for friendship and talk."
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+    "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Turkey"
+   ],
+   "unsure": "a coffeehouse in general, not one named place",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "cezve",
+     "en": "coffee pot",
+     "sentence": "Burada cezve var.",
+     "sentence_en": "There is a coffee pot here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "fincan",
+     "en": "cup",
+     "sentence": "Burada fincan var.",
+     "sentence_en": "There is a cup here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "sohbet",
+     "en": "conversation",
+     "sentence": "Burada sohbet var.",
+     "sentence_en": "There is a conversation here."
+    }
+   ]
+  },
+  {
+   "id": "bursa_iznik",
+   "locus": "Bursa",
+   "name": "İznik çini fırını",
+   "en": "An İznik tile kiln",
+   "kind": "workshop",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "İznik (in Bursa province) made quartz-based glazed pottery and tiles, at their height for the Ottoman court in the 16th century.",
+    "The craft faded and was revived in modern times."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iznik_pottery",
+    "https://islamicceramics.ashmolean.org/Iznik/intro.htm"
+   ],
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "kil",
+     "en": "clay",
+     "sentence": "Burada kil var.",
+     "sentence_en": "There is a clay here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "fırın",
+     "en": "kiln",
+     "sentence": "Burada fırın var.",
+     "sentence_en": "There is a kiln here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "karo",
+     "en": "square tile",
+     "sentence": "Burada karo var.",
+     "sentence_en": "There is a square tile here."
+    }
+   ]
+  },
+  {
+   "id": "bursa_karagoz",
+   "locus": "Bursa",
+   "name": "Karagöz perdesi",
+   "en": "The Karagöz shadow theatre",
+   "kind": "theatre",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Karagöz shadow theatre was inscribed on UNESCO's Representative List in 2009.",
+    "Coloured leather puppets of Karagöz and Hacivat are moved behind a lit white screen; the tradition is tied to Bursa."
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/karagoz-00180",
+    "https://en.wikipedia.org/wiki/Karag%C3%B6z_and_Hacivat"
+   ],
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "perde",
+     "en": "screen",
+     "sentence": "Burada perde var.",
+     "sentence_en": "There is a screen here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "kukla",
+     "en": "puppet",
+     "sentence": "Burada kukla var.",
+     "sentence_en": "There is a puppet here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "seyirci",
+     "en": "audience",
+     "sentence": "Burada seyirci var.",
+     "sentence_en": "There is an audience here."
+    }
+   ]
+  },
+  {
+   "id": "konya_kilim",
+   "locus": "Konya",
+   "name": "Kilim tezgâhı",
+   "en": "A village kilim loom",
+   "kind": "workshop",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A kilim is a flat-woven rug without pile.",
+    "Anatolian kilims carry named motifs, such as elibelinde (hands on hips)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kilim",
+    "https://en.wikipedia.org/wiki/Kilim_motifs"
+   ],
+   "unsure": "a village loom in general; placed in Konya by us",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "yün",
+     "en": "wool",
+     "sentence": "Burada yün var.",
+     "sentence_en": "There is a wool here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "tezgâh",
+     "en": "loom",
+     "sentence": "Burada tezgâh var.",
+     "sentence_en": "There is a loom here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "motif",
+     "en": "motif",
+     "sentence": "Burada motif var.",
+     "sentence_en": "There is a motif here."
+    }
+   ]
+  },
+  {
+   "id": "konya_catalhoyuk",
+   "locus": "Konya",
+   "name": "Çatalhöyük",
+   "en": "Çatalhöyük Neolithic town",
+   "kind": "archaeological site",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A UNESCO World Heritage Site since 2012, on the Konya plain.",
+    "People entered the houses through the roof, and decorated the walls with paintings."
+   ],
+   "sources": [
+    "https://whc.unesco.org/en/list/1405",
+    "https://www.nationalgeographic.com/history/magazine/2019/03-04/early-agricultural-settlement-catalhoyuk-turkey/"
+   ],
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "çatı",
+     "en": "roof",
+     "sentence": "Burada çatı var.",
+     "sentence_en": "There is a roof here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "duvar resmi",
+     "en": "wall painting",
+     "sentence": "Burada duvar resmi var.",
+     "sentence_en": "There is a wall painting here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "höyük",
+     "en": "mound",
+     "sentence": "Burada höyük var.",
+     "sentence_en": "There is a mound here."
+    }
+   ]
+  },
+  {
+   "id": "aksehir_nasreddin",
+   "locus": "Konya",
+   "name": "Nasreddin Hoca, Akşehir",
+   "en": "Nasreddin Hodja's Akşehir",
+   "kind": "town",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "The telling tradition of Nasreddin Hodja anecdotes was inscribed by UNESCO in 2022, shared by Azerbaijan, Kazakhstan, Kyrgyzstan, Tajikistan, Türkiye, Turkmenistan and Uzbekistan.",
+    "Akşehir in Konya province is linked with his tomb; Tatars and Bashkirs tell the same stories (Хуҗа Насретдин)."
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/telling-tradition-of-nasreddin-hodja-molla-nesreddin-molla-ependi-apendi-afendi-kozhanasyr-anecdotes-01705",
+    "https://en.wikipedia.org/wiki/Nasreddin"
+   ],
+   "unsure": "Tatar/Bashkir name form to check with a speaker",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "kavuk",
+     "en": "turban",
+     "sentence": "Burada kavuk var.",
+     "sentence_en": "There is a turban here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "fıkra",
+     "en": "anecdote",
+     "sentence": "Burada fıkra var.",
+     "sentence_en": "There is an anecdote here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "nükte",
+     "en": "witty remark",
+     "sentence": "Burada nükte var.",
+     "sentence_en": "There is a witty remark here."
+    }
+   ]
+  },
+  {
+   "id": "kazan_otag",
+   "locus": "Kazan",
+   "name": "Keçe otağ",
+   "en": "The felt yurt (a bridge to Bashkort Mind)",
+   "kind": "dwelling",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Kyrgyz and Kazakh yurt-making was inscribed by UNESCO in 2014: felt over a folding wooden lattice.",
+    "Bashkirs call it тирмә; the same hearth word (ocak / усаҡ) joins the three Minds."
+   ],
+   "sources": [
+    "https://ich.unesco.org/en/RL/traditional-knowledge-and-skills-in-making-kyrgyz-and-kazakh-yurts-00998",
+    "https://en.wikipedia.org/wiki/Yurt"
+   ],
+   "unsure": "not one fixed place: a bridge to the Bashkir yurt",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "keçe",
+     "en": "felt",
+     "sentence": "Burada keçe var.",
+     "sentence_en": "There is a felt here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "ocak",
+     "en": "hearth",
+     "sentence": "Burada ocak var.",
+     "sentence_en": "There is a hearth here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "baca",
+     "en": "smoke hole",
+     "sentence": "Burada baca var.",
+     "sentence_en": "There is a smoke hole here."
+    }
+   ]
   }
  ]
 }

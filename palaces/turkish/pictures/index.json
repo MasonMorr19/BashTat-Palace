@@ -53,6 +53,69 @@
   "seed": 273040,
   "title": "İshak Paşa Sarayı · Manzara"
  },
+ "turkish-pk-aksehir_nasreddin-centre": {
+  "made": "2026-12-20 08:09",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, centre view, There is an anecdote here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1570564339,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:09",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, centre view, There is an anecdote here",
+    "seed": 1570564339,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-aksehir_nasreddin-entrance": {
+  "made": "2026-12-20 08:09",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, entrance view, There is a turban here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1424859153,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:09",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, entrance view, There is a turban here",
+    "seed": 1424859153,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-aksehir_nasreddin-view": {
+  "made": "2026-12-20 08:10",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, view view, There is a witty remark here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1422223599,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:10",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, view view, There is a witty remark here",
+    "seed": 1422223599,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-ankara_anitkabir-centre": {
   "made": "2026-12-20 05:30",
   "painter": "stabilityai/sd-turbo",
@@ -161,6 +224,132 @@
   "seed": 1338475427,
   "title": "Bursa ve Cumalıkızık · Manzara"
  },
+ "turkish-pk-bursa_iznik-centre": {
+  "made": "2026-12-20 08:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, centre view, There is a kiln here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 206035798,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:03",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, centre view, There is a kiln here",
+    "seed": 206035798,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_iznik-entrance": {
+  "made": "2026-12-20 08:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, entrance view, There is a clay here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1307951782,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:02",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, entrance view, There is a clay here",
+    "seed": 1307951782,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_iznik-view": {
+  "made": "2026-12-20 08:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, view view, There is a square tile here",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 427857143,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:03",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, view view, There is a square tile here",
+    "seed": 427857143,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_karagoz-centre": {
+  "made": "2026-12-20 08:05",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, centre view, There is a puppet here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1909718186,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:05",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, centre view, There is a puppet here",
+    "seed": 1909718186,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_karagoz-entrance": {
+  "made": "2026-12-20 08:04",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, entrance view, There is a screen here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 167563845,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:04",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, entrance view, There is a screen here",
+    "seed": 167563845,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_karagoz-view": {
+  "made": "2026-12-20 08:05",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, view view, There is an audience here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 574371688,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:05",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, view view, There is an audience here",
+    "seed": 574371688,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_ulu_cami-centre": {
   "made": "2026-12-20 05:51",
   "painter": "stabilityai/sd-turbo",
@@ -242,6 +431,69 @@
   "seed": 902780035,
   "title": "Ayasofya · Manzara"
  },
+ "turkish-pk-istanbul_ebru-centre": {
+  "made": "2026-12-20 07:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, centre view, There is a marbled picture here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 261342452,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 07:59",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, centre view, There is a marbled picture here",
+    "seed": 261342452,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_ebru-entrance": {
+  "made": "2026-12-20 07:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, entrance view, There is a drop here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1065327827,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 07:59",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, entrance view, There is a drop here",
+    "seed": 1065327827,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_ebru-view": {
+  "made": "2026-12-20 08:00",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, view view, There is a tulip here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 129782902,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:00",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, view view, There is a tulip here",
+    "seed": 129782902,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_historic-centre": {
   "made": "2026-12-20 05:29",
   "painter": "stabilityai/sd-turbo",
@@ -268,6 +520,69 @@
   "seconds": 30,
   "seed": 497701937,
   "title": "İstanbul'un Tarihi Alanları · Manzara"
+ },
+ "turkish-pk-istanbul_kahvehane-centre": {
+  "made": "2026-12-20 08:01",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, centre view, There is a cup here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1510753778,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:01",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, centre view, There is a cup here",
+    "seed": 1510753778,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_kahvehane-entrance": {
+  "made": "2026-12-20 08:01",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, entrance view, There is a coffee pot here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 582002365,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:01",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, entrance view, There is a coffee pot here",
+    "seed": 582002365,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_kahvehane-view": {
+  "made": "2026-12-20 08:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, view view, There is a conversation here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 639230766,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:02",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, view view, There is a conversation here",
+    "seed": 639230766,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-istanbul_suleymaniye-centre": {
   "made": "2026-12-20 05:49",
@@ -404,6 +719,69 @@
   "seed": 1983190781,
   "title": "Kul Şerif Camii ve Müjde Katedrali · Manzara"
  },
+ "turkish-pk-kazan_otag-centre": {
+  "made": "2026-12-20 08:11",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, centre view, There is a hearth here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 471722947,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:11",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, centre view, There is a hearth here",
+    "seed": 471722947,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kazan_otag-entrance": {
+  "made": "2026-12-20 08:11",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, entrance view, There is a felt here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 252523122,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:11",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, entrance view, There is a felt here",
+    "seed": 252523122,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kazan_otag-view": {
+  "made": "2026-12-20 08:12",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, view view, There is a smoke hole here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1831752325,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:12",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, view view, There is a smoke hole here",
+    "seed": 1831752325,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kocaeli_1999-centre": {
   "made": "2026-12-20 05:36",
   "painter": "stabilityai/sd-turbo",
@@ -457,6 +835,132 @@
   "seconds": 30,
   "seed": 1417479569,
   "title": "Alaeddin Camii · Manzara"
+ },
+ "turkish-pk-konya_catalhoyuk-centre": {
+  "made": "2026-12-20 08:08",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, centre view, There is a wall painting here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1421413238,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:08",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, centre view, There is a wall painting here",
+    "seed": 1421413238,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_catalhoyuk-entrance": {
+  "made": "2026-12-20 08:07",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, entrance view, There is a roof here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1997616149,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:07",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, entrance view, There is a roof here",
+    "seed": 1997616149,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_catalhoyuk-view": {
+  "made": "2026-12-20 08:08",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, view view, There is a mound here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 983049793,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:08",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, view view, There is a mound here",
+    "seed": 983049793,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_kilim-centre": {
+  "made": "2026-12-20 08:06",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, centre view, There is a loom here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 81122404,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Merkez",
+  "versions": [
+   {
+    "made": "2026-12-20 08:06",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, centre view, There is a loom here",
+    "seed": 81122404,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_kilim-entrance": {
+  "made": "2026-12-20 08:06",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, entrance view, There is a wool here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1108874068,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Giriş",
+  "versions": [
+   {
+    "made": "2026-12-20 08:06",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, entrance view, There is a wool here",
+    "seed": 1108874068,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_kilim-view": {
+  "made": "2026-12-20 08:07",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, view view, There is a motif here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 891625337,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Manzara",
+  "versions": [
+   {
+    "made": "2026-12-20 08:07",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, view view, There is a motif here",
+    "seed": 891625337,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-konya_mevlana-centre": {
   "made": "2026-12-20 05:33",
@@ -684,6 +1188,48 @@
   "title": "Ayasofya ve Süleymaniye – domes and minarets"
  },
  "turkish-st_tr_08": {
+  "made": "2026-12-20 07:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Ebru studio, the city on two seas, with paper marbling, trough, brush",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1920621885,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi – painting on water",
+  "versions": [
+   {
+    "made": "2026-12-20 07:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Ebru studio, the city on two seas, with paper marbling, trough, brush",
+    "seed": 1920621885,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_09": {
+  "made": "2026-12-20 07:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Coffeehouse, the city on two seas, with coffeehouse, small cup, foam",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 741125885,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane – a cup and forty years of friendship",
+  "versions": [
+   {
+    "made": "2026-12-20 07:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Coffeehouse, the city on two seas, with coffeehouse, small cup, foam",
+    "seed": 741125885,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_10": {
   "made": "2026-12-20 05:06",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Gulf of İzmit, work and rebuilding, with factory, worker, salary, wages",
@@ -692,7 +1238,7 @@
   "seed": 1920621885,
   "title": "İzmit Körfezi – Gulf of İzmit"
  },
- "turkish-st_tr_09": {
+ "turkish-st_tr_11": {
   "made": "2026-12-20 05:07",
   "painter": "stabilityai/sd-turbo",
   "prompt": "After the earthquake, work and rebuilding, with earthquake, help, to rescue, to save",
@@ -701,7 +1247,7 @@
   "seed": 741125885,
   "title": "Depremden sonra – After the earthquake (1999)"
  },
- "turkish-st_tr_10": {
+ "turkish-st_tr_12": {
   "made": "2026-12-20 05:07",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Konuralp, an old city and a new province, with ancient, theatre, column, pillar",
@@ -710,7 +1256,7 @@
   "seed": 1398231775,
   "title": "Konuralp – Prusias ad Hypium"
  },
- "turkish-st_tr_11": {
+ "turkish-st_tr_13": {
   "made": "2026-12-20 05:08",
   "painter": "stabilityai/sd-turbo",
   "prompt": "The new province, an old city and a new province, with province, district, town hall, municipality",
@@ -719,7 +1265,7 @@
   "seed": 1391,
   "title": "Yeni il – The new province"
  },
- "turkish-st_tr_12": {
+ "turkish-st_tr_14": {
   "made": "2026-12-20 05:08",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Hamam, silk, mountain and kitchen, with head, finger, ear",
@@ -728,7 +1274,7 @@
   "seed": 1639085896,
   "title": "Hamam – Bathhouse"
  },
- "turkish-st_tr_13": {
+ "turkish-st_tr_15": {
   "made": "2026-12-20 05:09",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Koza Han, silk, mountain and kitchen, with silk, dress, clothes, shirt",
@@ -737,7 +1283,7 @@
   "seed": 1448541103,
   "title": "Koza Han – the Silk Inn"
  },
- "turkish-st_tr_14": {
+ "turkish-st_tr_16": {
   "made": "2026-12-20 05:09",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Uludağ, silk, mountain and kitchen, with mountain, tree, forest",
@@ -746,7 +1292,7 @@
   "seed": 427221600,
   "title": "Uludağ – the Great Mountain"
  },
- "turkish-st_tr_15": {
+ "turkish-st_tr_17": {
   "made": "2026-12-20 05:10",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Cumalıkızık lane, silk, mountain and kitchen, with weather, rain, snow",
@@ -755,7 +1301,7 @@
   "seed": 1871735868,
   "title": "Cumalıkızık sokağı – Cumalıkızık lane"
  },
- "turkish-st_tr_16": {
+ "turkish-st_tr_18": {
   "made": "2026-12-20 05:10",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Village yard, silk, mountain and kitchen, with cat, dog, donkey",
@@ -764,7 +1310,7 @@
   "seed": 203383106,
   "title": "Köy avlusu – Village yard"
  },
- "turkish-st_tr_17": {
+ "turkish-st_tr_19": {
   "made": "2026-12-20 05:10",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Kitchen, silk, mountain and kitchen, with bread, water, meat",
@@ -773,7 +1319,7 @@
   "seed": 1286977518,
   "title": "Mutfak – Kitchen"
  },
- "turkish-st_tr_18": {
+ "turkish-st_tr_20": {
   "made": "2026-12-20 05:11",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Ulu Cami, silk, mountain and kitchen, with calligraphy, carpet, imam",
@@ -782,7 +1328,49 @@
   "seed": 1821214696,
   "title": "Ulu Cami – the Great Mosque of twenty domes"
  },
- "turkish-st_tr_19": {
+ "turkish-st_tr_21": {
+  "made": "2026-12-20 07:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İznik tile kiln, silk, mountain and kitchen, with kiln, oven, glaze, clay",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1446482655,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını – the blue tulip",
+  "versions": [
+   {
+    "made": "2026-12-20 07:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İznik tile kiln, silk, mountain and kitchen, with kiln, oven, glaze, clay",
+    "seed": 1446482655,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_22": {
+  "made": "2026-12-20 07:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Karagöz shadow theatre, silk, mountain and kitchen, with puppet, curtain, screen, joke",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1532288829,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz ve Hacivat – shadows on the screen",
+  "versions": [
+   {
+    "made": "2026-12-20 07:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Karagöz shadow theatre, silk, mountain and kitchen, with puppet, curtain, screen, joke",
+    "seed": 1532288829,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_23": {
   "made": "2026-12-20 05:11",
   "painter": "stabilityai/sd-turbo",
   "prompt": "The wooden horse, Troy, the story city, with legend, story, wood",
@@ -791,7 +1379,7 @@
   "seed": 764736410,
   "title": "Tahta at – The wooden horse"
  },
- "turkish-st_tr_20": {
+ "turkish-st_tr_24": {
   "made": "2026-12-20 05:12",
   "painter": "stabilityai/sd-turbo",
   "prompt": "The ruins, Troy, the story city, with old, new, history",
@@ -800,7 +1388,7 @@
   "seed": 1636750165,
   "title": "Kalıntılar – The ruins"
  },
- "turkish-st_tr_21": {
+ "turkish-st_tr_25": {
   "made": "2026-12-20 05:12",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Konak Clock Tower, clock, seaside and market, with hour, minute, half",
@@ -809,7 +1397,7 @@
   "seed": 1446482655,
   "title": "Konak Saat Kulesi – Konak Clock Tower"
  },
- "turkish-st_tr_22": {
+ "turkish-st_tr_26": {
   "made": "2026-12-20 05:13",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Kordon, clock, seaside and market, with a walk, a stroll, sunset, bicycle",
@@ -818,7 +1406,7 @@
   "seed": 1532288829,
   "title": "Kordon – the seaside promenade"
  },
- "turkish-st_tr_23": {
+ "turkish-st_tr_27": {
   "made": "2026-12-20 05:13",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Kemeraltı, clock, seaside and market, with shop, seller, customer",
@@ -827,7 +1415,7 @@
   "seed": 1092779274,
   "title": "Kemeraltı Çarşısı – Kemeraltı market"
  },
- "turkish-st_tr_24": {
+ "turkish-st_tr_28": {
   "made": "2026-12-20 05:14",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Three houses of Kemeraltı, clock, seaside and market, with synagogue, rabbi, priest",
@@ -836,7 +1424,7 @@
   "seed": 779829773,
   "title": "Kemeraltı – mosque, synagogue and church"
  },
- "turkish-st_tr_25": {
+ "turkish-st_tr_29": {
   "made": "2026-12-20 05:14",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Rose garden, heart and road, with peace, peace of mind, calm, love",
@@ -845,7 +1433,7 @@
   "seed": 209143443,
   "title": "Gül bahçesi – Rose garden"
  },
- "turkish-st_tr_26": {
+ "turkish-st_tr_30": {
   "made": "2026-12-20 05:15",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Sema hall, heart and road, with happy, sad, tired",
@@ -854,7 +1442,7 @@
   "seed": 287309303,
   "title": "Semahane – the hall of the turning"
  },
- "turkish-st_tr_27": {
+ "turkish-st_tr_31": {
   "made": "2026-12-20 05:15",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Caravan road, heart and road, with to go, to come, to walk",
@@ -863,7 +1451,7 @@
   "seed": 1367610183,
   "title": "Kervan yolu – Caravan road"
  },
- "turkish-st_tr_28": {
+ "turkish-st_tr_32": {
   "made": "2026-12-20 05:16",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Daily life, heart and road, with to eat, to drink, to sleep",
@@ -872,7 +1460,7 @@
   "seed": 1456568658,
   "title": "Gündelik hayat – Daily life"
  },
- "turkish-st_tr_29": {
+ "turkish-st_tr_33": {
   "made": "2026-12-20 05:16",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Reading room, heart and road, with to know, to think, to understand",
@@ -881,7 +1469,7 @@
   "seed": 1992192039,
   "title": "Okuma odası – Reading room"
  },
- "turkish-st_tr_30": {
+ "turkish-st_tr_34": {
   "made": "2026-12-20 05:16",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Joining words, heart and road, with and, but, because",
@@ -890,7 +1478,7 @@
   "seed": 1364643535,
   "title": "Bağlaçlar – Joining words"
  },
- "turkish-st_tr_31": {
+ "turkish-st_tr_35": {
   "made": "2026-12-20 05:17",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Alaeddin Hill, heart and road, with dervish, reed flute, whirling ceremony",
@@ -899,7 +1487,70 @@
   "seed": 1909898956,
   "title": "Alaeddin Tepesi – the dervish and the reed flute"
  },
- "turkish-st_tr_32": {
+ "turkish-st_tr_36": {
+  "made": "2026-12-20 07:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kilim loom, heart and road, with loom, thread, yarn, knot",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 372439860,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı – hands on hips",
+  "versions": [
+   {
+    "made": "2026-12-20 07:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kilim loom, heart and road, with loom, thread, yarn, knot",
+    "seed": 372439860,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_37": {
+  "made": "2026-12-20 07:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük, heart and road, with mound, roof, bull",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1455295822,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük – a town of roofs and ladders",
+  "versions": [
+   {
+    "made": "2026-12-20 07:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük, heart and road, with mound, roof, bull",
+    "seed": 1455295822,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_38": {
+  "made": "2026-12-20 07:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hoca in Akşehir, heart and road, with short funny story, anecdote, quilted turban, cooking pot",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 320476181,
+  "shown": 1,
+  "steps": 1,
+  "title": "Akşehir – Nasreddin Hoca's laugh",
+  "versions": [
+   {
+    "made": "2026-12-20 07:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hoca in Akşehir, heart and road, with short funny story, anecdote, quilted turban, cooking pot",
+    "seed": 320476181,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_39": {
   "made": "2026-12-20 05:17",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Family table, home and family, with mother, father, brother, sister",
@@ -908,7 +1559,7 @@
   "seed": 1437855168,
   "title": "Aile sofrası – Family table"
  },
- "turkish-st_tr_33": {
+ "turkish-st_tr_40": {
   "made": "2026-12-20 05:18",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Apartment, home and family, with house, home, room, kitchen",
@@ -917,7 +1568,7 @@
   "seed": 1917453877,
   "title": "Apartman dairesi – Apartment"
  },
- "turkish-st_tr_34": {
+ "turkish-st_tr_41": {
   "made": "2026-12-20 05:18",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Kızılay clock, home and family, with Monday, Tuesday, Wednesday",
@@ -926,7 +1577,7 @@
   "seed": 488828915,
   "title": "Kızılay saati – Kızılay clock"
  },
- "turkish-st_tr_35": {
+ "turkish-st_tr_42": {
   "made": "2026-12-20 05:19",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Steppe seasons, home and family, with spring, summer, autumn",
@@ -935,7 +1586,7 @@
   "seed": 1201215319,
   "title": "Bozkır mevsimleri – Steppe seasons"
  },
- "turkish-st_tr_36": {
+ "turkish-st_tr_43": {
   "made": "2026-12-20 05:19",
   "painter": "stabilityai/sd-turbo",
   "prompt": "University gate, home and family, with school, teacher, student",
@@ -944,7 +1595,7 @@
   "seed": 372439860,
   "title": "Üniversite kapısı – University gate"
  },
- "turkish-st_tr_37": {
+ "turkish-st_tr_44": {
   "made": "2026-12-20 05:20",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Little words, home and family, with I, you, he, she, it",
@@ -953,7 +1604,7 @@
   "seed": 1455295822,
   "title": "Küçük kelimeler – Little words"
  },
- "turkish-st_tr_38": {
+ "turkish-st_tr_45": {
   "made": "2026-12-20 05:20",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Hacı Bayram and the Temple of Augustus, home and family, with temple, inscription, emperor",
@@ -962,7 +1613,7 @@
   "seed": 320476181,
   "title": "Hacı Bayram – a mosque beside a Roman temple"
  },
- "turkish-st_tr_39": {
+ "turkish-st_tr_46": {
   "made": "2026-12-20 05:21",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Hasankeyf, Hasankeyf and many tongues, with dam, cave, to carry, to move",
@@ -971,7 +1622,7 @@
   "seed": 111123598,
   "title": "Hasankeyf – the old town on the Tigris (Dicle)"
  },
- "turkish-st_tr_40": {
+ "turkish-st_tr_47": {
   "made": "2026-12-20 05:21",
   "painter": "stabilityai/sd-turbo",
   "prompt": "The guest room, Hasankeyf and many tongues, with oil, petroleum, Turkish, Kurdish",
@@ -980,7 +1631,7 @@
   "seed": 1520296453,
   "title": "Misafir odası – The guest room"
  },
- "turkish-st_tr_41": {
+ "turkish-st_tr_48": {
   "made": "2026-12-20 05:22",
   "painter": "stabilityai/sd-turbo",
   "prompt": "The mountain, one mountain, many names, with summit, glacier, height",
@@ -989,7 +1640,7 @@
   "seed": 685309753,
   "title": "Ağrı Dağı – Mount Ararat (Masis, Çiyayê Agirî)"
  },
- "turkish-st_tr_42": {
+ "turkish-st_tr_49": {
   "made": "2026-12-20 05:22",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Song station, one mountain, many names, with song, folk song, voice",
@@ -998,7 +1649,7 @@
   "seed": 1828263953,
   "title": "Şarkı durağı – Song station"
  },
- "turkish-st_tr_43": {
+ "turkish-st_tr_50": {
   "made": "2026-12-20 05:23",
   "painter": "stabilityai/sd-turbo",
   "prompt": "İshak Paşa Palace, one mountain, many names, with palace, private family quarters, throne",
@@ -1007,7 +1658,7 @@
   "seed": 1272443349,
   "title": "İshak Paşa Sarayı – the palace below Ararat"
  },
- "turkish-st_tr_44": {
+ "turkish-st_tr_51": {
   "made": "2026-12-20 05:23",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Highland pasture, Black Sea green, with high summer pasture, fog, hazelnut",
@@ -1016,7 +1667,7 @@
   "seed": 1371458595,
   "title": "Yayla – Highland pasture"
  },
- "turkish-st_tr_45": {
+ "turkish-st_tr_52": {
   "made": "2026-12-20 05:24",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Sümela, Black Sea green, with monastery, rock, cliff face, cliff, precipice",
@@ -1025,7 +1676,7 @@
   "seed": 1679699167,
   "title": "Sümela Manastırı – Sümela Monastery"
  },
- "turkish-st_tr_46": {
+ "turkish-st_tr_53": {
   "made": "2026-12-20 05:24",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Ayasofya of Trabzon, Black Sea green, with fresco, bell, cross",
@@ -1034,7 +1685,7 @@
   "seed": 286165075,
   "title": "Trabzon Ayasofyası – frescoes by the sea"
  },
- "turkish-st_tr_47": {
+ "turkish-st_tr_54": {
   "made": "2026-12-20 05:25",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Twin words, across the sea to Tatar Mind, with road, way, girl, star",
@@ -1043,7 +1694,7 @@
   "seed": 1214296225,
   "title": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)"
  },
- "turkish-st_tr_48": {
+ "turkish-st_tr_55": {
   "made": "2026-12-20 05:25",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Twin numbers, across the sea to Tatar Mind, with twenty, thirty, forty",
@@ -1052,7 +1703,7 @@
   "seed": 959033124,
   "title": "İkiz sayılar – Twin numbers"
  },
- "turkish-st_tr_49": {
+ "turkish-st_tr_56": {
   "made": "2026-12-20 05:26",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Kul Şerif and the Cathedral, across the sea to Tatar Mind, with cathedral, side by side, unity",
@@ -1061,7 +1712,28 @@
   "seed": 336817106,
   "title": "Kul Şerif ve Katedral – side by side in the Kremlin"
  },
- "turkish-st_tr_50": {
+ "turkish-st_tr_57": {
+  "made": "2026-12-20 07:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Felt yurt, across the sea to Tatar Mind, with felt, large tent, nomad",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 690981951,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ – the felt tent of the Turkic peoples",
+  "versions": [
+   {
+    "made": "2026-12-20 07:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Felt yurt, across the sea to Tatar Mind, with felt, large tent, nomad",
+    "seed": 690981951,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-st_tr_58": {
   "made": "2026-12-20 05:26",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Fortress and prison museum, the harbour of peace, with fortress, city wall, tower",
@@ -1070,7 +1742,7 @@
   "seed": 1982397013,
   "title": "Sinop Kalesi – from prison to museum"
  },
- "turkish-st_tr_51": {
+ "turkish-st_tr_59": {
   "made": "2026-12-20 05:27",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Diogenes' barrel, the harbour of peace, with barrel, lantern, simple, plain",
@@ -1079,7 +1751,7 @@
   "seed": 265557151,
   "title": "Diyojen'in fıçısı – Diogenes' barrel"
  },
- "turkish-st_tr_52": {
+ "turkish-st_tr_60": {
   "made": "2026-12-20 05:27",
   "painter": "stabilityai/sd-turbo",
   "prompt": "The lighthouse, the harbour of peace, with lighthouse, light, darkness",
@@ -1088,7 +1760,7 @@
   "seed": 170357273,
   "title": "Deniz feneri – The lighthouse"
  },
- "turkish-st_tr_53": {
+ "turkish-st_tr_61": {
   "made": "2026-12-20 05:28",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Harbour of peace, the harbour of peace, with peace, reconciliation, agreement, to forgive",

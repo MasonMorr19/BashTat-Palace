@@ -216,6 +216,181 @@
      "sentence_en": "There is a tower here."
     }
    ]
+  },
+  {
+   "id": "kazan_ichigi",
+   "locus": "Landmarks",
+   "name": "Итек остаханәсе",
+   "en": "An ichigi (leather-mosaic boot) workshop",
+   "kind": "workshop",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Tatar ichigi are soft boots of coloured leather pieces stitched into flower patterns.",
+    "Leather mosaic is a living Tatar craft in Kazan."
+   ],
+   "sources": [
+    "https://artsandculture.google.com/asset/ichigi-boots-unknown/BwEnSPjAcrhJSw",
+    "https://uniqueleathermosaic.com/art-of-leather-mosaic/"
+   ],
+   "unsure": "Tatar name of the workshop made by us; читек not yet in our dictionary",
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "күн",
+     "en": "leather",
+     "sentence": "Монда күн бар.",
+     "sentence_en": "There is leather here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "итек",
+     "en": "boot",
+     "sentence": "Монда итек бар.",
+     "sentence_en": "There is a boot here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "чәчәк",
+     "en": "flower",
+     "sentence": "Монда чәчәк бар.",
+     "sentence_en": "There is a flower here."
+    }
+   ]
+  },
+  {
+   "id": "kazan_shamail",
+   "locus": "Landmarks",
+   "name": "Шамаил",
+   "en": "Shamail: calligraphy pictures",
+   "kind": "art",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Shamail are Tatar pictures of Arabic-script calligraphy, often painted on the back of glass.",
+    "They hung in homes as blessings; exhibitions in Kazan and Moscow have shown them."
+   ],
+   "sources": [
+    "https://mardjani.ru/en/node/147",
+    "https://tatarstan.ru/eng/index.htm/news/2011756.htm"
+   ],
+   "unsure": "one source each for the glass technique and the home use",
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "хәреф",
+     "en": "letter",
+     "sentence": "Монда хәреф бар.",
+     "sentence_en": "There is a letter here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "төс",
+     "en": "colour",
+     "sentence": "Монда төс бар.",
+     "sentence_en": "There is colour here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "язу",
+     "en": "writing",
+     "sentence": "Монда язу бар.",
+     "sentence_en": "There is writing here."
+    }
+   ]
+  },
+  {
+   "id": "sabantuy_field",
+   "locus": "Nature",
+   "name": "Сабантуй мәйданы",
+   "en": "The Sabantuy field",
+   "kind": "festival",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Sabantuy is the Tatar (and Bashkir) festival of the plough, held in summer after sowing.",
+    "Games include көрәш wrestling, the egg-and-spoon race and the sack fight on a pole."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sabantuy",
+    "https://www.themoscowtimes.com/2019/07/08/russia-celebrates-the-ancient-tatar-festival-of-sabantui-a66317"
+   ],
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "кашык",
+     "en": "spoon",
+     "sentence": "Монда кашык бар.",
+     "sentence_en": "There is a spoon here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "йомырка",
+     "en": "egg",
+     "sentence": "Монда йомырка бар.",
+     "sentence_en": "There is an egg here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "көрәш",
+     "en": "wrestling",
+     "sentence": "Монда көрәш бар.",
+     "sentence_en": "There is wrestling here."
+    }
+   ]
+  },
+  {
+   "id": "tukay_shurale",
+   "locus": "Nature",
+   "name": "Шүрәле урманы",
+   "en": "The forest of Tukay's Shurale",
+   "kind": "forest (poem)",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Şüräle is a forest spirit of Tatar folklore, made famous by Gabdulla Tukay's poem.",
+    "In the poem a woodcutter tricks Shurale, whose fingers get stuck in a split log."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C5%9E%C3%BCr%C3%A4le",
+    "https://kitaphane.tatarstan.ru/eng/tuk_5.htm"
+   ],
+   "unsure": "a forest of the poem, not one mapped place",
+   "rooms": [
+    {
+     "room": "Керү",
+     "room_en": "Entrance",
+     "word": "урман",
+     "en": "forest",
+     "sentence": "Монда урман бар.",
+     "sentence_en": "There is a forest here."
+    },
+    {
+     "room": "Үзәк",
+     "room_en": "Centre",
+     "word": "шигырь",
+     "en": "poem",
+     "sentence": "Монда шигырь бар.",
+     "sentence_en": "There is a poem here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "бармак",
+     "en": "finger",
+     "sentence": "Монда бармак бар.",
+     "sentence_en": "There is a finger here."
+    }
+   ]
   }
  ]
 }

@@ -26,6 +26,69 @@
   "seed": 1351592277,
   "title": "Ирәмәл · Күренеш"
  },
+ "bashkir-pk-bizhbulyak_tirma-centre": {
+  "made": "2026-12-20 07:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A felt yurt, centre view, There is a hearth here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 9878128,
+  "shown": 1,
+  "steps": 1,
+  "title": "Тирмә · Үҙәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:45",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A felt yurt, centre view, There is a hearth here",
+    "seed": 9878128,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-bizhbulyak_tirma-entrance": {
+  "made": "2026-12-20 07:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A felt yurt, entrance view, There is felt here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1366929170,
+  "shown": 1,
+  "steps": 1,
+  "title": "Тирмә · Инеү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:45",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A felt yurt, entrance view, There is felt here",
+    "seed": 1366929170,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-bizhbulyak_tirma-view": {
+  "made": "2026-12-20 07:46",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A felt yurt, view view, There is a rug here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1715530948,
+  "shown": 1,
+  "steps": 1,
+  "title": "Тирмә · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:46",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A felt yurt, view view, There is a rug here",
+    "seed": 1715530948,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-shihan_toratau-centre": {
   "made": "2026-12-20 04:28",
   "painter": "stabilityai/sd-turbo",
@@ -134,6 +197,132 @@
   "seed": 212333643,
   "title": "Шүлгәнташ мәмерйәһе · Күренеш"
  },
+ "bashkir-pk-ufa_kurai-centre": {
+  "made": "2026-12-20 07:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kurai maker's workshop, centre view, There is a melody here",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1251879876,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ҡурай оҫтаханаһы · Үҙәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kurai maker's workshop, centre view, There is a melody here",
+    "seed": 1251879876,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_kurai-entrance": {
+  "made": "2026-12-20 07:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kurai maker's workshop, entrance view, There is a kurai here",
+  "reroll": 0,
+  "seconds": 90,
+  "seed": 1864132203,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ҡурай оҫтаханаһы · Инеү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kurai maker's workshop, entrance view, There is a kurai here",
+    "seed": 1864132203,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_kurai-view": {
+  "made": "2026-12-20 07:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kurai maker's workshop, view view, There is a song here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1794363904,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ҡурай оҫтаханаһы · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kurai maker's workshop, view view, There is a song here",
+    "seed": 1794363904,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_museum_silver-centre": {
+  "made": "2026-12-20 07:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "National Museum: silver and coral ornaments, centre view, There is coral here",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1719168728,
+  "shown": 1,
+  "steps": 1,
+  "title": "Милли музей: көмөш һәм мәрйен · Үҙәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "National Museum: silver and coral ornaments, centre view, There is coral here",
+    "seed": 1719168728,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_museum_silver-entrance": {
+  "made": "2026-12-20 07:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "National Museum: silver and coral ornaments, entrance view, There is a silver coin here",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 22819966,
+  "shown": 1,
+  "steps": 1,
+  "title": "Милли музей: көмөш һәм мәрйен · Инеү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "National Museum: silver and coral ornaments, entrance view, There is a silver coin here",
+    "seed": 22819966,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_museum_silver-view": {
+  "made": "2026-12-20 07:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "National Museum: silver and coral ornaments, view view, There is silver here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 765524156,
+  "shown": 1,
+  "steps": 1,
+  "title": "Милли музей: көмөш һәм мәрйен · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:44",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "National Museum: silver and coral ornaments, view view, There is silver here",
+    "seed": 765524156,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-ufa_salawat-centre": {
   "made": "2026-12-20 04:25",
   "painter": "stabilityai/sd-turbo",
@@ -214,6 +403,69 @@
   "seconds": 34,
   "seed": 1280472422,
   "title": "Ямантау түбәһе · Күренеш"
+ },
+ "bashkir-pk-yamantau_uraltau-centre": {
+  "made": "2026-12-20 07:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ural range of the Ural-batyr epic, centre view, There is a hero here",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1626227647,
+  "shown": 1,
+  "steps": 1,
+  "title": "Уралтау: Урал батыр · Үҙәк",
+  "versions": [
+   {
+    "made": "2026-12-20 07:47",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Ural range of the Ural-batyr epic, centre view, There is a hero here",
+    "seed": 1626227647,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-yamantau_uraltau-entrance": {
+  "made": "2026-12-20 07:46",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ural range of the Ural-batyr epic, entrance view, There is a storyteller here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 334997198,
+  "shown": 1,
+  "steps": 1,
+  "title": "Уралтау: Урал батыр · Инеү",
+  "versions": [
+   {
+    "made": "2026-12-20 07:46",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Ural range of the Ural-batyr epic, entrance view, There is a storyteller here",
+    "seed": 334997198,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-yamantau_uraltau-view": {
+  "made": "2026-12-20 07:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ural range of the Ural-batyr epic, view view, There is a spring here",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 1661496956,
+  "shown": 1,
+  "steps": 1,
+  "title": "Уралтау: Урал батыр · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 07:47",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Ural range of the Ural-batyr epic, view view, There is a spring here",
+    "seed": 1661496956,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-station_beloretsk_1": {
   "made": "2026-12-20 04:20",
