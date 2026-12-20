@@ -214,3 +214,7 @@ img.pic.small { width: 120px; max-width: 120px; margin: 0 0 6px; border-radius: 
 .pager .pgbox { width: 4.5em; font-size: 1rem; padding: 4px 6px; border-radius: 8px; border: 1px solid #c9bfa8; text-align: center; }
 /* Turkish Mind (Gül): rose red into Aegean blue */
 body.turkish { --accent:#a3203a; --accent2:#1f5f8b; }
+.picbox { position: relative; display: inline-block; max-width: 520px; width: 100%; }
+.picbox .rot { position: absolute; right: 8px; top: 8px; padding: 4px 9px; opacity: .85; }
+.picbox:has(img.small) { width: 120px; }
+.picbox:has(img.small) .rot { right: 2px; top: 2px; padding: 1px 5px; font-size: 12px; }
