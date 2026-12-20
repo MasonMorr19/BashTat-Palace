@@ -74,7 +74,7 @@ class TurkishMind(unittest.TestCase):
     def test_pook(self):
         d = load("pook.json")
         loci = set(load("loci.json"))
-        self.assertEqual(len(d["pook"]), 13)
+        self.assertGreaterEqual(len(d["pook"]), 23)
         self.assertEqual([x["id"] for x in d["pook"] if x.get("special")], ["sinop_harbour"])
         for x in d["pook"]:
             self.assertIn(x["locus"], loci, x["id"])

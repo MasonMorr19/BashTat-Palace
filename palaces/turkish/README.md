@@ -4,7 +4,7 @@ Turkish joins Bashkort Mind and Tatar Mind in the same app. Pick **🌹 Turkish 
 
 ## The walk
 
-Thirteen loci, 44 stations, 440 words. Each station has an opening and a closing line. The walk goes round
+Thirteen loci, 53 stations, 530 words. Each station has an opening and a closing line. The walk goes round
 Türkiye, crosses the Black Sea to Kazan (Tatar Mind) and comes home to **Sinop, the harbour of peace**, where it
 ends on the word *gül* (rose).
 
@@ -33,7 +33,7 @@ Open `Türkiye Vault/` in Obsidian as a vault and start at **00 Gül**. It works
 
 | Folder | One note per | What you can edit |
 |---|---|---|
-| `words/` | word (440) | Properties: english, pos, station, tatar, note |
+| `words/` | word (530) | Properties: english, pos, station, tatar, note |
 | `loci/` | locus (13), named by walk number | walk order, stations, opening and closing lines, the word order in each station |
 | `pook/` | real place (13) | facts, sources, rooms |
 | `songs/` | song or poet-singer | title, singer, writer, summary, sources (never full lyrics) |
@@ -72,7 +72,7 @@ our own one-line summary, the palace words it uses and its sources. **Never full
 
 ## Tatar twins
 
-290 of the 440 words show their Tatar equivalent ("In Tatar: …"). A twin typed in a word note's `tatar` Property must be found in our Tatar data or in Apertium; otherwise the build stops. Where Apertium gives exactly one
+309 of the 530 words show their Tatar equivalent ("In Tatar: …"). A twin typed in a word note's `tatar` Property must be found in our Tatar data or in Apertium; otherwise the build stops. Where Apertium gives exactly one
 Tatar word, it is used automatically. These are machine-translation pairs, so a twin is a *likely* equivalent:
 some are true cognates (kız / кыз, yol / юл), some are only translations (çorap / оек). `-` in the twin column means
 "no twin" (used where Apertium's guess was wrong).
@@ -95,3 +95,11 @@ some are true cognates (kız / кыз, yol / юл), some are only translations (
 ## Open words and sentences
 
 `tools/import_open.py` now reads Turkish too: Wiktionary via kaikki.org (`kaikki/turkish.jsonl`), Tatoeba (`tatoeba/tur_sentences.tsv`; the 12,000 shortest lines with a palace word first) and FLORES+ `tur_Latn` with its Tatar twin. The files are downloaded on the PC into `open_data/`.
+
+## Landmarks: houses of worship and their words (20 December 2026)
+
+Nine new stations add 90 words for the buildings people pray, rest and meet in, each tied to a pook place:
+Ayasofya and Süleymaniye (İstanbul), Bursa Ulu Cami, the three houses of Kemeraltı (mosque, synagogue and church, İzmir),
+Alaeddin Tepesi and the Mevlevi words (Konya), Hacı Bayram beside the Temple of Augustus (Ankara), İshak Paşa Sarayı (Ağrı),
+Trabzon Ayasofyası, Kul Şerif beside the Annunciation Cathedral (Kazan) and Sinop Kalesi, a prison that became a museum.
+Places with only one source are marked "unsure"; places with a conquest history end on a peace word.

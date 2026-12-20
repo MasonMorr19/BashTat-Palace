@@ -567,6 +567,434 @@
      "sentence_en": "There is peace here."
     }
    ]
+  },
+  {
+   "id": "istanbul_ayasofya",
+   "locus": "Istanbul",
+   "name": "Ayasofya",
+   "en": "Hagia Sophia",
+   "kind": "mosque, once a church",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Built as a church in 537 under Emperor Justinian I.",
+    "A mosque from 1453, a museum from 1935, and a mosque again since 2020."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "https://whc.unesco.org/en/list/356/"
+   ],
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "avlu",
+     "en": "courtyard",
+     "sentence": "Burada avlu var.",
+     "sentence_en": "There is a courtyard here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "kubbe",
+     "en": "dome",
+     "sentence": "Burada kubbe var.",
+     "sentence_en": "There is a dome here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "barış",
+     "en": "peace",
+     "sentence": "Burada barış var.",
+     "sentence_en": "There is peace here."
+    }
+   ]
+  },
+  {
+   "id": "istanbul_suleymaniye",
+   "locus": "Istanbul",
+   "name": "Süleymaniye Camii",
+   "en": "Süleymaniye Mosque",
+   "kind": "mosque",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Built from 1550 to 1557 by the architect Mimar Sinan for Sultan Süleyman.",
+    "It stands on one of Istanbul's hills above the Golden Horn."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque",
+    "https://whc.unesco.org/en/list/356/"
+   ],
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "şadırvan",
+     "en": "ablution fountain",
+     "sentence": "Burada şadırvan var.",
+     "sentence_en": "There is a ablution fountain here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "mihrap",
+     "en": "prayer niche",
+     "sentence": "Burada mihrap var.",
+     "sentence_en": "There is a prayer niche here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "minare",
+     "en": "minaret",
+     "sentence": "Burada minare var.",
+     "sentence_en": "There is a minaret here."
+    }
+   ]
+  },
+  {
+   "id": "bursa_ulu_cami",
+   "locus": "Bursa",
+   "name": "Ulu Cami",
+   "en": "Grand Mosque of Bursa",
+   "kind": "mosque",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Built from 1396 to 1399; its roof has twenty domes.",
+    "Its walls carry many large calligraphy panels."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Mosque_of_Bursa",
+    "https://whc.unesco.org/en/list/1452/"
+   ],
+   "unsure": "the calligraphy detail is from one source so far",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "çeşme",
+     "en": "fountain",
+     "sentence": "Burada çeşme var.",
+     "sentence_en": "There is a fountain here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "halı",
+     "en": "carpet",
+     "sentence": "Burada halı var.",
+     "sentence_en": "There is a carpet here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "hat",
+     "en": "calligraphy",
+     "sentence": "Burada hat var.",
+     "sentence_en": "There is a calligraphy here."
+    }
+   ]
+  },
+  {
+   "id": "izmir_st_polycarp",
+   "locus": "Izmir",
+   "name": "Sen Polikarp Kilisesi",
+   "en": "Church of St. Polycarp",
+   "kind": "church",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Built in 1625, it is said to be the oldest church in İzmir.",
+    "İzmir's old Kemeraltı market also has synagogues and mosques a few streets apart."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_St._Polycarp"
+   ],
+   "unsure": "one source so far for both facts",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "şamdan",
+     "en": "candlestick",
+     "sentence": "Burada şamdan var.",
+     "sentence_en": "There is a candlestick here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "ilahi",
+     "en": "hymn",
+     "sentence": "Burada ilahi var.",
+     "sentence_en": "There is a hymn here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "hoşgörü",
+     "en": "tolerance",
+     "sentence": "Burada hoşgörü var.",
+     "sentence_en": "There is tolerance here."
+    }
+   ]
+  },
+  {
+   "id": "konya_alaeddin",
+   "locus": "Konya",
+   "name": "Alaeddin Camii",
+   "en": "Alaeddin Mosque",
+   "kind": "mosque",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A Seljuk mosque on Alaeddin Hill in the middle of Konya, finished around 1220 under Sultan Kayqubad I."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al%C3%A2eddin_Mosque"
+   ],
+   "unsure": "one source so far",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "tekke",
+     "en": "dervish lodge",
+     "sentence": "Burada tekke var.",
+     "sentence_en": "There is a dervish lodge here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "ney",
+     "en": "reed flute",
+     "sentence": "Burada ney var.",
+     "sentence_en": "There is a reed flute here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "sema",
+     "en": "whirling ceremony",
+     "sentence": "Burada sema var.",
+     "sentence_en": "There is a whirling ceremony here."
+    }
+   ]
+  },
+  {
+   "id": "ankara_haci_bayram",
+   "locus": "Ankara",
+   "name": "Hacı Bayram Camii ve Augustus Tapınağı",
+   "en": "Hacı Bayram Mosque and the Temple of Augustus",
+   "kind": "mosque and Roman temple",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "The 15th-century Hacı Bayram Mosque stands right beside the Roman Temple of Augustus.",
+    "The temple walls carry Augustus's account of his deeds, in Latin and in Greek."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hac%C4%B1_Bayram_Mosque",
+    "https://en.wikipedia.org/wiki/Temple_of_Augustus_in_Ankara"
+   ],
+   "unsure": "both sources are Wikipedia articles: check one more",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "tapınak",
+     "en": "temple",
+     "sentence": "Burada tapınak var.",
+     "sentence_en": "There is a temple here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "yazıt",
+     "en": "inscription",
+     "sentence": "Burada yazıt var.",
+     "sentence_en": "There is a inscription here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "ziyaretçi",
+     "en": "visitor",
+     "sentence": "Burada ziyaretçi var.",
+     "sentence_en": "There is a visitor here."
+    }
+   ]
+  },
+  {
+   "id": "agri_ishak_pasa",
+   "locus": "Agri",
+   "name": "İshak Paşa Sarayı",
+   "en": "İshak Paşa Palace",
+   "kind": "palace",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Built between 1685 and 1784 on a hillside near Doğubayazıt, below Mount Ararat."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C4%B0shak_Pasha_Palace"
+   ],
+   "unsure": "one source so far",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "kemer",
+     "en": "arch",
+     "sentence": "Burada kemer var.",
+     "sentence_en": "There is a arch here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "divan",
+     "en": "council hall",
+     "sentence": "Burada divan var.",
+     "sentence_en": "There is a council hall here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "konuk",
+     "en": "guest",
+     "sentence": "Burada konuk var.",
+     "sentence_en": "There is a guest here."
+    }
+   ]
+  },
+  {
+   "id": "trabzon_ayasofya",
+   "locus": "Trabzon",
+   "name": "Trabzon Ayasofyası",
+   "en": "Hagia Sophia of Trabzon",
+   "kind": "church, later mosque",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A 13th-century Byzantine church by the Black Sea, known for its painted frescoes."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hagia_Sophia,_Trabzon"
+   ],
+   "unsure": "one source so far",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "çan",
+     "en": "bell",
+     "sentence": "Burada çan var.",
+     "sentence_en": "There is a bell here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "fresk",
+     "en": "fresco",
+     "sentence": "Burada fresk var.",
+     "sentence_en": "There is a fresco here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "barış",
+     "en": "peace",
+     "sentence": "Burada barış var.",
+     "sentence_en": "There is peace here."
+    }
+   ]
+  },
+  {
+   "id": "kazan_kul_sharif",
+   "locus": "Kazan",
+   "name": "Kul Şerif Camii ve Müjde Katedrali",
+   "en": "Kul Sharif Mosque and the Annunciation Cathedral",
+   "kind": "mosque and cathedral",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "The Kul Sharif Mosque opened in 2005 inside the Kazan Kremlin.",
+    "The Annunciation Cathedral (1560s) stands in the same Kremlin: a mosque and a church side by side."
+   ],
+   "sources": [
+    "https://whc.unesco.org/en/list/980/",
+    "https://en.wikipedia.org/wiki/Kul_Sharif_Mosque"
+   ],
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "cami",
+     "en": "mosque",
+     "sentence": "Burada cami var.",
+     "sentence_en": "There is a mosque here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "katedral",
+     "en": "cathedral",
+     "sentence": "Burada katedral var.",
+     "sentence_en": "There is a cathedral here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "barış",
+     "en": "peace",
+     "sentence": "Burada barış var.",
+     "sentence_en": "There is peace here."
+    }
+   ]
+  },
+  {
+   "id": "sinop_fortress_prison",
+   "locus": "Sinop",
+   "name": "Sinop Kalesi Cezaevi",
+   "en": "Sinop Fortress Prison",
+   "kind": "fortress, former prison, museum",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "A prison inside Sinop's old fortress walls; it closed in 1999 and is now a museum."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sinop_Fortress_Prison"
+   ],
+   "unsure": "one source so far",
+   "rooms": [
+    {
+     "room": "Giriş",
+     "room_en": "Entrance",
+     "word": "sur",
+     "en": "city wall",
+     "sentence": "Burada sur var.",
+     "sentence_en": "There is a city wall here."
+    },
+    {
+     "room": "Merkez",
+     "room_en": "Centre",
+     "word": "kule",
+     "en": "tower",
+     "sentence": "Burada kule var.",
+     "sentence_en": "There is a tower here."
+    },
+    {
+     "room": "Manzara",
+     "room_en": "View",
+     "word": "özgürlük",
+     "en": "freedom",
+     "sentence": "Burada özgürlük var.",
+     "sentence_en": "There is freedom here."
+    }
+   ]
   }
  ]
 }

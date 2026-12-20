@@ -3,7 +3,7 @@ type: "word"
 turkish: "deniz feneri"
 english: "lighthouse"
 pos: "noun"
-station: "Sinop 2"
+station: "Sinop 3"
 tatar: "маяк"
 note: ""
 tags: ["tr/noun"]
@@ -12,7 +12,7 @@ tags: ["tr/noun"]
 <!-- generated: edit the Properties above, not this block -->
 **deniz feneri** · lighthouse
 
-- station: [[13 Sinop]] (Sinop 2)
+- station: [[13 Sinop]] (Sinop 3)
 - in Tatar: маяк
 <!-- /generated -->
 

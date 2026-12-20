@@ -5,7 +5,7 @@ key: "Bursa"
 display_name: "Bursa – silk, mountain and kitchen"
 symbol: "🧵"
 short: "The body, clothes, nature, weather, animals and food."
-stations: [{"name": "Hamam", "display_name": "Hamam – Bathhouse", "opening": "Başım ağrıyor. (My head hurts.)", "closing": "Ellerini yıka. (Wash your hands.)", "words": ["baş", "parmak", "kulak", "ağız", "burun", "el", "ayak", "kol", "kalp", "diş"]}, {"name": "Koza Han", "display_name": "Koza Han – the Silk Inn", "opening": "Burada ipek var. (There is silk here.)", "closing": "Ceketini giy. (Put on your jacket.)", "words": ["ipek", "elbise", "gömlek", "pantolon", "ayakkabı", "şapka", "ceket", "etek", "çorap", "giymek"]}, {"name": "Uludağ", "display_name": "Uludağ – the Great Mountain", "opening": "Burada dağ var. (There is a mountain here.)", "closing": "Güneş dağın üstünde. (The sun is above the mountain.)", "words": ["dağ", "ağaç", "orman", "çiçek", "nehir", "göl", "taş", "toprak", "gökyüzü", "güneş"]}, {"name": "Cumalıkızık lane", "display_name": "Cumalıkızık sokağı – Cumalıkızık lane", "opening": "Hava nasıl? (How is the weather?)", "closing": "Bugün hava serin. (Today the weather is cool.)", "words": ["hava", "yağmur", "kar", "rüzgâr", "bulut", "sıcak", "soğuk", "güneşli", "serin", "fırtına"]}, {"name": "Village yard", "display_name": "Köy avlusu – Village yard", "opening": "Burada kedi var. (There is a cat here.)", "closing": "Arılar çiçekte. (The bees are on the flower.)", "words": ["kedi", "köpek", "eşek", "inek", "koyun", "tavuk", "keçi", "kurt", "arı", "kelebek"]}, {"name": "Kitchen", "display_name": "Mutfak – Kitchen", "opening": "Afiyet olsun! (Enjoy your meal!)", "closing": "Bir bardak su, lütfen. (A glass of water, please.)", "words": ["ekmek", "su", "et", "peynir", "yumurta", "elma", "süt", "pilav", "yoğurt", "kahve"]}]
+stations: [{"name": "Hamam", "display_name": "Hamam – Bathhouse", "opening": "Başım ağrıyor. (My head hurts.)", "closing": "Ellerini yıka. (Wash your hands.)", "words": ["baş", "parmak", "kulak", "ağız", "burun", "el", "ayak", "kol", "kalp", "diş"]}, {"name": "Koza Han", "display_name": "Koza Han – the Silk Inn", "opening": "Burada ipek var. (There is silk here.)", "closing": "Ceketini giy. (Put on your jacket.)", "words": ["ipek", "elbise", "gömlek", "pantolon", "ayakkabı", "şapka", "ceket", "etek", "çorap", "giymek"]}, {"name": "Uludağ", "display_name": "Uludağ – the Great Mountain", "opening": "Burada dağ var. (There is a mountain here.)", "closing": "Güneş dağın üstünde. (The sun is above the mountain.)", "words": ["dağ", "ağaç", "orman", "çiçek", "nehir", "göl", "taş", "toprak", "gökyüzü", "güneş"]}, {"name": "Cumalıkızık lane", "display_name": "Cumalıkızık sokağı – Cumalıkızık lane", "opening": "Hava nasıl? (How is the weather?)", "closing": "Bugün hava serin. (Today the weather is cool.)", "words": ["hava", "yağmur", "kar", "rüzgâr", "bulut", "sıcak", "soğuk", "güneşli", "serin", "fırtına"]}, {"name": "Village yard", "display_name": "Köy avlusu – Village yard", "opening": "Burada kedi var. (There is a cat here.)", "closing": "Arılar çiçekte. (The bees are on the flower.)", "words": ["kedi", "köpek", "eşek", "inek", "koyun", "tavuk", "keçi", "kurt", "arı", "kelebek"]}, {"name": "Kitchen", "display_name": "Mutfak – Kitchen", "opening": "Afiyet olsun! (Enjoy your meal!)", "closing": "Bir bardak su, lütfen. (A glass of water, please.)", "words": ["ekmek", "su", "et", "peynir", "yumurta", "elma", "süt", "pilav", "yoğurt", "kahve"]}, {"name": "Ulu Cami", "display_name": "Ulu Cami – the Great Mosque of twenty domes", "opening": "Yirmi kubbe! (Twenty domes!)", "closing": "Halının üstünde huzur. (Calm on the carpet.)", "words": ["hat", "halı", "imam", "cemaat", "namaz", "vaaz", "çeşme", "secde", "ibadet", "tespih"]}]
 tags: ["tr/locus"]
 ---
 
@@ -49,6 +49,12 @@ tags: ["tr/locus"]
 - 🌅 Afiyet olsun! (Enjoy your meal!)
 - [[ekmek]] · [[su]] · [[et]] · [[peynir]] · [[yumurta]] · [[elma]] · [[süt]] · [[pilav]] · [[yoğurt]] · [[kahve]]
 - 🌙 Bir bardak su, lütfen. (A glass of water, please.)
+
+### 7 · Ulu Cami – the Great Mosque of twenty domes
+
+- 🌅 Yirmi kubbe! (Twenty domes!)
+- [[hat]] · [[halı]] · [[imam]] · [[cemaat]] · [[namaz]] · [[vaaz]] · [[çeşme]] · [[secde]] · [[ibadet]] · [[tespih]]
+- 🌙 Halının üstünde huzur. (Calm on the carpet.)
 
 Back to the hearth: [[00 Gül]]
 <!-- /generated -->

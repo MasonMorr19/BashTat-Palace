@@ -1,6 +1,6 @@
 {
  "about": "Turkish verb sheet, built from Türkiye Vault/verbs/ (fill the tables in Obsidian). … = not filled in yet.",
- "filled": 3780,
+ "filled": 3864,
  "verbs": [
   {
    "infinitive": "satmak",
@@ -11463,6 +11463,279 @@
        "onlar",
        "ağlasınlar",
        "ağlamasınlar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "infinitive": "inanmak",
+   "english": "to believe",
+   "station": "Kazan 3",
+   "tenses": [
+    {
+     "key": "present",
+     "tr": "Şimdiki zaman",
+     "en": "Present",
+     "suffix": "-iyor",
+     "rows": [
+      [
+       "ben",
+       "inanıyorum",
+       "inanmıyorum"
+      ],
+      [
+       "sen",
+       "inanıyorsun",
+       "inanmıyorsun"
+      ],
+      [
+       "o",
+       "inanıyor",
+       "inanmıyor"
+      ],
+      [
+       "biz",
+       "inanıyoruz",
+       "inanmıyoruz"
+      ],
+      [
+       "siz",
+       "inanıyorsunuz",
+       "inanmıyorsunuz"
+      ],
+      [
+       "onlar",
+       "inanıyorlar",
+       "inanmıyorlar"
+      ]
+     ]
+    },
+    {
+     "key": "past",
+     "tr": "Görülen geçmiş",
+     "en": "Past",
+     "suffix": "-di",
+     "rows": [
+      [
+       "ben",
+       "inandım",
+       "inanmadım"
+      ],
+      [
+       "sen",
+       "inandın",
+       "inanmadın"
+      ],
+      [
+       "o",
+       "inandı",
+       "inanmadı"
+      ],
+      [
+       "biz",
+       "inandık",
+       "inanmadık"
+      ],
+      [
+       "siz",
+       "inandınız",
+       "inanmadınız"
+      ],
+      [
+       "onlar",
+       "inandılar",
+       "inanmadılar"
+      ]
+     ]
+    },
+    {
+     "key": "heard",
+     "tr": "Duyulan geçmiş",
+     "en": "Past (heard)",
+     "suffix": "-miş",
+     "rows": [
+      [
+       "ben",
+       "inanmışım",
+       "inanmamışım"
+      ],
+      [
+       "sen",
+       "inanmışsın",
+       "inanmamışsın"
+      ],
+      [
+       "o",
+       "inanmış",
+       "inanmamış"
+      ],
+      [
+       "biz",
+       "inanmışız",
+       "inanmamışız"
+      ],
+      [
+       "siz",
+       "inanmışsınız",
+       "inanmamışsınız"
+      ],
+      [
+       "onlar",
+       "inanmışlar",
+       "inanmamışlar"
+      ]
+     ]
+    },
+    {
+     "key": "future",
+     "tr": "Gelecek zaman",
+     "en": "Future",
+     "suffix": "-ecek",
+     "rows": [
+      [
+       "ben",
+       "inanacağım",
+       "inanmayacağım"
+      ],
+      [
+       "sen",
+       "inanacaksın",
+       "inanmayacaksın"
+      ],
+      [
+       "o",
+       "inanacak",
+       "inanmayacak"
+      ],
+      [
+       "biz",
+       "inanacağız",
+       "inanmayacağız"
+      ],
+      [
+       "siz",
+       "inanacaksınız",
+       "inanmayacaksınız"
+      ],
+      [
+       "onlar",
+       "inanacaklar",
+       "inanmayacaklar"
+      ]
+     ]
+    },
+    {
+     "key": "aorist",
+     "tr": "Geniş zaman",
+     "en": "Will / may",
+     "suffix": "-ir / -er",
+     "rows": [
+      [
+       "ben",
+       "inanırım",
+       "inanmam"
+      ],
+      [
+       "sen",
+       "inanırsın",
+       "inanmazsın"
+      ],
+      [
+       "o",
+       "inanır",
+       "inanmaz"
+      ],
+      [
+       "biz",
+       "inanırız",
+       "inanmayız"
+      ],
+      [
+       "siz",
+       "inanırsınız",
+       "inanmazsınız"
+      ],
+      [
+       "onlar",
+       "inanırlar",
+       "inanmazlar"
+      ]
+     ]
+    },
+    {
+     "key": "if",
+     "tr": "Şart",
+     "en": "If",
+     "suffix": "-se",
+     "rows": [
+      [
+       "ben",
+       "inansam",
+       "inanmasam"
+      ],
+      [
+       "sen",
+       "inansan",
+       "inanmasan"
+      ],
+      [
+       "o",
+       "inansa",
+       "inanmasa"
+      ],
+      [
+       "biz",
+       "inansak",
+       "inanmasak"
+      ],
+      [
+       "siz",
+       "inansanız",
+       "inanmasanız"
+      ],
+      [
+       "onlar",
+       "inansalar",
+       "inanmasalar"
+      ]
+     ]
+    },
+    {
+     "key": "command",
+     "tr": "Emir",
+     "en": "Command",
+     "suffix": "—",
+     "rows": [
+      [
+       "ben",
+       "inanayım",
+       "inanmayayım"
+      ],
+      [
+       "sen",
+       "inan",
+       "inanma"
+      ],
+      [
+       "o",
+       "inansın",
+       "inanmasın"
+      ],
+      [
+       "biz",
+       "inanalım",
+       "inanmayalım"
+      ],
+      [
+       "siz",
+       "inanın",
+       "inanmayın"
+      ],
+      [
+       "onlar",
+       "inansınlar",
+       "inanmasınlar"
       ]
      ]
     }

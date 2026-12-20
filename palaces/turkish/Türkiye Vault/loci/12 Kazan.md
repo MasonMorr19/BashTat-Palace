@@ -5,7 +5,7 @@ key: "Kazan"
 display_name: "Kazan – across the sea to Tatar Mind"
 symbol: "🌉"
 short: "Turkish words with Tatar twins: say both, hear the family likeness."
-stations: [{"name": "Twin words", "display_name": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)", "opening": "yol / юл, kız / кыз, göz / күз: one family, two spellings.", "closing": "Barış / тынычлык. (Peace in both.)", "words": ["yol", "kız", "yıldız", "dil", "yürek", "gümüş", "altın", "at", "kuş", "göz"]}, {"name": "Twin numbers", "display_name": "İkiz sayılar – Twin numbers", "opening": "kırk / кырык, otuz / утыз, bin / мең.", "closing": "Yüz yıl barış. (A hundred years of peace.)", "words": ["yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan", "yüz", "bin"]}]
+stations: [{"name": "Twin words", "display_name": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)", "opening": "yol / юл, kız / кыз, göz / күз: one family, two spellings.", "closing": "Barış / тынычлык. (Peace in both.)", "words": ["yol", "kız", "yıldız", "dil", "yürek", "gümüş", "altın", "at", "kuş", "göz"]}, {"name": "Twin numbers", "display_name": "İkiz sayılar – Twin numbers", "opening": "kırk / кырык, otuz / утыз, bin / мең.", "closing": "Yüz yıl barış. (A hundred years of peace.)", "words": ["yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan", "yüz", "bin"]}, {"name": "Kul Şerif and the Cathedral", "display_name": "Kul Şerif ve Katedral – side by side in the Kremlin", "opening": "Mavi kubbe, altın kubbe. (A blue dome, a golden dome.)", "closing": "Yan yana, barış içinde. (Side by side, in peace.)", "words": ["katedral", "yan yana", "birlik", "ortak", "barışçıl", "bayram", "inanmak", "saygılı", "anlayış", "ibadethane"]}]
 tags: ["tr/locus"]
 ---
 
@@ -25,6 +25,12 @@ tags: ["tr/locus"]
 - 🌅 kırk / кырык, otuz / утыз, bin / мең.
 - [[yirmi]] · [[otuz]] · [[kırk]] · [[elli]] · [[altmış]] · [[yetmiş]] · [[seksen]] · [[doksan]] · [[yüz]] · [[bin]]
 - 🌙 Yüz yıl barış. (A hundred years of peace.)
+
+### 3 · Kul Şerif ve Katedral – side by side in the Kremlin
+
+- 🌅 Mavi kubbe, altın kubbe. (A blue dome, a golden dome.)
+- [[katedral]] · [[yan yana]] · [[birlik]] · [[ortak]] · [[barışçıl]] · [[bayram]] · [[inanmak]] · [[saygılı]] · [[anlayış]] · [[ibadethane]]
+- 🌙 Yan yana, barış içinde. (Side by side, in peace.)
 
 Back to the hearth: [[00 Gül]]
 <!-- /generated -->

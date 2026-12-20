@@ -3,7 +3,7 @@ type: "word"
 turkish: "sonsuz"
 english: "endless"
 pos: "adj"
-station: "Sinop 3"
+station: "Sinop 4"
 tatar: ""
 note: ""
 tags: ["tr/adj"]
@@ -12,7 +12,7 @@ tags: ["tr/adj"]
 <!-- generated: edit the Properties above, not this block -->
 **sonsuz** · endless
 
-- station: [[13 Sinop]] (Sinop 3)
+- station: [[13 Sinop]] (Sinop 4)
 <!-- /generated -->
 
 ## My notes

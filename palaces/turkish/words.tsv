@@ -63,6 +63,16 @@ Istanbul 6	hangi	which	pron
 Istanbul 6	nereye	where to	pron
 Istanbul 6	nereden	where from	pron
 Istanbul 6	çay	tea	noun	чәй
+Istanbul 7	cami	mosque	noun
+Istanbul 7	kilise	church	noun
+Istanbul 7	minare	minaret	noun
+Istanbul 7	kubbe	dome	noun
+Istanbul 7	avlu	courtyard	noun
+Istanbul 7	şadırvan	ablution fountain	noun
+Istanbul 7	mihrap	prayer niche facing Mecca	noun
+Istanbul 7	çini	glazed tile	noun
+Istanbul 7	ezan	call to prayer	noun
+Istanbul 7	kandil	oil lamp	noun
 Kocaeli 1	fabrika	factory	noun	фабрика
 Kocaeli 1	işçi	worker	noun	эшче
 Kocaeli 1	maaş	salary, wages	noun
@@ -163,6 +173,16 @@ Bursa 6	süt	milk	noun	сөт
 Bursa 6	pilav	pilaf, rice dish	noun
 Bursa 6	yoğurt	yogurt	noun
 Bursa 6	kahve	coffee	noun
+Bursa 7	hat	calligraphy (art of writing)	noun
+Bursa 7	halı	carpet	noun
+Bursa 7	imam	imam (prayer leader)	noun
+Bursa 7	cemaat	congregation	noun
+Bursa 7	namaz	ritual prayer	noun
+Bursa 7	vaaz	sermon	noun
+Bursa 7	çeşme	fountain	noun
+Bursa 7	secde	prostration in prayer	noun
+Bursa 7	ibadet	worship	noun
+Bursa 7	tespih	prayer beads	noun
 Troy 1	efsane	legend	noun
 Troy 1	hikâye	story	noun	хикәя
 Troy 1	tahta	wood; wooden	noun	такта
@@ -213,6 +233,16 @@ Izmir 3	zeytin	olive	noun	зәйтүн
 Izmir 3	üzüm	grape	noun	йөзем
 Izmir 3	incir	fig	noun	инҗир
 Izmir 3	pazarlık	bargaining	noun
+Izmir 4	havra	synagogue (everyday word)	noun
+Izmir 4	haham	rabbi	noun
+Izmir 4	rahip	priest	noun
+Izmir 4	ayin	rite, service	noun
+Izmir 4	Hristiyan	Christian	noun
+Izmir 4	Yahudi	Jewish	noun
+Izmir 4	Müslüman	Muslim	noun
+Izmir 4	sinagog	synagogue	noun
+Izmir 4	şamdan	candlestick	noun
+Izmir 4	ilahi	hymn	noun
 Konya 1	barış	peace	noun	тынычлык	The peace word of the palace. Every walk ends here.
 Konya 1	huzur	peace of mind, calm	noun
 Konya 1	sevgi	love	noun	мәхәббәт
@@ -273,6 +303,16 @@ Konya 6	her zaman	always	adv	һәрвакыт
 Konya 6	bazen	sometimes	adv
 Konya 6	hiç	never; at all	adv	һич
 Konya 6	belki	maybe	adv	бәлки
+Konya 7	derviş	dervish	noun
+Konya 7	ney	reed flute	noun
+Konya 7	sema	whirling ceremony	noun
+Konya 7	semazen	whirling dervish	noun
+Konya 7	tekke	dervish lodge	noun
+Konya 7	zikir	remembrance chant	noun
+Konya 7	hırka	cloak	noun
+Konya 7	külah	felt hat of the dervish	noun
+Konya 7	aşk	love	noun
+Konya 7	hoşgörü	tolerance	noun
 Ankara 1	anne	mother	noun
 Ankara 1	baba	father	noun
 Ankara 1	kardeş	brother, sister (sibling)	noun
@@ -333,6 +373,16 @@ Ankara 6	bu	this	pron	бу
 Ankara 6	şu	that (near)	pron
 Ankara 6	evet	yes	expr
 Ankara 6	hayır	no	expr
+Ankara 7	tapınak	temple	noun
+Ankara 7	yazıt	inscription	noun
+Ankara 7	imparator	emperor	noun
+Ankara 7	Latince	Latin (language)	noun
+Ankara 7	Yunanca	Greek (language)	noun
+Ankara 7	mermer	marble	noun
+Ankara 7	harf	letter (of the alphabet)	noun
+Ankara 7	türbe	tomb, shrine	noun
+Ankara 7	ziyaret	visit	noun
+Ankara 7	ziyaretçi	visitor	noun
 Batman 1	baraj	dam	noun
 Batman 1	mağara	cave	noun	мәгарә
 Batman 1	taşımak	to carry, to move	verb	ташу
@@ -373,6 +423,16 @@ Agri 2	sahne	stage	noun	сәхнә
 Agri 2	güvercin	dove, pigeon	noun	күгәрчен	In Tatlıses's "Ağrı Dağı" the singer wishes he were a dove at the foot of the mountain.
 Agri 2	kırık	broken	adj
 Agri 2	ağlamak	to cry	verb	елау
+Agri 3	saray	palace	noun
+Agri 3	harem	private family quarters	noun
+Agri 3	taht	throne	noun
+Agri 3	kervan	caravan	noun
+Agri 3	hamam	bathhouse	noun
+Agri 3	kemer	arch	noun
+Agri 3	avize	chandelier	noun
+Agri 3	bekçi	watchman	noun
+Agri 3	konuk	guest	noun
+Agri 3	divan	council hall; sofa	noun
 Trabzon 1	yayla	high summer pasture	noun
 Trabzon 1	sis	fog	noun
 Trabzon 1	fındık	hazelnut	noun
@@ -393,6 +453,16 @@ Trabzon 2	inanç	faith, belief	noun
 Trabzon 2	saygı	respect	noun
 Trabzon 2	merdiven	stairs, ladder	noun
 Trabzon 2	vadi	valley	noun	-
+Trabzon 3	fresk	fresco	noun
+Trabzon 3	çan	bell	noun
+Trabzon 3	haç	cross	noun
+Trabzon 3	ikona	icon (holy picture)	noun
+Trabzon 3	keşiş	monk	noun
+Trabzon 3	papaz	priest	noun
+Trabzon 3	melek	angel	noun
+Trabzon 3	aziz	saint	noun
+Trabzon 3	boya	paint	noun
+Trabzon 3	rahibe	nun	noun
 Kazan 1	yol	road, way	noun	юл
 Kazan 1	kız	girl; daughter	noun	кыз
 Kazan 1	yıldız	star	noun	йолдыз
@@ -413,33 +483,53 @@ Kazan 2	seksen	eighty	num	сиксән
 Kazan 2	doksan	ninety	num	туксан
 Kazan 2	yüz	hundred; face	num	йөз
 Kazan 2	bin	thousand	num	мең
-Sinop 1	fıçı	barrel	noun
-Sinop 1	fener	lantern	noun
-Sinop 1	sade	simple, plain	adj	гади
-Sinop 1	özgür	free	adj
-Sinop 1	mutluluk	happiness	noun	бәхет
-Sinop 1	yeterli	enough	adj
-Sinop 1	gölge	shade, shadow	noun	күләгә
-Sinop 1	dürüst	honest	adj
-Sinop 1	insan	human being, person	noun	кеше
-Sinop 1	akıl	reason, mind	noun	акыл
-Sinop 2	deniz feneri	lighthouse	noun	маяк
-Sinop 2	ışık	light	noun	яктылык
-Sinop 2	karanlık	darkness	noun	караңгылык
-Sinop 2	ufuk	horizon	noun	офык
-Sinop 2	kuzey	north	noun	төньяк
-Sinop 2	güney	south	noun	көньяк
-Sinop 2	doğu	east	noun	көнчыгыш
-Sinop 2	batı	west	noun	көнбатыш
-Sinop 2	yön	direction	noun	юнәлеш
-Sinop 2	pusula	compass	noun
-Sinop 3	sulh	peace (formal, older word)	noun		Atatürk's saying: "Yurtta sulh, cihanda sulh" (peace at home, peace in the world).
-Sinop 3	uzlaşma	reconciliation, agreement	noun
-Sinop 3	affetmek	to forgive	verb
-Sinop 3	barışmak	to make peace, to make up	verb
-Sinop 3	el ele	hand in hand	expr
-Sinop 3	birlikte	together	adv	бергә
-Sinop 3	sonsuz	endless	adj
-Sinop 3	söz	promise; word	noun	сүз
-Sinop 3	kucaklamak	to embrace	verb
-Sinop 3	gül	rose	noun	гөл	The last word of the walk, and the palace's codename: Gül.
+Kazan 3	katedral	cathedral	noun
+Kazan 3	yan yana	side by side	adv
+Kazan 3	birlik	unity	noun
+Kazan 3	ortak	shared, common	adj
+Kazan 3	barışçıl	peaceful	adj
+Kazan 3	bayram	festival, holiday	noun
+Kazan 3	inanmak	to believe	verb
+Kazan 3	saygılı	respectful	adj
+Kazan 3	anlayış	understanding	noun	-
+Kazan 3	ibadethane	house of worship	noun
+Sinop 1	kale	fortress	noun
+Sinop 1	sur	city wall	noun
+Sinop 1	kule	tower	noun
+Sinop 1	hapishane	prison	noun
+Sinop 1	mahkum	prisoner	noun
+Sinop 1	serbest	free (not held)	adj
+Sinop 1	kilit	lock	noun
+Sinop 1	af	pardon, forgiveness	noun
+Sinop 1	özgürlük	freedom	noun
+Sinop 1	dönüşüm	transformation	noun
+Sinop 2	fıçı	barrel	noun
+Sinop 2	fener	lantern	noun
+Sinop 2	sade	simple, plain	adj	гади
+Sinop 2	özgür	free	adj
+Sinop 2	mutluluk	happiness	noun	бәхет
+Sinop 2	yeterli	enough	adj
+Sinop 2	gölge	shade, shadow	noun	күләгә
+Sinop 2	dürüst	honest	adj
+Sinop 2	insan	human being, person	noun	кеше
+Sinop 2	akıl	reason, mind	noun	акыл
+Sinop 3	deniz feneri	lighthouse	noun	маяк
+Sinop 3	ışık	light	noun	яктылык
+Sinop 3	karanlık	darkness	noun	караңгылык
+Sinop 3	ufuk	horizon	noun	офык
+Sinop 3	kuzey	north	noun	төньяк
+Sinop 3	güney	south	noun	көньяк
+Sinop 3	doğu	east	noun	көнчыгыш
+Sinop 3	batı	west	noun	көнбатыш
+Sinop 3	yön	direction	noun	юнәлеш
+Sinop 3	pusula	compass	noun
+Sinop 4	sulh	peace (formal, older word)	noun		Atatürk's saying: "Yurtta sulh, cihanda sulh" (peace at home, peace in the world).
+Sinop 4	uzlaşma	reconciliation, agreement	noun
+Sinop 4	affetmek	to forgive	verb
+Sinop 4	barışmak	to make peace, to make up	verb
+Sinop 4	el ele	hand in hand	expr
+Sinop 4	birlikte	together	adv	бергә
+Sinop 4	sonsuz	endless	adj
+Sinop 4	söz	promise; word	noun	сүз
+Sinop 4	kucaklamak	to embrace	verb
+Sinop 4	gül	rose	noun	гөл	The last word of the walk, and the palace's codename: Gül.
