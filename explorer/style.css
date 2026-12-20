@@ -291,7 +291,7 @@ table.vt { table-layout:fixed; } table.vt td:first-child, table.vt th:first-chil
 table.tbl { border-collapse:collapse; width:100%; } table.tbl td, table.tbl th { border:1px solid #d6d9e0; padding:6px 8px; text-align:left; }
 .callout { background:#eef4ff; border-left:4px solid #0066b3; padding:8px 12px; }
 .tl { display:flex; gap:10px; margin:8px 0; } .tl b { min-width:80px; padding:8px; background:#0066b3; color:#fff; border-radius:8px; text-align:center; } .tl span { flex:1; padding:8px 14px; background:#e6f2ff; border-radius:8px; border-left:3px solid #00af66; }
-.scroll .cell, .bird .cell { font:inherit; font-size:inherit; font-weight:inherit; font-style:inherit; color:inherit; background:none; border:0; cursor:pointer; padding:2px 4px; }
+.scroll .cell, .bird .cell, .word .w .cell { font:inherit; font-size:inherit; font-weight:inherit; font-style:inherit; color:inherit; background:none; border:0; cursor:pointer; padding:2px 4px; }
 .bar > div { height:100%; background:var(--accent); }
 .three { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; } @media (max-width:800px) { .three { grid-template-columns:1fr; } }
 p.ok { color:#0a7a45; font-weight:600; }

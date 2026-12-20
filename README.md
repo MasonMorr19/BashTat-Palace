@@ -144,7 +144,9 @@ duality); in every Mind 🧘 Sacred Practice (breathing and silence timers, a lo
 self-acting progress) and 📈 Your Journey (Kierkegaard's three stages from your review cards,
 lanterns and days, a reflection journal and milestones, all kept in this browser), plus the
 Bashkort Mind's 📚 The Eleven Pillars (the seven layers and the works). Their lists live in
-`app/data/shared/practice.json`, read by both apps; the sidebar
+`app/data/shared/practice.json`, read by both apps. The Tatar Mind also has 📗 Сәлам course
+(modules and lessons, word cards with beats, and the What do you say? / meaning / Кем or Нәрсә?
+quizzes) and 🎓 Lectures & Books (the Tatar Vault's media notes); the sidebar
 lists the rooms still in the Streamlit app, which move over in the next PRs.
 
 | File | What it does |
