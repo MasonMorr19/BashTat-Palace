@@ -48,6 +48,18 @@
      "display_name": "Ayasofya ve Süleymaniye – domes and minarets",
      "opening": "Bakın, kubbe! (Look, a dome!)",
      "closing": "Avluda sessizlik var. (There is quiet in the courtyard.)"
+    },
+    {
+     "name": "Ebru studio",
+     "display_name": "Ebru atölyesi – painting on water",
+     "opening": "Suya bir damla boya! (A drop of paint on the water!)",
+     "closing": "Kağıtta bir lale açtı. (A tulip opened on the paper.)"
+    },
+    {
+     "name": "Coffeehouse",
+     "display_name": "Kahvehane – a cup and forty years of friendship",
+     "opening": "Bir fincan kahve? (A cup of coffee?)",
+     "closing": "Sohbet uzun, dostluk uzun. (The talk is long, the friendship is long.)"
     }
    ]
   },
@@ -138,6 +150,18 @@
      "display_name": "Ulu Cami – the Great Mosque of twenty domes",
      "opening": "Yirmi kubbe! (Twenty domes!)",
      "closing": "Halının üstünde huzur. (Calm on the carpet.)"
+    },
+    {
+     "name": "İznik tile kiln",
+     "display_name": "İznik çini fırını – the blue tulip",
+     "opening": "Fırın sıcak! (The kiln is hot!)",
+     "closing": "Mavi lale hiç solmaz. (The blue tulip never fades.)"
+    },
+    {
+     "name": "Karagöz shadow theatre",
+     "display_name": "Karagöz ve Hacivat – shadows on the screen",
+     "opening": "Perde açılıyor! (The screen opens!)",
+     "closing": "Seyirci gülüyor, kavga yok. (The audience laughs, no quarrel.)"
     }
    ]
   },
@@ -240,6 +264,24 @@
      "display_name": "Alaeddin Tepesi – the dervish and the reed flute",
      "opening": "Ney çalıyor. (The reed flute is playing.)",
      "closing": "Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)"
+    },
+    {
+     "name": "Kilim loom",
+     "display_name": "Kilim tezgâhı – hands on hips",
+     "opening": "Tezgâhta iplik var. (There is thread on the loom.)",
+     "closing": "Her düğüm bir dua. (Every knot is a wish.)"
+    },
+    {
+     "name": "Çatalhöyük",
+     "display_name": "Çatalhöyük – a town of roofs and ladders",
+     "opening": "Kapı yok, çatıdan gir! (No door: come in from the roof!)",
+     "closing": "Dokuz bin yıl önce de komşuluk vardı. (Nine thousand years ago there were neighbours too.)"
+    },
+    {
+     "name": "Nasreddin Hoca in Akşehir",
+     "display_name": "Akşehir – Nasreddin Hoca's laugh",
+     "opening": "Hoca eşeğe ters binmiş. (The Hoca rode his donkey backwards.)",
+     "closing": "Gülmek de bir bilgelik. (Laughing is wisdom too.)"
     }
    ]
   },
@@ -388,6 +430,12 @@
      "display_name": "Kul Şerif ve Katedral – side by side in the Kremlin",
      "opening": "Mavi kubbe, altın kubbe. (A blue dome, a golden dome.)",
      "closing": "Yan yana, barış içinde. (Side by side, in peace.)"
+    },
+    {
+     "name": "Felt yurt",
+     "display_name": "Keçe otağ – the felt tent of the Turkic peoples",
+     "opening": "Otağın kapısı güneşe bakar. (The tent door faces the sun.)",
+     "closing": "Bir ocak, üç dil, bir aile. (One hearth, three languages, one family.)"
     }
    ]
   },

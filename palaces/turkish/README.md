@@ -4,7 +4,7 @@ Turkish joins Bashkort Mind and Tatar Mind in the same app. Pick **🌹 Turkish 
 
 ## The walk
 
-Thirteen loci, 53 stations, 530 words. Each station has an opening and a closing line. The walk goes round
+Thirteen loci, 61 stations, 610 words. Each station has an opening and a closing line. The walk goes round
 Türkiye, crosses the Black Sea to Kazan (Tatar Mind) and comes home to **Sinop, the harbour of peace**, where it
 ends on the word *gül* (rose).
 
@@ -33,7 +33,7 @@ Open `Türkiye Vault/` in Obsidian as a vault and start at **00 Gül**. It works
 
 | Folder | One note per | What you can edit |
 |---|---|---|
-| `words/` | word (530) | Properties: english, pos, station, tatar, note |
+| `words/` | word (610) | Properties: english, pos, station, tatar, note |
 | `loci/` | locus (13), named by walk number | walk order, stations, opening and closing lines, the word order in each station |
 | `pook/` | real place (13) | facts, sources, rooms |
 | `songs/` | song or poet-singer | title, singer, writer, summary, sources (never full lyrics) |
@@ -103,3 +103,12 @@ Ayasofya and Süleymaniye (İstanbul), Bursa Ulu Cami, the three houses of Kemer
 Alaeddin Tepesi and the Mevlevi words (Konya), Hacı Bayram beside the Temple of Augustus (Ankara), İshak Paşa Sarayı (Ağrı),
 Trabzon Ayasofyası, Kul Şerif beside the Annunciation Cathedral (Kazan) and Sinop Kalesi, a prison that became a museum.
 Places with only one source are marked "unsure"; places with a conquest history end on a peace word.
+
+## Material culture (20 December 2026)
+
+Eight new stations (80 words) and eight pook places for crafts and arts: an ebru studio and a coffeehouse (İstanbul),
+an İznik tile kiln and the Karagöz shadow theatre (Bursa), a kilim loom, Çatalhöyük and Nasreddin Hoca's Akşehir
+(Konya), and the felt yurt (Kazan), a bridge to Bashkort Mind's тирмә. Bashkort Mind gained a kurai workshop, a felt
+yurt, the Ural range of the Ural-batyr epic and silver-and-coral ornaments; Tatar Mind an ichigi workshop, shamail,
+the Sabantuy field and Tukay's Shurale forest. Station numbers moved, so the station pictures were renamed to follow
+them and net/station_ocm.json was renumbered (plus themes for the new stations).

@@ -1,6 +1,6 @@
 {
  "about": "Turkish verb sheet, built from Türkiye Vault/verbs/ (fill the tables in Obsidian). … = not filled in yet.",
- "filled": 3864,
+ "filled": 4032,
  "verbs": [
   {
    "infinitive": "satmak",
@@ -1362,6 +1362,279 @@
        "onlar",
        "giysinler",
        "giymesinler"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "infinitive": "pişirmek",
+   "english": "to fire, to bake",
+   "station": "Bursa 8",
+   "tenses": [
+    {
+     "key": "present",
+     "tr": "Şimdiki zaman",
+     "en": "Present",
+     "suffix": "-iyor",
+     "rows": [
+      [
+       "ben",
+       "pişiriyorum",
+       "pişirmiyorum"
+      ],
+      [
+       "sen",
+       "pişiriyorsun",
+       "pişirmiyorsun"
+      ],
+      [
+       "o",
+       "pişiriyor",
+       "pişirmiyor"
+      ],
+      [
+       "biz",
+       "pişiriyoruz",
+       "pişirmiyoruz"
+      ],
+      [
+       "siz",
+       "pişiriyorsunuz",
+       "pişirmiyorsunuz"
+      ],
+      [
+       "onlar",
+       "pişiriyorlar",
+       "pişirmiyorlar"
+      ]
+     ]
+    },
+    {
+     "key": "past",
+     "tr": "Görülen geçmiş",
+     "en": "Past",
+     "suffix": "-di",
+     "rows": [
+      [
+       "ben",
+       "pişirdim",
+       "pişirmedim"
+      ],
+      [
+       "sen",
+       "pişirdin",
+       "pişirmedin"
+      ],
+      [
+       "o",
+       "pişirdi",
+       "pişirmedi"
+      ],
+      [
+       "biz",
+       "pişirdik",
+       "pişirmedik"
+      ],
+      [
+       "siz",
+       "pişirdiniz",
+       "pişirmediniz"
+      ],
+      [
+       "onlar",
+       "pişirdiler",
+       "pişirmediler"
+      ]
+     ]
+    },
+    {
+     "key": "heard",
+     "tr": "Duyulan geçmiş",
+     "en": "Past (heard)",
+     "suffix": "-miş",
+     "rows": [
+      [
+       "ben",
+       "pişirmişim",
+       "pişirmemişim"
+      ],
+      [
+       "sen",
+       "pişirmişsin",
+       "pişirmemişsin"
+      ],
+      [
+       "o",
+       "pişirmiş",
+       "pişirmemiş"
+      ],
+      [
+       "biz",
+       "pişirmişiz",
+       "pişirmemişiz"
+      ],
+      [
+       "siz",
+       "pişirmişsiniz",
+       "pişirmemişsiniz"
+      ],
+      [
+       "onlar",
+       "pişirmişler",
+       "pişirmemişler"
+      ]
+     ]
+    },
+    {
+     "key": "future",
+     "tr": "Gelecek zaman",
+     "en": "Future",
+     "suffix": "-ecek",
+     "rows": [
+      [
+       "ben",
+       "pişireceğim",
+       "pişirmeyeceğim"
+      ],
+      [
+       "sen",
+       "pişireceksin",
+       "pişirmeyeceksin"
+      ],
+      [
+       "o",
+       "pişirecek",
+       "pişirmeyecek"
+      ],
+      [
+       "biz",
+       "pişireceğiz",
+       "pişirmeyeceğiz"
+      ],
+      [
+       "siz",
+       "pişireceksiniz",
+       "pişirmeyeceksiniz"
+      ],
+      [
+       "onlar",
+       "pişirecekler",
+       "pişirmeyecekler"
+      ]
+     ]
+    },
+    {
+     "key": "aorist",
+     "tr": "Geniş zaman",
+     "en": "Will / may",
+     "suffix": "-ir / -er",
+     "rows": [
+      [
+       "ben",
+       "pişiririm",
+       "pişirmem"
+      ],
+      [
+       "sen",
+       "pişirirsin",
+       "pişirmezsin"
+      ],
+      [
+       "o",
+       "pişirir",
+       "pişirmez"
+      ],
+      [
+       "biz",
+       "pişiririz",
+       "pişirmeyiz"
+      ],
+      [
+       "siz",
+       "pişirirsiniz",
+       "pişirmezsiniz"
+      ],
+      [
+       "onlar",
+       "pişirirler",
+       "pişirmezler"
+      ]
+     ]
+    },
+    {
+     "key": "if",
+     "tr": "Şart",
+     "en": "If",
+     "suffix": "-se",
+     "rows": [
+      [
+       "ben",
+       "pişirsem",
+       "pişirmesem"
+      ],
+      [
+       "sen",
+       "pişirsen",
+       "pişirmesen"
+      ],
+      [
+       "o",
+       "pişirse",
+       "pişirmese"
+      ],
+      [
+       "biz",
+       "pişirsek",
+       "pişirmesek"
+      ],
+      [
+       "siz",
+       "pişirseniz",
+       "pişirmeseniz"
+      ],
+      [
+       "onlar",
+       "pişirseler",
+       "pişirmeseler"
+      ]
+     ]
+    },
+    {
+     "key": "command",
+     "tr": "Emir",
+     "en": "Command",
+     "suffix": "—",
+     "rows": [
+      [
+       "ben",
+       "pişireyim",
+       "pişirmeyeyim"
+      ],
+      [
+       "sen",
+       "pişir",
+       "pişirme"
+      ],
+      [
+       "o",
+       "pişirsin",
+       "pişirmesin"
+      ],
+      [
+       "biz",
+       "pişirelim",
+       "pişirmeyelim"
+      ],
+      [
+       "siz",
+       "pişirin",
+       "pişirmeyin"
+      ],
+      [
+       "onlar",
+       "pişirsinler",
+       "pişirmesinler"
       ]
      ]
     }
@@ -9825,6 +10098,279 @@
        "onlar",
        "sevsinler",
        "sevmesinler"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "infinitive": "dokumak",
+   "english": "to weave",
+   "station": "Konya 8",
+   "tenses": [
+    {
+     "key": "present",
+     "tr": "Şimdiki zaman",
+     "en": "Present",
+     "suffix": "-iyor",
+     "rows": [
+      [
+       "ben",
+       "dokuyorum",
+       "dokumuyorum"
+      ],
+      [
+       "sen",
+       "dokuyorsun",
+       "dokumuyorsun"
+      ],
+      [
+       "o",
+       "dokuyor",
+       "dokumuyor"
+      ],
+      [
+       "biz",
+       "dokuyoruz",
+       "dokumuyoruz"
+      ],
+      [
+       "siz",
+       "dokuyorsunuz",
+       "dokumuyorsunuz"
+      ],
+      [
+       "onlar",
+       "dokuyorlar",
+       "dokumuyorlar"
+      ]
+     ]
+    },
+    {
+     "key": "past",
+     "tr": "Görülen geçmiş",
+     "en": "Past",
+     "suffix": "-di",
+     "rows": [
+      [
+       "ben",
+       "dokudum",
+       "dokumadım"
+      ],
+      [
+       "sen",
+       "dokudun",
+       "dokumadın"
+      ],
+      [
+       "o",
+       "dokudu",
+       "dokumadı"
+      ],
+      [
+       "biz",
+       "dokuduk",
+       "dokumadık"
+      ],
+      [
+       "siz",
+       "dokudunuz",
+       "dokumadınız"
+      ],
+      [
+       "onlar",
+       "dokudular",
+       "dokumadılar"
+      ]
+     ]
+    },
+    {
+     "key": "heard",
+     "tr": "Duyulan geçmiş",
+     "en": "Past (heard)",
+     "suffix": "-miş",
+     "rows": [
+      [
+       "ben",
+       "dokumuşum",
+       "dokumamışım"
+      ],
+      [
+       "sen",
+       "dokumuşsun",
+       "dokumamışsın"
+      ],
+      [
+       "o",
+       "dokumuş",
+       "dokumamış"
+      ],
+      [
+       "biz",
+       "dokumuşuz",
+       "dokumamışız"
+      ],
+      [
+       "siz",
+       "dokumuşsunuz",
+       "dokumamışsınız"
+      ],
+      [
+       "onlar",
+       "dokumuşlar",
+       "dokumamışlar"
+      ]
+     ]
+    },
+    {
+     "key": "future",
+     "tr": "Gelecek zaman",
+     "en": "Future",
+     "suffix": "-ecek",
+     "rows": [
+      [
+       "ben",
+       "dokuyacağım",
+       "dokumayacağım"
+      ],
+      [
+       "sen",
+       "dokuyacaksın",
+       "dokumayacaksın"
+      ],
+      [
+       "o",
+       "dokuyacak",
+       "dokumayacak"
+      ],
+      [
+       "biz",
+       "dokuyacağız",
+       "dokumayacağız"
+      ],
+      [
+       "siz",
+       "dokuyacaksınız",
+       "dokumayacaksınız"
+      ],
+      [
+       "onlar",
+       "dokuyacaklar",
+       "dokumayacaklar"
+      ]
+     ]
+    },
+    {
+     "key": "aorist",
+     "tr": "Geniş zaman",
+     "en": "Will / may",
+     "suffix": "-ir / -er",
+     "rows": [
+      [
+       "ben",
+       "dokurum",
+       "dokumam"
+      ],
+      [
+       "sen",
+       "dokursun",
+       "dokumazsın"
+      ],
+      [
+       "o",
+       "dokur",
+       "dokumaz"
+      ],
+      [
+       "biz",
+       "dokuruz",
+       "dokumayız"
+      ],
+      [
+       "siz",
+       "dokursunuz",
+       "dokumazsınız"
+      ],
+      [
+       "onlar",
+       "dokurlar",
+       "dokumazlar"
+      ]
+     ]
+    },
+    {
+     "key": "if",
+     "tr": "Şart",
+     "en": "If",
+     "suffix": "-se",
+     "rows": [
+      [
+       "ben",
+       "dokusam",
+       "dokumasam"
+      ],
+      [
+       "sen",
+       "dokusan",
+       "dokumasan"
+      ],
+      [
+       "o",
+       "dokusa",
+       "dokumasa"
+      ],
+      [
+       "biz",
+       "dokusak",
+       "dokumasak"
+      ],
+      [
+       "siz",
+       "dokusanız",
+       "dokumasanız"
+      ],
+      [
+       "onlar",
+       "dokusalar",
+       "dokumasalar"
+      ]
+     ]
+    },
+    {
+     "key": "command",
+     "tr": "Emir",
+     "en": "Command",
+     "suffix": "—",
+     "rows": [
+      [
+       "ben",
+       "dokuyayım",
+       "dokumayayım"
+      ],
+      [
+       "sen",
+       "doku",
+       "dokuma"
+      ],
+      [
+       "o",
+       "dokusun",
+       "dokumasın"
+      ],
+      [
+       "biz",
+       "dokuyalım",
+       "dokumayalım"
+      ],
+      [
+       "siz",
+       "dokuyun",
+       "dokumayın"
+      ],
+      [
+       "onlar",
+       "dokusunlar",
+       "dokumasınlar"
       ]
      ]
     }

@@ -150,6 +150,46 @@
     ],
     "opening_meditation": "Bakın, kubbe! (Look, a dome!)",
     "closing_meditation": "Avluda sessizlik var. (There is quiet in the courtyard.)"
+   },
+   {
+    "id": "st_tr_08",
+    "number": 8,
+    "name": "Ebru studio",
+    "display_name": "Ebru atölyesi – painting on water",
+    "words": [
+     "ebru",
+     "tekne",
+     "fırça",
+     "tarak",
+     "kağıt",
+     "damla",
+     "desen",
+     "lale",
+     "renk",
+     "zemin"
+    ],
+    "opening_meditation": "Suya bir damla boya! (A drop of paint on the water!)",
+    "closing_meditation": "Kağıtta bir lale açtı. (A tulip opened on the paper.)"
+   },
+   {
+    "id": "st_tr_09",
+    "number": 9,
+    "name": "Coffeehouse",
+    "display_name": "Kahvehane – a cup and forty years of friendship",
+    "words": [
+     "kahvehane",
+     "fincan",
+     "köpük",
+     "cezve",
+     "fal",
+     "sohbet",
+     "lokum",
+     "tavla",
+     "şeker",
+     "ikram"
+    ],
+    "opening_meditation": "Bir fincan kahve? (A cup of coffee?)",
+    "closing_meditation": "Sohbet uzun, dostluk uzun. (The talk is long, the friendship is long.)"
    }
   ]
  },
@@ -166,8 +206,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_08",
-    "number": 8,
+    "id": "st_tr_10",
+    "number": 10,
     "name": "Gulf of İzmit",
     "display_name": "İzmit Körfezi – Gulf of İzmit",
     "words": [
@@ -186,8 +226,8 @@
     "closing_meditation": "İyi yolculuklar! (Have a good journey!)"
    },
    {
-    "id": "st_tr_09",
-    "number": 9,
+    "id": "st_tr_11",
+    "number": 11,
     "name": "After the earthquake",
     "display_name": "Depremden sonra – After the earthquake (1999)",
     "words": [
@@ -220,8 +260,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_10",
-    "number": 10,
+    "id": "st_tr_12",
+    "number": 12,
     "name": "Konuralp",
     "display_name": "Konuralp – Prusias ad Hypium",
     "words": [
@@ -240,8 +280,8 @@
     "closing_meditation": "Taşlar eski, şehir yeni. (The stones are old, the city is new.)"
    },
    {
-    "id": "st_tr_11",
-    "number": 11,
+    "id": "st_tr_13",
+    "number": 13,
     "name": "The new province",
     "display_name": "Yeni il – The new province",
     "words": [
@@ -274,8 +314,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_12",
-    "number": 12,
+    "id": "st_tr_14",
+    "number": 14,
     "name": "Hamam",
     "display_name": "Hamam – Bathhouse",
     "words": [
@@ -294,8 +334,8 @@
     "closing_meditation": "Ellerini yıka. (Wash your hands.)"
    },
    {
-    "id": "st_tr_13",
-    "number": 13,
+    "id": "st_tr_15",
+    "number": 15,
     "name": "Koza Han",
     "display_name": "Koza Han – the Silk Inn",
     "words": [
@@ -314,8 +354,8 @@
     "closing_meditation": "Ceketini giy. (Put on your jacket.)"
    },
    {
-    "id": "st_tr_14",
-    "number": 14,
+    "id": "st_tr_16",
+    "number": 16,
     "name": "Uludağ",
     "display_name": "Uludağ – the Great Mountain",
     "words": [
@@ -334,8 +374,8 @@
     "closing_meditation": "Güneş dağın üstünde. (The sun is above the mountain.)"
    },
    {
-    "id": "st_tr_15",
-    "number": 15,
+    "id": "st_tr_17",
+    "number": 17,
     "name": "Cumalıkızık lane",
     "display_name": "Cumalıkızık sokağı – Cumalıkızık lane",
     "words": [
@@ -354,8 +394,8 @@
     "closing_meditation": "Bugün hava serin. (Today the weather is cool.)"
    },
    {
-    "id": "st_tr_16",
-    "number": 16,
+    "id": "st_tr_18",
+    "number": 18,
     "name": "Village yard",
     "display_name": "Köy avlusu – Village yard",
     "words": [
@@ -374,8 +414,8 @@
     "closing_meditation": "Arılar çiçekte. (The bees are on the flower.)"
    },
    {
-    "id": "st_tr_17",
-    "number": 17,
+    "id": "st_tr_19",
+    "number": 19,
     "name": "Kitchen",
     "display_name": "Mutfak – Kitchen",
     "words": [
@@ -394,8 +434,8 @@
     "closing_meditation": "Bir bardak su, lütfen. (A glass of water, please.)"
    },
    {
-    "id": "st_tr_18",
-    "number": 18,
+    "id": "st_tr_20",
+    "number": 20,
     "name": "Ulu Cami",
     "display_name": "Ulu Cami – the Great Mosque of twenty domes",
     "words": [
@@ -412,6 +452,46 @@
     ],
     "opening_meditation": "Yirmi kubbe! (Twenty domes!)",
     "closing_meditation": "Halının üstünde huzur. (Calm on the carpet.)"
+   },
+   {
+    "id": "st_tr_21",
+    "number": 21,
+    "name": "İznik tile kiln",
+    "display_name": "İznik çini fırını – the blue tulip",
+    "words": [
+     "fırın",
+     "sır",
+     "kil",
+     "çömlekçi",
+     "karo",
+     "tabak",
+     "usta",
+     "kuvars",
+     "kalıp",
+     "pişirmek"
+    ],
+    "opening_meditation": "Fırın sıcak! (The kiln is hot!)",
+    "closing_meditation": "Mavi lale hiç solmaz. (The blue tulip never fades.)"
+   },
+   {
+    "id": "st_tr_22",
+    "number": 22,
+    "name": "Karagöz shadow theatre",
+    "display_name": "Karagöz ve Hacivat – shadows on the screen",
+    "words": [
+     "kukla",
+     "perde",
+     "şaka",
+     "deri",
+     "oyun",
+     "seyirci",
+     "kahkaha",
+     "hayal",
+     "tef",
+     "gölge oyunu"
+    ],
+    "opening_meditation": "Perde açılıyor! (The screen opens!)",
+    "closing_meditation": "Seyirci gülüyor, kavga yok. (The audience laughs, no quarrel.)"
    }
   ]
  },
@@ -428,8 +508,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_19",
-    "number": 19,
+    "id": "st_tr_23",
+    "number": 23,
     "name": "The wooden horse",
     "display_name": "Tahta at – The wooden horse",
     "words": [
@@ -448,8 +528,8 @@
     "closing_meditation": "Savaş bitti, ateşkes var. (The war is over; there is a ceasefire.)"
    },
    {
-    "id": "st_tr_20",
-    "number": 20,
+    "id": "st_tr_24",
+    "number": 24,
     "name": "The ruins",
     "display_name": "Kalıntılar – The ruins",
     "words": [
@@ -482,8 +562,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_21",
-    "number": 21,
+    "id": "st_tr_25",
+    "number": 25,
     "name": "Konak Clock Tower",
     "display_name": "Konak Saat Kulesi – Konak Clock Tower",
     "words": [
@@ -502,8 +582,8 @@
     "closing_meditation": "Saat üç buçuk. (It is half past three.)"
    },
    {
-    "id": "st_tr_22",
-    "number": 22,
+    "id": "st_tr_26",
+    "number": 26,
     "name": "Kordon",
     "display_name": "Kordon – the seaside promenade",
     "words": [
@@ -522,8 +602,8 @@
     "closing_meditation": "Gün batımı çok güzel. (The sunset is very beautiful.)"
    },
    {
-    "id": "st_tr_23",
-    "number": 23,
+    "id": "st_tr_27",
+    "number": 27,
     "name": "Kemeraltı",
     "display_name": "Kemeraltı Çarşısı – Kemeraltı market",
     "words": [
@@ -542,8 +622,8 @@
     "closing_meditation": "Zeytinler çok taze. (The olives are very fresh.)"
    },
    {
-    "id": "st_tr_24",
-    "number": 24,
+    "id": "st_tr_28",
+    "number": 28,
     "name": "Three houses of Kemeraltı",
     "display_name": "Kemeraltı – mosque, synagogue and church",
     "words": [
@@ -576,8 +656,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_25",
-    "number": 25,
+    "id": "st_tr_29",
+    "number": 29,
     "name": "Rose garden",
     "display_name": "Gül bahçesi – Rose garden",
     "words": [
@@ -596,8 +676,8 @@
     "closing_meditation": "Barış ve sevgi. (Peace and love.)"
    },
    {
-    "id": "st_tr_26",
-    "number": 26,
+    "id": "st_tr_30",
+    "number": 30,
     "name": "Sema hall",
     "display_name": "Semahane – the hall of the turning",
     "words": [
@@ -616,8 +696,8 @@
     "closing_meditation": "Sakin ol. (Be calm.)"
    },
    {
-    "id": "st_tr_27",
-    "number": 27,
+    "id": "st_tr_31",
+    "number": 31,
     "name": "Caravan road",
     "display_name": "Kervan yolu – Caravan road",
     "words": [
@@ -636,8 +716,8 @@
     "closing_meditation": "Dur, otur, dinlen. (Stop, sit, rest.)"
    },
    {
-    "id": "st_tr_28",
-    "number": 28,
+    "id": "st_tr_32",
+    "number": 32,
     "name": "Daily life",
     "display_name": "Gündelik hayat – Daily life",
     "words": [
@@ -656,8 +736,8 @@
     "closing_meditation": "Seni bekliyorum. (I am waiting for you.)"
    },
    {
-    "id": "st_tr_29",
-    "number": 29,
+    "id": "st_tr_33",
+    "number": 33,
     "name": "Reading room",
     "display_name": "Okuma odası – Reading room",
     "words": [
@@ -676,8 +756,8 @@
     "closing_meditation": "Seni seviyorum. (I love you.)"
    },
    {
-    "id": "st_tr_30",
-    "number": 30,
+    "id": "st_tr_34",
+    "number": 34,
     "name": "Joining words",
     "display_name": "Bağlaçlar – Joining words",
     "words": [
@@ -696,8 +776,8 @@
     "closing_meditation": "Belki yarın. (Maybe tomorrow.)"
    },
    {
-    "id": "st_tr_31",
-    "number": 31,
+    "id": "st_tr_35",
+    "number": 35,
     "name": "Alaeddin Hill",
     "display_name": "Alaeddin Tepesi – the dervish and the reed flute",
     "words": [
@@ -714,6 +794,66 @@
     ],
     "opening_meditation": "Ney çalıyor. (The reed flute is playing.)",
     "closing_meditation": "Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)"
+   },
+   {
+    "id": "st_tr_36",
+    "number": 36,
+    "name": "Kilim loom",
+    "display_name": "Kilim tezgâhı – hands on hips",
+    "words": [
+     "tezgâh",
+     "iplik",
+     "düğüm",
+     "motif",
+     "yün",
+     "dokumak",
+     "dokumacı",
+     "nakış",
+     "elibelinde",
+     "bereket"
+    ],
+    "opening_meditation": "Tezgâhta iplik var. (There is thread on the loom.)",
+    "closing_meditation": "Her düğüm bir dua. (Every knot is a wish.)"
+   },
+   {
+    "id": "st_tr_37",
+    "number": 37,
+    "name": "Çatalhöyük",
+    "display_name": "Çatalhöyük – a town of roofs and ladders",
+    "words": [
+     "höyük",
+     "çatı",
+     "boğa",
+     "el izi",
+     "tahıl",
+     "duvar resmi",
+     "avcı",
+     "sıva",
+     "kemik",
+     "yerleşim"
+    ],
+    "opening_meditation": "Kapı yok, çatıdan gir! (No door: come in from the roof!)",
+    "closing_meditation": "Dokuz bin yıl önce de komşuluk vardı. (Nine thousand years ago there were neighbours too.)"
+   },
+   {
+    "id": "st_tr_38",
+    "number": 38,
+    "name": "Nasreddin Hoca in Akşehir",
+    "display_name": "Akşehir – Nasreddin Hoca's laugh",
+    "words": [
+     "fıkra",
+     "kavuk",
+     "tencere",
+     "maya",
+     "bilge",
+     "gülmece",
+     "hoca",
+     "cevap",
+     "ters",
+     "nükte"
+    ],
+    "opening_meditation": "Hoca eşeğe ters binmiş. (The Hoca rode his donkey backwards.)",
+    "closing_meditation": "Gülmek de bir bilgelik. (Laughing is wisdom too.)"
    }
   ]
  },
@@ -730,8 +870,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_32",
-    "number": 32,
+    "id": "st_tr_39",
+    "number": 39,
     "name": "Family table",
     "display_name": "Aile sofrası – Family table",
     "words": [
@@ -750,8 +890,8 @@
     "closing_meditation": "Aile bir arada. (The family is together.)"
    },
    {
-    "id": "st_tr_33",
-    "number": 33,
+    "id": "st_tr_40",
+    "number": 40,
     "name": "Apartment",
     "display_name": "Apartman dairesi – Apartment",
     "words": [
@@ -770,8 +910,8 @@
     "closing_meditation": "Kapıyı aç, lütfen. (Open the door, please.)"
    },
    {
-    "id": "st_tr_34",
-    "number": 34,
+    "id": "st_tr_41",
+    "number": 41,
     "name": "Kızılay clock",
     "display_name": "Kızılay saati – Kızılay clock",
     "words": [
@@ -790,8 +930,8 @@
     "closing_meditation": "Cuma günü görüşürüz. (See you on Friday.)"
    },
    {
-    "id": "st_tr_35",
-    "number": 35,
+    "id": "st_tr_42",
+    "number": 42,
     "name": "Steppe seasons",
     "display_name": "Bozkır mevsimleri – Steppe seasons",
     "words": [
@@ -810,8 +950,8 @@
     "closing_meditation": "Yarın sabah görüşürüz. (See you tomorrow morning.)"
    },
    {
-    "id": "st_tr_36",
-    "number": 36,
+    "id": "st_tr_43",
+    "number": 43,
     "name": "University gate",
     "display_name": "Üniversite kapısı – University gate",
     "words": [
@@ -830,8 +970,8 @@
     "closing_meditation": "Kitabını aç. (Open your book.)"
    },
    {
-    "id": "st_tr_37",
-    "number": 37,
+    "id": "st_tr_44",
+    "number": 44,
     "name": "Little words",
     "display_name": "Küçük kelimeler – Little words",
     "words": [
@@ -850,8 +990,8 @@
     "closing_meditation": "Evet, bu benim. (Yes, this is mine.)"
    },
    {
-    "id": "st_tr_38",
-    "number": 38,
+    "id": "st_tr_45",
+    "number": 45,
     "name": "Hacı Bayram and the Temple of Augustus",
     "display_name": "Hacı Bayram – a mosque beside a Roman temple",
     "words": [
@@ -884,8 +1024,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_39",
-    "number": 39,
+    "id": "st_tr_46",
+    "number": 46,
     "name": "Hasankeyf",
     "display_name": "Hasankeyf – the old town on the Tigris (Dicle)",
     "words": [
@@ -904,8 +1044,8 @@
     "closing_meditation": "Anılarımızı koruyoruz. (We keep our memories safe.)"
    },
    {
-    "id": "st_tr_40",
-    "number": 40,
+    "id": "st_tr_47",
+    "number": 47,
     "name": "The guest room",
     "display_name": "Misafir odası – The guest room",
     "words": [
@@ -938,8 +1078,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_41",
-    "number": 41,
+    "id": "st_tr_48",
+    "number": 48,
     "name": "The mountain",
     "display_name": "Ağrı Dağı – Mount Ararat (Masis, Çiyayê Agirî)",
     "words": [
@@ -958,8 +1098,8 @@
     "closing_meditation": "Bir dağ, çok isim, bir barış. (One mountain, many names, one peace.)"
    },
    {
-    "id": "st_tr_42",
-    "number": 42,
+    "id": "st_tr_49",
+    "number": 49,
     "name": "Song station",
     "display_name": "Şarkı durağı – Song station",
     "words": [
@@ -978,8 +1118,8 @@
     "closing_meditation": "Ses dağdan dağa gider. (The voice goes from mountain to mountain.)"
    },
    {
-    "id": "st_tr_43",
-    "number": 43,
+    "id": "st_tr_50",
+    "number": 50,
     "name": "İshak Paşa Palace",
     "display_name": "İshak Paşa Sarayı – the palace below Ararat",
     "words": [
@@ -1012,8 +1152,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_44",
-    "number": 44,
+    "id": "st_tr_51",
+    "number": 51,
     "name": "Highland pasture",
     "display_name": "Yayla – Highland pasture",
     "words": [
@@ -1032,8 +1172,8 @@
     "closing_meditation": "Kemençe çalıyor, herkes horon oynuyor. (The kemenche plays, everyone dances the horon.)"
    },
    {
-    "id": "st_tr_45",
-    "number": 45,
+    "id": "st_tr_52",
+    "number": 52,
     "name": "Sümela",
     "display_name": "Sümela Manastırı – Sümela Monastery",
     "words": [
@@ -1052,8 +1192,8 @@
     "closing_meditation": "Saygı ile bak. (Look with respect.)"
    },
    {
-    "id": "st_tr_46",
-    "number": 46,
+    "id": "st_tr_53",
+    "number": 53,
     "name": "Ayasofya of Trabzon",
     "display_name": "Trabzon Ayasofyası – frescoes by the sea",
     "words": [
@@ -1086,8 +1226,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_47",
-    "number": 47,
+    "id": "st_tr_54",
+    "number": 54,
     "name": "Twin words",
     "display_name": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)",
     "words": [
@@ -1106,8 +1246,8 @@
     "closing_meditation": "Barış / тынычлык. (Peace in both.)"
    },
    {
-    "id": "st_tr_48",
-    "number": 48,
+    "id": "st_tr_55",
+    "number": 55,
     "name": "Twin numbers",
     "display_name": "İkiz sayılar – Twin numbers",
     "words": [
@@ -1126,8 +1266,8 @@
     "closing_meditation": "Yüz yıl barış. (A hundred years of peace.)"
    },
    {
-    "id": "st_tr_49",
-    "number": 49,
+    "id": "st_tr_56",
+    "number": 56,
     "name": "Kul Şerif and the Cathedral",
     "display_name": "Kul Şerif ve Katedral – side by side in the Kremlin",
     "words": [
@@ -1144,6 +1284,26 @@
     ],
     "opening_meditation": "Mavi kubbe, altın kubbe. (A blue dome, a golden dome.)",
     "closing_meditation": "Yan yana, barış içinde. (Side by side, in peace.)"
+   },
+   {
+    "id": "st_tr_57",
+    "number": 57,
+    "name": "Felt yurt",
+    "display_name": "Keçe otağ – the felt tent of the Turkic peoples",
+    "words": [
+     "keçe",
+     "otağ",
+     "göçebe",
+     "direk",
+     "baca",
+     "kafes",
+     "halat",
+     "ocak",
+     "çoban",
+     "sürü"
+    ],
+    "opening_meditation": "Otağın kapısı güneşe bakar. (The tent door faces the sun.)",
+    "closing_meditation": "Bir ocak, üç dil, bir aile. (One hearth, three languages, one family.)"
    }
   ]
  },
@@ -1160,8 +1320,8 @@
   },
   "stations": [
    {
-    "id": "st_tr_50",
-    "number": 50,
+    "id": "st_tr_58",
+    "number": 58,
     "name": "Fortress and prison museum",
     "display_name": "Sinop Kalesi – from prison to museum",
     "words": [
@@ -1180,8 +1340,8 @@
     "closing_meditation": "Kapılar açık: özgürlük. (The doors are open: freedom.)"
    },
    {
-    "id": "st_tr_51",
-    "number": 51,
+    "id": "st_tr_59",
+    "number": 59,
     "name": "Diogenes' barrel",
     "display_name": "Diyojen'in fıçısı – Diogenes' barrel",
     "words": [
@@ -1200,8 +1360,8 @@
     "closing_meditation": "Güneşimin önünden çekil. (Step out of my sunlight.) Diogenes' answer, as the story goes."
    },
    {
-    "id": "st_tr_52",
-    "number": 52,
+    "id": "st_tr_60",
+    "number": 60,
     "name": "The lighthouse",
     "display_name": "Deniz feneri – The lighthouse",
     "words": [
@@ -1220,8 +1380,8 @@
     "closing_meditation": "Kuzey, güney, doğu, batı: her yönden barış. (North, south, east, west: peace from every direction.)"
    },
    {
-    "id": "st_tr_53",
-    "number": 53,
+    "id": "st_tr_61",
+    "number": 61,
     "name": "Harbour of peace",
     "display_name": "Barış limanı – Harbour of peace",
     "words": [

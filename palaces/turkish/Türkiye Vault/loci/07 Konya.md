@@ -5,7 +5,7 @@ key: "Konya"
 display_name: "Konya – heart and road"
 symbol: "🌀"
 short: "Peace words, feelings, verbs of moving, of daily life and of the mind, and joining words."
-stations: [{"name": "Rose garden", "display_name": "Gül bahçesi – Rose garden", "opening": "Burada barış var. (There is peace here.)", "closing": "Barış ve sevgi. (Peace and love.)", "words": ["barış", "huzur", "sevgi", "dostluk", "dost", "kardeşlik", "umut", "sabır", "şükür", "gönül"]}, {"name": "Sema hall", "display_name": "Semahane – the hall of the turning", "opening": "Bugün mutluyum. (Today I am happy.)", "closing": "Sakin ol. (Be calm.)", "words": ["mutlu", "üzgün", "yorgun", "korkmak", "sevinç", "özlem", "merak", "kızgın", "sakin", "heyecan"]}, {"name": "Caravan road", "display_name": "Kervan yolu – Caravan road", "opening": "Eve gidiyorum. (I am going home.)", "closing": "Dur, otur, dinlen. (Stop, sit, rest.)", "words": ["gitmek", "gelmek", "yürümek", "koşmak", "dönmek", "girmek", "çıkmak", "oturmak", "kalkmak", "durmak"]}, {"name": "Daily life", "display_name": "Gündelik hayat – Daily life", "opening": "Kahvaltı yapıyorum. (I am having breakfast.)", "closing": "Seni bekliyorum. (I am waiting for you.)", "words": ["yemek", "içmek", "uyumak", "uyanmak", "çalışmak", "okumak", "yazmak", "yapmak", "vermek", "beklemek"]}, {"name": "Reading room", "display_name": "Okuma odası – Reading room", "opening": "Türkçe öğreniyorum. (I am learning Turkish.)", "closing": "Seni seviyorum. (I love you.)", "words": ["bilmek", "düşünmek", "anlamak", "öğrenmek", "söylemek", "konuşmak", "sormak", "dinlemek", "görmek", "sevmek"]}, {"name": "Joining words", "display_name": "Bağlaçlar – Joining words", "opening": "Şimdi değil, sonra. (Not now, later.)", "closing": "Belki yarın. (Maybe tomorrow.)", "words": ["ve", "ama", "çünkü", "şimdi", "sonra", "önce", "her zaman", "bazen", "hiç", "belki"]}, {"name": "Alaeddin Hill", "display_name": "Alaeddin Tepesi – the dervish and the reed flute", "opening": "Ney çalıyor. (The reed flute is playing.)", "closing": "Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)", "words": ["derviş", "ney", "sema", "semazen", "tekke", "zikir", "hırka", "külah", "aşk", "hoşgörü"]}]
+stations: [{"name": "Rose garden", "display_name": "Gül bahçesi – Rose garden", "opening": "Burada barış var. (There is peace here.)", "closing": "Barış ve sevgi. (Peace and love.)", "words": ["barış", "huzur", "sevgi", "dostluk", "dost", "kardeşlik", "umut", "sabır", "şükür", "gönül"]}, {"name": "Sema hall", "display_name": "Semahane – the hall of the turning", "opening": "Bugün mutluyum. (Today I am happy.)", "closing": "Sakin ol. (Be calm.)", "words": ["mutlu", "üzgün", "yorgun", "korkmak", "sevinç", "özlem", "merak", "kızgın", "sakin", "heyecan"]}, {"name": "Caravan road", "display_name": "Kervan yolu – Caravan road", "opening": "Eve gidiyorum. (I am going home.)", "closing": "Dur, otur, dinlen. (Stop, sit, rest.)", "words": ["gitmek", "gelmek", "yürümek", "koşmak", "dönmek", "girmek", "çıkmak", "oturmak", "kalkmak", "durmak"]}, {"name": "Daily life", "display_name": "Gündelik hayat – Daily life", "opening": "Kahvaltı yapıyorum. (I am having breakfast.)", "closing": "Seni bekliyorum. (I am waiting for you.)", "words": ["yemek", "içmek", "uyumak", "uyanmak", "çalışmak", "okumak", "yazmak", "yapmak", "vermek", "beklemek"]}, {"name": "Reading room", "display_name": "Okuma odası – Reading room", "opening": "Türkçe öğreniyorum. (I am learning Turkish.)", "closing": "Seni seviyorum. (I love you.)", "words": ["bilmek", "düşünmek", "anlamak", "öğrenmek", "söylemek", "konuşmak", "sormak", "dinlemek", "görmek", "sevmek"]}, {"name": "Joining words", "display_name": "Bağlaçlar – Joining words", "opening": "Şimdi değil, sonra. (Not now, later.)", "closing": "Belki yarın. (Maybe tomorrow.)", "words": ["ve", "ama", "çünkü", "şimdi", "sonra", "önce", "her zaman", "bazen", "hiç", "belki"]}, {"name": "Alaeddin Hill", "display_name": "Alaeddin Tepesi – the dervish and the reed flute", "opening": "Ney çalıyor. (The reed flute is playing.)", "closing": "Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)", "words": ["derviş", "ney", "sema", "semazen", "tekke", "zikir", "hırka", "külah", "aşk", "hoşgörü"]}, {"name": "Kilim loom", "display_name": "Kilim tezgâhı – hands on hips", "opening": "Tezgâhta iplik var. (There is thread on the loom.)", "closing": "Her düğüm bir dua. (Every knot is a wish.)", "words": ["tezgâh", "iplik", "düğüm", "motif", "yün", "dokumak", "dokumacı", "nakış", "elibelinde", "bereket"]}, {"name": "Çatalhöyük", "display_name": "Çatalhöyük – a town of roofs and ladders", "opening": "Kapı yok, çatıdan gir! (No door: come in from the roof!)", "closing": "Dokuz bin yıl önce de komşuluk vardı. (Nine thousand years ago there were neighbours too.)", "words": ["höyük", "çatı", "boğa", "el izi", "tahıl", "duvar resmi", "avcı", "sıva", "kemik", "yerleşim"]}, {"name": "Nasreddin Hoca in Akşehir", "display_name": "Akşehir – Nasreddin Hoca's laugh", "opening": "Hoca eşeğe ters binmiş. (The Hoca rode his donkey backwards.)", "closing": "Gülmek de bir bilgelik. (Laughing is wisdom too.)", "words": ["fıkra", "kavuk", "tencere", "maya", "bilge", "gülmece", "hoca", "cevap", "ters", "nükte"]}]
 tags: ["tr/locus"]
 ---
 
@@ -55,6 +55,24 @@ tags: ["tr/locus"]
 - 🌅 Ney çalıyor. (The reed flute is playing.)
 - [[derviş]] · [[ney]] · [[sema]] · [[semazen]] · [[tekke]] · [[zikir]] · [[hırka]] · [[külah]] · [[aşk]] · [[hoşgörü]]
 - 🌙 Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)
+
+### 8 · Kilim tezgâhı – hands on hips
+
+- 🌅 Tezgâhta iplik var. (There is thread on the loom.)
+- [[tezgâh]] · [[iplik]] · [[düğüm]] · [[motif]] · [[yün]] · [[dokumak]] · [[dokumacı]] · [[nakış]] · [[elibelinde]] · [[bereket]]
+- 🌙 Her düğüm bir dua. (Every knot is a wish.)
+
+### 9 · Çatalhöyük – a town of roofs and ladders
+
+- 🌅 Kapı yok, çatıdan gir! (No door: come in from the roof!)
+- [[höyük]] · [[çatı]] · [[boğa]] · [[el izi]] · [[tahıl]] · [[duvar resmi]] · [[avcı]] · [[sıva]] · [[kemik]] · [[yerleşim]]
+- 🌙 Dokuz bin yıl önce de komşuluk vardı. (Nine thousand years ago there were neighbours too.)
+
+### 10 · Akşehir – Nasreddin Hoca's laugh
+
+- 🌅 Hoca eşeğe ters binmiş. (The Hoca rode his donkey backwards.)
+- [[fıkra]] · [[kavuk]] · [[tencere]] · [[maya]] · [[bilge]] · [[gülmece]] · [[hoca]] · [[cevap]] · [[ters]] · [[nükte]]
+- 🌙 Gülmek de bir bilgelik. (Laughing is wisdom too.)
 
 Back to the hearth: [[00 Gül]]
 <!-- /generated -->

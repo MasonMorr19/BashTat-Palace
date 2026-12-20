@@ -343,6 +343,181 @@
      "sentence_en": "There is iron here."
     }
    ]
+  },
+  {
+   "id": "ufa_kurai",
+   "locus": "locus_ufa",
+   "name": "Ҡурай оҫтаханаһы",
+   "en": "A kurai maker's workshop",
+   "kind": "workshop",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "The kurai is the Bashkir end-blown flute, cut from the hollow stem of a tall meadow plant.",
+    "Kurai players often join it with өҙләү, singing two notes at once."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quray",
+    "https://kitaplong.ru/uzlyau_eng"
+   ],
+   "unsure": "Bashkir name of the workshop made by us",
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "ҡурай",
+     "en": "kurai flute",
+     "sentence": "Бында ҡурай бар.",
+     "sentence_en": "There is a kurai here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "моң",
+     "en": "melody",
+     "sentence": "Бында моң бар.",
+     "sentence_en": "There is a melody here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "йыр",
+     "en": "song",
+     "sentence": "Бында йыр бар.",
+     "sentence_en": "There is a song here."
+    }
+   ]
+  },
+  {
+   "id": "ufa_museum_silver",
+   "locus": "locus_ufa",
+   "name": "Милли музей: көмөш һәм мәрйен",
+   "en": "National Museum: silver and coral ornaments",
+   "kind": "museum",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Bashkir women's festive breast and head ornaments were sewn with silver coins and coral beads.",
+    "Collections of Bashkir folk art are kept in Ufa's museums."
+   ],
+   "sources": [
+    "https://vatandash.ru/articles/etnografiya/2018-04-03/on-the-collection-of-bashkir-folk-arts-and-crafts-as-a-part-of-the-art-museum-named-after-m-v-nesterov-211916",
+    "https://catalog.ethnomuseum.ru/entity/OBJECT/103930"
+   ],
+   "unsure": "which Ufa museum shows a breastplate now; check the object names",
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "тәңкә",
+     "en": "silver coin",
+     "sentence": "Бында тәңкә бар.",
+     "sentence_en": "There is a silver coin here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "мәрйен",
+     "en": "coral",
+     "sentence": "Бында мәрйен бар.",
+     "sentence_en": "There is coral here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "көмөш",
+     "en": "silver",
+     "sentence": "Бында көмөш бар.",
+     "sentence_en": "There is silver here."
+    }
+   ]
+  },
+  {
+   "id": "bizhbulyak_tirma",
+   "locus": "locus_bizhbulyak",
+   "name": "Тирмә",
+   "en": "A felt yurt",
+   "kind": "dwelling",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "The yurt (тирмә) is felt laid over a folding wooden frame, the old summer home of Bashkir herders.",
+    "Rituals chose a safe place before a yurt was set up."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yurt",
+    "https://kitaplong.ru/urta_eng"
+   ],
+   "unsure": "a yurt in general, placed at the hearth locus by us",
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "кейеҙ",
+     "en": "felt",
+     "sentence": "Бында кейеҙ бар.",
+     "sentence_en": "There is felt here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "усаҡ",
+     "en": "hearth",
+     "sentence": "Бында усаҡ бар.",
+     "sentence_en": "There is a hearth here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "балаҫ",
+     "en": "rug",
+     "sentence": "Бында балаҫ бар.",
+     "sentence_en": "There is a rug here."
+    }
+   ]
+  },
+  {
+   "id": "yamantau_uraltau",
+   "locus": "locus_yamantau",
+   "name": "Уралтау: Урал батыр",
+   "en": "The Ural range of the Ural-batyr epic",
+   "kind": "mountains",
+   "lat": null,
+   "lon": null,
+   "facts": [
+    "Ural-batyr is the Bashkir epic (ҡобайыр) of a hero who seeks the spring of life to free people from death.",
+    "In the epic, the hero's resting place becomes the Ural mountains; sesens (сәсән) told it aloud."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ural-batyr",
+    "https://kitaplong.ru/ural-batyr-eng"
+   ],
+   "rooms": [
+    {
+     "room": "Инеү",
+     "room_en": "Entrance",
+     "word": "сәсән",
+     "en": "storyteller",
+     "sentence": "Бында сәсән бар.",
+     "sentence_en": "There is a storyteller here."
+    },
+    {
+     "room": "Үҙәк",
+     "room_en": "Centre",
+     "word": "батыр",
+     "en": "hero",
+     "sentence": "Бында батыр бар.",
+     "sentence_en": "There is a hero here."
+    },
+    {
+     "room": "Күренеш",
+     "room_en": "View",
+     "word": "шишмә",
+     "en": "spring",
+     "sentence": "Бында шишмә бар.",
+     "sentence_en": "There is a spring here."
+    }
+   ]
   }
  ]
 }
