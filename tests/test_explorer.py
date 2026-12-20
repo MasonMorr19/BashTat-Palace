@@ -157,6 +157,10 @@ class Explorer(unittest.TestCase):
             self.assertTrue(r["truth"][k], k)
         self.assertEqual(len(r["practice"]["works"]), 11)
         self.assertEqual(len(r["practice"]["mystical"]), 3)
+        selam = json.loads((ROOT / "app/data/tatar/selam.json").read_text(encoding="utf-8"))
+        self.assertEqual([len(m["lessons"]) for m in r["selam"]["modules"]], [len(m["lessons"]) for m in selam["modules"]])
+        self.assertTrue(all(w["beats"] for m in r["selam"]["modules"] for l in m["lessons"] for w in l["words"]))
+        self.assertEqual(len(r["lectures"]), len(json.loads((ROOT / "app/data/tatar/media.json").read_text(encoding="utf-8"))))
         self.assertTrue(all("{lang}" in x or "{" not in x for x in r["practice"]["prompts"]))
 
     def test_turkish_stations_keep_their_own_words(self):

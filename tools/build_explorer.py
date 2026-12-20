@@ -221,10 +221,23 @@ def rooms():
             "birds": read_opt(ROOT / "app" / "data" / "bashkir" / "four_birds.json"),
             "epic": epic,
             "practice": read_opt(ROOT / "app" / "data" / "shared" / "practice.json"),
+            "selam": selam(),
+            "lectures": read_opt(ROOT / "app" / "data" / "tatar" / "media.json") or [],
             "culture": culture(),
             "truth": {"proverbs": gl.get("proverbs") or epic.get("proverbs", []),
                       "timeline": gl.get("timeline") or epic.get("timeline", []),
                       "facts": epic.get("cultural_facts", [])}}
+
+
+def selam():
+    """📗 Сәлам course (Tatar Mind): our drills in the order of the school course (app/data/tatar/selam.json),
+    with the beats of each word added, as the Streamlit room shows them."""
+    sd = read_opt(ROOT / "app" / "data" / "tatar" / "selam.json") or {}
+    for m in sd.get("modules", []):
+        for les in m.get("lessons", []):
+            for w in les.get("words", []):
+                w["beats"] = beats(w["tt"])
+    return sd
 
 
 def culture():
