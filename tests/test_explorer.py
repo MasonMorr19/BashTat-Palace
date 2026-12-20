@@ -139,6 +139,14 @@ class Explorer(unittest.TestCase):
         ids = [p["id"] for p in data()["palaces"]]
         self.assertEqual(ids, ["bashkir", "tatar", "turkish"])
 
+    def test_moved_rooms_have_their_data(self):
+        """Rooms moved from Streamlit carry the same data: Turkish verb sheets, songs, the Bashkir alphabet."""
+        r = data()["rooms"]
+        self.assertEqual(len(r["trVerbs"]["verbs"]), len(json.loads((ROOT / "app/data/turkish/verbs.json").read_text(encoding="utf-8"))["verbs"]))
+        self.assertGreater(len(r["songs"]), 0)
+        self.assertEqual(len(r["alphabet"]["full_alphabet"]), 42)
+        self.assertEqual(len(r["alphabet"]["special_letters"]), 9)
+
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
         tr = data()["palaces"][2]

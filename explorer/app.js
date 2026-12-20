@@ -698,13 +698,78 @@
     return h;
   }
 
+  // ---- 📇 Verb Sheet (Turkish Mind): one card per verb, a tab per tense, + and − per person ----
+  function viewTrVerbs() {
+    var V = (D.rooms || {}).trVerbs || { verbs: [] }, q = (state.tvq || "").trim().toLowerCase();
+    var total = 0; V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
+    var verbs = V.verbs.filter(function (v) { return !q || v.infinitive.toLowerCase().indexOf(q) >= 0 || v.english.toLowerCase().indexOf(q) >= 0; });
+    state.tvt = state.tvt || {};
+    return '<p class="meta">One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in Obsidian ' +
+      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in.</p>" +
+      '<input class="search" id="tvq" placeholder="Search a verb (Turkish or English)" value="' + esc(state.tvq || "") + '">' +
+      '<div class="vgrid">' + verbs.map(function (v) {
+        var cur = state.tvt[v.infinitive] || v.tenses[0].key, t = v.tenses.filter(function (x) { return x.key === cur; })[0] || v.tenses[0];
+        return '<div class="vbox"><div class="vinf"><button class="cell" data-say="' + esc(v.infinitive) + '">' + esc(v.infinitive) + "</button></div>" +
+          '<div class="meta">' + esc(v.english) + " · " + esc(v.station) + "</div>" +
+          '<div class="ttabs">' + v.tenses.map(function (x) {
+            return '<button class="pill" data-tvt="' + esc(v.infinitive) + "|" + esc(x.key) + '" aria-pressed="' + (x.key === t.key) + '">' + esc(x.en) + "</button>"; }).join("") + "</div>" +
+          '<div class="meta">' + esc(t.tr) + " · " + esc(t.suffix) + "</div>" +
+          '<table class="vt"><tr><th></th><th class="y">+ yes</th><th class="n">− no</th></tr>' + t.rows.map(function (r) {
+            return '<tr><td class="meta">' + esc(r[0]) + '</td><td class="y"><button class="cell" data-say="' + esc(r[1]) + '">' + esc(r[1]) +
+              '</button></td><td class="n"><button class="cell" data-say="' + esc(r[2]) + '">' + esc(r[2]) + "</button></td></tr>"; }).join("") + "</table></div>";
+      }).join("") + "</div>";
+  }
+
+  // ---- 🎶 Şiir ve Şarkı (Turkish Mind): songs and poet-singers of the walk. No lyrics (they belong to their writers). ----
+  function viewSongs(p) {
+    var S = (D.rooms || {}).songs || [];
+    var where = {}; p.wings.forEach(function (w) { where[w.name.split(" – ")[0]] = w.name; });
+    return '<p class="meta">Songs and poet-singers tied to the places of the walk: title, who sings, who wrote it and our own one-line summary. Follow the links to hear them. No full lyrics here.</p>' +
+      S.map(function (x) {
+        return '<div class="panel"><div class="big"><button class="cell" data-say="' + esc(x.title) + '">🎵 ' + esc(x.title) + "</button></div>" +
+          "<p><b>Sung by</b> " + esc(x.singer) + "<br><b>Written by</b> " + esc(x.writer) + (x.album ? "<br><b>Album</b> " + esc(x.album) + " (" + esc(x.year) + ")" : "") +
+          (x.locus ? '<br><span class="meta">' + esc(where[x.locus] || x.locus) + "</span>" : "") + "</p><p><i>" + esc(x.summary) + "</i></p>" +
+          (x.words && x.words.length ? "<p><b>Words from the palace:</b> " + x.words.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '">' + esc(w) + "</button>"; }).join(" · ") + "</p>" : "") +
+          '<p class="meta">Sources: ' + (x.sources || []).map(function (u, i) { return /^https?:/.test(u) ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (i + 1) + "</a>" : esc(u); }).join(" · ") + "</p>" +
+          (x.unsure ? '<p class="warn">⚠️ Still to check: ' + esc(x.unsure) + "</p>" : "") + "</div>";
+      }).join("");
+  }
+
+  // ---- 🔤 Alphabet (Bashkort Mind): the 42 letters, the 9 that Russian lacks ----
+  function viewAlphabet() {
+    var A = (D.rooms || {}).alphabet || {}, SPECIAL = "ӘӨҮҒҠҢҘҪҺ";
+    var IPA = { "Ә": "/æ/ · a in cat", "Ө": "/ø/ · German ö", "Ү": "/y/ · German ü", "Ғ": "/ʁ/ · a soft gh", "Ҡ": "/q/ · a k deep in the throat",
+      "Ң": "/ŋ/ · ng in sing", "Ҙ": "/ð/ · th in this", "Ҫ": "/θ/ · th in think", "Һ": "/h/ · h in house" };
+    return '<p class="meta">' + esc(A.description || "") + "</p><h3>📍 The complete alphabet (" + (A.full_alphabet || []).length + " letters)</h3>" +
+      '<div class="abc">' + (A.full_alphabet || []).map(function (l) { return '<span class="' + (SPECIAL.indexOf(l) >= 0 ? "sp" : "") + '">' + esc(l) + "</span>"; }).join("") + "</div>" +
+      '<p class="meta"><span class="abc-key">green</span> = the special Bashkir letters that Russian does not have</p>' +
+      "<h3>🌟 The 9 special letters</h3>" + (A.special_letters || []).map(function (x) {
+        var ex = String(x.example || "").split(" ")[0];
+        return '<div class="panel abcrow"><span class="abcbig">' + esc(x.letter) + "</span><div><b>" + esc(x.name) + "</b> · " + esc(IPA[x.letter] || "") +
+          "<br>🔊 " + esc(x.sound) + '<br>📍 Example: <button class="cell" data-say="' + esc(ex) + '" lang="ba">' + esc(x.example) + "</button></div></div>";
+      }).join("");
+  }
+
+  // ---- 📥 Study files: take BashTat with you ----
+  function viewStudy() {
+    var one = HOSTED ? D.raw + "web/bashtat.html" : (CLIPROOT === "../" ? "../web/bashtat.html" : "bashtat.html");
+    return '<div class="panel"><h4>One file</h4><p><a class="pill" href="' + esc(one) + '" download>⬇️ bashtat.html</a> runs in any browser with no install: ' +
+      "every palace, the walk, word cards, Review, the dictionaries and sentences. Clips play from next to it or online.</p></div>" +
+      '<div class="panel"><h4>Everything offline, Anki and print</h4><p>These are made on the PC from the repo folder:</p><ul>' +
+      "<li><b>Zip with every clip</b> (Bashkir, Tatar, Turkish): <code>python -c \"import sys; sys.path.insert(0,'tools'); import build_explorer as b; open('BashTat.zip','wb').write(b.study_zip())\"</code></li>" +
+      "<li><b>Anki deck</b> (three sub-decks): <code>python tools/build_anki.py</code></li>" +
+      "<li><b>Study PDF</b> with a ▶ link and QR code per word: <code>python tools/build_pdf.py</code></li></ul>" +
+      '<p class="meta">The old Streamlit app still has one-click buttons for these until this room gets them.</p></div>';
+  }
+
   // The rooms, in the Streamlit app's order and with its names; [id, label, only these palaces]
   var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
-    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["pook", "📍 Pook places"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"]];
-  var LATER = ["✨ Golden Light", "⚖️ Independence", "📚 Four Birds", "⚔️ Ural-Batyr Epic", "🔤 Alphabet", "✍️ Sentence Builder",
+    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]],
+    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "📍 Pook places"],
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["study", "📥 Study files"]];
+  var LATER = ["✨ Golden Light", "⚖️ Independence", "📚 Four Birds", "⚔️ Ural-Batyr Epic", "✍️ Sentence Builder",
     "📖 Cultural Context", "🌟 Truth Unveiled", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
-    "📗 Сәлам course", "🎓 Lectures & Books", "📇 Verb Sheet", "🎶 Şiir ve Şarkı", "📥 Study files", "⚙️ Settings"];
+    "📗 Сәлам course", "🎓 Lectures & Books", "⚙️ Settings"];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -722,7 +787,8 @@
     var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -738,12 +804,13 @@
   }
 
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt]");
     if (!t) return;
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
+    if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
@@ -761,6 +828,7 @@
   document.addEventListener("input", function (e) {
     if (e.target.id === "q") { state.q = e.target.value; render(); }
     if (e.target.id === "dq") { state.dq = e.target.value; state.dpage = 0; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
+    if (e.target.id === "tvq") { state.tvq = e.target.value; render(); var tq = document.getElementById("tvq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }

@@ -206,6 +206,17 @@ def media():
     return {"checked": m.get("checked", ""), "radio": radio, "podcasts": pods}
 
 
+def rooms():
+    """Data for rooms moved from the Streamlit app: the Turkish verb sheets and songs
+    (app/data/turkish/verbs.json, songs.json) and the Bashkir alphabet (golden_light_data.json)."""
+    tr_verbs = read_opt(ROOT / "app" / "data" / "turkish" / "verbs.json")
+    songs = read_opt(ROOT / "app" / "data" / "turkish" / "songs.json")
+    abc = read_opt(ROOT / "app" / "data" / "bashkir" / "golden_light_data.json").get("alphabet", {})
+    return {"trVerbs": {"filled": tr_verbs.get("filled", 0), "verbs": tr_verbs.get("verbs", [])},
+            "songs": songs.get("songs", []),
+            "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")}}
+
+
 def tv():
     """Channel cards: each palace's own, plus World TV (app/data/*/channels.json)."""
     out = {}
@@ -299,7 +310,7 @@ def read_opt(path):
 
 
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(),
+    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(),
             "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX}}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
