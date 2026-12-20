@@ -42,6 +42,10 @@ class MapTest(unittest.TestCase):
         self.assertGreaterEqual(len(places["tatar"]), 8)
         for pal, pts in places.items():
             for p in pts:
+                if pal == "turkish":  # no Türkiye outline yet: a bounding box, or Tatarstan for the walk's Kazan locus
+                    in_tr = 35.8 <= p["lat"] <= 42.2 and 25.6 <= p["lon"] <= 44.9
+                    self.assertTrue(in_tr or in_region(p["lon"], p["lat"], home["tatar"]), f"{p['name']} is outside Türkiye and Tatarstan")
+                    continue
                 self.assertTrue(in_region(p["lon"], p["lat"], home[pal]), f"{p['name']} is outside {pal}")
 
     def test_no_web_tiles(self):

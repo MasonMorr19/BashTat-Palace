@@ -4339,10 +4339,30 @@ elif "Example Sentences" in selected_page:
     else:
         q = st.text_input(f"Search {LANG} or English", key="ex_q", placeholder="Type a word...").strip().lower()
         hits = [x for x in sents if not q or q in x["t"].lower() or q in x.get("en", "").lower()]
-        per = 25
+        per = 75
         pages_n = max(1, -(-len(hits) // per))
+        pk = f"ex_pg_{current_palace()}_{q}"  # one page number per palace and search
+
+        def _flip(to):
+            st.session_state[pk] = max(1, min(pages_n, to))
+
+        st.session_state.setdefault(pk, 1)
         st.caption(f"{len(hits):,} of {len(sents):,} sentences · {per} a page · 🔊 plays the recorded voice")
-        pg = st.number_input("Page", 1, pages_n, 1, key=f"ex_pg_{q}") - 1
+
+        def _pager(where):
+            cur = st.session_state[pk]
+            b1, b2, b3, b4, b5, b6 = st.columns([1, 1, 3, 1, 1, 1])
+            b1.button("⏮", key=f"{where}_first", on_click=_flip, args=(1,), disabled=cur <= 1, help="First page")
+            b2.button("‹ Back", key=f"{where}_back", on_click=_flip, args=(cur - 1,), disabled=cur <= 1)
+            b3.markdown(f"<div style='text-align:center;padding-top:6px'>Page <b>{cur}</b> of {pages_n} · "
+                        f"{(cur - 1) * per + 1:,}–{min(len(hits), cur * per):,}</div>", unsafe_allow_html=True)
+            b4.button("Next ›", key=f"{where}_next", on_click=_flip, args=(cur + 1,), disabled=cur >= pages_n)
+            b5.button("⏭", key=f"{where}_last", on_click=_flip, args=(pages_n,), disabled=cur >= pages_n, help="Last page")
+            b6.button("🎲", key=f"{where}_rand", on_click=_flip, args=(random.randint(1, pages_n),), help="A random page")
+
+        st.number_input("Go to page", 1, pages_n, key=pk)
+        _pager("top")
+        pg = st.session_state[pk] - 1
         for i, x in enumerate(hits[pg * per:(pg + 1) * per]):
             c1, c2 = st.columns([1, 12])
             with c1:
@@ -4352,6 +4372,7 @@ elif "Example Sentences" in selected_page:
                 st.markdown(f"<div style='font-size:1.3em'>{x['t']}</div>", unsafe_allow_html=True)
                 src = srcs.get(x.get("src"), {}).get("name", x.get("src", ""))
                 st.caption(f"{x.get('en', '')} · {src}")
+        _pager("foot")
         st.caption("Sources: " + " · ".join(f"[{v['name']}]({v['url']}) ({v['licence']})" for v in srcs.values()))
 
 # === PAGE: WORLD TV ===
