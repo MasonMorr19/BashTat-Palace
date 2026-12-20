@@ -155,6 +155,9 @@ class Explorer(unittest.TestCase):
         self.assertEqual(len(r["culture"]["words"]), len(json.loads((ROOT / "app/data/bashkir/words.json").read_text(encoding="utf-8"))))
         for k in ("proverbs", "timeline", "facts"):
             self.assertTrue(r["truth"][k], k)
+        self.assertEqual(len(r["practice"]["works"]), 11)
+        self.assertEqual(len(r["practice"]["mystical"]), 3)
+        self.assertTrue(all("{lang}" in x or "{" not in x for x in r["practice"]["prompts"]))
 
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""

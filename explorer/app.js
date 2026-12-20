@@ -217,6 +217,7 @@
     c.box = how === "good" ? Math.min(5, c.box + 1) : 1;
     c.next = today() + (how === "good" ? DAYS[c.box] : 0);
     r[k] = c; rsave(r); state.flip = false;
+    var jg = jstore(); jg.reviews++; jg.days[isoDay()] = 1; jsave(jg);
     recent.push(k); if (recent.length > 2) recent.shift();
   }
 
@@ -868,6 +869,7 @@
 
   // ---- 🌟 Truth Unveiled: proverbs, timeline, cultural facts and the duality of Ural and Shulgen ----
   function viewTruth() {
+    var jt = jstore(); if (!jt.truth) { jt.truth = isoDay(); jsave(jt); }
     var T = (D.rooms || {}).truth || {}, G = (D.rooms || {}).golden || {}, P = G.legacy_proverb || {}, tab = state.tutab || "prov";
     var TABS = [["prov", "📜 Proverbs"], ["time", "⏳ Timeline"], ["facts", "📍 Cultural Facts"], ["dual", "🔥 The Duality"]];
     function filt(list, key, id, dflt) {
@@ -915,13 +917,147 @@
   }
 
   // The rooms, in the Streamlit app's order and with its names; [id, label, only these palaces]
+  // ---- 🧘 Sacred Practice, 📈 Your Journey (every Mind) and 📚 The Eleven Pillars (Bashkort Mind).
+  // Lists come from app/data/shared/practice.json, the same file the Streamlit rooms read.
+  // Your progress here stays in this browser (localStorage "bashtat-journey-v1"). ----
+  var JKEY = "bashtat-journey-v1", LANGNAME = { bashkir: "Bashkir", tatar: "Tatar", turkish: "Turkish" };
+  function jstore() { try { var j = JSON.parse(localStorage.getItem(JKEY) || "{}"); } catch (e) { j = {}; }
+    j.reviews = j.reviews || 0; j.days = j.days || {}; j.refl = j.refl || []; j.logi = j.logi || []; j.practices = j.practices || 0; j.ms = j.ms || {}; return j; }
+  function jsave(j) { try { localStorage.setItem(JKEY, JSON.stringify(j)); } catch (e) { /* private mode */ } }
+  function isoDay() { return new Date().toISOString().slice(0, 10); }
+  function lname(p) { return LANGNAME[(p || palace()).id] || "Bashkir"; }
+  function PR() { return (D.rooms || {}).practice || {}; }
+  function mastered(p) { var r = rstore(); return allWords(p).filter(function (w) { var c = r[cardKey(p, w)]; return c && c.box >= 3; }).length; }
+  function quote(lines) { return '<div class="scroll"><p><i>' + lines.join("</i></p><p><i>") + "</i></p></div>"; }
+  function bar(f) { return '<div class="bar"><div style="width:' + Math.round(Math.max(0, Math.min(1, f)) * 100) + '%"></div></div>'; }
+  var timer = null;
+  function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+  // A guided timer: steps = [[text, seconds], ...]; the bar and text live in #ptimer.
+  function runTimer(steps, done) {
+    stopTimer();
+    var total = steps.reduce(function (a, s) { return a + s[1]; }, 0), t = 0;
+    function show() {
+      var el = document.getElementById("ptimer"); if (!el) { stopTimer(); return; }
+      var acc = 0, txt = steps[steps.length - 1][0];
+      for (var i = 0; i < steps.length; i++) { if (t < acc + steps[i][1]) { txt = steps[i][0]; break; } acc += steps[i][1]; }
+      el.innerHTML = "<p><b>" + esc(txt) + "</b></p>" + bar(t / total) + '<p class="meta">' + (total - t) + " s left</p>";
+    }
+    show();
+    timer = setInterval(function () {
+      t++;
+      if (t >= total) { stopTimer(); var el = document.getElementById("ptimer"); if (el) { el.innerHTML = '<p class="ok">' + esc(done) + "</p>" + bar(1); } var j = jstore(); j.practices++; jsave(j); return; }
+      show();
+    }, 1000);
+  }
+  function viewSacred(p) {
+    var tab = state.sptab || "breath", lang = lname(p), j = jstore(), P = PR();
+    var TABS = [["breath", "🌬️ Breathing Practice"], ["logi", "🛡️ Logismoi Awareness"], ["silence", "🤫 The Silence"], ["self", "📿 Self-Acting Progress"]];
+    var body;
+    if (tab === "breath") {
+      var ws = allWords(p).slice(0, 20), cur = ws.filter(function (w) { return w.w === state.spw; })[0] || ws[0] || { w: "", en: "" };
+      body = "<h3>🌬️ Breathing Practice</h3><p><i>Adapted from the Hesychastic tradition of the Way of a Pilgrim</i></p>" +
+        "<blockquote>“Sit down alone and in silence. Lower your head, shut your eyes, breathe out gently, and imagine yourself looking into your own heart.” — Saint Simeon the New Theologian</blockquote>" +
+        "<ol><li><b>Inhale (4 counts):</b> see the " + esc(lang) + " word in your mind</li><li><b>Hold (2 counts):</b> feel its meaning settle in your heart</li>" +
+        "<li><b>Exhale (4 counts):</b> speak the word aloud</li><li><b>Rest (2 counts):</b> let it settle like snow on Yamantau</li></ol>" +
+        '<label>Choose a word to practise: <select id="spw">' + ws.map(function (w) { return "<option" + (w.w === cur.w ? " selected" : "") + ">" + esc(w.w) + "</option>"; }).join("") + "</select></label>" +
+        '<div class="panel" style="text-align:center"><p class="big" style="font-size:2.5rem"><button class="cell" data-say="' + esc(cur.w) + '">' + esc(cur.w) + "</button></p><p>" + esc(cur.en) + "</p></div>" +
+        '<button class="btn" id="spbreath">🌬️ Begin 24-second breathing practice</button><div id="ptimer"></div>';
+    } else if (tab === "logi") {
+      var counts = {}; j.logi.forEach(function (x) { counts[x.x] = (counts[x.x] || 0) + 1; });
+      var top = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 5);
+      body = "<h3>🛡️ Logismoi Awareness</h3><p><i>From the Athonite tradition of Father Maximos</i></p>" +
+        "<blockquote>“Logismoi are like airplanes. If there's no airport, they can't land. If we don't allow a logismos to land inside the depths of our hearts and minds, even if it bothers us, we should never be afraid of it.” — Father Maximos</blockquote>" +
+        "<p><b>What are logismoi?</b> Thoughts of special quality and power: not ordinary thoughts but penetrating forces that can pull us away from practice. In language learning, they are the distractions that pull us away from focused study.</p>" +
+        "<p><b>The five stages of a logismos:</b></p><ol><li><b>Assault:</b> the thought first attacks (“Check your phone”)</li><li><b>Interaction:</b> you begin to engage with it</li><li><b>Consent:</b> you accept the distraction</li><li><b>Captivity:</b> the distraction takes residence</li><li><b>Passion:</b> it becomes habitual</li></ol>" +
+        "<p><b>Way through:</b> Notice → Refuse → Return to practice</p><hr><h4>📝 Track your logismoi</h4>" +
+        '<label>What distracted you today? <select id="splogi">' + (P.distractions || []).map(function (d) { return "<option>" + esc(d) + "</option>"; }).join("") + "</select></label> " +
+        '<label>Notes (optional): <input id="splnote" type="text"></label> <button class="btn" id="splsave">Record logismos</button>' +
+        (state.spmsg ? '<p class="ok">' + esc(state.spmsg) + "</p>" : "") +
+        (top.length ? "<h4>Your logismoi patterns</h4><ul>" + top.map(function (k) { return "<li><b>" + esc(k) + "</b>: " + counts[k] + " times</li>"; }).join("") + "</ul>" : "");
+    } else if (tab === "silence") {
+      body = "<h3>🤫 The Silence</h3><p><i>From Wittgenstein and the apophatic tradition</i></p>" +
+        "<blockquote>“Whereof one cannot speak, thereof one must be silent.” — Wittgenstein, Tractatus 7</blockquote>" +
+        "<blockquote>“There are indeed, things that are inexpressible. They show themselves. That is the mystical.” — Wittgenstein, Tractatus 6.522</blockquote>" +
+        "<p><b>The practice of unknowing.</b> Some things cannot be learned through words alone. The deepest knowledge of a language comes not from definitions but from <i>dwelling</i> in it.</p>" +
+        "<p>Tyler names six “strategies of unknowing”:</p><ol><li>Direction of locution (speaking to oneself)</li><li>Contradiction (holding paradoxes)</li><li>Avoiding conclusions (remaining open)</li><li>Disorientation (breaking expectations)</li><li>Humour (lightness amid depth)</li><li>Ordinary speech (simplicity)</li></ol>" +
+        "<p>Sit for 2 minutes in silence. Let " + esc(lang) + " words arise naturally. Do not force them. Simply be present.</p>" +
+        '<button class="btn" id="spsilence">🤫 Begin 2-minute silence</button><div id="ptimer"></div>';
+    } else {
+      var m = mastered(p), st = m < 50 ? ["🌱 Beginning", "Each word requires conscious effort. This is normal.", m / 50] : m < 200 ? ["🌿 Ease", "Words are becoming familiar. Practice is easier.", (m - 50) / 150] :
+        m < 500 ? ["🌳 Delight", "You find joy in simple sentences. Keep going!", (m - 200) / 300] : ["🌟 Self-Acting", lang + " is becoming part of you.", 1];
+      body = "<h3>📿 Self-Acting Progress</h3><p><i>From the Way of a Pilgrim</i></p><p>The Pilgrim describes a progression in prayer practice:</p>" +
+        '<table class="vt"><tr><th>Stage</th><th>Prayers a day</th><th>Experience</th></tr><tr><td>Beginning</td><td>3,000</td><td>“Effort required”</td></tr><tr><td>Ease</td><td>6,000</td><td>“Became easy and pleasant”</td></tr><tr><td>Delight</td><td>12,000</td><td>“Joy and delight”</td></tr><tr><td>Self-Acting</td><td>Continuous</td><td>“The prayer filled my consciousness”</td></tr></table>' +
+        "<p><b>Applied to language learning:</b></p>" +
+        '<table class="vt"><tr><th>Stage</th><th>Words mastered</th><th>Reviews</th><th>Experience</th></tr><tr><td>Beginning</td><td>0–50</td><td>0–100</td><td>Conscious effort</td></tr><tr><td>Ease</td><td>50–200</td><td>100–500</td><td>Growing comfort</td></tr><tr><td>Delight</td><td>200–500</td><td>500–2,000</td><td>Joy in simple sentences</td></tr><tr><td>Self-Acting</td><td>500+</td><td>2,000+</td><td>' + esc(lang) + " arises naturally</td></tr></table>" +
+        '<div class="panel"><h3>' + st[0] + "</h3><p>" + esc(st[1]) + "</p><p><b>Words mastered</b> (box 3 or higher in 🔄 Review): " + m + "</p><p><b>Total reviews:</b> " + j.reviews + "</p><p><b>Sacred practices:</b> " + j.practices + "</p>" + bar(st[2]) + "</div>" +
+        "<blockquote>“I spent the entire summer continuously repeating the Jesus Prayer… all thoughts seemed to vanish on their own… without any effort.” — The Pilgrim</blockquote>" +
+        "<p><i>Your goal: when " + esc(lang) + " words arise naturally, without effort, you will have reached self-acting fluency.</i></p>";
+    }
+    return '<p class="meta"><i>Contemplative exercises for language learning transformation</i></p>' +
+      quote(["“May the remembrance of Jesus unite with your breathing.” — Saint John of the Ladder", "“The prayer alone filled my consciousness.” — The Way of a Pilgrim"]) +
+      '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-sptab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body;
+  }
+  function viewJourney(p) {
+    var j = jstore(), lang = lname(p), m = mastered(p), lit = store(), P = PR();
+    var stations = 0; p.wings.forEach(function (w) { w.stations.forEach(function (s) { if (lit[s.id]) stations++; }); });
+    var days = Object.keys(j.days).length;
+    var aes = Math.min(100, m * 2 + stations * 5), eth = Math.min(100, Math.floor(j.reviews / 5) + days * 3),
+      rel = Math.min(100, (j.truth ? 50 : 0) + j.refl.length * 10 + Math.floor(m / 5));
+    var stage = rel >= 50 ? ["🟣 Religious (Identity Seeker)", "Faith is: that the self in being itself and in wanting to be itself is grounded transparently in God."] :
+      eth >= 50 ? ["🟡 Ethical (Committed Learner)", "The act of choosing is a literal and strict expression of the ethical."] :
+      ["🔵 Aesthetic (Curious Explorer)", "The aesthetic factor in a person is that by which he is immediately what he is."];
+    var now = isoDay(), MS = [["first_word", "🌱 First word mastered", m >= 1], ["first_lantern", "🏮 First lantern lit", stations >= 1], ["truth", "🌟 Truth Unveiled visited", !!j.truth],
+      ["fifty", "🌿 50 words mastered", m >= 50], ["hundred", "🌳 100 words mastered", m >= 100], ["two_hundred", "🏔️ 200 words mastered", m >= 200], ["five_hundred", "⭐ 500 words mastered", m >= 500]];
+    var changed = false; MS.forEach(function (x) { if (x[2] && !j.ms[p.id + ":" + x[0]]) { j.ms[p.id + ":" + x[0]] = now; changed = true; } });
+    if (changed) jsave(j);
+    var prompts = (P.prompts || [""]).map(function (s) { return s.replace(/\{lang\}/g, lang); }), today = prompts[new Date().getDate() % prompts.length];
+    function col(cls, head, sub, score, items) {
+      return '<div class="panel bird ' + cls + '"><h4>' + head + "</h4><p><i>" + sub + "</i></p>" + bar(score / 100) + "<p><b>" + score + "%</b> complete</p><ul>" +
+        items.map(function (x) { return "<li>" + esc(x[0]) + " " + (x[1] ? "✓" : "○") + "</li>"; }).join("") + "</ul></div>";
+    }
+    return '<p class="meta"><i>Track your progression through the stages of learning</i></p>' +
+      quote(["“The question is, under what categories one wants to contemplate the entire world and would oneself live.” — Kierkegaard, Either/Or"]) +
+      "<h3>Current stage: " + stage[0] + "</h3><p><i>“" + esc(stage[1]) + "”</i> — Kierkegaard</p><hr><h3>The three stages</h3>" +
+      '<div class="three">' +
+      col("eagle", "🔵 AESTHETIC", "Curiosity &amp; exploration", aes, [["Light a lantern in the Palace", stations >= 1], ["Try a Sacred Practice", j.practices >= 1], ["Master 10 words", m >= 10]]) +
+      col("ringdove", "🟡 ETHICAL", "Commitment &amp; duty", eth, [["Daily practice (50 reviews)", j.reviews >= 50], ["100+ reviews", j.reviews >= 100], ["Practise on 7 days", days >= 7]]) +
+      col("anqa", "🟣 RELIGIOUS", "Identity &amp; transformation", rel, [["Truth Unveiled", !!j.truth], ["Reflect on your journey (3)", j.refl.length >= 3], ["500+ words", m >= 500]]) + "</div>" +
+      '<p class="meta">Counted in this browser: ' + m + " words mastered (box 3+ in 🔄 Review), " + stations + " lanterns lit, " + j.reviews + " reviews on " + days + " days.</p><hr>" +
+      "<h3>📝 Reflection journal</h3><p><i>“Choose, and you shall see what validity there is in it.”</i> — Kierkegaard</p><p><b>Today's prompt:</b> <i>" + esc(today) + "</i></p>" +
+      '<textarea id="jrefl" rows="6" style="width:100%"></textarea><p><button class="btn" id="jsave" data-prompt="' + esc(today) + '">Save reflection</button></p>' +
+      (state.jmsg ? '<p class="ok">' + esc(state.jmsg) + "</p>" : "") +
+      (j.refl.length ? "<details><summary>📖 Previous reflections (" + j.refl.length + ")</summary>" + j.refl.slice(-10).reverse().map(function (e) {
+        return "<p><b>" + esc(e.d) + "</b> — <i>" + esc(e.p) + "</i></p><blockquote>" + esc(e.t) + "</blockquote>"; }).join("") + "</details>" : "") +
+      "<hr><h3>🎯 Milestones</h3>" + MS.map(function (x) { var d = j.ms[p.id + ":" + x[0]]; return "<p>" + (d ? "✅ <b>" + esc(x[1]) + "</b> — " + esc(d) : "⬜ " + esc(x[1]) + " — <i>not yet</i>") + "</p>"; }).join("");
+  }
+  function viewPillars() {
+    var P = PR();
+    var LAYERS = [["7", "IMAGINATIVE EMBODIMENT (Le Guin)", "The memory palace itself: maps, journeys"], ["6", "CULTURAL PATHOLOGY DIAGNOSIS (Coombes/Dalrymple)", "What NOT to do; why Bashkir preservation matters"],
+      ["5", "LIFEWORLD ANCHORING (Eriksen, Kirsch)", "Bashkir communities, indigenous self-determination"], ["4", "MYSTICAL & INEFFABLE (Tyler, Wittgenstein, Ibn Arabi)", "What can only be SHOWN, not said"],
+      ["3", "EXISTENTIAL COMMITMENT (Kierkegaard)", "Knowledge is LIVED, not just understood"], ["2", "PHILOSOPHICAL FOUNDATIONS (Plato)", "Archetypal questions; dialogical inquiry"],
+      ["1", "LOGICAL CRITERIA (Hurley, Wittgenstein)", "What counts as valid knowledge; limits of language"]];
+    return '<p class="meta"><i>The epistemological foundation of the Bashkir Memory Palace</i></p>' +
+      quote(["“This is not a random library but a blueprint for ethical, rigorous, responsive knowledge preservation.” — The Epistemology Blueprint"]) +
+      "<p>This app draws on <b>14 foundational texts</b> organised into a seven-layer system. This page explains the foundations, so you understand not just <i>what</i> you're learning but <i>how</i> the system is designed to help you learn.</p><hr>" +
+      "<h3>The seven-layer architecture</h3>" + LAYERS.map(function (l) { return '<div class="panel" style="padding:8px 14px;margin:6px 0"><b>Layer ' + l[0] + " · " + esc(l[1]) + '</b><br><span class="meta">→ ' + esc(l[2]) + "</span></div>"; }).join("") +
+      "<hr><h3>The eleven works</h3>" + (P.works || []).map(function (w) {
+        return "<details><summary>" + esc(w.icon) + " " + esc(w.title) + " — " + esc(w.author) + "</summary><p><b>Layer:</b> " + esc(w.layer) + "</p><p><b>Function:</b> " + esc(w.function) + "</p><p><b>Key concept:</b> <i>" + esc(w.key_concept) + "</i></p></details>"; }).join("") +
+      "<hr><h3>The three mystical texts (additional)</h3>" + (P.mystical || []).map(function (t) {
+        return "<details><summary>" + esc(t.icon) + " " + esc(t.title) + " — " + esc(t.tradition) + "</summary><p><b>Contribution:</b> " + esc(t.contribution) + "</p></details>"; }).join("") +
+      "<hr><h3>How they work together</h3><p>The 14 texts form a <b>mutually constraining system</b>:</p><ol>" +
+      "<li><b>Logic (Hurley, Wittgenstein)</b> provides precision and marks where language fails</li><li><b>Philosophy (Plato, Kierkegaard)</b> poses eternal questions and demands lived commitment</li>" +
+      "<li><b>Mysticism (Tyler, Ibn Arabi, Pilgrim, Maximos)</b> engages the transcendent through practice</li><li><b>Anthropology (Eriksen, Kirsch)</b> grounds everything in actual communities</li>" +
+      "<li><b>Ethics (Coombes/Dalrymple)</b> diagnoses failure and motivates better design</li><li><b>Imagination (Le Guin)</b> embodies it all in navigable worlds</li></ol>" +
+      "<p><b>The result is a learning system that is:</b></p><ul><li>✅ Philosophically rigorous</li><li>✅ Culturally respectful</li><li>✅ Pedagogically transformative</li><li>✅ Alert to power and pathology</li><li>✅ Open to the transcendent</li><li>✅ Navigable and alive</li></ul>" +
+      quote(["“The journey made within yourself leads to yourself.” — Ibn Arabi"]);
+  }
+
   var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "📍 Pook places"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["study", "📥 Study files"]];
-  var LATER = ["✍️ Sentence Builder", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
-    "📗 Сәлам course", "🎓 Lectures & Books", "⚙️ Settings"];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"]];
+  var LATER = ["✍️ Sentence Builder", "📗 Сәлам course", "🎓 Lectures & Books", "⚙️ Settings"];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -940,7 +1076,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -958,7 +1094,7 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave");
     if (!t) return;
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
@@ -967,11 +1103,17 @@
     if (t.dataset.ch != null) { state.ch = +t.dataset.ch; render(); return; }
     if (t.dataset.chtab) { state.chtab = t.dataset.chtab; render(); return; }
     if (t.dataset.tutab) { state.tutab = t.dataset.tutab; render(); return; }
+    if (t.dataset.sptab) { stopTimer(); state.sptab = t.dataset.sptab; state.spmsg = ""; render(); return; }
+    if (t.id === "spbreath") { var ph = [["Inhale… see the word", 4], ["Hold… feel its meaning", 2], ["Exhale… speak it aloud", 4], ["Rest… let it settle", 2]]; runTimer(ph.concat(ph), "✨ Practice complete. The word is settling into your heart."); return; }
+    if (t.id === "spsilence") { runTimer([["Enter the silence…", 30], ["Let thoughts pass like clouds…", 30], ["If a " + lname() + " word arises, welcome it…", 30], ["Dwell in the space between words…", 30]], "✨ Practice complete. The silence continues within you."); return; }
+    if (t.id === "splsave") { var jl = jstore(); jl.logi.push({ d: isoDay(), x: document.getElementById("splogi").value, n: document.getElementById("splnote").value }); jsave(jl); state.spmsg = "Recorded. Awareness is the first step to freedom."; render(); return; }
+    if (t.id === "jsave") { var tx = document.getElementById("jrefl").value.trim(); if (tx) { var jr = jstore(); jr.refl.push({ d: isoDay(), p: t.dataset.prompt, t: tx }); jsave(jr); state.jmsg = "Reflection saved!"; } else { state.jmsg = "Please write something before saving."; } render(); return; }
     if (t.dataset.cctab) { state.cctab = t.dataset.cctab; render(); return; }
     if (t.dataset.gl != null) { state.gl = +t.dataset.gl; render(); return; }
     if (t.dataset.quiz) { var qa = t.dataset.quiz.split("|"); state.quiz = state.quiz || {}; state.quiz[qa[0]] = qa.slice(1).join("|"); render(); return; }
     if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
+    stopTimer(); state.jmsg = "";
     if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
     else if (t.id === "flip") { state.flip = true; render(); return; }
@@ -996,6 +1138,7 @@
   document.addEventListener("change", function (e) {
     if (e.target.id === "tuprov" || e.target.id === "tufact") { state[e.target.id] = e.target.value; render(); }
     if (e.target.id === "ccw") { state.ccw = e.target.value; render(); }
+    if (e.target.id === "spw") { state.spw = e.target.value; render(); }
     if (e.target.id === "ccode") { state.ccode = e.target.value; render(); }
     if (e.target.id === "ccsens") { state.ccsens = e.target.checked; render(); }
     if (e.target.id === "vpick") { state.verb = e.target.value; render(); }
