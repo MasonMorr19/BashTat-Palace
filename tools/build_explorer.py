@@ -211,10 +211,13 @@ def rooms():
     (app/data/turkish/verbs.json, songs.json) and the Bashkir alphabet (golden_light_data.json)."""
     tr_verbs = read_opt(ROOT / "app" / "data" / "turkish" / "verbs.json")
     songs = read_opt(ROOT / "app" / "data" / "turkish" / "songs.json")
-    abc = read_opt(ROOT / "app" / "data" / "bashkir" / "golden_light_data.json").get("alphabet", {})
+    gl = read_opt(ROOT / "app" / "data" / "bashkir" / "golden_light_data.json")
+    abc = gl.get("alphabet", {})
     return {"trVerbs": {"filled": tr_verbs.get("filled", 0), "verbs": tr_verbs.get("verbs", [])},
             "songs": songs.get("songs", []),
-            "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")}}
+            "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")},
+            "golden": gl.get("golden_light", {}), "independence": gl.get("independence", {}),
+            "birds": read_opt(ROOT / "app" / "data" / "bashkir" / "four_birds.json")}
 
 
 def tv():

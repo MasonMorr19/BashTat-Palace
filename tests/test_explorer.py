@@ -146,6 +146,11 @@ class Explorer(unittest.TestCase):
         self.assertGreater(len(r["songs"]), 0)
         self.assertEqual(len(r["alphabet"]["full_alphabet"]), 42)
         self.assertEqual(len(r["alphabet"]["special_letters"]), 9)
+        self.assertEqual(len(r["golden"]["memory_palace_stations"]), 10)
+        self.assertEqual(len(r["independence"]["reasons"]), 12)
+        self.assertEqual([b["name"] for b in r["birds"]["birds"]], ["Eagle", "Crow", "Anqa", "Ringdove"])
+        for q in r["birds"]["quiz"]:
+            self.assertIn(q["correct"], q["options"])
 
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
