@@ -222,11 +222,48 @@ def rooms():
             "epic": epic,
             "practice": read_opt(ROOT / "app" / "data" / "shared" / "practice.json"),
             "selam": selam(),
+            "builder": builder(),
             "lectures": read_opt(ROOT / "app" / "data" / "tatar" / "media.json") or [],
             "culture": culture(),
             "truth": {"proverbs": gl.get("proverbs") or epic.get("proverbs", []),
                       "timeline": gl.get("timeline") or epic.get("timeline", []),
                       "facts": epic.get("cultural_facts", [])}}
+
+
+def builder():
+    """✍️ Sentence Builder (Bashkort Mind): the first 5 patterns and the word bank, sorted the way the
+    Streamlit room sorts it (part of speech, then OCM code, then keywords). Each word carries its clip key."""
+    pat = read_opt(ROOT / "app" / "data" / "bashkir" / "patterns.json") or {}
+    words = read_opt(ROOT / "app" / "data" / "bashkir" / "words.json") or []
+    clips = read_opt(ROOT / BAK_AUDIO / "index.json") or {}
+    span = lambda *r: {str(c) for a, b in r for c in range(a, b + 1)}
+    ocm = [("🌿 Nature", span((131, 139), (221, 259))), ("🎭 Culture", span((530, 587))),
+           ("👨‍👩‍👧 People", span((591, 629))), ("🛕️ Places", span((361, 369), (481, 489)) | {"131", "784"})]
+    kw = [("🌿 Nature", "тау ҡояш ай йондоҙ һыу йылға күл диңгеҙ урман ағас сәскә үлән ҡош айыу бүре ҡуй ат һыйыр балыҡ йылан ел ҡар боҙ ямғыр болот көн төн яҙ йәй көҙ ҡыш таш туфраҡ ер нур",
+           "sun moon star water river lake tree forest bird animal wolf bear fish horse cow sheep snow rain wind day night spring summer autumn winter flower grass mountain stone earth sky"),
+          ("🎭 Culture", "байрам сабантуй туй йола әкиәт риүәйәт йыр моң бейеү ҡурай думбыра ҡубыҙ бал ҡымыҙ буҙа икмәк ит аш сәй тирмә биҙәк ойма көрәш уйын дин мәсьет театр",
+           "festival wedding song dance music honey kumis bread meat tea food tradition legend tale story holiday craft art ornament religion"),
+          ("👨‍👩‍👧 People", "ата әсә бала ҡыҙ егет бабай өләсәй туғандар ғаилә халыҡ милләт дуҫ ҡунаҡ уҡытыусы эшсе оҫта батыр граждан президент",
+           "father mother child girl boy grandfather grandmother family relative people nation friend guest teacher worker hero citizen president"),
+          ("🛕️ Places", "Өфө Башҡортостан ҡала урам мәйҙан өй йорт мәктәп завод магазин банк почта ил дәүләт республика Ағиҙел Шүлгәнташ Ямантау Иремәл Бижбуляк Белорет",
+           "city street square house home school factory shop bank post country state republic capital village ufa bashkortostan")]
+    order = ["👥 Pronouns", "🌿 Nature", "🎭 Culture", "👨‍👩‍👧 People", "🛕️ Places", "💭 Concepts", "🎬 Verbs", "📍 Adjectives", "🔢 Numbers"]
+    bank = {k: [] for k in order}
+    for w in words:
+        pos, ba, en = (w.get("pos") or "noun").lower(), w["bashkir"], (w.get("english") or "").lower()
+        codes = (w.get("cultural_context") or {}).get("ocm_codes", [])
+        pos_cat = {"pronoun": "👥 Pronouns", "verb": "🎬 Verbs", "adjective": "📍 Adjectives", "adj": "📍 Adjectives",
+                   "number": "🔢 Numbers", "numeral": "🔢 Numbers"}.get(pos)
+        cat = pos_cat
+        if not cat and pos == "noun":
+            cat = next((name for c in codes for name, s in ocm if c in s), None)
+            if not cat:
+                cat = next((name for name, b, e in kw if any(k in ba for k in b.split()) or any(k in en for k in e.split())), "💭 Concepts")
+        cat = cat or "💭 Concepts"
+        if all(x["w"] != ba for x in bank[cat]):
+            k = clip_key(ba)
+            bank[cat].append({"w": ba, "en": w.get("english", "?"), "clip": k if k in clips else ""})
+    return {"patterns": pat.get("patterns", [])[:5], "bank": [[k, v] for k, v in bank.items() if v]}
 
 
 def selam():
