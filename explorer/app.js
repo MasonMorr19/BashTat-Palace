@@ -607,16 +607,17 @@
     var o = (D.open || {})[p.id] || { entries: [], sentences: [], sources: {} };
     var q = (state.dq || "").trim().toLowerCase();
     function hit(a, b) { return String(a).toLowerCase().indexOf(q) >= 0 || String(b).toLowerCase().indexOf(q) >= 0; }
-    var seen = {}, own = q ? allWords(p).filter(function (w) {
+    var S = state.tab === "sents"; // 💬 Example Sentences room; otherwise 🔊 Audio Dictionary
+    var seen = {}, own = q && !S ? allWords(p).filter(function (w) {
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
-    var ent = q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
-    var sen = q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
+    var ent = S ? [] : q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
+    var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
     var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
-    h += '<p class="meta">' + o.entries.length + " open dictionary entries · " + o.sentences.length + " example sentences" +
-      (q ? "" : " · type to search, or page through every sentence below") +
-      (sen.length ? ' · <a href="#sents" class="pill">💬 Jump to the sentences</a>' : "") + "</p>";
+    h += '<p class="meta">' + (S ? o.sentences.length.toLocaleString() + " example sentences · " + PER + " a page · type to search, or flip with ← →" :
+      o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
+      (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, 30).map(function (w) {
       return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + L(p).code + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
@@ -636,7 +637,7 @@
         b(Math.min(pages - 1, pg + 1), "Next ›", pg < pages - 1, "Next (→ key)") + " " + b(pages - 1, "⏭", pg < pages - 1, "Last page") + " " +
         b(Math.floor(Math.random() * pages), "🎲", true, "A random page") + "</p>";
     }
-    if (sen.length) h += '<h3 id="sents">Example sentences</h3>' + pager() + sen.slice(pg * PER, (pg + 1) * PER).map(function (x) {
+    if (sen.length) h += pager() + sen.slice(pg * PER, (pg + 1) * PER).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
         (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : ' <span class="meta">' + esc(src(x[3])) + "</span>") + "</div>" +
         (x[4] ? '<div class="meta">' + L(p).twin + ' twin: <span lang="' + L(p).twinCode + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
@@ -670,25 +671,78 @@
     return h;
   }
 
+  // ---- 📍 Pook places: every small real place in this palace, wing by wing ----
+  function viewPookAll(p) {
+    var h = "", n = 0;
+    p.wings.forEach(function (w) { if (w.pook && w.pook.length) { n += w.pook.length; h += viewPook(p, w); } });
+    return '<p class="meta">' + n + " places within the loci, three rooms each: the word you meet there and a line to say in it.</p>" +
+      (h || '<div class="panel">No pook places in this palace yet.</div>');
+  }
+
+  // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
+  function viewNet() {
+    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
+    return '<p class="meta">One graph for all three Minds: words, their twins, the S-L-M peace root and the OCM themes. ' +
+      'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
+      '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';
+  }
+
+  // ---- 📻 Radio & podcasts: found and checked on the PC by tools/find_media.py ----
+  function viewRadio(p) {
+    var m = D.media || { radio: [], podcasts: [] }, lang = p.id;
+    var radio = m.radio.filter(function (r) { return r.lang === lang; }), pods = m.podcasts.filter(function (x) { return x.lang === lang; });
+    if (!radio.length && !pods.length) return '<div class="panel">Nothing found yet. On the PC, double-click find_media.bat: it searches open radio and podcast directories and keeps only what plays.</div>';
+    var h = '<p class="meta">Checked on ' + esc(m.checked || "?") + " from your PC · " + radio.length + " stations · " + pods.length + " podcasts · ✍️ = written in this language's own letters</p>";
+    h += "<h3>📻 Radio (" + radio.length + ")</h3>" + radio.slice(0, 80).map(function (r) {
+      return "<details><summary>" + (r.flag ? "✍️ " : "") + esc(r.name) + "</summary>" +
+        '<audio controls preload="none" src="' + esc(r.url) + '"></audio><p class="meta">' +
+        esc([r.country, r.codec, r.bitrate ? r.bitrate + " kbps" : "", String(r.tags || "").slice(0, 80)].filter(Boolean).join(" · ")) +
+        (r.homepage ? ' · <a href="' + esc(r.homepage) + '" target="_blank" rel="noopener">Station page</a>' : "") + "</p></details>";
+    }).join("");
+    h += "<h3>🎙️ Podcasts (" + pods.length + ")</h3>" + pods.slice(0, 80).map(function (x) {
+      return "<details><summary>" + (x.flag ? "✍️ " : "") + esc(x.title) + (x.author ? " · " + esc(x.author) : "") + "</summary>" +
+        (x.about ? '<p class="meta">' + esc(x.about) + "</p>" : "") +
+        x.episodes.map(function (e) { return "<p><b>" + esc(e.title) + "</b> · " + esc(e.date) + '<br><audio controls preload="none" src="' + esc(e.url) + '"></audio></p>'; }).join("") +
+        (x.page ? '<p><a href="' + esc(x.page) + '" target="_blank" rel="noopener">All episodes</a></p>' : "") + "</details>";
+    }).join("");
+    return h;
+  }
+
+  // The rooms, in the Streamlit app's order and with its names; [id, label, only these palaces]
+  var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
+    ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["pook", "📍 Pook places"],
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"]];
+  var LATER = ["✨ Golden Light", "⚖️ Independence", "📚 Four Birds", "⚔️ Ural-Batyr Epic", "🔤 Alphabet", "✍️ Sentence Builder",
+    "📖 Cultural Context", "🌟 Truth Unveiled", "🧘 Sacred Practice", "📈 Your Journey", "📚 The Eleven Pillars",
+    "📗 Сәлам course", "🎓 Lectures & Books", "📇 Verb Sheet", "🎶 Şiir ve Şarkı", "📥 Study files", "⚙️ Settings"];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
+    var ICON = { bashkir: "🦅", tatar: "🕌", turkish: "🌹" };
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
-      return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.native) + " · " + esc(x.name) + "</button>";
+      return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + (ICON[x.id] || "") + " " + esc(L(x).mind) + "</button>";
     }).join("");
-    var tabs = [["palace", "🏛 Palace"], ["review", "🔁 Review"], ["verbs", "🧩 Verb Lab"], ["grammar", "📚 Grammar"], ["dict", "📖 Dictionary"], ["map", "🗺️ Map"], ["tv", "📺 TV"]]
-      .filter(function (t) { return ((t[0] !== "verbs" && t[0] !== "grammar") || p.id === "tatar") && (t[0] !== "map" || p.id !== "turkish"); });
+    var tabs = ROOMS.filter(function (t) { return !t[2] || t[2].indexOf(p.id) >= 0; });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
       return '<button data-tab="' + t[0] + '" aria-pressed="' + (t[0] === state.tab) + '">' + t[1] + "</button>";
     }).join("");
+    document.getElementById("later").innerHTML = '<details class="small"><summary>Still in the Streamlit app (' + LATER.length + ")</summary><p>" +
+      LATER.map(esc).join(" · ") + "</p><p>These rooms move here in the next batches.</p></details>";
+    var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
-    document.getElementById("main").innerHTML =
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : state.tab === "dict" ? viewDict(p) : state.tab === "map" ? viewMap(p) :
-      s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p);
+    document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) :
+      s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
-    var lit = store(), n = Object.keys(lit).length;
-    document.getElementById("lanterns").textContent = n ? "🏮 " + n + " lantern" + (n > 1 ? "s" : "") + " lit across the palaces" : "No lanterns lit yet. No rush.";
+    var lit = store(), all = [];
+    p.wings.forEach(function (x) { x.stations.forEach(function (st) { all.push(st.id); }); });
+    var n = all.filter(function (id) { return lit[id]; }).length;
+    document.getElementById("barfill").style.width = (all.length ? 100 * n / all.length : 0) + "%";
+    document.getElementById("lanterns").innerHTML = "<b>" + n + "</b> / " + all.length + " stations lit 🏮" + (n ? "" : "<br><span class='small'>No lanterns lit yet. No rush.</span>");
+    var r = rstore(), t0 = today(), met = 0, ready = 0;
+    allWords(p).forEach(function (x) { var c = r[cardKey(p, x)]; if (c) { met++; if (c.next <= t0) ready++; } });
+    document.getElementById("today").innerHTML = '<div><span class="small">Words to review</span><b>' + ready + '</b></div><div><span class="small">Words met</span><b>' + met + "</b></div>";
     var q = document.getElementById("q");
     if (q && state.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
   }
@@ -735,7 +789,7 @@
     }
   });
   document.addEventListener("keydown", function (e) {
-    if (state.tab !== "dict" || !state.dpages || state.dpages < 2 || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (state.tab !== "sents" || !state.dpages || state.dpages < 2 || e.altKey || e.ctrlKey || e.metaKey) return;
     var tag = (e.target.tagName || "").toLowerCase();
     if (tag === "input" || tag === "textarea" || tag === "select") return;
     var pg = state.dpage || 0;
@@ -743,6 +797,12 @@
     else if (e.key === "ArrowLeft" && pg > 0) state.dpage = pg - 1;
     else return;
     e.preventDefault(); render(); window.scrollTo(0, 0);
+  });
+  document.getElementById("menu").addEventListener("click", function () {
+    var open = document.body.classList.toggle("sideopen"); this.setAttribute("aria-expanded", open);
+  });
+  document.getElementById("side").addEventListener("click", function (e) {
+    if (e.target.closest("[data-tab],[data-palace]")) document.body.classList.remove("sideopen");
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   render();

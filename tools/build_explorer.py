@@ -193,6 +193,19 @@ def verblab():
     return out
 
 
+def media():
+    """Radio stations and podcasts found and checked on the PC by tools/find_media.py
+    (app/data/world/media_found.json), trimmed for the page: 3 newest episodes a podcast."""
+    m = read_opt(ROOT / "app" / "data" / "world" / "media_found.json")
+    radio = [{k: r.get(k, "") for k in ("name", "lang", "url", "homepage", "country", "codec", "bitrate", "tags", "flag")}
+             for r in m.get("radio", [])]
+    pods = [{"title": x.get("title", ""), "author": x.get("author", ""), "lang": x.get("lang", ""), "page": x.get("page", ""),
+             "about": (x.get("about") or "")[:240], "flag": x.get("flag", ""),
+             "episodes": [{k: e.get(k, "") for k in ("title", "date", "url")} for e in x.get("episodes", [])[:3]]}
+            for x in m.get("podcasts", [])]
+    return {"checked": m.get("checked", ""), "radio": radio, "podcasts": pods}
+
+
 def tv():
     """Channel cards: each palace's own, plus World TV (app/data/*/channels.json)."""
     out = {}
@@ -286,7 +299,7 @@ def read_opt(path):
 
 
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(),
+    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(),
             "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX}}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
@@ -356,6 +369,7 @@ def study_zip() -> bytes:
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:  # mp3s don't shrink
         z.writestr("BashTat/bashtat.html", inline_page(hosted=False))
+        z.write(ROOT / "web" / "net.html", "BashTat/net.html")  # the 🕸️ Net Explorer room opens it
         for base in (BAK_AUDIO, TAT_AUDIO, TR_AUDIO):
             for f in sorted((ROOT / base).glob("*.mp3")):
                 z.write(f, "BashTat/" + base + f.name)

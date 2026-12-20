@@ -288,7 +288,8 @@ def show_picture(pid: str, caption: str = "", width: int | None = None):
         k = next((i for i, f in enumerate(pics) if main.is_file() and f.stat().st_size == main.stat().st_size
                   and f.read_bytes() == main.read_bytes()), len(pics) - 1)
     k %= len(pics)
-    st.image(str(pics[k]), caption=caption or None, width=width)
+    # Streamlit 1.5x refuses width=None: pass a width only when one is asked for
+    st.image(str(pics[k]), caption=caption or None, **({"width": width} if width else {}))
     if len(pics) > 1 and st.button(f"🔁 Other version ({k + 1} of {len(pics)})", key=f"{key}_btn"):
         st.session_state[key] = k + 1
         st.rerun()

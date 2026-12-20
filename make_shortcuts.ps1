@@ -4,7 +4,8 @@ $here = $PSScriptRoot
 $desk = [Environment]::GetFolderPath('Desktop')
 $shell = New-Object -ComObject WScript.Shell
 $items = @(
-    @{ Name = 'BashTat app';      Target = Join-Path $here 'run_app.bat' },
+    @{ Name = 'BashTat';          Target = Join-Path $here 'BashTat.bat' },
+    @{ Name = 'BashTat Streamlit (old app)'; Target = Join-Path $here 'run_app.bat' },
     @{ Name = 'BashTat browser';  Target = Join-Path $here 'open_browser_app.bat' },
     @{ Name = 'BashTat captions'; Target = Join-Path $here 'run_captions.bat' },
     @{ Name = 'BashTat record audio'; Target = Join-Path $here 'record_audio.bat' },
