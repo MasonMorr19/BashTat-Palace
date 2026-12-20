@@ -120,8 +120,20 @@ speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 
 ## Start it on Windows (double-click)
 
+**BashTat.bat is the one app now.** It starts a small server on this computer only
+(`tools/serve.py`, standard library) and opens http://localhost:8600/explorer/index.html.
+It is the browser app laid out like the Streamlit app: a sidebar with the palace
+(🦅 Bashkort, 🕌 Tatar, 🌹 Turkish Mind), the rooms under **Navigate**, 📊 Progress
+(stations lit) and 🎯 Today (words to review), and the room on the right under a big
+title. Because it is served from the repo folder, every clip and every picture you
+painted (`palaces/<palace>/pictures/`) shows, with no internet. On a phone-sized window
+the sidebar folds behind ☰. Rooms here so far: Palace, Audio Dictionary, Example
+Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar) and TV;
+the sidebar lists the rooms still in the Streamlit app, which move over in the next PRs.
+
 | File | What it does |
 |------|--------------|
+| `BashTat.bat` | **The one app** in your browser at http://localhost:8600 (all three palaces, clips and paintings, offline). Keep its window open while you study |
 | `run_app.bat` / `run_app.ps1` | Starts the app (both palaces) at http://localhost:8501; installs `requirements.txt` the first time |
 | `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
 | `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
