@@ -49,6 +49,11 @@ jobs:
           python3 tools/build_verbs.py --check | tee verbs.txt
           { echo ""; echo "### Tatar verbs"; echo '```'; cat verbs.txt; echo '```'; } >> health.md
 
+      - name: BashTat Net matches the palaces (graph, Cypher, offline viewer)
+        run: |
+          python3 tools/build_net.py --check | tee net.txt
+          { echo ""; echo "### BashTat Net"; echo '```'; cat net.txt; echo '```'; } >> health.md
+
       - name: World TV cards match the playlists
         run: |
           python3 tools/build_channels.py --check | tee channels.txt

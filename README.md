@@ -136,7 +136,7 @@ speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
 |--------|---------------|
 | `palaces/bashkir/` | Bashkir palace: app from Bashkort_Dictionary, MMS-bak clips, voice tools from Basqort, later a Bashkir vault |
 | `palaces/tatar/` | Tatar palace: the Obsidian "Tatar Vault", `tools/vault.py`, the Nested Hearth page |
-| `net/` | BashTat Net, generated word network across both palaces |
+| `net/` | BashTat Net: one offline graph over all three palaces (`bashtat_net.json`, Cypher copy, hand-kept `roots.json` and `station_ocm.json`); viewer in `web/net.html` |
 | `app/` | **The BashTat app** (grown from the Bashkir enhanced app): `app.py`, `modules/`, `data/bashkir/`, `data/tatar/` (generated) |
 | `streamlit_app.py` | Starts `app/app.py`; the same file locally and on Streamlit Cloud |
 | `explorer/` | The light offline page (`index.html`, `app.js`, `style.css`, generated `data.js`) |
@@ -294,6 +294,18 @@ The Meta MMS voices often blur **ң** (the "ng" of *sing*) and **ҙ** (the "th" 
 Choose 1: it makes about 80 test clips and opens `palaces/letter_test/index.html` (local only), one row per word and one column per fix; then you type your pick for each letter, and it re-records every clip with that letter (about 8,400 clips, 6-8 hours offline, single words first). Stop with `stop_recording.bat`; choose 2 later to carry on (a clip whose `index.json` entry already has the same `"fix"` is skipped). Then `push_recordings.bat` puts the changed clips on GitHub. Engine: `tools/letter_fix.py` (`count | download | test | choose | record`).
 
 Until a clip exists, 🔊 falls back to the browser's Russian voice.
+
+## BashTat Net: one graph for every Mind
+
+`python3 tools/build_net.py` turns the three palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 2,900 nodes and 4,600 links:
+
+- every palace word, with its station and locus;
+- Tatar–Bashkir and Turkish–Tatar **twins** from Apertium, always `verified: false`;
+- **OCM themes**, the shared floor. Bashkir 178/190 words have themes from the palace. Tatar 222/478 and Turkish 530/530 inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which. The 257 Tatar words that sit at no station wait for the LaBSE sorter;
+- the BashkortNet relations (ISA, HAS_PART …);
+- **roots** shared across the Minds, hand-kept with sources in `net/roots.json`. The first is **S-L-M** (peace): *сәлам*, *сәләм*, *selam*, *selamet* and Tagalog *salamat*, with Malay *selam* ("dive") recorded as a false twin.
+
+In the app it sits at the top of **🕸️ BashkortNet / TatarNet / TürkNet Explorer**, with downloads for all three files. CI checks that the files match the palaces (`--check`), and `tests/test_net.py` checks the graph has no broken links, every twin is unverified and every inherited theme says where it came from. See `net/README.md`.
 
 ## BashTat Net: Tatar and Bashkir twins
 
