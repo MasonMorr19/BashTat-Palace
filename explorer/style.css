@@ -274,3 +274,7 @@ table.vt th.y { background:#cfe3d2; } table.vt th.n { background:#f0d2cb; } tabl
 .abc span.sp, .abc-key { background:#00af66; color:#fff; } .abc-key { padding:1px 8px; border-radius:4px; }
 .abcrow { display:flex; gap:20px; align-items:center; } .abcbig { font-size:2.6rem; font-weight:700; color:#fff; background:#00af66; border-radius:12px; padding:14px 26px; }
 table.vt { table-layout:fixed; } table.vt td:first-child, table.vt th:first-child { width:3.6em; } table.vt .cell { overflow-wrap:anywhere; text-align:left; }
+.picbox { position: relative; display: inline-block; max-width: 520px; width: 100%; }
+.picbox .rot { position: absolute; right: 8px; top: 8px; padding: 4px 9px; opacity: .85; }
+.picbox:has(img.small) { width: 120px; }
+.picbox:has(img.small) .rot { right: 2px; top: 2px; padding: 1px 5px; font-size: 12px; }

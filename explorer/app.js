@@ -41,9 +41,19 @@
   function picture(p, id, cls) {
     var path = "palaces/" + p.id + "/pictures/" + p.id + "-" + id + ".jpg";
     var online = D.raw + path, tries = HOSTED ? [online] : [CLIPROOT + path, "../" + path, online];
-    return '<img class="' + (cls || "pic") + '" alt="" loading="lazy" src="' + esc(tries[0]) + '" data-next="' +
+    return '<span class="picbox"><img class="' + (cls || "pic") + '" alt="" loading="lazy" src="' + esc(tries[0]) + '" data-next="' +
       esc(tries.slice(1).join("|")) + '" onerror="var n=this.dataset.next.split(\'|\').filter(Boolean);' +
-      'if(n.length){this.dataset.next=n.slice(1).join(\'|\');this.src=n[0];}else this.remove();">';
+      'if(n.length){this.dataset.next=n.slice(1).join(\'|\');this.src=n[0];}else this.parentNode.remove();">' +
+      '<button class="btn rot" data-rot title="Other version of this picture">🔁</button></span>';
+  }
+  // 🔁 shows the next kept version (<id>.v1.jpg, .v2.jpg, ...); after the last it goes back to the first.
+  function rotate(btn) {
+    var img = btn.parentNode.querySelector("img"), base = img.dataset.base;
+    if (!base) { base = img.src.replace(/(\.v\d+)?\.jpg(\?.*)?$/, ""); img.dataset.base = base; img.dataset.v = "0"; }
+    var v = (+img.dataset.v || 0) + 1, probe = new Image();
+    probe.onload = function () { img.dataset.v = String(v); img.src = probe.src; };
+    probe.onerror = function () { if (v > 1) { img.dataset.v = "1"; img.src = base + ".v1.jpg"; } };
+    probe.src = base + ".v" + v + ".jpg";
   }
   function play(p, clip) {
     var urls = clipUrls(p, clip), i = 0;
@@ -804,6 +814,8 @@
   }
 
   document.addEventListener("click", function (e) {
+    var r = e.target.closest("[data-rot]");
+    if (r) { rotate(r); return; }
     var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt]");
     if (!t) return;
     var vc = verbClick(t);

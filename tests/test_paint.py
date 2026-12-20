@@ -80,3 +80,44 @@ class TestPaintAll(unittest.TestCase):
         self.assertIn("show_picture(f\"pk-{x['id']}-", app)
         js = (ROOT / "explorer" / "app.js").read_text(encoding="utf-8")
         self.assertIn('h += picture(p, s.id);', js)
+
+
+class TestVersions(unittest.TestCase):
+    def test_every_paint_is_kept_and_can_be_chosen(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            old_root = paint.ROOT
+            paint.ROOT = Path(tmp)
+            steps_seen = []
+
+            def fake(p, n, s, steps=1, on_step=None):
+                for i in range(steps):
+                    on_step and on_step(i + 1, steps, Image.new("RGB", (4, 4), (i * 60, 0, 0)))
+                    steps_seen.append(paint._progress.get("tatar-x", {}).get("step"))
+                return Image.new("RGB", (8, 8), (s % 255, 0, 0))
+            paint._painters["local"] = fake
+            try:
+                d = Path(tmp) / "palaces/tatar/pictures"
+                d.mkdir(parents=True)
+                Image.new("RGB", (8, 8)).save(d / "tatar-x.jpg")  # made before versions existed
+                paint.write_index("tatar", {"tatar-x": {"prompt": "old", "seed": 5}})
+                item = {"id": "tatar-x", "palace": "tatar", "seed": 5, "title": "X"}
+                rec = paint.paint(item, "a mosque", "local", True, "s", "n", steps=4)
+                self.assertEqual(steps_seen, [1, 2, 3, 4])
+                self.assertNotIn("tatar-x", paint._progress)
+                self.assertEqual([f.name for f in paint.versions("tatar", "tatar-x")], ["tatar-x.v1.jpg", "tatar-x.v2.jpg"])
+                self.assertEqual(rec["shown"], 2)
+                self.assertEqual([v["v"] for v in rec["versions"]], [1, 2])
+                rec = paint.paint(item, "a mosque at dawn", "local", True, "s", "n")
+                self.assertEqual(rec["shown"], 3)
+                paint.choose(item, 1)
+                self.assertEqual((d / "tatar-x.jpg").read_bytes(), (d / "tatar-x.v1.jpg").read_bytes())
+                self.assertEqual(paint.read_index("tatar")["tatar-x"]["shown"], 1)
+                self.assertIn('data-v="3"', paint.page({"style": "s", "items": [item | {"kind": "station", "prompt": "p"}]}))
+            finally:
+                paint.ROOT = old_root
+                paint._painters.clear()
+
+    def test_walk_rotates_versions(self):
+        self.assertIn("Other version", (ROOT / "app" / "app.py").read_text(encoding="utf-8"))
+        self.assertIn("function rotate(btn)", (ROOT / "explorer" / "app.js").read_text(encoding="utf-8"))
