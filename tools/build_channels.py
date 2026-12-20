@@ -51,7 +51,7 @@ def parse(path: Path) -> list[dict]:
 
 def card(info: dict, url: str, source: str) -> dict:
     name, group = info["name"], info.get("group-title", "")
-    lang = next((v for k, v in NAME_LANG.items() if k in name), GROUP_LANG.get(group, ""))
+    lang = next((v for k, v in NAME_LANG.items() if k in name), info.get("tvg-language") or GROUP_LANG.get(group, ""))
     notes = []
     if "Ⓖ" in name:
         notes.append("geo-blocked outside its country (needs a VPN there)")
@@ -66,7 +66,9 @@ def card(info: dict, url: str, source: str) -> dict:
         "name": name, "group": group, "lang": lang,
         "kind": "web page" if youtube else "stream",
         "description": "", "site": url if youtube else "", "stream": "" if youtube else url,
-        "logo": info.get("tvg-logo", ""), "source": f"playlists/{source} (sent by the user 2026-12-13)",
+        "logo": info.get("tvg-logo", ""),
+        "source": f"playlists/{source} " + ("(found by tools/find_media.py in iptv-org)" if source.startswith("found_")
+                                            else "(sent by the user 2026-12-13)"),
         "status": "; ".join(notes) or "listed; play it to check",
     }
 
