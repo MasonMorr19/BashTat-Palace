@@ -251,7 +251,7 @@ PALACES = {
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
 TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
-TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı", "Pook places")
+TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı")
 NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
@@ -269,6 +269,13 @@ def current_palace() -> str:
 
 def P() -> dict:
     return PALACES[current_palace()]
+
+
+def show_picture(pid: str, caption: str = "", width: int | None = None):
+    """Picture painted for a station or pook room (tools/paint), if it exists: palaces/<p>/pictures/<pid>.jpg."""
+    f = ROOT_DIR / "palaces" / current_palace() / "pictures" / f"{current_palace()}-{pid}.jpg"
+    if f.is_file():
+        st.image(str(f), caption=caption or None, width=width)
 
 
 @st.cache_data
@@ -1131,6 +1138,7 @@ if "Palace" in selected_page:
             station_words = station.get('words', [])
 
             with st.expander(f"📍 Station {station.get('number', '?')}: {station_name}", expanded=True):
+                show_picture(station.get("id", selected_locus), width=420)
                 # Opening meditation
                 opening_med = station.get('opening_meditation', '')
                 if opening_med:
@@ -4291,9 +4299,13 @@ elif "Şiir ve Şarkı" in selected_page:
 # === PAGE: POOK PLACES (Turkish Mind) ===
 elif "Pook places" in selected_page:
     st.title("📍 Pook: real places, three rooms each")
-    st.markdown("*Each locus has one real place. Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "
-                "\"Burada … var.\" = \"There is … here.\"*")
-    data = _load_json("turkish", "pook.json", {"pook": []})
+    st.markdown({"turkish": "*Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "
+                            "\"Burada … var.\" = \"There is … here.\"*",
+                 "tatar": "*Walk in: Керү (entrance), Үзәк (centre), Күренеш (view). "
+                          "\"Монда … бар.\" = \"There is … here.\"*",
+                 "bashkir": "*Walk in: Инеү (entrance), Үҙәк (centre), Күренеш (view). "
+                            "\"Бында … бар.\" = \"There is … here.\"*"}[current_palace()])
+    data = _load_json(current_palace(), "pook.json", {"pook": []})
     loci = load_loci()
     walk = {k: i for i, k in enumerate(loci)}
     for x in sorted(data["pook"], key=lambda x: walk.get(x["locus"], 99)):
@@ -4305,6 +4317,7 @@ elif "Pook places" in selected_page:
             cols = st.columns(3)
             for c, r in zip(cols, x["rooms"]):
                 with c:
+                    show_picture(f"pk-{x['id']}-{r.get('room_en', r['room']).lower()}")
                     st.markdown(f"**{r['room']}** · {r['room_en']}")
                     st.markdown(f"<div style='font-size:1.5em'>{r['sentence']}</div>", unsafe_allow_html=True)
                     st.caption(r["sentence_en"])

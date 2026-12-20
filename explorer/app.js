@@ -30,6 +30,14 @@
     var local = CLIPROOT + p.clipBase + clip + ".mp3", online = D.raw + p.clipBase + clip + ".mp3";
     return HOSTED ? [online] : [local, online];
   }
+  // Pictures painted by tools/paint (palaces/<palace>/pictures/<palace>-<id>.jpg); hidden until one exists.
+  function picture(p, id, cls) {
+    var path = "palaces/" + p.id + "/pictures/" + p.id + "-" + id + ".jpg";
+    var online = D.raw + path, tries = HOSTED ? [online] : [CLIPROOT + path, "../" + path, online];
+    return '<img class="' + (cls || "pic") + '" alt="" loading="lazy" src="' + esc(tries[0]) + '" data-next="' +
+      esc(tries.slice(1).join("|")) + '" onerror="var n=this.dataset.next.split(\'|\').filter(Boolean);' +
+      'if(n.length){this.dataset.next=n.slice(1).join(\'|\');this.src=n[0];}else this.remove();">';
+  }
   function play(p, clip) {
     var urls = clipUrls(p, clip), i = 0;
     (function next() {
@@ -84,11 +92,11 @@
       h += '<div class="wing" data-station="' + esc(s.id) + '"><h3>' + (lit[s.id] ? "🏮 " : "") + esc(s.title) + "</h3><p>" +
         s.words.length + " words</p></div>";
     });
-    return h + "</div>" + viewPook(w);
+    return h + "</div>" + viewPook(p, w);
   }
 
   // 🏡 Pook: small real places inside this locus, each with three rooms (entrance, centre, view)
-  function viewPook(w) {
+  function viewPook(p, w) {
     if (!w.pook || !w.pook.length) return "";
     var h = "<h3>🏡 Places within " + esc(w.name.split(" – ")[0]) + "</h3>";
     w.pook.forEach(function (x) {
@@ -96,7 +104,7 @@
         ' <span class="meta">' + esc(x.kind) + "</span></h4>" +
         "<ul>" + x.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
         '<table class="rooms"><tr><th>Room</th><th>Word</th><th>Say it here</th></tr>' + x.rooms.map(function (r) {
-          return "<tr><td>" + esc(r.room) + ' <span class="meta">' + esc(r.room_en) + "</span></td>" +
+          return "<tr><td>" + picture(p, "pk-" + x.id + "-" + String(r.room_en || r.room).toLowerCase(), "pic small") + esc(r.room) + ' <span class="meta">' + esc(r.room_en) + "</span></td>" +
             '<td><button class="cell" data-say="' + esc(r.word) + '">' + esc(r.word) + '</button> <span class="en">' + esc(r.en) + "</span></td>" +
             '<td><button class="cell" data-say="' + esc(r.sentence) + '">' + esc(r.sentence) + '</button> <span class="en">' + esc(r.sentence_en) + "</span></td></tr>";
         }).join("") + "</table>" +
@@ -110,6 +118,7 @@
   function viewStation(p, w, s) {
     var lit = store();
     var h = '<p class="crumbs"><a data-home>' + esc(p.name) + "</a> › <a data-wing-back>" + esc(w.name) + "</a> › " + esc(s.title) + "</p>";
+    h += picture(p, s.id);
     if (s.intro) h += '<div class="panel">' + esc(s.intro) + "</div>";
     if (s.seal && s.seal.root) {
       h += '<div class="panel"><h4>Seal</h4><div class="big">' + esc(s.seal.root) + " · " + esc(s.seal.en) + "</div>" +
