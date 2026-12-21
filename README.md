@@ -370,7 +370,11 @@ fills in glosses and sentences (CI `--check`, `tests/test_perches.py`). First fu
 **Ufa Arena** (Salavat Yulaev's ice) and **Bashkir State University** (Bashkort Mind) and
 **Tubatay**, Kazan's Tatar fast food with its prayer room (Tatar Mind). Since then every Bashkir
 (14) and Tatar (10) place is a full Perch: 144 rooms, each with a scene and 3–4 words. The old
-one-word line of each Gate / Heart / Lookout stays as its second sentence (it is recorded). The browser room and the
+one-word line of each Gate / Heart / Lookout stays as its second sentence (it is recorded).
+The 31 Turkish places are full Perches too (186 rooms). Write their rooms in the Türkiye Vault's
+`pook/` notes (Properties: `zoom`, `words`, `imago`, `statue`, `action`); `tools/turkish_vault.py build`
+runs the same Perch builder, and `Türkiye Vault/_data/gloss.md` picks the right sense of a word
+(ateş 'fire', not the name). The browser room and the
 Streamlit page are both called **🦅 Perches**.
 
 ### Older notes: pook

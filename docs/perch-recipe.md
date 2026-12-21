@@ -34,4 +34,5 @@ Write the hand parts in `app/data/<palace>/pook.json`, then run
 
 CI runs it with `--check`. Old three-room places keep their rooms as Gate / Heart / Lookout
 (their pictures are still named entrance / centre / view) until their other three rooms are added.
-Turkish places come from the Türkiye Vault and get their rooms there.
+Turkish places live in the Türkiye Vault: write the same hand fields in a `pook/` note's Properties,
+then `python tools/turkish_vault.py build` (it calls the Perch builder; senses in `_data/gloss.md`).
