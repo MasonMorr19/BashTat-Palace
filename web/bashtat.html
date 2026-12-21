@@ -2000,7 +2000,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
         ' <span class="meta">' + esc([e.place, e.room, e.src, e.added].filter(Boolean).join(" · ")) + "</span>" +
         (e.twins ? '<div class="meta">twins: ' + e.twins.map(function (t) { return esc(t.palace + " " + t.w + " (" + t.via + ")"); }).join(", ") + "</div>" : "") +
         (e.sentence ? '<div class="en">' + esc(e.sentence) + (e.sentence_en ? " · " + esc(e.sentence_en) : "") + "</div>" : "") + "</div>"; }).join("");
-    return h;
+    return h + "<hr><h3>▶ Next steps, from here</h3>" + runButtons(["import_words", "record", "push"]);
   }
   function addWord() {
     function v(id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; }
@@ -2084,7 +2084,24 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
       out += "<h3>First sentences</h3>" + sents.slice(0, 12).map(function (s) { return '<div class="drow"><button class="cell" data-say="' + esc(s) + '">' + esc(s) + "</button></div>"; }).join("");
     }
     if (mine.length) out += "<h3>Your texts</h3><ul>" + mine.join("") + "</ul>";
+    out += "<h3>Next steps, from here</h3>" + runButtons(["hunt", "import_words", "push", "stop_recording"]);
     return out;
+  }
+  // ▶ buttons: BashTat.bat starts a helper (.bat) in its own window; the page never runs anything else.
+  function runButtons(jobs) {
+    var L2 = { hunt: "▶ Process my texts (cut, record, push)", import_words: "▶ Import my words", record: "▶ Record missing audio",
+      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting" };
+    if (!onServer()) return '<p class="meta">Open BashTat.bat to get the ▶ buttons (they start the helpers on this PC).</p>';
+    return '<p class="row">' + jobs.map(function (j) { return '<button class="btn" data-run="' + j + '">' + L2[j] + "</button>"; }).join(" ") + "</p>" +
+      (state.runmsg ? '<p class="ok">' + esc(state.runmsg) + "</p>" : "") +
+      '<p class="meta">Each one opens its own window so you can watch it; close that window to stop. Then refresh this page (F5) to see the result. ' +
+      "If a window seems stuck and its title says Select, press Esc.</p>";
+  }
+  function runJob(job) {
+    fetch("/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ job: job }) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); })
+      .then(function (j) { state.runmsg = "Started " + j.started + " in the window \u201c" + j.window + "\u201d."; render(); })
+      .catch(function (e) { state.runmsg = "Didn't start: " + e.message; render(); });
   }
   function huntRead() {
     function v(id) { var el = document.getElementById(id); return el ? el.value : ""; }
@@ -2097,7 +2114,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     fetch("/corpus", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ palace: p.id, title: h.title || "Untitled", source: h.src, licence: h.lic, text: h.text }) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); })
-      .then(function (j) { state.hmsg = "Kept as " + j.saved + ". Now run hunt.bat: it records the sentences" + (h.lic === "open" ? " and, online, puts the text on GitHub." : " (they stay on this PC)."); PRIV = null; render(); })
+      .then(function (j) { state.hmsg = "Kept as " + j.saved + " (" + j.sentences + " sentences). Press ▶ Process my texts below to record them" + (h.lic === "open" ? " and, online, put the text on GitHub." : " (they stay on this PC)."); PRIV = null; state.hunt = {}; render(); })
       .catch(function (e) { state.hmsg = "Not saved: " + e.message; render(); });
   }
   document.addEventListener("change", function (e) {
@@ -2652,7 +2669,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     var s = settings(), j = jstore(), m = mastered(p), lang = lname(p);
     var stage = m >= 500 && j.truth ? ["🟣 Religious (Identity Seeker)", "You're making " + lang + " part of who you are."] :
       m >= 100 || j.reviews >= 200 ? ["🟡 Ethical (Committed Learner)", "You've chosen to commit. Daily practice is your path."] : ["🔵 Aesthetic (Curious Explorer)", "Exploration and curiosity drive you. Beautiful!"];
-    return viewPictures() + "<hr><h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
+    return viewPictures() + "<hr><h3>▶ Helpers on this PC</h3>" + runButtons(["hunt", "import_words", "record", "paint_all", "push", "stop_recording", "stop_painting"]) + "<hr><h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
       '<label>Browser voice speed <input type="range" id="srate" min="0.5" max="1.5" step="0.05" value="' + s.rate + '"> <b>' + s.rate.toFixed(2) + "</b></label>" +
       '<p><button class="btn" data-say="' + esc({ bashkir: "Сәләм", tatar: "Сәлам", turkish: "Merhaba" }[p.id] || "Сәләм") + '">🔊 Try it</button></p>' +
       "<h3>🔄 Your progress</h3><p>Everything you do here (lanterns, review boxes, Verb Lab scores, journey, phrasebook) is kept in this browser on this computer. Save a copy to move it to another computer or keep it safe.</p>" +
@@ -2707,12 +2724,13 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
       if (v) { pf.first[t.dataset.pfirst] = v; var one = {}; one[t.dataset.pfirst] = v; savePicPrefs(pf, { first: one }); } return;
     }
+    if (t.dataset.run) { runJob(t.dataset.run); return; }
     if (t.id === "hsave") { saveHunt(); return; }
     if (t.dataset.hadd) { huntToInbox(t.dataset.hadd, t.dataset.hex || ""); t.disabled = true; t.textContent = "✓ in inbox"; return; }
     if (t.id === "awsave") { addWord(); return; }

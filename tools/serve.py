@@ -15,6 +15,7 @@ which paint_all.bat paints first.
 import argparse
 import functools
 import json
+import os
 import re
 import shutil
 import http.server
@@ -108,6 +109,31 @@ def save_text(req: dict) -> dict:
             "sentences": rep[(pal, kind)][1]}
 
 
+# ▶ buttons in the page start these helpers in their OWN visible window (so you can watch them,
+# and close that window to stop). Only these names: the page can't run anything else.
+JOBS = {"hunt": ("BashTat text hunt", "hunt.bat"), "import_words": ("BashTat word inbox", "import_words.bat"),
+        "record": ("BashTat recording", "record_audio.bat"), "paint_all": ("BashTat painting pictures", "paint_all.bat"),
+        "push": ("BashTat push to GitHub", "push_recordings.bat"), "stop_recording": ("stop", "stop_recording.bat"),
+        "stop_painting": ("stop", "stop_painting.bat")}
+
+
+def run_job(req: dict, root: pathlib.Path = ROOT, launch=None) -> dict:
+    job = str(req.get("job", ""))
+    if job not in JOBS:
+        raise ValueError(f"unknown job {job!r}")
+    title, bat = JOBS[job]
+    if not (root / bat).is_file():
+        raise ValueError(f"{bat} is missing")
+    if launch is None:
+        import subprocess
+        if os.name != "nt":
+            raise ValueError("the ▶ buttons start Windows windows: run " + bat + " yourself on this computer")
+        env = dict(os.environ, PYTHONUNBUFFERED="1")
+        launch = lambda: subprocess.Popen(f'start "{title}" cmd /k "{bat}"', cwd=str(root), shell=True, env=env)  # noqa: E731
+    launch()
+    return {"started": bat, "window": title}
+
+
 def private_texts() -> dict:
     out = {}
     for pal in ("bashkir", "tatar", "turkish"):
@@ -132,14 +158,14 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def do_POST(self):
-        if self.path not in ("/pictures", "/inbox", "/corpus"):
+        if self.path not in ("/pictures", "/inbox", "/corpus", "/run"):
             return self.send_error(404)
         try:
             n = int(self.headers.get("Content-Length", 0))
             if n > (40_000_000 if self.path == "/corpus" else 200_000):  # a whole book is fine
                 raise ValueError("too big")
             req = json.loads(self.rfile.read(n) or b"{}")
-            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text}[self.path](req)), 200
+            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text, "/run": run_job}[self.path](req)), 200
         except (ValueError, json.JSONDecodeError) as e:
             out, code = {"error": str(e)}, 400
         body = json.dumps(out).encode("utf-8")
