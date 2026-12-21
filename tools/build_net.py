@@ -123,6 +123,35 @@ def build(root=ROOT):
                         tid = word("ba", m.group(1), m.group(2) or "")
                         edge(wid, tid, "rel", rel=rel)
 
+    # 1b. Perches: each small place, its six zoom rooms' words, and the words you added (my_words.json)
+    for palace, lang in PALACES:
+        loci = load(data / palace / "loci.json")
+        pf = data / palace / "pook.json"
+        for pk in (load(pf).get("pook", []) if pf.exists() else []):
+            pid = node(f"perch:{palace}:{pk['id']}", kind="perch", palace_id=palace,
+                       text=f"{pk['name']} · {pk.get('en', '')}".strip(" ·"))
+            lk = pk.get("locus", "")
+            if lk:
+                lid = node(f"locus:{palace}:{lk}", kind="locus", palace_id=palace,
+                           text=(loci.get(lk) or {}).get("display_name") or lk)
+                edge(pid, lid, "in")
+            for r in pk.get("rooms", []):
+                for w in r.get("words_en", []):
+                    wid = word(lang, w["w"], w.get("en", ""), palace=True)
+                    nodes[wid]["palace"] = True
+                    edge(wid, pid, "perch", room=r.get("zoom", ""))
+        mf = data / palace / "my_words.json"
+        for e in (load(mf).get("entries", []) if mf.exists() else []):
+            wid = word(lang, e["w"], e.get("en", ""), palace=True)
+            nodes[wid]["palace"] = True
+            nodes[wid]["mine"] = True
+            if e.get("place") and f"perch:{palace}:{e['place']}" in nodes:
+                edge(wid, f"perch:{palace}:{e['place']}", "perch", room=e.get("room", ""))
+            for t in e.get("twins", []):
+                tl = dict(PALACES).get(t["palace"])
+                if tl:
+                    edge(wid, word(tl, t["w"]), "twin", source=t.get("via", ""), verified=False)
+
     # 2. twins (Apertium): only pairs that touch a palace word, so the graph stays readable
     def twins(path, la, lb):
         if not path.exists():
@@ -170,7 +199,7 @@ def build(root=ROOT):
                 for o in sorted(by_gloss[gloss_key(n["gloss"])]):
                     got.setdefault(o, f"same English gloss '{gloss_key(n['gloss'])}'")
             if not got:  # last: the station's hand-kept theme (net/station_ocm.json)
-                for st in sorted(e["b"] for e in edges if e["a"] == nid and e["kind"] == "at"):
+                for st in sorted(e["b"] for e in edges if e["a"] == nid and e["kind"] == "at" and e["b"].startswith("st:")):
                     _, pal, locus, num = st.split(":", 3)
                     for code in station_ocm.get(pal, {}).get(locus, {}).get(str(num), []):
                         o = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
