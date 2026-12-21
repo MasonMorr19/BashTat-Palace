@@ -36,7 +36,9 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PALACES = ("bashkir", "tatar")  # Turkish pook.json is made from the Türkiye Vault (tools/turkish_vault.py): its perches come later, from there
+# Turkish pook.json is made from the Türkiye Vault: write its rooms in the vault's pook/ notes, and
+# tools/turkish_vault.py build calls enrich("turkish", ...) itself. This script writes these two:
+PALACES = ("bashkir", "tatar")
 ZOOM = ["eagle", "gate", "path", "heart", "close", "lookout"]
 # The zoom rooms walk Diwa ng Tahanan's stairs (I To Be ... VII To Intend), so a room's scene,
 # figure and action can borrow the same way of seeing: imago (what you see), statue (who is there),
@@ -92,7 +94,7 @@ def short(en):
 
 
 def real(sentences, words, used, avoid=()):
-    """The real sentence that uses the most of the room's words (then the shortest, Tatoeba first).
+    """The real sentence that uses the most of the room's words (then Tatoeba first, then the shortest).
     A word of 3 letters or fewer must stand alone (су is not сугыгыз); a longer one may take an
     ending of up to 6 letters (ҡала -> ҡалала), but not a hyphen (халыҡ-ара is 'international')."""
     pats = [re.compile(r"(?<![\w-])" + re.escape(norm(w)) + (r"(?![\w-])" if len(w) <= 3 else r"\w{0,6}(?![\w-])"))
@@ -104,7 +106,7 @@ def real(sentences, words, used, avoid=()):
         hits = sum(1 for p in pats if p.search(t))
         if s["t"] in used or s["t"] in avoid or n < 2 or n > 14 or not hits:
             continue
-        key = (-hits, n, s["src"] != "tatoeba", s["t"])
+        key = (-hits, s["src"] != "tatoeba", n, s["t"])  # everyday Tatoeba lines before long FLORES news
         if best is None or key < best[0]:
             best = (key, s)
     if not best:
@@ -113,11 +115,20 @@ def real(sentences, words, used, avoid=()):
     return {"t": s["t"], "en": s["en"], "src": s["src"], "url": s.get("url", "")}
 
 
+GENERATED = ("words_en", "sentences", "stair", "pic")  # never kept in a vault note
+
+
 def build(palace):
     path = ROOT / "app" / "data" / palace / "pook.json"
     data = read(path)
     if not data:
         return None, None
+    return path, json.dumps(enrich(palace, data), ensure_ascii=False, indent=2) + "\n"
+
+
+def enrich(palace, data):
+    """Fill in one palace's places ({"pook": [...], "gloss": {...}}) in place and return it.
+    tools/turkish_vault.py calls this too, so Turkish rooms written in the Türkiye Vault get the same."""
     gl = glossary(palace)
     ex = read(ROOT / "app" / "data" / palace / "examples.json").get("sentences", [])
     for place in data["pook"]:
@@ -164,7 +175,7 @@ def build(palace):
         if len(zs) == 6:
             last = place["rooms"][-1]
             assert PEACE[palace] in [norm(w) for w in last["words"]], f"{palace} {place['id']}: the Lookout must end on {PEACE[palace]}"
-    return path, json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    return data
 
 
 def main(argv=None):
@@ -172,7 +183,7 @@ def main(argv=None):
     stale = []
     for p in PALACES:
         path, text = build(p)
-        if path is None:
+        if path is None or p not in PALACES:
             continue
         if check:
             if path.read_text(encoding="utf-8") != text:

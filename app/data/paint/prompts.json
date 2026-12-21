@@ -2218,13 +2218,31 @@
    "seed": 35316584
   },
   {
+   "id": "turkish-pk-istanbul_historic-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "İstanbul'un Tarihi Alanları · Kartal gözü",
+   "prompt": "Historic Areas of Istanbul, the old city on its peninsula between two seas, domes and minarets everywhere, a golden eagle over the Bosphorus, it glides from Asia to Europe in one breath",
+   "seed": 196948148
+  },
+  {
    "id": "turkish-pk-istanbul_historic-entrance",
    "palace": "turkish",
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Giriş",
-   "prompt": "Historic Areas of Istanbul, entrance view, There is a bridge here",
+   "prompt": "Historic Areas of Istanbul, the land walls and an old city gate, a street seller at the gate, he calls out and waves you through",
    "seed": 78849321
+  },
+  {
+   "id": "turkish-pk-istanbul_historic-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "İstanbul'un Tarihi Alanları · Yol",
+   "prompt": "Historic Areas of Istanbul, a covered bazaar, ferries and gulls on the water, a ferry captain, he sounds the horn as the ferry leaves",
+   "seed": 241799161
   },
   {
    "id": "turkish-pk-istanbul_historic-centre",
@@ -2232,8 +2250,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Merkez",
-   "prompt": "Historic Areas of Istanbul, centre view, There is sea here",
+   "prompt": "Historic Areas of Istanbul, the Galata bridge over the Golden Horn, the sea all around, fishermen on the bridge, they cast their lines in a long row",
    "seed": 904463866
+  },
+  {
+   "id": "turkish-pk-istanbul_historic-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "İstanbul'un Tarihi Alanları · Yakından",
+   "prompt": "Historic Areas of Istanbul, a worn stone of the old walls, your own hand, you touch stone that has seen empires",
+   "seed": 1279053896
   },
   {
    "id": "turkish-pk-istanbul_historic-view",
@@ -2241,8 +2268,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Manzara",
-   "prompt": "Historic Areas of Istanbul, view view, There is peace here",
+   "prompt": "Historic Areas of Istanbul, sunset over the Bosphorus, the city glowing, two strangers on a ferry, they share tea and watch the sun go down: peace",
    "seed": 497701937
+  },
+  {
+   "id": "turkish-pk-ankara_anitkabir-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Anıtkabir · Kartal gözü",
+   "prompt": "Anıtkabir, a hill above Ankara with a huge stone monument, a golden eagle over the hill, it circles the columns slowly",
+   "seed": 1229181632
   },
   {
    "id": "turkish-pk-ankara_anitkabir-entrance",
@@ -2250,8 +2286,17 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Giriş",
-   "prompt": "Anıtkabir, entrance view, There is a road here",
+   "prompt": "Anıtkabir, the Road of Lions with stone lions on each side, a guard standing still, he does not move, even when a fly lands",
    "seed": 902401046
+  },
+  {
+   "id": "turkish-pk-ankara_anitkabir-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Anıtkabir · Yol",
+   "prompt": "Anıtkabir, trees along the road, statues of people, a flag moving, a schoolgirl with a flag, she walks slowly with her class",
+   "seed": 1597752779
   },
   {
    "id": "turkish-pk-ankara_anitkabir-centre",
@@ -2259,8 +2304,17 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Merkez",
-   "prompt": "Anıtkabir, centre view, There is a tree here",
+   "prompt": "Anıtkabir, the great hall of marble, silent, visitors with bowed heads, they stand in silence",
    "seed": 887222750
+  },
+  {
+   "id": "turkish-pk-ankara_anitkabir-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Anıtkabir · Yakından",
+   "prompt": "Anıtkabir, a word carved in the marble, your own finger, you follow the carved letters",
+   "seed": 63681964
   },
   {
    "id": "turkish-pk-ankara_anitkabir-view",
@@ -2268,8 +2322,17 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Manzara",
-   "prompt": "Anıtkabir, view view, There is peace here",
+   "prompt": "Anıtkabir, from the steps: the whole city of Ankara under the sky, an old man, he says Atatürk's words: peace at home, peace in the world",
    "seed": 568439543
+  },
+  {
+   "id": "turkish-pk-bursa_cumalikizik-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Bursa ve Cumalıkızık · Kartal gözü",
+   "prompt": "Bursa and Cumalıkızık, Bursa at the foot of Uludağ, and a village of old houses above it, a golden eagle over the mountain, it lands on a village roof",
+   "seed": 208095632
   },
   {
    "id": "turkish-pk-bursa_cumalikizik-entrance",
@@ -2277,8 +2340,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Giriş",
-   "prompt": "Bursa and Cumalıkızık, entrance view, There is a market here",
+   "prompt": "Bursa and Cumalıkızık, a cobbled street and old wooden doors, a grandmother at her door, she offers you homemade jam",
    "seed": 661328345
+  },
+  {
+   "id": "turkish-pk-bursa_cumalikizik-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Bursa ve Cumalıkızık · Yol",
+   "prompt": "Bursa and Cumalıkızık, Ottoman houses with purple and yellow walls, windows over the street, a cat on a window, it watches you from above",
+   "seed": 1395802356
   },
   {
    "id": "turkish-pk-bursa_cumalikizik-centre",
@@ -2286,8 +2358,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Merkez",
-   "prompt": "Bursa and Cumalıkızık, centre view, There is silk here",
+   "prompt": "Bursa and Cumalıkızık, the silk market of Bursa, shining cloth everywhere, a silk seller, she unrolls a scarf like water",
    "seed": 1093062688
+  },
+  {
+   "id": "turkish-pk-bursa_cumalikizik-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Bursa ve Cumalıkızık · Yakından",
+   "prompt": "Bursa and Cumalıkızık, one silk thread in your fingers, your own hand, you pull it and it does not break",
+   "seed": 497134420
   },
   {
    "id": "turkish-pk-bursa_cumalikizik-view",
@@ -2295,8 +2376,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Manzara",
-   "prompt": "Bursa and Cumalıkızık, view view, There is peace here",
+   "prompt": "Bursa and Cumalıkızık, from the village: the green mountain, quiet, the grandmother, she pours tea on the balcony in peace",
    "seed": 1338475427
+  },
+  {
+   "id": "turkish-pk-konya_mevlana-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Mevlânâ Müzesi · Kartal gözü",
+   "prompt": "Mevlana Museum, a green-tiled dome in the city of Konya, roses in the garden, a golden eagle over the green dome, it circles while a flute plays below",
+   "seed": 486558547
   },
   {
    "id": "turkish-pk-konya_mevlana-entrance",
@@ -2304,8 +2394,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Giriş",
-   "prompt": "Mevlana Museum, entrance view, There is a flower here",
+   "prompt": "Mevlana Museum, a quiet courtyard with a fountain, a pilgrim washing her hands, she enters slowly",
    "seed": 1605169880
+  },
+  {
+   "id": "turkish-pk-konya_mevlana-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Mevlânâ Müzesi · Yol",
+   "prompt": "Mevlana Museum, roses, candles and a fountain on the way to the shrine, a gardener, he hands you one rose",
+   "seed": 654628782
   },
   {
    "id": "turkish-pk-konya_mevlana-centre",
@@ -2313,8 +2412,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Merkez",
-   "prompt": "Mevlana Museum, centre view, There is a heart here",
+   "prompt": "Mevlana Museum, a reed flute's long note, whirling dervishes in white, a dervish turning, one hand up to the sky, one down to the earth",
    "seed": 1712436794
+  },
+  {
+   "id": "turkish-pk-konya_mevlana-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Mevlânâ Müzesi · Yakından",
+   "prompt": "Mevlana Museum, a reed flute and a book of Rumi's poems, your own hand, you open the book: 'Come, come, whoever you are'",
+   "seed": 952892528
   },
   {
    "id": "turkish-pk-konya_mevlana-view",
@@ -2322,8 +2430,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Manzara",
-   "prompt": "Mevlana Museum, view view, There is calm here",
+   "prompt": "Mevlana Museum, the dancers stop, the music fades, everyone in the hall, they sit in silence with open hearts: peace",
    "seed": 265051052
+  },
+  {
+   "id": "turkish-pk-kazan_bridge-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kazan Kremlini · Kartal gözü",
+   "prompt": "Kazan Kremlin, Kazan's white kremlin on the Volga, the city where Turkish and Tatar meet, a golden eagle from Anatolia, it flies north and lands on the Kazan walls",
+   "seed": 366354980
   },
   {
    "id": "turkish-pk-kazan_bridge-entrance",
@@ -2331,8 +2448,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Giriş",
-   "prompt": "Kazan Kremlin, entrance view, There is language here",
+   "prompt": "Kazan Kremlin, the white gate of the kremlin, a Tatar student, she greets you: Isänme! You answer: Merhaba!",
    "seed": 1612478934
+  },
+  {
+   "id": "turkish-pk-kazan_bridge-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kazan Kremlini · Yol",
+   "prompt": "Kazan Kremlin, a street with a mosque and a church side by side, two neighbours, they wave to each other across the street",
+   "seed": 1691539127
   },
   {
    "id": "turkish-pk-kazan_bridge-centre",
@@ -2340,8 +2466,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Merkez",
-   "prompt": "Kazan Kremlin, centre view, There is a friend here",
+   "prompt": "Kazan Kremlin, two languages that sound alike: Turkish and Tatar, two friends, they find twenty words they share",
    "seed": 62811632
+  },
+  {
+   "id": "turkish-pk-kazan_bridge-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kazan Kremlini · Yakından",
+   "prompt": "Kazan Kremlin, a dictionary and a pencil, your own hand, you write a Turkish word and its Tatar twin",
+   "seed": 268408916
   },
   {
    "id": "turkish-pk-kazan_bridge-view",
@@ -2349,8 +2484,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Manzara",
-   "prompt": "Kazan Kremlin, view view, There is peace here",
+   "prompt": "Kazan Kremlin, the river at evening, friends from two countries, the two friends, they say goodbye in both languages: peace",
    "seed": 750704558
+  },
+  {
+   "id": "turkish-pk-kocaeli_1999-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kocaeli",
+   "title": "İzmit, 17 Ağustos 1999 · Kartal gözü",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, İzmit on its gulf, the city that was shaken in 1999, a golden eagle over the gulf, it looks down at the rebuilt houses",
+   "seed": 552213458
   },
   {
    "id": "turkish-pk-kocaeli_1999-entrance",
@@ -2358,8 +2502,17 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Giriş",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, entrance view, There is help here",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, tents and rubble after the earthquake, a rescuer with a helmet, he lifts a stone and listens",
    "seed": 1592901697
+  },
+  {
+   "id": "turkish-pk-kocaeli_1999-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kocaeli",
+   "title": "İzmit, 17 Ağustos 1999 · Yol",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, a street of new houses where old ones fell, a child drawing on a wall, she draws a house with a heart",
+   "seed": 1403678596
   },
   {
    "id": "turkish-pk-kocaeli_1999-centre",
@@ -2367,8 +2520,17 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Merkez",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, centre view, There is a neighbour here",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, hands reaching out: help from neighbours and from Greece, a Greek rescuer and a Turkish rescuer, they carry a stretcher together",
    "seed": 1617802739
+  },
+  {
+   "id": "turkish-pk-kocaeli_1999-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kocaeli",
+   "title": "İzmit, 17 Ağustos 1999 · Yakından",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, a loaf of bread and a cup of water passed from hand to hand, your own hand, you pass the bread on",
+   "seed": 1552903818
   },
   {
    "id": "turkish-pk-kocaeli_1999-view",
@@ -2376,8 +2538,17 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Manzara",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, view view, There is solidarity here",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, the gulf calm again, neighbours who helped each other, old enemies now friends, they shake hands: earthquake diplomacy, peace",
    "seed": 1927908179
+  },
+  {
+   "id": "turkish-pk-troy-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Troy",
+   "title": "Truva Ören Yeri · Kartal gözü",
+   "prompt": "Archaeological Site of Troy, a low hill near the Dardanelles, layers of ancient cities, a golden eagle over the ruins, it sees nine cities stacked like pages",
+   "seed": 1502968693
   },
   {
    "id": "turkish-pk-troy-entrance",
@@ -2385,8 +2556,17 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Giriş",
-   "prompt": "Archaeological Site of Troy, entrance view, There is a legend here",
+   "prompt": "Archaeological Site of Troy, the ruined walls and a gate, an archaeologist with a brush, she brushes dust from a stone",
    "seed": 942895798
+  },
+  {
+   "id": "turkish-pk-troy-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Troy",
+   "title": "Truva Ören Yeri · Yol",
+   "prompt": "Archaeological Site of Troy, a stone path between broken columns, a tourist with a guide, he listens to the story of Troy",
+   "seed": 1418815619
   },
   {
    "id": "turkish-pk-troy-centre",
@@ -2394,8 +2574,17 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Merkez",
-   "prompt": "Archaeological Site of Troy, centre view, There is ruins here",
+   "prompt": "Archaeological Site of Troy, a wooden horse from the old story, Homer the poet, he tells the tale of the war",
    "seed": 273549853
+  },
+  {
+   "id": "turkish-pk-troy-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Troy",
+   "title": "Truva Ören Yeri · Yakından",
+   "prompt": "Archaeological Site of Troy, a small stone from the oldest layer, your own hand, you hold three thousand years in your palm",
+   "seed": 1888963980
   },
   {
    "id": "turkish-pk-troy-view",
@@ -2403,8 +2592,17 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Manzara",
-   "prompt": "Archaeological Site of Troy, view view, There is peace here",
+   "prompt": "Archaeological Site of Troy, from the hill: the sea where the ships came, the poet, he ends the war story with a wish for peace",
    "seed": 650520145
+  },
+  {
+   "id": "turkish-pk-izmir_clock_tower-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Konak Saat Kulesi · Kartal gözü",
+   "prompt": "İzmir Clock Tower, İzmir on its bay, and a small white clock tower on the square, a golden eagle over the bay, it lands on top of the clock",
+   "seed": 181382012
   },
   {
    "id": "turkish-pk-izmir_clock_tower-entrance",
@@ -2412,8 +2610,17 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Giriş",
-   "prompt": "İzmir Clock Tower, entrance view, There is a clock here",
+   "prompt": "İzmir Clock Tower, the Konak square by the sea, a shoe-shiner, he taps his brush and smiles",
    "seed": 295398932
+  },
+  {
+   "id": "turkish-pk-izmir_clock_tower-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Konak Saat Kulesi · Yol",
+   "prompt": "İzmir Clock Tower, the old bazaar, narrow streets, pigeons, a girl feeding pigeons, they fly up all at once",
+   "seed": 84883697
   },
   {
    "id": "turkish-pk-izmir_clock_tower-centre",
@@ -2421,8 +2628,17 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Merkez",
-   "prompt": "İzmir Clock Tower, centre view, There is a market here",
+   "prompt": "İzmir Clock Tower, the clock tower of 1901 with fountains, the clockmaker, he winds the big clock",
    "seed": 1739267891
+  },
+  {
+   "id": "turkish-pk-izmir_clock_tower-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Konak Saat Kulesi · Yakından",
+   "prompt": "İzmir Clock Tower, a small cup of tea and a pocket watch, your own hand, you check the time against the tower",
+   "seed": 112801786
   },
   {
    "id": "turkish-pk-izmir_clock_tower-view",
@@ -2430,8 +2646,17 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Manzara",
-   "prompt": "İzmir Clock Tower, view view, There is sea here",
+   "prompt": "İzmir Clock Tower, sunset over the bay of İzmir, people on the seafront, they walk slowly and talk: peace",
    "seed": 1344633
+  },
+  {
+   "id": "turkish-pk-trabzon_sumela-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Sümela Manastırı · Kartal gözü",
+   "prompt": "Sümela Monastery, a monastery hanging on a cliff in a green misty valley, a golden eagle in the fog, it appears and disappears in the clouds",
+   "seed": 445045525
   },
   {
    "id": "turkish-pk-trabzon_sumela-entrance",
@@ -2439,8 +2664,17 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Giriş",
-   "prompt": "Sümela Monastery, entrance view, There is a rock here",
+   "prompt": "Sümela Monastery, a steep path and stone stairs to the cliff, a hiker, he climbs the last stairs breathing hard",
    "seed": 27940132
+  },
+  {
+   "id": "turkish-pk-trabzon_sumela-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Sümela Manastırı · Yol",
+   "prompt": "Sümela Monastery, forest and cloud all around, a bird in the mist, you hear it before you see it",
+   "seed": 1006823192
   },
   {
    "id": "turkish-pk-trabzon_sumela-centre",
@@ -2448,8 +2682,17 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Merkez",
-   "prompt": "Sümela Monastery, centre view, There is a candle here",
+   "prompt": "Sümela Monastery, painted walls in the rock: faded saints and colours, a monk from long ago, he paints by candlelight",
    "seed": 184523736
+  },
+  {
+   "id": "turkish-pk-trabzon_sumela-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Sümela Manastırı · Yakından",
+   "prompt": "Sümela Monastery, one candle and the cold rock wall, your own hand, you shield the flame from the wind",
+   "seed": 1862819527
   },
   {
    "id": "turkish-pk-trabzon_sumela-view",
@@ -2457,8 +2700,17 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Manzara",
-   "prompt": "Sümela Monastery, view view, There is silence here",
+   "prompt": "Sümela Monastery, silence above the clouds, the hiker, he sits on the edge and says nothing: peace",
    "seed": 124478036
+  },
+  {
+   "id": "turkish-pk-batman_hasankeyf-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Batman",
+   "title": "Hasankeyf · Kartal gözü",
+   "prompt": "Hasankeyf on the Tigris, an old town in cliffs above the Tigris, a golden eagle over the river, it follows the water",
+   "seed": 1837661873
   },
   {
    "id": "turkish-pk-batman_hasankeyf-entrance",
@@ -2466,8 +2718,17 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Giriş",
-   "prompt": "Hasankeyf on the Tigris, entrance view, There is a cave here",
+   "prompt": "Hasankeyf on the Tigris, a path to caves cut into the rock, a boy who lived here, he shows you where his family's cave was",
    "seed": 1147744300
+  },
+  {
+   "id": "turkish-pk-batman_hasankeyf-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Batman",
+   "title": "Hasankeyf · Yol",
+   "prompt": "Hasankeyf on the Tigris, a boat on the river and the pillars of an old bridge, a boatman, he rows between the pillars",
+   "seed": 1874299489
   },
   {
    "id": "turkish-pk-batman_hasankeyf-centre",
@@ -2475,8 +2736,17 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Merkez",
-   "prompt": "Hasankeyf on the Tigris, centre view, There is water here",
+   "prompt": "Hasankeyf on the Tigris, the Tigris, one of the oldest rivers people lived by, an old woman, she remembers the old town before the water rose",
    "seed": 1477383758
+  },
+  {
+   "id": "turkish-pk-batman_hasankeyf-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Batman",
+   "title": "Hasankeyf · Yakından",
+   "prompt": "Hasankeyf on the Tigris, a stone from the old town, wet from the river, your own hand, you keep it as a memory",
+   "seed": 1728531215
   },
   {
    "id": "turkish-pk-batman_hasankeyf-view",
@@ -2484,8 +2754,17 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Manzara",
-   "prompt": "Hasankeyf on the Tigris, view view, There is a memory here",
+   "prompt": "Hasankeyf on the Tigris, evening on the water, memories of the old town, the old woman, she tells her story so it is not forgotten: peace",
    "seed": 1065953624
+  },
+  {
+   "id": "turkish-pk-sinop_harbour-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop · Kartal gözü",
+   "prompt": "Sinop, the harbour of peace, a calm harbour on the Black Sea, the most northern point of Turkey, a golden eagle over the harbour, it lands on the lighthouse",
+   "seed": 545484496
   },
   {
    "id": "turkish-pk-sinop_harbour-entrance",
@@ -2493,8 +2772,17 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Giriş",
-   "prompt": "Sinop, the harbour of peace, entrance view, There is a barrel here",
+   "prompt": "Sinop, the harbour of peace, the harbour with fishing boats, a fisherman, he ties his boat and waves",
    "seed": 1033043451
+  },
+  {
+   "id": "turkish-pk-sinop_harbour-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop · Yol",
+   "prompt": "Sinop, the harbour of peace, fish on the quay, gulls, a lighthouse, a gull, it steals a fish and flies away",
+   "seed": 777885615
   },
   {
    "id": "turkish-pk-sinop_harbour-centre",
@@ -2502,8 +2790,17 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Merkez",
-   "prompt": "Sinop, the harbour of peace, centre view, There is a lighthouse here",
+   "prompt": "Sinop, the harbour of peace, the quiet sea of Sinop, the city of Diogenes, Diogenes in his barrel, he asks only that you not block his sun",
    "seed": 1470675961
+  },
+  {
+   "id": "turkish-pk-sinop_harbour-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop · Yakından",
+   "prompt": "Sinop, the harbour of peace, the wooden barrel, your own hand, you knock on it and it sounds hollow",
+   "seed": 1248529801
   },
   {
    "id": "turkish-pk-sinop_harbour-view",
@@ -2511,8 +2808,17 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Manzara",
-   "prompt": "Sinop, the harbour of peace, view view, There is peace here",
+   "prompt": "Sinop, the harbour of peace, the sun over the harbour, everything calm, Diogenes, he smiles in the sun: peace",
    "seed": 1108768875
+  },
+  {
+   "id": "turkish-pk-duzce_konuralp-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Duzce",
+   "title": "Konuralp (Prusias ad Hypium) · Kartal gözü",
+   "prompt": "Konuralp, the Roman city of Düzce, a small town on the ruins of a Roman city, green hills around, a golden eagle over the hills, it finds the shape of an old theatre in the grass",
+   "seed": 973742947
   },
   {
    "id": "turkish-pk-duzce_konuralp-entrance",
@@ -2520,8 +2826,17 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Giriş",
-   "prompt": "Konuralp, the Roman city of Düzce, entrance view, There is a theatre here",
+   "prompt": "Konuralp, the Roman city of Düzce, a road into the town and an old gate, the museum guard, he unlocks the door",
    "seed": 1275912188
+  },
+  {
+   "id": "turkish-pk-duzce_konuralp-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Duzce",
+   "title": "Konuralp (Prusias ad Hypium) · Yol",
+   "prompt": "Konuralp, the Roman city of Düzce, stones and columns along a Roman road, a schoolboy, he jumps from stone to stone",
+   "seed": 1979259599
   },
   {
    "id": "turkish-pk-duzce_konuralp-centre",
@@ -2529,8 +2844,17 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Merkez",
-   "prompt": "Konuralp, the Roman city of Düzce, centre view, There is a statue here",
+   "prompt": "Konuralp, the Roman city of Düzce, the Roman theatre, half-buried, an actor from long ago, he speaks to an empty audience",
    "seed": 219759156
+  },
+  {
+   "id": "turkish-pk-duzce_konuralp-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Duzce",
+   "title": "Konuralp (Prusias ad Hypium) · Yakından",
+   "prompt": "Konuralp, the Roman city of Düzce, a marble statue in the museum, your own hand, you nearly touch the stone face",
+   "seed": 1972722297
   },
   {
    "id": "turkish-pk-duzce_konuralp-view",
@@ -2538,8 +2862,17 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Manzara",
-   "prompt": "Konuralp, the Roman city of Düzce, view view, There is a neighbourhood here",
+   "prompt": "Konuralp, the Roman city of Düzce, the neighbourhood around the ruins, children playing, neighbours, they sit together in the evening: peace",
    "seed": 200724584
+  },
+  {
+   "id": "turkish-pk-agri_dagi-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "Ağrı Dağı · Kartal gözü",
+   "prompt": "Mount Ararat, a giant snow mountain rising alone over the plain, a golden eagle beside the peak, it cannot fly as high as the summit",
+   "seed": 128350335
   },
   {
    "id": "turkish-pk-agri_dagi-entrance",
@@ -2547,8 +2880,17 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Giriş",
-   "prompt": "Mount Ararat, entrance view, There is a summit here",
+   "prompt": "Mount Ararat, a trail at the foot of the mountain, snow above, a climber, she checks her ropes",
    "seed": 619732581
+  },
+  {
+   "id": "turkish-pk-agri_dagi-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "Ağrı Dağı · Yol",
+   "prompt": "Mount Ararat, rock and wind and snow on the slopes, the wind, it pushes against you",
+   "seed": 1465404864
   },
   {
    "id": "turkish-pk-agri_dagi-centre",
@@ -2556,8 +2898,17 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Merkez",
-   "prompt": "Mount Ararat, centre view, There is a glacier here",
+   "prompt": "Mount Ararat, the summit glacier, white and blue, the climber at the top, she plants no flag, only stands",
    "seed": 202182925
+  },
+  {
+   "id": "turkish-pk-agri_dagi-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "Ağrı Dağı · Yakından",
+   "prompt": "Mount Ararat, a handful of snow from the top, your own hand, you watch it melt",
+   "seed": 61773191
   },
   {
    "id": "turkish-pk-agri_dagi-view",
@@ -2565,8 +2916,17 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Manzara",
-   "prompt": "Mount Ararat, view view, There is peace here",
+   "prompt": "Mount Ararat, from the top: three countries and one sky, people of many names for one mountain, they look at the same peak: peace",
    "seed": 1506797860
+  },
+  {
+   "id": "turkish-pk-istanbul_ayasofya-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ayasofya · Kartal gözü",
+   "prompt": "Hagia Sophia, a huge dome and four minarets by the sea, a golden eagle above the great dome, it circles in the light",
+   "seed": 1381962109
   },
   {
    "id": "turkish-pk-istanbul_ayasofya-entrance",
@@ -2574,8 +2934,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Giriş",
-   "prompt": "Hagia Sophia, entrance view, There is a courtyard here",
+   "prompt": "Hagia Sophia, tall bronze doors and a carpet on the floor, a visitor taking off her shoes, she steps onto the soft carpet",
    "seed": 1512100689
+  },
+  {
+   "id": "turkish-pk-istanbul_ayasofya-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ayasofya · Yol",
+   "prompt": "Hagia Sophia, marble columns and high windows, a guide, he points up at the dome",
+   "seed": 1445912806
   },
   {
    "id": "turkish-pk-istanbul_ayasofya-centre",
@@ -2583,8 +2952,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Merkez",
-   "prompt": "Hagia Sophia, centre view, There is a dome here",
+   "prompt": "Hagia Sophia, the great dome floating on light, light itself, it pours through forty windows",
    "seed": 331609076
+  },
+  {
+   "id": "turkish-pk-istanbul_ayasofya-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ayasofya · Yakından",
+   "prompt": "Hagia Sophia, a mosaic in gold, an old stone floor, your own hand, you touch the marble worn smooth by many feet",
+   "seed": 1607260177
   },
   {
    "id": "turkish-pk-istanbul_ayasofya-view",
@@ -2592,8 +2970,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Manzara",
-   "prompt": "Hagia Sophia, view view, There is peace here",
+   "prompt": "Hagia Sophia, church, mosque, museum, mosque again: one building, many prayers, visitors from many faiths, they stand under one dome: peace",
    "seed": 902780035
+  },
+  {
+   "id": "turkish-pk-istanbul_suleymaniye-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Süleymaniye Camii · Kartal gözü",
+   "prompt": "Süleymaniye Mosque, a great mosque on a hill above the Golden Horn, a golden eagle over the four minarets, it lands on the top of one",
+   "seed": 1681124006
   },
   {
    "id": "turkish-pk-istanbul_suleymaniye-entrance",
@@ -2601,8 +2988,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Giriş",
-   "prompt": "Süleymaniye Mosque, entrance view, There is a ablution fountain here",
+   "prompt": "Süleymaniye Mosque, a wide courtyard with a fountain, a man washing at the fountain, he washes his hands, face and feet",
    "seed": 528968337
+  },
+  {
+   "id": "turkish-pk-istanbul_suleymaniye-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Süleymaniye Camii · Yol",
+   "prompt": "Süleymaniye Mosque, a garden with trees and the tomb of Sinan the architect, Mimar Sinan, he measures the garden with his eyes",
+   "seed": 146578631
   },
   {
    "id": "turkish-pk-istanbul_suleymaniye-centre",
@@ -2610,8 +3006,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Merkez",
-   "prompt": "Süleymaniye Mosque, centre view, There is a prayer niche here",
+   "prompt": "Süleymaniye Mosque, the prayer niche and the carpet under a great dome, the imam, he stands facing the niche",
    "seed": 561432967
+  },
+  {
+   "id": "turkish-pk-istanbul_suleymaniye-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Süleymaniye Camii · Yakından",
+   "prompt": "Süleymaniye Mosque, a carpet's pattern and water drops, your own hand, you feel the soft wool",
+   "seed": 77698803
   },
   {
    "id": "turkish-pk-istanbul_suleymaniye-view",
@@ -2619,8 +3024,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Manzara",
-   "prompt": "Süleymaniye Mosque, view view, There is a minaret here",
+   "prompt": "Süleymaniye Mosque, from the garden: the whole city and the Golden Horn, people after prayer, they leave calmly: peace",
    "seed": 1251313322
+  },
+  {
+   "id": "turkish-pk-bursa_ulu_cami-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Ulu Cami · Kartal gözü",
+   "prompt": "Grand Mosque of Bursa, a mosque with twenty small domes in the old centre of Bursa, a golden eagle over the domes, it counts them: twenty",
+   "seed": 862787908
   },
   {
    "id": "turkish-pk-bursa_ulu_cami-entrance",
@@ -2628,8 +3042,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Giriş",
-   "prompt": "Grand Mosque of Bursa, entrance view, There is a fountain here",
+   "prompt": "Grand Mosque of Bursa, heavy doors into a hall of columns, a calligrapher, he greets you with ink on his fingers",
    "seed": 908546330
+  },
+  {
+   "id": "turkish-pk-bursa_ulu_cami-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Ulu Cami · Yol",
+   "prompt": "Grand Mosque of Bursa, columns covered with big letters, carpets on the floor, a child reading the walls, she spells out a word",
+   "seed": 468446829
   },
   {
    "id": "turkish-pk-bursa_ulu_cami-centre",
@@ -2637,8 +3060,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Merkez",
-   "prompt": "Grand Mosque of Bursa, centre view, There is a carpet here",
+   "prompt": "Grand Mosque of Bursa, a fountain inside the mosque, under an open dome, the water, it falls and makes the only sound",
    "seed": 289049731
+  },
+  {
+   "id": "turkish-pk-bursa_ulu_cami-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Ulu Cami · Yakından",
+   "prompt": "Grand Mosque of Bursa, a reed pen and a line of writing, your own hand, you draw one letter slowly",
+   "seed": 424979941
   },
   {
    "id": "turkish-pk-bursa_ulu_cami-view",
@@ -2646,8 +3078,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Manzara",
-   "prompt": "Grand Mosque of Bursa, view view, There is a calligraphy here",
+   "prompt": "Grand Mosque of Bursa, calm in the great hall, everyone, they sit by the fountain: peace",
    "seed": 1136751045
+  },
+  {
+   "id": "turkish-pk-izmir_st_polycarp-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Sen Polikarp Kilisesi · Kartal gözü",
+   "prompt": "Church of St. Polycarp, the oldest church in İzmir, behind a quiet wall in the city, a golden eagle over the roof, it lands by the bell",
+   "seed": 1939652133
   },
   {
    "id": "turkish-pk-izmir_st_polycarp-entrance",
@@ -2655,8 +3096,17 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Giriş",
-   "prompt": "Church of St. Polycarp, entrance view, There is a candlestick here",
+   "prompt": "Church of St. Polycarp, a gate and a small bell, the priest, he opens the gate for you",
    "seed": 1887649174
+  },
+  {
+   "id": "turkish-pk-izmir_st_polycarp-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Sen Polikarp Kilisesi · Yol",
+   "prompt": "Church of St. Polycarp, painted walls with old pictures, candles burning, a painter's picture of St Polycarp, it glows in the candlelight",
+   "seed": 1794654907
   },
   {
    "id": "turkish-pk-izmir_st_polycarp-centre",
@@ -2664,8 +3114,17 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Merkez",
-   "prompt": "Church of St. Polycarp, centre view, There is a hymn here",
+   "prompt": "Church of St. Polycarp, a candlestick with many lights, the candle-lighter, she lights one more candle",
    "seed": 372610335
+  },
+  {
+   "id": "turkish-pk-izmir_st_polycarp-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Sen Polikarp Kilisesi · Yakından",
+   "prompt": "Church of St. Polycarp, a candle and a prayer book, your own hand, you light a candle for someone you love",
+   "seed": 297467835
   },
   {
    "id": "turkish-pk-izmir_st_polycarp-view",
@@ -2673,8 +3132,17 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Manzara",
-   "prompt": "Church of St. Polycarp, view view, There is tolerance here",
+   "prompt": "Church of St. Polycarp, a city of many faiths around the church, neighbours of three religions, they greet each other: tolerance, peace",
    "seed": 1609913057
+  },
+  {
+   "id": "turkish-pk-konya_alaeddin-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Alaeddin Camii · Kartal gözü",
+   "prompt": "Alaeddin Mosque, a mosque on a green hill in the middle of Konya, a golden eagle over the hill, it lands on the old walls",
+   "seed": 1927279446
   },
   {
    "id": "turkish-pk-konya_alaeddin-entrance",
@@ -2682,8 +3150,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Giriş",
-   "prompt": "Alaeddin Mosque, entrance view, There is a dervish lodge here",
+   "prompt": "Alaeddin Mosque, steps up the hill to the mosque door, an old man on the steps, he rests and smiles",
    "seed": 771469900
+  },
+  {
+   "id": "turkish-pk-konya_alaeddin-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Alaeddin Camii · Yol",
+   "prompt": "Alaeddin Mosque, trees and columns from older buildings, a gardener, he waters the trees",
+   "seed": 64544645
   },
   {
    "id": "turkish-pk-konya_alaeddin-centre",
@@ -2691,8 +3168,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Merkez",
-   "prompt": "Alaeddin Mosque, centre view, There is a reed flute here",
+   "prompt": "Alaeddin Mosque, a reed flute and a turning dancer, a ney player, he plays a long note",
    "seed": 1952377521
+  },
+  {
+   "id": "turkish-pk-konya_alaeddin-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Alaeddin Camii · Yakından",
+   "prompt": "Alaeddin Mosque, a reed flute and a carpet, your own hand, you cover the holes of the ney",
+   "seed": 1155385479
   },
   {
    "id": "turkish-pk-konya_alaeddin-view",
@@ -2700,8 +3186,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Manzara",
-   "prompt": "Alaeddin Mosque, view view, There is a whirling ceremony here",
+   "prompt": "Alaeddin Mosque, from the hill: the whole city of Rumi, everyone, they listen to the flute in peace",
    "seed": 1417479569
+  },
+  {
+   "id": "turkish-pk-ankara_haci_bayram-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Kartal gözü",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, a mosque and a Roman temple side by side on a hill in old Ankara, a golden eagle over both, it sees two times in one place",
+   "seed": 439462662
   },
   {
    "id": "turkish-pk-ankara_haci_bayram-entrance",
@@ -2709,8 +3204,17 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Giriş",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, entrance view, There is a temple here",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, the courtyard gate, a visitor, she steps in quietly",
    "seed": 190159519
+  },
+  {
+   "id": "turkish-pk-ankara_haci_bayram-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Yol",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, old stones and columns of the temple, a student with a notebook, he copies the old Latin",
+   "seed": 1942727896
   },
   {
    "id": "turkish-pk-ankara_haci_bayram-centre",
@@ -2718,8 +3222,17 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Merkez",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, centre view, There is a inscription here",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Augustus' words carved on the temple wall, a scholar, she reads the long inscription aloud",
    "seed": 618576336
+  },
+  {
+   "id": "turkish-pk-ankara_haci_bayram-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Yakından",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, one carved letter in the stone, your own finger, you trace a letter two thousand years old",
+   "seed": 513521106
   },
   {
    "id": "turkish-pk-ankara_haci_bayram-view",
@@ -2727,8 +3240,17 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Manzara",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, view view, There is a visitor here",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, the mosque and the temple together, friends from many lands, they visit both: peace",
    "seed": 18597433
+  },
+  {
+   "id": "turkish-pk-agri_ishak_pasa-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "İshak Paşa Sarayı · Kartal gözü",
+   "prompt": "İshak Paşa Palace, a palace on a rocky hill below Mount Ararat, a golden eagle over the palace, it lands on the dome",
+   "seed": 1381525888
   },
   {
    "id": "turkish-pk-agri_ishak_pasa-entrance",
@@ -2736,8 +3258,17 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Giriş",
-   "prompt": "İshak Paşa Palace, entrance view, There is a arch here",
+   "prompt": "İshak Paşa Palace, a carved stone gate and arch, the gatekeeper, he bows to a guest",
    "seed": 8028427
+  },
+  {
+   "id": "turkish-pk-agri_ishak_pasa-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "İshak Paşa Sarayı · Yol",
+   "prompt": "İshak Paşa Palace, a courtyard, columns, windows over the plain, a servant with a tray, he carries tea to the guests",
+   "seed": 1708631210
   },
   {
    "id": "turkish-pk-agri_ishak_pasa-centre",
@@ -2745,8 +3276,17 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Merkez",
-   "prompt": "İshak Paşa Palace, centre view, There is a council hall here",
+   "prompt": "İshak Paşa Palace, the council hall where guests were welcomed, İshak Paşa, he invites you to sit",
    "seed": 1892413904
+  },
+  {
+   "id": "turkish-pk-agri_ishak_pasa-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "İshak Paşa Sarayı · Yakından",
+   "prompt": "İshak Paşa Palace, a carpet and a glass of tea, your own hand, you accept the tea with thanks",
+   "seed": 1528400573
   },
   {
    "id": "turkish-pk-agri_ishak_pasa-view",
@@ -2754,8 +3294,17 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Manzara",
-   "prompt": "İshak Paşa Palace, view view, There is a guest here",
+   "prompt": "İshak Paşa Palace, from the window: the mountain and the plain, the guests, they rest after the long road: peace",
    "seed": 273040
+  },
+  {
+   "id": "turkish-pk-trabzon_ayasofya-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Trabzon Ayasofyası · Kartal gözü",
+   "prompt": "Hagia Sophia of Trabzon, a stone church on a hill above the Black Sea, a golden eagle over the sea, it circles the bell tower",
+   "seed": 1485751866
   },
   {
    "id": "turkish-pk-trabzon_ayasofya-entrance",
@@ -2763,8 +3312,17 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Giriş",
-   "prompt": "Hagia Sophia of Trabzon, entrance view, There is a bell here",
+   "prompt": "Hagia Sophia of Trabzon, a garden around the old church, a guide, she opens the door",
    "seed": 991713251
+  },
+  {
+   "id": "turkish-pk-trabzon_ayasofya-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Trabzon Ayasofyası · Yol",
+   "prompt": "Hagia Sophia of Trabzon, columns and painted walls, a painter of long ago, he mixes blue paint",
+   "seed": 747745115
   },
   {
    "id": "turkish-pk-trabzon_ayasofya-centre",
@@ -2772,8 +3330,17 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Merkez",
-   "prompt": "Hagia Sophia of Trabzon, centre view, There is a fresco here",
+   "prompt": "Hagia Sophia of Trabzon, bright old frescoes of saints, the painter, he paints a face with kind eyes",
    "seed": 1349052198
+  },
+  {
+   "id": "turkish-pk-trabzon_ayasofya-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Trabzon Ayasofyası · Yakından",
+   "prompt": "Hagia Sophia of Trabzon, a small painted stone, your own hand, you nearly touch the colour",
+   "seed": 1801507461
   },
   {
    "id": "turkish-pk-trabzon_ayasofya-view",
@@ -2781,8 +3348,17 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Manzara",
-   "prompt": "Hagia Sophia of Trabzon, view view, There is peace here",
+   "prompt": "Hagia Sophia of Trabzon, from the hill: the Black Sea, visitors, they look out at the sea: peace",
    "seed": 1941237576
+  },
+  {
+   "id": "turkish-pk-kazan_kul_sharif-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kul Şerif Camii ve Müjde Katedrali · Kartal gözü",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, a mosque and a cathedral inside one white kremlin on the Volga, a golden eagle between them, it lands between a minaret and a bell tower",
+   "seed": 37785031
   },
   {
    "id": "turkish-pk-kazan_kul_sharif-entrance",
@@ -2790,8 +3366,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Giriş",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, entrance view, There is a mosque here",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, the kremlin gate, two friends meeting, they greet each other",
    "seed": 1709299523
+  },
+  {
+   "id": "turkish-pk-kazan_kul_sharif-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kul Şerif Camii ve Müjde Katedrali · Yol",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, a street between trees and a leaning tower, a child, she runs between the two buildings",
+   "seed": 590513810
   },
   {
    "id": "turkish-pk-kazan_kul_sharif-centre",
@@ -2799,8 +3384,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Merkez",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, centre view, There is a cathedral here",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, the blue domes of the mosque and the golden domes of the cathedral, an imam and a priest, they walk side by side",
    "seed": 374076347
+  },
+  {
+   "id": "turkish-pk-kazan_kul_sharif-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kul Şerif Camii ve Müjde Katedrali · Yakından",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, a candle and a carpet, your own hand, you light a candle and sit on the carpet",
+   "seed": 1645779253
   },
   {
    "id": "turkish-pk-kazan_kul_sharif-view",
@@ -2808,8 +3402,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Manzara",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, view view, There is peace here",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, from the wall: one city, two faiths, neighbours, they live side by side: peace",
    "seed": 1983190781
+  },
+  {
+   "id": "turkish-pk-sinop_fortress_prison-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop Kalesi Cezaevi · Kartal gözü",
+   "prompt": "Sinop Fortress Prison, an old fortress prison by the sea, a golden eagle over the walls, it flies free above the towers",
+   "seed": 271997530
   },
   {
    "id": "turkish-pk-sinop_fortress_prison-entrance",
@@ -2817,8 +3420,17 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Giriş",
-   "prompt": "Sinop Fortress Prison, entrance view, There is a city wall here",
+   "prompt": "Sinop Fortress Prison, heavy iron doors and stone walls, a guide, she opens the cell door",
    "seed": 212963305
+  },
+  {
+   "id": "turkish-pk-sinop_fortress_prison-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop Kalesi Cezaevi · Yol",
+   "prompt": "Sinop Fortress Prison, a courtyard and a small barred window, a prisoner from long ago, he looks at the sky through the bars",
+   "seed": 768673382
   },
   {
    "id": "turkish-pk-sinop_fortress_prison-centre",
@@ -2826,8 +3438,17 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Merkez",
-   "prompt": "Sinop Fortress Prison, centre view, There is a tower here",
+   "prompt": "Sinop Fortress Prison, the towers and the city walls, a writer who was imprisoned here, he writes about freedom",
    "seed": 335992503
+  },
+  {
+   "id": "turkish-pk-sinop_fortress_prison-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop Kalesi Cezaevi · Yakından",
+   "prompt": "Sinop Fortress Prison, a book and a pencil, your own hand, you write the word freedom",
+   "seed": 1128512493
   },
   {
    "id": "turkish-pk-sinop_fortress_prison-view",
@@ -2835,8 +3456,17 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Manzara",
-   "prompt": "Sinop Fortress Prison, view view, There is freedom here",
+   "prompt": "Sinop Fortress Prison, from the walls: open sea and sky, visitors, they leave the prison: freedom, peace",
    "seed": 927958605
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Kartal gözü",
+   "prompt": "An ebru studio, a small studio in an old Istanbul street, a golden eagle on the windowsill, it watches the colours swirl",
+   "seed": 1574887666
   },
   {
    "id": "turkish-pk-istanbul_ebru-entrance",
@@ -2844,8 +3474,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Giriş",
-   "prompt": "An ebru studio, entrance view, There is a drop here",
+   "prompt": "An ebru studio, a door into a room with a tray of water on a table, the ebru master, he welcomes you with wet hands",
    "seed": 1065327827
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Yol",
+   "prompt": "An ebru studio, paints, brushes and water, the apprentice, he shakes paint from the brush",
+   "seed": 409676225
   },
   {
    "id": "turkish-pk-istanbul_ebru-centre",
@@ -2853,8 +3492,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Merkez",
-   "prompt": "An ebru studio, centre view, There is a marbled picture here",
+   "prompt": "An ebru studio, colours floating on water, turning into a tulip, the master, he pulls a needle and a flower appears",
    "seed": 261342452
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Yakından",
+   "prompt": "An ebru studio, a single drop of paint on the water, your own hand, you drop the colour and watch it spread",
+   "seed": 136864748
   },
   {
    "id": "turkish-pk-istanbul_ebru-view",
@@ -2862,8 +3510,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Manzara",
-   "prompt": "An ebru studio, view view, There is a tulip here",
+   "prompt": "An ebru studio, the paper lifted: a flower pattern, everyone in the studio, they smile at the new picture: peace",
    "seed": 129782902
+  },
+  {
+   "id": "turkish-pk-istanbul_kahvehane-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Kartal gözü",
+   "prompt": "A coffeehouse, an old coffeehouse on a busy Istanbul square, a golden eagle on the awning, it smells the coffee",
+   "seed": 1000034615
   },
   {
    "id": "turkish-pk-istanbul_kahvehane-entrance",
@@ -2871,8 +3528,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Giriş",
-   "prompt": "A coffeehouse, entrance view, There is a coffee pot here",
+   "prompt": "A coffeehouse, a door, tables outside, the coffee maker, he waves you to a chair",
    "seed": 582002365
+  },
+  {
+   "id": "turkish-pk-istanbul_kahvehane-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Yol",
+   "prompt": "A coffeehouse, chairs, tables, men playing backgammon, two old friends, they argue happily over the game",
+   "seed": 1280036748
   },
   {
    "id": "turkish-pk-istanbul_kahvehane-centre",
@@ -2880,8 +3546,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Merkez",
-   "prompt": "A coffeehouse, centre view, There is a cup here",
+   "prompt": "A coffeehouse, Turkish coffee boiled in a small pot, the coffee maker, he pours the foam into the cups",
    "seed": 1510753778
+  },
+  {
+   "id": "turkish-pk-istanbul_kahvehane-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Yakından",
+   "prompt": "A coffeehouse, a small cup and its saucer, your own hand, you turn the cup upside down to read the grounds",
+   "seed": 113365282
   },
   {
    "id": "turkish-pk-istanbul_kahvehane-view",
@@ -2889,8 +3564,17 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Manzara",
-   "prompt": "A coffeehouse, view view, There is a conversation here",
+   "prompt": "A coffeehouse, friends talking for hours, old friends, they say: a cup of coffee is remembered forty years: peace",
    "seed": 639230766
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Kartal gözü",
+   "prompt": "An İznik tile kiln, a small town by a lake famous for its tiles, a golden eagle over the lake, it lands on a kiln chimney",
+   "seed": 132613350
   },
   {
    "id": "turkish-pk-bursa_iznik-entrance",
@@ -2898,8 +3582,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Giriş",
-   "prompt": "An İznik tile kiln, entrance view, There is a clay here",
+   "prompt": "An İznik tile kiln, a workshop door, tiles on the walls, the tile maker, she shows you her work",
    "seed": 1307951782
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Yol",
+   "prompt": "An İznik tile kiln, clay, paints and brushes on a table, the painter, she paints a tulip in blue",
+   "seed": 1832055131
   },
   {
    "id": "turkish-pk-bursa_iznik-centre",
@@ -2907,8 +3600,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Merkez",
-   "prompt": "An İznik tile kiln, centre view, There is a kiln here",
+   "prompt": "An İznik tile kiln, the kiln glowing with fire, the kiln master, he opens the kiln with a hook",
    "seed": 206035798
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Yakından",
+   "prompt": "An İznik tile kiln, a finished tile, blue and red, your own hand, you feel its smooth glaze",
+   "seed": 199153489
   },
   {
    "id": "turkish-pk-bursa_iznik-view",
@@ -2916,8 +3618,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Manzara",
-   "prompt": "An İznik tile kiln, view view, There is a square tile here",
+   "prompt": "An İznik tile kiln, tiles with tulips on a mosque wall, visitors, they admire the flowers that never fade: peace",
    "seed": 427857143
+  },
+  {
+   "id": "turkish-pk-bursa_karagoz-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Kartal gözü",
+   "prompt": "The Karagöz shadow theatre, an old theatre in Bursa, children waiting, a golden eagle on the roof, it hears laughter inside",
+   "seed": 1413128817
   },
   {
    "id": "turkish-pk-bursa_karagoz-entrance",
@@ -2925,8 +3636,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Giriş",
-   "prompt": "The Karagöz shadow theatre, entrance view, There is a screen here",
+   "prompt": "The Karagöz shadow theatre, a door and rows of children, an usher, she gives you a seat",
    "seed": 167563845
+  },
+  {
+   "id": "turkish-pk-bursa_karagoz-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Yol",
+   "prompt": "The Karagöz shadow theatre, a light behind a white screen, shadows moving, the puppeteer, he holds two puppets on sticks",
+   "seed": 1284991072
   },
   {
    "id": "turkish-pk-bursa_karagoz-centre",
@@ -2934,8 +3654,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Merkez",
-   "prompt": "The Karagöz shadow theatre, centre view, There is a puppet here",
+   "prompt": "The Karagöz shadow theatre, Karagöz and Hacivat arguing on the screen, Karagöz, he makes a joke and everyone laughs",
    "seed": 1909718186
+  },
+  {
+   "id": "turkish-pk-bursa_karagoz-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Yakından",
+   "prompt": "The Karagöz shadow theatre, a leather puppet with bright colours, your own hand, you move the puppet's arm",
+   "seed": 1459566
   },
   {
    "id": "turkish-pk-bursa_karagoz-view",
@@ -2943,8 +3672,17 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Manzara",
-   "prompt": "The Karagöz shadow theatre, view view, There is an audience here",
+   "prompt": "The Karagöz shadow theatre, the show ends; they always make up, Karagöz and Hacivat, they shake hands: peace",
    "seed": 574371688
+  },
+  {
+   "id": "turkish-pk-konya_kilim-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Kartal gözü",
+   "prompt": "A village kilim loom, a village house on the plain, a golden eagle over the village, it sees a carpet drying in the sun",
+   "seed": 27363138
   },
   {
    "id": "turkish-pk-konya_kilim-entrance",
@@ -2952,8 +3690,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Giriş",
-   "prompt": "A village kilim loom, entrance view, There is a wool here",
+   "prompt": "A village kilim loom, a door, a carpet hanging on the wall, the weaver, she invites you in",
    "seed": 1108874068
+  },
+  {
+   "id": "turkish-pk-konya_kilim-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Yol",
+   "prompt": "A village kilim loom, wool and coloured threads, a girl spinning wool, she spins it into thread",
+   "seed": 1949309762
   },
   {
    "id": "turkish-pk-konya_kilim-centre",
@@ -2961,8 +3708,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Merkez",
-   "prompt": "A village kilim loom, centre view, There is a loom here",
+   "prompt": "A village kilim loom, the loom with a pattern growing, the weaver, her hands move fast",
    "seed": 81122404
+  },
+  {
+   "id": "turkish-pk-konya_kilim-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Yakından",
+   "prompt": "A village kilim loom, one thread in your fingers, your own hand, you add one knot to the kilim",
+   "seed": 1452609430
   },
   {
    "id": "turkish-pk-konya_kilim-view",
@@ -2970,8 +3726,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Manzara",
-   "prompt": "A village kilim loom, view view, There is a motif here",
+   "prompt": "A village kilim loom, the finished kilim in the house, the family, they sit on it together: peace",
    "seed": 891625337
+  },
+  {
+   "id": "turkish-pk-konya_catalhoyuk-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Kartal gözü",
+   "prompt": "Çatalhöyük Neolithic town, a low mound on the plain, the ruins of a town nine thousand years old, a golden eagle over the mound, it sees roofs without streets",
+   "seed": 1255255229
   },
   {
    "id": "turkish-pk-konya_catalhoyuk-entrance",
@@ -2979,8 +3744,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Giriş",
-   "prompt": "Çatalhöyük Neolithic town, entrance view, There is a roof here",
+   "prompt": "Çatalhöyük Neolithic town, you enter through the roof, down a ladder, a woman from the old town, she climbs down into her home",
    "seed": 1997616149
+  },
+  {
+   "id": "turkish-pk-konya_catalhoyuk-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Yol",
+   "prompt": "Çatalhöyük Neolithic town, houses packed side by side, painted walls, a child of the old town, she draws on the wall",
+   "seed": 1332429093
   },
   {
    "id": "turkish-pk-konya_catalhoyuk-centre",
@@ -2988,8 +3762,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Merkez",
-   "prompt": "Çatalhöyük Neolithic town, centre view, There is a wall painting here",
+   "prompt": "Çatalhöyük Neolithic town, wall paintings of animals and people, the painter, she paints a red bull",
    "seed": 1421413238
+  },
+  {
+   "id": "turkish-pk-konya_catalhoyuk-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Yakından",
+   "prompt": "Çatalhöyük Neolithic town, a stone tool and clay, your own hand, you hold a tool nine thousand years old",
+   "seed": 6978951
   },
   {
    "id": "turkish-pk-konya_catalhoyuk-view",
@@ -2997,8 +3780,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Manzara",
-   "prompt": "Çatalhöyük Neolithic town, view view, There is a mound here",
+   "prompt": "Çatalhöyük Neolithic town, from the mound: the wide plain and sky, the people of the old town, they lived together without walls: peace",
    "seed": 983049793
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Kartal gözü",
+   "prompt": "Nasreddin Hodja's Akşehir, the small town of Akşehir by a lake, where Nasreddin Hodja lived, a golden eagle over the town, it sees a man riding a donkey backwards",
+   "seed": 977785066
   },
   {
    "id": "turkish-pk-aksehir_nasreddin-entrance",
@@ -3006,8 +3798,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Giriş",
-   "prompt": "Nasreddin Hodja's Akşehir, entrance view, There is a turban here",
+   "prompt": "Nasreddin Hodja's Akşehir, the town gate, Nasreddin Hodja on his donkey, he rides backwards and waves",
    "seed": 1424859153
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Yol",
+   "prompt": "Nasreddin Hodja's Akşehir, a street market, a merchant, he laughs at the Hodja's joke",
+   "seed": 95110642
   },
   {
    "id": "turkish-pk-aksehir_nasreddin-centre",
@@ -3015,8 +3816,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Merkez",
-   "prompt": "Nasreddin Hodja's Akşehir, centre view, There is an anecdote here",
+   "prompt": "Nasreddin Hodja's Akşehir, a funny story told in the square, Nasreddin Hodja, he tells a joke with a lesson inside",
    "seed": 1570564339
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Yakından",
+   "prompt": "Nasreddin Hodja's Akşehir, the Hodja's big turban, your own hand, you try on the turban",
+   "seed": 1770929678
   },
   {
    "id": "turkish-pk-aksehir_nasreddin-view",
@@ -3024,8 +3834,17 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Manzara",
-   "prompt": "Nasreddin Hodja's Akşehir, view view, There is a witty remark here",
+   "prompt": "Nasreddin Hodja's Akşehir, everyone laughing in the square, friends, they laugh together: peace",
    "seed": 1422223599
+  },
+  {
+   "id": "turkish-pk-kazan_otag-eagle",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Kartal gözü",
+   "prompt": "The felt yurt, a round felt tent on the steppe, the home of Turkic peoples, a golden eagle over the steppe, it lands on the tent's smoke hole",
+   "seed": 191946991
   },
   {
    "id": "turkish-pk-kazan_otag-entrance",
@@ -3033,8 +3852,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Giriş",
-   "prompt": "The felt yurt, entrance view, There is a felt here",
+   "prompt": "The felt yurt, a small door into the yurt, the host, she opens the door and welcomes you",
    "seed": 252523122
+  },
+  {
+   "id": "turkish-pk-kazan_otag-path",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Yol",
+   "prompt": "The felt yurt, horses and sheep outside, wool drying, a boy with a horse, he brushes the horse",
+   "seed": 1277831532
   },
   {
    "id": "turkish-pk-kazan_otag-centre",
@@ -3042,8 +3870,17 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Merkez",
-   "prompt": "The felt yurt, centre view, There is a hearth here",
+   "prompt": "The felt yurt, a fire in the centre, smoke rising through the roof, the host, she puts the teapot on the fire",
    "seed": 471722947
+  },
+  {
+   "id": "turkish-pk-kazan_otag-close",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Yakından",
+   "prompt": "The felt yurt, a piece of felt and a cup of tea, your own hand, you sit on the felt and drink",
+   "seed": 51174353
   },
   {
    "id": "turkish-pk-kazan_otag-view",
@@ -3051,7 +3888,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Manzara",
-   "prompt": "The felt yurt, view view, There is a smoke hole here",
+   "prompt": "The felt yurt, the evening steppe, guests from Bashkortostan, Tatarstan and Türkiye, they share one fire: peace",
    "seed": 1831752325
   }
  ]

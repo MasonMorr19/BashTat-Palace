@@ -19,6 +19,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_perches  # noqa: E402  (Perch rooms: glosses, sentences, zoom order)
+
 ROOT = Path(__file__).resolve().parents[1]
 PAL = ROOT / "palaces" / "turkish"
 VAULT = PAL / "Türkiye Vault"
@@ -142,6 +145,7 @@ def export():
                 "station": r["station"], "tatar": r["tatar"], "note": r["note"], "tags": [f"tr/{r['pos']}"]}
         write_note(VAULT / "words" / f"{safe(r['turkish'])}.md", meta, word_body(meta, names[key]))
     for n, x in enumerate(pook["pook"]):
+        x = {**x, "rooms": [{k: v for k, v in r.items() if k not in build_perches.GENERATED} for r in x["rooms"]]}
         meta = {"type": "pook", "order": n, **x, "tags": ["tr/pook"]}
         write_note(VAULT / "pook" / f"{safe(x['en'])}.md", meta, pook_body(x, names.get(x["locus"], "")))
     for n, x in enumerate(songs["songs"]):
@@ -187,8 +191,15 @@ def word_body(m: dict, locus_note: str) -> str:
 def pook_body(x: dict, locus_note: str) -> str:
     lines = [f"**{x['name']}** · {x['en']}" + (" · 🕊️ the special last place" if x.get("special") else ""),
              "", f"- locus: [[{locus_note}]]", ""] + [f"- {f}" for f in x["facts"]] + [""]
-    lines += [f"- {r['room']} ({r['room_en']}): {r['sentence']} = {r['sentence_en']} [[{safe(r['word'])}]]"
-              for r in x["rooms"]]
+    for r in x["rooms"]:
+        z = r.get("zoom", "")
+        room = r.get("room") or build_perches.NATIVE["turkish"].get(z, z)
+        room_en = build_perches.ZOOM_EN.get(z) or r.get("room_en", "")
+        said = f" {r['sentence']} = {r['sentence_en']}" if r.get("sentence") else ""
+        link = lambda w: f"[[{safe(w)}]]" if (VAULT / "words" / f"{safe(w)}.md").is_file() else w  # noqa: E731  (no broken links)
+        lines.append(f"- {room} ({room_en}):{said} " + " · ".join(link(w) for w in (r.get("words") or [r["word"]])))
+        if r.get("imago"):
+            lines.append(f"  - 👁️ {r['imago']} · 🗿 {r.get('statue', '')} · 🎬 {r.get('action', '')}")
     if x.get("unsure"):
         lines += ["", f"> still to check: {x['unsure']}"]
     return "\n".join(lines)
@@ -255,6 +266,14 @@ def strip(meta: dict, *drop) -> dict:
     return {k: v for k, v in meta.items() if k not in ("type", "tags", "order") + drop}
 
 
+def gloss() -> dict:
+    """_data/gloss.md: the dictionary sense to show for a word in every Perch room (ateş 'fire', not the name)."""
+    f = VAULT / "_data" / "gloss.md"
+    if not f.is_file():
+        return {}
+    return json.loads(re.search(r"```json\n(.*?)\n```", f.read_text(encoding="utf-8"), re.S).group(1))
+
+
 def build() -> dict[Path, str]:
     about_t = (VAULT / "_data" / "about.md").read_text(encoding="utf-8")
     about = json.loads(re.search(r"```json\n(.*?)\n```", about_t, re.S).group(1))
@@ -290,7 +309,7 @@ def build() -> dict[Path, str]:
     verbs = {"about": "Turkish verb sheet, built from Türkiye Vault/verbs/ (fill the tables in Obsidian). "
                       f"{EMPTY} = not filled in yet.", "filled": filled, "verbs": sheets}
     return {TSV: "\n".join(lines) + "\n", STATIONS: dump(st), VERBS: dump(verbs),
-            POOK: dump({"about": about["pook"], "pook": pook}), SONGS: dump({"about": about["songs"], "songs": songs})}
+            POOK: dump(build_perches.enrich("turkish", {"about": about["pook"], **gloss(), "pook": pook})), SONGS: dump({"about": about["songs"], "songs": songs})}
 
 
 def main(argv=None):
