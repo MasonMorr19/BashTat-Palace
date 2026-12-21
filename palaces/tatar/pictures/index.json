@@ -8,6 +8,48 @@
   "seed": 119316947,
   "title": "Болгар · Үзәк"
  },
+ "tatar-pk-bolgar-close": {
+  "made": "2026-12-20 18:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, an old stone with Arabic letters and a big Quran on a stand, your own hand, you turn one huge page very carefully",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 561827223,
+  "shown": 1,
+  "steps": 1,
+  "title": "Болгар · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:02",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, an old stone with Arabic letters and a big Quran on a stand, your own hand, you turn one huge page very carefully",
+    "seed": 561827223,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-bolgar-eagle": {
+  "made": "2026-12-20 18:00",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, ancient white ruins on the green bank of the wide Volga, a golden eagle over the river, it follows the Volga to the old city",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1530354040,
+  "shown": 1,
+  "steps": 1,
+  "title": "Болгар · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:00",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, ancient white ruins on the green bank of the wide Volga, a golden eagle over the river, it follows the Volga to the old city",
+    "seed": 1530354040,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-bolgar-entrance": {
   "made": "2026-12-20 04:59",
   "painter": "stabilityai/sd-turbo",
@@ -16,6 +58,27 @@
   "seconds": 28,
   "seed": 1505944820,
   "title": "Болгар · Керү"
+ },
+ "tatar-pk-bolgar-path": {
+  "made": "2026-12-20 18:01",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, a path between old stone ruins and green grass, a lark singing over the grass, it rises straight up into the sky",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 138458889,
+  "shown": 1,
+  "steps": 1,
+  "title": "Болгар · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:01",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, a path between old stone ruins and green grass, a lark singing over the grass, it rises straight up into the sky",
+    "seed": 138458889,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-bolgar-view": {
   "made": "2026-12-20 05:00",
@@ -47,6 +110,48 @@
    }
   ]
  },
+ "tatar-pk-kazan_ichigi-close": {
+  "made": "2026-12-20 18:10",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, one finished soft boot, its leather flowers bright, your own fingers, you stroke the soft leather",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 529548327,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:10",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, one finished soft boot, its leather flowers bright, your own fingers, you stroke the soft leather",
+    "seed": 529548327,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_ichigi-eagle": {
+  "made": "2026-12-20 18:08",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, a small craft workshop in a Kazan street, a golden eagle on a sign shaped like a boot, it pecks at the painted flower",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 1319334499,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:08",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, a small craft workshop in a Kazan street, a golden eagle on a sign shaped like a boot, it pecks at the painted flower",
+    "seed": 1319334499,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_ichigi-entrance": {
   "made": "2026-12-20 07:48",
   "painter": "stabilityai/sd-turbo",
@@ -63,6 +168,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "An ichigi workshop, entrance view, There is leather here",
     "seed": 1998829420,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_ichigi-path": {
+  "made": "2026-12-20 18:09",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, shelves of coloured leather and paper patterns, an apprentice cutting shapes, he cuts a red tulip out of leather",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 1765886851,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:09",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, shelves of coloured leather and paper patterns, an apprentice cutting shapes, he cuts a red tulip out of leather",
+    "seed": 1765886851,
     "steps": 1,
     "v": 1
    }
@@ -98,6 +224,48 @@
   "seed": 1640378722,
   "title": "Казан Кремле · Үзәк"
  },
+ "tatar-pk-kazan_kremlin-close": {
+  "made": "2026-12-20 17:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a carved white stone and a gold crescent on top of a minaret, your own hand on the warm stone, you trace the old carving with one finger",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 1755912378,
+  "shown": 1,
+  "steps": 1,
+  "title": "Казан Кремле · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a carved white stone and a gold crescent on top of a minaret, your own hand on the warm stone, you trace the old carving with one finger",
+    "seed": 1755912378,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_kremlin-eagle": {
+  "made": "2026-12-20 17:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, white walls and towers on a hill above the Kazanka and the Volga, the blue domes and four minarets of a great mosque inside, a golden eagle over the white walls, it circles the leaning tower and lands on a minaret",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 1233139584,
+  "shown": 1,
+  "steps": 1,
+  "title": "Казан Кремле · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, white walls and towers on a hill above the Kazanka and the Volga, the blue domes and four minarets of a great mosque inside, a golden eagle over the white walls, it circles the leaning tower and lands on a minaret",
+    "seed": 1233139584,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_kremlin-entrance": {
   "made": "2026-12-20 04:57",
   "painter": "stabilityai/sd-turbo",
@@ -106,6 +274,27 @@
   "seconds": 29,
   "seed": 1140489628,
   "title": "Казан Кремле · Керү"
+ },
+ "tatar-pk-kazan_kremlin-path": {
+  "made": "2026-12-20 17:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a street inside the walls, trees and pigeons, old buildings, a pigeon on the path, it walks ahead of you like a guide",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 1843713042,
+  "shown": 1,
+  "steps": 1,
+  "title": "Казан Кремле · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a street inside the walls, trees and pigeons, old buildings, a pigeon on the path, it walks ahead of you like a guide",
+    "seed": 1843713042,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-kazan_kremlin-view": {
   "made": "2026-12-20 04:58",
@@ -125,6 +314,48 @@
   "seed": 32452316,
   "title": "Иске Татар бистәсе · Үзәк"
  },
+ "tatar-pk-kazan_old_quarter-close": {
+  "made": "2026-12-20 17:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a carved wooden window frame with flowers painted on it, your own hand on the wooden door, you knock twice and a voice says кер",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 633888888,
+  "shown": 1,
+  "steps": 1,
+  "title": "Иске Татар бистәсе · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:59",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a carved wooden window frame with flowers painted on it, your own hand on the wooden door, you knock twice and a voice says кер",
+    "seed": 633888888,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_old_quarter-eagle": {
+  "made": "2026-12-20 17:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a quarter of colourful wooden houses and old mosques on the shore of Lake Kaban, a golden eagle above the lake, it skims the water and rises over the rooftops",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1727220092,
+  "shown": 1,
+  "steps": 1,
+  "title": "Иске Татар бистәсе · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a quarter of colourful wooden houses and old mosques on the shore of Lake Kaban, a golden eagle above the lake, it skims the water and rises over the rooftops",
+    "seed": 1727220092,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_old_quarter-entrance": {
   "made": "2026-12-20 04:58",
   "painter": "stabilityai/sd-turbo",
@@ -133,6 +364,27 @@
   "seconds": 28,
   "seed": 125719789,
   "title": "Иске Татар бистәсе · Керү"
+ },
+ "tatar-pk-kazan_old_quarter-path": {
+  "made": "2026-12-20 17:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, trees, wooden houses painted blue and green, birds on the fences, a cat on a windowsill, it watches you pass with half-closed eyes",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 696021809,
+  "shown": 1,
+  "steps": 1,
+  "title": "Иске Татар бистәсе · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:59",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, trees, wooden houses painted blue and green, birds on the fences, a cat on a windowsill, it watches you pass with half-closed eyes",
+    "seed": 696021809,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-kazan_old_quarter-view": {
   "made": "2026-12-20 04:59",
@@ -164,6 +416,48 @@
    }
   ]
  },
+ "tatar-pk-kazan_shamail-close": {
+  "made": "2026-12-20 18:12",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a reed pen, a sheet of paper, a drop of ink, your own hand, you write your first Arabic letter",
+  "reroll": 0,
+  "seconds": 46,
+  "seed": 1276683397,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:12",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a reed pen, a sheet of paper, a drop of ink, your own hand, you write your first Arabic letter",
+    "seed": 1276683397,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_shamail-eagle": {
+  "made": "2026-12-20 18:11",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, an old Tatar house in Kazan, a picture glowing in its window, a golden eagle on the windowsill, it looks at the golden letters inside",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1110093956,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:11",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, an old Tatar house in Kazan, a picture glowing in its window, a golden eagle on the windowsill, it looks at the golden letters inside",
+    "seed": 1110093956,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_shamail-entrance": {
   "made": "2026-12-20 07:49",
   "painter": "stabilityai/sd-turbo",
@@ -180,6 +474,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "Shamail: calligraphy pictures, entrance view, There is a letter here",
     "seed": 1220857573,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_shamail-path": {
+  "made": "2026-12-20 18:11",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, paints and colours laid out on a table, the artist, he paints on the back of a sheet of glass",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 800277635,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:11",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, paints and colours laid out on a table, the artist, he paints on the back of a sheet of glass",
+    "seed": 800277635,
     "steps": 1,
     "v": 1
    }
@@ -206,6 +521,132 @@
    }
   ]
  },
+ "tatar-pk-kazan_tubatay-close": {
+  "made": "2026-12-20 18:21",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, one spoon, one plate, one cup of hot tea with milk, your own hand, you stir the tea and the spoon clinks",
+  "reroll": 0,
+  "seconds": 48,
+  "seed": 1439822962,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:21",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, one spoon, one plate, one cup of hot tea with milk, your own hand, you stir the tea and the spoon clinks",
+    "seed": 1439822962,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_tubatay-eagle": {
+  "made": "2026-12-20 18:18",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a bright Tatar fast-food restaurant on Kremlyovskaya Street, the white Kremlin walls just beyond, a golden eagle on the restaurant sign, it lands on the embroidered skullcap of the sign",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1242263405,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:18",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a bright Tatar fast-food restaurant on Kremlyovskaya Street, the white Kremlin walls just beyond, a golden eagle on the restaurant sign, it lands on the embroidered skullcap of the sign",
+    "seed": 1242263405,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_tubatay-gate": {
+  "made": "2026-12-20 18:19",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a glass door, a queue at the counter, a menu board in Tatar, a cashier in a tübätäy cap, he hands you change and a smile",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 403177043,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Керү",
+  "versions": [
+   {
+    "made": "2026-12-20 18:19",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a glass door, a queue at the counter, a menu board in Tatar, a cashier in a tübätäy cap, he hands you change and a smile",
+    "seed": 403177043,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_tubatay-heart": {
+  "made": "2026-12-20 18:20",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, trays of golden triangle pies, folded flatbreads, layered gubadia, honey-sticky chak-chak, a grandmother holding a tray, she slides a hot echpochmak onto your plate",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 164837977,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Үзәк",
+  "versions": [
+   {
+    "made": "2026-12-20 18:20",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, trays of golden triangle pies, folded flatbreads, layered gubadia, honey-sticky chak-chak, a grandmother holding a tray, she slides a hot echpochmak onto your plate",
+    "seed": 164837977,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_tubatay-lookout": {
+  "made": "2026-12-20 18:22",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, from the window table: families and friends eating together, the Kremlin glowing at dusk, two friends at one table, they share the last piece of chak-chak: family, friendship, peace",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 988720545,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 18:22",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, from the window table: families and friends eating together, the Kremlin glowing at dusk, two friends at one table, they share the last piece of chak-chak: family, friendship, peace",
+    "seed": 988720545,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_tubatay-path": {
+  "made": "2026-12-20 18:20",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a quiet side room with a washbasin and a folded prayer rug, a man rolling up his sleeves at the basin, he washes his hands with clear water, then stands for namaz",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 701112224,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:20",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a quiet side room with a washbasin and a folded prayer rug, a man rolling up his sleeves at the basin, he washes his hands with clear water, then stands for namaz",
+    "seed": 701112224,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-sabantuy_field-centre": {
   "made": "2026-12-20 07:52",
   "painter": "stabilityai/sd-turbo",
@@ -227,6 +668,48 @@
    }
   ]
  },
+ "tatar-pk-sabantuy_field-close": {
+  "made": "2026-12-20 18:14",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, one egg balanced on a spoon; a tall wooden pole, your own hand, you hold the spoon steady",
+  "reroll": 0,
+  "seconds": 46,
+  "seed": 1267694186,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:14",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, one egg balanced on a spoon; a tall wooden pole, your own hand, you hold the spoon steady",
+    "seed": 1267694186,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-sabantuy_field-eagle": {
+  "made": "2026-12-20 18:13",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, a big green field by a village, crowds and coloured flags, a golden eagle over the field, it circles the tall greased pole",
+  "reroll": 0,
+  "seconds": 47,
+  "seed": 659518417,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:13",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, a big green field by a village, crowds and coloured flags, a golden eagle over the field, it circles the tall greased pole",
+    "seed": 659518417,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-sabantuy_field-entrance": {
   "made": "2026-12-20 07:51",
   "painter": "stabilityai/sd-turbo",
@@ -243,6 +726,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "The Sabantuy field, entrance view, There is a spoon here",
     "seed": 1252818100,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-sabantuy_field-path": {
+  "made": "2026-12-20 18:14",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, horse races and running races along the field, a young rider, she gallops past to cheers",
+  "reroll": 0,
+  "seconds": 44,
+  "seed": 1091093406,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:14",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, horse races and running races along the field, a young rider, she gallops past to cheers",
+    "seed": 1091093406,
     "steps": 1,
     "v": 1
    }
@@ -278,6 +782,48 @@
   "seed": 1519257204,
   "title": "Зөя · Үзәк"
  },
+ "tatar-pk-sviyazhsk-close": {
+  "made": "2026-12-20 18:05",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, an old fresco, its paint faded blue and red, a painter restoring the wall, she touches the paint with a tiny brush",
+  "reroll": 0,
+  "seconds": 57,
+  "seed": 1289259709,
+  "shown": 1,
+  "steps": 1,
+  "title": "Зөя · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:05",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, an old fresco, its paint faded blue and red, a painter restoring the wall, she touches the paint with a tiny brush",
+    "seed": 1289259709,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-sviyazhsk-eagle": {
+  "made": "2026-12-20 18:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, a small green island town with white churches where three rivers meet, a golden eagle over the water, it circles the island once",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1867730546,
+  "shown": 1,
+  "steps": 1,
+  "title": "Зөя · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:03",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, a small green island town with white churches where three rivers meet, a golden eagle over the water, it circles the island once",
+    "seed": 1867730546,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-sviyazhsk-entrance": {
   "made": "2026-12-20 05:01",
   "painter": "stabilityai/sd-turbo",
@@ -286,6 +832,27 @@
   "seconds": 29,
   "seed": 984237478,
   "title": "Зөя · Керү"
+ },
+ "tatar-pk-sviyazhsk-path": {
+  "made": "2026-12-20 18:04",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, trees and flowers along a quiet lane, birds in the bushes, a monk sweeping the path, he sweeps slowly and nods to you",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 526828560,
+  "shown": 1,
+  "steps": 1,
+  "title": "Зөя · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:04",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, trees and flowers along a quiet lane, birds in the bushes, a monk sweeping the path, he sweeps slowly and nods to you",
+    "seed": 526828560,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-sviyazhsk-view": {
   "made": "2026-12-20 05:02",
@@ -317,6 +884,48 @@
    }
   ]
  },
+ "tatar-pk-tukay_shurale-close": {
+  "made": "2026-12-20 18:17",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a split log with a wedge in it, Şüräle's long fingers, they get stuck when the woodcutter pulls the wedge out",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 126636375,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:17",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a split log with a wedge in it, Şüräle's long fingers, they get stuck when the woodcutter pulls the wedge out",
+    "seed": 126636375,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-tukay_shurale-eagle": {
+  "made": "2026-12-20 18:15",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a deep dark forest beside the village of Kyrlay, a golden eagle over the treetops, it hears a strange laugh from the woods",
+  "reroll": 0,
+  "seconds": 46,
+  "seed": 1677594171,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:15",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a deep dark forest beside the village of Kyrlay, a golden eagle over the treetops, it hears a strange laugh from the woods",
+    "seed": 1677594171,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-tukay_shurale-entrance": {
   "made": "2026-12-20 07:53",
   "painter": "stabilityai/sd-turbo",
@@ -333,6 +942,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "The forest of Tukay's Shurale, entrance view, There is a forest here",
     "seed": 1090701395,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-tukay_shurale-path": {
+  "made": "2026-12-20 18:16",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, dark trees, owls, shadows moving, Şüräle, the long-fingered forest spirit, he jumps out and wants to tickle the woodcutter",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 979686690,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:16",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, dark trees, owls, shadows moving, Şüräle, the long-fingered forest spirit, he jumps out and wants to tickle the woodcutter",
+    "seed": 979686690,
     "steps": 1,
     "v": 1
    }
@@ -368,6 +998,48 @@
   "seed": 1796803053,
   "title": "Алабуга каласы · Үзәк"
  },
+ "tatar-pk-yelabuga_fort-close": {
+  "made": "2026-12-20 18:07",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, the rough stone of the old Bulgar tower, your own hand, you count the stones of one row",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 1673708293,
+  "shown": 1,
+  "steps": 1,
+  "title": "Алабуга каласы · Якыннан",
+  "versions": [
+   {
+    "made": "2026-12-20 18:07",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, the rough stone of the old Bulgar tower, your own hand, you count the stones of one row",
+    "seed": 1673708293,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-yelabuga_fort-eagle": {
+  "made": "2026-12-20 18:06",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, a stone tower on a high wooded bank where two rivers meet, a golden eagle on the tower, it looks down at the rivers",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 900662111,
+  "shown": 1,
+  "steps": 1,
+  "title": "Алабуга каласы · Бөркет күзе",
+  "versions": [
+   {
+    "made": "2026-12-20 18:06",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, a stone tower on a high wooded bank where two rivers meet, a golden eagle on the tower, it looks down at the rivers",
+    "seed": 900662111,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-yelabuga_fort-entrance": {
   "made": "2026-12-20 05:02",
   "painter": "stabilityai/sd-turbo",
@@ -376,6 +1048,27 @@
   "seconds": 27,
   "seed": 877047748,
   "title": "Алабуга каласы · Керү"
+ },
+ "tatar-pk-yelabuga_fort-path": {
+  "made": "2026-12-20 18:06",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, trees and forest on the slope, birds calling, a woodpecker, it knocks somewhere in the forest",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 854303076,
+  "shown": 1,
+  "steps": 1,
+  "title": "Алабуга каласы · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 18:06",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, trees and forest on the slope, birds calling, a woodpecker, it knocks somewhere in the forest",
+    "seed": 854303076,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-yelabuga_fort-view": {
   "made": "2026-12-20 05:03",

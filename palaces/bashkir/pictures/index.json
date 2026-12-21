@@ -8,6 +8,48 @@
   "seed": 1220463759,
   "title": "Ирәмәл · Үҙәк"
  },
+ "bashkir-pk-belorets_iremel-close": {
+  "made": "2026-12-20 17:35",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a piece of iron ore and an old blacksmith's hammer, a blacksmith from Beloretsk, he taps the iron and it rings",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 32441604,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ирәмәл · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:35",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a piece of iron ore and an old blacksmith's hammer, a blacksmith from Beloretsk, he taps the iron and it rings",
+    "seed": 32441604,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-belorets_iremel-eagle": {
+  "made": "2026-12-20 17:33",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a broad bald mountain above taiga forest, the iron town of Beloretsk nearby, a golden eagle over the stone field, it circles above the flat top",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 1373953155,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ирәмәл · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:33",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a broad bald mountain above taiga forest, the iron town of Beloretsk nearby, a golden eagle over the stone field, it circles above the flat top",
+    "seed": 1373953155,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-belorets_iremel-entrance": {
   "made": "2026-12-20 04:39",
   "painter": "stabilityai/sd-turbo",
@@ -16,6 +58,27 @@
   "seconds": 34,
   "seed": 244333405,
   "title": "Ирәмәл · Инеү"
+ },
+ "bashkir-pk-belorets_iremel-path": {
+  "made": "2026-12-20 17:34",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, fields of grey boulders and fog, mountain grass between the stones, a small bird on a grey stone, it sings once and flies",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 1727574968,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ирәмәл · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:34",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, fields of grey boulders and fog, mountain grass between the stones, a small bird on a grey stone, it sings once and flies",
+    "seed": 1727574968,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-belorets_iremel-view": {
   "made": "2026-12-20 04:40",
@@ -47,6 +110,48 @@
    }
   ]
  },
+ "bashkir-pk-bizhbulyak_tirma-close": {
+  "made": "2026-12-20 17:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a bowl of koumiss and a cup of tea on a woven rug, your own hand, you take the bowl with both hands, as guests do",
+  "reroll": 0,
+  "seconds": 45,
+  "seed": 187370530,
+  "shown": 1,
+  "steps": 1,
+  "title": "Тирмә · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a bowl of koumiss and a cup of tea on a woven rug, your own hand, you take the bowl with both hands, as guests do",
+    "seed": 187370530,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-bizhbulyak_tirma-eagle": {
+  "made": "2026-12-20 17:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a white felt yurt on a green summer pasture by a stream, a golden eagle over the pasture, it circles the smoke rising from the yurt",
+  "reroll": 0,
+  "seconds": 48,
+  "seed": 543818276,
+  "shown": 1,
+  "steps": 1,
+  "title": "Тирмә · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a white felt yurt on a green summer pasture by a stream, a golden eagle over the pasture, it circles the smoke rising from the yurt",
+    "seed": 543818276,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-bizhbulyak_tirma-entrance": {
   "made": "2026-12-20 07:45",
   "painter": "stabilityai/sd-turbo",
@@ -63,6 +168,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "A felt yurt, entrance view, There is felt here",
     "seed": 1366929170,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-bizhbulyak_tirma-path": {
+  "made": "2026-12-20 17:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, sheep grazing around the yurt, hay drying in the sun, a boy with a stick, he herds the sheep away from the door",
+  "reroll": 0,
+  "seconds": 47,
+  "seed": 1783683361,
+  "shown": 1,
+  "steps": 1,
+  "title": "Тирмә · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, sheep grazing around the yurt, hay drying in the sun, a boy with a stick, he herds the sheep away from the door",
+    "seed": 1783683361,
     "steps": 1,
     "v": 1
    }
@@ -98,6 +224,48 @@
   "seed": 1565312189,
   "title": "Торатау · Үҙәк"
  },
+ "bashkir-pk-shihan_toratau-close": {
+  "made": "2026-12-20 17:19",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, a small white stone and a leaf in your palm, your own hand, you hold a piece of a sea that dried up long ago",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 351436162,
+  "shown": 1,
+  "steps": 1,
+  "title": "Торатау · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:19",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, a small white stone and a leaf in your palm, your own hand, you hold a piece of a sea that dried up long ago",
+    "seed": 351436162,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-shihan_toratau-eagle": {
+  "made": "2026-12-20 17:17",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, one lone cone-shaped hill rising out of flat fields and villages, a golden eagle on a warm updraft, it rises above the hill's sharp top",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 1052848236,
+  "shown": 1,
+  "steps": 1,
+  "title": "Торатау · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:17",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, one lone cone-shaped hill rising out of flat fields and villages, a golden eagle on a warm updraft, it rises above the hill's sharp top",
+    "seed": 1052848236,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-shihan_toratau-entrance": {
   "made": "2026-12-20 04:27",
   "painter": "stabilityai/sd-turbo",
@@ -106,6 +274,27 @@
   "seconds": 71,
   "seed": 684248799,
   "title": "Торатау · Инеү"
+ },
+ "bashkir-pk-shihan_toratau-path": {
+  "made": "2026-12-20 17:18",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, limestone rocks, wild flowers and small birds on the slope, a lizard on a rock, it darts into a crack as you pass",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1617436995,
+  "shown": 1,
+  "steps": 1,
+  "title": "Торатау · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:18",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, limestone rocks, wild flowers and small birds on the slope, a lizard on a rock, it darts into a crack as you pass",
+    "seed": 1617436995,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-shihan_toratau-view": {
   "made": "2026-12-20 04:29",
@@ -125,6 +314,48 @@
   "seed": 1732264863,
   "title": "Юраҡтау · Үҙәк"
  },
+ "bashkir-pk-shihan_yuraktau-close": {
+  "made": "2026-12-20 17:22",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a dew-wet leaf and a cup of cold spring water, your own hand, you drink and the water tastes of stone",
+  "reroll": 0,
+  "seconds": 54,
+  "seed": 692883876,
+  "shown": 1,
+  "steps": 1,
+  "title": "Юраҡтау · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:22",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a dew-wet leaf and a cup of cold spring water, your own hand, you drink and the water tastes of stone",
+    "seed": 692883876,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-shihan_yuraktau-eagle": {
+  "made": "2026-12-20 17:20",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a second green hill beside Toratau, a town smoking in the distance, a golden eagle between two hills, it glides from one shikhan to the other",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 1961486698,
+  "shown": 1,
+  "steps": 1,
+  "title": "Юраҡтау · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:20",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a second green hill beside Toratau, a town smoking in the distance, a golden eagle between two hills, it glides from one shikhan to the other",
+    "seed": 1961486698,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-shihan_yuraktau-entrance": {
   "made": "2026-12-20 04:30",
   "painter": "stabilityai/sd-turbo",
@@ -133,6 +364,27 @@
   "seconds": 42,
   "seed": 290673592,
   "title": "Юраҡтау · Инеү"
+ },
+ "bashkir-pk-shihan_yuraktau-path": {
+  "made": "2026-12-20 17:21",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, tall grass and flowers humming with bees, a child picking flowers, she makes a crown and puts it on her head",
+  "reroll": 0,
+  "seconds": 58,
+  "seed": 367186652,
+  "shown": 1,
+  "steps": 1,
+  "title": "Юраҡтау · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:21",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, tall grass and flowers humming with bees, a child picking flowers, she makes a crown and puts it on her head",
+    "seed": 367186652,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-shihan_yuraktau-view": {
   "made": "2026-12-20 04:31",
@@ -152,6 +404,48 @@
   "seed": 92497745,
   "title": "Бөрйән солоҡ урманы · Үҙәк"
  },
+ "bashkir-pk-shulgan_bees-close": {
+  "made": "2026-12-20 17:27",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, dark honey dripping from comb onto a green leaf, your own hand, you taste the honey and it is sharp and sweet",
+  "reroll": 0,
+  "seconds": 55,
+  "seed": 99639103,
+  "shown": 1,
+  "steps": 1,
+  "title": "Бөрйән солоҡ урманы · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:27",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, dark honey dripping from comb onto a green leaf, your own hand, you taste the honey and it is sharp and sweet",
+    "seed": 99639103,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-shulgan_bees-eagle": {
+  "made": "2026-12-20 17:25",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, an endless forest of pines and lime trees in the Burzyan hills, a golden eagle above the treetops, it watches bees flash in the sun below",
+  "reroll": 0,
+  "seconds": 55,
+  "seed": 201260931,
+  "shown": 1,
+  "steps": 1,
+  "title": "Бөрйән солоҡ урманы · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:25",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, an endless forest of pines and lime trees in the Burzyan hills, a golden eagle above the treetops, it watches bees flash in the sun below",
+    "seed": 201260931,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-shulgan_bees-entrance": {
   "made": "2026-12-20 04:34",
   "painter": "stabilityai/sd-turbo",
@@ -160,6 +454,27 @@
   "seconds": 36,
   "seed": 1248802912,
   "title": "Бөрйән солоҡ урманы · Инеү"
+ },
+ "bashkir-pk-shulgan_bees-path": {
+  "made": "2026-12-20 17:26",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, pines, lime blossoms and a hum of wild bees, a bee on a flower, it fills its legs with yellow pollen",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 1338223664,
+  "shown": 1,
+  "steps": 1,
+  "title": "Бөрйән солоҡ урманы · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:26",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, pines, lime blossoms and a hum of wild bees, a bee on a flower, it fills its legs with yellow pollen",
+    "seed": 1338223664,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-shulgan_bees-view": {
   "made": "2026-12-20 04:35",
@@ -179,6 +494,48 @@
   "seed": 1181739047,
   "title": "Шүлгәнташ мәмерйәһе · Үҙәк"
  },
+ "bashkir-pk-shulgan_cave-close": {
+  "made": "2026-12-20 17:24",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a flickering candle and a red handprint on the wall, your own hand beside the old one, you hold your hand near the ancient handprint, not touching",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 812306103,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүлгәнташ мәмерйәһе · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:24",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a flickering candle and a red handprint on the wall, your own hand beside the old one, you hold your hand near the ancient handprint, not touching",
+    "seed": 812306103,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-shulgan_cave-eagle": {
+  "made": "2026-12-20 17:22",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a huge stone arch in a forested cliff, a river flowing out of it, a golden eagle over the forest, it drops toward the dark mouth of the cave",
+  "reroll": 0,
+  "seconds": 54,
+  "seed": 1187628691,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүлгәнташ мәмерйәһе · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:22",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a huge stone arch in a forested cliff, a river flowing out of it, a golden eagle over the forest, it drops toward the dark mouth of the cave",
+    "seed": 1187628691,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-shulgan_cave-entrance": {
   "made": "2026-12-20 04:32",
   "painter": "stabilityai/sd-turbo",
@@ -188,6 +545,27 @@
   "seed": 1987818242,
   "title": "Шүлгәнташ мәмерйәһе · Инеү"
  },
+ "bashkir-pk-shulgan_cave-path": {
+  "made": "2026-12-20 17:23",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, an underground lake and a narrow passage of wet stone, a bat on the ceiling, it wakes and flutters past your ear",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 655139369,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүлгәнташ мәмерйәһе · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:23",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, an underground lake and a narrow passage of wet stone, a bat on the ceiling, it wakes and flutters past your ear",
+    "seed": 655139369,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-shulgan_cave-view": {
   "made": "2026-12-20 04:33",
   "painter": "stabilityai/sd-turbo",
@@ -196,6 +574,258 @@
   "seconds": 33,
   "seed": 212333643,
   "title": "Шүлгәнташ мәмерйәһе · Күренеш"
+ },
+ "bashkir-pk-ufa_arena-close": {
+  "made": "2026-12-20 17:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a hockey stick, a helmet and a pair of mittens on a bench, a child in a too-big helmet, the child pulls on mittens and grips the stick with both hands",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 1093514229,
+  "shown": 1,
+  "steps": 1,
+  "title": "Өфө-Арена · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:48",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a hockey stick, a helmet and a pair of mittens on a bench, a child in a too-big helmet, the child pulls on mittens and grips the stick with both hands",
+    "seed": 1093514229,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_arena-eagle": {
+  "made": "2026-12-20 17:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a round silver arena on Lenin Street seen from high above, snow on the roofs of Ufa around it, a golden eagle circling over the roof, the eagle tips one wing and points you down to the square",
+  "reroll": 0,
+  "seconds": 48,
+  "seed": 660017520,
+  "shown": 1,
+  "steps": 1,
+  "title": "Өфө-Арена · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:45",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a round silver arena on Lenin Street seen from high above, snow on the roofs of Ufa around it, a golden eagle circling over the roof, the eagle tips one wing and points you down to the square",
+    "seed": 660017520,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_arena-gate": {
+  "made": "2026-12-20 17:46",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, glass doors under a big sign, a line of fans in green scarves, a ticket-checker in a fur hat, she tears your ticket in half and the doors swing open",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 206954314,
+  "shown": 1,
+  "steps": 1,
+  "title": "Өфө-Арена · Инеү",
+  "versions": [
+   {
+    "made": "2026-12-20 17:46",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, glass doors under a big sign, a line of fans in green scarves, a ticket-checker in a fur hat, she tears your ticket in half and the doors swing open",
+    "seed": 206954314,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_arena-heart": {
+  "made": "2026-12-20 17:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, white ice under bright lights, two teams on the face-off circle, a referee holding the puck high, he drops the puck and the game explodes",
+  "reroll": 0,
+  "seconds": 48,
+  "seed": 609585304,
+  "shown": 1,
+  "steps": 1,
+  "title": "Өфө-Арена · Үҙәк",
+  "versions": [
+   {
+    "made": "2026-12-20 17:48",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, white ice under bright lights, two teams on the face-off circle, a referee holding the puck high, he drops the puck and the game explodes",
+    "seed": 609585304,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_arena-lookout": {
+  "made": "2026-12-20 17:49",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, from the top row: the whole crowd standing, singing, the ice gleaming, an old fan and a young fan side by side, they hug after the final whistle: joy, then quiet peace",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 1050567114,
+  "shown": 1,
+  "steps": 1,
+  "title": "Өфө-Арена · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 17:49",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, from the top row: the whole crowd standing, singing, the ice gleaming, an old fan and a young fan side by side, they hug after the final whistle: joy, then quiet peace",
+    "seed": 1050567114,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_arena-path": {
+  "made": "2026-12-20 17:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, long stairs up to the seats, flags hanging overhead, the roar coming through the walls, a drummer on the stairs, he beats the drum, and the whole stairwell answers",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 87252561,
+  "shown": 1,
+  "steps": 1,
+  "title": "Өфө-Арена · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:47",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, long stairs up to the seats, flags hanging overhead, the roar coming through the walls, a drummer on the stairs, he beats the drum, and the whole stairwell answers",
+    "seed": 87252561,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_bsu-close": {
+  "made": "2026-12-20 17:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a desk with one pencil and an open notebook, your own hand, you write your first Bashkir sentence in the notebook",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 791633618,
+  "shown": 1,
+  "steps": 1,
+  "title": "Башҡорт дәүләт университеты · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a desk with one pencil and an open notebook, your own hand, you write your first Bashkir sentence in the notebook",
+    "seed": 791633618,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_bsu-eagle": {
+  "made": "2026-12-20 17:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a long university building on Zaki Validi Street among Ufa's trees and courtyards, a golden eagle on the roof, it spreads its wings over the whole campus",
+  "reroll": 0,
+  "seconds": 51,
+  "seed": 1886354623,
+  "shown": 1,
+  "steps": 1,
+  "title": "Башҡорт дәүләт университеты · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:50",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a long university building on Zaki Validi Street among Ufa's trees and courtyards, a golden eagle on the roof, it spreads its wings over the whole campus",
+    "seed": 1886354623,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_bsu-gate": {
+  "made": "2026-12-20 17:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, tall front doors, wide stone stairs, students hurrying up with bags, a first-year student, she runs up the stairs two at a time, late for class",
+  "reroll": 0,
+  "seconds": 50,
+  "seed": 322568949,
+  "shown": 1,
+  "steps": 1,
+  "title": "Башҡорт дәүләт университеты · Инеү",
+  "versions": [
+   {
+    "made": "2026-12-20 17:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, tall front doors, wide stone stairs, students hurrying up with bags, a first-year student, she runs up the stairs two at a time, late for class",
+    "seed": 322568949,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_bsu-heart": {
+  "made": "2026-12-20 17:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a lecture hall: a blackboard of words in Bashkir, rows of open books, a scholar holding up one glowing book, knowledge pours out of the book like light",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 25476335,
+  "shown": 1,
+  "steps": 1,
+  "title": "Башҡорт дәүләт университеты · Үҙәк",
+  "versions": [
+   {
+    "made": "2026-12-20 17:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a lecture hall: a blackboard of words in Bashkir, rows of open books, a scholar holding up one glowing book, knowledge pours out of the book like light",
+    "seed": 25476335,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_bsu-lookout": {
+  "made": "2026-12-20 17:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, from the top floor window: young people crossing the courtyard into the future, a graduate in a cap, she throws the cap high and it lands as a dove of peace",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 1176369763,
+  "shown": 1,
+  "steps": 1,
+  "title": "Башҡорт дәүләт университеты · Күренеш",
+  "versions": [
+   {
+    "made": "2026-12-20 17:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, from the top floor window: young people crossing the courtyard into the future, a graduate in a cap, she throws the cap high and it lands as a dove of peace",
+    "seed": 1176369763,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_bsu-path": {
+  "made": "2026-12-20 17:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a corridor lined with classroom doors; the library's quiet reading hall, a teacher with a stack of books, he opens a door and the lesson begins",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 25035570,
+  "shown": 1,
+  "steps": 1,
+  "title": "Башҡорт дәүләт университеты · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a corridor lined with classroom doors; the library's quiet reading hall, a teacher with a stack of books, he opens a door and the lesson begins",
+    "seed": 25035570,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-ufa_kurai-centre": {
   "made": "2026-12-20 07:42",
@@ -218,6 +848,48 @@
    }
   ]
  },
+ "bashkir-pk-ufa_kurai-close": {
+  "made": "2026-12-20 17:37",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, the hollow stem with five holes, fingers on the holes, your own fingers, you cover the holes and blow your first note",
+  "reroll": 0,
+  "seconds": 45,
+  "seed": 1069178143,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ҡурай оҫтаханаһы · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:37",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, the hollow stem with five holes, fingers on the holes, your own fingers, you cover the holes and blow your first note",
+    "seed": 1069178143,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_kurai-eagle": {
+  "made": "2026-12-20 17:36",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, an old wooden house on an Ufa street, music drifting out of the window, a golden eagle on the roof, it tilts its head to listen",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 1069539184,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ҡурай оҫтаханаһы · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:36",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, an old wooden house on an Ufa street, music drifting out of the window, a golden eagle on the roof, it tilts its head to listen",
+    "seed": 1069539184,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-ufa_kurai-entrance": {
   "made": "2026-12-20 07:41",
   "painter": "stabilityai/sd-turbo",
@@ -234,6 +906,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "A kurai maker's workshop, entrance view, There is a kurai here",
     "seed": 1864132203,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_kurai-path": {
+  "made": "2026-12-20 17:37",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, bundles of dried meadow stems and a workbench, the maker with a knife, he measures a stem against his hand",
+  "reroll": 0,
+  "seconds": 45,
+  "seed": 970327030,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ҡурай оҫтаханаһы · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:37",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, bundles of dried meadow stems and a workbench, the maker with a knife, he measures a stem against his hand",
+    "seed": 970327030,
     "steps": 1,
     "v": 1
    }
@@ -281,6 +974,48 @@
    }
   ]
  },
+ "bashkir-pk-ufa_museum_silver-close": {
+  "made": "2026-12-20 17:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, one silver coin and one coral bead, your own eye at the glass, you count the tiny beads and lose count",
+  "reroll": 0,
+  "seconds": 45,
+  "seed": 812319086,
+  "shown": 1,
+  "steps": 1,
+  "title": "Милли музей: көмөш һәм мәрйен · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, one silver coin and one coral bead, your own eye at the glass, you count the tiny beads and lose count",
+    "seed": 812319086,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_museum_silver-eagle": {
+  "made": "2026-12-20 17:38",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, a grand museum building in the centre of Ufa, a golden eagle on the museum roof, it looks down at visitors on the steps",
+  "reroll": 0,
+  "seconds": 44,
+  "seed": 244937441,
+  "shown": 1,
+  "steps": 1,
+  "title": "Милли музей: көмөш һәм мәрйен · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:38",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, a grand museum building in the centre of Ufa, a golden eagle on the museum roof, it looks down at visitors on the steps",
+    "seed": 244937441,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-ufa_museum_silver-entrance": {
   "made": "2026-12-20 07:43",
   "painter": "stabilityai/sd-turbo",
@@ -297,6 +1032,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "National Museum: silver and coral ornaments, entrance view, There is a silver coin here",
     "seed": 22819966,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_museum_silver-path": {
+  "made": "2026-12-20 17:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, glass cases of festive dresses and shawls, a mannequin in a red dress, its silver coins catch the light as you pass",
+  "reroll": 0,
+  "seconds": 45,
+  "seed": 1936189325,
+  "shown": 1,
+  "steps": 1,
+  "title": "Милли музей: көмөш һәм мәрйен · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, glass cases of festive dresses and shawls, a mannequin in a red dress, its silver coins catch the light as you pass",
+    "seed": 1936189325,
     "steps": 1,
     "v": 1
    }
@@ -332,6 +1088,48 @@
   "seed": 274888482,
   "title": "Салауат Юлаев һәйкәле · Үҙәк"
  },
+ "bashkir-pk-ufa_salawat-close": {
+  "made": "2026-12-20 17:16",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, the hero's sword at his side, the bridle in the horse's mouth, the granite base, your own hand on the cold granite, you touch the stone and feel how high the rider stands",
+  "reroll": 0,
+  "seconds": 54,
+  "seed": 519724667,
+  "shown": 1,
+  "steps": 1,
+  "title": "Салауат Юлаев һәйкәле · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:16",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, the hero's sword at his side, the bridle in the horse's mouth, the granite base, your own hand on the cold granite, you touch the stone and feel how high the rider stands",
+    "seed": 519724667,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-ufa_salawat-eagle": {
+  "made": "2026-12-20 17:14",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, Ufa on its high bank, the wide Ağiźel river curling below, a rider of bronze at the cliff's edge, a golden eagle level with the rider, it circles the statue once, then dives toward the square",
+  "reroll": 0,
+  "seconds": 115,
+  "seed": 383339036,
+  "shown": 1,
+  "steps": 1,
+  "title": "Салауат Юлаев һәйкәле · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:14",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, Ufa on its high bank, the wide Ağiźel river curling below, a rider of bronze at the cliff's edge, a golden eagle level with the rider, it circles the statue once, then dives toward the square",
+    "seed": 383339036,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-ufa_salawat-entrance": {
   "made": "2026-12-20 04:24",
   "painter": "stabilityai/sd-turbo",
@@ -340,6 +1138,27 @@
   "seconds": 112,
   "seed": 1797678165,
   "title": "Салауат Юлаев һәйкәле · Инеү"
+ },
+ "bashkir-pk-ufa_salawat-path": {
+  "made": "2026-12-20 17:15",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, a tree-lined walk along the cliff with benches facing the river, a student reading on a bench, she looks up from her book at the rider",
+  "reroll": 0,
+  "seconds": 59,
+  "seed": 234554886,
+  "shown": 1,
+  "steps": 1,
+  "title": "Салауат Юлаев һәйкәле · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:15",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, a tree-lined walk along the cliff with benches facing the river, a student reading on a bench, she looks up from her book at the rider",
+    "seed": 234554886,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-ufa_salawat-view": {
   "made": "2026-12-20 04:26",
@@ -359,6 +1178,48 @@
   "seed": 1965395462,
   "title": "Көньяҡ Урал ҡурсаулығы · Үҙәк"
  },
+ "bashkir-pk-yaman_reserve-close": {
+  "made": "2026-12-20 17:32",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, a birch leaf floating on the water, a pebble on the shore, your own hand, you skip the pebble across the lake",
+  "reroll": 0,
+  "seconds": 57,
+  "seed": 1375643504,
+  "shown": 1,
+  "steps": 1,
+  "title": "Көньяҡ Урал ҡурсаулығы · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:32",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, a birch leaf floating on the water, a pebble on the shore, your own hand, you skip the pebble across the lake",
+    "seed": 1375643504,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-yaman_reserve-eagle": {
+  "made": "2026-12-20 17:31",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, forest and mountains as far as the eye can see, protected land around Yamantau, a golden eagle over the reserve, it is free to fly anywhere here",
+  "reroll": 0,
+  "seconds": 58,
+  "seed": 1507532897,
+  "shown": 1,
+  "steps": 1,
+  "title": "Көньяҡ Урал ҡурсаулығы · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:31",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, forest and mountains as far as the eye can see, protected land around Yamantau, a golden eagle over the reserve, it is free to fly anywhere here",
+    "seed": 1507532897,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-yaman_reserve-entrance": {
   "made": "2026-12-20 04:37",
   "painter": "stabilityai/sd-turbo",
@@ -367,6 +1228,27 @@
   "seconds": 34,
   "seed": 1228101512,
   "title": "Көньяҡ Урал ҡурсаулығы · Инеү"
+ },
+ "bashkir-pk-yaman_reserve-path": {
+  "made": "2026-12-20 17:32",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, pines and white birches, birdsong all around, a woodpecker on a birch, it knocks on the white bark",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 717469796,
+  "shown": 1,
+  "steps": 1,
+  "title": "Көньяҡ Урал ҡурсаулығы · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:32",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, pines and white birches, birdsong all around, a woodpecker on a birch, it knocks on the white bark",
+    "seed": 717469796,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-yaman_reserve-view": {
   "made": "2026-12-20 04:38",
@@ -386,6 +1268,48 @@
   "seed": 1236754983,
   "title": "Ямантау түбәһе · Үҙәк"
  },
+ "bashkir-pk-yaman_summit-close": {
+  "made": "2026-12-20 17:30",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, ice crystals on a grey stone, snow in your glove, your own hand, you hold a lump of snow until it melts",
+  "reroll": 0,
+  "seconds": 59,
+  "seed": 284616792,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ямантау түбәһе · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:30",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, ice crystals on a grey stone, snow in your glove, your own hand, you hold a lump of snow until it melts",
+    "seed": 284616792,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-yaman_summit-eagle": {
+  "made": "2026-12-20 17:28",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, the highest peak of the Southern Urals rising above a sea of forest and cloud, a golden eagle level with the summit, it rides the cold wind over the top",
+  "reroll": 0,
+  "seconds": 56,
+  "seed": 1827691536,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ямантау түбәһе · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:28",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, the highest peak of the Southern Urals rising above a sea of forest and cloud, a golden eagle level with the summit, it rides the cold wind over the top",
+    "seed": 1827691536,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-yaman_summit-entrance": {
   "made": "2026-12-20 04:35",
   "painter": "stabilityai/sd-turbo",
@@ -394,6 +1318,27 @@
   "seconds": 35,
   "seed": 147677390,
   "title": "Ямантау түбәһе · Инеү"
+ },
+ "bashkir-pk-yaman_summit-path": {
+  "made": "2026-12-20 17:29",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, rocky slopes in fog, twisted pines clinging to the stone, a bear's footprint in the mud, you stop and listen to the quiet",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 273566073,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ямантау түбәһе · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:29",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, rocky slopes in fog, twisted pines clinging to the stone, a bear's footprint in the mud, you stop and listen to the quiet",
+    "seed": 273566073,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "bashkir-pk-yaman_summit-view": {
   "made": "2026-12-20 04:37",
@@ -425,6 +1370,48 @@
    }
   ]
  },
+ "bashkir-pk-yamantau_uraltau-close": {
+  "made": "2026-12-20 17:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the spring of life: one cup of clear water, the hero's hand, he pours the water out on the earth instead of drinking, so all may live",
+  "reroll": 0,
+  "seconds": 45,
+  "seed": 132697889,
+  "shown": 1,
+  "steps": 1,
+  "title": "Уралтау: Урал батыр · Яҡындан",
+  "versions": [
+   {
+    "made": "2026-12-20 17:44",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the spring of life: one cup of clear water, the hero's hand, he pours the water out on the earth instead of drinking, so all may live",
+    "seed": 132697889,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-yamantau_uraltau-eagle": {
+  "made": "2026-12-20 17:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the long Ural range, said to be the resting place of the hero Ural, a golden eagle along the ridge, it flies the whole length of the mountains",
+  "reroll": 0,
+  "seconds": 44,
+  "seed": 1518570326,
+  "shown": 1,
+  "steps": 1,
+  "title": "Уралтау: Урал батыр · Бөркөт күҙе",
+  "versions": [
+   {
+    "made": "2026-12-20 17:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the long Ural range, said to be the resting place of the hero Ural, a golden eagle along the ridge, it flies the whole length of the mountains",
+    "seed": 1518570326,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "bashkir-pk-yamantau_uraltau-entrance": {
   "made": "2026-12-20 07:46",
   "painter": "stabilityai/sd-turbo",
@@ -441,6 +1428,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "The Ural range of the Ural-batyr epic, entrance view, There is a storyteller here",
     "seed": 334997198,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "bashkir-pk-yamantau_uraltau-path": {
+  "made": "2026-12-20 17:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, stone serpents and dragons from the story, guarding the way, a stone dragon, it opens one eye as you pass",
+  "reroll": 0,
+  "seconds": 44,
+  "seed": 523853713,
+  "shown": 1,
+  "steps": 1,
+  "title": "Уралтау: Урал батыр · Юл",
+  "versions": [
+   {
+    "made": "2026-12-20 17:44",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, stone serpents and dragons from the story, guarding the way, a stone dragon, it opens one eye as you pass",
+    "seed": 523853713,
     "steps": 1,
     "v": 1
    }
