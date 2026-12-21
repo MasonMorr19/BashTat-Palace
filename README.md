@@ -344,11 +344,12 @@ Until a clip exists, 🔊 falls back to the browser's Russian voice.
 
 ## BashTat Net: one graph for every Mind
 
-`python3 tools/build_net.py` turns the three palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 2,900 nodes and 4,600 links:
+`python3 tools/build_net.py` turns the three palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 3,200 nodes and 5,900 links:
 
 - every palace word, with its station and locus;
+- every **Perch** (🦅 small place) with its locus, and the words of its six zoom rooms (edge `perch`, with the room), plus the words you added through the word inbox (`my_words.json`, marked `mine`, with their twins). This lifts the palace words to Bashkir 261, Tatar 511, Turkish 623;
 - Tatar–Bashkir and Turkish–Tatar **twins** from Apertium, always `verified: false`;
-- **OCM themes**, the shared floor. Bashkir 178/190 words have themes from the palace. Tatar 222/478 and Turkish 530/530 inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which. The 257 Tatar words that sit at no station wait for the LaBSE sorter;
+- **OCM themes**, the shared floor. Bashkir 178/261 words have themes from the palace. Tatar 232/511 and Turkish 612/623 inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which. The 257 Tatar words that sit at no station wait for the LaBSE sorter;
 - the BashkortNet relations (ISA, HAS_PART …);
 - **roots** shared across the Minds, hand-kept with sources in `net/roots.json`. The first is **S-L-M** (peace): *сәлам*, *сәләм*, *selam*, *selamet* and Tagalog *salamat*, with Malay *selam* ("dive") recorded as a false twin.
 

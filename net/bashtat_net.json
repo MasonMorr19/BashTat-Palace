@@ -1,20 +1,21 @@
 {
  "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
  "counts": {
-  "nodes": 2974,
-  "edges": 4836,
+  "nodes": 3188,
+  "edges": 5891,
   "by_kind": {
    "at": 1021,
-   "in": 96,
+   "in": 151,
+   "perch": 861,
    "rel": 906,
    "root": 5,
-   "theme": 1424,
-   "twin": 1384
+   "theme": 1449,
+   "twin": 1498
   },
   "ocm_floor": {
-   "Bashkir": "178/190",
-   "Tatar": "222/478",
-   "Turkish": "610/610"
+   "Bashkir": "178/261",
+   "Tatar": "232/511",
+   "Turkish": "612/623"
   }
  },
  "nodes": [
@@ -49,6 +50,14 @@
    "text": "автобус",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:аждаһа",
+   "kind": "word",
+   "lang": "ba",
+   "text": "аждаһа",
+   "gloss": "dragon",
+   "palace": true
   },
   {
    "id": "ba:ай",
@@ -336,7 +345,7 @@
    "lang": "ba",
    "text": "ауыл",
    "gloss": "village",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ауыл эше",
@@ -536,7 +545,7 @@
    "lang": "ba",
    "text": "аҡ",
    "gloss": "white",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:аҡбуҙат",
@@ -635,6 +644,14 @@
    "palace": true
   },
   {
+   "id": "ba:байраҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "байраҡ",
+   "gloss": "flag, banner",
+   "palace": true
+  },
+  {
    "id": "ba:бал",
    "kind": "word",
    "lang": "ba",
@@ -673,6 +690,14 @@
    "text": "бала әйбере",
    "gloss": "child's item",
    "palace": false
+  },
+  {
+   "id": "ba:балаҫ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "балаҫ",
+   "gloss": "rug",
+   "palace": true
   },
   {
    "id": "ba:баллы",
@@ -735,8 +760,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "бармаҡ",
-   "gloss": "",
-   "palace": false
+   "gloss": "finger",
+   "palace": true
   },
   {
    "id": "ba:батыр",
@@ -851,6 +876,14 @@
    "palace": false
   },
   {
+   "id": "ba:бағана",
+   "kind": "word",
+   "lang": "ba",
+   "text": "бағана",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:баҙар",
    "kind": "word",
    "lang": "ba",
@@ -863,8 +896,16 @@
    "kind": "word",
    "lang": "ba",
    "text": "баҡса",
-   "gloss": "",
-   "palace": false
+   "gloss": "garden",
+   "palace": true
+  },
+  {
+   "id": "ba:баҫҡыс",
+   "kind": "word",
+   "lang": "ba",
+   "text": "баҫҡыс",
+   "gloss": "ladder",
+   "palace": true
   },
   {
    "id": "ba:баһа",
@@ -873,6 +914,14 @@
    "text": "баһа",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:бейек",
+   "kind": "word",
+   "lang": "ba",
+   "text": "бейек",
+   "gloss": "tall",
+   "palace": true
   },
   {
    "id": "ba:бейеү",
@@ -903,8 +952,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "бейәләй",
-   "gloss": "",
-   "palace": false
+   "gloss": "mitten",
+   "palace": true
   },
   {
    "id": "ba:белем",
@@ -912,7 +961,7 @@
    "lang": "ba",
    "text": "белем",
    "gloss": "knowledge",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:белорет",
@@ -937,6 +986,14 @@
    "text": "бесәй",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:бесән",
+   "kind": "word",
+   "lang": "ba",
+   "text": "бесән",
+   "gloss": "hay, grass cut and dried for use as animal fodder",
+   "palace": true
   },
   {
    "id": "ba:беше",
@@ -983,8 +1040,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "билет",
-   "gloss": "",
-   "palace": false
+   "gloss": "ticket",
+   "palace": true
   },
   {
    "id": "ba:бина",
@@ -992,7 +1049,7 @@
    "lang": "ba",
    "text": "бина",
    "gloss": "building",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:бит",
@@ -1151,6 +1208,14 @@
    "kind": "word",
    "lang": "ba",
    "text": "бурысҡа",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:буяу",
+   "kind": "word",
+   "lang": "ba",
+   "text": "буяу",
    "gloss": "",
    "palace": false
   },
@@ -1459,6 +1524,14 @@
    "palace": false
   },
   {
+   "id": "ba:гөбәҙиә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "гөбәҙиә",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:дарыу",
    "kind": "word",
    "lang": "ba",
@@ -1571,6 +1644,14 @@
    "palace": false
   },
   {
+   "id": "ba:доға",
+   "kind": "word",
+   "lang": "ba",
+   "text": "доға",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:думбыра",
    "kind": "word",
    "lang": "ba",
@@ -1607,8 +1688,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "дәрес",
-   "gloss": "",
-   "palace": false
+   "gloss": "class",
+   "palace": true
   },
   {
    "id": "ba:дәреслек",
@@ -1623,8 +1704,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "дәфтәр",
-   "gloss": "",
-   "palace": false
+   "gloss": "notebook, workbook, exercise book",
+   "palace": true
   },
   {
    "id": "ba:дәүер",
@@ -1711,6 +1792,22 @@
    "kind": "word",
    "lang": "ba",
    "text": "еләкле",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:ен",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ен",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:еп",
+   "kind": "word",
+   "lang": "ba",
+   "text": "еп",
    "gloss": "",
    "palace": false
   },
@@ -1907,6 +2004,14 @@
    "palace": true
   },
   {
+   "id": "ba:инәй",
+   "kind": "word",
+   "lang": "ba",
+   "text": "инәй",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:ир",
    "kind": "word",
    "lang": "ba",
@@ -2008,7 +2113,7 @@
    "lang": "ba",
    "text": "ишек",
    "gloss": "door",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ишетеү",
@@ -2211,6 +2316,14 @@
    "palace": false
   },
   {
+   "id": "ba:йүгән",
+   "kind": "word",
+   "lang": "ba",
+   "text": "йүгән",
+   "gloss": "bridle",
+   "palace": true
+  },
+  {
    "id": "ba:йәй",
    "kind": "word",
    "lang": "ba",
@@ -2331,6 +2444,14 @@
    "palace": false
   },
   {
+   "id": "ba:йәштәр",
+   "kind": "word",
+   "lang": "ba",
+   "text": "йәштәр",
+   "gloss": "young people, the young, youth (collective)",
+   "palace": true
+  },
+  {
    "id": "ba:йәшәү",
    "kind": "word",
    "lang": "ba",
@@ -2447,8 +2568,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "кейем",
-   "gloss": "",
-   "palace": false
+   "gloss": "clothes",
+   "palace": true
   },
   {
    "id": "ba:кейеҙ",
@@ -2456,7 +2577,7 @@
    "lang": "ba",
    "text": "кейеҙ",
    "gloss": "felt",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:кендек",
@@ -2591,8 +2712,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "киләсәк",
-   "gloss": "",
-   "palace": false
+   "gloss": "future",
+   "palace": true
   },
   {
    "id": "ba:кинофильм",
@@ -2647,16 +2768,16 @@
    "kind": "word",
    "lang": "ba",
    "text": "китап",
-   "gloss": "",
-   "palace": false
+   "gloss": "book",
+   "palace": true
   },
   {
    "id": "ba:китапхана",
    "kind": "word",
    "lang": "ba",
    "text": "китапхана",
-   "gloss": "",
-   "palace": false
+   "gloss": "library",
+   "palace": true
   },
   {
    "id": "ba:китеү",
@@ -2691,6 +2812,22 @@
    "palace": false
   },
   {
+   "id": "ba:колонка",
+   "kind": "word",
+   "lang": "ba",
+   "text": "колонка",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:команда",
+   "kind": "word",
+   "lang": "ba",
+   "text": "команда",
+   "gloss": "team",
+   "palace": true
+  },
+  {
    "id": "ba:конституция",
    "kind": "word",
    "lang": "ba",
@@ -2719,6 +2856,14 @@
    "kind": "word",
    "lang": "ba",
    "text": "куртка",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:күгелйем",
+   "kind": "word",
+   "lang": "ba",
+   "text": "күгелйем",
    "gloss": "",
    "palace": false
   },
@@ -2775,14 +2920,22 @@
    "kind": "word",
    "lang": "ba",
    "text": "күлдәк",
-   "gloss": "",
-   "palace": false
+   "gloss": "dress",
+   "palace": true
   },
   {
    "id": "ba:күлмәк",
    "kind": "word",
    "lang": "ba",
    "text": "күлмәк",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:күн",
+   "kind": "word",
+   "lang": "ba",
+   "text": "күн",
    "gloss": "",
    "palace": false
   },
@@ -2859,12 +3012,28 @@
    "palace": false
   },
   {
+   "id": "ba:кәмә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "кәмә",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:кәр",
    "kind": "word",
    "lang": "ba",
    "text": "кәр",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:кәртә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "кәртә",
+   "gloss": "fence",
+   "palace": true
   },
   {
    "id": "ba:кәрәк",
@@ -2912,6 +3081,14 @@
    "lang": "ba",
    "text": "көгәрсен",
    "gloss": "dove",
+   "palace": false
+  },
+  {
+   "id": "ba:көймә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "көймә",
+   "gloss": "",
    "palace": false
   },
   {
@@ -3073,6 +3250,14 @@
    "text": "май",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:майҙан",
+   "kind": "word",
+   "lang": "ba",
+   "text": "майҙан",
+   "gloss": "square",
+   "palace": true
   },
   {
    "id": "ba:макарон",
@@ -3371,6 +3556,14 @@
    "palace": true
   },
   {
+   "id": "ba:мәрйен",
+   "kind": "word",
+   "lang": "ba",
+   "text": "мәрйен",
+   "gloss": "coral",
+   "palace": true
+  },
+  {
    "id": "ba:мәрмәр",
    "kind": "word",
    "lang": "ba",
@@ -3440,6 +3633,14 @@
    "lang": "ba",
    "text": "мөһим урын",
    "gloss": "important place",
+   "palace": false
+  },
+  {
+   "id": "ba:намаҙ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "намаҙ",
+   "gloss": "",
    "palace": false
   },
   {
@@ -3681,6 +3882,14 @@
    "text": "парламент",
    "gloss": "parliament",
    "palace": true
+  },
+  {
+   "id": "ba:пароход",
+   "kind": "word",
+   "lang": "ba",
+   "text": "пароход",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "ba:патриотизм",
@@ -4075,6 +4284,14 @@
    "palace": false
   },
   {
+   "id": "ba:сират",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сират",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:сит",
    "kind": "word",
    "lang": "ba",
@@ -4105,6 +4322,14 @@
    "text": "солох",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:солоҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "солоҡ",
+   "gloss": "log hive in a tree hollow",
+   "palace": true
   },
   {
    "id": "ba:социаль берәмек",
@@ -4151,8 +4376,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "студент",
-   "gloss": "",
-   "palace": false
+   "gloss": "student",
+   "palace": true
   },
   {
    "id": "ba:суд",
@@ -4227,6 +4452,14 @@
    "palace": false
   },
   {
+   "id": "ba:сүкеш",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сүкеш",
+   "gloss": "hammer, mallet",
+   "palace": true
+  },
+  {
    "id": "ba:сәй",
    "kind": "word",
    "lang": "ba",
@@ -4239,6 +4472,14 @@
    "kind": "word",
    "lang": "ba",
    "text": "сәйәхәт",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:сәксәк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сәксәк",
    "gloss": "",
    "palace": false
   },
@@ -4299,6 +4540,30 @@
    "palace": false
   },
   {
+   "id": "ba:сәсәк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сәсәк",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:сәсән",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сәсән",
+   "gloss": "Bashkir folk poet and storyteller",
+   "palace": true
+  },
+  {
+   "id": "ba:сәхнә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сәхнә",
+   "gloss": "stage",
+   "palace": true
+  },
+  {
    "id": "ba:сәғәт",
    "kind": "word",
    "lang": "ba",
@@ -4355,6 +4620,14 @@
    "palace": false
   },
   {
+   "id": "ba:тамашасы",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тамашасы",
+   "gloss": "spectator",
+   "palace": true
+  },
+  {
    "id": "ba:тамаҡ",
    "kind": "word",
    "lang": "ba",
@@ -4391,6 +4664,14 @@
    "kind": "word",
    "lang": "ba",
    "text": "танырлыҡ",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:танытма",
+   "kind": "word",
+   "lang": "ba",
+   "text": "танытма",
    "gloss": "",
    "palace": false
   },
@@ -4451,6 +4732,14 @@
    "palace": true
   },
   {
+   "id": "ba:тауыш",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тауыш",
+   "gloss": "sound",
+   "palace": true
+  },
+  {
    "id": "ba:тауыҡ",
    "kind": "word",
    "lang": "ba",
@@ -4467,6 +4756,14 @@
    "palace": true
   },
   {
+   "id": "ba:таяҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "таяҡ",
+   "gloss": "stick",
+   "palace": true
+  },
+  {
    "id": "ba:таҙа",
    "kind": "word",
    "lang": "ba",
@@ -4479,8 +4776,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "таҡта",
-   "gloss": "",
-   "palace": false
+   "gloss": "board",
+   "palace": true
   },
   {
    "id": "ba:таҡыя",
@@ -4611,6 +4908,14 @@
    "palace": false
   },
   {
+   "id": "ba:теҙмә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "теҙмә",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:тикшереү",
    "kind": "word",
    "lang": "ba",
@@ -4699,6 +5004,14 @@
    "palace": false
   },
   {
+   "id": "ba:томан",
+   "kind": "word",
+   "lang": "ba",
+   "text": "томан",
+   "gloss": "fog",
+   "palace": true
+  },
+  {
    "id": "ba:томшоҡ",
    "kind": "word",
    "lang": "ba",
@@ -4784,6 +5097,14 @@
    "lang": "ba",
    "text": "тоҡҡанлыҡ",
    "gloss": "longing",
+   "palace": false
+  },
+  {
+   "id": "ba:трасса",
+   "kind": "word",
+   "lang": "ba",
+   "text": "трасса",
+   "gloss": "",
    "palace": false
   },
   {
@@ -4915,11 +5236,27 @@
    "palace": false
   },
   {
+   "id": "ba:туң",
+   "kind": "word",
+   "lang": "ba",
+   "text": "туң",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:тыйыу",
    "kind": "word",
    "lang": "ba",
    "text": "тыйыу",
    "gloss": "taboo/prohibition",
+   "palace": true
+  },
+  {
+   "id": "ba:тыныслыҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тыныслыҡ",
+   "gloss": "peace",
    "palace": true
   },
   {
@@ -4953,6 +5290,14 @@
    "text": "тыуыу",
    "gloss": "birth",
    "palace": false
+  },
+  {
+   "id": "ba:түбә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "түбә",
+   "gloss": "peak",
+   "palace": true
   },
   {
    "id": "ba:түбән",
@@ -5073,6 +5418,14 @@
    "text": "тәҙрә",
    "gloss": "window",
    "palace": false
+  },
+  {
+   "id": "ba:тәңкә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тәңкә",
+   "gloss": "silver coin",
+   "palace": true
   },
   {
    "id": "ba:тәңре",
@@ -5263,8 +5616,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "урам",
-   "gloss": "",
-   "palace": false
+   "gloss": "street",
+   "palace": true
   },
   {
    "id": "ba:урағай",
@@ -5323,6 +5676,14 @@
    "palace": false
   },
   {
+   "id": "ba:усаҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "усаҡ",
+   "gloss": "hearth, fireplace",
+   "palace": true
+  },
+  {
    "id": "ba:ут",
    "kind": "word",
    "lang": "ba",
@@ -5347,6 +5708,14 @@
    "palace": false
   },
   {
+   "id": "ba:утын",
+   "kind": "word",
+   "lang": "ba",
+   "text": "утын",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:уфа",
    "kind": "word",
    "lang": "ba",
@@ -5361,6 +5730,14 @@
    "text": "учаҡ",
    "gloss": "hearth, forge, furnace",
    "palace": true
+  },
+  {
+   "id": "ba:уҙыш",
+   "kind": "word",
+   "lang": "ba",
+   "text": "уҙыш",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "ba:уҡытыусы",
@@ -5464,7 +5841,7 @@
    "lang": "ba",
    "text": "фән",
    "gloss": "science",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:хайуан",
@@ -5495,6 +5872,14 @@
    "kind": "word",
    "lang": "ba",
    "text": "хат",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:хаталаныу",
+   "kind": "word",
+   "lang": "ba",
+   "text": "хаталаныу",
    "gloss": "",
    "palace": false
   },
@@ -5579,6 +5964,14 @@
    "palace": false
   },
   {
+   "id": "ba:хәреф",
+   "kind": "word",
+   "lang": "ba",
+   "text": "хәреф",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:хәрәкәт",
    "kind": "word",
    "lang": "ba",
@@ -5651,6 +6044,14 @@
    "palace": false
   },
   {
+   "id": "ba:шал",
+   "kind": "word",
+   "lang": "ba",
+   "text": "шал",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:шапка",
    "kind": "word",
    "lang": "ba",
@@ -5681,6 +6082,14 @@
    "text": "шаршыу",
    "gloss": "waterfall",
    "palace": false
+  },
+  {
+   "id": "ba:шатлыҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "шатлыҡ",
+   "gloss": "joy",
+   "palace": true
   },
   {
    "id": "ba:шахмат",
@@ -5731,6 +6140,22 @@
    "palace": false
   },
   {
+   "id": "ba:шлем",
+   "kind": "word",
+   "lang": "ba",
+   "text": "шлем",
+   "gloss": "helmet",
+   "palace": true
+  },
+  {
+   "id": "ba:шрифт",
+   "kind": "word",
+   "lang": "ba",
+   "text": "шрифт",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:шына",
    "kind": "word",
    "lang": "ba",
@@ -5769,6 +6194,14 @@
    "text": "шәкәр",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:шәм",
+   "kind": "word",
+   "lang": "ba",
+   "text": "шәм",
+   "gloss": "candle",
+   "palace": true
   },
   {
    "id": "ba:шәмбе",
@@ -5883,6 +6316,14 @@
    "palace": false
   },
   {
+   "id": "ba:энә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "энә",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:эпик персонаж",
    "kind": "word",
    "lang": "ba",
@@ -5937,6 +6378,14 @@
    "text": "эсеү",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:эскәмйә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "эскәмйә",
+   "gloss": "bench",
+   "palace": true
   },
   {
    "id": "ba:эт",
@@ -6019,6 +6468,22 @@
    "palace": false
   },
   {
+   "id": "ba:юл",
+   "kind": "word",
+   "lang": "ba",
+   "text": "юл",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:юлаҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "юлаҡ",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:юҡә",
    "kind": "word",
    "lang": "ba",
@@ -6040,6 +6505,14 @@
    "lang": "ba",
    "text": "ял",
    "gloss": "mane",
+   "palace": true
+  },
+  {
+   "id": "ba:ялан",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ялан",
+   "gloss": "field",
    "palace": true
   },
   {
@@ -6096,7 +6569,7 @@
    "lang": "ba",
    "text": "япраҡ",
    "gloss": "leaf",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ярат-",
@@ -6119,6 +6592,22 @@
    "kind": "word",
    "lang": "ba",
    "text": "яратыу",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:ярыш",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ярыш",
+   "gloss": "competition",
+   "palace": true
+  },
+  {
+   "id": "ba:ярышыу",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ярышыу",
    "gloss": "",
    "palace": false
   },
@@ -6167,8 +6656,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "яулыҡ",
-   "gloss": "",
-   "palace": false
+   "gloss": "shawl, headscarf, headkerchief",
+   "palace": true
   },
   {
    "id": "ba:яуын-һыу",
@@ -6347,6 +6836,14 @@
    "palace": false
   },
   {
+   "id": "ba:ғибәҙәт",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ғибәҙәт",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:ғинуар",
    "kind": "word",
    "lang": "ba",
@@ -6360,6 +6857,14 @@
    "lang": "ba",
    "text": "ғәмәл",
    "gloss": "verb",
+   "palace": false
+  },
+  {
+   "id": "ba:ғәрәп",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ғәрәп",
+   "gloss": "",
    "palace": false
   },
   {
@@ -6424,7 +6929,7 @@
    "lang": "ba",
    "text": "ҡайын",
    "gloss": "birch",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ҡала",
@@ -6432,7 +6937,7 @@
    "lang": "ba",
    "text": "ҡала",
    "gloss": "city",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ҡалаҡ",
@@ -6475,6 +6980,14 @@
    "palace": true
   },
   {
+   "id": "ba:ҡапҡа",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡапҡа",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:ҡар",
    "kind": "word",
    "lang": "ba",
@@ -6507,6 +7020,14 @@
    "palace": false
   },
   {
+   "id": "ba:ҡарағай",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡарағай",
+   "gloss": "pine tree",
+   "palace": true
+  },
+  {
    "id": "ba:ҡарағиҙел",
    "kind": "word",
    "lang": "ba",
@@ -6519,8 +7040,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡараңғы",
-   "gloss": "",
-   "palace": false
+   "gloss": "dark",
+   "palace": true
   },
   {
    "id": "ba:ҡараңғылыҡ",
@@ -6619,6 +7140,14 @@
    "palace": false
   },
   {
+   "id": "ba:ҡатыш",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡатыш",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:ҡатыҡ",
    "kind": "word",
    "lang": "ba",
@@ -6659,6 +7188,14 @@
    "palace": false
   },
   {
+   "id": "ba:ҡая",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡая",
+   "gloss": "cliff",
+   "palace": true
+  },
+  {
    "id": "ba:ҡағиҙә",
    "kind": "word",
    "lang": "ba",
@@ -6667,12 +7204,20 @@
    "palace": false
   },
   {
+   "id": "ba:ҡағыҙ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡағыҙ",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "ba:ҡаҙан",
    "kind": "word",
    "lang": "ba",
    "text": "ҡаҙан",
-   "gloss": "",
-   "palace": false
+   "gloss": "cauldron",
+   "palace": true
   },
   {
    "id": "ba:ҡеүәт",
@@ -6731,6 +7276,14 @@
    "palace": false
   },
   {
+   "id": "ba:ҡорт",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡорт",
+   "gloss": "bee",
+   "palace": true
+  },
+  {
    "id": "ba:ҡорылтай",
    "kind": "word",
    "lang": "ba",
@@ -6783,8 +7336,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡул",
-   "gloss": "",
-   "palace": false
+   "gloss": "hand",
+   "palace": true
   },
   {
    "id": "ba:ҡулайлы",
@@ -6856,7 +7409,7 @@
    "lang": "ba",
    "text": "ҡурайсы",
    "gloss": "kuray player",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ҡурылыш",
@@ -6912,7 +7465,7 @@
    "lang": "ba",
    "text": "ҡылыс",
    "gloss": "sword",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ҡымыҙ",
@@ -6999,8 +7552,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡыҙыл",
-   "gloss": "",
-   "palace": false
+   "gloss": "red",
+   "palace": true
   },
   {
    "id": "ba:ҡыҙылдар",
@@ -7023,6 +7576,14 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡыҙыҡлы",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:ҡыҫтыбый",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡыҫтыбый",
    "gloss": "",
    "palace": false
   },
@@ -7055,8 +7616,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡәләм",
-   "gloss": "",
-   "palace": false
+   "gloss": "pencil",
+   "palace": true
   },
   {
    "id": "ba:ҡәһүә",
@@ -7231,8 +7792,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "һарыҡ",
-   "gloss": "",
-   "palace": false
+   "gloss": "sheep",
+   "palace": true
   },
   {
    "id": "ba:һатлыҡ",
@@ -7256,7 +7817,7 @@
    "lang": "ba",
    "text": "һауа",
    "gloss": "air",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:һауа күренеше",
@@ -7419,6 +7980,14 @@
    "palace": false
   },
   {
+   "id": "ba:һуҡмаҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "һуҡмаҡ",
+   "gloss": "path, trail, a transport route other than a road, worn by or",
+   "palace": true
+  },
+  {
    "id": "ba:һый",
    "kind": "word",
    "lang": "ba",
@@ -7483,6 +8052,22 @@
    "palace": false
   },
   {
+   "id": "ba:һыҙыҡлы",
+   "kind": "word",
+   "lang": "ba",
+   "text": "һыҙыҡлы",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ba:һүрәт",
+   "kind": "word",
+   "lang": "ba",
+   "text": "һүрәт",
+   "gloss": "drawing",
+   "palace": true
+  },
+  {
    "id": "ba:һүҙ",
    "kind": "word",
    "lang": "ba",
@@ -7496,6 +8081,14 @@
    "lang": "ba",
    "text": "һүҙлек",
    "gloss": "dictionary",
+   "palace": true
+  },
+  {
+   "id": "ba:һәйкәл",
+   "kind": "word",
+   "lang": "ba",
+   "text": "һәйкәл",
+   "gloss": "monument",
    "palace": true
   },
   {
@@ -7767,8 +8360,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "өҫтәл",
-   "gloss": "",
-   "palace": false
+   "gloss": "desk",
+   "palace": true
   },
   {
    "id": "locus:bashkir:Beloretsk",
@@ -7801,10 +8394,52 @@
    "text": "Ямантау – Anqa's Ascent"
   },
   {
+   "id": "locus:bashkir:locus_beloretsk",
+   "kind": "locus",
+   "palace_id": "bashkir",
+   "text": "locus_beloretsk"
+  },
+  {
+   "id": "locus:bashkir:locus_bizhbulyak",
+   "kind": "locus",
+   "palace_id": "bashkir",
+   "text": "locus_bizhbulyak"
+  },
+  {
+   "id": "locus:bashkir:locus_shulgan",
+   "kind": "locus",
+   "palace_id": "bashkir",
+   "text": "locus_shulgan"
+  },
+  {
+   "id": "locus:bashkir:locus_three_shikhans",
+   "kind": "locus",
+   "palace_id": "bashkir",
+   "text": "locus_three_shikhans"
+  },
+  {
+   "id": "locus:bashkir:locus_ufa",
+   "kind": "locus",
+   "palace_id": "bashkir",
+   "text": "locus_ufa"
+  },
+  {
+   "id": "locus:bashkir:locus_yamantau",
+   "kind": "locus",
+   "palace_id": "bashkir",
+   "text": "locus_yamantau"
+  },
+  {
    "id": "locus:tatar:Body",
    "kind": "locus",
    "palace_id": "tatar",
    "text": "Body"
+  },
+  {
+   "id": "locus:tatar:Cities & water",
+   "kind": "locus",
+   "palace_id": "tatar",
+   "text": "Cities & water"
   },
   {
    "id": "locus:tatar:CitiesWater",
@@ -8672,6 +9307,336 @@
    "text": "884 Majority"
   },
   {
+   "id": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Ирәмәл · Iremel mountain"
+  },
+  {
+   "id": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Тирмә · A felt yurt"
+  },
+  {
+   "id": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Торатау · Toratau shikhan"
+  },
+  {
+   "id": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Юраҡтау · Yuraktau shikhan"
+  },
+  {
+   "id": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Бөрйән солоҡ урманы · The wild-hive forest of the Burzyan bee"
+  },
+  {
+   "id": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Шүлгәнташ мәмерйәһе · Shulgan-Tash (Kapova) Cave"
+  },
+  {
+   "id": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Өфө-Арена · the Ufa Arena"
+  },
+  {
+   "id": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Башҡорт дәүләт университеты · Bashkir State University"
+  },
+  {
+   "id": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Ҡурай оҫтаханаһы · A kurai maker's workshop"
+  },
+  {
+   "id": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Милли музей: көмөш һәм мәрйен · National Museum: silver and coral ornaments"
+  },
+  {
+   "id": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Салауат Юлаев һәйкәле · Salawat Yulayev Monument"
+  },
+  {
+   "id": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Көньяҡ Урал ҡурсаулығы · South Ural Nature Reserve"
+  },
+  {
+   "id": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Ямантау түбәһе · Yamantau summit"
+  },
+  {
+   "id": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Уралтау: Урал батыр · The Ural range of the Ural-batyr epic"
+  },
+  {
+   "id": "perch:tatar:bolgar",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Болгар · Bolgar"
+  },
+  {
+   "id": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Итек остаханәсе · An ichigi (leather-mosaic boot) workshop"
+  },
+  {
+   "id": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Казан Кремле · Kazan Kremlin"
+  },
+  {
+   "id": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Иске Татар бистәсе · Old Tatar Quarter"
+  },
+  {
+   "id": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Шамаил · Shamail: calligraphy pictures"
+  },
+  {
+   "id": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Түбәтәй · Tubatay, the Tatar fast-food restaurant"
+  },
+  {
+   "id": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Сабантуй мәйданы · The Sabantuy field"
+  },
+  {
+   "id": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Зөя · Sviyazhsk island"
+  },
+  {
+   "id": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Шүрәле урманы · The forest of Tukay's Shurale"
+  },
+  {
+   "id": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "palace_id": "tatar",
+   "text": "Алабуга каласы · Devil's hillfort, Yelabuga"
+  },
+  {
+   "id": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Ağrı Dağı · Mount Ararat (Ağrı Dağı, Masis, Çiyayê Agirî)"
+  },
+  {
+   "id": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "İshak Paşa Sarayı · İshak Paşa Palace"
+  },
+  {
+   "id": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Nasreddin Hoca, Akşehir · Nasreddin Hodja's Akşehir"
+  },
+  {
+   "id": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Anıtkabir · Anıtkabir (Atatürk's mausoleum)"
+  },
+  {
+   "id": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Hacı Bayram Camii ve Augustus Tapınağı · Hacı Bayram Mosque and the Temple of Augustus"
+  },
+  {
+   "id": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Hasankeyf · Hasankeyf on the Tigris"
+  },
+  {
+   "id": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Bursa ve Cumalıkızık · Bursa and Cumalıkızık"
+  },
+  {
+   "id": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "İznik çini fırını · An İznik tile kiln"
+  },
+  {
+   "id": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Karagöz perdesi · The Karagöz shadow theatre"
+  },
+  {
+   "id": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Ulu Cami · Grand Mosque of Bursa"
+  },
+  {
+   "id": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Konuralp (Prusias ad Hypium) · Konuralp, the Roman city of Düzce"
+  },
+  {
+   "id": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Ayasofya · Hagia Sophia"
+  },
+  {
+   "id": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Ebru atölyesi · An ebru (marbling) studio"
+  },
+  {
+   "id": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "İstanbul'un Tarihi Alanları · Historic Areas of Istanbul"
+  },
+  {
+   "id": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Kahvehane · A coffeehouse"
+  },
+  {
+   "id": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Süleymaniye Camii · Süleymaniye Mosque"
+  },
+  {
+   "id": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Konak Saat Kulesi · İzmir Clock Tower"
+  },
+  {
+   "id": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Sen Polikarp Kilisesi · Church of St. Polycarp"
+  },
+  {
+   "id": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Kazan Kremlini · Kazan Kremlin"
+  },
+  {
+   "id": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Kul Şerif Camii ve Müjde Katedrali · Kul Sharif Mosque and the Annunciation Cathedral"
+  },
+  {
+   "id": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Keçe otağ · The felt yurt (a bridge to Bashkort Mind)"
+  },
+  {
+   "id": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "İzmit, 17 Ağustos 1999 · İzmit: the 1999 earthquake and the help that came"
+  },
+  {
+   "id": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Alaeddin Camii · Alaeddin Mosque"
+  },
+  {
+   "id": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Çatalhöyük · Çatalhöyük Neolithic town"
+  },
+  {
+   "id": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Kilim tezgâhı · A village kilim loom"
+  },
+  {
+   "id": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Mevlânâ Müzesi · Mevlana Museum"
+  },
+  {
+   "id": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Sinop Kalesi Cezaevi · Sinop Fortress Prison"
+  },
+  {
+   "id": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Sinop · Sinop, the harbour of peace"
+  },
+  {
+   "id": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Trabzon Ayasofyası · Hagia Sophia of Trabzon"
+  },
+  {
+   "id": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Sümela Manastırı · Sümela Monastery"
+  },
+  {
+   "id": "perch:turkish:troy",
+   "kind": "perch",
+   "palace_id": "turkish",
+   "text": "Truva Ören Yeri · Archaeological Site of Troy"
+  },
+  {
    "id": "root:s-l-m",
    "kind": "root",
    "text": "S-L-M",
@@ -9398,6 +10363,14 @@
    "palace": true
   },
   {
+   "id": "tr:ana",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ana",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tr:anahtar",
    "kind": "word",
    "lang": "tr",
@@ -9454,6 +10427,14 @@
    "palace": true
   },
   {
+   "id": "tr:anıt",
+   "kind": "word",
+   "lang": "tr",
+   "text": "anıt",
+   "gloss": "monument",
+   "palace": true
+  },
+  {
    "id": "tr:araba",
    "kind": "word",
    "lang": "tr",
@@ -9466,6 +10447,14 @@
    "kind": "word",
    "lang": "tr",
    "text": "Aralık",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tr:arap",
+   "kind": "word",
+   "lang": "tr",
+   "text": "Arap",
    "gloss": "",
    "palace": false
   },
@@ -9510,6 +10499,14 @@
    "palace": true
   },
   {
+   "id": "tr:asker",
+   "kind": "word",
+   "lang": "tr",
+   "text": "asker",
+   "gloss": "soldier (any member of a military, regardless of specialty o",
+   "palace": true
+  },
+  {
    "id": "tr:at",
    "kind": "word",
    "lang": "tr",
@@ -9524,6 +10521,14 @@
    "text": "ata",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:ateş",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ateş",
+   "gloss": "fire",
+   "palace": true
   },
   {
    "id": "tr:ateşkes",
@@ -9787,6 +10792,14 @@
    "lang": "tr",
    "text": "batı",
    "gloss": "west",
+   "palace": true
+  },
+  {
+   "id": "tr:bayrak",
+   "kind": "word",
+   "lang": "tr",
+   "text": "bayrak",
+   "gloss": "flag",
    "palace": true
   },
   {
@@ -10182,6 +11195,14 @@
    "palace": true
   },
   {
+   "id": "tr:cin",
+   "kind": "word",
+   "lang": "tr",
+   "text": "cin",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tr:cuma",
    "kind": "word",
    "lang": "tr",
@@ -10348,6 +11369,14 @@
    "text": "desen",
    "gloss": "pattern",
    "palace": true
+  },
+  {
+   "id": "tr:devlet",
+   "kind": "word",
+   "lang": "tr",
+   "text": "devlet",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tr:değer",
@@ -10699,6 +11728,14 @@
    "lang": "tr",
    "text": "elma",
    "gloss": "apple",
+   "palace": true
+  },
+  {
+   "id": "tr:enkaz",
+   "kind": "word",
+   "lang": "tr",
+   "text": "enkaz",
+   "gloss": "ruins, rubble, debris",
    "palace": true
   },
   {
@@ -11198,6 +12235,14 @@
    "palace": true
   },
   {
+   "id": "tr:gülmek",
+   "kind": "word",
+   "lang": "tr",
+   "text": "gülmek",
+   "gloss": "to laugh",
+   "palace": true
+  },
+  {
    "id": "tr:gülümseyiş",
    "kind": "word",
    "lang": "tr",
@@ -11268,6 +12313,14 @@
    "text": "güneşli",
    "gloss": "sunny",
    "palace": true
+  },
+  {
+   "id": "tr:güreş",
+   "kind": "word",
+   "lang": "tr",
+   "text": "güreş",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tr:güvenli",
@@ -11830,6 +12883,14 @@
    "palace": true
   },
   {
+   "id": "tr:ip",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ip",
+   "gloss": "rope",
+   "palace": true
+  },
+  {
    "id": "tr:ipek",
    "kind": "word",
    "lang": "tr",
@@ -11908,6 +12969,14 @@
    "text": "içmek",
    "gloss": "to drink",
    "palace": true
+  },
+  {
+   "id": "tr:iğne",
+   "kind": "word",
+   "lang": "tr",
+   "text": "iğne",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tr:iş",
@@ -12150,6 +13219,14 @@
    "palace": false
   },
   {
+   "id": "tr:kasaba",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kasaba",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tr:kasım",
    "kind": "word",
    "lang": "tr",
@@ -12204,6 +13281,14 @@
    "text": "kaymak",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:kayık",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kayık",
+   "gloss": "boat",
+   "palace": true
   },
   {
    "id": "tr:kaz",
@@ -12314,6 +13399,14 @@
    "kind": "word",
    "lang": "tr",
    "text": "kenar",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tr:kent",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kent",
    "gloss": "",
    "palace": false
   },
@@ -12635,6 +13728,14 @@
    "lang": "tr",
    "text": "köpük",
    "gloss": "foam",
+   "palace": true
+  },
+  {
+   "id": "tr:körfez",
+   "kind": "word",
+   "lang": "tr",
+   "text": "körfez",
+   "gloss": "gulf, bay",
    "palace": true
   },
   {
@@ -13650,8 +14751,8 @@
    "kind": "word",
    "lang": "tr",
    "text": "resim",
-   "gloss": "",
-   "palace": false
+   "gloss": "picture",
+   "palace": true
   },
   {
    "id": "tr:romalı",
@@ -14014,6 +15115,14 @@
    "palace": true
   },
   {
+   "id": "tr:simit",
+   "kind": "word",
+   "lang": "tr",
+   "text": "simit",
+   "gloss": "simit, sesame bread ring",
+   "palace": true
+  },
+  {
    "id": "tr:sinagog",
    "kind": "word",
    "lang": "tr",
@@ -14228,6 +15337,14 @@
    "text": "sır",
    "gloss": "glaze; secret",
    "palace": true
+  },
+  {
+   "id": "tr:sıra",
+   "kind": "word",
+   "lang": "tr",
+   "text": "sıra",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tr:sırt",
@@ -14734,6 +15851,14 @@
    "palace": true
   },
   {
+   "id": "tr:yarış",
+   "kind": "word",
+   "lang": "tr",
+   "text": "yarış",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tr:yatak",
    "kind": "word",
    "lang": "tr",
@@ -14763,6 +15888,14 @@
    "lang": "tr",
    "text": "yazmak",
    "gloss": "to write",
+   "palace": true
+  },
+  {
+   "id": "tr:yazı",
+   "kind": "word",
+   "lang": "tr",
+   "text": "yazı",
+   "gloss": "writing",
    "palace": true
   },
   {
@@ -15198,6 +16331,14 @@
    "palace": true
   },
   {
+   "id": "tr:çit",
+   "kind": "word",
+   "lang": "tr",
+   "text": "çit",
+   "gloss": "fence",
+   "palace": true
+  },
+  {
    "id": "tr:çizme",
    "kind": "word",
    "lang": "tr",
@@ -15610,6 +16751,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "агач",
+   "gloss": "tree",
+   "palace": true
+  },
+  {
+   "id": "tt:аждаһа",
+   "kind": "word",
+   "lang": "tt",
+   "text": "аждаһа",
    "gloss": "",
    "palace": false
   },
@@ -15770,8 +16919,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "алтын",
-   "gloss": "",
-   "palace": false
+   "gloss": "gold",
+   "palace": true
   },
   {
    "id": "tt:алу",
@@ -15962,6 +17111,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "ата",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:аткый",
+   "kind": "word",
+   "lang": "tt",
+   "text": "аткый",
    "gloss": "",
    "palace": false
   },
@@ -16186,8 +17343,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "багана",
-   "gloss": "",
-   "palace": false
+   "gloss": "post, pole, pillar, column",
+   "palace": true
   },
   {
    "id": "tt:базар",
@@ -16196,6 +17353,14 @@
    "text": "базар",
    "gloss": "market",
    "palace": true
+  },
+  {
+   "id": "tt:байрак",
+   "kind": "word",
+   "lang": "tt",
+   "text": "байрак",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:бакча",
@@ -16234,6 +17399,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "балавыз",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:балас",
+   "kind": "word",
+   "lang": "tt",
+   "text": "балас",
    "gloss": "",
    "palace": false
   },
@@ -16398,6 +17571,14 @@
    "palace": false
   },
   {
+   "id": "tt:белем",
+   "kind": "word",
+   "lang": "tt",
+   "text": "белем",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:белү",
    "kind": "word",
    "lang": "tt",
@@ -16540,6 +17721,14 @@
    "text": "билет",
    "gloss": "ticket",
    "palace": true
+  },
+  {
+   "id": "tt:бина",
+   "kind": "word",
+   "lang": "tt",
+   "text": "бина",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:бирү",
@@ -16730,8 +17919,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "буяу",
-   "gloss": "",
-   "palace": false
+   "gloss": "paint",
+   "palace": true
   },
   {
    "id": "tt:бүген",
@@ -16786,6 +17975,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "бәбәй",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:бәй",
+   "kind": "word",
+   "lang": "tt",
+   "text": "бәй",
    "gloss": "",
    "palace": false
   },
@@ -16998,10 +18195,26 @@
    "palace": false
   },
   {
+   "id": "tt:гарәп",
+   "kind": "word",
+   "lang": "tt",
+   "text": "гарәп",
+   "gloss": "Arab",
+   "palace": true
+  },
+  {
    "id": "tt:гарәпчә",
    "kind": "word",
    "lang": "tt",
    "text": "гарәпчә",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:гаскәри",
+   "kind": "word",
+   "lang": "tt",
+   "text": "гаскәри",
    "gloss": "",
    "palace": false
   },
@@ -17130,8 +18343,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "гөбәдия",
-   "gloss": "",
-   "palace": false
+   "gloss": "gubadia, layered pie",
+   "palace": true
   },
   {
    "id": "tt:гөл",
@@ -17222,6 +18435,14 @@
    "palace": false
   },
   {
+   "id": "tt:дистанция",
+   "kind": "word",
+   "lang": "tt",
+   "text": "дистанция",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:диңгез",
    "kind": "word",
    "lang": "tt",
@@ -17234,8 +18455,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "дога",
-   "gloss": "",
-   "palace": false
+   "gloss": "prayer, a blessing said aloud",
+   "palace": true
   },
   {
    "id": "tt:дозор",
@@ -17714,8 +18935,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "инә",
-   "gloss": "",
-   "palace": false
+   "gloss": "needle",
+   "palace": true
   },
   {
    "id": "tt:ипи",
@@ -17854,6 +19075,14 @@
    "palace": true
   },
   {
+   "id": "tt:ихата",
+   "kind": "word",
+   "lang": "tt",
+   "text": "ихата",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:ишек",
    "kind": "word",
    "lang": "tt",
@@ -17986,8 +19215,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "йорт",
-   "gloss": "",
-   "palace": false
+   "gloss": "house",
+   "palace": true
   },
   {
    "id": "tt:йөгерү",
@@ -17996,6 +19225,14 @@
    "text": "йөгерү",
    "gloss": "run",
    "palace": true
+  },
+  {
+   "id": "tt:йөгән",
+   "kind": "word",
+   "lang": "tt",
+   "text": "йөгән",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:йөз",
@@ -18094,6 +19331,14 @@
    "palace": true
   },
   {
+   "id": "tt:када",
+   "kind": "word",
+   "lang": "tt",
+   "text": "када",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:кадер",
    "kind": "word",
    "lang": "tt",
@@ -18106,6 +19351,22 @@
    "kind": "word",
    "lang": "tt",
    "text": "кадим",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:каек",
+   "kind": "word",
+   "lang": "tt",
+   "text": "каек",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:каен",
+   "kind": "word",
+   "lang": "tt",
+   "text": "каен",
    "gloss": "",
    "palace": false
   },
@@ -18158,12 +19419,20 @@
    "palace": true
   },
   {
+   "id": "tt:какла",
+   "kind": "word",
+   "lang": "tt",
+   "text": "какла",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:кала",
    "kind": "word",
    "lang": "tt",
    "text": "кала",
-   "gloss": "",
-   "palace": false
+   "gloss": "city, town",
+   "palace": true
   },
   {
    "id": "tt:каланча",
@@ -18266,8 +19535,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "капка",
-   "gloss": "",
-   "palace": false
+   "gloss": "gate",
+   "palace": true
   },
   {
    "id": "tt:кар",
@@ -18412,6 +19681,14 @@
    "text": "кашык",
    "gloss": "spoon",
    "palace": true
+  },
+  {
+   "id": "tt:кая",
+   "kind": "word",
+   "lang": "tt",
+   "text": "кая",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:каһарман",
@@ -18614,6 +19891,14 @@
    "palace": false
   },
   {
+   "id": "tt:киртә",
+   "kind": "word",
+   "lang": "tt",
+   "text": "киртә",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:кирәк",
    "kind": "word",
    "lang": "tt",
@@ -18774,6 +20059,14 @@
    "palace": false
   },
   {
+   "id": "tt:команда",
+   "kind": "word",
+   "lang": "tt",
+   "text": "команда",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:компас",
    "kind": "word",
    "lang": "tt",
@@ -18858,16 +20151,16 @@
    "kind": "word",
    "lang": "tt",
    "text": "кош",
-   "gloss": "",
-   "palace": false
+   "gloss": "bird",
+   "palace": true
   },
   {
    "id": "tt:кояш",
    "kind": "word",
    "lang": "tt",
    "text": "кояш",
-   "gloss": "",
-   "palace": false
+   "gloss": "sun",
+   "palace": true
   },
   {
    "id": "tt:кояшлы",
@@ -19070,6 +20363,14 @@
    "palace": false
   },
   {
+   "id": "tt:кылыч",
+   "kind": "word",
+   "lang": "tt",
+   "text": "кылыч",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:кымыз",
    "kind": "word",
    "lang": "tt",
@@ -19107,6 +20408,14 @@
    "lang": "tt",
    "text": "кыска",
    "gloss": "short",
+   "palace": true
+  },
+  {
+   "id": "tt:кыстыбый",
+   "kind": "word",
+   "lang": "tt",
+   "text": "кыстыбый",
+   "gloss": "kystybyi, folded flatbread",
    "palace": true
   },
   {
@@ -19178,8 +20487,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "күк",
-   "gloss": "",
-   "palace": false
+   "gloss": "sky",
+   "palace": true
   },
   {
    "id": "tt:күкрәк",
@@ -19228,6 +20537,14 @@
    "text": "күмәк",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:күн",
+   "kind": "word",
+   "lang": "tt",
+   "text": "күн",
+   "gloss": "leather",
+   "palace": true
   },
   {
    "id": "tt:күпер",
@@ -19326,6 +20643,14 @@
    "palace": true
   },
   {
+   "id": "tt:кәгазь",
+   "kind": "word",
+   "lang": "tt",
+   "text": "кәгазь",
+   "gloss": "paper",
+   "palace": true
+  },
+  {
    "id": "tt:кәрван",
    "kind": "word",
    "lang": "tt",
@@ -19364,6 +20689,14 @@
    "text": "көй",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:көймә",
+   "kind": "word",
+   "lang": "tt",
+   "text": "көймә",
+   "gloss": "boat",
+   "palace": true
   },
   {
    "id": "tt:көл",
@@ -19442,8 +20775,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "көрәш",
-   "gloss": "",
-   "palace": false
+   "gloss": "wrestling (köräş)",
+   "palace": true
   },
   {
    "id": "tt:көт",
@@ -19750,6 +21083,14 @@
    "palace": true
   },
   {
+   "id": "tt:мәрҗән",
+   "kind": "word",
+   "lang": "tt",
+   "text": "мәрҗән",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:мәхәббәт",
    "kind": "word",
    "lang": "tt",
@@ -19826,6 +21167,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "намаз",
+   "gloss": "namaz, the Muslim prayer",
+   "palace": true
+  },
+  {
+   "id": "tt:нарат",
+   "kind": "word",
+   "lang": "tt",
+   "text": "нарат",
    "gloss": "",
    "palace": false
   },
@@ -20046,6 +21395,14 @@
    "palace": true
   },
   {
+   "id": "tt:печән",
+   "kind": "word",
+   "lang": "tt",
+   "text": "печән",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:пешерү",
    "kind": "word",
    "lang": "tt",
@@ -20234,6 +21591,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "саклау",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:сала",
+   "kind": "word",
+   "lang": "tt",
+   "text": "сала",
    "gloss": "",
    "palace": false
   },
@@ -20542,6 +21907,22 @@
    "palace": false
   },
   {
+   "id": "tt:сугышчы",
+   "kind": "word",
+   "lang": "tt",
+   "text": "сугышчы",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:сукмак",
+   "kind": "word",
+   "lang": "tt",
+   "text": "сукмак",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:сул",
    "kind": "word",
    "lang": "tt",
@@ -20564,6 +21945,14 @@
    "text": "сумка",
    "gloss": "bag",
    "palace": true
+  },
+  {
+   "id": "tt:сурәт",
+   "kind": "word",
+   "lang": "tt",
+   "text": "сурәт",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:сусаклагыч",
@@ -20814,6 +22203,14 @@
    "palace": true
   },
   {
+   "id": "tt:тамашачы",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тамашачы",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:танышу",
    "kind": "word",
    "lang": "tt",
@@ -20850,14 +22247,22 @@
    "kind": "word",
    "lang": "tt",
    "text": "таш",
-   "gloss": "",
-   "palace": false
+   "gloss": "stone",
+   "palace": true
   },
   {
    "id": "tt:ташу",
    "kind": "word",
    "lang": "tt",
    "text": "ташу",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:таяк",
+   "kind": "word",
+   "lang": "tt",
+   "text": "таяк",
    "gloss": "",
    "palace": false
   },
@@ -21006,6 +22411,14 @@
    "palace": true
   },
   {
+   "id": "tt:томан",
+   "kind": "word",
+   "lang": "tt",
+   "text": "томан",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:торак",
    "kind": "word",
    "lang": "tt",
@@ -21034,6 +22447,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "традиция",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:трость",
+   "kind": "word",
+   "lang": "tt",
+   "text": "трость",
    "gloss": "",
    "palace": false
   },
@@ -21170,8 +22591,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "тынычлык",
-   "gloss": "",
-   "palace": false
+   "gloss": "peace",
+   "palace": true
   },
   {
    "id": "tt:тырнак",
@@ -21302,6 +22723,14 @@
    "palace": true
   },
   {
+   "id": "tt:тәңкә",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тәңкә",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:тәңре",
    "kind": "word",
    "lang": "tt",
@@ -21370,8 +22799,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "уен",
-   "gloss": "",
-   "palace": false
+   "gloss": "game",
+   "palace": true
   },
   {
    "id": "tt:уз",
@@ -21404,6 +22833,14 @@
    "text": "уйнау",
    "gloss": "play",
    "palace": true
+  },
+  {
+   "id": "tt:укала",
+   "kind": "word",
+   "lang": "tt",
+   "text": "укала",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:уку",
@@ -21542,6 +22979,14 @@
    "palace": false
   },
   {
+   "id": "tt:утын",
+   "kind": "word",
+   "lang": "tt",
+   "text": "утын",
+   "gloss": "firewood",
+   "palace": true
+  },
+  {
    "id": "tt:утыргыч",
    "kind": "word",
    "lang": "tt",
@@ -21670,6 +23115,22 @@
    "palace": true
   },
   {
+   "id": "tt:фән",
+   "kind": "word",
+   "lang": "tt",
+   "text": "фән",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:фәна",
+   "kind": "word",
+   "lang": "tt",
+   "text": "фәна",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:фәрештә",
    "kind": "word",
    "lang": "tt",
@@ -21790,6 +23251,14 @@
    "palace": true
   },
   {
+   "id": "tt:хәреф",
+   "kind": "word",
+   "lang": "tt",
+   "text": "хәреф",
+   "gloss": "letter",
+   "palace": true
+  },
+  {
    "id": "tt:хәрәкәт",
    "kind": "word",
    "lang": "tt",
@@ -21886,6 +23355,14 @@
    "palace": false
   },
   {
+   "id": "tt:чират",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чират",
+   "gloss": "queue, line",
+   "palace": true
+  },
+  {
    "id": "tt:чиркәү",
    "kind": "word",
    "lang": "tt",
@@ -21934,6 +23411,14 @@
    "palace": false
   },
   {
+   "id": "tt:чолык",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чолык",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:чыгу",
    "kind": "word",
    "lang": "tt",
@@ -21958,6 +23443,14 @@
    "palace": true
   },
   {
+   "id": "tt:чүкеч",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чүкеч",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:чәй",
    "kind": "word",
    "lang": "tt",
@@ -21971,6 +23464,14 @@
    "lang": "tt",
    "text": "чәк-чәк",
    "gloss": "çäk-çäk (honey pastry)",
+   "palace": true
+  },
+  {
+   "id": "tt:чәкчәк",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чәкчәк",
+   "gloss": "chak-chak, honey dough sweet",
    "palace": true
   },
   {
@@ -22010,6 +23511,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "чәчәк",
+   "gloss": "flower",
+   "palace": true
+  },
+  {
+   "id": "tt:чәчән",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чәчән",
    "gloss": "",
    "palace": false
   },
@@ -22018,6 +23527,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "чөнки",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:шавыл",
+   "kind": "word",
+   "lang": "tt",
+   "text": "шавыл",
    "gloss": "",
    "palace": false
   },
@@ -22134,6 +23651,14 @@
    "palace": false
   },
   {
+   "id": "tt:шәм",
+   "kind": "word",
+   "lang": "tt",
+   "text": "шәм",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:шәмәхә",
    "kind": "word",
    "lang": "tt",
@@ -22230,6 +23755,14 @@
    "palace": false
   },
   {
+   "id": "tt:эскәмия",
+   "kind": "word",
+   "lang": "tt",
+   "text": "эскәмия",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:эссе",
    "kind": "word",
    "lang": "tt",
@@ -22322,8 +23855,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "юл",
-   "gloss": "",
-   "palace": false
+   "gloss": "road, way, path",
+   "palace": true
   },
   {
    "id": "tt:юлчы",
@@ -22454,6 +23987,14 @@
    "palace": true
   },
   {
+   "id": "tt:ялан",
+   "kind": "word",
+   "lang": "tt",
+   "text": "ялан",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:яман",
    "kind": "word",
    "lang": "tt",
@@ -22502,6 +24043,14 @@
    "palace": true
   },
   {
+   "id": "tt:ярыш",
+   "kind": "word",
+   "lang": "tt",
+   "text": "ярыш",
+   "gloss": "competition, contest",
+   "palace": true
+  },
+  {
    "id": "tt:ясау",
    "kind": "word",
    "lang": "tt",
@@ -22534,6 +24083,14 @@
    "palace": true
   },
   {
+   "id": "tt:яфрак",
+   "kind": "word",
+   "lang": "tt",
+   "text": "яфрак",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:яхшы",
    "kind": "word",
    "lang": "tt",
@@ -22564,6 +24121,14 @@
    "text": "яшь",
    "gloss": "young; age",
    "palace": true
+  },
+  {
+   "id": "tt:яшьләр",
+   "kind": "word",
+   "lang": "tt",
+   "text": "яшьләр",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:яшәү",
@@ -22619,6 +24184,22 @@
    "lang": "tt",
    "text": "җан",
    "gloss": "soul",
+   "palace": true
+  },
+  {
+   "id": "tt:җен",
+   "kind": "word",
+   "lang": "tt",
+   "text": "җен",
+   "gloss": "spirit (jinn)",
+   "palace": true
+  },
+  {
+   "id": "tt:җеп",
+   "kind": "word",
+   "lang": "tt",
+   "text": "җеп",
+   "gloss": "thread",
    "palace": true
   },
   {
@@ -23116,6 +24697,14 @@
    "text": "өч",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:өчпочмак",
+   "kind": "word",
+   "lang": "tt",
+   "text": "өчпочмак",
+   "gloss": "echpochmak, triangle pie",
+   "palace": true
   },
   {
    "id": "tt:өязе",
@@ -28233,6 +29822,281 @@
    "kind": "at"
   },
   {
+   "a": "perch:bashkir:belorets_iremel",
+   "b": "locus:bashkir:locus_beloretsk",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:bizhbulyak_tirma",
+   "b": "locus:bashkir:locus_bizhbulyak",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:shihan_toratau",
+   "b": "locus:bashkir:locus_three_shikhans",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:shihan_yuraktau",
+   "b": "locus:bashkir:locus_three_shikhans",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:shulgan_bees",
+   "b": "locus:bashkir:locus_shulgan",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:shulgan_cave",
+   "b": "locus:bashkir:locus_shulgan",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:ufa_arena",
+   "b": "locus:bashkir:locus_ufa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:ufa_bsu",
+   "b": "locus:bashkir:locus_ufa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:ufa_kurai",
+   "b": "locus:bashkir:locus_ufa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:ufa_museum_silver",
+   "b": "locus:bashkir:locus_ufa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:ufa_salawat",
+   "b": "locus:bashkir:locus_ufa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:yaman_reserve",
+   "b": "locus:bashkir:locus_yamantau",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:yaman_summit",
+   "b": "locus:bashkir:locus_yamantau",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:yamantau_uraltau",
+   "b": "locus:bashkir:locus_yamantau",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:bolgar",
+   "b": "locus:tatar:Cities & water",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:kazan_ichigi",
+   "b": "locus:tatar:Landmarks",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:kazan_kremlin",
+   "b": "locus:tatar:Landmarks",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:kazan_old_quarter",
+   "b": "locus:tatar:Landmarks",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:kazan_shamail",
+   "b": "locus:tatar:Landmarks",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:kazan_tubatay",
+   "b": "locus:tatar:Landmarks",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:sabantuy_field",
+   "b": "locus:tatar:Nature",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:sviyazhsk",
+   "b": "locus:tatar:Cities & water",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:tukay_shurale",
+   "b": "locus:tatar:Nature",
+   "kind": "in"
+  },
+  {
+   "a": "perch:tatar:yelabuga_fort",
+   "b": "locus:tatar:Cities & water",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:agri_dagi",
+   "b": "locus:turkish:Agri",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:agri_ishak_pasa",
+   "b": "locus:turkish:Agri",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:aksehir_nasreddin",
+   "b": "locus:turkish:Konya",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:ankara_anitkabir",
+   "b": "locus:turkish:Ankara",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:ankara_haci_bayram",
+   "b": "locus:turkish:Ankara",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:batman_hasankeyf",
+   "b": "locus:turkish:Batman",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:bursa_cumalikizik",
+   "b": "locus:turkish:Bursa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:bursa_iznik",
+   "b": "locus:turkish:Bursa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:bursa_karagoz",
+   "b": "locus:turkish:Bursa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:bursa_ulu_cami",
+   "b": "locus:turkish:Bursa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:duzce_konuralp",
+   "b": "locus:turkish:Duzce",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:istanbul_ayasofya",
+   "b": "locus:turkish:Istanbul",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:istanbul_ebru",
+   "b": "locus:turkish:Istanbul",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:istanbul_historic",
+   "b": "locus:turkish:Istanbul",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:istanbul_kahvehane",
+   "b": "locus:turkish:Istanbul",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:istanbul_suleymaniye",
+   "b": "locus:turkish:Istanbul",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:izmir_clock_tower",
+   "b": "locus:turkish:Izmir",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:izmir_st_polycarp",
+   "b": "locus:turkish:Izmir",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:kazan_bridge",
+   "b": "locus:turkish:Kazan",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:kazan_kul_sharif",
+   "b": "locus:turkish:Kazan",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:kazan_otag",
+   "b": "locus:turkish:Kazan",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:kocaeli_1999",
+   "b": "locus:turkish:Kocaeli",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:konya_alaeddin",
+   "b": "locus:turkish:Konya",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:konya_catalhoyuk",
+   "b": "locus:turkish:Konya",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:konya_kilim",
+   "b": "locus:turkish:Konya",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:konya_mevlana",
+   "b": "locus:turkish:Konya",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:sinop_fortress_prison",
+   "b": "locus:turkish:Sinop",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:sinop_harbour",
+   "b": "locus:turkish:Sinop",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:trabzon_ayasofya",
+   "b": "locus:turkish:Trabzon",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:trabzon_sumela",
+   "b": "locus:turkish:Trabzon",
+   "kind": "in"
+  },
+  {
+   "a": "perch:turkish:troy",
+   "b": "locus:turkish:Troy",
+   "kind": "in"
+  },
+  {
    "a": "st:bashkir:Beloretsk:4",
    "b": "locus:bashkir:Beloretsk",
    "kind": "in"
@@ -28711,6 +30575,5172 @@
    "a": "st:turkish:Troy:24",
    "b": "locus:turkish:Troy",
    "kind": "in"
+  },
+  {
+   "a": "ba:аждаһа",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ат",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ат",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ат",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ауыл",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ауыл",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ағас",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ағас",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ағас",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:аҡ",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:аҡ",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:байраҡ",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:бал",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:балаҫ",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:балыҡ",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:бармаҡ",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:батыр",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:батыр",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:баҡса",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:баҫҡыс",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:баҫҡыс",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:баҫҡыс",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:баҫҡыс",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:бейек",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:бейек",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:бейәләй",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:белем",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:бесән",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:бесән",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:билет",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:бина",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:бина",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:бина",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:болот",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:болот",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:болот",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:болот",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:боҙ",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:боҙ",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:дәрес",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:дәфтәр",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ел",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ел",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ер",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ер",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ил",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:иркенлек",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ишек",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ишек",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ишек",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ишек",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ишек",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ишек",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:йондоҙ",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:йылан",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:йылан",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:йылға",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:йыр",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:йүгән",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:йәштәр",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:кейем",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:кейеҙ",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:киләсәк",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:китап",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:китапхана",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:команда",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:күк",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:күк",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:күк",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:күк",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:күк",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:күл",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:күл",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:күлдәк",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:кәртә",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:кәртә",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:көмөш",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:майҙан",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:майҙан",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:моң",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:мәрйен",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:солоҡ",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:студент",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:сүкеш",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:сәй",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:сәскә",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:сәскә",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:сәскә",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:сәсән",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:сәхнә",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тамашасы",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тау",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:тауыш",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:тауыш",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:таш",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:таяҡ",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:таҡта",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:тел",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:тимер",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:томан",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:томан",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:түбә",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:түбә",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:тәңкә",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:уйын",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:урам",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урам",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урам",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:усаҡ",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ут",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ут",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ут",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:уҡытыусы",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:фән",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:халыҡ",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:халыҡ",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:халыҡ",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:халыҡ",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:шатлыҡ",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:шишмә",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:шлем",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:шәм",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:эскәмйә",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ялан",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ялан",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ялан",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:япраҡ",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:япраҡ",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:япраҡ",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:япраҡ",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ярыш",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:яулыҡ",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ҡайын",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡар",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡар",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡарағай",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡарағай",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡарағай",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡараңғы",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡая",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡая",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ҡая",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡаҙан",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ҡаҙан",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡорт",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡош",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡош",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡош",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:ҡош",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ҡояш",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:ҡояш",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡурай",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡурай",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡурайсы",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡылыс",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡылыс",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ҡымыҙ",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡыҙыл",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡыҙыл",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:ҡәләм",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:үлән",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:үлән",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:үлән",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:үлән",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:үлән",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:һай",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:һарыҡ",
+   "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:һауа",
+   "b": "perch:bashkir:ufa_kurai",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:shihan_toratau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:һуҡмаҡ",
+   "b": "perch:bashkir:yaman_summit",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:һыу",
+   "b": "perch:bashkir:shihan_yuraktau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:һыу",
+   "b": "perch:bashkir:shulgan_bees",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:һыу",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:һыу",
+   "b": "perch:bashkir:yaman_reserve",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:һыу",
+   "b": "perch:bashkir:yamantau_uraltau",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:һүрәт",
+   "b": "perch:bashkir:shulgan_cave",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:һүрәт",
+   "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:һәйкәл",
+   "b": "perch:bashkir:ufa_salawat",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:өҫтәл",
+   "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:anı",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:anıt",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:asker",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:at",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ateş",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:ateş",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:ateş",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:avlu",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ağaç",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ağaç",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ağaç",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ağaç",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ağaç",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:baca",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:bahçe",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:bahçe",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:bahçe",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:balık",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:barış",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:bayrak",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:boya",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:boya",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:boya",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:boğaz",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:bulut",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:bulut",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:buzul",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:cami",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:cami",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:cami",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:cami",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:cezve",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:damla",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:dayanışma",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:dağ",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:deniz feneri",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:dil",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:divan",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:dost",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:dost",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:dost",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:dost",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:dost",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:dost",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:duvar",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:duvar",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:duvar",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:duvar",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:duvar",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:duvar",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:duvar resmi",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:dükkân",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:ebru",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:efsane",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:ekmek",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:el",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:enkaz",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:ev",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ev",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ev",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ev",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ev",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:ev",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:eşek",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:fener",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:fincan",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:fresk",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:fıkra",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:fırça",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:fırça",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:fırın",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:fıçı",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:gökyüzü",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:gökyüzü",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:gökyüzü",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:gökyüzü",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:gökyüzü",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:gökyüzü",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:göl",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:göl",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:gölge",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:gönül",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:gönül",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:gül",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:gülmek",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:gülmek",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:güneş",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:güneş",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:güneş",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:güvercin",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:halı",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:hat",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:heykel",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:heykel",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:hoşgörü",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:huzur",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:huzur",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:höyük",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ilahi",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:ip",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:ipek",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:iplik",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:iplik",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kahve",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kale",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kale",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kale",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kalem",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kalem",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kalem",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kalıntı",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kapı",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kar",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:karo",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:katedral",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kavuk",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kaya",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kaya",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kaya",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kayık",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kayık",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kemer",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:keçe",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kil",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:kilise",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kilise",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kilise",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kilise",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kitap",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kitap",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kitap",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kitap",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:kitap",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:komşu",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:komşu",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:komşu",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:komşu",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:konuk",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kubbe",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kubbe",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kubbe",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kubbe",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kubbe",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:kukla",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kule",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kule",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kule",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kuş",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:köprü",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:köprü",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:köprü",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:körfez",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:körfez",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:köy",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:köy",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:köy",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:köy",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:lale",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:lale",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:liman",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:mahalle",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:manastır",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:martı",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:martı",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:masa",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:masa",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:mağara",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:merdiven",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:merdiven",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:merdiven",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:merdiven",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:mermer",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:mermer",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:meydan",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:meydan",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:meydan",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:mihrap",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:minare",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:motif",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:mum",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:mum",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:mum",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:mum",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:nehir",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:nehir",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:nehir",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ney",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:ney",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:nükte",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:ocak",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:orman",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:orman",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ova",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ova",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ova",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ova",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ova",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:ova",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:pencere",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:pencere",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:pencere",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:pencere",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:perde",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:renk",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:renk",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:renk",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:renk",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:resim",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:resim",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:resim",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:resim",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:resim",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:rüzgâr",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:saat",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:sahne",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:sandalye",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:saray",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:savaş",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:sema",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:sema",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:sessizlik",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:sessizlik",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:seyirci",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:seyirci",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:simit",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:sohbet",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:sohbet",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sokak",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:su",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:su",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:su",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:su",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:su",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:sur",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:sur",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:sütun",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:tapınak",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:tarih",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:tarih",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:tavla",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:tekke",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:tepe",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:tepe",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:tepe",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:tepe",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:tepe",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:tezgâh",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:tiyatro",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:toprak",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:toprak",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:umut",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:vapur",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:yardım",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:yazı",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:yazı",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:yazı",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:yazıt",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:trabzon_sumela",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:yün",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:yün",
+   "b": "perch:turkish:konya_kilim",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:zirve",
+   "b": "perch:turkish:agri_dagi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:ziyaretçi",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:çadır",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:çadır",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:çan",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:çan",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:çarşı",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:çarşı",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:çarşı",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:çarşı",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:çatı",
+   "b": "perch:turkish:konya_catalhoyuk",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:çay",
+   "b": "perch:turkish:agri_ishak_pasa",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:çay",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:çay",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:çeşme",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:çeşme",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:çeşme",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:çini",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:çit",
+   "b": "perch:turkish:kazan_otag",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:çiçek",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:çiçek",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:özgürlük",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:ışık",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ışık",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:ışık",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:şadırvan",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:şamdan",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:aksehir_nasreddin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:ankara_anitkabir",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:ankara_haci_bayram",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:batman_hasankeyf",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:bursa_cumalikizik",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:bursa_iznik",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:bursa_karagoz",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:bursa_ulu_cami",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:duzce_konuralp",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:istanbul_ayasofya",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:istanbul_ebru",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:istanbul_historic",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:istanbul_suleymaniye",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:izmir_clock_tower",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:izmir_st_polycarp",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:kazan_bridge",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:kazan_kul_sharif",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:kocaeli_1999",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:konya_alaeddin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:konya_mevlana",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:sinop_fortress_prison",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:sinop_harbour",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şehir",
+   "b": "perch:turkish:trabzon_ayasofya",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:şeker",
+   "b": "perch:turkish:istanbul_kahvehane",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:авыл",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:авыл",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:агач",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:ай",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:акча",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:алтын",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:алтын",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:ат",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:ашханә",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:багана",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:бакча",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:балык",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:бармак",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:бармак",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:буяу",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:буяу",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:буяу",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:бүләк",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:гаилә",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:гарәп",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:гарәп",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:гөбәдия",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:дога",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:дус",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:елга",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:елга",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:елга",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:елга",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:елга",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:инә",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:итек",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:ишек",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:ишек",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:ишек",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:ишек",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:йомырка",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:йорт",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:йөгерү",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кала",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:каләм",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:капка",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:капка",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:кар",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кар",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кашык",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кашык",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:кибет",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кием",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:китап",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:китап",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:китап",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кош",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кояш",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кояш",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:кояш",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кул",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:кыстыбый",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:күк",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:күк",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:күк",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:күл",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:күн",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:күпер",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:кәгазь",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:кәгазь",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:көймә",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:көймә",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:көрәш",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:манара",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:манара",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:манара",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:манара",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:мәчет",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:мәчет",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:мәчет",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:намаз",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:су",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:су",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:су",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:тарих",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:тарих",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тау",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:таш",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:таш",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:таш",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:таш",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тынычлык",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:тәлинкә",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:төс",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:төс",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:төс",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:уен",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:урам",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:урам",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:урам",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:урам",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:урам",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:урман",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:урман",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:утын",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:халык",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:халык",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:халык",
+   "b": "perch:tatar:kazan_kremlin",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:халык",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:хәреф",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:чират",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:чәй",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:чәкчәк",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:чәчәк",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:чәчәк",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:шигырь",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:юл",
+   "b": "perch:tatar:bolgar",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:юл",
+   "b": "perch:tatar:sviyazhsk",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:юл",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:юл",
+   "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:язу",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:ярыш",
+   "b": "perch:tatar:sabantuy_field",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:җен",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:җеп",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:җыр",
+   "b": "perch:tatar:tukay_shurale",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:өй",
+   "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:өй",
+   "b": "perch:tatar:kazan_old_quarter",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:өй",
+   "b": "perch:tatar:kazan_shamail",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:өчпочмак",
+   "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:ай",
@@ -35964,13 +42994,13 @@
    "a": "tr:altın",
    "b": "ocm:325",
    "kind": "theme",
-   "via": "same English gloss 'gold'"
+   "via": "twin tt:алтын"
   },
   {
    "a": "tr:altın",
    "b": "ocm:436",
    "kind": "theme",
-   "via": "same English gloss 'gold'"
+   "via": "twin tt:алтын"
   },
   {
    "a": "tr:alçak",
@@ -36075,6 +43105,18 @@
    "via": "twin tt:ат"
   },
   {
+   "a": "tr:ateş",
+   "b": "ocm:371",
+   "kind": "theme",
+   "via": "same English gloss 'fire'"
+  },
+  {
+   "a": "tr:ateş",
+   "b": "ocm:773",
+   "kind": "theme",
+   "via": "same English gloss 'fire'"
+  },
+  {
    "a": "tr:ateşkes",
    "b": "ocm:173",
    "kind": "theme",
@@ -36162,13 +43204,13 @@
    "a": "tr:ağaç",
    "b": "ocm:137",
    "kind": "theme",
-   "via": "same English gloss 'tree'"
+   "via": "twin tt:агач"
   },
   {
    "a": "tr:ağaç",
    "b": "ocm:773",
    "kind": "theme",
-   "via": "same English gloss 'tree'"
+   "via": "twin tt:агач"
   },
   {
    "a": "tr:ağlamak",
@@ -36271,6 +43313,18 @@
    "b": "ocm:823",
    "kind": "theme",
    "via": "twin tt:көнбатыш"
+  },
+  {
+   "a": "tr:bayrak",
+   "b": "ocm:184",
+   "kind": "theme",
+   "via": "same English gloss 'flag'"
+  },
+  {
+   "a": "tr:bayrak",
+   "b": "ocm:619",
+   "kind": "theme",
+   "via": "same English gloss 'flag'"
   },
   {
    "a": "tr:bayram",
@@ -37014,13 +44068,13 @@
    "a": "tr:ev",
    "b": "ocm:341",
    "kind": "theme",
-   "via": "twin tt:өй"
+   "via": "twin tt:йорт"
   },
   {
    "a": "tr:ev",
    "b": "ocm:342",
    "kind": "theme",
-   "via": "twin tt:өй"
+   "via": "twin tt:йорт"
   },
   {
    "a": "tr:evet",
@@ -37350,13 +44404,13 @@
    "a": "tr:güneş",
    "b": "ocm:773",
    "kind": "theme",
-   "via": "same English gloss 'sun'"
+   "via": "twin tt:кояш"
   },
   {
    "a": "tr:güneş",
    "b": "ocm:821",
    "kind": "theme",
-   "via": "same English gloss 'sun'"
+   "via": "twin tt:кояш"
   },
   {
    "a": "tr:güneşli",
@@ -38424,13 +45478,13 @@
    "a": "tr:kuş",
    "b": "ocm:231",
    "kind": "theme",
-   "via": "same English gloss 'bird'"
+   "via": "twin tt:кош"
   },
   {
    "a": "tr:kuş",
    "b": "ocm:773",
    "kind": "theme",
-   "via": "same English gloss 'bird'"
+   "via": "twin tt:кош"
   },
   {
    "a": "tr:köpek",
@@ -38626,15 +45680,15 @@
   },
   {
    "a": "tr:mavi",
-   "b": "ocm:346",
+   "b": "ocm:773",
    "kind": "theme",
-   "via": "station Istanbul 5 · Sultanahmet"
+   "via": "twin tt:күк"
   },
   {
    "a": "tr:mavi",
-   "b": "ocm:778",
+   "b": "ocm:821",
    "kind": "theme",
-   "via": "station Istanbul 5 · Sultanahmet"
+   "via": "twin tt:күк"
   },
   {
    "a": "tr:maya",
@@ -39112,9 +46166,9 @@
   },
   {
    "a": "tr:oyun",
-   "b": "ocm:536",
+   "b": "ocm:524",
    "kind": "theme",
-   "via": "station Bursa 22 · Karagöz shadow theatre"
+   "via": "twin tt:уен"
   },
   {
    "a": "tr:pahalı",
@@ -39856,9 +46910,15 @@
   },
   {
    "a": "tr:taş",
-   "b": "ocm:133",
+   "b": "ocm:131",
    "kind": "theme",
-   "via": "station Bursa 16 · Uludağ"
+   "via": "twin tt:таш"
+  },
+  {
+   "a": "tr:taş",
+   "b": "ocm:821",
+   "kind": "theme",
+   "via": "twin tt:таш"
   },
   {
    "a": "tr:taşımak",
@@ -40564,9 +47624,15 @@
   },
   {
    "a": "tr:çiçek",
-   "b": "ocm:133",
+   "b": "ocm:137",
    "kind": "theme",
-   "via": "station Bursa 16 · Uludağ"
+   "via": "twin tt:чәчәк"
+  },
+  {
+   "a": "tr:çiçek",
+   "b": "ocm:824",
+   "kind": "theme",
+   "via": "twin tt:чәчәк"
   },
   {
    "a": "tr:çoban",
@@ -40845,6 +47911,18 @@
    "via": "station Body 1 · The Body"
   },
   {
+   "a": "tt:агач",
+   "b": "ocm:137",
+   "kind": "theme",
+   "via": "twin ba:ағас"
+  },
+  {
+   "a": "tt:агач",
+   "b": "ocm:773",
+   "kind": "theme",
+   "via": "twin ba:ағас"
+  },
+  {
    "a": "tt:ай",
    "b": "ocm:805",
    "kind": "theme",
@@ -40879,6 +47957,18 @@
    "b": "ocm:265",
    "kind": "theme",
    "via": "station UseCases 3 · The Canteen"
+  },
+  {
+   "a": "tt:алтын",
+   "b": "ocm:325",
+   "kind": "theme",
+   "via": "twin ba:алтын"
+  },
+  {
+   "a": "tt:алтын",
+   "b": "ocm:436",
+   "kind": "theme",
+   "via": "twin ba:алтын"
   },
   {
    "a": "tt:алу",
@@ -41391,6 +48481,18 @@
    "via": "station UseCases 3 · The Canteen"
   },
   {
+   "a": "tt:йорт",
+   "b": "ocm:341",
+   "kind": "theme",
+   "via": "twin ba:йорт"
+  },
+  {
+   "a": "tt:йорт",
+   "b": "ocm:342",
+   "kind": "theme",
+   "via": "twin ba:йорт"
+  },
+  {
    "a": "tt:йөрү",
    "b": "ocm:137",
    "kind": "theme",
@@ -41559,6 +48661,30 @@
    "via": "station Body 1 · The Body"
   },
   {
+   "a": "tt:кош",
+   "b": "ocm:231",
+   "kind": "theme",
+   "via": "twin ba:ҡош"
+  },
+  {
+   "a": "tt:кош",
+   "b": "ocm:773",
+   "kind": "theme",
+   "via": "twin ba:ҡош"
+  },
+  {
+   "a": "tt:кояш",
+   "b": "ocm:773",
+   "kind": "theme",
+   "via": "twin ba:ҡояш"
+  },
+  {
+   "a": "tt:кояш",
+   "b": "ocm:821",
+   "kind": "theme",
+   "via": "twin ba:ҡояш"
+  },
+  {
    "a": "tt:кул",
    "b": "ocm:592",
    "kind": "theme",
@@ -41631,6 +48757,18 @@
    "via": "station Body 1 · The Body"
   },
   {
+   "a": "tt:күк",
+   "b": "ocm:773",
+   "kind": "theme",
+   "via": "twin ba:күк"
+  },
+  {
+   "a": "tt:күк",
+   "b": "ocm:821",
+   "kind": "theme",
+   "via": "twin ba:күк"
+  },
+  {
    "a": "tt:күл",
    "b": "ocm:133",
    "kind": "theme",
@@ -41683,6 +48821,18 @@
    "b": "ocm:823",
    "kind": "theme",
    "via": "station Direction 1 · The Crossroads"
+  },
+  {
+   "a": "tt:көрәш",
+   "b": "ocm:526",
+   "kind": "theme",
+   "via": "twin ba:көрәш"
+  },
+  {
+   "a": "tt:көрәш",
+   "b": "ocm:541",
+   "kind": "theme",
+   "via": "twin ba:көрәш"
   },
   {
    "a": "tt:көтү",
@@ -42057,6 +49207,18 @@
    "via": "twin ba:тау"
   },
   {
+   "a": "tt:таш",
+   "b": "ocm:131",
+   "kind": "theme",
+   "via": "twin ba:таш"
+  },
+  {
+   "a": "tt:таш",
+   "b": "ocm:821",
+   "kind": "theme",
+   "via": "twin ba:таш"
+  },
+  {
    "a": "tt:тел",
    "b": "ocm:670",
    "kind": "theme",
@@ -42211,6 +49373,12 @@
    "b": "ocm:823",
    "kind": "theme",
    "via": "station Direction 1 · The Crossroads"
+  },
+  {
+   "a": "tt:уен",
+   "b": "ocm:524",
+   "kind": "theme",
+   "via": "twin ba:уйын"
   },
   {
    "a": "tt:уку",
@@ -42391,6 +49559,18 @@
    "b": "ocm:805",
    "kind": "theme",
    "via": "station Time 4 · The Calendar Room"
+  },
+  {
+   "a": "tt:чәчәк",
+   "b": "ocm:137",
+   "kind": "theme",
+   "via": "twin ba:сәскә"
+  },
+  {
+   "a": "tt:чәчәк",
+   "b": "ocm:824",
+   "kind": "theme",
+   "via": "twin ba:сәскә"
   },
   {
    "a": "tt:шигырь",
@@ -42913,6 +50093,14 @@
    "pos": "cnjcoo"
   },
   {
+   "a": "tr:ana",
+   "b": "tt:инә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:anahtar",
    "b": "tt:ачкыч",
    "kind": "twin",
@@ -42984,6 +50172,14 @@
    "pos": "n"
   },
   {
+   "a": "tr:arap",
+   "b": "tt:гарәп",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:arapça",
    "b": "tt:гарәпчә",
    "kind": "twin",
@@ -43039,6 +50235,22 @@
    "verified": false
   },
   {
+   "a": "tr:asker",
+   "b": "tt:гаскәри",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:asker",
+   "b": "tt:сугышчы",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:at",
    "b": "tt:ат",
    "kind": "twin",
@@ -43049,6 +50261,14 @@
   {
    "a": "tr:ata",
    "b": "tt:әти",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:ateş",
+   "b": "tt:ут",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -43295,6 +50515,14 @@
   {
    "a": "tr:batı",
    "b": "tt:көнбатыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:bayrak",
+   "b": "tt:байрак",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -43753,6 +50981,14 @@
    "pos": "n"
   },
   {
+   "a": "tr:cin",
+   "b": "tt:җен",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:cuma",
    "b": "tt:җомга",
    "kind": "twin",
@@ -43874,6 +51110,14 @@
   {
    "a": "tr:derslik",
    "b": "tt:дәреслек",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:devlet",
+   "b": "tt:йорт",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -44790,6 +52034,14 @@
    "pos": "adj"
   },
   {
+   "a": "tr:güreş",
+   "b": "tt:көрәш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:güvercin",
    "b": "tt:күгәрчен",
    "kind": "twin",
@@ -45186,6 +52438,14 @@
    "pos": "n"
   },
   {
+   "a": "tr:ip",
+   "b": "tt:бәй",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:ipek",
    "b": "tt:ефәк",
    "kind": "twin",
@@ -45255,6 +52515,14 @@
    "kind": "twin",
    "source": "tatar data",
    "verified": false
+  },
+  {
+   "a": "tr:iğne",
+   "b": "tt:инә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tr:iş",
@@ -45542,6 +52810,14 @@
    "pos": "adj"
   },
   {
+   "a": "tr:kasaba",
+   "b": "tt:кала",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:kasım",
    "b": "tt:ноябрь",
    "kind": "twin",
@@ -45568,6 +52844,22 @@
   {
    "a": "tr:kaymak",
    "b": "tt:каймак",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:kayık",
+   "b": "tt:каек",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:kayık",
+   "b": "tt:көймә",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -45686,6 +52978,14 @@
   {
    "a": "tr:kenar",
    "b": "tt:чит",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tr:kent",
+   "b": "tt:кала",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -47412,6 +54712,14 @@
    "verified": false
   },
   {
+   "a": "tr:sıra",
+   "b": "tt:чират",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:sırt",
    "b": "tt:арка",
    "kind": "twin",
@@ -47667,6 +54975,14 @@
    "pos": "n"
   },
   {
+   "a": "tr:vatan",
+   "b": "tt:йорт",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:vazife",
    "b": "tt:эш",
    "kind": "twin",
@@ -47751,6 +55067,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adv"
+  },
+  {
+   "a": "tr:yarış",
+   "b": "tt:көрәш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tr:yaz",
@@ -48214,6 +55538,14 @@
    "pos": "n"
   },
   {
+   "a": "tr:çit",
+   "b": "tt:ихата",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tr:çizme",
    "b": "tt:итек",
    "kind": "twin",
@@ -48546,6 +55878,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:аваз",
+   "b": "ba:тауыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:август",
    "b": "ba:август",
    "kind": "twin",
@@ -48636,6 +55976,14 @@
   {
    "a": "tt:агач",
    "b": "ba:ағас",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:аждаһа",
+   "b": "ba:аждаһа",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -48796,6 +56144,14 @@
   {
    "a": "tt:ата",
    "b": "ba:ата",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:аткый",
+   "b": "ba:таяҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -48978,8 +56334,32 @@
    "pos": "n"
   },
   {
+   "a": "tt:багана",
+   "b": "ba:бағана",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:багана",
+   "b": "ba:колонка",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:базар",
    "b": "ba:баҙар",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:байрак",
+   "b": "ba:байраҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -49028,6 +56408,14 @@
   {
    "a": "tt:бала",
    "b": "ba:бәпәй",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:балас",
+   "b": "ba:балаҫ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -49090,6 +56478,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:баскыч",
+   "b": "ba:баҫҡыс",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:батыр",
    "b": "ba:батыр",
    "kind": "twin",
@@ -49146,6 +56542,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:белем",
+   "b": "ba:белем",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:бетерү",
    "b": "ba:бөтөрөү",
    "kind": "twin",
@@ -49160,6 +56564,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "n"
+  },
+  {
+   "a": "tt:биек",
+   "b": "ba:бейек",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adj"
   },
   {
    "a": "tt:бизәк",
@@ -49180,6 +56592,14 @@
   {
    "a": "tt:билет",
    "b": "ba:билет",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:бина",
+   "b": "ba:бина",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -49316,6 +56736,22 @@
   {
    "a": "tt:булдыру",
    "b": "ba:булдырыу",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:буяу",
+   "b": "ba:буяу",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:буяу",
+   "b": "ba:шал",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -49498,6 +56934,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:гарәп",
+   "b": "ba:ғәрәп",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:герб",
    "b": "ba:герб",
    "kind": "twin",
@@ -49562,6 +57006,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:гөбәдия",
+   "b": "ba:гөбәҙиә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:дару",
    "b": "ba:дарыу",
    "kind": "twin",
@@ -49594,12 +57046,28 @@
    "pos": "n"
   },
   {
+   "a": "tt:дистанция",
+   "b": "ba:ярыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:диңгез",
    "b": "ba:диңгеҙ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:дога",
+   "b": "ba:доға",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:дулкынлы",
@@ -49874,6 +57342,22 @@
    "pos": "n"
   },
   {
+   "a": "tt:инә",
+   "b": "ba:инәй",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:инә",
+   "b": "ba:энә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:ипи",
    "b": "ba:икмәк",
    "kind": "twin",
@@ -50058,6 +57542,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:йөгән",
+   "b": "ba:йүгән",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:йөзем",
    "b": "ba:виноград",
    "kind": "twin",
@@ -50114,6 +57606,22 @@
    "pos": "n"
   },
   {
+   "a": "tt:када",
+   "b": "ba:ҡала",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "v"
+  },
+  {
+   "a": "tt:каен",
+   "b": "ba:ҡайын",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:казан",
    "b": "ba:ҡаҙан",
    "kind": "twin",
@@ -50124,6 +57632,22 @@
   {
    "a": "tt:каймак",
    "b": "ba:ҡаймаҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:какла",
+   "b": "ba:ҡала",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "v"
+  },
+  {
+   "a": "tt:кала",
+   "b": "ba:ҡала",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -50180,6 +57704,14 @@
   {
    "a": "tt:канун",
    "b": "ba:ҡанун",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:капка",
+   "b": "ba:ҡапҡа",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -50298,6 +57830,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:кая",
+   "b": "ba:ҡая",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adv"
+  },
+  {
    "a": "tt:кендек",
    "b": "ba:кендек",
    "kind": "twin",
@@ -50370,6 +57910,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:киез",
+   "b": "ba:кейеҙ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:кием",
    "b": "ba:кейем",
    "kind": "twin",
@@ -50404,6 +57952,22 @@
   {
    "a": "tt:килү",
    "b": "ba:килеү",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:киләчәк",
+   "b": "ba:киләсәк",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:киртә",
+   "b": "ba:кәртә",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -50506,6 +58070,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:команда",
+   "b": "ba:команда",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:конституция",
    "b": "ba:конституция",
    "kind": "twin",
@@ -50516,6 +58088,14 @@
   {
    "a": "tt:корал",
    "b": "ba:ҡорал",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:корт",
+   "b": "ba:ҡорт",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -50722,6 +58302,14 @@
    "pos": "adj"
   },
   {
+   "a": "tt:кылыч",
+   "b": "ba:ҡылыс",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:кымыз",
    "b": "ba:ҡымыҙ",
    "kind": "twin",
@@ -50730,12 +58318,28 @@
    "pos": "n"
   },
   {
+   "a": "tt:кыр",
+   "b": "ba:ялан",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "v"
+  },
+  {
    "a": "tt:кыска",
    "b": "ba:ҡыҫҡа",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:кыстыбый",
+   "b": "ba:ҡыҫтыбый",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:кыш",
@@ -50752,6 +58356,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:кыя",
+   "b": "ba:ҡая",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:кыяр",
@@ -50784,6 +58396,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "n"
+  },
+  {
+   "a": "tt:күк",
+   "b": "ba:күгелйем",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adj"
   },
   {
    "a": "tt:күк",
@@ -50820,6 +58440,14 @@
   {
    "a": "tt:күлмәк",
    "b": "ba:күлмәк",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:күн",
+   "b": "ba:күн",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -50874,6 +58502,22 @@
    "pos": "n"
   },
   {
+   "a": "tt:кәгазь",
+   "b": "ba:танытма",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:кәгазь",
+   "b": "ba:ҡағыҙ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:көз",
    "b": "ba:көҙ",
    "kind": "twin",
@@ -50896,6 +58540,30 @@
    "source": "Apertium",
    "verified": false,
    "pos": "v"
+  },
+  {
+   "a": "tt:көймә",
+   "b": "ba:кәмә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:көймә",
+   "b": "ba:көймә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:көймә",
+   "b": "ba:пароход",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:көлү",
@@ -50968,6 +58636,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "n"
+  },
+  {
+   "a": "tt:көрәш",
+   "b": "ba:ҡатыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adj"
   },
   {
    "a": "tt:көтү",
@@ -51218,8 +58894,24 @@
    "pos": "adj"
   },
   {
+   "a": "tt:мәйдан",
+   "b": "ba:майҙан",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:мәктәп",
    "b": "ba:мәктәп",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:мәрҗән",
+   "b": "ba:мәрйен",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -51256,6 +58948,30 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:намаз",
+   "b": "ba:намаҙ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:намаз",
+   "b": "ba:ғибәҙәт",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:нарат",
+   "b": "ba:ҡарағай",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:начар",
@@ -51434,6 +59150,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:печән",
+   "b": "ba:бесән",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:поезд",
    "b": "ba:поезд",
    "kind": "twin",
@@ -51592,6 +59316,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:сала",
+   "b": "ba:ауыл",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:салкын",
@@ -51786,6 +59518,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:сукмак",
+   "b": "ba:һуҡмаҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:сул",
    "b": "ba:һул",
    "kind": "twin",
@@ -51804,6 +59544,14 @@
   {
    "a": "tt:сумка",
    "b": "ba:сумка",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:сурәт",
+   "b": "ba:һүрәт",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -51914,6 +59662,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:сәхнә",
+   "b": "ba:сәхнә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:сәяхәт",
    "b": "ba:сәйәхәт",
    "kind": "twin",
@@ -51986,6 +59742,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:тавыш",
+   "b": "ba:тауыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:таза",
    "b": "ba:таҙа",
    "kind": "twin",
@@ -52004,6 +59768,14 @@
   {
    "a": "tt:тамак",
    "b": "ba:тамаҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:тамашачы",
+   "b": "ba:тамашасы",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52056,6 +59828,22 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:таш",
+   "b": "ba:туң",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adj"
+  },
+  {
+   "a": "tt:таяк",
+   "b": "ba:таяҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:театр",
@@ -52226,6 +60014,14 @@
    "pos": "adj"
   },
   {
+   "a": "tt:томан",
+   "b": "ba:томан",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:тору",
    "b": "ba:тороу",
    "kind": "twin",
@@ -52236,6 +60032,14 @@
   {
    "a": "tt:традиция",
    "b": "ba:йола",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:трость",
+   "b": "ba:таяҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52306,6 +60110,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:тынычлык",
+   "b": "ba:тыныслыҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:тырнак",
    "b": "ba:тырнаҡ",
    "kind": "twin",
@@ -52332,6 +60144,14 @@
   {
    "a": "tt:тырышу",
    "b": "ba:тырышыу",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:түбә",
+   "b": "ba:түбә",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52442,6 +60262,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:тәңкә",
+   "b": "ba:тәңкә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:тәңре",
    "b": "ba:тәңре",
    "kind": "twin",
@@ -52512,6 +60340,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "n"
+  },
+  {
+   "a": "tt:укала",
+   "b": "ba:ҡала",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "v"
   },
   {
    "a": "tt:уку",
@@ -52610,8 +60446,24 @@
    "pos": "n"
   },
   {
+   "a": "tt:утын",
+   "b": "ba:утын",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:уфа",
    "b": "ba:уфа",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:учак",
+   "b": "ba:усаҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52690,6 +60542,22 @@
    "pos": "n"
   },
   {
+   "a": "tt:фән",
+   "b": "ba:фән",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:фәна",
+   "b": "ba:фән",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:халык",
    "b": "ba:публика",
    "kind": "twin",
@@ -52762,6 +60630,22 @@
    "pos": "n"
   },
   {
+   "a": "tt:хәреф",
+   "b": "ba:хәреф",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:хәреф",
+   "b": "ba:шрифт",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:хәрәкәт",
    "b": "ba:хәрәкәт",
    "kind": "twin",
@@ -52826,6 +60710,22 @@
    "pos": "n"
   },
   {
+   "a": "tt:чират",
+   "b": "ba:сират",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:чират",
+   "b": "ba:хаталаныу",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:чит",
    "b": "ba:сит",
    "kind": "twin",
@@ -52836,6 +60736,14 @@
   {
    "a": "tt:чишмә",
    "b": "ba:шишмә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:чолык",
+   "b": "ba:солоҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52858,8 +60766,24 @@
    "pos": "n"
   },
   {
+   "a": "tt:чүкеч",
+   "b": "ba:сүкеш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:чәй",
    "b": "ba:сәй",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:чәкчәк",
+   "b": "ba:сәксәк",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52914,6 +60838,30 @@
    "pos": "n"
   },
   {
+   "a": "tt:чәчәк",
+   "b": "ba:сәсәк",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:чәчән",
+   "b": "ba:сәсән",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:шавыл",
+   "b": "ba:ауыл",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "ideo"
+  },
+  {
    "a": "tt:шапка",
    "b": "ba:шапка",
    "kind": "twin",
@@ -52924,6 +60872,14 @@
   {
    "a": "tt:шарф",
    "b": "ba:шарф",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:шатлык",
+   "b": "ba:шатлыҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -52964,6 +60920,14 @@
   {
    "a": "tt:шүлгән",
    "b": "ba:шүлгән",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:шәм",
+   "b": "ba:шәм",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -53040,6 +61004,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "v"
+  },
+  {
+   "a": "tt:эскәмия",
+   "b": "ba:эскәмйә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:эт",
@@ -53122,6 +61094,38 @@
    "pos": "v"
   },
   {
+   "a": "tt:юл",
+   "b": "ba:трасса",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:юл",
+   "b": "ba:юл",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:юл",
+   "b": "ba:юлаҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:юл",
+   "b": "ba:һыҙыҡлы",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adj"
+  },
+  {
    "a": "tt:ябык",
    "b": "ba:ябыҡ",
    "kind": "twin",
@@ -53194,6 +61198,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:ялан",
+   "b": "ba:ялан",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:яман",
    "b": "ba:яман",
    "kind": "twin",
@@ -53218,6 +61230,30 @@
    "pos": "n"
   },
   {
+   "a": "tt:ярыш",
+   "b": "ba:уҙыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:ярыш",
+   "b": "ba:ярыш",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:ярыш",
+   "b": "ba:ярышыу",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:ясау",
    "b": "ba:яһау",
    "kind": "twin",
@@ -53236,6 +61272,14 @@
   {
    "a": "tt:яулык",
    "b": "ba:яулыҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:яфрак",
+   "b": "ba:япраҡ",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -53272,6 +61316,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:яшьләр",
+   "b": "ba:йәштәр",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:яшәү",
@@ -53336,6 +61388,30 @@
    "source": "Apertium",
    "verified": false,
    "pos": "n"
+  },
+  {
+   "a": "tt:җен",
+   "b": "ba:ен",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:җеп",
+   "b": "ba:еп",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:җеп",
+   "b": "ba:теҙмә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "adj"
   },
   {
    "a": "tt:җибәрү",
@@ -53524,6 +61600,22 @@
   {
    "a": "tt:үпкә",
    "b": "ba:үпкә",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:һава",
+   "b": "ba:һауа",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:һәйкәл",
+   "b": "ba:һәйкәл",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
