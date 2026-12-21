@@ -26,30 +26,42 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 
 | | Bashkort Mind | Tatar Mind |
 |---|---|---|
-| Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
-| Walk cards (unique / placements) | 208 / 213, all with audio | 311 / 342, all with audio |
+| Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 Vault stations + 21 study scenes |
+| Walk cards (unique / placements) | 282 / 287, all with audio | 505 / 536, all with audio |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
 | Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (149 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
 
 **Station vocabulary.** Search and Review count a word once per language even when
 the walk visits it twice. Two Fountains, Three Shikhans and Seven Girls now have
-9, 5 and 9 cards. Five words return from other stops; 18 new senses were selected
+40, 29 and 28 cards. Five words return from other stops; 18 senses were selected
 from both Google SMOL/GATITOS (CC BY 4.0) and Wiktionary via Kaikki (CC BY-SA 4.0).
 See [the lexicon](app/data/bashkir/lexicon.json) for entries, credits and URLs,
 and [the Bashkir builder](tools/build_bashkir_mind.py) for the selected meanings.
 The builder also disambiguates nine reused IDs so matching search results
 don't share audio button keys in Streamlit.
-The remaining 74 unglossed entries are playable under “More words” rather than
-turning unconfirmed guesses into review cards.
+The [74 additional cards](tools/bashkir_station_cards.tsv) give the original
+prompt, study spelling, selected English sense and two source references.
+60 prompts retain their spelling. For the other 14, the **study** column is
+what to learn, not a claim that both forms are valid. For example, the two
+mountain cards use Йөрәктау and Ҡуштау. Where the original was ambiguous,
+we chose a related, sourced word for the scene (ҡурсау → ҡурғау,
+эҫ → эҫе, сағыш → һағыш) rather than glossing the unclear form.
+Йөрәктау and нимә? have new locally synthesized clips. The archived import
+is unchanged. See the [source key](#bashkir-card-sources) below.
+
 The single-file player tries the ZIP's adjacent clips and then the checkout's
 parent folder before using an online fallback.
 
 The [Tatar builder](tools/build_tatar_mind.py) places 63 previously unassigned
 Vault words and promotes 27 existing Grammar expressions to study cards.
 Question Corner, Connector Corner and Question Words now have 5, 12 and 13 cards.
-The two bound suffix pairs stay under “Say it here.” The Tatar inventory has
-505 entries, including 194 not yet placed on the walk.
+The two bound suffix pairs stay under “Say it here.” Another 194 previously
+unplaced words now have [21 short scenes](tools/tatar_study_stations.json)
+within the existing wings. Try **Use cases → The kitchen pantry**,
+**Description → Open wardrobe**, or **Direction → On the platform**.
+These are practice scenes, not new geographic claims. They reuse the Vault's
+meanings and audio and leave earlier station numbers and review keys intact.
 
 After changing station vocabulary, run the relevant builder then refresh dependents:
 
@@ -64,6 +76,22 @@ python tools/build_explorer.py
 
 Use `--check` on each to verify without writing. The imported Bashkir cards and
 the Tatar Vault remain the originals; don't hand-edit the generated app data.
+
+### Bashkir card sources
+
+Each number after a book letter is the **PDF viewer page**, counting from 1,
+not the printed page. English glosses select a sense; they are not exhaustive.
+
+| Key | Reference |
+|---|---|
+| A | [Bashkir–Russian / Russian–Bashkir dictionary, 2018](https://kitaptar.bashkort.org/book/5051) |
+| B | [Bashkir–Russian / Russian–Bashkir dictionary, 2017](https://kitaptar.bashkort.org/book/5214) |
+| C | [Bashkir–Russian dictionary and phrasebook, 2015](https://kitaptar.bashkort.org/book/5232) |
+| D | [Bashkir–Russian dictionary, 1958](https://kitap.bashkort.org/storage/files/Башҡортса-русса%20һүҙлек.pdf) |
+| S / W | [Local lexicon](app/data/bashkir/lexicon.json), SMOL/GATITOS or Wiktionary respectively; look up the study spelling without the question mark. |
+| noon / ecology | Russian–Bashkir entries for [полдень](https://speak.tatar/en/dict/rus-bak/polden-1/) and [экология](https://speak.tatar/en/dict/rus-bak/ekologiya/) |
+| last / minute | [Gloss for “final”](https://ru.glosbe.com/ru/ba/последний,%20конечный,%20завершающий,%20заключительный) and [usage in “at the last minute”](https://tarat.ru/ru/targema/word/ru/ba/19462) |
+| hills / school54 | [Geography article on the shikhans](https://sciencejournals.ru/view-article/?a=IzvRGO2303011Smirnov&j=izvrgo&n=3-4&v=155&y=2023) and [grade 5 Bashkir textbook, PDF p. 54](https://www.school39.ru/wp-content/uploads/2017/11/bash_yazik_for_5_klass_hajin.pdf#page=54) |
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
 

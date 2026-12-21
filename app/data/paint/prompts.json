@@ -18,7 +18,7 @@
    "kind": "station",
    "locus": "TwoFountains",
    "title": "Meeting Point – Where Dialogue Flows",
-   "prompt": "The Meeting Point, Two Fountains, Bashkortostan, southern Ural mountains, with conversation, city, road",
+   "prompt": "The Meeting Point, Two Fountains, Bashkortostan, southern Ural mountains, with two, meeting, conversation",
    "seed": 795583775
   },
   {
@@ -27,7 +27,7 @@
    "kind": "station",
    "locus": "ThreeShihans",
    "title": "Ancient Reef – Where Time Crystallizes",
-   "prompt": "The Ancient Reef, Three Shihans, Bashkortostan, southern Ural mountains, with thought, cliff, wealth",
+   "prompt": "The Ancient Reef, Three Shihans, Bashkortostan, southern Ural mountains, with Toratau, Yuraktau, Kushtau",
    "seed": 1431420907
   },
   {
@@ -63,7 +63,7 @@
    "kind": "station",
    "locus": "SevenGirls",
    "title": "Dancing Waters – Where Beauty Becomes Eternal",
-   "prompt": "The Dancing Waters, Seven Girls, Bashkortostan, southern Ural mountains, with girl, dance, star",
+   "prompt": "The Dancing Waters, Seven Girls, Bashkortostan, southern Ural mountains, with girl, beautiful, dance",
    "seed": 287717185
   },
   {
@@ -877,6 +877,15 @@
    "seed": 786013809
   },
   {
+   "id": "tatar-st_language_desk",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "CivicPlaces",
+   "title": "Language desk",
+   "prompt": "Language desk, Kazan, Tatarstan, on the Volga, with foreign, outside, English, Tatar",
+   "seed": 1135030720
+  },
+  {
    "id": "tatar-st_family_hearth",
    "palace": "tatar",
    "kind": "station",
@@ -893,6 +902,24 @@
    "title": "Дуслык бүлмәсе – The Friendship Room",
    "prompt": "The Friendship Room, Kazan, Tatarstan, on the Volga, with friend, gift, day",
    "seed": 1181947592
+  },
+  {
+   "id": "tatar-st_playground",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "People",
+   "title": "The games pavilion",
+   "prompt": "The games pavilion, Kazan, Tatarstan, on the Volga, with soccer, football, chess, play",
+   "seed": 228144169
+  },
+  {
+   "id": "tatar-st_doorstep",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "People",
+   "title": "A visit at the doorstep",
+   "prompt": "A visit at the doorstep, Kazan, Tatarstan, on the Volga, with drop in, come by, meet, get acquainted, greet, say hello",
+   "seed": 1860249986
   },
   {
    "id": "tatar-st_heart_room",
@@ -913,6 +940,15 @@
    "seed": 314342215
   },
   {
+   "id": "tatar-st_reactions",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Emotion",
+   "title": "Surprise party",
+   "prompt": "Surprise party, Kazan, Tatarstan, on the Volga, with be offended, take umbrage, be glad, rejoice, fear, be afraid",
+   "seed": 1777925576
+  },
+  {
    "id": "tatar-st_ufa_gate",
    "palace": "tatar",
    "kind": "station",
@@ -931,6 +967,15 @@
    "seed": 1134818358
   },
   {
+   "id": "tatar-st_city_board",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "CitiesWater",
+   "title": "Departure board",
+   "prompt": "Departure board, Kazan, Tatarstan, on the Volga, with Chistopol, Bugulma, Nurlat",
+   "seed": 710776772
+  },
+  {
    "id": "tatar-st_body",
    "palace": "tatar",
    "kind": "station",
@@ -940,6 +985,15 @@
    "seed": 1001599047
   },
   {
+   "id": "tatar-st_portrait",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Body",
+   "title": "Portrait mirror",
+   "prompt": "Portrait mirror, Kazan, Tatarstan, on the Volga, with height, stature, average, medium, thin, slender, fine",
+   "seed": 155000959
+  },
+  {
    "id": "tatar-st_crossroads",
    "palace": "tatar",
    "kind": "station",
@@ -947,6 +1001,15 @@
    "title": "Юл чаты – The Crossroads",
    "prompt": "The Crossroads, Kazan, Tatarstan, on the Volga, with right, left, straight",
    "seed": 810126807
+  },
+  {
+   "id": "tatar-st_platform",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Direction",
+   "title": "On the platform",
+   "prompt": "On the platform, Kazan, Tatarstan, on the Volga, with exit, go out, climb, board, descend, get off",
+   "seed": 73480905
   },
   {
    "id": "tatar-st_future_window",
@@ -983,6 +1046,15 @@
    "title": "Календарь бүлмәсе – The Calendar Room",
    "prompt": "The Calendar Room, Kazan, Tatarstan, on the Volga, with Monday, Tuesday, Wednesday",
    "seed": 408403649
+  },
+  {
+   "id": "tatar-st_workbench",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Time",
+   "title": "The project clock",
+   "prompt": "The project clock, Kazan, Tatarstan, on the Volga, with figure out, invent, possible, permitted, manage, pull off",
+   "seed": 647782388
   },
   {
    "id": "tatar-st_question_corner",
@@ -1039,6 +1111,15 @@
    "seed": 676080063
   },
   {
+   "id": "tatar-st_clinic",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Health",
+   "title": "Clinic waiting room",
+   "prompt": "Clinic waiting room, Kazan, Tatarstan, on the Volga, with state, condition, cure, treat, be treated, get treatment",
+   "seed": 931228285
+  },
+  {
    "id": "tatar-st_weather",
    "palace": "tatar",
    "kind": "station",
@@ -1057,6 +1138,24 @@
    "seed": 18041138
   },
   {
+   "id": "tatar-st_waterfront",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Nature",
+   "title": "At the waterfront",
+   "prompt": "At the waterfront, Kazan, Tatarstan, on the Volga, with light, ray, world, sea",
+   "seed": 428914969
+  },
+  {
+   "id": "tatar-st_farmyard",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Nature",
+   "title": "Farmyard gate",
+   "prompt": "Farmyard gate, Kazan, Tatarstan, on the Volga, with dog, cat, cow",
+   "seed": 844878407
+  },
+  {
    "id": "tatar-st_permission_room",
    "palace": "tatar",
    "kind": "station",
@@ -1064,6 +1163,24 @@
    "title": "Рөхсәт бүлмәсе – The Permission Room",
    "prompt": "The Permission Room, Kazan, Tatarstan, on the Volga, with permission, do, make, listen",
    "seed": 1161994897
+  },
+  {
+   "id": "tatar-st_morning",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Family",
+   "title": "From bed to the front door",
+   "prompt": "From bed to the front door, Kazan, Tatarstan, on the Volga, with wake up, wake up, get up, stand",
+   "seed": 714327375
+  },
+  {
+   "id": "tatar-st_moving",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Family",
+   "title": "Moving day",
+   "prompt": "Moving day, Kazan, Tatarstan, on the Volga, with television, key, find",
+   "seed": 1666439608
   },
   {
    "id": "tatar-st_chay_table",
@@ -1111,6 +1228,33 @@
    "seed": 1100976836
   },
   {
+   "id": "tatar-st_pantry",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "UseCases",
+   "title": "The kitchen pantry",
+   "prompt": "The kitchen pantry, Kazan, Tatarstan, on the Volga, with cheese, seasoning, spice, pasta, macaroni",
+   "seed": 508177779
+  },
+  {
+   "id": "tatar-st_fruit_stall",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "UseCases",
+   "title": "Fruit stall",
+   "prompt": "Fruit stall, Kazan, Tatarstan, on the Volga, with fruit , berries, berry, orange",
+   "seed": 1875080772
+  },
+  {
+   "id": "tatar-st_table",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "UseCases",
+   "title": "Setting the table",
+   "prompt": "Setting the table, Kazan, Tatarstan, on the Volga, with spoon, knife, fork",
+   "seed": 70498112
+  },
+  {
    "id": "tatar-st_paint_room",
    "palace": "tatar",
    "kind": "station",
@@ -1127,6 +1271,51 @@
    "title": "Өй эче – Inside the House",
    "prompt": "Inside the House, Kazan, Tatarstan, on the Volga, with room, table, chair",
    "seed": 1811388429
+  },
+  {
+   "id": "tatar-st_tasting",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Description",
+   "title": "Tasting counter",
+   "prompt": "Tasting counter, Kazan, Tatarstan, on the Volga, with salty, sweet, bitter",
+   "seed": 887611862
+  },
+  {
+   "id": "tatar-st_wardrobe",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Description",
+   "title": "Open wardrobe",
+   "prompt": "Open wardrobe, Kazan, Tatarstan, on the Volga, with clothes, clothing, pants, trousers, skirt",
+   "seed": 106538101
+  },
+  {
+   "id": "tatar-st_seasons",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Description",
+   "title": "Four seasons coat rack",
+   "prompt": "Four seasons coat rack, Kazan, Tatarstan, on the Volga, with summer, winter, spring",
+   "seed": 1185786366
+  },
+  {
+   "id": "tatar-st_fitting",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Description",
+   "title": "Fitting room",
+   "prompt": "Fitting room, Kazan, Tatarstan, on the Volga, with comfortable, convenient, uncomfortable, awkward, becoming, well-suited, proper",
+   "seed": 1071654025
+  },
+  {
+   "id": "tatar-st_swatches",
+   "palace": "tatar",
+   "kind": "station",
+   "locus": "Description",
+   "title": "Paint swatches",
+   "prompt": "Paint swatches, Kazan, Tatarstan, on the Volga, with colour, bright, light , dark",
+   "seed": 1408314440
   },
   {
    "id": "tatar-pk-kazan_kremlin-eagle",
