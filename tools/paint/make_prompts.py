@@ -34,6 +34,30 @@ def clean(t: str) -> str:
     return " ".join(t.replace("–", ",").split()).strip(" ,.")
 
 
+# where each Mind's pictures are set: helps the painter pick the right land, light and dress
+REGION = {"bashkir": "Bashkortostan, southern Ural mountains", "tatar": "Kazan, Tatarstan, on the Volga",
+          "turkish": "Türkiye"}
+WORDS = 55  # the offline painter reads about 77 tokens with the house style: keep prompts under this
+
+
+def place_name(palace: str, key: str, locus: dict) -> str:
+    """A real place name for a locus: Tatar loci are themes, so they sit in Kazan."""
+    if palace == "tatar":
+        return ""
+    if palace == "turkish":
+        return clean(locus.get("display_name", key).split("–")[0]) or key
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", key)
+
+
+def fit(text: str, limit: int = WORDS) -> str:
+    """Cut a prompt at the last whole phrase that fits, so the end is never chopped mid-word."""
+    words = text.split()
+    if len(words) <= limit:
+        return text
+    cut = " ".join(words[:limit])
+    return cut[:cut.rfind(",")] if "," in cut else cut
+
+
 def glosses(palace: str) -> dict[str, str]:
     words = json.loads((DATA / palace / "words.json").read_text(encoding="utf-8"))
     return {w["bashkir"].lower(): clean(w.get("english", "")).split(";")[0] for w in words}
@@ -41,19 +65,26 @@ def glosses(palace: str) -> dict[str, str]:
 
 def build() -> dict:
     items = []
+    scenes = json.loads((DATA / "paint" / "station_scenes.json").read_text(encoding="utf-8"))["scenes"]
     for palace in PALACES:
         loci = json.loads((DATA / palace / "loci.json").read_text(encoding="utf-8"))
         gl = glosses(palace)
         for lk, locus in loci.items():
-            place = clean(locus.get("display_name", lk).split("–")[-1]) or lk
+            place = ", ".join(x for x in (place_name(palace, lk, locus), REGION[palace]) if x)
             for st in locus.get("stations", []):
+                pid = f"{palace}-{st.get('id', lk)}"
+                if pid in scenes:  # hand-written scene (app/data/paint/station_scenes.json) beats the word list
+                    items.append({"id": pid, "palace": palace, "kind": "station", "locus": lk,
+                                  "title": st.get("display_name", st.get("name", "")),
+                                  "prompt": fit(f"{clean(st.get('name', ''))}, {place}, {scenes[pid]}"), "seed": seed(pid)})
+                    continue
                 things = [gl.get(w.lower(), "") for w in st.get("words", [])]
                 things = [t for t in things if t and len(t) < 30][:3]
                 name = clean(st.get("name", "")) or place
                 pid = f"{palace}-{st.get('id', lk)}"
                 items.append({"id": pid, "palace": palace, "kind": "station", "locus": lk,
                               "title": st.get("display_name", name),
-                              "prompt": f"{name}, {place}" + (f", with {', '.join(things)}" if things else ""),
+                              "prompt": fit(f"{name}, {place}" + (f", with {', '.join(things)}" if things else "")),
                               "seed": seed(pid)})
         pook = json.loads((DATA / palace / "pook.json").read_text(encoding="utf-8")).get("pook", [])
         for pk in pook:
@@ -63,10 +94,10 @@ def build() -> dict:
                 scene = ", ".join(clean(r[k]) for k in ("imago", "statue", "action") if r.get(k))  # Diwa-style I-VII scene
                 items.append({"id": pid, "palace": palace, "kind": "pook", "locus": pk.get("locus", ""),
                               "title": f"{pk['name']} · {r['room']}",
-                              "prompt": f"{clean(pk['en'])}, " + (scene if scene else f"{r.get('room_en', '').lower()} view" + (f", {sent}" if sent else "")),
+                              "prompt": fit(f"{clean(pk['en'])}, {REGION[palace]}, " + (scene if scene else f"{r.get('room_en', '').lower()} view" + (f", {sent}" if sent else ""))),
                               "seed": seed(pid)})
     return {"about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py "
-                     "from loci.json, pook.json and words.json. Edit in the app; this file is regenerated.",
+                     "from loci.json, pook.json, words.json and station_scenes.json. Edit in the app; this file is regenerated.",
             "style": STYLE, "negative": NEGATIVE, "items": items}
 
 
