@@ -1,5 +1,5 @@
 {
- "about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py from loci.json, pook.json and words.json. Edit in the app; this file is regenerated.",
+ "about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py from loci.json, pook.json, words.json and station_scenes.json. Edit in the app; this file is regenerated.",
  "style": "soft watercolour storybook illustration, warm peaceful light, no text, no letters",
  "negative": "text, letters, watermark, weapons, blood, violence, distorted faces, extra fingers",
  "items": [
@@ -9,7 +9,7 @@
    "kind": "station",
    "locus": "Ufa",
    "title": "Parliament Steps – Where Laws Take Flight",
-   "prompt": "The Parliament Steps, Eagle's Perch, with freedom, people/nation, revolution",
+   "prompt": "The Parliament Steps, Ufa, Bashkortostan, southern Ural mountains, with freedom, people/nation, revolution",
    "seed": 1851761231
   },
   {
@@ -18,7 +18,7 @@
    "kind": "station",
    "locus": "TwoFountains",
    "title": "Meeting Point – Where Dialogue Flows",
-   "prompt": "The Meeting Point, Meeting of Waters, with time, word",
+   "prompt": "The Meeting Point, Two Fountains, Bashkortostan, southern Ural mountains, with time, word",
    "seed": 795583775
   },
   {
@@ -27,7 +27,7 @@
    "kind": "station",
    "locus": "ThreeShihans",
    "title": "Ancient Reef – Where Time Crystallizes",
-   "prompt": "The Ancient Reef, Toratau, Yuraktau, Kushtau, with mysterious/secret",
+   "prompt": "The Ancient Reef, Three Shihans, Bashkortostan, southern Ural mountains, with mysterious/secret",
    "seed": 1431420907
   },
   {
@@ -36,7 +36,7 @@
    "kind": "station",
    "locus": "Shulgan-Tash",
    "title": "Cave Mouth – Where Ancestors Whisper",
-   "prompt": "The Cave Mouth, Crow's Archive, with beautiful, summer, cloud",
+   "prompt": "The Cave Mouth, Shulgan-Tash, Bashkortostan, southern Ural mountains, with beautiful, summer, cloud",
    "seed": 456927596
   },
   {
@@ -45,7 +45,7 @@
    "kind": "station",
    "locus": "Yamantau",
    "title": "Summit Path – Where Danger Transforms",
-   "prompt": "The Summit Path, Anqa's Ascent, with forest, sheep, bear",
+   "prompt": "The Summit Path, Yamantau, Bashkortostan, southern Ural mountains, with forest, sheep, bear",
    "seed": 950379318
   },
   {
@@ -54,7 +54,7 @@
    "kind": "station",
    "locus": "Beloretsk",
    "title": "Iron Works – Where Matter Takes Shape",
-   "prompt": "The Iron Works, Ringdove's Forge, with construction, building, carving/woodwork pattern, craftsman/master",
+   "prompt": "The Iron Works, Beloretsk, Bashkortostan, southern Ural mountains, with construction, building, carving/woodwork pattern, craftsman/master",
    "seed": 77655358
   },
   {
@@ -63,7 +63,7 @@
    "kind": "station",
    "locus": "SevenGirls",
    "title": "Dancing Waters – Where Beauty Becomes Eternal",
-   "prompt": "The Dancing Waters, Seven Sisters in the Sky, with dance, star",
+   "prompt": "The Dancing Waters, Seven Girls, Bashkortostan, southern Ural mountains, with dance, star",
    "seed": 287717185
   },
   {
@@ -72,7 +72,7 @@
    "kind": "station",
    "locus": "Bizhbulyak",
    "title": "Village Hearth – Where Language Lives",
-   "prompt": "The Village Hearth, Ringdove's Hearth, with bee, wedding, celebration, spirit/household spirit",
+   "prompt": "The Village Hearth, Bizhbulyak, Bashkortostan, southern Ural mountains, with bee, wedding, celebration, spirit/household spirit",
    "seed": 1839908597
   },
   {
@@ -81,7 +81,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Бөркөт күҙе",
-   "prompt": "Salawat Yulayev Monument, Ufa on its high bank, the wide Ağiźel river curling below, a rider of bronze at the cliff's edge, a golden eagle level with the rider, it circles the statue once, then dives toward the square",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, Ufa on its high bank, the wide Ağiźel river curling below, a rider of bronze at the cliff's edge, a golden eagle level with the rider, it circles the statue once, then dives toward the square",
    "seed": 383339036
   },
   {
@@ -90,7 +90,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Инеү",
-   "prompt": "Salawat Yulayev Monument, a stone square with wide steps up to the monument, people gathering, a grandfather with his grandchildren, he lifts the smallest child to see the horse",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, a stone square with wide steps up to the monument, people gathering, a grandfather with his grandchildren, he lifts the smallest child to see the horse",
    "seed": 1797678165
   },
   {
@@ -99,7 +99,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Юл",
-   "prompt": "Salawat Yulayev Monument, a tree-lined walk along the cliff with benches facing the river, a student reading on a bench, she looks up from her book at the rider",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, a tree-lined walk along the cliff with benches facing the river, a student reading on a bench, she looks up from her book at the rider",
    "seed": 234554886
   },
   {
@@ -108,7 +108,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Үҙәк",
-   "prompt": "Salawat Yulayev Monument, the bronze horse rearing, the young hero Salawat raising his whip, Salawat Yulayev, poet and batyr, he reins in the horse at the very edge of the cliff",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, the bronze horse rearing, the young hero Salawat raising his whip, Salawat Yulayev, poet and batyr, he reins in the horse at the very edge of the cliff",
    "seed": 274888482
   },
   {
@@ -117,7 +117,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Яҡындан",
-   "prompt": "Salawat Yulayev Monument, the hero's sword at his side, the bridle in the horse's mouth, the granite base, your own hand on the cold granite, you touch the stone and feel how high the rider stands",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, the hero's sword at his side, the bridle in the horse's mouth, the granite base, your own hand on the cold granite, you touch the stone and feel how high the rider stands",
    "seed": 519724667
   },
   {
@@ -126,7 +126,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Күренеш",
-   "prompt": "Salawat Yulayev Monument, from the cliff: the river, the forests beyond, the whole country under a wide sky, the rider's shadow on the river, it stretches over the land like a promise of freedom and peace",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, from the cliff: the river, the forests beyond, the whole country under a wide sky, the rider's shadow on the river, it stretches over the land like a promise of freedom and peace",
    "seed": 660301431
   },
   {
@@ -135,7 +135,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Бөркөт күҙе",
-   "prompt": "Toratau shikhan, one lone cone-shaped hill rising out of flat fields and villages, a golden eagle on a warm updraft, it rises above the hill's sharp top",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, one lone cone-shaped hill rising out of flat fields and villages, a golden eagle on a warm updraft, it rises above the hill's sharp top",
    "seed": 1052848236
   },
   {
@@ -144,7 +144,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Инеү",
-   "prompt": "Toratau shikhan, a grassy trail at the foot of the hill, a hiker with a stick, she starts up the steep grassy path",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, a grassy trail at the foot of the hill, a hiker with a stick, she starts up the steep grassy path",
    "seed": 684248799
   },
   {
@@ -153,7 +153,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Юл",
-   "prompt": "Toratau shikhan, limestone rocks, wild flowers and small birds on the slope, a lizard on a rock, it darts into a crack as you pass",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, limestone rocks, wild flowers and small birds on the slope, a lizard on a rock, it darts into a crack as you pass",
    "seed": 1617436995
   },
   {
@@ -162,7 +162,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Үҙәк",
-   "prompt": "Toratau shikhan, white stone of an ancient reef, now a mountain of the geopark, a geologist with a magnifying glass, she shows you a shell turned to stone",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, white stone of an ancient reef, now a mountain of the geopark, a geologist with a magnifying glass, she shows you a shell turned to stone",
    "seed": 1565312189
   },
   {
@@ -171,7 +171,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Яҡындан",
-   "prompt": "Toratau shikhan, a small white stone and a leaf in your palm, your own hand, you hold a piece of a sea that dried up long ago",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, a small white stone and a leaf in your palm, your own hand, you hold a piece of a sea that dried up long ago",
    "seed": 351436162
   },
   {
@@ -180,7 +180,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Күренеш",
-   "prompt": "Toratau shikhan, from the top: the river Ağiźel winding below, clouds floating over the plain, two hikers sitting on the summit, they share water and watch the clouds in silence",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, from the top: the river Ağiźel winding below, clouds floating over the plain, two hikers sitting on the summit, they share water and watch the clouds in silence",
    "seed": 297415414
   },
   {
@@ -189,7 +189,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Бөркөт күҙе",
-   "prompt": "Yuraktau shikhan, a second green hill beside Toratau, a town smoking in the distance, a golden eagle between two hills, it glides from one shikhan to the other",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a second green hill beside Toratau, a town smoking in the distance, a golden eagle between two hills, it glides from one shikhan to the other",
    "seed": 1961486698
   },
   {
@@ -198,7 +198,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Инеү",
-   "prompt": "Yuraktau shikhan, a trail through birches at the hill's foot, a shepherd's dog, it runs ahead to show the way",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a trail through birches at the hill's foot, a shepherd's dog, it runs ahead to show the way",
    "seed": 290673592
   },
   {
@@ -207,7 +207,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Юл",
-   "prompt": "Yuraktau shikhan, tall grass and flowers humming with bees, a child picking flowers, she makes a crown and puts it on her head",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, tall grass and flowers humming with bees, a child picking flowers, she makes a crown and puts it on her head",
    "seed": 367186652
   },
   {
@@ -216,7 +216,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Үҙәк",
-   "prompt": "Yuraktau shikhan, the hill's rocky heart, earth and old stone under the grass, an old man sitting on the rock, he presses his palm to the warm ground",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, the hill's rocky heart, earth and old stone under the grass, an old man sitting on the rock, he presses his palm to the warm ground",
    "seed": 1732264863
   },
   {
@@ -225,7 +225,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Яҡындан",
-   "prompt": "Yuraktau shikhan, a dew-wet leaf and a cup of cold spring water, your own hand, you drink and the water tastes of stone",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, a dew-wet leaf and a cup of cold spring water, your own hand, you drink and the water tastes of stone",
    "seed": 692883876
   },
   {
@@ -234,7 +234,7 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Күренеш",
-   "prompt": "Yuraktau shikhan, from the top: blue sky, the sun over the plain, the other shikhan close by, the sun itself, it breaks through the clouds and lights both hills at once",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, from the top: blue sky, the sun over the plain, the other shikhan close by, the sun itself, it breaks through the clouds and lights both hills at once",
    "seed": 1530928877
   },
   {
@@ -243,7 +243,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Бөркөт күҙе",
-   "prompt": "Shulgan-Tash Cave, a huge stone arch in a forested cliff, a river flowing out of it, a golden eagle over the forest, it drops toward the dark mouth of the cave",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a huge stone arch in a forested cliff, a river flowing out of it, a golden eagle over the forest, it drops toward the dark mouth of the cave",
    "seed": 1187628691
   },
   {
@@ -252,7 +252,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Инеү",
-   "prompt": "Shulgan-Tash Cave, a giant arched entrance, cold air breathing out of the dark, a guide with a lamp, she lifts the lamp and says: follow me",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a giant arched entrance, cold air breathing out of the dark, a guide with a lamp, she lifts the lamp and says: follow me",
    "seed": 1987818242
   },
   {
@@ -261,7 +261,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Юл",
-   "prompt": "Shulgan-Tash Cave, an underground lake and a narrow passage of wet stone, a bat on the ceiling, it wakes and flutters past your ear",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, an underground lake and a narrow passage of wet stone, a bat on the ceiling, it wakes and flutters past your ear",
    "seed": 655139369
   },
   {
@@ -270,7 +270,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Үҙәк",
-   "prompt": "Shulgan-Tash Cave, red ochre paintings of mammoths and horses on the cave wall, an ancient painter with red hands, he blows red dust over his hand onto the stone",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, red ochre paintings of mammoths and horses on the cave wall, an ancient painter with red hands, he blows red dust over his hand onto the stone",
    "seed": 1181739047
   },
   {
@@ -279,7 +279,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Яҡындан",
-   "prompt": "Shulgan-Tash Cave, a flickering candle and a red handprint on the wall, your own hand beside the old one, you hold your hand near the ancient handprint, not touching",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a flickering candle and a red handprint on the wall, your own hand beside the old one, you hold your hand near the ancient handprint, not touching",
    "seed": 812306103
   },
   {
@@ -288,7 +288,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Күренеш",
-   "prompt": "Shulgan-Tash Cave, outside again: the night sky full of stars over the cave mouth, the first star of evening, it appears exactly above the arch: peace after the dark",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, outside again: the night sky full of stars over the cave mouth, the first star of evening, it appears exactly above the arch: peace after the dark",
    "seed": 212333643
   },
   {
@@ -297,7 +297,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Бөркөт күҙе",
-   "prompt": "The wild-hive forest of the Burzyan bee, an endless forest of pines and lime trees in the Burzyan hills, a golden eagle above the treetops, it watches bees flash in the sun below",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, an endless forest of pines and lime trees in the Burzyan hills, a golden eagle above the treetops, it watches bees flash in the sun below",
    "seed": 201260931
   },
   {
@@ -306,7 +306,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Инеү",
-   "prompt": "The wild-hive forest of the Burzyan bee, a forest trail with a rope ladder on a tall pine, a bortnik, a wild-hive beekeeper, he climbs the tree with a rope around his waist",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, a forest trail with a rope ladder on a tall pine, a bortnik, a wild-hive beekeeper, he climbs the tree with a rope around his waist",
    "seed": 1248802912
   },
   {
@@ -315,7 +315,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Юл",
-   "prompt": "The wild-hive forest of the Burzyan bee, pines, lime blossoms and a hum of wild bees, a bee on a flower, it fills its legs with yellow pollen",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, pines, lime blossoms and a hum of wild bees, a bee on a flower, it fills its legs with yellow pollen",
    "seed": 1338223664
   },
   {
@@ -324,7 +324,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Үҙәк",
-   "prompt": "The wild-hive forest of the Burzyan bee, a hollow carved high in a tree trunk, full of wild honeycomb, the bortnik at the hollow, he cuts a piece of comb and leaves most for the bees",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, a hollow carved high in a tree trunk, full of wild honeycomb, the bortnik at the hollow, he cuts a piece of comb and leaves most for the bees",
    "seed": 92497745
   },
   {
@@ -333,7 +333,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Яҡындан",
-   "prompt": "The wild-hive forest of the Burzyan bee, dark honey dripping from comb onto a green leaf, your own hand, you taste the honey and it is sharp and sweet",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, dark honey dripping from comb onto a green leaf, your own hand, you taste the honey and it is sharp and sweet",
    "seed": 99639103
   },
   {
@@ -342,7 +342,7 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Күренеш",
-   "prompt": "The wild-hive forest of the Burzyan bee, evening over the forest: birds singing, the bees going home, an old bortnik at his tree, he thanks the bees and walks home in peace",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, evening over the forest: birds singing, the bees going home, an old bortnik at his tree, he thanks the bees and walks home in peace",
    "seed": 1164553296
   },
   {
@@ -351,7 +351,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Бөркөт күҙе",
-   "prompt": "Yamantau summit, the highest peak of the Southern Urals rising above a sea of forest and cloud, a golden eagle level with the summit, it rides the cold wind over the top",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, the highest peak of the Southern Urals rising above a sea of forest and cloud, a golden eagle level with the summit, it rides the cold wind over the top",
    "seed": 1827691536
   },
   {
@@ -360,7 +360,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Инеү",
-   "prompt": "Yamantau summit, a rough trail at the tree line, the first snow underfoot, a climber tying her boots, she pulls the laces tight and looks up",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, a rough trail at the tree line, the first snow underfoot, a climber tying her boots, she pulls the laces tight and looks up",
    "seed": 147677390
   },
   {
@@ -369,7 +369,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Юл",
-   "prompt": "Yamantau summit, rocky slopes in fog, twisted pines clinging to the stone, a bear's footprint in the mud, you stop and listen to the quiet",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, rocky slopes in fog, twisted pines clinging to the stone, a bear's footprint in the mud, you stop and listen to the quiet",
    "seed": 273566073
   },
   {
@@ -378,7 +378,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Үҙәк",
-   "prompt": "Yamantau summit, the bare summit at 1,640 m, wind whistling over the stones, the wind itself, it pushes against you as you stand on the top",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, the bare summit at 1,640 m, wind whistling over the stones, the wind itself, it pushes against you as you stand on the top",
    "seed": 1236754983
   },
   {
@@ -387,7 +387,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Яҡындан",
-   "prompt": "Yamantau summit, ice crystals on a grey stone, snow in your glove, your own hand, you hold a lump of snow until it melts",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, ice crystals on a grey stone, snow in your glove, your own hand, you hold a lump of snow until it melts",
    "seed": 284616792
   },
   {
@@ -396,7 +396,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Күренеш",
-   "prompt": "Yamantau summit, from the top: ridges of the Urals running away under a huge sky, the climber at the summit, she sits, breathes, and is quiet: the mountain is at peace",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, from the top: ridges of the Urals running away under a huge sky, the climber at the summit, she sits, breathes, and is quiet: the mountain is at peace",
    "seed": 1280472422
   },
   {
@@ -405,7 +405,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Бөркөт күҙе",
-   "prompt": "South Ural Nature Reserve, forest and mountains as far as the eye can see, protected land around Yamantau, a golden eagle over the reserve, it is free to fly anywhere here",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, forest and mountains as far as the eye can see, protected land around Yamantau, a golden eagle over the reserve, it is free to fly anywhere here",
    "seed": 1507532897
   },
   {
@@ -414,7 +414,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Инеү",
-   "prompt": "South Ural Nature Reserve, a wooden gate and a ranger's hut at the edge of the reserve, a ranger in a green coat, she checks your pass and smiles",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, a wooden gate and a ranger's hut at the edge of the reserve, a ranger in a green coat, she checks your pass and smiles",
    "seed": 1228101512
   },
   {
@@ -423,7 +423,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Юл",
-   "prompt": "South Ural Nature Reserve, pines and white birches, birdsong all around, a woodpecker on a birch, it knocks on the white bark",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, pines and white birches, birdsong all around, a woodpecker on a birch, it knocks on the white bark",
    "seed": 717469796
   },
   {
@@ -432,7 +432,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Үҙәк",
-   "prompt": "South Ural Nature Reserve, a clear mountain lake in the middle of the forest, a deer at the water, it drinks and lifts its head",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, a clear mountain lake in the middle of the forest, a deer at the water, it drinks and lifts its head",
    "seed": 1965395462
   },
   {
@@ -441,7 +441,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Яҡындан",
-   "prompt": "South Ural Nature Reserve, a birch leaf floating on the water, a pebble on the shore, your own hand, you skip the pebble across the lake",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, a birch leaf floating on the water, a pebble on the shore, your own hand, you skip the pebble across the lake",
    "seed": 1375643504
   },
   {
@@ -450,7 +450,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Күренеш",
-   "prompt": "South Ural Nature Reserve, from a cliff: the lake below, clouds over the mountains, the ranger beside you, she says the land is protected so it can stay at peace",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, from a cliff: the lake below, clouds over the mountains, the ranger beside you, she says the land is protected so it can stay at peace",
    "seed": 1883610940
   },
   {
@@ -459,7 +459,7 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Бөркөт күҙе",
-   "prompt": "Iremel mountain, a broad bald mountain above taiga forest, the iron town of Beloretsk nearby, a golden eagle over the stone field, it circles above the flat top",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a broad bald mountain above taiga forest, the iron town of Beloretsk nearby, a golden eagle over the stone field, it circles above the flat top",
    "seed": 1373953155
   },
   {
@@ -468,7 +468,7 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Инеү",
-   "prompt": "Iremel mountain, a trail into the forest at the mountain's foot, patches of snow, a hiker with a backpack, he steps onto the first boulder",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a trail into the forest at the mountain's foot, patches of snow, a hiker with a backpack, he steps onto the first boulder",
    "seed": 244333405
   },
   {
@@ -477,7 +477,7 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Юл",
-   "prompt": "Iremel mountain, fields of grey boulders and fog, mountain grass between the stones, a small bird on a grey stone, it sings once and flies",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, fields of grey boulders and fog, mountain grass between the stones, a small bird on a grey stone, it sings once and flies",
    "seed": 1727574968
   },
   {
@@ -486,7 +486,7 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Үҙәк",
-   "prompt": "Iremel mountain, the windy summit at 1,589 m, the wind, it blows your hat off and you laugh",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, the windy summit at 1,589 m, the wind, it blows your hat off and you laugh",
    "seed": 1220463759
   },
   {
@@ -495,7 +495,7 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Яҡындан",
-   "prompt": "Iremel mountain, a piece of iron ore and an old blacksmith's hammer, a blacksmith from Beloretsk, he taps the iron and it rings",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a piece of iron ore and an old blacksmith's hammer, a blacksmith from Beloretsk, he taps the iron and it rings",
    "seed": 32441604
   },
   {
@@ -504,7 +504,7 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Күренеш",
-   "prompt": "Iremel mountain, from the top: mountains and sky, no sound but wind, the blacksmith resting, he puts down the hammer: work done, peace",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, from the top: mountains and sky, no sound but wind, the blacksmith resting, he puts down the hammer: work done, peace",
    "seed": 1351592277
   },
   {
@@ -513,7 +513,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Бөркөт күҙе",
-   "prompt": "A kurai maker's workshop, an old wooden house on an Ufa street, music drifting out of the window, a golden eagle on the roof, it tilts its head to listen",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, an old wooden house on an Ufa street, music drifting out of the window, a golden eagle on the roof, it tilts its head to listen",
    "seed": 1069539184
   },
   {
@@ -522,7 +522,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Инеү",
-   "prompt": "A kurai maker's workshop, a low workshop door, dried kurai stems leaning against the wall, a kurai player at the door, he invites you in with a nod",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, a low workshop door, dried kurai stems leaning against the wall, a kurai player at the door, he invites you in with a nod",
    "seed": 1864132203
   },
   {
@@ -531,7 +531,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Юл",
-   "prompt": "A kurai maker's workshop, bundles of dried meadow stems and a workbench, the maker with a knife, he measures a stem against his hand",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, bundles of dried meadow stems and a workbench, the maker with a knife, he measures a stem against his hand",
    "seed": 970327030
   },
   {
@@ -540,7 +540,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Үҙәк",
-   "prompt": "A kurai maker's workshop, one note of the kurai filling the room, then a deep second voice under it, the player, he plays and hums two notes at once",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, one note of the kurai filling the room, then a deep second voice under it, the player, he plays and hums two notes at once",
    "seed": 1251879876
   },
   {
@@ -549,7 +549,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Яҡындан",
-   "prompt": "A kurai maker's workshop, the hollow stem with five holes, fingers on the holes, your own fingers, you cover the holes and blow your first note",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, the hollow stem with five holes, fingers on the holes, your own fingers, you cover the holes and blow your first note",
    "seed": 1069178143
   },
   {
@@ -558,7 +558,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Күренеш",
-   "prompt": "A kurai maker's workshop, a stage in a hall, people listening in silence, the player alone on stage, the last note fades into peace",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, a stage in a hall, people listening in silence, the player alone on stage, the last note fades into peace",
    "seed": 1794363904
   },
   {
@@ -567,7 +567,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Бөркөт күҙе",
-   "prompt": "National Museum: silver and coral ornaments, a grand museum building in the centre of Ufa, a golden eagle on the museum roof, it looks down at visitors on the steps",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, a grand museum building in the centre of Ufa, a golden eagle on the museum roof, it looks down at visitors on the steps",
    "seed": 244937441
   },
   {
@@ -576,7 +576,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Инеү",
-   "prompt": "National Museum: silver and coral ornaments, heavy doors and marble stairs, a guard with keys, he opens the hall of folk art",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, heavy doors and marble stairs, a guard with keys, he opens the hall of folk art",
    "seed": 22819966
   },
   {
@@ -585,7 +585,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Юл",
-   "prompt": "National Museum: silver and coral ornaments, glass cases of festive dresses and shawls, a mannequin in a red dress, its silver coins catch the light as you pass",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, glass cases of festive dresses and shawls, a mannequin in a red dress, its silver coins catch the light as you pass",
    "seed": 1936189325
   },
   {
@@ -594,7 +594,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Үҙәк",
-   "prompt": "National Museum: silver and coral ornaments, a woman's breast ornament covered in silver coins and red coral, a bride from long ago, she turns, and the coins ring softly",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, a woman's breast ornament covered in silver coins and red coral, a bride from long ago, she turns, and the coins ring softly",
    "seed": 1719168728
   },
   {
@@ -603,7 +603,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Яҡындан",
-   "prompt": "National Museum: silver and coral ornaments, one silver coin and one coral bead, your own eye at the glass, you count the tiny beads and lose count",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, one silver coin and one coral bead, your own eye at the glass, you count the tiny beads and lose count",
    "seed": 812319086
   },
   {
@@ -612,7 +612,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Күренеш",
-   "prompt": "National Museum: silver and coral ornaments, the whole hall at once: the art of a people, a family looking together, the grandmother tells the children whose work this is; peace",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, the whole hall at once: the art of a people, a family looking together, the grandmother tells the children whose work this is; peace",
    "seed": 765524156
   },
   {
@@ -621,7 +621,7 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Бөркөт күҙе",
-   "prompt": "A felt yurt, a white felt yurt on a green summer pasture by a stream, a golden eagle over the pasture, it circles the smoke rising from the yurt",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a white felt yurt on a green summer pasture by a stream, a golden eagle over the pasture, it circles the smoke rising from the yurt",
    "seed": 543818276
   },
   {
@@ -630,7 +630,7 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Инеү",
-   "prompt": "A felt yurt, a small wooden door in the felt wall, the host, she lifts the door flap and welcomes you",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a small wooden door in the felt wall, the host, she lifts the door flap and welcomes you",
    "seed": 1366929170
   },
   {
@@ -639,7 +639,7 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Юл",
-   "prompt": "A felt yurt, sheep grazing around the yurt, hay drying in the sun, a boy with a stick, he herds the sheep away from the door",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, sheep grazing around the yurt, hay drying in the sun, a boy with a stick, he herds the sheep away from the door",
    "seed": 1783683361
   },
   {
@@ -648,7 +648,7 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Үҙәк",
-   "prompt": "A felt yurt, a fire in the hearth at the centre, a cauldron bubbling, the host at the hearth, she stirs the cauldron and the smell fills the yurt",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a fire in the hearth at the centre, a cauldron bubbling, the host at the hearth, she stirs the cauldron and the smell fills the yurt",
    "seed": 9878128
   },
   {
@@ -657,7 +657,7 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Яҡындан",
-   "prompt": "A felt yurt, a bowl of koumiss and a cup of tea on a woven rug, your own hand, you take the bowl with both hands, as guests do",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, a bowl of koumiss and a cup of tea on a woven rug, your own hand, you take the bowl with both hands, as guests do",
    "seed": 187370530
   },
   {
@@ -666,7 +666,7 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Күренеш",
-   "prompt": "A felt yurt, from the door at evening: clouds over the steppe, the herd at rest, the family on the rug, they drink tea together in quiet peace",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, from the door at evening: clouds over the steppe, the herd at rest, the family on the rug, they drink tea together in quiet peace",
    "seed": 1715530948
   },
   {
@@ -675,7 +675,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Бөркөт күҙе",
-   "prompt": "The Ural range of the Ural-batyr epic, the long Ural range, said to be the resting place of the hero Ural, a golden eagle along the ridge, it flies the whole length of the mountains",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the long Ural range, said to be the resting place of the hero Ural, a golden eagle along the ridge, it flies the whole length of the mountains",
    "seed": 1518570326
   },
   {
@@ -684,7 +684,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Инеү",
-   "prompt": "The Ural range of the Ural-batyr epic, a fire in the evening, a storyteller with a kurai, the sesen, he plays one note and begins the epic",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, a fire in the evening, a storyteller with a kurai, the sesen, he plays one note and begins the epic",
    "seed": 334997198
   },
   {
@@ -693,7 +693,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Юл",
-   "prompt": "The Ural range of the Ural-batyr epic, stone serpents and dragons from the story, guarding the way, a stone dragon, it opens one eye as you pass",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, stone serpents and dragons from the story, guarding the way, a stone dragon, it opens one eye as you pass",
    "seed": 523853713
   },
   {
@@ -702,7 +702,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Үҙәк",
-   "prompt": "The Ural range of the Ural-batyr epic, the hero Ural with his sword and horse, Ural-batyr, he raises the sword against death itself",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the hero Ural with his sword and horse, Ural-batyr, he raises the sword against death itself",
    "seed": 1626227647
   },
   {
@@ -711,7 +711,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Яҡындан",
-   "prompt": "The Ural range of the Ural-batyr epic, the spring of life: one cup of clear water, the hero's hand, he pours the water out on the earth instead of drinking, so all may live",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the spring of life: one cup of clear water, the hero's hand, he pours the water out on the earth instead of drinking, so all may live",
    "seed": 132697889
   },
   {
@@ -720,7 +720,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Күренеш",
-   "prompt": "The Ural range of the Ural-batyr epic, the people around the fire listening to the end of the epic, the sesen, he ends the story and the people sit in peace",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the people around the fire listening to the end of the epic, the sesen, he ends the story and the people sit in peace",
    "seed": 1661496956
   },
   {
@@ -729,7 +729,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Өфө-Арена · Бөркөт күҙе",
-   "prompt": "the Ufa Arena, a round silver arena on Lenin Street seen from high above, snow on the roofs of Ufa around it, a golden eagle circling over the roof, the eagle tips one wing and points you down to the square",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a round silver arena on Lenin Street seen from high above, snow on the roofs of Ufa around it, a golden eagle circling over the roof, the eagle tips one wing and points you down to the square",
    "seed": 660017520
   },
   {
@@ -738,7 +738,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Өфө-Арена · Инеү",
-   "prompt": "the Ufa Arena, glass doors under a big sign, a line of fans in green scarves, a ticket-checker in a fur hat, she tears your ticket in half and the doors swing open",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, glass doors under a big sign, a line of fans in green scarves, a ticket-checker in a fur hat, she tears your ticket in half and the doors swing open",
    "seed": 206954314
   },
   {
@@ -747,7 +747,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Өфө-Арена · Юл",
-   "prompt": "the Ufa Arena, long stairs up to the seats, flags hanging overhead, the roar coming through the walls, a drummer on the stairs, he beats the drum, and the whole stairwell answers",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, long stairs up to the seats, flags hanging overhead, the roar coming through the walls, a drummer on the stairs, he beats the drum, and the whole stairwell answers",
    "seed": 87252561
   },
   {
@@ -756,7 +756,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Өфө-Арена · Үҙәк",
-   "prompt": "the Ufa Arena, white ice under bright lights, two teams on the face-off circle, a referee holding the puck high, he drops the puck and the game explodes",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, white ice under bright lights, two teams on the face-off circle, a referee holding the puck high, he drops the puck and the game explodes",
    "seed": 609585304
   },
   {
@@ -765,7 +765,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Өфө-Арена · Яҡындан",
-   "prompt": "the Ufa Arena, a hockey stick, a helmet and a pair of mittens on a bench, a child in a too-big helmet, the child pulls on mittens and grips the stick with both hands",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a hockey stick, a helmet and a pair of mittens on a bench, a child in a too-big helmet, the child pulls on mittens and grips the stick with both hands",
    "seed": 1093514229
   },
   {
@@ -774,7 +774,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Өфө-Арена · Күренеш",
-   "prompt": "the Ufa Arena, from the top row: the whole crowd standing, singing, the ice gleaming, an old fan and a young fan side by side, they hug after the final whistle: joy, then quiet peace",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, from the top row: the whole crowd standing, singing, the ice gleaming, an old fan and a young fan side by side, they hug after the final whistle: joy, then quiet peace",
    "seed": 1050567114
   },
   {
@@ -783,7 +783,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Башҡорт дәүләт университеты · Бөркөт күҙе",
-   "prompt": "Bashkir State University, a long university building on Zaki Validi Street among Ufa's trees and courtyards, a golden eagle on the roof, it spreads its wings over the whole campus",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a long university building on Zaki Validi Street among Ufa's trees and courtyards, a golden eagle on the roof, it spreads its wings over the whole campus",
    "seed": 1886354623
   },
   {
@@ -792,7 +792,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Башҡорт дәүләт университеты · Инеү",
-   "prompt": "Bashkir State University, tall front doors, wide stone stairs, students hurrying up with bags, a first-year student, she runs up the stairs two at a time, late for class",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, tall front doors, wide stone stairs, students hurrying up with bags, a first-year student, she runs up the stairs two at a time, late for class",
    "seed": 322568949
   },
   {
@@ -801,7 +801,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Башҡорт дәүләт университеты · Юл",
-   "prompt": "Bashkir State University, a corridor lined with classroom doors; the library's quiet reading hall, a teacher with a stack of books, he opens a door and the lesson begins",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a corridor lined with classroom doors; the library's quiet reading hall, a teacher with a stack of books, he opens a door and the lesson begins",
    "seed": 25035570
   },
   {
@@ -810,7 +810,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Башҡорт дәүләт университеты · Үҙәк",
-   "prompt": "Bashkir State University, a lecture hall: a blackboard of words in Bashkir, rows of open books, a scholar holding up one glowing book, knowledge pours out of the book like light",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a lecture hall: a blackboard of words in Bashkir, rows of open books, a scholar holding up one glowing book, knowledge pours out of the book like light",
    "seed": 25476335
   },
   {
@@ -819,7 +819,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Башҡорт дәүләт университеты · Яҡындан",
-   "prompt": "Bashkir State University, a desk with one pencil and an open notebook, your own hand, you write your first Bashkir sentence in the notebook",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a desk with one pencil and an open notebook, your own hand, you write your first Bashkir sentence in the notebook",
    "seed": 791633618
   },
   {
@@ -828,7 +828,7 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Башҡорт дәүләт университеты · Күренеш",
-   "prompt": "Bashkir State University, from the top floor window: young people crossing the courtyard into the future, a graduate in a cap, she throws the cap high and it lands as a dove of peace",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, from the top floor window: young people crossing the courtyard into the future, a graduate in a cap, she throws the cap high and it lands as a dove of peace",
    "seed": 1176369763
   },
   {
@@ -837,7 +837,7 @@
    "kind": "station",
    "locus": "Landmarks",
    "title": "Кол Шәриф – Kul Sharif Mosque",
-   "prompt": "Kul Sharif Mosque, Landmarks, with mosque, enter, go in, Kazan",
+   "prompt": "Kul Sharif Mosque, Kazan, Tatarstan, on the Volga, a white mosque with blue domes and four tall minarets inside the white walls of the Kazan Kremlin, a family walking up to the gate",
    "seed": 1916592598
   },
   {
@@ -846,7 +846,7 @@
    "kind": "station",
    "locus": "Landmarks",
    "title": "Сөембикә манарасы – Söyembikä Tower",
-   "prompt": "Söyembikä Tower, Landmarks, with tower, minaret, kalfak, grandmother",
+   "prompt": "Söyembikä Tower, Kazan, Tatarstan, on the Volga, a red brick leaning tower of seven tiers with a green spire, beside the Kazan Kremlin walls, pigeons on the steps",
    "seed": 1337519758
   },
   {
@@ -855,7 +855,7 @@
    "kind": "station",
    "locus": "Landmarks",
    "title": "Бауман урамы – Bauman Street",
-   "prompt": "Bauman Street, Landmarks, with street, store, shop, to go / to ride",
+   "prompt": "Bauman Street, Kazan, Tatarstan, on the Volga, a busy pedestrian street of old pastel buildings with a bronze carriage statue, people strolling, street musician playing",
    "seed": 1776529524
   },
   {
@@ -864,7 +864,7 @@
    "kind": "station",
    "locus": "CivicPlaces",
    "title": "Лекция залы – The Lecture Hall",
-   "prompt": "The Lecture Hall, Civic places, with language, tongue, memory, a people, the folk",
+   "prompt": "The Lecture Hall, Kazan, Tatarstan, on the Volga, with language, tongue, memory, a people, the folk",
    "seed": 1606893582
   },
   {
@@ -873,7 +873,7 @@
    "kind": "station",
    "locus": "CivicPlaces",
    "title": "Китапханә – The Library",
-   "prompt": "The Library, Civic places, with book, writer, story",
+   "prompt": "The Library, Kazan, Tatarstan, on the Volga, with book, writer, story",
    "seed": 786013809
   },
   {
@@ -882,7 +882,7 @@
    "kind": "station",
    "locus": "People",
    "title": "Гаилә учагы – The Family Hearth",
-   "prompt": "The Family Hearth, People, with grandfather, grandmother, father",
+   "prompt": "The Family Hearth, Kazan, Tatarstan, on the Volga, with grandfather, grandmother, father",
    "seed": 951016272
   },
   {
@@ -891,7 +891,7 @@
    "kind": "station",
    "locus": "People",
    "title": "Дуслык бүлмәсе – The Friendship Room",
-   "prompt": "The Friendship Room, People, with friend, gift, day",
+   "prompt": "The Friendship Room, Kazan, Tatarstan, on the Volga, with friend, gift, day",
    "seed": 1181947592
   },
   {
@@ -900,7 +900,7 @@
    "kind": "station",
    "locus": "Emotion",
    "title": "Йөрәк бүлмәсе – The Heart Room",
-   "prompt": "The Heart Room, Emotion, with heart, love, miss, long for",
+   "prompt": "The Heart Room, Kazan, Tatarstan, on the Volga, with heart, love, miss, long for",
    "seed": 1853344363
   },
   {
@@ -909,7 +909,7 @@
    "kind": "station",
    "locus": "Emotion",
    "title": "Баш бүлмәсе – The Head Room",
-   "prompt": "The Head Room, Emotion, with head",
+   "prompt": "The Head Room, Kazan, Tatarstan, on the Volga, with head",
    "seed": 314342215
   },
   {
@@ -918,7 +918,7 @@
    "kind": "station",
    "locus": "CitiesWater",
    "title": "Уфа капкасы – The Ufa Gate",
-   "prompt": "The Ufa Gate, Cities & water, with Ufa, house, home, sell",
+   "prompt": "The Ufa Gate, Kazan, Tatarstan, on the Volga, with Ufa, house, home, sell",
    "seed": 1743373043
   },
   {
@@ -927,7 +927,7 @@
    "kind": "station",
    "locus": "CitiesWater",
    "title": "Салават Юлаев һәйкәле – Salavat Yulaev Monument (Ufa)",
-   "prompt": "Salavat Yulaev Monument, Cities & water, with to go / to ride, horse",
+   "prompt": "Salavat Yulaev Monument, Kazan, Tatarstan, on the Volga, a bronze horseman on a high cliff above a wide river, wind in the horse's mane",
    "seed": 1134818358
   },
   {
@@ -936,7 +936,7 @@
    "kind": "station",
    "locus": "Body",
    "title": "Тән – The Body",
-   "prompt": "The Body, Body, with head, eye, ear",
+   "prompt": "The Body, Kazan, Tatarstan, on the Volga, with head, eye, ear",
    "seed": 1001599047
   },
   {
@@ -945,7 +945,7 @@
    "kind": "station",
    "locus": "Direction",
    "title": "Юл чаты – The Crossroads",
-   "prompt": "The Crossroads, Direction, with right, left, straight",
+   "prompt": "The Crossroads, Kazan, Tatarstan, on the Volga, with right, left, straight",
    "seed": 810126807
   },
   {
@@ -954,7 +954,7 @@
    "kind": "station",
    "locus": "Time",
    "title": "Киләчәк тәрәзәсе – The Window of the Future",
-   "prompt": "The Window of the Future, Time, with be, become, to go / to ride, come",
+   "prompt": "The Window of the Future, Kazan, Tatarstan, on the Volga, with be, become, to go / to ride, come",
    "seed": 896376472
   },
   {
@@ -963,7 +963,7 @@
    "kind": "station",
    "locus": "Time",
    "title": "Максат бүлмәсе – The Goals Room",
-   "prompt": "The Goals Room, Time, with try, make an effort, work, do, account",
+   "prompt": "The Goals Room, Kazan, Tatarstan, on the Volga, with try, make an effort, work, do, account",
    "seed": 1574228273
   },
   {
@@ -972,7 +972,7 @@
    "kind": "station",
    "locus": "Time",
    "title": "Вакыт юлы – The Road of Time",
-   "prompt": "The Road of Time, Time, with day, week, month",
+   "prompt": "The Road of Time, Kazan, Tatarstan, on the Volga, with day, week, month",
    "seed": 1032970630
   },
   {
@@ -981,7 +981,7 @@
    "kind": "station",
    "locus": "Time",
    "title": "Календарь бүлмәсе – The Calendar Room",
-   "prompt": "The Calendar Room, Time, with Monday, Tuesday, Wednesday",
+   "prompt": "The Calendar Room, Kazan, Tatarstan, on the Volga, with Monday, Tuesday, Wednesday",
    "seed": 408403649
   },
   {
@@ -990,7 +990,7 @@
    "kind": "station",
    "locus": "Grammar",
    "title": "Сорау почмагы – The Question Corner",
-   "prompt": "The Question Corner, Grammar",
+   "prompt": "The Question Corner, Kazan, Tatarstan, on the Volga",
    "seed": 1112951817
   },
   {
@@ -999,7 +999,7 @@
    "kind": "station",
    "locus": "Grammar",
    "title": "Бәйләгечләр почмагы – The Connector Corner",
-   "prompt": "The Connector Corner, Grammar",
+   "prompt": "The Connector Corner, Kazan, Tatarstan, on the Volga",
    "seed": 1504834385
   },
   {
@@ -1008,7 +1008,7 @@
    "kind": "station",
    "locus": "Grammar",
    "title": "Сорау сүзләре – The Question Words Room",
-   "prompt": "The Question Words Room, Grammar",
+   "prompt": "The Question Words Room, Kazan, Tatarstan, on the Volga",
    "seed": 1842605837
   },
   {
@@ -1017,7 +1017,7 @@
    "kind": "station",
    "locus": "Health",
    "title": "Даруханә – The Pharmacy",
-   "prompt": "The Pharmacy, Health, with pharmacy, medicine, stomach",
+   "prompt": "The Pharmacy, Kazan, Tatarstan, on the Volga, with pharmacy, medicine, stomach",
    "seed": 180204995
   },
   {
@@ -1026,7 +1026,7 @@
    "kind": "station",
    "locus": "Health",
    "title": "Симптомнар бүлмәсе – The Symptoms Room",
-   "prompt": "The Symptoms Room, Health, with head, tooth, stomach",
+   "prompt": "The Symptoms Room, Kazan, Tatarstan, on the Volga, with head, tooth, stomach",
    "seed": 1592502739
   },
   {
@@ -1035,7 +1035,7 @@
    "kind": "station",
    "locus": "Health",
    "title": "Тазару бүлмәсе – The Getting-Healthy Room",
-   "prompt": "The Getting-Healthy Room, Health, with body, body, figure, healthy, strong",
+   "prompt": "The Getting-Healthy Room, Kazan, Tatarstan, on the Volga, with body, body, figure, healthy, strong",
    "seed": 676080063
   },
   {
@@ -1044,7 +1044,7 @@
    "kind": "station",
    "locus": "Nature",
    "title": "Көн торышы бүлмәсе – The Weather Room",
-   "prompt": "The Weather Room, Nature, with snow, warm, August",
+   "prompt": "The Weather Room, Kazan, Tatarstan, on the Volga, with snow, warm, August",
    "seed": 1751295088
   },
   {
@@ -1053,7 +1053,7 @@
    "kind": "station",
    "locus": "Nature",
    "title": "Урман бүлмәсе – The Forest Room",
-   "prompt": "The Forest Room, Nature, with forest, hiking, ask",
+   "prompt": "The Forest Room, Kazan, Tatarstan, on the Volga, with forest, hiking, ask",
    "seed": 18041138
   },
   {
@@ -1062,7 +1062,7 @@
    "kind": "station",
    "locus": "Family",
    "title": "Рөхсәт бүлмәсе – The Permission Room",
-   "prompt": "The Permission Room, Family, with permission, do, make, listen",
+   "prompt": "The Permission Room, Kazan, Tatarstan, on the Volga, with permission, do, make, listen",
    "seed": 1161994897
   },
   {
@@ -1071,7 +1071,7 @@
    "kind": "station",
    "locus": "UseCases",
    "title": "Чәй табыны – The Çäy Table",
-   "prompt": "The Çäy Table, Use cases, with tea, honey, çäk-çäk",
+   "prompt": "The Çäy Table, Kazan, Tatarstan, on the Volga, a low table with a samovar, small glasses of tea, chak-chak honey sweets and round pies, a grandmother pouring tea",
    "seed": 1186824163
   },
   {
@@ -1080,7 +1080,7 @@
    "kind": "station",
    "locus": "UseCases",
    "title": "Базар – The Market",
-   "prompt": "The Market, Use cases, with money, ruble, price",
+   "prompt": "The Market, Kazan, Tatarstan, on the Volga, a covered market hall, stalls of honey, horse sausage, dried fruit and bread, a seller weighing apples",
    "seed": 1537272053
   },
   {
@@ -1089,7 +1089,7 @@
    "kind": "station",
    "locus": "UseCases",
    "title": "Ашханә – The Canteen",
-   "prompt": "The Canteen, Use cases, with soup, meal, meat, bread",
+   "prompt": "The Canteen, Kazan, Tatarstan, on the Volga, a simple canteen with steaming bowls of noodle soup and triangular pies on trays, students eating together",
    "seed": 1903755724
   },
   {
@@ -1098,7 +1098,7 @@
    "kind": "station",
    "locus": "UseCases",
    "title": "Уфа поезды – The Ufa Train",
-   "prompt": "The Ufa Train, Use cases, with train, train station, ticket",
+   "prompt": "The Ufa Train, Kazan, Tatarstan, on the Volga, a long train at a station platform at dawn, a traveller with a small suitcase waving goodbye",
    "seed": 1990974232
   },
   {
@@ -1107,7 +1107,7 @@
    "kind": "station",
    "locus": "UseCases",
    "title": "Сөйләшү капкасы – The Conversation Gate",
-   "prompt": "The Conversation Gate, Use cases, with tennis, music, song",
+   "prompt": "The Conversation Gate, Kazan, Tatarstan, on the Volga, with tennis, music, song",
    "seed": 1100976836
   },
   {
@@ -1116,7 +1116,7 @@
    "kind": "station",
    "locus": "Description",
    "title": "Төсләр бүлмәсе – The Color Room",
-   "prompt": "The Color Room, Description, with white, black, red",
+   "prompt": "The Color Room, Kazan, Tatarstan, on the Volga, with white, black, red",
    "seed": 850355209
   },
   {
@@ -1125,7 +1125,7 @@
    "kind": "station",
    "locus": "Description",
    "title": "Өй эче – Inside the House",
-   "prompt": "Inside the House, Description, with room, table, chair",
+   "prompt": "Inside the House, Kazan, Tatarstan, on the Volga, with room, table, chair",
    "seed": 1811388429
   },
   {
@@ -1134,7 +1134,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Бөркет күзе",
-   "prompt": "Kazan Kremlin, white walls and towers on a hill above the Kazanka and the Volga, the blue domes and four minarets of a great mosque inside, a golden eagle over the white walls, it circles the leaning tower and lands on a minaret",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, white walls and towers on a hill above the Kazanka and the Volga, the blue domes and four minarets of a great mosque inside, a golden eagle over the white walls, it circles the leaning tower and lands on a minaret",
    "seed": 1233139584
   },
   {
@@ -1143,7 +1143,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Керү",
-   "prompt": "Kazan Kremlin, a white stone gate tower, its clock above the arch, a guard at the gate, he steps aside and the gate opens onto the Kremlin",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a white stone gate tower, its clock above the arch, a guard at the gate, he steps aside and the gate opens onto the Kremlin",
    "seed": 1140489628
   },
   {
@@ -1152,7 +1152,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Юл",
-   "prompt": "Kazan Kremlin, a street inside the walls, trees and pigeons, old buildings, a pigeon on the path, it walks ahead of you like a guide",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a street inside the walls, trees and pigeons, old buildings, a pigeon on the path, it walks ahead of you like a guide",
    "seed": 1843713042
   },
   {
@@ -1161,7 +1161,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Үзәк",
-   "prompt": "Kazan Kremlin, the Qol Şärif mosque, white with turquoise domes and tall minarets, an imam in the courtyard, he lifts his hands and the call to prayer rises",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, the Qol Şärif mosque, white with turquoise domes and tall minarets, an imam in the courtyard, he lifts his hands and the call to prayer rises",
    "seed": 1640378722
   },
   {
@@ -1170,7 +1170,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Якыннан",
-   "prompt": "Kazan Kremlin, a carved white stone and a gold crescent on top of a minaret, your own hand on the warm stone, you trace the old carving with one finger",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a carved white stone and a gold crescent on top of a minaret, your own hand on the warm stone, you trace the old carving with one finger",
    "seed": 1755912378
   },
   {
@@ -1179,7 +1179,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Күренеш",
-   "prompt": "Kazan Kremlin, from the wall: the river, the city, mosque and cathedral side by side, the people of Kazan walking below, they pass each other in peace",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, from the wall: the river, the city, mosque and cathedral side by side, the people of Kazan walking below, they pass each other in peace",
    "seed": 559784490
   },
   {
@@ -1188,7 +1188,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Бөркет күзе",
-   "prompt": "Old Tatar Quarter, a quarter of colourful wooden houses and old mosques on the shore of Lake Kaban, a golden eagle above the lake, it skims the water and rises over the rooftops",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a quarter of colourful wooden houses and old mosques on the shore of Lake Kaban, a golden eagle above the lake, it skims the water and rises over the rooftops",
    "seed": 1727220092
   },
   {
@@ -1197,7 +1197,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Керү",
-   "prompt": "Old Tatar Quarter, a narrow street of carved wooden houses with green gates, an old woman at her gate, she waves you in for tea",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a narrow street of carved wooden houses with green gates, an old woman at her gate, she waves you in for tea",
    "seed": 125719789
   },
   {
@@ -1206,7 +1206,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Юл",
-   "prompt": "Old Tatar Quarter, trees, wooden houses painted blue and green, birds on the fences, a cat on a windowsill, it watches you pass with half-closed eyes",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, trees, wooden houses painted blue and green, birds on the fences, a cat on a windowsill, it watches you pass with half-closed eyes",
    "seed": 696021809
   },
   {
@@ -1215,7 +1215,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Үзәк",
-   "prompt": "Old Tatar Quarter, the Märcani mosque, the first stone mosque of the quarter, Şihabetdin Märcani, the scholar, he opens a book in the mosque's library",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, the Märcani mosque, the first stone mosque of the quarter, Şihabetdin Märcani, the scholar, he opens a book in the mosque's library",
    "seed": 32452316
   },
   {
@@ -1224,7 +1224,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Якыннан",
-   "prompt": "Old Tatar Quarter, a carved wooden window frame with flowers painted on it, your own hand on the wooden door, you knock twice and a voice says кер",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a carved wooden window frame with flowers painted on it, your own hand on the wooden door, you knock twice and a voice says кер",
    "seed": 633888888
   },
   {
@@ -1233,7 +1233,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Күренеш",
-   "prompt": "Old Tatar Quarter, sunset over Lake Kaban, a garden full of flowers, a family in the garden, they sit in the evening light in peace",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, sunset over Lake Kaban, a garden full of flowers, a family in the garden, they sit in the evening light in peace",
    "seed": 725643367
   },
   {
@@ -1242,7 +1242,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Бөркет күзе",
-   "prompt": "Bolgar, ancient white ruins on the green bank of the wide Volga, a golden eagle over the river, it follows the Volga to the old city",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, ancient white ruins on the green bank of the wide Volga, a golden eagle over the river, it follows the Volga to the old city",
    "seed": 1530354040
   },
   {
@@ -1251,7 +1251,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Керү",
-   "prompt": "Bolgar, the stone gateway to the ancient city of the Volga Bulgars, a guide with a map, she points to the year 922 carved on a stone",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, the stone gateway to the ancient city of the Volga Bulgars, a guide with a map, she points to the year 922 carved on a stone",
    "seed": 1505944820
   },
   {
@@ -1260,7 +1260,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Юл",
-   "prompt": "Bolgar, a path between old stone ruins and green grass, a lark singing over the grass, it rises straight up into the sky",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, a path between old stone ruins and green grass, a lark singing over the grass, it rises straight up into the sky",
    "seed": 138458889
   },
   {
@@ -1269,7 +1269,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Үзәк",
-   "prompt": "Bolgar, the White Mosque and the old minaret, where Islam was accepted in 922, Ibn Fadlan, the traveller from Baghdad, he writes in his notebook what he sees",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, the White Mosque and the old minaret, where Islam was accepted in 922, Ibn Fadlan, the traveller from Baghdad, he writes in his notebook what he sees",
    "seed": 119316947
   },
   {
@@ -1278,7 +1278,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Якыннан",
-   "prompt": "Bolgar, an old stone with Arabic letters and a big Quran on a stand, your own hand, you turn one huge page very carefully",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, an old stone with Arabic letters and a big Quran on a stand, your own hand, you turn one huge page very carefully",
    "seed": 561827223
   },
   {
@@ -1287,7 +1287,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Күренеш",
-   "prompt": "Bolgar, from the high bank: the Volga, flat and silver, all the way to the horizon, people of many faiths at the river, they look at the same water in peace",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, from the high bank: the Volga, flat and silver, all the way to the horizon, people of many faiths at the river, they look at the same water in peace",
    "seed": 158678315
   },
   {
@@ -1296,7 +1296,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Бөркет күзе",
-   "prompt": "Sviyazhsk island, a small green island town with white churches where three rivers meet, a golden eagle over the water, it circles the island once",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, a small green island town with white churches where three rivers meet, a golden eagle over the water, it circles the island once",
    "seed": 1867730546
   },
   {
@@ -1305,7 +1305,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Керү",
-   "prompt": "Sviyazhsk island, a long road on a dam across the water to the island, a cyclist on the dam, he rings his bell and rides onto the island",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, a long road on a dam across the water to the island, a cyclist on the dam, he rings his bell and rides onto the island",
    "seed": 984237478
   },
   {
@@ -1314,7 +1314,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Юл",
-   "prompt": "Sviyazhsk island, trees and flowers along a quiet lane, birds in the bushes, a monk sweeping the path, he sweeps slowly and nods to you",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, trees and flowers along a quiet lane, birds in the bushes, a monk sweeping the path, he sweeps slowly and nods to you",
    "seed": 526828560
   },
   {
@@ -1323,7 +1323,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Үзәк",
-   "prompt": "Sviyazhsk island, the river all around the island, water on every side, a fisherman in a boat, he casts his net into the calm water",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, the river all around the island, water on every side, a fisherman in a boat, he casts his net into the calm water",
    "seed": 1519257204
   },
   {
@@ -1332,7 +1332,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Якыннан",
-   "prompt": "Sviyazhsk island, an old fresco, its paint faded blue and red, a painter restoring the wall, she touches the paint with a tiny brush",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, an old fresco, its paint faded blue and red, a painter restoring the wall, she touches the paint with a tiny brush",
    "seed": 1289259709
   },
   {
@@ -1341,7 +1341,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Күренеш",
-   "prompt": "Sviyazhsk island, evening: still water, open sky, the island quiet, the bells of the island, they ring once and then all is calm",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, evening: still water, open sky, the island quiet, the bells of the island, they ring once and then all is calm",
    "seed": 96119508
   },
   {
@@ -1350,7 +1350,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Бөркет күзе",
-   "prompt": "Devil's hillfort, Yelabuga, a stone tower on a high wooded bank where two rivers meet, a golden eagle on the tower, it looks down at the rivers",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, a stone tower on a high wooded bank where two rivers meet, a golden eagle on the tower, it looks down at the rivers",
    "seed": 900662111
   },
   {
@@ -1359,7 +1359,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Керү",
-   "prompt": "Devil's hillfort, Yelabuga, a steep path up the hill to the old tower, a schoolboy climbing, he races you to the top",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, a steep path up the hill to the old tower, a schoolboy climbing, he races you to the top",
    "seed": 877047748
   },
   {
@@ -1368,7 +1368,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Юл",
-   "prompt": "Devil's hillfort, Yelabuga, trees and forest on the slope, birds calling, a woodpecker, it knocks somewhere in the forest",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, trees and forest on the slope, birds calling, a woodpecker, it knocks somewhere in the forest",
    "seed": 854303076
   },
   {
@@ -1377,7 +1377,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Үзәк",
-   "prompt": "Devil's hillfort, Yelabuga, the Kama river below, wide and slow, a boat on the water, a boatman, he rows slowly toward the town",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, the Kama river below, wide and slow, a boat on the water, a boatman, he rows slowly toward the town",
    "seed": 1796803053
   },
   {
@@ -1386,7 +1386,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Якыннан",
-   "prompt": "Devil's hillfort, Yelabuga, the rough stone of the old Bulgar tower, your own hand, you count the stones of one row",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, the rough stone of the old Bulgar tower, your own hand, you count the stones of one row",
    "seed": 1673708293
   },
   {
@@ -1395,7 +1395,7 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Күренеш",
-   "prompt": "Devil's hillfort, Yelabuga, from the tower: the rivers, the town of Yelabuga, the sky, the schoolboy beside you, he stops racing and just looks: peace",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, from the tower: the rivers, the town of Yelabuga, the sky, the schoolboy beside you, he stops racing and just looks: peace",
    "seed": 1816029061
   },
   {
@@ -1404,7 +1404,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Бөркет күзе",
-   "prompt": "An ichigi workshop, a small craft workshop in a Kazan street, a golden eagle on a sign shaped like a boot, it pecks at the painted flower",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, a small craft workshop in a Kazan street, a golden eagle on a sign shaped like a boot, it pecks at the painted flower",
    "seed": 1319334499
   },
   {
@@ -1413,7 +1413,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Керү",
-   "prompt": "An ichigi workshop, a door hung with colourful leather boots, the master craftswoman, she opens the door with leather on her apron",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, a door hung with colourful leather boots, the master craftswoman, she opens the door with leather on her apron",
    "seed": 1998829420
   },
   {
@@ -1422,7 +1422,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Юл",
-   "prompt": "An ichigi workshop, shelves of coloured leather and paper patterns, an apprentice cutting shapes, he cuts a red tulip out of leather",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, shelves of coloured leather and paper patterns, an apprentice cutting shapes, he cuts a red tulip out of leather",
    "seed": 1765886851
   },
   {
@@ -1431,7 +1431,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Үзәк",
-   "prompt": "An ichigi workshop, leather pieces being stitched into a flower pattern, the master with needle and thread, she sews a mosaic flower with tiny stitches",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, leather pieces being stitched into a flower pattern, the master with needle and thread, she sews a mosaic flower with tiny stitches",
    "seed": 1234017533
   },
   {
@@ -1440,7 +1440,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Якыннан",
-   "prompt": "An ichigi workshop, one finished soft boot, its leather flowers bright, your own fingers, you stroke the soft leather",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, one finished soft boot, its leather flowers bright, your own fingers, you stroke the soft leather",
    "seed": 529548327
   },
   {
@@ -1449,7 +1449,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Күренеш",
-   "prompt": "An ichigi workshop, a festival: dancers in ichigi boots, the dancers, they stamp and turn, and everyone claps in peace",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, a festival: dancers in ichigi boots, the dancers, they stamp and turn, and everyone claps in peace",
    "seed": 1102667392
   },
   {
@@ -1458,7 +1458,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Бөркет күзе",
-   "prompt": "Shamail: calligraphy pictures, an old Tatar house in Kazan, a picture glowing in its window, a golden eagle on the windowsill, it looks at the golden letters inside",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, an old Tatar house in Kazan, a picture glowing in its window, a golden eagle on the windowsill, it looks at the golden letters inside",
    "seed": 1110093956
   },
   {
@@ -1467,7 +1467,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Керү",
-   "prompt": "Shamail: calligraphy pictures, a door opening into a room with books and pictures on the walls, the host, she shows you the shamail on the wall",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a door opening into a room with books and pictures on the walls, the host, she shows you the shamail on the wall",
    "seed": 1220857573
   },
   {
@@ -1476,7 +1476,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Юл",
-   "prompt": "Shamail: calligraphy pictures, paints and colours laid out on a table, the artist, he paints on the back of a sheet of glass",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, paints and colours laid out on a table, the artist, he paints on the back of a sheet of glass",
    "seed": 800277635
   },
   {
@@ -1485,7 +1485,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Үзәк",
-   "prompt": "Shamail: calligraphy pictures, Arabic letters shaped into a mosque, a bird, a ship, the calligrapher, he writes one long letter in a single stroke",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, Arabic letters shaped into a mosque, a bird, a ship, the calligrapher, he writes one long letter in a single stroke",
    "seed": 1967033828
   },
   {
@@ -1494,7 +1494,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Якыннан",
-   "prompt": "Shamail: calligraphy pictures, a reed pen, a sheet of paper, a drop of ink, your own hand, you write your first Arabic letter",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a reed pen, a sheet of paper, a drop of ink, your own hand, you write your first Arabic letter",
    "seed": 1276683397
   },
   {
@@ -1503,7 +1503,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Күренеш",
-   "prompt": "Shamail: calligraphy pictures, the shamail hanging in a home as a blessing, the family under the picture, they say a blessing and the house is at peace",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, the shamail hanging in a home as a blessing, the family under the picture, they say a blessing and the house is at peace",
    "seed": 751031301
   },
   {
@@ -1512,7 +1512,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Бөркет күзе",
-   "prompt": "The Sabantuy field, a big green field by a village, crowds and coloured flags, a golden eagle over the field, it circles the tall greased pole",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, a big green field by a village, crowds and coloured flags, a golden eagle over the field, it circles the tall greased pole",
    "seed": 659518417
   },
   {
@@ -1521,7 +1521,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Керү",
-   "prompt": "The Sabantuy field, people streaming in with gifts and towels for the winners, an elder with a towel, he ties the towel to the pole as a prize",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, people streaming in with gifts and towels for the winners, an elder with a towel, he ties the towel to the pole as a prize",
    "seed": 1252818100
   },
   {
@@ -1530,7 +1530,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Юл",
-   "prompt": "The Sabantuy field, horse races and running races along the field, a young rider, she gallops past to cheers",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, horse races and running races along the field, a young rider, she gallops past to cheers",
    "seed": 1091093406
   },
   {
@@ -1539,7 +1539,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Үзәк",
-   "prompt": "The Sabantuy field, the egg-and-spoon race, children running with spoons in their mouths, a child with an egg on a spoon, she runs very carefully and wins",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, the egg-and-spoon race, children running with spoons in their mouths, a child with an egg on a spoon, she runs very carefully and wins",
    "seed": 1042670852
   },
   {
@@ -1548,7 +1548,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Якыннан",
-   "prompt": "The Sabantuy field, one egg balanced on a spoon; a tall wooden pole, your own hand, you hold the spoon steady",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, one egg balanced on a spoon; a tall wooden pole, your own hand, you hold the spoon steady",
    "seed": 1267694186
   },
   {
@@ -1557,7 +1557,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Күренеш",
-   "prompt": "The Sabantuy field, the wrestling ring at the end, the winner lifted up with a ram, two wrestlers, they shake hands after the fight: peace",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, the wrestling ring at the end, the winner lifted up with a ram, two wrestlers, they shake hands after the fight: peace",
    "seed": 730210331
   },
   {
@@ -1566,7 +1566,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Бөркет күзе",
-   "prompt": "The forest of Tukay's Shurale, a deep dark forest beside the village of Kyrlay, a golden eagle over the treetops, it hears a strange laugh from the woods",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a deep dark forest beside the village of Kyrlay, a golden eagle over the treetops, it hears a strange laugh from the woods",
    "seed": 1677594171
   },
   {
@@ -1575,7 +1575,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Керү",
-   "prompt": "The forest of Tukay's Shurale, a path into the forest between old trees, a woodcutter with an axe, he walks in to cut wood at night",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a path into the forest between old trees, a woodcutter with an axe, he walks in to cut wood at night",
    "seed": 1090701395
   },
   {
@@ -1584,7 +1584,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Юл",
-   "prompt": "The forest of Tukay's Shurale, dark trees, owls, shadows moving, Şüräle, the long-fingered forest spirit, he jumps out and wants to tickle the woodcutter",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, dark trees, owls, shadows moving, Şüräle, the long-fingered forest spirit, he jumps out and wants to tickle the woodcutter",
    "seed": 979686690
   },
   {
@@ -1593,7 +1593,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Үзәк",
-   "prompt": "The forest of Tukay's Shurale, a book of Tukay's poems open on a stump, the poet Gabdulla Tukay, he reads the poem aloud and laughs",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a book of Tukay's poems open on a stump, the poet Gabdulla Tukay, he reads the poem aloud and laughs",
    "seed": 645497175
   },
   {
@@ -1602,7 +1602,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Якыннан",
-   "prompt": "The forest of Tukay's Shurale, a split log with a wedge in it, Şüräle's long fingers, they get stuck when the woodcutter pulls the wedge out",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, a split log with a wedge in it, Şüräle's long fingers, they get stuck when the woodcutter pulls the wedge out",
    "seed": 126636375
   },
   {
@@ -1611,7 +1611,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Күренеш",
-   "prompt": "The forest of Tukay's Shurale, morning: the moon fading over the quiet forest, the woodcutter walking home, he leaves the forest in peace",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, morning: the moon fading over the quiet forest, the woodcutter walking home, he leaves the forest in peace",
    "seed": 1638327780
   },
   {
@@ -1620,7 +1620,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Түбәтәй · Бөркет күзе",
-   "prompt": "Tubatay, the Tatar fast-food restaurant, a bright Tatar fast-food restaurant on Kremlyovskaya Street, the white Kremlin walls just beyond, a golden eagle on the restaurant sign, it lands on the embroidered skullcap of the sign",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a bright Tatar fast-food restaurant on Kremlyovskaya Street, the white Kremlin walls just beyond, a golden eagle on the restaurant sign, it lands on the embroidered skullcap of the sign",
    "seed": 1242263405
   },
   {
@@ -1629,7 +1629,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Түбәтәй · Керү",
-   "prompt": "Tubatay, the Tatar fast-food restaurant, a glass door, a queue at the counter, a menu board in Tatar, a cashier in a tübätäy cap, he hands you change and a smile",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a glass door, a queue at the counter, a menu board in Tatar, a cashier in a tübätäy cap, he hands you change and a smile",
    "seed": 403177043
   },
   {
@@ -1638,7 +1638,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Түбәтәй · Юл",
-   "prompt": "Tubatay, the Tatar fast-food restaurant, a quiet side room with a washbasin and a folded prayer rug, a man rolling up his sleeves at the basin, he washes his hands with clear water, then stands for namaz",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, a quiet side room with a washbasin and a folded prayer rug, a man rolling up his sleeves at the basin, he washes his hands with clear water, then stands for namaz",
    "seed": 701112224
   },
   {
@@ -1647,7 +1647,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Түбәтәй · Үзәк",
-   "prompt": "Tubatay, the Tatar fast-food restaurant, trays of golden triangle pies, folded flatbreads, layered gubadia, honey-sticky chak-chak, a grandmother holding a tray, she slides a hot echpochmak onto your plate",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, trays of golden triangle pies, folded flatbreads, layered gubadia, honey-sticky chak-chak, a grandmother holding a tray, she slides a hot echpochmak onto your plate",
    "seed": 164837977
   },
   {
@@ -1656,7 +1656,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Түбәтәй · Якыннан",
-   "prompt": "Tubatay, the Tatar fast-food restaurant, one spoon, one plate, one cup of hot tea with milk, your own hand, you stir the tea and the spoon clinks",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, one spoon, one plate, one cup of hot tea with milk, your own hand, you stir the tea and the spoon clinks",
    "seed": 1439822962
   },
   {
@@ -1665,7 +1665,7 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Түбәтәй · Күренеш",
-   "prompt": "Tubatay, the Tatar fast-food restaurant, from the window table: families and friends eating together, the Kremlin glowing at dusk, two friends at one table, they share the last piece of chak-chak: family, friendship, peace",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, from the window table: families and friends eating together, the Kremlin glowing at dusk, two friends at one table, they share the last piece of chak-chak: family, friendship, peace",
    "seed": 988720545
   },
   {
@@ -1674,7 +1674,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Galata Köprüsü – Galata Bridge",
-   "prompt": "Galata Bridge, the city on two seas, with hello, hi, good morning",
+   "prompt": "Galata Bridge, İstanbul, Türkiye, a long two-level bridge over the Golden Horn, fishermen in a row with long rods, mosques and domes on the skyline",
    "seed": 227056731
   },
   {
@@ -1683,7 +1683,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Mısır Çarşısı – Spice Bazaar",
-   "prompt": "Spice Bazaar, the city on two seas, with one, two, three",
+   "prompt": "Spice Bazaar, İstanbul, Türkiye, an old covered bazaar with heaps of red, yellow and orange spices in sacks, Turkish delight in glass cases",
    "seed": 774184969
   },
   {
@@ -1692,7 +1692,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Kapalıçarşı – Grand Bazaar",
-   "prompt": "Grand Bazaar, the city on two seas, with market, bazaar, money, price",
+   "prompt": "Grand Bazaar, İstanbul, Türkiye, a vaulted covered market with painted arches, hanging lamps glowing in many colours, carpets and copper pots",
    "seed": 962734760
   },
   {
@@ -1701,7 +1701,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Boğaz vapuru – Bosphorus ferry",
-   "prompt": "Bosphorus ferry, the city on two seas, with sea, ferry, bridge",
+   "prompt": "Bosphorus ferry, İstanbul, Türkiye, a white ferry crossing the blue Bosphorus, seagulls following, a man feeding them simit from the deck",
    "seed": 1854839085
   },
   {
@@ -1710,7 +1710,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Sultanahmet – the Blue Mosque square",
-   "prompt": "Sultanahmet, the city on two seas, with red, blue, green",
+   "prompt": "Sultanahmet, İstanbul, Türkiye, the Blue Mosque, a great grey stone mosque with six slender minarets and cascading domes, a garden with a fountain in front, blue tiles glimpsed through the door",
    "seed": 734982281
   },
   {
@@ -1719,7 +1719,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Çay bahçesi – Tea garden",
-   "prompt": "Tea garden, the city on two seas, with what, who, where",
+   "prompt": "Tea garden, İstanbul, Türkiye, a garden of small tables under plane trees, tulip-shaped tea glasses of red tea, an old man playing backgammon",
    "seed": 500401926
   },
   {
@@ -1728,7 +1728,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Ayasofya ve Süleymaniye – domes and minarets",
-   "prompt": "Ayasofya and Süleymaniye, the city on two seas, with mosque, church, minaret",
+   "prompt": "Ayasofya and Süleymaniye, İstanbul, Türkiye, a huge ancient domed building with four minarets, pink-grey walls, a second great mosque on a hill across the water",
    "seed": 1018824838
   },
   {
@@ -1737,7 +1737,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Ebru atölyesi – painting on water",
-   "prompt": "Ebru studio, the city on two seas, with paper marbling, trough, brush",
+   "prompt": "Ebru studio, İstanbul, Türkiye, an artist dropping coloured paint onto water in a tray and combing it into flower patterns",
    "seed": 1920621885
   },
   {
@@ -1746,7 +1746,7 @@
    "kind": "station",
    "locus": "Istanbul",
    "title": "Kahvehane – a cup and forty years of friendship",
-   "prompt": "Coffeehouse, the city on two seas, with coffeehouse, small cup, foam",
+   "prompt": "Coffeehouse, İstanbul, Türkiye, an old coffeehouse, small cups of thick coffee on copper trays, men playing cards",
    "seed": 741125885
   },
   {
@@ -1755,7 +1755,7 @@
    "kind": "station",
    "locus": "Kocaeli",
    "title": "İzmit Körfezi – Gulf of İzmit",
-   "prompt": "Gulf of İzmit, work and rebuilding, with factory, worker, salary, wages",
+   "prompt": "Gulf of İzmit, Kocaeli, Türkiye, with factory, worker, salary, wages",
    "seed": 1398231775
   },
   {
@@ -1764,7 +1764,7 @@
    "kind": "station",
    "locus": "Kocaeli",
    "title": "Depremden sonra – After the earthquake (1999)",
-   "prompt": "After the earthquake, work and rebuilding, with earthquake, help, to rescue, to save",
+   "prompt": "After the earthquake, Kocaeli, Türkiye, with earthquake, help, to rescue, to save",
    "seed": 1391
   },
   {
@@ -1773,7 +1773,7 @@
    "kind": "station",
    "locus": "Duzce",
    "title": "Konuralp – Prusias ad Hypium",
-   "prompt": "Konuralp, an old city and a new province, with ancient, theatre, column, pillar",
+   "prompt": "Konuralp, Düzce, Türkiye, with ancient, theatre, column, pillar",
    "seed": 1639085896
   },
   {
@@ -1782,7 +1782,7 @@
    "kind": "station",
    "locus": "Duzce",
    "title": "Yeni il – The new province",
-   "prompt": "The new province, an old city and a new province, with province, district, town hall, municipality",
+   "prompt": "The new province, Düzce, Türkiye, with province, district, town hall, municipality",
    "seed": 1448541103
   },
   {
@@ -1791,7 +1791,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Hamam – Bathhouse",
-   "prompt": "Hamam, silk, mountain and kitchen, with head, finger, ear",
+   "prompt": "Hamam, Bursa, Türkiye, a marble bathhouse with a domed ceiling pierced by star-shaped skylights, rays of light through the steam",
    "seed": 427221600
   },
   {
@@ -1800,7 +1800,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Koza Han – the Silk Inn",
-   "prompt": "Koza Han, silk, mountain and kitchen, with silk, dress, clothes, shirt",
+   "prompt": "Koza Han, Bursa, Türkiye, an old stone silk caravanserai with a courtyard and a small fountain mosque in the middle, silk scarves hanging",
    "seed": 1871735868
   },
   {
@@ -1809,7 +1809,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Uludağ – the Great Mountain",
-   "prompt": "Uludağ, silk, mountain and kitchen, with mountain, tree, forest",
+   "prompt": "Uludağ, Bursa, Türkiye, a snowy mountain above a green city, a cable car climbing through pine forest",
    "seed": 203383106
   },
   {
@@ -1818,7 +1818,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Cumalıkızık sokağı – Cumalıkızık lane",
-   "prompt": "Cumalıkızık lane, silk, mountain and kitchen, with weather, rain, snow",
+   "prompt": "Cumalıkızık lane, Bursa, Türkiye, a narrow cobbled lane of old Ottoman houses with wooden bay windows, a grandmother selling jam at her door",
    "seed": 1286977518
   },
   {
@@ -1827,7 +1827,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Köy avlusu – Village yard",
-   "prompt": "Village yard, silk, mountain and kitchen, with cat, dog, donkey",
+   "prompt": "Village yard, Bursa, Türkiye, with cat, dog, donkey",
    "seed": 1821214696
   },
   {
@@ -1836,7 +1836,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Mutfak – Kitchen",
-   "prompt": "Kitchen, silk, mountain and kitchen, with bread, water, meat",
+   "prompt": "Kitchen, Bursa, Türkiye, with bread, water, meat",
    "seed": 764736410
   },
   {
@@ -1845,7 +1845,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Ulu Cami – the Great Mosque of twenty domes",
-   "prompt": "Ulu Cami, silk, mountain and kitchen, with calligraphy, carpet, imam",
+   "prompt": "Ulu Cami, Bursa, Türkiye, a large mosque with twenty small domes, a fountain inside under the central dome, calligraphy on the walls",
    "seed": 1636750165
   },
   {
@@ -1854,7 +1854,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "İznik çini fırını – the blue tulip",
-   "prompt": "İznik tile kiln, silk, mountain and kitchen, with kiln, oven, glaze, clay",
+   "prompt": "İznik tile kiln, Bursa, Türkiye, a potter painting blue, turquoise and red tulips on white tiles beside a kiln",
    "seed": 1446482655
   },
   {
@@ -1863,7 +1863,7 @@
    "kind": "station",
    "locus": "Bursa",
    "title": "Karagöz ve Hacivat – shadows on the screen",
-   "prompt": "Karagöz shadow theatre, silk, mountain and kitchen, with puppet, curtain, screen, joke",
+   "prompt": "Karagöz shadow theatre, Bursa, Türkiye, a shadow puppet theatre, two colourful flat puppets behind a lit white screen, children watching",
    "seed": 1532288829
   },
   {
@@ -1872,7 +1872,7 @@
    "kind": "station",
    "locus": "Troy",
    "title": "Tahta at – The wooden horse",
-   "prompt": "The wooden horse, Troy, the story city, with legend, story, wood",
+   "prompt": "The wooden horse, Truva, Türkiye, a giant wooden horse on a grassy plain beside ancient stone walls",
    "seed": 1092779274
   },
   {
@@ -1881,7 +1881,7 @@
    "kind": "station",
    "locus": "Troy",
    "title": "Kalıntılar – The ruins",
-   "prompt": "The ruins, Troy, the story city, with old, new, history",
+   "prompt": "The ruins, Truva, Türkiye, ancient stone ruins and walls on a hill above a plain, wild flowers between the stones",
    "seed": 779829773
   },
   {
@@ -1890,7 +1890,7 @@
    "kind": "station",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi – Konak Clock Tower",
-   "prompt": "Konak Clock Tower, clock, seaside and market, with hour, minute, half",
+   "prompt": "Konak Clock Tower, İzmir, Türkiye, a slender ornate clock tower on a seaside square, pigeons and palm trees, a ferry pier behind",
    "seed": 209143443
   },
   {
@@ -1899,7 +1899,7 @@
    "kind": "station",
    "locus": "Izmir",
    "title": "Kordon – the seaside promenade",
-   "prompt": "Kordon, clock, seaside and market, with a walk, a stroll, sunset, bicycle",
+   "prompt": "Kordon, İzmir, Türkiye, a long seaside promenade at sunset, people sitting on the grass, a horse carriage passing",
    "seed": 287309303
   },
   {
@@ -1908,7 +1908,7 @@
    "kind": "station",
    "locus": "Izmir",
    "title": "Kemeraltı Çarşısı – Kemeraltı market",
-   "prompt": "Kemeraltı, clock, seaside and market, with shop, seller, customer",
+   "prompt": "Kemeraltı, İzmir, Türkiye, a crowded old market street with shop awnings, fish and fruit stalls, a small mosque",
    "seed": 1367610183
   },
   {
@@ -1917,7 +1917,7 @@
    "kind": "station",
    "locus": "Izmir",
    "title": "Kemeraltı – mosque, synagogue and church",
-   "prompt": "Three houses of Kemeraltı, clock, seaside and market, with synagogue, rabbi, priest",
+   "prompt": "Three houses of Kemeraltı, İzmir, Türkiye, with synagogue, rabbi, priest",
    "seed": 1456568658
   },
   {
@@ -1926,7 +1926,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Gül bahçesi – Rose garden",
-   "prompt": "Rose garden, heart and road, with peace, peace of mind, calm, love",
+   "prompt": "Rose garden, Konya, Türkiye, with peace, peace of mind, calm, love",
    "seed": 1992192039
   },
   {
@@ -1935,7 +1935,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Semahane – the hall of the turning",
-   "prompt": "Sema hall, heart and road, with happy, sad, tired",
+   "prompt": "Sema hall, Konya, Türkiye, whirling dervishes in white robes and tall felt hats turning slowly in a round hall",
    "seed": 1364643535
   },
   {
@@ -1944,7 +1944,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Kervan yolu – Caravan road",
-   "prompt": "Caravan road, heart and road, with to go, to come, to walk",
+   "prompt": "Caravan road, Konya, Türkiye, a line of camels on a dusty road toward a stone caravanserai with a carved gate",
    "seed": 1909898956
   },
   {
@@ -1953,7 +1953,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Gündelik hayat – Daily life",
-   "prompt": "Daily life, heart and road, with to eat, to drink, to sleep",
+   "prompt": "Daily life, Konya, Türkiye, with to eat, to drink, to sleep",
    "seed": 1437855168
   },
   {
@@ -1962,7 +1962,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Okuma odası – Reading room",
-   "prompt": "Reading room, heart and road, with to know, to think, to understand",
+   "prompt": "Reading room, Konya, Türkiye, with to know, to think, to understand",
    "seed": 1917453877
   },
   {
@@ -1971,7 +1971,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Bağlaçlar – Joining words",
-   "prompt": "Joining words, heart and road, with and, but, because",
+   "prompt": "Joining words, Konya, Türkiye, with and, but, because",
    "seed": 488828915
   },
   {
@@ -1980,7 +1980,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Alaeddin Tepesi – the dervish and the reed flute",
-   "prompt": "Alaeddin Hill, heart and road, with dervish, reed flute, whirling ceremony",
+   "prompt": "Alaeddin Hill, Konya, Türkiye, a green hill park with an old Seljuk mosque on top, families picnicking",
    "seed": 1201215319
   },
   {
@@ -1989,7 +1989,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Kilim tezgâhı – hands on hips",
-   "prompt": "Kilim loom, heart and road, with loom, thread, yarn, knot",
+   "prompt": "Kilim loom, Konya, Türkiye, a woman weaving a kilim with red and blue diamond patterns on an upright wooden loom",
    "seed": 372439860
   },
   {
@@ -1998,7 +1998,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Çatalhöyük – a town of roofs and ladders",
-   "prompt": "Çatalhöyük, heart and road, with mound, roof, bull",
+   "prompt": "Çatalhöyük, Konya, Türkiye, a Neolithic village of mud-brick houses joined together, entered by ladders through the roofs",
    "seed": 1455295822
   },
   {
@@ -2007,7 +2007,7 @@
    "kind": "station",
    "locus": "Konya",
    "title": "Akşehir – Nasreddin Hoca's laugh",
-   "prompt": "Nasreddin Hoca in Akşehir, heart and road, with short funny story, anecdote, quilted turban, cooking pot",
+   "prompt": "Nasreddin Hoca in Akşehir, Konya, Türkiye, a smiling old teacher in a big white turban riding a donkey backwards through a village square",
    "seed": 320476181
   },
   {
@@ -2016,7 +2016,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Aile sofrası – Family table",
-   "prompt": "Family table, home and family, with mother, father, brother, sister",
+   "prompt": "Family table, Ankara, Türkiye, with mother, father, brother, sister",
    "seed": 111123598
   },
   {
@@ -2025,7 +2025,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Apartman dairesi – Apartment",
-   "prompt": "Apartment, home and family, with house, home, room, kitchen",
+   "prompt": "Apartment, Ankara, Türkiye, with house, home, room, kitchen",
    "seed": 1520296453
   },
   {
@@ -2034,7 +2034,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Kızılay saati – Kızılay clock",
-   "prompt": "Kızılay clock, home and family, with Monday, Tuesday, Wednesday",
+   "prompt": "Kızılay clock, Ankara, Türkiye, a tall clock tower in a busy city square, people crossing, a red crescent sign",
    "seed": 685309753
   },
   {
@@ -2043,7 +2043,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Bozkır mevsimleri – Steppe seasons",
-   "prompt": "Steppe seasons, home and family, with spring, summer, autumn",
+   "prompt": "Steppe seasons, Ankara, Türkiye, with spring, summer, autumn",
    "seed": 1828263953
   },
   {
@@ -2052,7 +2052,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Üniversite kapısı – University gate",
-   "prompt": "University gate, home and family, with school, teacher, student",
+   "prompt": "University gate, Ankara, Türkiye, with school, teacher, student",
    "seed": 1272443349
   },
   {
@@ -2061,7 +2061,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Küçük kelimeler – Little words",
-   "prompt": "Little words, home and family, with I, you, he, she, it",
+   "prompt": "Little words, Ankara, Türkiye, with I, you, he, she, it",
    "seed": 1371458595
   },
   {
@@ -2070,7 +2070,7 @@
    "kind": "station",
    "locus": "Ankara",
    "title": "Hacı Bayram – a mosque beside a Roman temple",
-   "prompt": "Hacı Bayram and the Temple of Augustus, home and family, with temple, inscription, emperor",
+   "prompt": "Hacı Bayram and the Temple of Augustus, Ankara, Türkiye, an old mosque beside the stone walls of a Roman temple, people feeding pigeons between them",
    "seed": 1679699167
   },
   {
@@ -2079,7 +2079,7 @@
    "kind": "station",
    "locus": "Batman",
    "title": "Hasankeyf – the old town on the Tigris (Dicle)",
-   "prompt": "Hasankeyf, Hasankeyf and many tongues, with dam, cave, to carry, to move",
+   "prompt": "Hasankeyf, Batman, Türkiye, an old stone town on cliffs above the Tigris river, a broken ancient bridge pier in the water",
    "seed": 286165075
   },
   {
@@ -2088,7 +2088,7 @@
    "kind": "station",
    "locus": "Batman",
    "title": "Misafir odası – The guest room",
-   "prompt": "The guest room, Hasankeyf and many tongues, with oil, petroleum, Turkish, Kurdish",
+   "prompt": "The guest room, Batman, Türkiye, with oil, petroleum, Turkish, Kurdish",
    "seed": 1214296225
   },
   {
@@ -2097,7 +2097,7 @@
    "kind": "station",
    "locus": "Agri",
    "title": "Ağrı Dağı – Mount Ararat (Masis, Çiyayê Agirî)",
-   "prompt": "The mountain, one mountain, many names, with summit, glacier, height",
+   "prompt": "The mountain, Ağrı Dağı, Türkiye, a huge snow-capped volcano rising above a high plain, a shepherd with sheep in the foreground",
    "seed": 959033124
   },
   {
@@ -2106,7 +2106,7 @@
    "kind": "station",
    "locus": "Agri",
    "title": "Şarkı durağı – Song station",
-   "prompt": "Song station, one mountain, many names, with song, folk song, voice",
+   "prompt": "Song station, Ağrı Dağı, Türkiye, with song, folk song, voice",
    "seed": 336817106
   },
   {
@@ -2115,7 +2115,7 @@
    "kind": "station",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı – the palace below Ararat",
-   "prompt": "İshak Paşa Palace, one mountain, many names, with palace, private family quarters, throne",
+   "prompt": "İshak Paşa Palace, Ağrı Dağı, Türkiye, a palace of golden stone with a dome and minaret on a hillside, high mountains behind",
    "seed": 1982397013
   },
   {
@@ -2124,7 +2124,7 @@
    "kind": "station",
    "locus": "Trabzon",
    "title": "Yayla – Highland pasture",
-   "prompt": "Highland pasture, Black Sea green, with high summer pasture, fog, hazelnut",
+   "prompt": "Highland pasture, Trabzon, Türkiye, a green high mountain meadow in mist, wooden huts, cows grazing, a woman churning butter",
    "seed": 265557151
   },
   {
@@ -2133,7 +2133,7 @@
    "kind": "station",
    "locus": "Trabzon",
    "title": "Sümela Manastırı – Sümela Monastery",
-   "prompt": "Sümela, Black Sea green, with monastery, rock, cliff face, cliff, precipice",
+   "prompt": "Sümela, Trabzon, Türkiye, a monastery built into a sheer cliff face above a misty forest valley",
    "seed": 170357273
   },
   {
@@ -2142,7 +2142,7 @@
    "kind": "station",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası – frescoes by the sea",
-   "prompt": "Ayasofya of Trabzon, Black Sea green, with fresco, bell, cross",
+   "prompt": "Ayasofya of Trabzon, Trabzon, Türkiye, a small Byzantine stone church with frescoes on a green hill above the Black Sea",
    "seed": 1793293975
   },
   {
@@ -2151,7 +2151,7 @@
    "kind": "station",
    "locus": "Kazan",
    "title": "İkiz kelimeler – Twin words (Tatar: игезәк сүзләр)",
-   "prompt": "Twin words, across the sea to Tatar Mind, with road, way, girl, star",
+   "prompt": "Twin words, Kazan, Türkiye, with road, way, girl, star",
    "seed": 987592319
   },
   {
@@ -2160,7 +2160,7 @@
    "kind": "station",
    "locus": "Kazan",
    "title": "İkiz sayılar – Twin numbers",
-   "prompt": "Twin numbers, across the sea to Tatar Mind, with twenty, thirty, forty",
+   "prompt": "Twin numbers, Kazan, Türkiye, with twenty, thirty, forty",
    "seed": 1468366209
   },
   {
@@ -2169,7 +2169,7 @@
    "kind": "station",
    "locus": "Kazan",
    "title": "Kul Şerif ve Katedral – side by side in the Kremlin",
-   "prompt": "Kul Şerif and the Cathedral, across the sea to Tatar Mind, with cathedral, side by side, unity",
+   "prompt": "Kul Şerif and the Cathedral, Kazan, Türkiye, a white mosque with blue domes beside an old white cathedral inside a kremlin wall",
    "seed": 826887749
   },
   {
@@ -2178,7 +2178,7 @@
    "kind": "station",
    "locus": "Kazan",
    "title": "Keçe otağ – the felt tent of the Turkic peoples",
-   "prompt": "Felt yurt, across the sea to Tatar Mind, with felt, large tent, nomad",
+   "prompt": "Felt yurt, Kazan, Türkiye, a round felt yurt with a decorated wooden door on a steppe, a family at the entrance",
    "seed": 690981951
   },
   {
@@ -2187,7 +2187,7 @@
    "kind": "station",
    "locus": "Sinop",
    "title": "Sinop Kalesi – from prison to museum",
-   "prompt": "Fortress and prison museum, the harbour of peace, with fortress, city wall, tower",
+   "prompt": "Fortress and prison museum, Sinop, Türkiye, an old stone fortress wall by the sea, a quiet museum courtyard",
    "seed": 12387487
   },
   {
@@ -2196,7 +2196,7 @@
    "kind": "station",
    "locus": "Sinop",
    "title": "Diyojen'in fıçısı – Diogenes' barrel",
-   "prompt": "Diogenes' barrel, the harbour of peace, with barrel, lantern, simple, plain",
+   "prompt": "Diogenes' barrel, Sinop, Türkiye, with barrel, lantern, simple, plain",
    "seed": 1620131333
   },
   {
@@ -2205,7 +2205,7 @@
    "kind": "station",
    "locus": "Sinop",
    "title": "Deniz feneri – The lighthouse",
-   "prompt": "The lighthouse, the harbour of peace, with lighthouse, light, darkness",
+   "prompt": "The lighthouse, Sinop, Türkiye, a white lighthouse on a green cape above the Black Sea, waves on rocks",
    "seed": 1386724592
   },
   {
@@ -2214,7 +2214,7 @@
    "kind": "station",
    "locus": "Sinop",
    "title": "Barış limanı – Harbour of peace",
-   "prompt": "Harbour of peace, the harbour of peace, with peace, reconciliation, agreement, to forgive",
+   "prompt": "Harbour of peace, Sinop, Türkiye, a calm harbour with small fishing boats, a stone fortress wall and a rose bush in bloom",
    "seed": 35316584
   },
   {
@@ -2223,7 +2223,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Kartal gözü",
-   "prompt": "Historic Areas of Istanbul, the old city on its peninsula between two seas, domes and minarets everywhere, a golden eagle over the Bosphorus, it glides from Asia to Europe in one breath",
+   "prompt": "Historic Areas of Istanbul, Türkiye, the old city on its peninsula between two seas, domes and minarets everywhere, a golden eagle over the Bosphorus, it glides from Asia to Europe in one breath",
    "seed": 196948148
   },
   {
@@ -2232,7 +2232,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Giriş",
-   "prompt": "Historic Areas of Istanbul, the land walls and an old city gate, a street seller at the gate, he calls out and waves you through",
+   "prompt": "Historic Areas of Istanbul, Türkiye, the land walls and an old city gate, a street seller at the gate, he calls out and waves you through",
    "seed": 78849321
   },
   {
@@ -2241,7 +2241,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Yol",
-   "prompt": "Historic Areas of Istanbul, a covered bazaar, ferries and gulls on the water, a ferry captain, he sounds the horn as the ferry leaves",
+   "prompt": "Historic Areas of Istanbul, Türkiye, a covered bazaar, ferries and gulls on the water, a ferry captain, he sounds the horn as the ferry leaves",
    "seed": 241799161
   },
   {
@@ -2250,7 +2250,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Merkez",
-   "prompt": "Historic Areas of Istanbul, the Galata bridge over the Golden Horn, the sea all around, fishermen on the bridge, they cast their lines in a long row",
+   "prompt": "Historic Areas of Istanbul, Türkiye, the Galata bridge over the Golden Horn, the sea all around, fishermen on the bridge, they cast their lines in a long row",
    "seed": 904463866
   },
   {
@@ -2259,7 +2259,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Yakından",
-   "prompt": "Historic Areas of Istanbul, a worn stone of the old walls, your own hand, you touch stone that has seen empires",
+   "prompt": "Historic Areas of Istanbul, Türkiye, a worn stone of the old walls, your own hand, you touch stone that has seen empires",
    "seed": 1279053896
   },
   {
@@ -2268,7 +2268,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "İstanbul'un Tarihi Alanları · Manzara",
-   "prompt": "Historic Areas of Istanbul, sunset over the Bosphorus, the city glowing, two strangers on a ferry, they share tea and watch the sun go down: peace",
+   "prompt": "Historic Areas of Istanbul, Türkiye, sunset over the Bosphorus, the city glowing, two strangers on a ferry, they share tea and watch the sun go down: peace",
    "seed": 497701937
   },
   {
@@ -2277,7 +2277,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Kartal gözü",
-   "prompt": "Anıtkabir, a hill above Ankara with a huge stone monument, a golden eagle over the hill, it circles the columns slowly",
+   "prompt": "Anıtkabir, Türkiye, a hill above Ankara with a huge stone monument, a golden eagle over the hill, it circles the columns slowly",
    "seed": 1229181632
   },
   {
@@ -2286,7 +2286,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Giriş",
-   "prompt": "Anıtkabir, the Road of Lions with stone lions on each side, a guard standing still, he does not move, even when a fly lands",
+   "prompt": "Anıtkabir, Türkiye, the Road of Lions with stone lions on each side, a guard standing still, he does not move, even when a fly lands",
    "seed": 902401046
   },
   {
@@ -2295,7 +2295,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Yol",
-   "prompt": "Anıtkabir, trees along the road, statues of people, a flag moving, a schoolgirl with a flag, she walks slowly with her class",
+   "prompt": "Anıtkabir, Türkiye, trees along the road, statues of people, a flag moving, a schoolgirl with a flag, she walks slowly with her class",
    "seed": 1597752779
   },
   {
@@ -2304,7 +2304,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Merkez",
-   "prompt": "Anıtkabir, the great hall of marble, silent, visitors with bowed heads, they stand in silence",
+   "prompt": "Anıtkabir, Türkiye, the great hall of marble, silent, visitors with bowed heads, they stand in silence",
    "seed": 887222750
   },
   {
@@ -2313,7 +2313,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Yakından",
-   "prompt": "Anıtkabir, a word carved in the marble, your own finger, you follow the carved letters",
+   "prompt": "Anıtkabir, Türkiye, a word carved in the marble, your own finger, you follow the carved letters",
    "seed": 63681964
   },
   {
@@ -2322,7 +2322,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Anıtkabir · Manzara",
-   "prompt": "Anıtkabir, from the steps: the whole city of Ankara under the sky, an old man, he says Atatürk's words: peace at home, peace in the world",
+   "prompt": "Anıtkabir, Türkiye, from the steps: the whole city of Ankara under the sky, an old man, he says Atatürk's words: peace at home, peace in the world",
    "seed": 568439543
   },
   {
@@ -2331,7 +2331,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Kartal gözü",
-   "prompt": "Bursa and Cumalıkızık, Bursa at the foot of Uludağ, and a village of old houses above it, a golden eagle over the mountain, it lands on a village roof",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, Bursa at the foot of Uludağ, and a village of old houses above it, a golden eagle over the mountain, it lands on a village roof",
    "seed": 208095632
   },
   {
@@ -2340,7 +2340,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Giriş",
-   "prompt": "Bursa and Cumalıkızık, a cobbled street and old wooden doors, a grandmother at her door, she offers you homemade jam",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, a cobbled street and old wooden doors, a grandmother at her door, she offers you homemade jam",
    "seed": 661328345
   },
   {
@@ -2349,7 +2349,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Yol",
-   "prompt": "Bursa and Cumalıkızık, Ottoman houses with purple and yellow walls, windows over the street, a cat on a window, it watches you from above",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, Ottoman houses with purple and yellow walls, windows over the street, a cat on a window, it watches you from above",
    "seed": 1395802356
   },
   {
@@ -2358,7 +2358,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Merkez",
-   "prompt": "Bursa and Cumalıkızık, the silk market of Bursa, shining cloth everywhere, a silk seller, she unrolls a scarf like water",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, the silk market of Bursa, shining cloth everywhere, a silk seller, she unrolls a scarf like water",
    "seed": 1093062688
   },
   {
@@ -2367,7 +2367,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Yakından",
-   "prompt": "Bursa and Cumalıkızık, one silk thread in your fingers, your own hand, you pull it and it does not break",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, one silk thread in your fingers, your own hand, you pull it and it does not break",
    "seed": 497134420
   },
   {
@@ -2376,7 +2376,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Bursa ve Cumalıkızık · Manzara",
-   "prompt": "Bursa and Cumalıkızık, from the village: the green mountain, quiet, the grandmother, she pours tea on the balcony in peace",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, from the village: the green mountain, quiet, the grandmother, she pours tea on the balcony in peace",
    "seed": 1338475427
   },
   {
@@ -2385,7 +2385,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Kartal gözü",
-   "prompt": "Mevlana Museum, a green-tiled dome in the city of Konya, roses in the garden, a golden eagle over the green dome, it circles while a flute plays below",
+   "prompt": "Mevlana Museum, Türkiye, a green-tiled dome in the city of Konya, roses in the garden, a golden eagle over the green dome, it circles while a flute plays below",
    "seed": 486558547
   },
   {
@@ -2394,7 +2394,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Giriş",
-   "prompt": "Mevlana Museum, a quiet courtyard with a fountain, a pilgrim washing her hands, she enters slowly",
+   "prompt": "Mevlana Museum, Türkiye, a quiet courtyard with a fountain, a pilgrim washing her hands, she enters slowly",
    "seed": 1605169880
   },
   {
@@ -2403,7 +2403,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Yol",
-   "prompt": "Mevlana Museum, roses, candles and a fountain on the way to the shrine, a gardener, he hands you one rose",
+   "prompt": "Mevlana Museum, Türkiye, roses, candles and a fountain on the way to the shrine, a gardener, he hands you one rose",
    "seed": 654628782
   },
   {
@@ -2412,7 +2412,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Merkez",
-   "prompt": "Mevlana Museum, a reed flute's long note, whirling dervishes in white, a dervish turning, one hand up to the sky, one down to the earth",
+   "prompt": "Mevlana Museum, Türkiye, a reed flute's long note, whirling dervishes in white, a dervish turning, one hand up to the sky, one down to the earth",
    "seed": 1712436794
   },
   {
@@ -2421,7 +2421,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Yakından",
-   "prompt": "Mevlana Museum, a reed flute and a book of Rumi's poems, your own hand, you open the book: 'Come, come, whoever you are'",
+   "prompt": "Mevlana Museum, Türkiye, a reed flute and a book of Rumi's poems, your own hand, you open the book: 'Come, come, whoever you are'",
    "seed": 952892528
   },
   {
@@ -2430,7 +2430,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Mevlânâ Müzesi · Manzara",
-   "prompt": "Mevlana Museum, the dancers stop, the music fades, everyone in the hall, they sit in silence with open hearts: peace",
+   "prompt": "Mevlana Museum, Türkiye, the dancers stop, the music fades, everyone in the hall, they sit in silence with open hearts: peace",
    "seed": 265051052
   },
   {
@@ -2439,7 +2439,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Kartal gözü",
-   "prompt": "Kazan Kremlin, Kazan's white kremlin on the Volga, the city where Turkish and Tatar meet, a golden eagle from Anatolia, it flies north and lands on the Kazan walls",
+   "prompt": "Kazan Kremlin, Türkiye, Kazan's white kremlin on the Volga, the city where Turkish and Tatar meet, a golden eagle from Anatolia, it flies north and lands on the Kazan walls",
    "seed": 366354980
   },
   {
@@ -2448,7 +2448,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Giriş",
-   "prompt": "Kazan Kremlin, the white gate of the kremlin, a Tatar student, she greets you: Isänme! You answer: Merhaba!",
+   "prompt": "Kazan Kremlin, Türkiye, the white gate of the kremlin, a Tatar student, she greets you: Isänme! You answer: Merhaba!",
    "seed": 1612478934
   },
   {
@@ -2457,7 +2457,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Yol",
-   "prompt": "Kazan Kremlin, a street with a mosque and a church side by side, two neighbours, they wave to each other across the street",
+   "prompt": "Kazan Kremlin, Türkiye, a street with a mosque and a church side by side, two neighbours, they wave to each other across the street",
    "seed": 1691539127
   },
   {
@@ -2466,7 +2466,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Merkez",
-   "prompt": "Kazan Kremlin, two languages that sound alike: Turkish and Tatar, two friends, they find twenty words they share",
+   "prompt": "Kazan Kremlin, Türkiye, two languages that sound alike: Turkish and Tatar, two friends, they find twenty words they share",
    "seed": 62811632
   },
   {
@@ -2475,7 +2475,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Yakından",
-   "prompt": "Kazan Kremlin, a dictionary and a pencil, your own hand, you write a Turkish word and its Tatar twin",
+   "prompt": "Kazan Kremlin, Türkiye, a dictionary and a pencil, your own hand, you write a Turkish word and its Tatar twin",
    "seed": 268408916
   },
   {
@@ -2484,7 +2484,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kazan Kremlini · Manzara",
-   "prompt": "Kazan Kremlin, the river at evening, friends from two countries, the two friends, they say goodbye in both languages: peace",
+   "prompt": "Kazan Kremlin, Türkiye, the river at evening, friends from two countries, the two friends, they say goodbye in both languages: peace",
    "seed": 750704558
   },
   {
@@ -2493,7 +2493,7 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Kartal gözü",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, İzmit on its gulf, the city that was shaken in 1999, a golden eagle over the gulf, it looks down at the rebuilt houses",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, İzmit on its gulf, the city that was shaken in 1999, a golden eagle over the gulf, it looks down at the rebuilt houses",
    "seed": 552213458
   },
   {
@@ -2502,7 +2502,7 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Giriş",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, tents and rubble after the earthquake, a rescuer with a helmet, he lifts a stone and listens",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, tents and rubble after the earthquake, a rescuer with a helmet, he lifts a stone and listens",
    "seed": 1592901697
   },
   {
@@ -2511,7 +2511,7 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Yol",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, a street of new houses where old ones fell, a child drawing on a wall, she draws a house with a heart",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a street of new houses where old ones fell, a child drawing on a wall, she draws a house with a heart",
    "seed": 1403678596
   },
   {
@@ -2520,7 +2520,7 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Merkez",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, hands reaching out: help from neighbours and from Greece, a Greek rescuer and a Turkish rescuer, they carry a stretcher together",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, hands reaching out: help from neighbours and from Greece, a Greek rescuer and a Turkish rescuer, they carry a stretcher together",
    "seed": 1617802739
   },
   {
@@ -2529,7 +2529,7 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Yakından",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, a loaf of bread and a cup of water passed from hand to hand, your own hand, you pass the bread on",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a loaf of bread and a cup of water passed from hand to hand, your own hand, you pass the bread on",
    "seed": 1552903818
   },
   {
@@ -2538,7 +2538,7 @@
    "kind": "pook",
    "locus": "Kocaeli",
    "title": "İzmit, 17 Ağustos 1999 · Manzara",
-   "prompt": "İzmit: the 1999 earthquake and the help that came, the gulf calm again, neighbours who helped each other, old enemies now friends, they shake hands: earthquake diplomacy, peace",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, the gulf calm again, neighbours who helped each other, old enemies now friends, they shake hands: earthquake diplomacy, peace",
    "seed": 1927908179
   },
   {
@@ -2547,7 +2547,7 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Kartal gözü",
-   "prompt": "Archaeological Site of Troy, a low hill near the Dardanelles, layers of ancient cities, a golden eagle over the ruins, it sees nine cities stacked like pages",
+   "prompt": "Archaeological Site of Troy, Türkiye, a low hill near the Dardanelles, layers of ancient cities, a golden eagle over the ruins, it sees nine cities stacked like pages",
    "seed": 1502968693
   },
   {
@@ -2556,7 +2556,7 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Giriş",
-   "prompt": "Archaeological Site of Troy, the ruined walls and a gate, an archaeologist with a brush, she brushes dust from a stone",
+   "prompt": "Archaeological Site of Troy, Türkiye, the ruined walls and a gate, an archaeologist with a brush, she brushes dust from a stone",
    "seed": 942895798
   },
   {
@@ -2565,7 +2565,7 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Yol",
-   "prompt": "Archaeological Site of Troy, a stone path between broken columns, a tourist with a guide, he listens to the story of Troy",
+   "prompt": "Archaeological Site of Troy, Türkiye, a stone path between broken columns, a tourist with a guide, he listens to the story of Troy",
    "seed": 1418815619
   },
   {
@@ -2574,7 +2574,7 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Merkez",
-   "prompt": "Archaeological Site of Troy, a wooden horse from the old story, Homer the poet, he tells the tale of the war",
+   "prompt": "Archaeological Site of Troy, Türkiye, a wooden horse from the old story, Homer the poet, he tells the tale of the war",
    "seed": 273549853
   },
   {
@@ -2583,7 +2583,7 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Yakından",
-   "prompt": "Archaeological Site of Troy, a small stone from the oldest layer, your own hand, you hold three thousand years in your palm",
+   "prompt": "Archaeological Site of Troy, Türkiye, a small stone from the oldest layer, your own hand, you hold three thousand years in your palm",
    "seed": 1888963980
   },
   {
@@ -2592,7 +2592,7 @@
    "kind": "pook",
    "locus": "Troy",
    "title": "Truva Ören Yeri · Manzara",
-   "prompt": "Archaeological Site of Troy, from the hill: the sea where the ships came, the poet, he ends the war story with a wish for peace",
+   "prompt": "Archaeological Site of Troy, Türkiye, from the hill: the sea where the ships came, the poet, he ends the war story with a wish for peace",
    "seed": 650520145
   },
   {
@@ -2601,7 +2601,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Kartal gözü",
-   "prompt": "İzmir Clock Tower, İzmir on its bay, and a small white clock tower on the square, a golden eagle over the bay, it lands on top of the clock",
+   "prompt": "İzmir Clock Tower, Türkiye, İzmir on its bay, and a small white clock tower on the square, a golden eagle over the bay, it lands on top of the clock",
    "seed": 181382012
   },
   {
@@ -2610,7 +2610,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Giriş",
-   "prompt": "İzmir Clock Tower, the Konak square by the sea, a shoe-shiner, he taps his brush and smiles",
+   "prompt": "İzmir Clock Tower, Türkiye, the Konak square by the sea, a shoe-shiner, he taps his brush and smiles",
    "seed": 295398932
   },
   {
@@ -2619,7 +2619,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Yol",
-   "prompt": "İzmir Clock Tower, the old bazaar, narrow streets, pigeons, a girl feeding pigeons, they fly up all at once",
+   "prompt": "İzmir Clock Tower, Türkiye, the old bazaar, narrow streets, pigeons, a girl feeding pigeons, they fly up all at once",
    "seed": 84883697
   },
   {
@@ -2628,7 +2628,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Merkez",
-   "prompt": "İzmir Clock Tower, the clock tower of 1901 with fountains, the clockmaker, he winds the big clock",
+   "prompt": "İzmir Clock Tower, Türkiye, the clock tower of 1901 with fountains, the clockmaker, he winds the big clock",
    "seed": 1739267891
   },
   {
@@ -2637,7 +2637,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Yakından",
-   "prompt": "İzmir Clock Tower, a small cup of tea and a pocket watch, your own hand, you check the time against the tower",
+   "prompt": "İzmir Clock Tower, Türkiye, a small cup of tea and a pocket watch, your own hand, you check the time against the tower",
    "seed": 112801786
   },
   {
@@ -2646,7 +2646,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Konak Saat Kulesi · Manzara",
-   "prompt": "İzmir Clock Tower, sunset over the bay of İzmir, people on the seafront, they walk slowly and talk: peace",
+   "prompt": "İzmir Clock Tower, Türkiye, sunset over the bay of İzmir, people on the seafront, they walk slowly and talk: peace",
    "seed": 1344633
   },
   {
@@ -2655,7 +2655,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Kartal gözü",
-   "prompt": "Sümela Monastery, a monastery hanging on a cliff in a green misty valley, a golden eagle in the fog, it appears and disappears in the clouds",
+   "prompt": "Sümela Monastery, Türkiye, a monastery hanging on a cliff in a green misty valley, a golden eagle in the fog, it appears and disappears in the clouds",
    "seed": 445045525
   },
   {
@@ -2664,7 +2664,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Giriş",
-   "prompt": "Sümela Monastery, a steep path and stone stairs to the cliff, a hiker, he climbs the last stairs breathing hard",
+   "prompt": "Sümela Monastery, Türkiye, a steep path and stone stairs to the cliff, a hiker, he climbs the last stairs breathing hard",
    "seed": 27940132
   },
   {
@@ -2673,7 +2673,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Yol",
-   "prompt": "Sümela Monastery, forest and cloud all around, a bird in the mist, you hear it before you see it",
+   "prompt": "Sümela Monastery, Türkiye, forest and cloud all around, a bird in the mist, you hear it before you see it",
    "seed": 1006823192
   },
   {
@@ -2682,7 +2682,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Merkez",
-   "prompt": "Sümela Monastery, painted walls in the rock: faded saints and colours, a monk from long ago, he paints by candlelight",
+   "prompt": "Sümela Monastery, Türkiye, painted walls in the rock: faded saints and colours, a monk from long ago, he paints by candlelight",
    "seed": 184523736
   },
   {
@@ -2691,7 +2691,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Yakından",
-   "prompt": "Sümela Monastery, one candle and the cold rock wall, your own hand, you shield the flame from the wind",
+   "prompt": "Sümela Monastery, Türkiye, one candle and the cold rock wall, your own hand, you shield the flame from the wind",
    "seed": 1862819527
   },
   {
@@ -2700,7 +2700,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Sümela Manastırı · Manzara",
-   "prompt": "Sümela Monastery, silence above the clouds, the hiker, he sits on the edge and says nothing: peace",
+   "prompt": "Sümela Monastery, Türkiye, silence above the clouds, the hiker, he sits on the edge and says nothing: peace",
    "seed": 124478036
   },
   {
@@ -2709,7 +2709,7 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Kartal gözü",
-   "prompt": "Hasankeyf on the Tigris, an old town in cliffs above the Tigris, a golden eagle over the river, it follows the water",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, an old town in cliffs above the Tigris, a golden eagle over the river, it follows the water",
    "seed": 1837661873
   },
   {
@@ -2718,7 +2718,7 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Giriş",
-   "prompt": "Hasankeyf on the Tigris, a path to caves cut into the rock, a boy who lived here, he shows you where his family's cave was",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, a path to caves cut into the rock, a boy who lived here, he shows you where his family's cave was",
    "seed": 1147744300
   },
   {
@@ -2727,7 +2727,7 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Yol",
-   "prompt": "Hasankeyf on the Tigris, a boat on the river and the pillars of an old bridge, a boatman, he rows between the pillars",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, a boat on the river and the pillars of an old bridge, a boatman, he rows between the pillars",
    "seed": 1874299489
   },
   {
@@ -2736,7 +2736,7 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Merkez",
-   "prompt": "Hasankeyf on the Tigris, the Tigris, one of the oldest rivers people lived by, an old woman, she remembers the old town before the water rose",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, the Tigris, one of the oldest rivers people lived by, an old woman, she remembers the old town before the water rose",
    "seed": 1477383758
   },
   {
@@ -2745,7 +2745,7 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Yakından",
-   "prompt": "Hasankeyf on the Tigris, a stone from the old town, wet from the river, your own hand, you keep it as a memory",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, a stone from the old town, wet from the river, your own hand, you keep it as a memory",
    "seed": 1728531215
   },
   {
@@ -2754,7 +2754,7 @@
    "kind": "pook",
    "locus": "Batman",
    "title": "Hasankeyf · Manzara",
-   "prompt": "Hasankeyf on the Tigris, evening on the water, memories of the old town, the old woman, she tells her story so it is not forgotten: peace",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, evening on the water, memories of the old town, the old woman, she tells her story so it is not forgotten: peace",
    "seed": 1065953624
   },
   {
@@ -2763,7 +2763,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Kartal gözü",
-   "prompt": "Sinop, the harbour of peace, a calm harbour on the Black Sea, the most northern point of Turkey, a golden eagle over the harbour, it lands on the lighthouse",
+   "prompt": "Sinop, the harbour of peace, Türkiye, a calm harbour on the Black Sea, the most northern point of Turkey, a golden eagle over the harbour, it lands on the lighthouse",
    "seed": 545484496
   },
   {
@@ -2772,7 +2772,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Giriş",
-   "prompt": "Sinop, the harbour of peace, the harbour with fishing boats, a fisherman, he ties his boat and waves",
+   "prompt": "Sinop, the harbour of peace, Türkiye, the harbour with fishing boats, a fisherman, he ties his boat and waves",
    "seed": 1033043451
   },
   {
@@ -2781,7 +2781,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Yol",
-   "prompt": "Sinop, the harbour of peace, fish on the quay, gulls, a lighthouse, a gull, it steals a fish and flies away",
+   "prompt": "Sinop, the harbour of peace, Türkiye, fish on the quay, gulls, a lighthouse, a gull, it steals a fish and flies away",
    "seed": 777885615
   },
   {
@@ -2790,7 +2790,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Merkez",
-   "prompt": "Sinop, the harbour of peace, the quiet sea of Sinop, the city of Diogenes, Diogenes in his barrel, he asks only that you not block his sun",
+   "prompt": "Sinop, the harbour of peace, Türkiye, the quiet sea of Sinop, the city of Diogenes, Diogenes in his barrel, he asks only that you not block his sun",
    "seed": 1470675961
   },
   {
@@ -2799,7 +2799,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Yakından",
-   "prompt": "Sinop, the harbour of peace, the wooden barrel, your own hand, you knock on it and it sounds hollow",
+   "prompt": "Sinop, the harbour of peace, Türkiye, the wooden barrel, your own hand, you knock on it and it sounds hollow",
    "seed": 1248529801
   },
   {
@@ -2808,7 +2808,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop · Manzara",
-   "prompt": "Sinop, the harbour of peace, the sun over the harbour, everything calm, Diogenes, he smiles in the sun: peace",
+   "prompt": "Sinop, the harbour of peace, Türkiye, the sun over the harbour, everything calm, Diogenes, he smiles in the sun: peace",
    "seed": 1108768875
   },
   {
@@ -2817,7 +2817,7 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Kartal gözü",
-   "prompt": "Konuralp, the Roman city of Düzce, a small town on the ruins of a Roman city, green hills around, a golden eagle over the hills, it finds the shape of an old theatre in the grass",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a small town on the ruins of a Roman city, green hills around, a golden eagle over the hills, it finds the shape of an old theatre in the grass",
    "seed": 973742947
   },
   {
@@ -2826,7 +2826,7 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Giriş",
-   "prompt": "Konuralp, the Roman city of Düzce, a road into the town and an old gate, the museum guard, he unlocks the door",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a road into the town and an old gate, the museum guard, he unlocks the door",
    "seed": 1275912188
   },
   {
@@ -2835,7 +2835,7 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Yol",
-   "prompt": "Konuralp, the Roman city of Düzce, stones and columns along a Roman road, a schoolboy, he jumps from stone to stone",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, stones and columns along a Roman road, a schoolboy, he jumps from stone to stone",
    "seed": 1979259599
   },
   {
@@ -2844,7 +2844,7 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Merkez",
-   "prompt": "Konuralp, the Roman city of Düzce, the Roman theatre, half-buried, an actor from long ago, he speaks to an empty audience",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, the Roman theatre, half-buried, an actor from long ago, he speaks to an empty audience",
    "seed": 219759156
   },
   {
@@ -2853,7 +2853,7 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Yakından",
-   "prompt": "Konuralp, the Roman city of Düzce, a marble statue in the museum, your own hand, you nearly touch the stone face",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a marble statue in the museum, your own hand, you nearly touch the stone face",
    "seed": 1972722297
   },
   {
@@ -2862,7 +2862,7 @@
    "kind": "pook",
    "locus": "Duzce",
    "title": "Konuralp (Prusias ad Hypium) · Manzara",
-   "prompt": "Konuralp, the Roman city of Düzce, the neighbourhood around the ruins, children playing, neighbours, they sit together in the evening: peace",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, the neighbourhood around the ruins, children playing, neighbours, they sit together in the evening: peace",
    "seed": 200724584
   },
   {
@@ -2871,7 +2871,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Kartal gözü",
-   "prompt": "Mount Ararat, a giant snow mountain rising alone over the plain, a golden eagle beside the peak, it cannot fly as high as the summit",
+   "prompt": "Mount Ararat, Türkiye, a giant snow mountain rising alone over the plain, a golden eagle beside the peak, it cannot fly as high as the summit",
    "seed": 128350335
   },
   {
@@ -2880,7 +2880,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Giriş",
-   "prompt": "Mount Ararat, a trail at the foot of the mountain, snow above, a climber, she checks her ropes",
+   "prompt": "Mount Ararat, Türkiye, a trail at the foot of the mountain, snow above, a climber, she checks her ropes",
    "seed": 619732581
   },
   {
@@ -2889,7 +2889,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Yol",
-   "prompt": "Mount Ararat, rock and wind and snow on the slopes, the wind, it pushes against you",
+   "prompt": "Mount Ararat, Türkiye, rock and wind and snow on the slopes, the wind, it pushes against you",
    "seed": 1465404864
   },
   {
@@ -2898,7 +2898,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Merkez",
-   "prompt": "Mount Ararat, the summit glacier, white and blue, the climber at the top, she plants no flag, only stands",
+   "prompt": "Mount Ararat, Türkiye, the summit glacier, white and blue, the climber at the top, she plants no flag, only stands",
    "seed": 202182925
   },
   {
@@ -2907,7 +2907,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Yakından",
-   "prompt": "Mount Ararat, a handful of snow from the top, your own hand, you watch it melt",
+   "prompt": "Mount Ararat, Türkiye, a handful of snow from the top, your own hand, you watch it melt",
    "seed": 61773191
   },
   {
@@ -2916,7 +2916,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "Ağrı Dağı · Manzara",
-   "prompt": "Mount Ararat, from the top: three countries and one sky, people of many names for one mountain, they look at the same peak: peace",
+   "prompt": "Mount Ararat, Türkiye, from the top: three countries and one sky, people of many names for one mountain, they look at the same peak: peace",
    "seed": 1506797860
   },
   {
@@ -2925,7 +2925,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Kartal gözü",
-   "prompt": "Hagia Sophia, a huge dome and four minarets by the sea, a golden eagle above the great dome, it circles in the light",
+   "prompt": "Hagia Sophia, Türkiye, a huge dome and four minarets by the sea, a golden eagle above the great dome, it circles in the light",
    "seed": 1381962109
   },
   {
@@ -2934,7 +2934,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Giriş",
-   "prompt": "Hagia Sophia, tall bronze doors and a carpet on the floor, a visitor taking off her shoes, she steps onto the soft carpet",
+   "prompt": "Hagia Sophia, Türkiye, tall bronze doors and a carpet on the floor, a visitor taking off her shoes, she steps onto the soft carpet",
    "seed": 1512100689
   },
   {
@@ -2943,7 +2943,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Yol",
-   "prompt": "Hagia Sophia, marble columns and high windows, a guide, he points up at the dome",
+   "prompt": "Hagia Sophia, Türkiye, marble columns and high windows, a guide, he points up at the dome",
    "seed": 1445912806
   },
   {
@@ -2952,7 +2952,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Merkez",
-   "prompt": "Hagia Sophia, the great dome floating on light, light itself, it pours through forty windows",
+   "prompt": "Hagia Sophia, Türkiye, the great dome floating on light, light itself, it pours through forty windows",
    "seed": 331609076
   },
   {
@@ -2961,7 +2961,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Yakından",
-   "prompt": "Hagia Sophia, a mosaic in gold, an old stone floor, your own hand, you touch the marble worn smooth by many feet",
+   "prompt": "Hagia Sophia, Türkiye, a mosaic in gold, an old stone floor, your own hand, you touch the marble worn smooth by many feet",
    "seed": 1607260177
   },
   {
@@ -2970,7 +2970,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ayasofya · Manzara",
-   "prompt": "Hagia Sophia, church, mosque, museum, mosque again: one building, many prayers, visitors from many faiths, they stand under one dome: peace",
+   "prompt": "Hagia Sophia, Türkiye, church, mosque, museum, mosque again: one building, many prayers, visitors from many faiths, they stand under one dome: peace",
    "seed": 902780035
   },
   {
@@ -2979,7 +2979,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Kartal gözü",
-   "prompt": "Süleymaniye Mosque, a great mosque on a hill above the Golden Horn, a golden eagle over the four minarets, it lands on the top of one",
+   "prompt": "Süleymaniye Mosque, Türkiye, a great mosque on a hill above the Golden Horn, a golden eagle over the four minarets, it lands on the top of one",
    "seed": 1681124006
   },
   {
@@ -2988,7 +2988,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Giriş",
-   "prompt": "Süleymaniye Mosque, a wide courtyard with a fountain, a man washing at the fountain, he washes his hands, face and feet",
+   "prompt": "Süleymaniye Mosque, Türkiye, a wide courtyard with a fountain, a man washing at the fountain, he washes his hands, face and feet",
    "seed": 528968337
   },
   {
@@ -2997,7 +2997,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Yol",
-   "prompt": "Süleymaniye Mosque, a garden with trees and the tomb of Sinan the architect, Mimar Sinan, he measures the garden with his eyes",
+   "prompt": "Süleymaniye Mosque, Türkiye, a garden with trees and the tomb of Sinan the architect, Mimar Sinan, he measures the garden with his eyes",
    "seed": 146578631
   },
   {
@@ -3006,7 +3006,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Merkez",
-   "prompt": "Süleymaniye Mosque, the prayer niche and the carpet under a great dome, the imam, he stands facing the niche",
+   "prompt": "Süleymaniye Mosque, Türkiye, the prayer niche and the carpet under a great dome, the imam, he stands facing the niche",
    "seed": 561432967
   },
   {
@@ -3015,7 +3015,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Yakından",
-   "prompt": "Süleymaniye Mosque, a carpet's pattern and water drops, your own hand, you feel the soft wool",
+   "prompt": "Süleymaniye Mosque, Türkiye, a carpet's pattern and water drops, your own hand, you feel the soft wool",
    "seed": 77698803
   },
   {
@@ -3024,7 +3024,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Süleymaniye Camii · Manzara",
-   "prompt": "Süleymaniye Mosque, from the garden: the whole city and the Golden Horn, people after prayer, they leave calmly: peace",
+   "prompt": "Süleymaniye Mosque, Türkiye, from the garden: the whole city and the Golden Horn, people after prayer, they leave calmly: peace",
    "seed": 1251313322
   },
   {
@@ -3033,7 +3033,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Kartal gözü",
-   "prompt": "Grand Mosque of Bursa, a mosque with twenty small domes in the old centre of Bursa, a golden eagle over the domes, it counts them: twenty",
+   "prompt": "Grand Mosque of Bursa, Türkiye, a mosque with twenty small domes in the old centre of Bursa, a golden eagle over the domes, it counts them: twenty",
    "seed": 862787908
   },
   {
@@ -3042,7 +3042,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Giriş",
-   "prompt": "Grand Mosque of Bursa, heavy doors into a hall of columns, a calligrapher, he greets you with ink on his fingers",
+   "prompt": "Grand Mosque of Bursa, Türkiye, heavy doors into a hall of columns, a calligrapher, he greets you with ink on his fingers",
    "seed": 908546330
   },
   {
@@ -3051,7 +3051,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Yol",
-   "prompt": "Grand Mosque of Bursa, columns covered with big letters, carpets on the floor, a child reading the walls, she spells out a word",
+   "prompt": "Grand Mosque of Bursa, Türkiye, columns covered with big letters, carpets on the floor, a child reading the walls, she spells out a word",
    "seed": 468446829
   },
   {
@@ -3060,7 +3060,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Merkez",
-   "prompt": "Grand Mosque of Bursa, a fountain inside the mosque, under an open dome, the water, it falls and makes the only sound",
+   "prompt": "Grand Mosque of Bursa, Türkiye, a fountain inside the mosque, under an open dome, the water, it falls and makes the only sound",
    "seed": 289049731
   },
   {
@@ -3069,7 +3069,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Yakından",
-   "prompt": "Grand Mosque of Bursa, a reed pen and a line of writing, your own hand, you draw one letter slowly",
+   "prompt": "Grand Mosque of Bursa, Türkiye, a reed pen and a line of writing, your own hand, you draw one letter slowly",
    "seed": 424979941
   },
   {
@@ -3078,7 +3078,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Ulu Cami · Manzara",
-   "prompt": "Grand Mosque of Bursa, calm in the great hall, everyone, they sit by the fountain: peace",
+   "prompt": "Grand Mosque of Bursa, Türkiye, calm in the great hall, everyone, they sit by the fountain: peace",
    "seed": 1136751045
   },
   {
@@ -3087,7 +3087,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Kartal gözü",
-   "prompt": "Church of St. Polycarp, the oldest church in İzmir, behind a quiet wall in the city, a golden eagle over the roof, it lands by the bell",
+   "prompt": "Church of St. Polycarp, Türkiye, the oldest church in İzmir, behind a quiet wall in the city, a golden eagle over the roof, it lands by the bell",
    "seed": 1939652133
   },
   {
@@ -3096,7 +3096,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Giriş",
-   "prompt": "Church of St. Polycarp, a gate and a small bell, the priest, he opens the gate for you",
+   "prompt": "Church of St. Polycarp, Türkiye, a gate and a small bell, the priest, he opens the gate for you",
    "seed": 1887649174
   },
   {
@@ -3105,7 +3105,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Yol",
-   "prompt": "Church of St. Polycarp, painted walls with old pictures, candles burning, a painter's picture of St Polycarp, it glows in the candlelight",
+   "prompt": "Church of St. Polycarp, Türkiye, painted walls with old pictures, candles burning, a painter's picture of St Polycarp, it glows in the candlelight",
    "seed": 1794654907
   },
   {
@@ -3114,7 +3114,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Merkez",
-   "prompt": "Church of St. Polycarp, a candlestick with many lights, the candle-lighter, she lights one more candle",
+   "prompt": "Church of St. Polycarp, Türkiye, a candlestick with many lights, the candle-lighter, she lights one more candle",
    "seed": 372610335
   },
   {
@@ -3123,7 +3123,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Yakından",
-   "prompt": "Church of St. Polycarp, a candle and a prayer book, your own hand, you light a candle for someone you love",
+   "prompt": "Church of St. Polycarp, Türkiye, a candle and a prayer book, your own hand, you light a candle for someone you love",
    "seed": 297467835
   },
   {
@@ -3132,7 +3132,7 @@
    "kind": "pook",
    "locus": "Izmir",
    "title": "Sen Polikarp Kilisesi · Manzara",
-   "prompt": "Church of St. Polycarp, a city of many faiths around the church, neighbours of three religions, they greet each other: tolerance, peace",
+   "prompt": "Church of St. Polycarp, Türkiye, a city of many faiths around the church, neighbours of three religions, they greet each other: tolerance, peace",
    "seed": 1609913057
   },
   {
@@ -3141,7 +3141,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Kartal gözü",
-   "prompt": "Alaeddin Mosque, a mosque on a green hill in the middle of Konya, a golden eagle over the hill, it lands on the old walls",
+   "prompt": "Alaeddin Mosque, Türkiye, a mosque on a green hill in the middle of Konya, a golden eagle over the hill, it lands on the old walls",
    "seed": 1927279446
   },
   {
@@ -3150,7 +3150,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Giriş",
-   "prompt": "Alaeddin Mosque, steps up the hill to the mosque door, an old man on the steps, he rests and smiles",
+   "prompt": "Alaeddin Mosque, Türkiye, steps up the hill to the mosque door, an old man on the steps, he rests and smiles",
    "seed": 771469900
   },
   {
@@ -3159,7 +3159,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Yol",
-   "prompt": "Alaeddin Mosque, trees and columns from older buildings, a gardener, he waters the trees",
+   "prompt": "Alaeddin Mosque, Türkiye, trees and columns from older buildings, a gardener, he waters the trees",
    "seed": 64544645
   },
   {
@@ -3168,7 +3168,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Merkez",
-   "prompt": "Alaeddin Mosque, a reed flute and a turning dancer, a ney player, he plays a long note",
+   "prompt": "Alaeddin Mosque, Türkiye, a reed flute and a turning dancer, a ney player, he plays a long note",
    "seed": 1952377521
   },
   {
@@ -3177,7 +3177,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Yakından",
-   "prompt": "Alaeddin Mosque, a reed flute and a carpet, your own hand, you cover the holes of the ney",
+   "prompt": "Alaeddin Mosque, Türkiye, a reed flute and a carpet, your own hand, you cover the holes of the ney",
    "seed": 1155385479
   },
   {
@@ -3186,7 +3186,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Alaeddin Camii · Manzara",
-   "prompt": "Alaeddin Mosque, from the hill: the whole city of Rumi, everyone, they listen to the flute in peace",
+   "prompt": "Alaeddin Mosque, Türkiye, from the hill: the whole city of Rumi, everyone, they listen to the flute in peace",
    "seed": 1417479569
   },
   {
@@ -3195,7 +3195,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Kartal gözü",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, a mosque and a Roman temple side by side on a hill in old Ankara, a golden eagle over both, it sees two times in one place",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, a mosque and a Roman temple side by side on a hill in old Ankara, a golden eagle over both, it sees two times in one place",
    "seed": 439462662
   },
   {
@@ -3204,7 +3204,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Giriş",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, the courtyard gate, a visitor, she steps in quietly",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, the courtyard gate, a visitor, she steps in quietly",
    "seed": 190159519
   },
   {
@@ -3213,7 +3213,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Yol",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, old stones and columns of the temple, a student with a notebook, he copies the old Latin",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, old stones and columns of the temple, a student with a notebook, he copies the old Latin",
    "seed": 1942727896
   },
   {
@@ -3222,7 +3222,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Merkez",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Augustus' words carved on the temple wall, a scholar, she reads the long inscription aloud",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, Augustus' words carved on the temple wall, a scholar, she reads the long inscription aloud",
    "seed": 618576336
   },
   {
@@ -3231,7 +3231,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Yakından",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, one carved letter in the stone, your own finger, you trace a letter two thousand years old",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, one carved letter in the stone, your own finger, you trace a letter two thousand years old",
    "seed": 513521106
   },
   {
@@ -3240,7 +3240,7 @@
    "kind": "pook",
    "locus": "Ankara",
    "title": "Hacı Bayram Camii ve Augustus Tapınağı · Manzara",
-   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, the mosque and the temple together, friends from many lands, they visit both: peace",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, the mosque and the temple together, friends from many lands, they visit both: peace",
    "seed": 18597433
   },
   {
@@ -3249,7 +3249,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Kartal gözü",
-   "prompt": "İshak Paşa Palace, a palace on a rocky hill below Mount Ararat, a golden eagle over the palace, it lands on the dome",
+   "prompt": "İshak Paşa Palace, Türkiye, a palace on a rocky hill below Mount Ararat, a golden eagle over the palace, it lands on the dome",
    "seed": 1381525888
   },
   {
@@ -3258,7 +3258,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Giriş",
-   "prompt": "İshak Paşa Palace, a carved stone gate and arch, the gatekeeper, he bows to a guest",
+   "prompt": "İshak Paşa Palace, Türkiye, a carved stone gate and arch, the gatekeeper, he bows to a guest",
    "seed": 8028427
   },
   {
@@ -3267,7 +3267,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Yol",
-   "prompt": "İshak Paşa Palace, a courtyard, columns, windows over the plain, a servant with a tray, he carries tea to the guests",
+   "prompt": "İshak Paşa Palace, Türkiye, a courtyard, columns, windows over the plain, a servant with a tray, he carries tea to the guests",
    "seed": 1708631210
   },
   {
@@ -3276,7 +3276,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Merkez",
-   "prompt": "İshak Paşa Palace, the council hall where guests were welcomed, İshak Paşa, he invites you to sit",
+   "prompt": "İshak Paşa Palace, Türkiye, the council hall where guests were welcomed, İshak Paşa, he invites you to sit",
    "seed": 1892413904
   },
   {
@@ -3285,7 +3285,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Yakından",
-   "prompt": "İshak Paşa Palace, a carpet and a glass of tea, your own hand, you accept the tea with thanks",
+   "prompt": "İshak Paşa Palace, Türkiye, a carpet and a glass of tea, your own hand, you accept the tea with thanks",
    "seed": 1528400573
   },
   {
@@ -3294,7 +3294,7 @@
    "kind": "pook",
    "locus": "Agri",
    "title": "İshak Paşa Sarayı · Manzara",
-   "prompt": "İshak Paşa Palace, from the window: the mountain and the plain, the guests, they rest after the long road: peace",
+   "prompt": "İshak Paşa Palace, Türkiye, from the window: the mountain and the plain, the guests, they rest after the long road: peace",
    "seed": 273040
   },
   {
@@ -3303,7 +3303,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Kartal gözü",
-   "prompt": "Hagia Sophia of Trabzon, a stone church on a hill above the Black Sea, a golden eagle over the sea, it circles the bell tower",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, a stone church on a hill above the Black Sea, a golden eagle over the sea, it circles the bell tower",
    "seed": 1485751866
   },
   {
@@ -3312,7 +3312,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Giriş",
-   "prompt": "Hagia Sophia of Trabzon, a garden around the old church, a guide, she opens the door",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, a garden around the old church, a guide, she opens the door",
    "seed": 991713251
   },
   {
@@ -3321,7 +3321,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Yol",
-   "prompt": "Hagia Sophia of Trabzon, columns and painted walls, a painter of long ago, he mixes blue paint",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, columns and painted walls, a painter of long ago, he mixes blue paint",
    "seed": 747745115
   },
   {
@@ -3330,7 +3330,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Merkez",
-   "prompt": "Hagia Sophia of Trabzon, bright old frescoes of saints, the painter, he paints a face with kind eyes",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, bright old frescoes of saints, the painter, he paints a face with kind eyes",
    "seed": 1349052198
   },
   {
@@ -3339,7 +3339,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Yakından",
-   "prompt": "Hagia Sophia of Trabzon, a small painted stone, your own hand, you nearly touch the colour",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, a small painted stone, your own hand, you nearly touch the colour",
    "seed": 1801507461
   },
   {
@@ -3348,7 +3348,7 @@
    "kind": "pook",
    "locus": "Trabzon",
    "title": "Trabzon Ayasofyası · Manzara",
-   "prompt": "Hagia Sophia of Trabzon, from the hill: the Black Sea, visitors, they look out at the sea: peace",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, from the hill: the Black Sea, visitors, they look out at the sea: peace",
    "seed": 1941237576
   },
   {
@@ -3357,7 +3357,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Kartal gözü",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, a mosque and a cathedral inside one white kremlin on the Volga, a golden eagle between them, it lands between a minaret and a bell tower",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a mosque and a cathedral inside one white kremlin on the Volga, a golden eagle between them, it lands between a minaret and a bell tower",
    "seed": 37785031
   },
   {
@@ -3366,7 +3366,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Giriş",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, the kremlin gate, two friends meeting, they greet each other",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, the kremlin gate, two friends meeting, they greet each other",
    "seed": 1709299523
   },
   {
@@ -3375,7 +3375,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Yol",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, a street between trees and a leaning tower, a child, she runs between the two buildings",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a street between trees and a leaning tower, a child, she runs between the two buildings",
    "seed": 590513810
   },
   {
@@ -3384,7 +3384,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Merkez",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, the blue domes of the mosque and the golden domes of the cathedral, an imam and a priest, they walk side by side",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, the blue domes of the mosque and the golden domes of the cathedral, an imam and a priest, they walk side by side",
    "seed": 374076347
   },
   {
@@ -3393,7 +3393,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Yakından",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, a candle and a carpet, your own hand, you light a candle and sit on the carpet",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a candle and a carpet, your own hand, you light a candle and sit on the carpet",
    "seed": 1645779253
   },
   {
@@ -3402,7 +3402,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Kul Şerif Camii ve Müjde Katedrali · Manzara",
-   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, from the wall: one city, two faiths, neighbours, they live side by side: peace",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, from the wall: one city, two faiths, neighbours, they live side by side: peace",
    "seed": 1983190781
   },
   {
@@ -3411,7 +3411,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Kartal gözü",
-   "prompt": "Sinop Fortress Prison, an old fortress prison by the sea, a golden eagle over the walls, it flies free above the towers",
+   "prompt": "Sinop Fortress Prison, Türkiye, an old fortress prison by the sea, a golden eagle over the walls, it flies free above the towers",
    "seed": 271997530
   },
   {
@@ -3420,7 +3420,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Giriş",
-   "prompt": "Sinop Fortress Prison, heavy iron doors and stone walls, a guide, she opens the cell door",
+   "prompt": "Sinop Fortress Prison, Türkiye, heavy iron doors and stone walls, a guide, she opens the cell door",
    "seed": 212963305
   },
   {
@@ -3429,7 +3429,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Yol",
-   "prompt": "Sinop Fortress Prison, a courtyard and a small barred window, a prisoner from long ago, he looks at the sky through the bars",
+   "prompt": "Sinop Fortress Prison, Türkiye, a courtyard and a small barred window, a prisoner from long ago, he looks at the sky through the bars",
    "seed": 768673382
   },
   {
@@ -3438,7 +3438,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Merkez",
-   "prompt": "Sinop Fortress Prison, the towers and the city walls, a writer who was imprisoned here, he writes about freedom",
+   "prompt": "Sinop Fortress Prison, Türkiye, the towers and the city walls, a writer who was imprisoned here, he writes about freedom",
    "seed": 335992503
   },
   {
@@ -3447,7 +3447,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Yakından",
-   "prompt": "Sinop Fortress Prison, a book and a pencil, your own hand, you write the word freedom",
+   "prompt": "Sinop Fortress Prison, Türkiye, a book and a pencil, your own hand, you write the word freedom",
    "seed": 1128512493
   },
   {
@@ -3456,7 +3456,7 @@
    "kind": "pook",
    "locus": "Sinop",
    "title": "Sinop Kalesi Cezaevi · Manzara",
-   "prompt": "Sinop Fortress Prison, from the walls: open sea and sky, visitors, they leave the prison: freedom, peace",
+   "prompt": "Sinop Fortress Prison, Türkiye, from the walls: open sea and sky, visitors, they leave the prison: freedom, peace",
    "seed": 927958605
   },
   {
@@ -3465,7 +3465,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Kartal gözü",
-   "prompt": "An ebru studio, a small studio in an old Istanbul street, a golden eagle on the windowsill, it watches the colours swirl",
+   "prompt": "An ebru studio, Türkiye, a small studio in an old Istanbul street, a golden eagle on the windowsill, it watches the colours swirl",
    "seed": 1574887666
   },
   {
@@ -3474,7 +3474,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Giriş",
-   "prompt": "An ebru studio, a door into a room with a tray of water on a table, the ebru master, he welcomes you with wet hands",
+   "prompt": "An ebru studio, Türkiye, a door into a room with a tray of water on a table, the ebru master, he welcomes you with wet hands",
    "seed": 1065327827
   },
   {
@@ -3483,7 +3483,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Yol",
-   "prompt": "An ebru studio, paints, brushes and water, the apprentice, he shakes paint from the brush",
+   "prompt": "An ebru studio, Türkiye, paints, brushes and water, the apprentice, he shakes paint from the brush",
    "seed": 409676225
   },
   {
@@ -3492,7 +3492,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Merkez",
-   "prompt": "An ebru studio, colours floating on water, turning into a tulip, the master, he pulls a needle and a flower appears",
+   "prompt": "An ebru studio, Türkiye, colours floating on water, turning into a tulip, the master, he pulls a needle and a flower appears",
    "seed": 261342452
   },
   {
@@ -3501,7 +3501,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Yakından",
-   "prompt": "An ebru studio, a single drop of paint on the water, your own hand, you drop the colour and watch it spread",
+   "prompt": "An ebru studio, Türkiye, a single drop of paint on the water, your own hand, you drop the colour and watch it spread",
    "seed": 136864748
   },
   {
@@ -3510,7 +3510,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Ebru atölyesi · Manzara",
-   "prompt": "An ebru studio, the paper lifted: a flower pattern, everyone in the studio, they smile at the new picture: peace",
+   "prompt": "An ebru studio, Türkiye, the paper lifted: a flower pattern, everyone in the studio, they smile at the new picture: peace",
    "seed": 129782902
   },
   {
@@ -3519,7 +3519,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Kartal gözü",
-   "prompt": "A coffeehouse, an old coffeehouse on a busy Istanbul square, a golden eagle on the awning, it smells the coffee",
+   "prompt": "A coffeehouse, Türkiye, an old coffeehouse on a busy Istanbul square, a golden eagle on the awning, it smells the coffee",
    "seed": 1000034615
   },
   {
@@ -3528,7 +3528,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Giriş",
-   "prompt": "A coffeehouse, a door, tables outside, the coffee maker, he waves you to a chair",
+   "prompt": "A coffeehouse, Türkiye, a door, tables outside, the coffee maker, he waves you to a chair",
    "seed": 582002365
   },
   {
@@ -3537,7 +3537,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Yol",
-   "prompt": "A coffeehouse, chairs, tables, men playing backgammon, two old friends, they argue happily over the game",
+   "prompt": "A coffeehouse, Türkiye, chairs, tables, men playing backgammon, two old friends, they argue happily over the game",
    "seed": 1280036748
   },
   {
@@ -3546,7 +3546,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Merkez",
-   "prompt": "A coffeehouse, Turkish coffee boiled in a small pot, the coffee maker, he pours the foam into the cups",
+   "prompt": "A coffeehouse, Türkiye, Turkish coffee boiled in a small pot, the coffee maker, he pours the foam into the cups",
    "seed": 1510753778
   },
   {
@@ -3555,7 +3555,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Yakından",
-   "prompt": "A coffeehouse, a small cup and its saucer, your own hand, you turn the cup upside down to read the grounds",
+   "prompt": "A coffeehouse, Türkiye, a small cup and its saucer, your own hand, you turn the cup upside down to read the grounds",
    "seed": 113365282
   },
   {
@@ -3564,7 +3564,7 @@
    "kind": "pook",
    "locus": "Istanbul",
    "title": "Kahvehane · Manzara",
-   "prompt": "A coffeehouse, friends talking for hours, old friends, they say: a cup of coffee is remembered forty years: peace",
+   "prompt": "A coffeehouse, Türkiye, friends talking for hours, old friends, they say: a cup of coffee is remembered forty years: peace",
    "seed": 639230766
   },
   {
@@ -3573,7 +3573,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Kartal gözü",
-   "prompt": "An İznik tile kiln, a small town by a lake famous for its tiles, a golden eagle over the lake, it lands on a kiln chimney",
+   "prompt": "An İznik tile kiln, Türkiye, a small town by a lake famous for its tiles, a golden eagle over the lake, it lands on a kiln chimney",
    "seed": 132613350
   },
   {
@@ -3582,7 +3582,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Giriş",
-   "prompt": "An İznik tile kiln, a workshop door, tiles on the walls, the tile maker, she shows you her work",
+   "prompt": "An İznik tile kiln, Türkiye, a workshop door, tiles on the walls, the tile maker, she shows you her work",
    "seed": 1307951782
   },
   {
@@ -3591,7 +3591,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Yol",
-   "prompt": "An İznik tile kiln, clay, paints and brushes on a table, the painter, she paints a tulip in blue",
+   "prompt": "An İznik tile kiln, Türkiye, clay, paints and brushes on a table, the painter, she paints a tulip in blue",
    "seed": 1832055131
   },
   {
@@ -3600,7 +3600,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Merkez",
-   "prompt": "An İznik tile kiln, the kiln glowing with fire, the kiln master, he opens the kiln with a hook",
+   "prompt": "An İznik tile kiln, Türkiye, the kiln glowing with fire, the kiln master, he opens the kiln with a hook",
    "seed": 206035798
   },
   {
@@ -3609,7 +3609,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Yakından",
-   "prompt": "An İznik tile kiln, a finished tile, blue and red, your own hand, you feel its smooth glaze",
+   "prompt": "An İznik tile kiln, Türkiye, a finished tile, blue and red, your own hand, you feel its smooth glaze",
    "seed": 199153489
   },
   {
@@ -3618,7 +3618,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "İznik çini fırını · Manzara",
-   "prompt": "An İznik tile kiln, tiles with tulips on a mosque wall, visitors, they admire the flowers that never fade: peace",
+   "prompt": "An İznik tile kiln, Türkiye, tiles with tulips on a mosque wall, visitors, they admire the flowers that never fade: peace",
    "seed": 427857143
   },
   {
@@ -3627,7 +3627,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Kartal gözü",
-   "prompt": "The Karagöz shadow theatre, an old theatre in Bursa, children waiting, a golden eagle on the roof, it hears laughter inside",
+   "prompt": "The Karagöz shadow theatre, Türkiye, an old theatre in Bursa, children waiting, a golden eagle on the roof, it hears laughter inside",
    "seed": 1413128817
   },
   {
@@ -3636,7 +3636,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Giriş",
-   "prompt": "The Karagöz shadow theatre, a door and rows of children, an usher, she gives you a seat",
+   "prompt": "The Karagöz shadow theatre, Türkiye, a door and rows of children, an usher, she gives you a seat",
    "seed": 167563845
   },
   {
@@ -3645,7 +3645,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Yol",
-   "prompt": "The Karagöz shadow theatre, a light behind a white screen, shadows moving, the puppeteer, he holds two puppets on sticks",
+   "prompt": "The Karagöz shadow theatre, Türkiye, a light behind a white screen, shadows moving, the puppeteer, he holds two puppets on sticks",
    "seed": 1284991072
   },
   {
@@ -3654,7 +3654,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Merkez",
-   "prompt": "The Karagöz shadow theatre, Karagöz and Hacivat arguing on the screen, Karagöz, he makes a joke and everyone laughs",
+   "prompt": "The Karagöz shadow theatre, Türkiye, Karagöz and Hacivat arguing on the screen, Karagöz, he makes a joke and everyone laughs",
    "seed": 1909718186
   },
   {
@@ -3663,7 +3663,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Yakından",
-   "prompt": "The Karagöz shadow theatre, a leather puppet with bright colours, your own hand, you move the puppet's arm",
+   "prompt": "The Karagöz shadow theatre, Türkiye, a leather puppet with bright colours, your own hand, you move the puppet's arm",
    "seed": 1459566
   },
   {
@@ -3672,7 +3672,7 @@
    "kind": "pook",
    "locus": "Bursa",
    "title": "Karagöz perdesi · Manzara",
-   "prompt": "The Karagöz shadow theatre, the show ends; they always make up, Karagöz and Hacivat, they shake hands: peace",
+   "prompt": "The Karagöz shadow theatre, Türkiye, the show ends; they always make up, Karagöz and Hacivat, they shake hands: peace",
    "seed": 574371688
   },
   {
@@ -3681,7 +3681,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Kartal gözü",
-   "prompt": "A village kilim loom, a village house on the plain, a golden eagle over the village, it sees a carpet drying in the sun",
+   "prompt": "A village kilim loom, Türkiye, a village house on the plain, a golden eagle over the village, it sees a carpet drying in the sun",
    "seed": 27363138
   },
   {
@@ -3690,7 +3690,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Giriş",
-   "prompt": "A village kilim loom, a door, a carpet hanging on the wall, the weaver, she invites you in",
+   "prompt": "A village kilim loom, Türkiye, a door, a carpet hanging on the wall, the weaver, she invites you in",
    "seed": 1108874068
   },
   {
@@ -3699,7 +3699,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Yol",
-   "prompt": "A village kilim loom, wool and coloured threads, a girl spinning wool, she spins it into thread",
+   "prompt": "A village kilim loom, Türkiye, wool and coloured threads, a girl spinning wool, she spins it into thread",
    "seed": 1949309762
   },
   {
@@ -3708,7 +3708,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Merkez",
-   "prompt": "A village kilim loom, the loom with a pattern growing, the weaver, her hands move fast",
+   "prompt": "A village kilim loom, Türkiye, the loom with a pattern growing, the weaver, her hands move fast",
    "seed": 81122404
   },
   {
@@ -3717,7 +3717,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Yakından",
-   "prompt": "A village kilim loom, one thread in your fingers, your own hand, you add one knot to the kilim",
+   "prompt": "A village kilim loom, Türkiye, one thread in your fingers, your own hand, you add one knot to the kilim",
    "seed": 1452609430
   },
   {
@@ -3726,7 +3726,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Kilim tezgâhı · Manzara",
-   "prompt": "A village kilim loom, the finished kilim in the house, the family, they sit on it together: peace",
+   "prompt": "A village kilim loom, Türkiye, the finished kilim in the house, the family, they sit on it together: peace",
    "seed": 891625337
   },
   {
@@ -3735,7 +3735,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Kartal gözü",
-   "prompt": "Çatalhöyük Neolithic town, a low mound on the plain, the ruins of a town nine thousand years old, a golden eagle over the mound, it sees roofs without streets",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, a low mound on the plain, the ruins of a town nine thousand years old, a golden eagle over the mound, it sees roofs without streets",
    "seed": 1255255229
   },
   {
@@ -3744,7 +3744,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Giriş",
-   "prompt": "Çatalhöyük Neolithic town, you enter through the roof, down a ladder, a woman from the old town, she climbs down into her home",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, you enter through the roof, down a ladder, a woman from the old town, she climbs down into her home",
    "seed": 1997616149
   },
   {
@@ -3753,7 +3753,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Yol",
-   "prompt": "Çatalhöyük Neolithic town, houses packed side by side, painted walls, a child of the old town, she draws on the wall",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, houses packed side by side, painted walls, a child of the old town, she draws on the wall",
    "seed": 1332429093
   },
   {
@@ -3762,7 +3762,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Merkez",
-   "prompt": "Çatalhöyük Neolithic town, wall paintings of animals and people, the painter, she paints a red bull",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, wall paintings of animals and people, the painter, she paints a red bull",
    "seed": 1421413238
   },
   {
@@ -3771,7 +3771,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Yakından",
-   "prompt": "Çatalhöyük Neolithic town, a stone tool and clay, your own hand, you hold a tool nine thousand years old",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, a stone tool and clay, your own hand, you hold a tool nine thousand years old",
    "seed": 6978951
   },
   {
@@ -3780,7 +3780,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Çatalhöyük · Manzara",
-   "prompt": "Çatalhöyük Neolithic town, from the mound: the wide plain and sky, the people of the old town, they lived together without walls: peace",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, from the mound: the wide plain and sky, the people of the old town, they lived together without walls: peace",
    "seed": 983049793
   },
   {
@@ -3789,7 +3789,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Kartal gözü",
-   "prompt": "Nasreddin Hodja's Akşehir, the small town of Akşehir by a lake, where Nasreddin Hodja lived, a golden eagle over the town, it sees a man riding a donkey backwards",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the small town of Akşehir by a lake, where Nasreddin Hodja lived, a golden eagle over the town, it sees a man riding a donkey backwards",
    "seed": 977785066
   },
   {
@@ -3798,7 +3798,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Giriş",
-   "prompt": "Nasreddin Hodja's Akşehir, the town gate, Nasreddin Hodja on his donkey, he rides backwards and waves",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the town gate, Nasreddin Hodja on his donkey, he rides backwards and waves",
    "seed": 1424859153
   },
   {
@@ -3807,7 +3807,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Yol",
-   "prompt": "Nasreddin Hodja's Akşehir, a street market, a merchant, he laughs at the Hodja's joke",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, a street market, a merchant, he laughs at the Hodja's joke",
    "seed": 95110642
   },
   {
@@ -3816,7 +3816,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Merkez",
-   "prompt": "Nasreddin Hodja's Akşehir, a funny story told in the square, Nasreddin Hodja, he tells a joke with a lesson inside",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, a funny story told in the square, Nasreddin Hodja, he tells a joke with a lesson inside",
    "seed": 1570564339
   },
   {
@@ -3825,7 +3825,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Yakından",
-   "prompt": "Nasreddin Hodja's Akşehir, the Hodja's big turban, your own hand, you try on the turban",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the Hodja's big turban, your own hand, you try on the turban",
    "seed": 1770929678
   },
   {
@@ -3834,7 +3834,7 @@
    "kind": "pook",
    "locus": "Konya",
    "title": "Nasreddin Hoca, Akşehir · Manzara",
-   "prompt": "Nasreddin Hodja's Akşehir, everyone laughing in the square, friends, they laugh together: peace",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, everyone laughing in the square, friends, they laugh together: peace",
    "seed": 1422223599
   },
   {
@@ -3843,7 +3843,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Kartal gözü",
-   "prompt": "The felt yurt, a round felt tent on the steppe, the home of Turkic peoples, a golden eagle over the steppe, it lands on the tent's smoke hole",
+   "prompt": "The felt yurt, Türkiye, a round felt tent on the steppe, the home of Turkic peoples, a golden eagle over the steppe, it lands on the tent's smoke hole",
    "seed": 191946991
   },
   {
@@ -3852,7 +3852,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Giriş",
-   "prompt": "The felt yurt, a small door into the yurt, the host, she opens the door and welcomes you",
+   "prompt": "The felt yurt, Türkiye, a small door into the yurt, the host, she opens the door and welcomes you",
    "seed": 252523122
   },
   {
@@ -3861,7 +3861,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Yol",
-   "prompt": "The felt yurt, horses and sheep outside, wool drying, a boy with a horse, he brushes the horse",
+   "prompt": "The felt yurt, Türkiye, horses and sheep outside, wool drying, a boy with a horse, he brushes the horse",
    "seed": 1277831532
   },
   {
@@ -3870,7 +3870,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Merkez",
-   "prompt": "The felt yurt, a fire in the centre, smoke rising through the roof, the host, she puts the teapot on the fire",
+   "prompt": "The felt yurt, Türkiye, a fire in the centre, smoke rising through the roof, the host, she puts the teapot on the fire",
    "seed": 471722947
   },
   {
@@ -3879,7 +3879,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Yakından",
-   "prompt": "The felt yurt, a piece of felt and a cup of tea, your own hand, you sit on the felt and drink",
+   "prompt": "The felt yurt, Türkiye, a piece of felt and a cup of tea, your own hand, you sit on the felt and drink",
    "seed": 51174353
   },
   {
@@ -3888,7 +3888,7 @@
    "kind": "pook",
    "locus": "Kazan",
    "title": "Keçe otağ · Manzara",
-   "prompt": "The felt yurt, the evening steppe, guests from Bashkortostan, Tatarstan and Türkiye, they share one fire: peace",
+   "prompt": "The felt yurt, Türkiye, the evening steppe, guests from Bashkortostan, Tatarstan and Türkiye, they share one fire: peace",
    "seed": 1831752325
   }
  ]
