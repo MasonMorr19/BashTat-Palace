@@ -2,6 +2,9 @@
 
 **BashTat** (БашТат) is one app with three memory palaces: **Bashkir**, **Tatar** and, since December 2026, **Turkish**. Each palace keeps its own folder, vault and voice. **BashTat Net** links twin words across the two, and **BashTat Explorer** is the app that opens both.
 
+
+Coding agents (Codex, Claude Code): start with [AGENTS.md](AGENTS.md) for the layout, the checks and the rules.
+
 ## The app: Bashkort Mind and Tatar Mind
 
 **BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind** or **🌹 Turkish Mind (Gül)** at the top of the sidebar; each keeps its own progress.
