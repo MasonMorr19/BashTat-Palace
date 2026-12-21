@@ -20,6 +20,7 @@ import shutil
 import http.server
 import pathlib
 import socket
+import sys
 import webbrowser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -91,19 +92,54 @@ def save_inbox(req: dict, root: pathlib.Path = ROOT) -> dict:
     return {"saved": saved}
 
 
+def save_text(req: dict) -> dict:
+    """📚 Text hunt: keep a text in corpus/open or corpus/private and rebuild the sentences."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import corpus
+    text = str(req.get("text", ""))
+    if len(text.strip()) < 20:
+        raise ValueError("the text is empty")
+    dest = corpus.add(None, str(req.get("palace", "")), str(req.get("title", ""))[:120],
+                      str(req.get("source", ""))[:300], str(req.get("licence", "private")),
+                      str(req.get("licence", "private")), text=text)
+    rep = corpus.build(quiet=True)
+    pal, kind = req["palace"], req["licence"]
+    return {"saved": str(dest.relative_to(ROOT)).replace("\\", "/"), "texts": rep[(pal, kind)][0],
+            "sentences": rep[(pal, kind)][1]}
+
+
+def private_texts() -> dict:
+    out = {}
+    for pal in ("bashkir", "tatar", "turkish"):
+        f = ROOT / "app" / "data" / pal / "texts_private.json"
+        out[pal] = json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {"texts": [], "sentences": []}
+    return out
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):  # no line per clip in the window
         pass
 
+    def do_GET(self):
+        if self.path == "/texts-private":  # private texts are read here, never baked into the page
+            body = json.dumps(private_texts(), ensure_ascii=False).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        return super().do_GET()
+
     def do_POST(self):
-        if self.path not in ("/pictures", "/inbox"):
+        if self.path not in ("/pictures", "/inbox", "/corpus"):
             return self.send_error(404)
         try:
             n = int(self.headers.get("Content-Length", 0))
-            if n > 200_000:
+            if n > (40_000_000 if self.path == "/corpus" else 200_000):  # a whole book is fine
                 raise ValueError("too big")
             req = json.loads(self.rfile.read(n) or b"{}")
-            out, code = (save_pictures(req) if self.path == "/pictures" else save_inbox(req)), 200
+            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text}[self.path](req)), 200
         except (ValueError, json.JSONDecodeError) as e:
             out, code = {"error": str(e)}, 400
         body = json.dumps(out).encode("utf-8")

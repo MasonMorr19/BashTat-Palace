@@ -693,7 +693,7 @@
     if (sen.length) h += pager() + sen.slice(pg * PER, (pg + 1) * PER).map(function (x) {
       return '<div class="drow"><button class="cell" data-say="' + esc(x[0]) + '">' + esc(x[0]) + '</button><div class="en">' + esc(x[1]) +
         (x[2] ? ' <a href="' + esc(x[2]) + '" target="_blank" rel="noopener" class="meta">' + esc(src(x[3])) + "</a>" : ' <span class="meta">' + esc(src(x[3])) + "</span>") + "</div>" +
-        (x[4] ? '<div class="meta">' + L(p).twin + ' twin: <span lang="' + L(p).twinCode + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
+        (x[3] === "text" ? '<div class="meta">📚 ' + esc(x[4]) + "</div>" : x[4] ? '<div class="meta">' + L(p).twin + ' twin: <span lang="' + L(p).twinCode + '">' + esc(x[4]) + "</span></div>" : "") + "</div>";
     }).join("") + (sen.length ? pager() : "");
     if (q && !own.length && !ent.length && !sen.length) h += '<p class="meta">Nothing found for “' + esc(state.dq) + "”.</p>";
     var cred = Object.keys(o.sources).map(function (k) { var s = o.sources[k];
@@ -786,6 +786,98 @@
       a.download = "bashtat-inbox-" + pal + "-" + day + ".tsv"; document.body.appendChild(a); a.click(); a.remove();
     });
     state.awmsg = "Downloaded. Once import_words.bat has run, tap Clear this list."; render();
+  }
+
+  // ---- 📚 Text hunt: a book or text (.txt / .md, or pasted) becomes sentences to read, hear and record.
+  // Open texts (free to share) go to corpus/open and GitHub; private ones (a book you own) stay in
+  // corpus/private on this PC. Saving needs BashTat.bat; the word list works anywhere. tools/corpus.py ----
+  var PRIV = null;
+  function loadPrivate() {
+    if (PRIV || !onServer()) return;
+    PRIV = {};
+    fetch("/texts-private").then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) {
+      PRIV = j || {};
+      Object.keys(PRIV).forEach(function (pal) {
+        var o = (D.open || {})[pal], t = PRIV[pal] || {}, title = {};
+        (t.texts || []).forEach(function (x) { title[x.id] = x.title; });
+        if (o && t.sentences) t.sentences.forEach(function (s) { o.sentences.unshift([s[0], "", "", "text", "🔒 " + (title[s[1]] || s[1])]); });
+      });
+      render();
+    }).catch(function () { PRIV = {}; });
+  }
+  function huntSplit(text) {
+    return text.replace(/\[\[([^\]|]*\|)?([^\]]*)\]\]/g, "$2").replace(/^\s{0,3}#{1,6}\s*/gm, "").replace(/[*_`~]+/g, "")
+      .split(/(?<=[.!?…])["»”)]*\s+|\n\s*\n/).map(function (s) { return s.replace(/\s+/g, " ").trim(); })
+      .filter(function (s) { var n = s.split(" ").length; return n >= 3 && n <= 40; });
+  }
+  function viewHunt(p) {
+    loadPrivate();
+    var h = state.hunt || {}, o = (D.open || {})[p.id] || { entries: [], texts: [] };
+    var mine = (o.texts || []).map(function (x) { return "<li>🌍 " + esc(x.title) + ' <span class="meta">' + x.n + " sentences · " + esc(x.source) + "</span></li>"; })
+      .concat((((PRIV || {})[p.id] || {}).texts || []).map(function (x) { return "<li>🔒 " + esc(x.title) + ' <span class="meta">' + x.n + " sentences · stays on this PC</span></li>"; }));
+    var out = '<p class="meta">Found a book, a poem, a page of a newspaper? Bring it in: the app cuts it into sentences, shows the words your dictionary doesn\'t know yet, ' +
+      "and keeps it so <b>hunt.bat</b> can record every sentence. " + (onServer() ? "" : "<b>Open BashTat.bat to save texts</b>; here you can still look for new words.") + "</p>" +
+      '<div class="panel awform"><label class="awf">A .txt or .md file<input type="file" id="hfile" accept=".txt,.md,.markdown,text/plain"></label>' +
+      '<label class="awf">Title<input id="htitle" value="' + esc(h.title || "") + '"></label>' +
+      '<label class="awf">Where it came from<input id="hsrc" placeholder="Wikisource, a book I own, page 12 …" value="' + esc(h.src || "") + '"></label>' +
+      '<label class="awf">Can it be shared?<select id="hlic"><option value="private">🔒 Private: stays on this PC (a book you own)</option>' +
+      '<option value="open"' + (h.lic === "open" ? " selected" : "") + '>🌍 Open: free to share (public domain, CC, my own writing)</option></select></label>' +
+      '<label class="awf" style="grid-column:1/-1">…or paste the text<textarea id="htext" rows="6" style="font-size:17px">' + esc(h.text || "") + "</textarea></label>" +
+      '<p><button class="btn" id="hsave"' + (onServer() ? "" : " disabled") + ">📚 Keep this text</button></p></div>" + (state.hmsg ? '<p class="ok">' + esc(state.hmsg) + "</p>" : "");
+    if (h.text) {
+      var sents = huntSplit(h.text), seen = {}, unknown = {}, found = 0, known = 0;
+      sents.forEach(function (s) {
+        (s.toLowerCase().match(/[^\s.,!?;:«»"“”()\[\]0-9—–-]+/g) || []).forEach(function (w) {
+          if (w.length < 3 || seen[w]) { if (unknown[w]) unknown[w].n++; return; }
+          seen[w] = 1;
+          if (FORMS[p.id] === undefined) findForm(p, "x");
+          if (w in (FORMS[p.id] || {})) { known++; return; }
+          if (findForm(p, w)) { found++; return; }
+          unknown[w] = { n: 1, ex: s };
+        });
+      });
+      var top = Object.keys(unknown).sort(function (a, b) { return unknown[b].n - unknown[a].n; });
+      out += "<h3>What's in it</h3><p>" + sents.length + " sentences · " + Object.keys(seen).length + " different words: " + known + " in the dictionary, " + found +
+        " found inside their endings, <b>" + top.length + " new</b>.</p>";
+      if (top.length) out += "<h3>New words, most frequent first</h3>" + top.slice(0, 60).map(function (w) {
+        return '<div class="drow"><b lang="' + L(p).code + '">' + esc(w) + '</b> <span class="meta">×' + unknown[w].n + " · " + esc(unknown[w].ex.slice(0, 90)) + "</span> " +
+          '<button class="pill" data-hadd="' + esc(w) + '" data-hex="' + esc(unknown[w].ex) + '">➕ inbox</button></div>'; }).join("") +
+        '<p class="meta">➕ inbox puts the word with its sentence in the word inbox; write its English there (inbox/' + p.id + ".tsv) before import_words.bat. All of them, after saving: hunt/" + p.id + "-unknown.tsv.</p>";
+      out += "<h3>First sentences</h3>" + sents.slice(0, 12).map(function (s) { return '<div class="drow"><button class="cell" data-say="' + esc(s) + '">' + esc(s) + "</button></div>"; }).join("");
+    }
+    if (mine.length) out += "<h3>Your texts</h3><ul>" + mine.join("") + "</ul>";
+    return out;
+  }
+  function huntRead() {
+    function v(id) { var el = document.getElementById(id); return el ? el.value : ""; }
+    state.hunt = { title: v("htitle").trim(), src: v("hsrc").trim(), lic: v("hlic"), text: v("htext") };
+  }
+  function saveHunt() {
+    huntRead(); var h = state.hunt, p = palace();
+    if (!h.text.trim()) { state.hmsg = "Choose a file or paste a text first."; render(); return; }
+    if (h.lic === "open" && !h.src) { state.hmsg = "An open text needs its source and licence, e.g. Wikisource, public domain."; render(); return; }
+    fetch("/corpus", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ palace: p.id, title: h.title || "Untitled", source: h.src, licence: h.lic, text: h.text }) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); })
+      .then(function (j) { state.hmsg = "Kept as " + j.saved + ". Now run hunt.bat: it records the sentences" + (h.lic === "open" ? " and, online, puts the text on GitHub." : " (they stay on this PC)."); PRIV = null; render(); })
+      .catch(function (e) { state.hmsg = "Not saved: " + e.message; render(); });
+  }
+  document.addEventListener("change", function (e) {
+    var el = e.target;
+    if (el.id === "hfile" && el.files && el.files[0]) {
+      var f = el.files[0], rd = new FileReader();
+      rd.onload = function () {
+        huntRead(); state.hunt.text = String(rd.result || "");
+        if (!state.hunt.title) state.hunt.title = f.name.replace(/\.(txt|md|markdown)$/i, "");
+        state.hmsg = ""; render();
+      };
+      rd.readAsText(f, "utf-8");
+    } else if (el.id === "htext" || el.id === "htitle" || el.id === "hsrc" || el.id === "hlic") { huntRead(); if (el.id === "htext") render(); }
+  });
+  function huntToInbox(word, ex) {
+    var row = { palace: palace().id, word: word, english: "?", sentence: ex, source: "Text hunt: " + ((state.hunt || {}).title || "") };
+    if (onServer()) fetch("/inbox", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ rows: [row] }) });
+    else { var a = inboxLoad(); a.push(row); inboxSave(a); }
   }
 
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
@@ -1342,7 +1434,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["addword", "➕ Add word"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1359,7 +1451,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "addword" ? viewAddWord(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -1377,12 +1469,14 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
       if (v) { pf.first[t.dataset.pfirst] = v; var one = {}; one[t.dataset.pfirst] = v; savePicPrefs(pf, { first: one }); } return;
     }
+    if (t.id === "hsave") { saveHunt(); return; }
+    if (t.dataset.hadd) { huntToInbox(t.dataset.hadd, t.dataset.hex || ""); t.disabled = true; t.textContent = "✓ in inbox"; return; }
     if (t.id === "awsave") { addWord(); return; }
     if (t.id === "awdl") { downloadInbox(); return; }
     if (t.id === "awclear") { inboxSave([]); state.awmsg = "Cleared the words kept in this browser."; render(); return; }

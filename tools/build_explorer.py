@@ -407,6 +407,10 @@ def open_data(palace):
     twins = read_opt(ROOT / "app" / "data" / "net" / "twins.json")
     sources = {**lex.get("sources", {}), **ex.get("sources", {})}
     yours = my_words(palace)
+    texts = read_opt(ROOT / "app" / "data" / palace / "texts.json")   # open texts only (tools/corpus.py)
+    title = {t["id"]: t["title"] for t in texts.get("texts", [])}
+    if texts.get("texts"):
+        sources["text"] = {"name": "Your open texts (corpus/open, 📚 Text hunt)", "licence": "see each text", "url": ""}
     entries = [[e["w"], e["en"], "", "mine", e["src"]] for e in yours]
     entries += [[e["w"], e["en"], e.get("pos", ""), e["src"], ""] for e in lex.get("entries", [])]
     if yours:
@@ -425,7 +429,9 @@ def open_data(palace):
         sources["twin"] = twins["source"]
     return {"entries": entries,
             "sentences": [[e["sentence"], e.get("sentence_en", ""), "", "mine", ""] for e in yours if e.get("sentence")] +
+                         [[s, "", "", "text", title.get(tid, tid)] for s, tid in texts.get("sentences", [])] +
                          [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
+            "texts": texts.get("texts", []),
             "mine": [{k: e[k] for k in ("w", "en", "src", "added", "place", "room", "sentence", "sentence_en", "twins") if k in e}
                      for e in yours],
             "sources": sources}

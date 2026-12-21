@@ -12,3 +12,8 @@ palaces/STOP_PAINT
 palaces/painting_now.html
 palaces/repaint.json
 inbox/done/
+
+# Text hunt: private texts and their data stay on this PC
+corpus/private/
+app/data/*/texts_private.json
+hunt/

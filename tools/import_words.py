@@ -151,8 +151,8 @@ def problems(palace: str, row: dict) -> list[str]:
     bad = []
     if not row["word"]:
         bad.append("no word")
-    if not row["english"]:
-        bad.append("no English meaning")
+    if row["english"] in ("", "?"):
+        bad.append("no English meaning yet (write it in the english column)")
     if row["room"] and row["room"].lower() not in ROOMS:
         bad.append(f"room must be one of {', '.join(ROOMS)}")
     if any(len(row[c]) > LIMIT for c in COLS):
