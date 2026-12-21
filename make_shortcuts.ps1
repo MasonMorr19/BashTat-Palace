@@ -8,6 +8,7 @@ $items = @(
     @{ Name = 'BashTat Streamlit (old app)'; Target = Join-Path $here 'run_app.bat' },
     @{ Name = 'BashTat browser';  Target = Join-Path $here 'open_browser_app.bat' },
     @{ Name = 'BashTat captions'; Target = Join-Path $here 'run_captions.bat' },
+    @{ Name = 'BashTat Turkish captions'; Target = Join-Path $here 'turkish_captions.bat' },
     @{ Name = 'BashTat record audio'; Target = Join-Path $here 'record_audio.bat' },
     @{ Name = 'BashTat stop recording'; Target = Join-Path $here 'stop_recording.bat' },
     @{ Name = 'BashTat push recordings'; Target = Join-Path $here 'push_recordings.bat' },

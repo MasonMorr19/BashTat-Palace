@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import json
 import sys
+import zlib
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -86,6 +87,12 @@ class HfCtcEngine:
         return Heard(text, conf)
 
 
+def looping(text: str) -> bool:
+    """Whisper sometimes repeats itself on noise or music ("long-long-long-..."): such a line is no caption."""
+    raw = text.encode("utf-8")
+    return len(raw) > 40 and len(raw) / len(zlib.compress(raw)) > 2.4
+
+
 class WhisperEngine:
     """faster-whisper with the language fixed (Tagalog, Turkish, ...): one language, no judge.
 
@@ -94,6 +101,8 @@ class WhisperEngine:
     scale as the CTC engines; pieces Whisper thinks are not speech come back empty.
     """
 
+    WINDOW = 6.0  # seconds each piece is padded to (Whisper's own padding is 30)
+
     def __init__(self, lang: str, model: str = "small", threads: int = 0):
         from faster_whisper import WhisperModel  # noqa: PLC0415
 
@@ -101,11 +110,23 @@ class WhisperEngine:
         self._m = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=threads)
 
     def hear(self, audio: np.ndarray) -> Heard:
-        segs, _ = self._m.transcribe(np.asarray(audio, np.float32), language=self.lang, beam_size=1,
-                                     vad_filter=False, condition_on_previous_text=False)
-        segs = [s for s in segs if s.no_speech_prob < 0.6]
-        text = " ".join(s.text.strip() for s in segs).strip()
-        return Heard(text, _mean([s.avg_logprob for s in segs]))
+        """One short piece. Whisper normally pads every piece to 30 s, which costs about 12 s of thinking
+        per caption on the laptop; padding to WINDOW seconds instead takes about 1.5 s, so live TV keeps up."""
+        from faster_whisper.audio import pad_or_trim  # noqa: PLC0415
+        from faster_whisper.tokenizer import Tokenizer  # noqa: PLC0415
+
+        audio = np.asarray(audio, np.float32)
+        feats = self._m.feature_extractor(audio)
+        tok = Tokenizer(self._m.hf_tokenizer, True, task="transcribe", language=self.lang)
+        secs = min(30.0, max(self.WINDOW, len(audio) / 16_000 + 1.0))
+        r = self._m.model.generate(self._m.encode(pad_or_trim(feats, int(secs * 100))),
+                                   [[*tok.sot_sequence, tok.no_timestamps]], beam_size=1,
+                                   max_length=min(220, int(20 + 14 * secs)), return_scores=True,
+                                   return_no_speech_prob=True, suppress_blank=True)[0]
+        text = tok.decode(r.sequences_ids[0]).strip()
+        if r.no_speech_prob >= 0.6 or looping(text):
+            return Heard("", _mean([]))
+        return Heard(text, float(r.scores[0]))
 
 
 class FakeEngine:
