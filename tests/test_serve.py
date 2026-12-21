@@ -60,5 +60,23 @@ class ServeTest(unittest.TestCase):
             self.assertIn(f'"{name}"', app)
 
 
+class RunJobTest(unittest.TestCase):
+    """The ▶ buttons may start only the listed helper .bat files."""
+
+    def test_only_known_jobs_start(self):
+        started = []
+        for bad in ("del", "../x", "", "hunt.bat"):
+            with self.assertRaises(ValueError):
+                serve.run_job({"job": bad}, launch=lambda: started.append(1))
+        self.assertEqual(started, [])
+        out = serve.run_job({"job": "hunt"}, launch=lambda: started.append(1))
+        self.assertEqual(out["started"], "hunt.bat")
+        self.assertEqual(len(started), 1)
+
+    def test_every_job_bat_exists(self):
+        for job, (title, bat) in serve.JOBS.items():
+            self.assertTrue((ROOT / bat).exists(), bat)
+
+
 if __name__ == "__main__":
     unittest.main()
