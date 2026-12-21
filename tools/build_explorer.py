@@ -267,6 +267,21 @@ def builder():
     return {"patterns": pat.get("patterns", [])[:5], "bank": [[k, v] for k, v in bank.items() if v]}
 
 
+def pics():
+    """Every picture the painter knows (app/data/paint/prompts.json), with the kept versions on disk
+    (palaces/<palace>/pictures/<id>.vN.jpg) and the one shown now, for Settings > Pictures."""
+    items = read_opt(ROOT / "app" / "data" / "paint" / "prompts.json").get("items", [])
+    out = []
+    for it in items:
+        d = ROOT / "palaces" / it["palace"] / "pictures"
+        vs = sorted(int(m.group(1)) for f in d.glob(it["id"] + ".v*.jpg")
+                    if (m := re.fullmatch(re.escape(it["id"]) + r"\.v(\d+)\.jpg", f.name)))
+        shown = read_opt(d / "index.json").get(it["id"], {}).get("shown", 0)
+        out.append({"id": it["id"], "palace": it["palace"], "title": it["title"], "locus": it.get("locus", ""),
+                    "has": (d / (it["id"] + ".jpg")).is_file(), "versions": vs, "shown": shown})
+    return out
+
+
 def peace_gate():
     """The Peace Gate (app/data/shared/peace_gate.json): four doors, each with the clip key for
     its word and example when this palace has them recorded."""
@@ -402,7 +417,7 @@ def read_opt(path):
 
 
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(),
+    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),
             "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX}}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))

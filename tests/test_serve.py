@@ -11,6 +11,27 @@ sys.path.insert(0, str(ROOT / "tools"))
 import serve  # noqa: E402
 
 
+class PicturesTest(unittest.TestCase):
+    def test_choose_first_version_and_repaint_list(self):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            d = root / "palaces" / "turkish" / "pictures"
+            d.mkdir(parents=True)
+            for v, b in ((1, b"one"), (2, b"two")):
+                (d / f"turkish-st_tr_05.v{v}.jpg").write_bytes(b)
+            (d / "turkish-st_tr_05.jpg").write_bytes(b"two")
+            out = serve.save_pictures({"first": {"turkish-st_tr_05": 1},
+                                       "repaint": [{"id": "turkish-st_tr_05", "note": "six minarets"}]}, root)
+            self.assertEqual(out, {"first": ["turkish-st_tr_05"], "repaint": 1})
+            self.assertEqual((d / "turkish-st_tr_05.jpg").read_bytes(), b"one")
+            self.assertEqual(json.loads((d / "index.json").read_text())["turkish-st_tr_05"]["shown"], 1)
+            self.assertEqual(json.loads((root / "palaces" / "repaint.json").read_text())[0]["note"], "six minarets")
+            for bad in ({"first": {"../../etc": 1}}, {"first": {"turkish-st_tr_05": 9}}, {"repaint": [{"id": "x/../y"}]}):
+                with self.assertRaises(ValueError):
+                    serve.save_pictures(bad, root)
+
+
 class ServeTest(unittest.TestCase):
     def test_page_data_and_a_clip(self):
         port = serve.free_port(8650)
