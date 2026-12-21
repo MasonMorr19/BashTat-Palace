@@ -613,6 +613,42 @@
       }).join("") + "</div>";
   }
 
+  // Find a word inside its endings (томның = Том + "of"), the same rule as tools/forms.py:
+  // every reading up to three endings deep; fewest endings wins, then the longest stem.
+  var FORMS = {};
+  function findForm(p, word) {
+    var tab = (D.endings || {})[p.id], o = (D.open || {})[p.id];
+    if (!tab || !o) return null;
+    var known = FORMS[p.id];
+    if (!known) { known = FORMS[p.id] = {}; o.entries.forEach(function (e) { var k = String(e[0]).toLowerCase(); if (!(k in known)) known[k] = e[1]; }); }
+    var w = word.toLowerCase().trim();
+    if (!w || w.indexOf(" ") >= 0 || w in known) return null;
+    if (tab.irregular[w]) { var ir = tab.irregular[w]; return { stem: ir[0], en: known[ir[0]] || "", chain: [ir[1]] }; }
+    var soften = tab.soften || {}, lemma = tab.lemma || [], drop = tab.lemma_drop || [], best = null;
+    function entry(stem) {
+      var stems = [stem]; if (soften[stem.slice(-1)]) stems.push(stem.slice(0, -1) + soften[stem.slice(-1)]);
+      for (var i = 0; i < stems.length; i++) {
+        var s = stems[i]; if (s in known) return s;
+        var bases = [s]; if (drop.indexOf(s.slice(-1)) >= 0) bases.push(s.slice(0, -1));
+        for (var b = 0; b < bases.length; b++) for (var t = 0; t < lemma.length; t++) if ((bases[b] + lemma[t]) in known) return bases[b] + lemma[t];
+      }
+      return null;
+    }
+    function go(rest, chain) {
+      if (chain.length) {
+        var h = entry(rest);
+        if (h && (!best || chain.length < best.n || (chain.length === best.n && rest.length > best.len)))
+          best = { n: chain.length, len: rest.length, stem: h, chain: chain.slice().reverse() };
+      }
+      if (chain.length === 3) return;
+      tab.endings.forEach(function (e) {
+        if (rest.length - e[0].length >= 2 && rest.slice(-e[0].length) === e[0]) go(rest.slice(0, -e[0].length), chain.concat([e[1]]));
+      });
+    }
+    go(w, []);
+    return best && { stem: best.stem, en: known[best.stem] || "", chain: best.chain };
+  }
+
   // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
   // 📖 Dictionary: the palace's own words first, then open entries (SMOL, Wiktionary) and
   // example sentences (Tatoeba), each with its source; credits at the foot.
@@ -632,6 +668,10 @@
       o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
       (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
+    var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
+    if (form) h += '<div class="panel"><b>' + esc(state.dq.trim()) + '</b> = <button class="cell" data-say="' + esc(form.stem) + '">' + esc(form.stem) + "</button>" +
+      ' <span class="en">' + esc(form.en) + "</span> + " + form.chain.map(function (c) { return '<span class="chip">' + esc(c) + "</span>"; }).join(" + ") +
+      '<div class="meta">Found inside its endings (a guess from the common endings, app/data/shared/endings.json).</div></div>';
     if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, 30).map(function (w) {
       return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + L(p).code + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
     }).join("");

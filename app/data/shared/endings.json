@@ -1,0 +1,1233 @@
+{
+ "about": "Common endings of Tatar, Bashkir and Turkish, so the Dictionary can find a word inside its endings (томның = Том + 'of'). Used by tools/forms.py and the browser app. Longest endings are tried first, up to three endings deep; a stem must be at least 2 letters and already in the dictionary, written as is or in its dictionary form (a verb stem plus the endings under \"lemma\", e.g. эшлә -> эшләү). When several readings fit, the one with the fewest endings wins, then the longest stem. Sources: Tatar grammar room (app/data/tatar), Wiktionary suffix entries, standard grammars. Irregular forms are listed whole. Turkish stems that soften before a vowel (gid-iyor from git, kitab-ı from kitap) are found through \"soften\". Tatar verb stems ending in ы/е drop it before the dictionary ending (укы- -> уку).",
+ "tatar": {
+  "endings": [
+   [
+    "мын",
+    "I am"
+   ],
+   [
+    "мен",
+    "I am"
+   ],
+   [
+    "сың",
+    "you are"
+   ],
+   [
+    "сең",
+    "you are"
+   ],
+   [
+    "нарның",
+    "their / of the …s"
+   ],
+   [
+    "ләрнең",
+    "of the …s"
+   ],
+   [
+    "ларның",
+    "of the …s"
+   ],
+   [
+    "нәрнең",
+    "of the …s"
+   ],
+   [
+    "ырга",
+    "to … (infinitive)"
+   ],
+   [
+    "ергә",
+    "to … (infinitive)"
+   ],
+   [
+    "рга",
+    "to … (infinitive)"
+   ],
+   [
+    "ргә",
+    "to … (infinitive)"
+   ],
+   [
+    "ганнар",
+    "they (have) …ed"
+   ],
+   [
+    "гәннәр",
+    "they (have) …ed"
+   ],
+   [
+    "дылар",
+    "they …ed"
+   ],
+   [
+    "деләр",
+    "they …ed"
+   ],
+   [
+    "тылар",
+    "they …ed"
+   ],
+   [
+    "теләр",
+    "they …ed"
+   ],
+   [
+    "ачак",
+    "will … (future)"
+   ],
+   [
+    "әчәк",
+    "will … (future)"
+   ],
+   [
+    "ячак",
+    "will … (future)"
+   ],
+   [
+    "ячәк",
+    "will … (future)"
+   ],
+   [
+    "ган",
+    "…ed / who …ed (past participle)"
+   ],
+   [
+    "гән",
+    "…ed / who …ed (past participle)"
+   ],
+   [
+    "кан",
+    "…ed (past participle)"
+   ],
+   [
+    "кән",
+    "…ed (past participle)"
+   ],
+   [
+    "дагы",
+    "which is in …"
+   ],
+   [
+    "дәге",
+    "which is in …"
+   ],
+   [
+    "тагы",
+    "which is in …"
+   ],
+   [
+    "тәге",
+    "which is in …"
+   ],
+   [
+    "ның",
+    "of (genitive)"
+   ],
+   [
+    "нең",
+    "of (genitive)"
+   ],
+   [
+    "дан",
+    "from (ablative)"
+   ],
+   [
+    "дән",
+    "from (ablative)"
+   ],
+   [
+    "тан",
+    "from (ablative)"
+   ],
+   [
+    "тән",
+    "from (ablative)"
+   ],
+   [
+    "нан",
+    "from (ablative)"
+   ],
+   [
+    "нән",
+    "from (ablative)"
+   ],
+   [
+    "лар",
+    "plural"
+   ],
+   [
+    "ләр",
+    "plural"
+   ],
+   [
+    "нар",
+    "plural"
+   ],
+   [
+    "нәр",
+    "plural"
+   ],
+   [
+    "быз",
+    "we (are)"
+   ],
+   [
+    "без",
+    "we (are)"
+   ],
+   [
+    "сыз",
+    "you (polite) / without"
+   ],
+   [
+    "сез",
+    "you (polite) / without"
+   ],
+   [
+    "ым",
+    "my / I …"
+   ],
+   [
+    "ем",
+    "my / I …"
+   ],
+   [
+    "ың",
+    "your"
+   ],
+   [
+    "ең",
+    "your"
+   ],
+   [
+    "сы",
+    "his/her/its"
+   ],
+   [
+    "се",
+    "his/her/its"
+   ],
+   [
+    "ны",
+    "the … (object)"
+   ],
+   [
+    "не",
+    "the … (object)"
+   ],
+   [
+    "га",
+    "to (dative)"
+   ],
+   [
+    "гә",
+    "to (dative)"
+   ],
+   [
+    "ка",
+    "to (dative)"
+   ],
+   [
+    "кә",
+    "to (dative)"
+   ],
+   [
+    "да",
+    "in / at (locative)"
+   ],
+   [
+    "дә",
+    "in / at (locative)"
+   ],
+   [
+    "та",
+    "in / at (locative)"
+   ],
+   [
+    "тә",
+    "in / at (locative)"
+   ],
+   [
+    "ды",
+    "…ed (past)"
+   ],
+   [
+    "де",
+    "…ed (past)"
+   ],
+   [
+    "ты",
+    "…ed (past)"
+   ],
+   [
+    "те",
+    "…ed (past)"
+   ],
+   [
+    "ып",
+    "…ing / having …ed"
+   ],
+   [
+    "еп",
+    "…ing / having …ed"
+   ],
+   [
+    "са",
+    "if"
+   ],
+   [
+    "сә",
+    "if"
+   ],
+   [
+    "ар",
+    "will / does (habitual)"
+   ],
+   [
+    "әр",
+    "will / does (habitual)"
+   ],
+   [
+    "ый",
+    "is …ing (present)"
+   ],
+   [
+    "и",
+    "is …ing (present)"
+   ],
+   [
+    "й",
+    "is …ing (present)"
+   ],
+   [
+    "а",
+    "is …ing (present)"
+   ],
+   [
+    "ә",
+    "is …ing (present)"
+   ],
+   [
+    "м",
+    "my / I …"
+   ],
+   [
+    "ң",
+    "your"
+   ],
+   [
+    "ы",
+    "his/her/its / the (object)"
+   ],
+   [
+    "е",
+    "his/her/its / the (object)"
+   ],
+   [
+    "п",
+    "…ing / having …ed"
+   ]
+  ],
+  "irregular": {
+   "миңа": [
+    "мин",
+    "to me"
+   ],
+   "сиңа": [
+    "син",
+    "to you"
+   ],
+   "аңа": [
+    "ул",
+    "to him/her"
+   ],
+   "аның": [
+    "ул",
+    "his / her / its"
+   ],
+   "аны": [
+    "ул",
+    "him / her / it (object)"
+   ],
+   "моны": [
+    "бу",
+    "this (object)"
+   ],
+   "моның": [
+    "бу",
+    "of this"
+   ],
+   "монда": [
+    "бу",
+    "here"
+   ],
+   "анда": [
+    "ул",
+    "there"
+   ],
+   "минем": [
+    "мин",
+    "my"
+   ],
+   "синең": [
+    "син",
+    "your"
+   ],
+   "мине": [
+    "мин",
+    "me (object)"
+   ],
+   "сине": [
+    "син",
+    "you (object)"
+   ],
+   "дип": [
+    "ди",
+    "saying (quotes what was said)"
+   ],
+   "идем": [
+    "иде",
+    "I was"
+   ],
+   "иде": [
+    "иде",
+    "was"
+   ]
+  },
+  "lemma": [
+   "ү",
+   "у",
+   "ергә",
+   "ырга",
+   "ргә",
+   "рга"
+  ],
+  "lemma_drop": [
+   "ы",
+   "е"
+  ]
+ },
+ "bashkir": {
+  "endings": [
+   [
+    "быҙ",
+    "we"
+   ],
+   [
+    "беҙ",
+    "we"
+   ],
+   [
+    "һыҙ",
+    "you (polite)"
+   ],
+   [
+    "һеҙ",
+    "you (polite)"
+   ],
+   [
+    "мын",
+    "I am"
+   ],
+   [
+    "мен",
+    "I am"
+   ],
+   [
+    "һың",
+    "you are"
+   ],
+   [
+    "һең",
+    "you are"
+   ],
+   [
+    "ырға",
+    "to … (infinitive)"
+   ],
+   [
+    "ергә",
+    "to … (infinitive)"
+   ],
+   [
+    "рға",
+    "to … (infinitive)"
+   ],
+   [
+    "ргә",
+    "to … (infinitive)"
+   ],
+   [
+    "ыуы",
+    "the …ing of it"
+   ],
+   [
+    "еүе",
+    "the …ing of it"
+   ],
+   [
+    "ыу",
+    "…ing (verbal noun)"
+   ],
+   [
+    "еү",
+    "…ing (verbal noun)"
+   ],
+   [
+    "у",
+    "…ing (verbal noun)"
+   ],
+   [
+    "ү",
+    "…ing (verbal noun)"
+   ],
+   [
+    "ҙарҙың",
+    "of the …s"
+   ],
+   [
+    "ҙәрҙең",
+    "of the …s"
+   ],
+   [
+    "тарҙың",
+    "of the …s"
+   ],
+   [
+    "тәрҙең",
+    "of the …s"
+   ],
+   [
+    "ларҙың",
+    "of the …s"
+   ],
+   [
+    "ләрҙең",
+    "of the …s"
+   ],
+   [
+    "ған",
+    "…ed / who …ed (past participle)"
+   ],
+   [
+    "гән",
+    "…ed (past participle)"
+   ],
+   [
+    "ҡан",
+    "…ed (past participle)"
+   ],
+   [
+    "кән",
+    "…ed (past participle)"
+   ],
+   [
+    "ҙың",
+    "of (genitive)"
+   ],
+   [
+    "ҙең",
+    "of (genitive)"
+   ],
+   [
+    "тың",
+    "of (genitive)"
+   ],
+   [
+    "тең",
+    "of (genitive)"
+   ],
+   [
+    "ның",
+    "of (genitive)"
+   ],
+   [
+    "нең",
+    "of (genitive)"
+   ],
+   [
+    "дың",
+    "of (genitive)"
+   ],
+   [
+    "дең",
+    "of (genitive)"
+   ],
+   [
+    "ҙан",
+    "from (ablative)"
+   ],
+   [
+    "ҙән",
+    "from (ablative)"
+   ],
+   [
+    "тан",
+    "from (ablative)"
+   ],
+   [
+    "тән",
+    "from (ablative)"
+   ],
+   [
+    "нан",
+    "from (ablative)"
+   ],
+   [
+    "нән",
+    "from (ablative)"
+   ],
+   [
+    "дан",
+    "from (ablative)"
+   ],
+   [
+    "дән",
+    "from (ablative)"
+   ],
+   [
+    "ҙар",
+    "plural"
+   ],
+   [
+    "ҙәр",
+    "plural"
+   ],
+   [
+    "тар",
+    "plural"
+   ],
+   [
+    "тәр",
+    "plural"
+   ],
+   [
+    "лар",
+    "plural"
+   ],
+   [
+    "ләр",
+    "plural"
+   ],
+   [
+    "дар",
+    "plural"
+   ],
+   [
+    "дәр",
+    "plural"
+   ],
+   [
+    "ҙа",
+    "in / at (locative)"
+   ],
+   [
+    "ҙә",
+    "in / at (locative)"
+   ],
+   [
+    "та",
+    "in / at (locative)"
+   ],
+   [
+    "тә",
+    "in / at (locative)"
+   ],
+   [
+    "да",
+    "in / at (locative)"
+   ],
+   [
+    "дә",
+    "in / at (locative)"
+   ],
+   [
+    "ға",
+    "to (dative)"
+   ],
+   [
+    "гә",
+    "to (dative)"
+   ],
+   [
+    "ҡа",
+    "to (dative)"
+   ],
+   [
+    "кә",
+    "to (dative)"
+   ],
+   [
+    "ҙы",
+    "the … (object)"
+   ],
+   [
+    "ҙе",
+    "the … (object)"
+   ],
+   [
+    "ны",
+    "the … (object)"
+   ],
+   [
+    "не",
+    "the … (object)"
+   ],
+   [
+    "ты",
+    "the … (object) / …ed"
+   ],
+   [
+    "те",
+    "the … (object) / …ed"
+   ],
+   [
+    "ды",
+    "…ed (past)"
+   ],
+   [
+    "де",
+    "…ed (past)"
+   ],
+   [
+    "ып",
+    "…ing / having …ed"
+   ],
+   [
+    "еп",
+    "…ing / having …ed"
+   ],
+   [
+    "һа",
+    "if"
+   ],
+   [
+    "һә",
+    "if"
+   ],
+   [
+    "ым",
+    "my"
+   ],
+   [
+    "ем",
+    "my"
+   ],
+   [
+    "ың",
+    "your"
+   ],
+   [
+    "ең",
+    "your"
+   ],
+   [
+    "һы",
+    "his/her/its"
+   ],
+   [
+    "һе",
+    "his/her/its"
+   ],
+   [
+    "а",
+    "is …ing / does"
+   ],
+   [
+    "ә",
+    "is …ing / does"
+   ],
+   [
+    "ы",
+    "his/her/its"
+   ],
+   [
+    "е",
+    "his/her/its"
+   ],
+   [
+    "п",
+    "…ing / having …ed"
+   ],
+   [
+    "м",
+    "my"
+   ]
+  ],
+  "irregular": {
+   "миңә": [
+    "мин",
+    "to me"
+   ],
+   "һиңә": [
+    "һин",
+    "to you"
+   ],
+   "уға": [
+    "ул",
+    "to him/her"
+   ],
+   "уның": [
+    "ул",
+    "his / her / its"
+   ],
+   "уны": [
+    "ул",
+    "him / her / it (object)"
+   ],
+   "быны": [
+    "был",
+    "this (object)"
+   ],
+   "бында": [
+    "был",
+    "here"
+   ],
+   "унда": [
+    "ул",
+    "there"
+   ],
+   "минең": [
+    "мин",
+    "my"
+   ],
+   "һинең": [
+    "һин",
+    "your"
+   ],
+   "тип": [
+    "ти",
+    "saying (quotes what was said)"
+   ],
+   "ине": [
+    "ине",
+    "was"
+   ]
+  },
+  "lemma": [
+   "ыу",
+   "еү",
+   "у",
+   "ү"
+  ]
+ },
+ "turkish": {
+  "endings": [
+   [
+    "imiz",
+    "our"
+   ],
+   [
+    "ımız",
+    "our"
+   ],
+   [
+    "umuz",
+    "our"
+   ],
+   [
+    "ümüz",
+    "our"
+   ],
+   [
+    "iniz",
+    "your (plural)"
+   ],
+   [
+    "ınız",
+    "your (plural)"
+   ],
+   [
+    "unuz",
+    "your (plural)"
+   ],
+   [
+    "ünüz",
+    "your (plural)"
+   ],
+   [
+    "sunuz",
+    "you (plural) are"
+   ],
+   [
+    "sünüz",
+    "you (plural) are"
+   ],
+   [
+    "sınız",
+    "you (plural) are"
+   ],
+   [
+    "siniz",
+    "you (plural) are"
+   ],
+   [
+    "iz",
+    "we / our"
+   ],
+   [
+    "ız",
+    "we / our"
+   ],
+   [
+    "uz",
+    "we / our"
+   ],
+   [
+    "üz",
+    "we / our"
+   ],
+   [
+    "sun",
+    "you are"
+   ],
+   [
+    "sün",
+    "you are"
+   ],
+   [
+    "sın",
+    "you are"
+   ],
+   [
+    "sin",
+    "you are"
+   ],
+   [
+    "lerin",
+    "of the …s / their"
+   ],
+   [
+    "ların",
+    "of the …s / their"
+   ],
+   [
+    "lerde",
+    "in the …s"
+   ],
+   [
+    "larda",
+    "in the …s"
+   ],
+   [
+    "lerden",
+    "from the …s"
+   ],
+   [
+    "lardan",
+    "from the …s"
+   ],
+   [
+    "mek",
+    "to … (infinitive)"
+   ],
+   [
+    "mak",
+    "to … (infinitive)"
+   ],
+   [
+    "yor",
+    "is …ing"
+   ],
+   [
+    "iyor",
+    "is …ing"
+   ],
+   [
+    "ıyor",
+    "is …ing"
+   ],
+   [
+    "uyor",
+    "is …ing"
+   ],
+   [
+    "üyor",
+    "is …ing"
+   ],
+   [
+    "acak",
+    "will …"
+   ],
+   [
+    "ecek",
+    "will …"
+   ],
+   [
+    "yacak",
+    "will …"
+   ],
+   [
+    "yecek",
+    "will …"
+   ],
+   [
+    "dım",
+    "I …ed"
+   ],
+   [
+    "dim",
+    "I …ed"
+   ],
+   [
+    "dum",
+    "I …ed"
+   ],
+   [
+    "düm",
+    "I …ed"
+   ],
+   [
+    "tım",
+    "I …ed"
+   ],
+   [
+    "tim",
+    "I …ed"
+   ],
+   [
+    "tum",
+    "I …ed"
+   ],
+   [
+    "tüm",
+    "I …ed"
+   ],
+   [
+    "ler",
+    "plural"
+   ],
+   [
+    "lar",
+    "plural"
+   ],
+   [
+    "nin",
+    "of"
+   ],
+   [
+    "nın",
+    "of"
+   ],
+   [
+    "nun",
+    "of"
+   ],
+   [
+    "nün",
+    "of"
+   ],
+   [
+    "in",
+    "of / your"
+   ],
+   [
+    "ın",
+    "of / your"
+   ],
+   [
+    "un",
+    "of / your"
+   ],
+   [
+    "ün",
+    "of / your"
+   ],
+   [
+    "den",
+    "from"
+   ],
+   [
+    "dan",
+    "from"
+   ],
+   [
+    "ten",
+    "from"
+   ],
+   [
+    "tan",
+    "from"
+   ],
+   [
+    "de",
+    "in / at"
+   ],
+   [
+    "da",
+    "in / at"
+   ],
+   [
+    "te",
+    "in / at"
+   ],
+   [
+    "ta",
+    "in / at"
+   ],
+   [
+    "ye",
+    "to"
+   ],
+   [
+    "ya",
+    "to"
+   ],
+   [
+    "e",
+    "to"
+   ],
+   [
+    "a",
+    "to"
+   ],
+   [
+    "yi",
+    "the … (object)"
+   ],
+   [
+    "yı",
+    "the … (object)"
+   ],
+   [
+    "yu",
+    "the … (object)"
+   ],
+   [
+    "yü",
+    "the … (object)"
+   ],
+   [
+    "i",
+    "the … (object) / his/her"
+   ],
+   [
+    "ı",
+    "the … (object) / his/her"
+   ],
+   [
+    "u",
+    "the … (object) / his/her"
+   ],
+   [
+    "ü",
+    "the … (object) / his/her"
+   ],
+   [
+    "di",
+    "…ed (past)"
+   ],
+   [
+    "dı",
+    "…ed (past)"
+   ],
+   [
+    "du",
+    "…ed (past)"
+   ],
+   [
+    "dü",
+    "…ed (past)"
+   ],
+   [
+    "ti",
+    "…ed (past)"
+   ],
+   [
+    "tı",
+    "…ed (past)"
+   ],
+   [
+    "tu",
+    "…ed (past)"
+   ],
+   [
+    "tü",
+    "…ed (past)"
+   ],
+   [
+    "im",
+    "my / I am"
+   ],
+   [
+    "ım",
+    "my / I am"
+   ],
+   [
+    "um",
+    "my / I am"
+   ],
+   [
+    "üm",
+    "my / I am"
+   ],
+   [
+    "m",
+    "my / I am"
+   ]
+  ],
+  "irregular": {
+   "bana": [
+    "ben",
+    "to me"
+   ],
+   "sana": [
+    "sen",
+    "to you"
+   ],
+   "beni": [
+    "ben",
+    "me (object)"
+   ],
+   "seni": [
+    "sen",
+    "you (object)"
+   ],
+   "benim": [
+    "ben",
+    "my"
+   ],
+   "senin": [
+    "sen",
+    "your"
+   ],
+   "onun": [
+    "o",
+    "his / her / its"
+   ],
+   "onu": [
+    "o",
+    "him / her / it (object)"
+   ],
+   "ona": [
+    "o",
+    "to him / her"
+   ],
+   "bunu": [
+    "bu",
+    "this (object)"
+   ],
+   "burada": [
+    "bura",
+    "here"
+   ],
+   "orada": [
+    "ora",
+    "there"
+   ]
+  },
+  "lemma": [
+   "mek",
+   "mak"
+  ],
+  "soften": {
+   "d": "t",
+   "b": "p",
+   "c": "ç",
+   "ğ": "k"
+  }
+ }
+}
