@@ -15,6 +15,7 @@ which paint_all.bat paints first.
 import argparse
 import functools
 import json
+import urllib.parse
 import os
 import re
 import shutil
@@ -142,6 +143,9 @@ def private_texts() -> dict:
     return out
 
 
+PRIVATE_PATHS = ("/corpus/private", "/hunt/", "/inbox/done", "/palaces/repaint.json")
+
+
 def same_site(headers, port: int) -> bool:
     """Only this page may write or start jobs: the Host must be localhost on our port, any Origin must
     match it, and the body must be JSON (a plain form or text POST from another website is refused)."""
@@ -158,10 +162,26 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):  # no line per clip in the window
         pass
 
+    def refused(self) -> bool:
+        """Every read checks the Host too (stops DNS rebinding), and private files are never served as files."""
+        if not same_site(self.headers, self.server.server_address[1]):
+            self.send_error(403)
+            return True
+        path = urllib.parse.unquote(self.path.split("?")[0].split("#")[0]).replace("\\", "/").lower()
+        if path.startswith(PRIVATE_PATHS) or "/." in path or path.endswith("texts_private.json"):
+            self.send_error(404)
+            return True
+        return False
+
+    def do_HEAD(self):
+        if self.refused():
+            return
+        return super().do_HEAD()
+
     def do_GET(self):
-        if self.path == "/texts-private":
-            if not same_site(self.headers, self.server.server_address[1]):
-                return self.send_error(403)  # private texts are read here, never baked into the page
+        if self.refused():
+            return
+        if self.path == "/texts-private":  # private texts are read here, never baked into the page
             body = json.dumps(private_texts(), ensure_ascii=False).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
