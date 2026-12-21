@@ -97,7 +97,11 @@ async function go(){
   ctx = new AudioContext();
   const src = ctx.createMediaStreamSource(new MediaStream(tracks));
   node = ctx.createScriptProcessor(4096, 1, 1);
-  node.onaudioprocess = e => buf.push(down(e.inputBuffer.getChannelData(0), ctx.sampleRate));
+  let last = 0;   // sent from the audio event too: browsers slow a hidden page's timers to one a minute
+  node.onaudioprocess = e => {
+    buf.push(down(e.inputBuffer.getChannelData(0), ctx.sampleRate));
+    if (performance.now() - last > 500) { last = performance.now(); send(); }
+  };
   const mute = ctx.createGain(); mute.gain.value = 0;  // keep the node running, add no echo
   src.connect(node); node.connect(mute); mute.connect(ctx.destination);
   timer = setInterval(send, 500);
