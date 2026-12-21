@@ -245,7 +245,7 @@ saved per language in `Desktop/BashTat Captions/` (Bashkir, Tatar, Russian,
 Tagalog, Turkish).
 Offline on the laptop CPU (GigaAM Bashkir + Russian models, text language-ID,
 the Kazakh→Bashkir corrector from the Turkic transcription repo as fallback).
-See [tools/live_subs/README.md](tools/live_subs/README.md).
+Turkish shows in a browser tab: double-click `turkish_captions.bat` (shortcut "BashTat Turkish captions"), press Share a tab, pick the show. See [tools/live_subs/README.md](tools/live_subs/README.md).
 
 ## World TV and playlists
 

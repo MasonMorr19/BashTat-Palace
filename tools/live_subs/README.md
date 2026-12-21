@@ -139,6 +139,16 @@ py tools/live_subs/live_subs.py --file clip.mp3               # test on a record
   up live. `--whisper-model large-v3-turbo` is more accurate but on the laptop
   takes ~37 s per 6 s of speech, so use it on a recording (`--file`,
   `--youtube --ahead`) left to run.
+* **Turkish shows in a browser tab** (2026-12-21): double-click `turkish_captions.bat` (Desktop shortcut
+  "BashTat Turkish captions", made by `make_shortcuts.ps1`). It runs `--tab --lang tr --alpha 0.75 --lines 2
+  --font 24`: a see-through two-line strip that fits a 1920x1080 screen. Press **Share a tab** on the page,
+  pick the show's tab, keep "Also share tab audio" on (Chrome or Edge; Brave may share no sound).
+* **Speed** (2026-12-21): faster-whisper pads every piece to 30 s, which cost ~8-13 s a caption on the
+  PC (46.7 s of Turkish took 198.9 s). `WhisperEngine.hear` now pads only to the piece's length + 1 s
+  (at least 6 s) and calls the model directly: ~1.5-2.5 s a caption, Turkish about 2 s after the words and
+  the English ~2 s later. Lines where Whisper repeats itself (music, noise) are dropped (`looping()`, a
+  zlib ratio check). Tagalog uses the same engine, not yet re-tested. The tab page also sends sound from
+  the audio callback, so a hidden tab (whose timers browsers slow down) keeps captioning.
 
 Laptop comparison, 2026-12-13 (Diwa Tagalog clips; Bashkir palace lines):
 
