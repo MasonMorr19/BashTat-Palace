@@ -1,396 +1,1426 @@
 {
- "about": "Pook: small real places inside a wing of the Tatar palace, each with three rooms (Керү entrance, Үзәк centre, Күренеш view). Hand-kept. Facts are short, in our own words, with sources; coordinates only where a source gives them. 'unsure' marks what still needs checking. Where a place has a history of conquest, its last room ends on a peace word.",
- "pook": [
-  {
-   "id": "kazan_kremlin",
-   "locus": "Landmarks",
-   "name": "Казан Кремле",
-   "en": "Kazan Kremlin",
-   "kind": "fortress",
-   "lat": 55.7995,
-   "lon": 49.1065,
-   "facts": [
-    "A UNESCO World Heritage Site since 2000: the only surviving Tatar fortress in Russia that still shows its old town plan.",
-    "The Qol Şärif mosque is new, built on the site of a mosque destroyed in 1552; the leaning Söyembikä tower is about 57 m tall."
-   ],
-   "sources": [
-    "https://whc.unesco.org/en/list/980",
-    "https://www.themoscowtimes.com/2018/06/01/4-of-kazans-must-see-sights-a61906"
-   ],
-   "rooms": [
+  "about": "Pook: small real places inside a wing of the Tatar palace, each with three rooms (Керү entrance, Үзәк centre, Күренеш view). Hand-kept. Facts are short, in our own words, with sources; coordinates only where a source gives them. 'unsure' marks what still needs checking. Where a place has a history of conquest, its last room ends on a peace word.",
+  "pook": [
     {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "манара",
-     "en": "tower, minaret",
-     "sentence": "Монда манара бар.",
-     "sentence_en": "There is a tower here."
+      "id": "kazan_kremlin",
+      "locus": "Landmarks",
+      "name": "Казан Кремле",
+      "en": "Kazan Kremlin",
+      "kind": "fortress",
+      "lat": 55.7995,
+      "lon": 49.1065,
+      "facts": [
+        "A UNESCO World Heritage Site since 2000: the only surviving Tatar fortress in Russia that still shows its old town plan.",
+        "The Qol Şärif mosque is new, built on the site of a mosque destroyed in 1552; the leaning Söyembikä tower is about 57 m tall."
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/980",
+        "https://www.themoscowtimes.com/2018/06/01/4-of-kazans-must-see-sights-a61906"
+      ],
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "манара",
+          "en": "tower, minaret",
+          "sentence": "Монда манара бар.",
+          "sentence_en": "There is a tower here.",
+          "zoom": "gate",
+          "words": [
+            "манара"
+          ],
+          "words_en": [
+            {
+              "w": "манара",
+              "en": "tower, minaret",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда манара бар.",
+              "en": "There is a tower here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Манара ишелеп төшәчәк.",
+              "en": "The tower is going to collapse.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/6144434"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "мәчет",
+          "en": "mosque",
+          "sentence": "Монда мәчет бар.",
+          "sentence_en": "There is a mosque here.",
+          "zoom": "heart",
+          "words": [
+            "мәчет"
+          ],
+          "words_en": [
+            {
+              "w": "мәчет",
+              "en": "mosque",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда мәчет бар.",
+              "en": "There is a mosque here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ул мәчеткә кайтты.",
+              "en": "He returned to the mosque.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13797061"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "тарих",
+          "en": "history",
+          "sentence": "Монда тарих бар.",
+          "sentence_en": "There is history here.",
+          "zoom": "lookout",
+          "words": [
+            "тарих"
+          ],
+          "words_en": [
+            {
+              "w": "тарих",
+              "en": "history",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда тарих бар.",
+              "en": "There is history here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ул тарихчы.",
+              "en": "He's a historian.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3402777"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
     },
     {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "мәчет",
-     "en": "mosque",
-     "sentence": "Монда мәчет бар.",
-     "sentence_en": "There is a mosque here."
+      "id": "kazan_old_quarter",
+      "locus": "Landmarks",
+      "name": "Иске Татар бистәсе",
+      "en": "Old Tatar Quarter",
+      "kind": "quarter",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Grew on the shore of Lake Kaban after 1552, when Tatars were moved outside the city walls.",
+        "Its Märcani mosque (1770) was the first stone mosque built there, after Catherine II's visit of 1767."
+      ],
+      "sources": [
+        "https://www.advantour.com/russia/kazan/staro-tatarskaya-sloboda.htm",
+        "https://www.themoscowtimes.com/2018/06/01/4-of-kazans-must-see-sights-a61906"
+      ],
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "урам",
+          "en": "street",
+          "sentence": "Монда урам бар.",
+          "sentence_en": "There is a street here.",
+          "zoom": "gate",
+          "words": [
+            "урам"
+          ],
+          "words_en": [
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда урам бар.",
+              "en": "There is a street here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Том урамда уйный.",
+              "en": "Tom plays outside.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4004897"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "күл",
+          "en": "lake",
+          "sentence": "Монда күл бар.",
+          "sentence_en": "There is a lake here.",
+          "zoom": "heart",
+          "words": [
+            "күл"
+          ],
+          "words_en": [
+            {
+              "w": "күл",
+              "en": "lake",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда күл бар.",
+              "en": "There is a lake here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу күл тирәнме?",
+              "en": "How deep is this lake?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3996738"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "бакча",
+          "en": "garden",
+          "sentence": "Монда бакча бар.",
+          "sentence_en": "There is a garden here.",
+          "zoom": "lookout",
+          "words": [
+            "бакча"
+          ],
+          "words_en": [
+            {
+              "w": "бакча",
+              "en": "garden",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда бакча бар.",
+              "en": "There is a garden here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бакча өй артында.",
+              "en": "The garden is behind the house.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/752144"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
     },
     {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "тарих",
-     "en": "history",
-     "sentence": "Монда тарих бар.",
-     "sentence_en": "There is history here."
+      "id": "bolgar",
+      "locus": "Cities & water",
+      "name": "Болгар",
+      "en": "Bolgar",
+      "kind": "ancient city",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "A city of the Volga Bulgars on the Volga, south of where the Kama joins it; a UNESCO World Heritage Site since 2014.",
+        "It recalls the year 922, when the Volga Bulgars adopted Islam; it was also the first capital of the Golden Horde in the 13th century."
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/981"
+      ],
+      "unsure": "one source so far; coordinates still to add",
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "тарих",
+          "en": "history",
+          "sentence": "Монда тарих бар.",
+          "sentence_en": "There is history here.",
+          "zoom": "gate",
+          "words": [
+            "тарих"
+          ],
+          "words_en": [
+            {
+              "w": "тарих",
+              "en": "history",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда тарих бар.",
+              "en": "There is history here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ул тарихчы.",
+              "en": "He's a historian.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3402777"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "елга",
+          "en": "river",
+          "sentence": "Монда елга бар.",
+          "sentence_en": "There is a river here.",
+          "zoom": "heart",
+          "words": [
+            "елга"
+          ],
+          "words_en": [
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу елгамы?",
+              "en": "Is it a river?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3993557"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "таш",
+          "en": "stone",
+          "sentence": "Монда таш бар.",
+          "sentence_en": "There is stone here.",
+          "zoom": "lookout",
+          "words": [
+            "таш"
+          ],
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда таш бар.",
+              "en": "There is stone here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кемдер аңа таш атты.",
+              "en": "Someone threw a rock at him.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14135287"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "sviyazhsk",
+      "locus": "Cities & water",
+      "name": "Зөя",
+      "en": "Sviyazhsk island",
+      "kind": "island town",
+      "lat": 55.7703,
+      "lon": 48.6528,
+      "facts": [
+        "A town-island where the Volga, Sviyaga and Shchuka rivers meet, founded in 1551 as an outpost against the Kazan Khanate.",
+        "Its Assumption Cathedral and Monastery, with rare frescoes, became a UNESCO World Heritage Site in 2017."
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1525"
+      ],
+      "unsure": "one source so far",
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "елга",
+          "en": "river",
+          "sentence": "Монда елга бар.",
+          "sentence_en": "There is a river here.",
+          "zoom": "gate",
+          "words": [
+            "елга"
+          ],
+          "words_en": [
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу елгамы?",
+              "en": "Is it a river?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3993557"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "су",
+          "en": "water",
+          "sentence": "Монда су бар.",
+          "sentence_en": "There is water here.",
+          "zoom": "heart",
+          "words": [
+            "су"
+          ],
+          "words_en": [
+            {
+              "w": "су",
+              "en": "water",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда су бар.",
+              "en": "There is water here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Су ага.",
+              "en": "Water flows.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13012246"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "тынычлык",
+          "en": "peace, calm",
+          "sentence": "Монда тынычлык бар.",
+          "sentence_en": "There is peace here.",
+          "zoom": "lookout",
+          "words": [
+            "тынычлык"
+          ],
+          "words_en": [
+            {
+              "w": "тынычлык",
+              "en": "peace, calm",
+              "src": "pook.json"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда тынычлык бар.",
+              "en": "There is peace here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Этемне тынычлыкта калдыр.",
+              "en": "Leave my dog alone.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13433557"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "yelabuga_fort",
+      "locus": "Cities & water",
+      "name": "Алабуга каласы",
+      "en": "Devil's hillfort, Yelabuga",
+      "kind": "hillfort",
+      "lat": null,
+      "lon": null,
+      "unsure": "Tatar name: check; it is also called Шайтан каласы",
+      "facts": [
+        "On a high bank where the Toima joins the Kama, above the town of Yelabuga.",
+        "Its surviving stone tower goes back to the Volga Bulgars and was restored in the 1860s."
+      ],
+      "sources": [
+        "https://geomerid.com/en/place/devil-s-hillfort-elabuga-dostoprimechatelnosti/overview",
+        "https://www.rbth.com/articles/2011/03/30/elabuga_merchant_gem_on_the_kama_river_12344"
+      ],
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "тау",
+          "en": "mountain, hill",
+          "sentence": "Монда тау бар.",
+          "sentence_en": "There is a mountain here.",
+          "zoom": "gate",
+          "words": [
+            "тау"
+          ],
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain, hill",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда тау бар.",
+              "en": "There is a mountain here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Шәһәр тау итәгендә урнашкан.",
+              "en": "The city is located at the foot of the mountain.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14112885"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "елга",
+          "en": "river",
+          "sentence": "Монда елга бар.",
+          "sentence_en": "There is a river here.",
+          "zoom": "heart",
+          "words": [
+            "елга"
+          ],
+          "words_en": [
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу елгамы?",
+              "en": "Is it a river?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3993557"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "манара",
+          "en": "tower, minaret",
+          "sentence": "Монда манара бар.",
+          "sentence_en": "There is a tower here.",
+          "zoom": "lookout",
+          "words": [
+            "манара"
+          ],
+          "words_en": [
+            {
+              "w": "манара",
+              "en": "tower, minaret",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда манара бар.",
+              "en": "There is a tower here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Манара ишелеп төшәчәк.",
+              "en": "The tower is going to collapse.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/6144434"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "kazan_ichigi",
+      "locus": "Landmarks",
+      "name": "Итек остаханәсе",
+      "en": "An ichigi (leather-mosaic boot) workshop",
+      "kind": "workshop",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Tatar ichigi are soft boots of coloured leather pieces stitched into flower patterns.",
+        "Leather mosaic is a living Tatar craft in Kazan."
+      ],
+      "sources": [
+        "https://artsandculture.google.com/asset/ichigi-boots-unknown/BwEnSPjAcrhJSw",
+        "https://uniqueleathermosaic.com/art-of-leather-mosaic/"
+      ],
+      "unsure": "Tatar name of the workshop made by us; читек not yet in our dictionary",
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "күн",
+          "en": "leather",
+          "sentence": "Монда күн бар.",
+          "sentence_en": "There is leather here.",
+          "zoom": "gate",
+          "words": [
+            "күн"
+          ],
+          "words_en": [
+            {
+              "w": "күн",
+              "en": "skin, leather",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда күн бар.",
+              "en": "There is leather here.",
+              "src": "pattern"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "итек",
+          "en": "boot",
+          "sentence": "Монда итек бар.",
+          "sentence_en": "There is a boot here.",
+          "zoom": "heart",
+          "words": [
+            "итек"
+          ],
+          "words_en": [
+            {
+              "w": "итек",
+              "en": "boots (leather/felt)",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда итек бар.",
+              "en": "There is a boot here.",
+              "src": "pattern"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "чәчәк",
+          "en": "flower",
+          "sentence": "Монда чәчәк бар.",
+          "sentence_en": "There is a flower here.",
+          "zoom": "lookout",
+          "words": [
+            "чәчәк"
+          ],
+          "words_en": [
+            {
+              "w": "чәчәк",
+              "en": "flower",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда чәчәк бар.",
+              "en": "There is a flower here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу чәчәкләр чынмы?",
+              "en": "Are these flowers real?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/7048950"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "kazan_shamail",
+      "locus": "Landmarks",
+      "name": "Шамаил",
+      "en": "Shamail: calligraphy pictures",
+      "kind": "art",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Shamail are Tatar pictures of Arabic-script calligraphy, often painted on the back of glass.",
+        "They hung in homes as blessings; exhibitions in Kazan and Moscow have shown them."
+      ],
+      "sources": [
+        "https://mardjani.ru/en/node/147",
+        "https://tatarstan.ru/eng/index.htm/news/2011756.htm"
+      ],
+      "unsure": "one source each for the glass technique and the home use",
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "хәреф",
+          "en": "letter",
+          "sentence": "Монда хәреф бар.",
+          "sentence_en": "There is a letter here.",
+          "zoom": "gate",
+          "words": [
+            "хәреф"
+          ],
+          "words_en": [
+            {
+              "w": "хәреф",
+              "en": "letter, character (of the alphabet)",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда хәреф бар.",
+              "en": "There is a letter here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу — хәреф.",
+              "en": "This is a letter.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3624181"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "төс",
+          "en": "colour",
+          "sentence": "Монда төс бар.",
+          "sentence_en": "There is colour here.",
+          "zoom": "heart",
+          "words": [
+            "төс"
+          ],
+          "words_en": [
+            {
+              "w": "төс",
+              "en": "colour",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда төс бар.",
+              "en": "There is colour here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Зәңгәр төс сиңа килешә.",
+              "en": "Blue looks good on you.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3448443"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "язу",
+          "en": "writing",
+          "sentence": "Монда язу бар.",
+          "sentence_en": "There is writing here.",
+          "zoom": "lookout",
+          "words": [
+            "язу"
+          ],
+          "words_en": [
+            {
+              "w": "язу",
+              "en": "write",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда язу бар.",
+              "en": "There is writing here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ул миңа язу бирде.",
+              "en": "He handed a note to me.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14121527"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "sabantuy_field",
+      "locus": "Nature",
+      "name": "Сабантуй мәйданы",
+      "en": "The Sabantuy field",
+      "kind": "festival",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Sabantuy is the Tatar (and Bashkir) festival of the plough, held in summer after sowing.",
+        "Games include көрәш wrestling, the egg-and-spoon race and the sack fight on a pole."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabantuy",
+        "https://www.themoscowtimes.com/2019/07/08/russia-celebrates-the-ancient-tatar-festival-of-sabantui-a66317"
+      ],
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "кашык",
+          "en": "spoon",
+          "sentence": "Монда кашык бар.",
+          "sentence_en": "There is a spoon here.",
+          "zoom": "gate",
+          "words": [
+            "кашык"
+          ],
+          "words_en": [
+            {
+              "w": "кашык",
+              "en": "spoon",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда кашык бар.",
+              "en": "There is a spoon here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ингредиентларны кашык белән болгатыгыз.",
+              "en": "Use a spoon to mix the ingredients.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14078842"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "йомырка",
+          "en": "egg",
+          "sentence": "Монда йомырка бар.",
+          "sentence_en": "There is an egg here.",
+          "zoom": "heart",
+          "words": [
+            "йомырка"
+          ],
+          "words_en": [
+            {
+              "w": "йомырка",
+              "en": "egg",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда йомырка бар.",
+              "en": "There is an egg here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Майонез йомыркадан әзерләнә.",
+              "en": "Mayonnaise is made from eggs.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13569286"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "көрәш",
+          "en": "wrestling",
+          "sentence": "Монда көрәш бар.",
+          "sentence_en": "There is wrestling here.",
+          "zoom": "lookout",
+          "words": [
+            "көрәш"
+          ],
+          "words_en": [
+            {
+              "w": "көрәш",
+              "en": "struggle, fight",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда көрәш бар.",
+              "en": "There is wrestling here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Сез көрәшергә тиеш.",
+              "en": "You have to fight.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13379065"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "tukay_shurale",
+      "locus": "Nature",
+      "name": "Шүрәле урманы",
+      "en": "The forest of Tukay's Shurale",
+      "kind": "forest (poem)",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Şüräle is a forest spirit of Tatar folklore, made famous by Gabdulla Tukay's poem.",
+        "In the poem a woodcutter tricks Shurale, whose fingers get stuck in a split log."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C5%9E%C3%BCr%C3%A4le",
+        "https://kitaphane.tatarstan.ru/eng/tuk_5.htm"
+      ],
+      "unsure": "a forest of the poem, not one mapped place",
+      "rooms": [
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "урман",
+          "en": "forest",
+          "sentence": "Монда урман бар.",
+          "sentence_en": "There is a forest here.",
+          "zoom": "gate",
+          "words": [
+            "урман"
+          ],
+          "words_en": [
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда урман бар.",
+              "en": "There is a forest here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ул урманга китте.",
+              "en": "She went to the woods.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13535249"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance"
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "шигырь",
+          "en": "poem",
+          "sentence": "Монда шигырь бар.",
+          "sentence_en": "There is a poem here.",
+          "zoom": "heart",
+          "words": [
+            "шигырь"
+          ],
+          "words_en": [
+            {
+              "w": "шигырь",
+              "en": "poem",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда шигырь бар.",
+              "en": "There is a poem here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Шәп шигырь.",
+              "en": "That's a great poem.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/1340943"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre"
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "бармак",
+          "en": "finger",
+          "sentence": "Монда бармак бар.",
+          "sentence_en": "There is a finger here.",
+          "zoom": "lookout",
+          "words": [
+            "бармак"
+          ],
+          "words_en": [
+            {
+              "w": "бармак",
+              "en": "finger",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда бармак бар.",
+              "en": "There is a finger here.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бармакларым өшеде.",
+              "en": "My fingers are stiff.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4648500"
+            }
+          ],
+          "stair": "VII · To Intend",
+          "pic": "view"
+        }
+      ]
+    },
+    {
+      "id": "kazan_tubatay",
+      "locus": "Landmarks",
+      "name": "Түбәтәй",
+      "en": "Tubatay, the Tatar fast-food restaurant",
+      "kind": "restaurant (Tatar food)",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "A Tatar fast-food chain from Kazan, named after the Tatar cap (түбәтәй). Its founders say the idea came when McDonald's was spreading across Russia: they wanted Tatar food instead.",
+        "Echpochmak is the best-known dish; kystybyi, gubadia and chak-chak are on the menu too. A 2018 review of the Kremlyovskaya Street restaurant found separate rooms for ablution and namaz, and food boxes marked halal."
+      ],
+      "sources": [
+        "https://monolith.madeinrussia.ru/en/news/4921",
+        "https://www.business-gazeta.ru/article/370817"
+      ],
+      "unsure": "Prayer rooms: one source (Business Online, 2018). Opening year: 2015 (founders' interview) or late 2017 for the first restaurant (Business Online).",
+      "rooms": [
+        {
+          "zoom": "eagle",
+          "words": [
+            "урам",
+            "кибет",
+            "ашханә"
+          ],
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "word": "урам",
+          "words_en": [
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "palace"
+            },
+            {
+              "w": "кибет",
+              "en": "store, shop",
+              "src": "palace"
+            },
+            {
+              "w": "ашханә",
+              "en": "canteen, cafeteria",
+              "src": "palace"
+            }
+          ],
+          "en": "street",
+          "sentence": "Бу — Түбәтәй.",
+          "sentence_en": "This is Tubatay, the Tatar fast-food restaurant.",
+          "sentences": [
+            {
+              "t": "Бу — Түбәтәй.",
+              "en": "This is Tubatay, the Tatar fast-food restaurant.",
+              "src": "pattern"
+            },
+            {
+              "t": "Китап кибете ачык.",
+              "en": "The bookstore is open.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/1055885"
+            }
+          ],
+          "imago": "a bright Tatar fast-food restaurant on Kremlyovskaya Street, the white Kremlin walls just beyond",
+          "statue": "a golden eagle on the restaurant sign",
+          "action": "it lands on the embroidered skullcap of the sign",
+          "stair": "I · To Be",
+          "pic": "eagle"
+        },
+        {
+          "zoom": "gate",
+          "words": [
+            "ишек",
+            "чират",
+            "акча"
+          ],
+          "gloss": {
+            "чират": "queue, line"
+          },
+          "gloss_src": "Tatoeba 13926704 (чиратта, in the queue)",
+          "room_en": "Gate",
+          "word": "ишек",
+          "words_en": [
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "palace"
+            },
+            {
+              "w": "чират",
+              "en": "queue, line",
+              "src": "Tatoeba 13926704 (чиратта, in the queue)"
+            },
+            {
+              "w": "акча",
+              "en": "money",
+              "src": "palace"
+            }
+          ],
+          "en": "door",
+          "sentence": "Монда ишек, чират һәм акча бар.",
+          "sentence_en": "Here you find: door, queue and money.",
+          "sentences": [
+            {
+              "t": "Монда ишек, чират һәм акча бар.",
+              "en": "Here you find: door, queue and money.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ишек ябыла.",
+              "en": "The door is closing.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14111631"
+            }
+          ],
+          "room": "Керү",
+          "imago": "a glass door, a queue at the counter, a menu board in Tatar",
+          "statue": "a cashier in a tübätäy cap",
+          "action": "he hands you change and a smile",
+          "stair": "II · To Live",
+          "pic": "gate"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "намаз",
+            "су",
+            "дога"
+          ],
+          "gloss": {
+            "намаз": "namaz, the Muslim prayer",
+            "дога": "prayer, a blessing said aloud"
+          },
+          "gloss_src": "Business Online 2018 (намаз room); Tatoeba 5061970 (догам)",
+          "room": "Юл",
+          "room_en": "Path",
+          "word": "намаз",
+          "words_en": [
+            {
+              "w": "намаз",
+              "en": "namaz, the Muslim prayer",
+              "src": "Business Online 2018 (намаз room); Tatoeba 5061970 (догам)"
+            },
+            {
+              "w": "су",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "дога",
+              "en": "prayer, a blessing said aloud",
+              "src": "Business Online 2018 (намаз room); Tatoeba 5061970 (догам)"
+            }
+          ],
+          "en": "namaz, the Muslim prayer",
+          "sentence": "Монда намаз, су һәм дога бар.",
+          "sentence_en": "Here you find: namaz, water and prayer.",
+          "sentences": [
+            {
+              "t": "Монда намаз, су һәм дога бар.",
+              "en": "Here you find: namaz, water and prayer.",
+              "src": "pattern"
+            },
+            {
+              "t": "Су ага.",
+              "en": "Water flows.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13012246"
+            }
+          ],
+          "imago": "a quiet side room with a washbasin and a folded prayer rug",
+          "statue": "a man rolling up his sleeves at the basin",
+          "action": "he washes his hands with clear water, then stands for namaz",
+          "stair": "III · To Think",
+          "pic": "path"
+        },
+        {
+          "zoom": "heart",
+          "words": [
+            "өчпочмак",
+            "кыстыбый",
+            "гөбәдия",
+            "чәкчәк"
+          ],
+          "gloss": {
+            "өчпочмак": "echpochmak, triangle pie",
+            "кыстыбый": "kystybyi, folded flatbread",
+            "гөбәдия": "gubadia, layered pie",
+            "чәкчәк": "chak-chak, honey dough sweet"
+          },
+          "gloss_src": "Tatoeba 6008660",
+          "room_en": "Heart",
+          "word": "өчпочмак",
+          "words_en": [
+            {
+              "w": "өчпочмак",
+              "en": "echpochmak, triangle pie",
+              "src": "Tatoeba 6008660"
+            },
+            {
+              "w": "кыстыбый",
+              "en": "kystybyi, folded flatbread",
+              "src": "Tatoeba 6008660"
+            },
+            {
+              "w": "гөбәдия",
+              "en": "gubadia, layered pie",
+              "src": "Tatoeba 6008660"
+            },
+            {
+              "w": "чәкчәк",
+              "en": "chak-chak, honey dough sweet",
+              "src": "Tatoeba 6008660"
+            }
+          ],
+          "en": "echpochmak, triangle pie",
+          "sentence": "Монда өчпочмак, кыстыбый, гөбәдия һәм чәкчәк бар.",
+          "sentence_en": "Here you find: echpochmak, kystybyi, gubadia and chak-chak.",
+          "sentences": [
+            {
+              "t": "Монда өчпочмак, кыстыбый, гөбәдия һәм чәкчәк бар.",
+              "en": "Here you find: echpochmak, kystybyi, gubadia and chak-chak.",
+              "src": "pattern"
+            },
+            {
+              "t": "Гөбәдия, чәкчәк, кыстыбый һәм өчпочмак — иң тәмле татар милли ризыклары.",
+              "en": "Gubadia, chak-chak, qistibi, and uchpuchmak are magnificent Tatar dishes.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/6008660"
+            }
+          ],
+          "room": "Үзәк",
+          "imago": "trays of golden triangle pies, folded flatbreads, layered gubadia, honey-sticky chak-chak",
+          "statue": "a grandmother holding a tray",
+          "action": "she slides a hot echpochmak onto your plate",
+          "stair": "IV · To Imagine",
+          "pic": "heart"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "кашык",
+            "тәлинкә",
+            "чәй"
+          ],
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "word": "кашык",
+          "words_en": [
+            {
+              "w": "кашык",
+              "en": "spoon",
+              "src": "palace"
+            },
+            {
+              "w": "тәлинкә",
+              "en": "plate",
+              "src": "palace"
+            },
+            {
+              "w": "чәй",
+              "en": "tea",
+              "src": "palace"
+            }
+          ],
+          "en": "spoon",
+          "sentence": "Монда кашык, тәлинкә һәм чәй бар.",
+          "sentence_en": "Here you find: spoon, plate and tea.",
+          "sentences": [
+            {
+              "t": "Монда кашык, тәлинкә һәм чәй бар.",
+              "en": "Here you find: spoon, plate and tea.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ингредиентларны кашык белән болгатыгыз.",
+              "en": "Use a spoon to mix the ingredients.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14078842"
+            }
+          ],
+          "imago": "one spoon, one plate, one cup of hot tea with milk",
+          "statue": "your own hand",
+          "action": "you stir the tea and the spoon clinks",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close"
+        },
+        {
+          "zoom": "lookout",
+          "words": [
+            "гаилә",
+            "дус",
+            "тынычлык"
+          ],
+          "gloss": {
+            "тынычлык": "peace"
+          },
+          "gloss_src": "Tatoeba 14144654 (Peace Gate)",
+          "room_en": "Lookout",
+          "word": "гаилә",
+          "words_en": [
+            {
+              "w": "гаилә",
+              "en": "family",
+              "src": "palace"
+            },
+            {
+              "w": "дус",
+              "en": "friend",
+              "src": "palace"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "Tatoeba 14144654 (Peace Gate)"
+            }
+          ],
+          "en": "family",
+          "sentence": "Монда гаилә, дус һәм тынычлык бар.",
+          "sentence_en": "Here you find: family, friend and peace.",
+          "sentences": [
+            {
+              "t": "Монда гаилә, дус һәм тынычлык бар.",
+              "en": "Here you find: family, friend and peace.",
+              "src": "pattern"
+            },
+            {
+              "t": "Гаилә ничек?",
+              "en": "How is the family?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14141013"
+            }
+          ],
+          "room": "Күренеш",
+          "imago": "from the window table: families and friends eating together, the Kremlin glowing at dusk",
+          "statue": "two friends at one table",
+          "action": "they share the last piece of chak-chak: family, friendship, peace",
+          "stair": "VII · To Intend",
+          "pic": "lookout"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "kazan_old_quarter",
-   "locus": "Landmarks",
-   "name": "Иске Татар бистәсе",
-   "en": "Old Tatar Quarter",
-   "kind": "quarter",
-   "lat": null,
-   "lon": null,
-   "facts": [
-    "Grew on the shore of Lake Kaban after 1552, when Tatars were moved outside the city walls.",
-    "Its Märcani mosque (1770) was the first stone mosque built there, after Catherine II's visit of 1767."
-   ],
-   "sources": [
-    "https://www.advantour.com/russia/kazan/staro-tatarskaya-sloboda.htm",
-    "https://www.themoscowtimes.com/2018/06/01/4-of-kazans-must-see-sights-a61906"
-   ],
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "урам",
-     "en": "street",
-     "sentence": "Монда урам бар.",
-     "sentence_en": "There is a street here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "күл",
-     "en": "lake",
-     "sentence": "Монда күл бар.",
-     "sentence_en": "There is a lake here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "бакча",
-     "en": "garden",
-     "sentence": "Монда бакча бар.",
-     "sentence_en": "There is a garden here."
-    }
-   ]
-  },
-  {
-   "id": "bolgar",
-   "locus": "Cities & water",
-   "name": "Болгар",
-   "en": "Bolgar",
-   "kind": "ancient city",
-   "lat": null,
-   "lon": null,
-   "facts": [
-    "A city of the Volga Bulgars on the Volga, south of where the Kama joins it; a UNESCO World Heritage Site since 2014.",
-    "It recalls the year 922, when the Volga Bulgars adopted Islam; it was also the first capital of the Golden Horde in the 13th century."
-   ],
-   "sources": [
-    "https://whc.unesco.org/en/list/981"
-   ],
-   "unsure": "one source so far; coordinates still to add",
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "тарих",
-     "en": "history",
-     "sentence": "Монда тарих бар.",
-     "sentence_en": "There is history here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "елга",
-     "en": "river",
-     "sentence": "Монда елга бар.",
-     "sentence_en": "There is a river here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "таш",
-     "en": "stone",
-     "sentence": "Монда таш бар.",
-     "sentence_en": "There is stone here."
-    }
-   ]
-  },
-  {
-   "id": "sviyazhsk",
-   "locus": "Cities & water",
-   "name": "Зөя",
-   "en": "Sviyazhsk island",
-   "kind": "island town",
-   "lat": 55.7703,
-   "lon": 48.6528,
-   "facts": [
-    "A town-island where the Volga, Sviyaga and Shchuka rivers meet, founded in 1551 as an outpost against the Kazan Khanate.",
-    "Its Assumption Cathedral and Monastery, with rare frescoes, became a UNESCO World Heritage Site in 2017."
-   ],
-   "sources": [
-    "https://whc.unesco.org/en/list/1525"
-   ],
-   "unsure": "one source so far",
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "елга",
-     "en": "river",
-     "sentence": "Монда елга бар.",
-     "sentence_en": "There is a river here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "су",
-     "en": "water",
-     "sentence": "Монда су бар.",
-     "sentence_en": "There is water here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "тынычлык",
-     "en": "peace, calm",
-     "sentence": "Монда тынычлык бар.",
-     "sentence_en": "There is peace here."
-    }
-   ]
-  },
-  {
-   "id": "yelabuga_fort",
-   "locus": "Cities & water",
-   "name": "Алабуга каласы",
-   "en": "Devil's hillfort, Yelabuga",
-   "kind": "hillfort",
-   "lat": null,
-   "lon": null,
-   "unsure": "Tatar name: check; it is also called Шайтан каласы",
-   "facts": [
-    "On a high bank where the Toima joins the Kama, above the town of Yelabuga.",
-    "Its surviving stone tower goes back to the Volga Bulgars and was restored in the 1860s."
-   ],
-   "sources": [
-    "https://geomerid.com/en/place/devil-s-hillfort-elabuga-dostoprimechatelnosti/overview",
-    "https://www.rbth.com/articles/2011/03/30/elabuga_merchant_gem_on_the_kama_river_12344"
-   ],
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "тау",
-     "en": "mountain, hill",
-     "sentence": "Монда тау бар.",
-     "sentence_en": "There is a mountain here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "елга",
-     "en": "river",
-     "sentence": "Монда елга бар.",
-     "sentence_en": "There is a river here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "манара",
-     "en": "tower, minaret",
-     "sentence": "Монда манара бар.",
-     "sentence_en": "There is a tower here."
-    }
-   ]
-  },
-  {
-   "id": "kazan_ichigi",
-   "locus": "Landmarks",
-   "name": "Итек остаханәсе",
-   "en": "An ichigi (leather-mosaic boot) workshop",
-   "kind": "workshop",
-   "lat": null,
-   "lon": null,
-   "facts": [
-    "Tatar ichigi are soft boots of coloured leather pieces stitched into flower patterns.",
-    "Leather mosaic is a living Tatar craft in Kazan."
-   ],
-   "sources": [
-    "https://artsandculture.google.com/asset/ichigi-boots-unknown/BwEnSPjAcrhJSw",
-    "https://uniqueleathermosaic.com/art-of-leather-mosaic/"
-   ],
-   "unsure": "Tatar name of the workshop made by us; читек not yet in our dictionary",
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "күн",
-     "en": "leather",
-     "sentence": "Монда күн бар.",
-     "sentence_en": "There is leather here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "итек",
-     "en": "boot",
-     "sentence": "Монда итек бар.",
-     "sentence_en": "There is a boot here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "чәчәк",
-     "en": "flower",
-     "sentence": "Монда чәчәк бар.",
-     "sentence_en": "There is a flower here."
-    }
-   ]
-  },
-  {
-   "id": "kazan_shamail",
-   "locus": "Landmarks",
-   "name": "Шамаил",
-   "en": "Shamail: calligraphy pictures",
-   "kind": "art",
-   "lat": null,
-   "lon": null,
-   "facts": [
-    "Shamail are Tatar pictures of Arabic-script calligraphy, often painted on the back of glass.",
-    "They hung in homes as blessings; exhibitions in Kazan and Moscow have shown them."
-   ],
-   "sources": [
-    "https://mardjani.ru/en/node/147",
-    "https://tatarstan.ru/eng/index.htm/news/2011756.htm"
-   ],
-   "unsure": "one source each for the glass technique and the home use",
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "хәреф",
-     "en": "letter",
-     "sentence": "Монда хәреф бар.",
-     "sentence_en": "There is a letter here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "төс",
-     "en": "colour",
-     "sentence": "Монда төс бар.",
-     "sentence_en": "There is colour here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "язу",
-     "en": "writing",
-     "sentence": "Монда язу бар.",
-     "sentence_en": "There is writing here."
-    }
-   ]
-  },
-  {
-   "id": "sabantuy_field",
-   "locus": "Nature",
-   "name": "Сабантуй мәйданы",
-   "en": "The Sabantuy field",
-   "kind": "festival",
-   "lat": null,
-   "lon": null,
-   "facts": [
-    "Sabantuy is the Tatar (and Bashkir) festival of the plough, held in summer after sowing.",
-    "Games include көрәш wrestling, the egg-and-spoon race and the sack fight on a pole."
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Sabantuy",
-    "https://www.themoscowtimes.com/2019/07/08/russia-celebrates-the-ancient-tatar-festival-of-sabantui-a66317"
-   ],
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "кашык",
-     "en": "spoon",
-     "sentence": "Монда кашык бар.",
-     "sentence_en": "There is a spoon here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "йомырка",
-     "en": "egg",
-     "sentence": "Монда йомырка бар.",
-     "sentence_en": "There is an egg here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "көрәш",
-     "en": "wrestling",
-     "sentence": "Монда көрәш бар.",
-     "sentence_en": "There is wrestling here."
-    }
-   ]
-  },
-  {
-   "id": "tukay_shurale",
-   "locus": "Nature",
-   "name": "Шүрәле урманы",
-   "en": "The forest of Tukay's Shurale",
-   "kind": "forest (poem)",
-   "lat": null,
-   "lon": null,
-   "facts": [
-    "Şüräle is a forest spirit of Tatar folklore, made famous by Gabdulla Tukay's poem.",
-    "In the poem a woodcutter tricks Shurale, whose fingers get stuck in a split log."
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/%C5%9E%C3%BCr%C3%A4le",
-    "https://kitaphane.tatarstan.ru/eng/tuk_5.htm"
-   ],
-   "unsure": "a forest of the poem, not one mapped place",
-   "rooms": [
-    {
-     "room": "Керү",
-     "room_en": "Entrance",
-     "word": "урман",
-     "en": "forest",
-     "sentence": "Монда урман бар.",
-     "sentence_en": "There is a forest here."
-    },
-    {
-     "room": "Үзәк",
-     "room_en": "Centre",
-     "word": "шигырь",
-     "en": "poem",
-     "sentence": "Монда шигырь бар.",
-     "sentence_en": "There is a poem here."
-    },
-    {
-     "room": "Күренеш",
-     "room_en": "View",
-     "word": "бармак",
-     "en": "finger",
-     "sentence": "Монда бармак бар.",
-     "sentence_en": "There is a finger here."
-    }
-   ]
-  }
- ]
+  ]
 }

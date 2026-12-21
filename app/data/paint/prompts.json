@@ -400,6 +400,114 @@
    "seed": 1661496956
   },
   {
+   "id": "bashkir-pk-ufa_arena-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Бөркөт күҙе",
+   "prompt": "the Ufa Arena, a round silver arena on Lenin Street seen from high above, snow on the roofs of Ufa around it, a golden eagle circling over the roof, the eagle tips one wing and points you down to the square",
+   "seed": 660017520
+  },
+  {
+   "id": "bashkir-pk-ufa_arena-gate",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Инеү",
+   "prompt": "the Ufa Arena, glass doors under a big sign, a line of fans in green scarves, a ticket-checker in a fur hat, she tears your ticket in half and the doors swing open",
+   "seed": 206954314
+  },
+  {
+   "id": "bashkir-pk-ufa_arena-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Юл",
+   "prompt": "the Ufa Arena, long stairs up to the seats, flags hanging overhead, the roar coming through the walls, a drummer on the stairs, he beats the drum, and the whole stairwell answers",
+   "seed": 87252561
+  },
+  {
+   "id": "bashkir-pk-ufa_arena-heart",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Үҙәк",
+   "prompt": "the Ufa Arena, white ice under bright lights, two teams on the face-off circle, a referee holding the puck high, he drops the puck and the game explodes",
+   "seed": 609585304
+  },
+  {
+   "id": "bashkir-pk-ufa_arena-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Яҡындан",
+   "prompt": "the Ufa Arena, a hockey stick, a helmet and a pair of mittens on a bench, a child in a too-big helmet, the child pulls on mittens and grips the stick with both hands",
+   "seed": 1093514229
+  },
+  {
+   "id": "bashkir-pk-ufa_arena-lookout",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Күренеш",
+   "prompt": "the Ufa Arena, from the top row: the whole crowd standing, singing, the ice gleaming, an old fan and a young fan side by side, they hug after the final whistle: joy, then quiet peace",
+   "seed": 1050567114
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Бөркөт күҙе",
+   "prompt": "Bashkir State University, a long university building on Zaki Validi Street among Ufa's trees and courtyards, a golden eagle on the roof, it spreads its wings over the whole campus",
+   "seed": 1886354623
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-gate",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Инеү",
+   "prompt": "Bashkir State University, tall front doors, wide stone stairs, students hurrying up with bags, a first-year student, she runs up the stairs two at a time, late for class",
+   "seed": 322568949
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Юл",
+   "prompt": "Bashkir State University, a corridor lined with classroom doors; the library's quiet reading hall, a teacher with a stack of books, he opens a door and the lesson begins",
+   "seed": 25035570
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-heart",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Үҙәк",
+   "prompt": "Bashkir State University, a lecture hall: a blackboard of words in Bashkir, rows of open books, a scholar holding up one glowing book, knowledge pours out of the book like light",
+   "seed": 25476335
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Яҡындан",
+   "prompt": "Bashkir State University, a desk with one pencil and an open notebook, your own hand, you write your first Bashkir sentence in the notebook",
+   "seed": 791633618
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-lookout",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Күренеш",
+   "prompt": "Bashkir State University, from the top floor window: young people crossing the courtyard into the future, a graduate in a cap, she throws the cap high and it lands as a dove of peace",
+   "seed": 1176369763
+  },
+  {
    "id": "tatar-st_kul_sharif",
    "palace": "tatar",
    "kind": "station",
@@ -938,6 +1046,60 @@
    "title": "Шүрәле урманы · Күренеш",
    "prompt": "The forest of Tukay's Shurale, view view, There is a finger here",
    "seed": 1638327780
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Бөркет күзе",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, a bright Tatar fast-food restaurant on Kremlyovskaya Street, the white Kremlin walls just beyond, a golden eagle on the restaurant sign, it lands on the embroidered skullcap of the sign",
+   "seed": 1242263405
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-gate",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Керү",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, a glass door, a queue at the counter, a menu board in Tatar, a cashier in a tübätäy cap, he hands you change and a smile",
+   "seed": 403177043
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Юл",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, a quiet side room with a washbasin and a folded prayer rug, a man rolling up his sleeves at the basin, he washes his hands with clear water, then stands for namaz",
+   "seed": 701112224
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-heart",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Үзәк",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, trays of golden triangle pies, folded flatbreads, layered gubadia, honey-sticky chak-chak, a grandmother holding a tray, she slides a hot echpochmak onto your plate",
+   "seed": 164837977
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Якыннан",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, one spoon, one plate, one cup of hot tea with milk, your own hand, you stir the tea and the spoon clinks",
+   "seed": 1439822962
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-lookout",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Күренеш",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, from the window table: families and friends eating together, the Kremlin glowing at dusk, two friends at one table, they share the last piece of chak-chak: family, friendship, peace",
+   "seed": 988720545
   },
   {
    "id": "turkish-st_tr_01",

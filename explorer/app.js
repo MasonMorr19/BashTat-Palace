@@ -117,15 +117,21 @@
   // 🏡 Pook: small real places inside this locus, each with three rooms (entrance, centre, view)
   function viewPook(p, w) {
     if (!w.pook || !w.pook.length) return "";
-    var h = "<h3>🏡 Places within " + esc(w.name.split(" – ")[0]) + "</h3>";
+    var h = "<h3>🦅 Perches in " + esc(w.name.split(" – ")[0]) + '</h3><p class="meta">Zoom in like an eagle: 🦅 Eagle\'s eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout.</p>';
     w.pook.forEach(function (x) {
       h += '<div class="pook"><h4><button class="cell" data-say="' + esc(x.name) + '">' + esc(x.name) + "</button> " + esc(x.en) +
         ' <span class="meta">' + esc(x.kind) + "</span></h4>" +
         "<ul>" + x.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
-        '<table class="rooms"><tr><th>Room</th><th>Word</th><th>Say it here</th></tr>' + x.rooms.map(function (r) {
-          return "<tr><td>" + picture(p, "pk-" + x.id + "-" + String(r.room_en || r.room).toLowerCase(), "pic small") + esc(r.room) + ' <span class="meta">' + esc(r.room_en) + "</span></td>" +
-            '<td><button class="cell" data-say="' + esc(r.word) + '">' + esc(r.word) + '</button> <span class="en">' + esc(r.en) + "</span></td>" +
-            '<td><button class="cell" data-say="' + esc(r.sentence) + '">' + esc(r.sentence) + '</button> <span class="en">' + esc(r.sentence_en) + "</span></td></tr>";
+        '<table class="rooms"><tr><th>Room</th><th>Scene</th><th>Words</th><th>Say it here</th></tr>' + x.rooms.map(function (r) {
+          var ZI = { eagle: "🦅", gate: "🚪", path: "🛤️", heart: "❤️", close: "✋", lookout: "🔭" };
+          var words = (r.words_en && r.words_en.length ? r.words_en : [{ w: r.word, en: r.en }]).map(function (x) {
+            return '<button class="cell" data-say="' + esc(x.w) + '">' + esc(x.w) + '</button> <span class="en">' + esc(x.en) + "</span>"; }).join("<br>");
+          var sents = (r.sentences && r.sentences.length ? r.sentences : [{ t: r.sentence, en: r.sentence_en, src: "pattern" }]).map(function (s) {
+            return '<button class="cell" data-say="' + esc(s.t) + '">' + esc(s.t) + '</button> <span class="en">' + esc(s.en) + "</span>" +
+              (s.url ? ' <a class="meta" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.src) + "</a>" : s.src === "pattern" ? "" : ' <span class="meta">' + esc(s.src) + "</span>"); }).join("<br>");
+          var scene = r.imago ? "👁️ " + esc(r.imago) + "<br>🗿 " + esc(r.statue || "") + "<br>🎬 " + esc(r.action || "") : "";
+          return "<tr><td>" + picture(p, "pk-" + x.id + "-" + (r.pic || String(r.room_en || r.room).toLowerCase()), "pic small") + (ZI[r.zoom] || "") + " " + esc(r.room) + ' <span class="meta">' + esc(r.room_en) + (r.stair ? "<br>" + esc(r.stair) : "") + "</span></td>" +
+            '<td class="scene">' + scene + "</td><td>" + words + "</td><td>" + sents + "</td></tr>";
         }).join("") + "</table>" +
         (x.unsure ? '<p class="meta">To check: ' + esc(x.unsure) + "</p>" : "") +
         '<p class="meta">Sources: ' + x.sources.map(function (u, i) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (i + 1) + "</a>"; }).join(" · ") +
@@ -678,7 +684,7 @@
     return h;
   }
 
-  // ---- 📍 Pook places: every small real place in this palace, wing by wing ----
+  // ---- 🦅 Perches (small places, once called pook): every small real place in this palace, wing by wing ----
   function viewPookAll(p) {
     var h = "", n = 0;
     p.wings.forEach(function (w) { if (w.pook && w.pook.length) { n += w.pook.length; h += viewPook(p, w); } });
@@ -1239,7 +1245,7 @@
   var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
-    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "📍 Pook places"],
+    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
     ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();

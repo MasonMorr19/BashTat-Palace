@@ -132,9 +132,10 @@ def pook(palace):
     clips = read_opt(ROOT / CLIP_INDEX[palace] / "index.json") if palace in CLIP_INDEX else {}
     out = []
     for x in read_opt(ROOT / "app" / "data" / palace / "pook.json").get("pook", []):
-        rooms = [{**r, "beats": beats(r["word"]),
-                  "clip": clip_key(r["word"]) if clip_key(r["word"]) in clips else "",
-                  "sclip": clip_key(r["sentence"]) if clip_key(r["sentence"]) in clips else ""}
+        has = lambda t: clip_key(t) if clip_key(t) in clips else ""  # noqa: E731
+        rooms = [{**r, "beats": beats(r["word"]), "clip": has(r["word"]), "sclip": has(r["sentence"]),
+                  "words_en": [{**w, "clip": has(w["w"])} for w in r.get("words_en", [])],
+                  "sentences": [{**s, "clip": has(s["t"])} for s in r.get("sentences", [])]}
                  for r in x["rooms"]]
         out.append({**x, "rooms": rooms})
     return out

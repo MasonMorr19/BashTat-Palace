@@ -58,11 +58,12 @@ def build() -> dict:
         pook = json.loads((DATA / palace / "pook.json").read_text(encoding="utf-8")).get("pook", [])
         for pk in pook:
             for r in pk.get("rooms", []):
-                pid = f"{palace}-pk-{pk['id']}-{r.get('room_en', r['room']).lower()}"
+                pid = f"{palace}-pk-{pk['id']}-{r.get('pic') or r.get('room_en', r['room']).lower()}"
                 sent = clean(r.get("sentence_en", ""))
+                scene = ", ".join(clean(r[k]) for k in ("imago", "statue", "action") if r.get(k))  # Diwa-style I-VII scene
                 items.append({"id": pid, "palace": palace, "kind": "pook", "locus": pk.get("locus", ""),
                               "title": f"{pk['name']} · {r['room']}",
-                              "prompt": f"{clean(pk['en'])}, {r.get('room_en', '').lower()} view" + (f", {sent}" if sent else ""),
+                              "prompt": f"{clean(pk['en'])}, " + (scene if scene else f"{r.get('room_en', '').lower()} view" + (f", {sent}" if sent else "")),
                               "seed": seed(pid)})
     return {"about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py "
                      "from loci.json, pook.json and words.json. Edit in the app; this file is regenerated.",
