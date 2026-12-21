@@ -21,8 +21,8 @@ class AudioGaps(unittest.TestCase):
         self.assertEqual(B.clip_key(G.tidy(" Рәхмәт! ")), B.clip_key("Рәхмәт!"))
 
     def test_areas_cover_the_buttons(self):
-        self.assertEqual(set(self.tt), {"palace walk", "streamlit rooms", "verbs", "grammar", "dictionary", "sentences"})
-        self.assertEqual(set(self.ba), {"palace walk", "streamlit rooms", "dictionary", "sentences"})
+        self.assertEqual(set(self.tt), {"palace walk", "streamlit rooms", "verbs", "grammar", "my words", "dictionary", "sentences"})
+        self.assertEqual(set(self.ba), {"palace walk", "streamlit rooms", "my words", "dictionary", "sentences"})
         self.assertIn("Казан Кремле", self.tt["palace walk"])          # pook name
         self.assertIn("Бында тау бар.", self.ba["palace walk"])        # pook line
 

@@ -34,6 +34,11 @@ jobs:
           python3 tools/build_perches.py --check | tee perches.txt
           { echo ""; echo "### Perches"; echo '```'; cat perches.txt; echo '```'; } >> health.md
 
+      - name: Word inbox files are well formed
+        run: |
+          python3 tools/import_words.py --check | tee inbox.txt
+          { echo ""; echo "### Word inbox"; echo '```'; cat inbox.txt; echo '```'; } >> health.md
+
       - name: Tatar Mind data matches the Tatar palace
         run: |
           python3 tools/build_tatar_mind.py --check | tee tatarmind.txt

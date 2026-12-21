@@ -638,7 +638,7 @@
     if (ent.length) h += "<h3>Dictionary</h3>" + ent.slice(0, 80).map(function (e) {
       return '<div class="drow"><button class="cell" data-say="' + esc(e[0]) + '">' + esc(e[0]) + '</button> <span class="en">' + esc(e[1]) + "</span>" +
         (e[2] ? ' <span class="meta">' + esc(e[2]) + "</span>" : "") +
-        (e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + L(p).twin + ' twin; not checked yet">via ' +
+        (e[3] === "mine" ? ' <span class="chip">✍️ yours · ' + esc(e[4]) + "</span>" : e[3] === "twin" ? ' <span class="chip twin" title="Meaning borrowed from the ' + L(p).twin + ' twin; not checked yet">via ' +
           L(p).twin + " twin " + esc(e[4]) + "</span>" : ' <span class="chip">' + esc(src(e[3])) + "</span>") + "</div>";
     }).join("") + (ent.length > 80 ? '<p class="meta">' + (ent.length - 80) + " more: type more letters.</p>" : "");
     state.dpages = pages;
@@ -688,8 +688,64 @@
   function viewPookAll(p) {
     var h = "", n = 0;
     p.wings.forEach(function (w) { if (w.pook && w.pook.length) { n += w.pook.length; h += viewPook(p, w); } });
-    return '<p class="meta">' + n + " places within the loci, three rooms each: the word you meet there and a line to say in it.</p>" +
+    return '<p class="meta">' + n + " Perches within the loci, six rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
       (h || '<div class="panel">No pook places in this palace yet.</div>');
+  }
+
+  // ---- ➕ Add word: the word inbox. On BashTat.bat (localhost) a word goes straight into inbox/<palace>.tsv;
+  // opened as a plain file it waits in this browser (localStorage "bashtat-inbox-v1") until you download it.
+  // import_words.bat brings either into the palace (tools/import_words.py). ----
+  var IKEY = "bashtat-inbox-v1", ZOOMS = [["", "(any room)"], ["eagle", "🦅 Eagle's eye"], ["gate", "🚪 Gate"], ["path", "🛤️ Path"], ["heart", "❤️ Heart"], ["close", "✋ Close-up"], ["lookout", "🔭 Lookout"]];
+  function inboxLoad() { try { return JSON.parse(localStorage.getItem(IKEY) || "[]"); } catch (e) { return []; } }
+  function inboxSave(a) { try { localStorage.setItem(IKEY, JSON.stringify(a)); } catch (e) { /* private mode */ } }
+  function onServer() { return /^https?:$/.test(location.protocol) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname); }
+  function viewAddWord(p) {
+    var perches = []; p.wings.forEach(function (w) { (w.pook || []).forEach(function (x) { perches.push(x); }); });
+    var waiting = inboxLoad(), mine = ((D.open || {})[p.id] || {}).mine || [];
+    function f(id, label, ph) { return '<label class="awf">' + label + '<input id="' + id + '" placeholder="' + esc(ph) + '"></label>'; }
+    var h = '<p class="meta">Collect words anywhere, even offline: from a sign, a song, a book, a talk with a friend. ' +
+      (onServer() ? "You're on BashTat.bat, so each word goes straight into <code>inbox/" + p.id + ".tsv</code>." :
+        "This page is opened as a file, so words wait in this browser until you download them.") +
+      " Then double-click <b>import_words.bat</b>: it skips words the palace already has, finds the twins in the other Minds, and lines the new words up for recording.</p>" +
+      '<div class="panel awform">' + f("awword", "Word (" + esc(lname(p)) + ")", "") + f("awen", "English", "") +
+      '<label class="awf">Perch<select id="awplace"><option value="">(none)</option>' + perches.map(function (x) {
+        return '<option value="' + esc(x.id) + '">' + esc(x.name) + " · " + esc(x.en || "") + "</option>"; }).join("") + "</select></label>" +
+      '<label class="awf">Room<select id="awroom">' + ZOOMS.map(function (z) { return '<option value="' + z[0] + '">' + z[1] + "</option>"; }).join("") + "</select></label>" +
+      f("awsent", "A sentence with it (optional)", "") + f("awsenten", "The sentence in English", "") + f("awsrc", "Where it came from", "a sign in Ufa, page 12 of …, a friend") +
+      '<p><button class="btn" id="awsave">➕ Add to inbox</button></p></div>' + (state.awmsg ? '<p class="ok">' + esc(state.awmsg) + "</p>" : "");
+    if (waiting.length) h += "<h3>⏳ Waiting in this browser (" + waiting.length + ")</h3>" + waiting.map(function (r) {
+      return '<div class="drow"><b>' + esc(r.word) + '</b> <span class="en">' + esc(r.english) + '</span> <span class="meta">' + esc(r.palace) + (r.place ? " · " + esc(r.place) : "") + "</span></div>"; }).join("") +
+      '<p><button class="btn" id="awdl">⬇️ Download for import_words.bat</button> <button class="btn" id="awclear">Clear this list</button></p>' +
+      '<p class="meta">The download is named bashtat-inbox-&lt;palace&gt;-&lt;date&gt;.tsv. Leave it in Downloads (or put it in the inbox folder); import_words.bat finds it there.</p>';
+    if (mine.length) h += "<h3>✍️ Your words in this palace (" + mine.length + ")</h3>" + mine.map(function (e) {
+      return '<div class="drow"><button class="cell" data-say="' + esc(e.w) + '">' + esc(e.w) + '</button> <span class="en">' + esc(e.en) + "</span>" +
+        ' <span class="meta">' + esc([e.place, e.room, e.src, e.added].filter(Boolean).join(" · ")) + "</span>" +
+        (e.twins ? '<div class="meta">twins: ' + e.twins.map(function (t) { return esc(t.palace + " " + t.w + " (" + t.via + ")"); }).join(", ") + "</div>" : "") +
+        (e.sentence ? '<div class="en">' + esc(e.sentence) + (e.sentence_en ? " · " + esc(e.sentence_en) : "") + "</div>" : "") + "</div>"; }).join("");
+    return h;
+  }
+  function addWord() {
+    function v(id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; }
+    var p = palace(), row = { palace: p.id, word: v("awword"), english: v("awen"), place: v("awplace"), room: v("awroom"),
+      sentence: v("awsent"), sentence_english: v("awsenten"), source: v("awsrc") };
+    if (!row.word || !row.english) { state.awmsg = "Write the word and its English meaning first."; render(); return; }
+    function keep(why) { var a = inboxLoad(); a.push(row); inboxSave(a); state.awmsg = "Kept in this browser: " + row.word + why; render(); }
+    if (!onServer()) { keep("."); return; }
+    fetch("/inbox", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ rows: [row] }) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); state.awmsg = "Saved to inbox/" + p.id + ".tsv: " + row.word; render(); })
+      .catch(function () { keep(" (BashTat.bat didn't answer)."); });
+  }
+  function downloadInbox() {
+    var cols = ["word", "english", "place", "room", "sentence", "sentence_english", "source"], by = {}, day = new Date().toISOString().slice(0, 10);
+    inboxLoad().forEach(function (r) { (by[r.palace] = by[r.palace] || []).push(r); });
+    Object.keys(by).forEach(function (pal) {
+      var tsv = cols.join("\t") + "\n" + by[pal].map(function (r) {
+        return cols.map(function (c) { return String(r[c] || "").replace(/[\t\r\n]+/g, " "); }).join("\t"); }).join("\n") + "\n";
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([tsv], { type: "text/tab-separated-values" }));
+      a.download = "bashtat-inbox-" + pal + "-" + day + ".tsv"; document.body.appendChild(a); a.click(); a.remove();
+    });
+    state.awmsg = "Downloaded. Once import_words.bat has run, tap Clear this list."; render();
   }
 
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
@@ -1246,7 +1302,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["addword", "➕ Add word"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1263,7 +1319,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "addword" ? viewAddWord(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -1281,12 +1337,15 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
       if (v) { pf.first[t.dataset.pfirst] = v; var one = {}; one[t.dataset.pfirst] = v; savePicPrefs(pf, { first: one }); } return;
     }
+    if (t.id === "awsave") { addWord(); return; }
+    if (t.id === "awdl") { downloadInbox(); return; }
+    if (t.id === "awclear") { inboxSave([]); state.awmsg = "Cleared the words kept in this browser."; render(); return; }
     if (t.id === "psend") { var pr = picPrefs(); savePicPrefs(pr, { repaint: pr.repaint }); return; }
     if (t.dataset.pgclip) { var pc = t.dataset.pgclip.split("|"), pp = D.palaces.filter(function (x) { return x.id === pc[0]; })[0]; if (pp) play(pp, pc[1]); return; }
     if (t.dataset.pg) {

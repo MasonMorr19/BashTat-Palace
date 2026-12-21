@@ -383,7 +383,18 @@ def glosses(palace):
     for w in read_opt(ROOT / "app" / "data" / palace / "words.json") or []:
         if w.get("english"):
             out.setdefault(norm(w["bashkir"]).lower(), w["english"])
+    for e in my_words(palace):
+        out.setdefault(norm(e["w"]).lower(), e["en"])
     return out
+
+
+MINE_SOURCE = {"name": "Your word inbox (inbox/<palace>.tsv or ➕ Add word, imported by tools/import_words.py)",
+               "licence": "yours", "url": ""}
+
+
+def my_words(palace):
+    """Words you added yourself (app/data/<palace>/my_words.json)."""
+    return read_opt(ROOT / "app" / "data" / palace / "my_words.json").get("entries", [])
 
 
 def open_data(palace):
@@ -395,7 +406,11 @@ def open_data(palace):
     ex = read_opt(ROOT / "app" / "data" / palace / "examples.json")
     twins = read_opt(ROOT / "app" / "data" / "net" / "twins.json")
     sources = {**lex.get("sources", {}), **ex.get("sources", {})}
-    entries = [[e["w"], e["en"], e.get("pos", ""), e["src"], ""] for e in lex.get("entries", [])]
+    yours = my_words(palace)
+    entries = [[e["w"], e["en"], "", "mine", e["src"]] for e in yours]
+    entries += [[e["w"], e["en"], e.get("pos", ""), e["src"], ""] for e in lex.get("entries", [])]
+    if yours:
+        sources["mine"] = MINE_SOURCE
     have = {e[0].lower() for e in entries} | set(glosses(palace))
     if palace not in OTHER:  # the Bashkir-Tatar twins file has no Turkish side
         twins = {}
@@ -409,7 +424,10 @@ def open_data(palace):
     if twins and any(e[3] == "twin" for e in entries):
         sources["twin"] = twins["source"]
     return {"entries": entries,
-            "sentences": [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
+            "sentences": [[e["sentence"], e.get("sentence_en", ""), "", "mine", ""] for e in yours if e.get("sentence")] +
+                         [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
+            "mine": [{k: e[k] for k in ("w", "en", "src", "added", "place", "room", "sentence", "sentence_en", "twins") if k in e}
+                     for e in yours],
             "sources": sources}
 
 
