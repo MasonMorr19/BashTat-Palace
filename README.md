@@ -368,8 +368,9 @@ with glosses and sources, a pattern sentence and the best real Tatoeba/FLORES+ s
 its link. The recipe is in [docs/perch-recipe.md](docs/perch-recipe.md); `tools/build_perches.py`
 fills in glosses and sentences (CI `--check`, `tests/test_perches.py`). First full Perches: the
 **Ufa Arena** (Salavat Yulaev's ice) and **Bashkir State University** (Bashkort Mind) and
-**Tubatay**, Kazan's Tatar fast food with its prayer room (Tatar Mind). Older places keep their
-three rooms as Gate / Heart / Lookout until their other rooms are added. The browser room and the
+**Tubatay**, Kazan's Tatar fast food with its prayer room (Tatar Mind). Since then every Bashkir
+(14) and Tatar (10) place is a full Perch: 144 rooms, each with a scene and 3–4 words. The old
+one-word line of each Gate / Heart / Lookout stays as its second sentence (it is recorded). The browser room and the
 Streamlit page are both called **🦅 Perches**.
 
 ### Older notes: pook

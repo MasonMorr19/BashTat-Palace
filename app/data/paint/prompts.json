@@ -76,13 +76,31 @@
    "seed": 1839908597
   },
   {
+   "id": "bashkir-pk-ufa_salawat-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Салауат Юлаев һәйкәле · Бөркөт күҙе",
+   "prompt": "Salawat Yulayev Monument, Ufa on its high bank, the wide Ağiźel river curling below, a rider of bronze at the cliff's edge, a golden eagle level with the rider, it circles the statue once, then dives toward the square",
+   "seed": 383339036
+  },
+  {
    "id": "bashkir-pk-ufa_salawat-entrance",
    "palace": "bashkir",
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Инеү",
-   "prompt": "Salawat Yulayev Monument, entrance view, There are people here",
+   "prompt": "Salawat Yulayev Monument, a stone square with wide steps up to the monument, people gathering, a grandfather with his grandchildren, he lifts the smallest child to see the horse",
    "seed": 1797678165
+  },
+  {
+   "id": "bashkir-pk-ufa_salawat-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Салауат Юлаев һәйкәле · Юл",
+   "prompt": "Salawat Yulayev Monument, a tree-lined walk along the cliff with benches facing the river, a student reading on a bench, she looks up from her book at the rider",
+   "seed": 234554886
   },
   {
    "id": "bashkir-pk-ufa_salawat-centre",
@@ -90,8 +108,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Үҙәк",
-   "prompt": "Salawat Yulayev Monument, centre view, There is freedom here",
+   "prompt": "Salawat Yulayev Monument, the bronze horse rearing, the young hero Salawat raising his whip, Salawat Yulayev, poet and batyr, he reins in the horse at the very edge of the cliff",
    "seed": 274888482
+  },
+  {
+   "id": "bashkir-pk-ufa_salawat-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Салауат Юлаев һәйкәле · Яҡындан",
+   "prompt": "Salawat Yulayev Monument, the hero's sword at his side, the bridle in the horse's mouth, the granite base, your own hand on the cold granite, you touch the stone and feel how high the rider stands",
+   "seed": 519724667
   },
   {
    "id": "bashkir-pk-ufa_salawat-view",
@@ -99,8 +126,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Салауат Юлаев һәйкәле · Күренеш",
-   "prompt": "Salawat Yulayev Monument, view view, There is a country here",
+   "prompt": "Salawat Yulayev Monument, from the cliff: the river, the forests beyond, the whole country under a wide sky, the rider's shadow on the river, it stretches over the land like a promise of freedom and peace",
    "seed": 660301431
+  },
+  {
+   "id": "bashkir-pk-shihan_toratau-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Торатау · Бөркөт күҙе",
+   "prompt": "Toratau shikhan, one lone cone-shaped hill rising out of flat fields and villages, a golden eagle on a warm updraft, it rises above the hill's sharp top",
+   "seed": 1052848236
   },
   {
    "id": "bashkir-pk-shihan_toratau-entrance",
@@ -108,8 +144,17 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Инеү",
-   "prompt": "Toratau shikhan, entrance view, There is a mountain here",
+   "prompt": "Toratau shikhan, a grassy trail at the foot of the hill, a hiker with a stick, she starts up the steep grassy path",
    "seed": 684248799
+  },
+  {
+   "id": "bashkir-pk-shihan_toratau-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Торатау · Юл",
+   "prompt": "Toratau shikhan, limestone rocks, wild flowers and small birds on the slope, a lizard on a rock, it darts into a crack as you pass",
+   "seed": 1617436995
   },
   {
    "id": "bashkir-pk-shihan_toratau-centre",
@@ -117,8 +162,17 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Үҙәк",
-   "prompt": "Toratau shikhan, centre view, There is stone here",
+   "prompt": "Toratau shikhan, white stone of an ancient reef, now a mountain of the geopark, a geologist with a magnifying glass, she shows you a shell turned to stone",
    "seed": 1565312189
+  },
+  {
+   "id": "bashkir-pk-shihan_toratau-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Торатау · Яҡындан",
+   "prompt": "Toratau shikhan, a small white stone and a leaf in your palm, your own hand, you hold a piece of a sea that dried up long ago",
+   "seed": 351436162
   },
   {
    "id": "bashkir-pk-shihan_toratau-view",
@@ -126,8 +180,17 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Торатау · Күренеш",
-   "prompt": "Toratau shikhan, view view, There is a river here",
+   "prompt": "Toratau shikhan, from the top: the river Ağiźel winding below, clouds floating over the plain, two hikers sitting on the summit, they share water and watch the clouds in silence",
    "seed": 297415414
+  },
+  {
+   "id": "bashkir-pk-shihan_yuraktau-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Юраҡтау · Бөркөт күҙе",
+   "prompt": "Yuraktau shikhan, a second green hill beside Toratau, a town smoking in the distance, a golden eagle between two hills, it glides from one shikhan to the other",
+   "seed": 1961486698
   },
   {
    "id": "bashkir-pk-shihan_yuraktau-entrance",
@@ -135,8 +198,17 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Инеү",
-   "prompt": "Yuraktau shikhan, entrance view, There is a mountain here",
+   "prompt": "Yuraktau shikhan, a trail through birches at the hill's foot, a shepherd's dog, it runs ahead to show the way",
    "seed": 290673592
+  },
+  {
+   "id": "bashkir-pk-shihan_yuraktau-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Юраҡтау · Юл",
+   "prompt": "Yuraktau shikhan, tall grass and flowers humming with bees, a child picking flowers, she makes a crown and puts it on her head",
+   "seed": 367186652
   },
   {
    "id": "bashkir-pk-shihan_yuraktau-centre",
@@ -144,8 +216,17 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Үҙәк",
-   "prompt": "Yuraktau shikhan, centre view, There is earth here",
+   "prompt": "Yuraktau shikhan, the hill's rocky heart, earth and old stone under the grass, an old man sitting on the rock, he presses his palm to the warm ground",
    "seed": 1732264863
+  },
+  {
+   "id": "bashkir-pk-shihan_yuraktau-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Юраҡтау · Яҡындан",
+   "prompt": "Yuraktau shikhan, a dew-wet leaf and a cup of cold spring water, your own hand, you drink and the water tastes of stone",
+   "seed": 692883876
   },
   {
    "id": "bashkir-pk-shihan_yuraktau-view",
@@ -153,8 +234,17 @@
    "kind": "pook",
    "locus": "locus_three_shikhans",
    "title": "Юраҡтау · Күренеш",
-   "prompt": "Yuraktau shikhan, view view, There is sky here",
+   "prompt": "Yuraktau shikhan, from the top: blue sky, the sun over the plain, the other shikhan close by, the sun itself, it breaks through the clouds and lights both hills at once",
    "seed": 1530928877
+  },
+  {
+   "id": "bashkir-pk-shulgan_cave-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Шүлгәнташ мәмерйәһе · Бөркөт күҙе",
+   "prompt": "Shulgan-Tash Cave, a huge stone arch in a forested cliff, a river flowing out of it, a golden eagle over the forest, it drops toward the dark mouth of the cave",
+   "seed": 1187628691
   },
   {
    "id": "bashkir-pk-shulgan_cave-entrance",
@@ -162,8 +252,17 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Инеү",
-   "prompt": "Shulgan-Tash Cave, entrance view, There is stone here",
+   "prompt": "Shulgan-Tash Cave, a giant arched entrance, cold air breathing out of the dark, a guide with a lamp, she lifts the lamp and says: follow me",
    "seed": 1987818242
+  },
+  {
+   "id": "bashkir-pk-shulgan_cave-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Шүлгәнташ мәмерйәһе · Юл",
+   "prompt": "Shulgan-Tash Cave, an underground lake and a narrow passage of wet stone, a bat on the ceiling, it wakes and flutters past your ear",
+   "seed": 655139369
   },
   {
    "id": "bashkir-pk-shulgan_cave-centre",
@@ -171,8 +270,17 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Үҙәк",
-   "prompt": "Shulgan-Tash Cave, centre view, There is fire here",
+   "prompt": "Shulgan-Tash Cave, red ochre paintings of mammoths and horses on the cave wall, an ancient painter with red hands, he blows red dust over his hand onto the stone",
    "seed": 1181739047
+  },
+  {
+   "id": "bashkir-pk-shulgan_cave-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Шүлгәнташ мәмерйәһе · Яҡындан",
+   "prompt": "Shulgan-Tash Cave, a flickering candle and a red handprint on the wall, your own hand beside the old one, you hold your hand near the ancient handprint, not touching",
+   "seed": 812306103
   },
   {
    "id": "bashkir-pk-shulgan_cave-view",
@@ -180,8 +288,17 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Шүлгәнташ мәмерйәһе · Күренеш",
-   "prompt": "Shulgan-Tash Cave, view view, There is a star here",
+   "prompt": "Shulgan-Tash Cave, outside again: the night sky full of stars over the cave mouth, the first star of evening, it appears exactly above the arch: peace after the dark",
    "seed": 212333643
+  },
+  {
+   "id": "bashkir-pk-shulgan_bees-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Бөрйән солоҡ урманы · Бөркөт күҙе",
+   "prompt": "The wild-hive forest of the Burzyan bee, an endless forest of pines and lime trees in the Burzyan hills, a golden eagle above the treetops, it watches bees flash in the sun below",
+   "seed": 201260931
   },
   {
    "id": "bashkir-pk-shulgan_bees-entrance",
@@ -189,8 +306,17 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Инеү",
-   "prompt": "The wild-hive forest of the Burzyan bee, entrance view, There is a forest here",
+   "prompt": "The wild-hive forest of the Burzyan bee, a forest trail with a rope ladder on a tall pine, a bortnik, a wild-hive beekeeper, he climbs the tree with a rope around his waist",
    "seed": 1248802912
+  },
+  {
+   "id": "bashkir-pk-shulgan_bees-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Бөрйән солоҡ урманы · Юл",
+   "prompt": "The wild-hive forest of the Burzyan bee, pines, lime blossoms and a hum of wild bees, a bee on a flower, it fills its legs with yellow pollen",
+   "seed": 1338223664
   },
   {
    "id": "bashkir-pk-shulgan_bees-centre",
@@ -198,8 +324,17 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Үҙәк",
-   "prompt": "The wild-hive forest of the Burzyan bee, centre view, There is water here",
+   "prompt": "The wild-hive forest of the Burzyan bee, a hollow carved high in a tree trunk, full of wild honeycomb, the bortnik at the hollow, he cuts a piece of comb and leaves most for the bees",
    "seed": 92497745
+  },
+  {
+   "id": "bashkir-pk-shulgan_bees-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Бөрйән солоҡ урманы · Яҡындан",
+   "prompt": "The wild-hive forest of the Burzyan bee, dark honey dripping from comb onto a green leaf, your own hand, you taste the honey and it is sharp and sweet",
+   "seed": 99639103
   },
   {
    "id": "bashkir-pk-shulgan_bees-view",
@@ -207,8 +342,17 @@
    "kind": "pook",
    "locus": "locus_shulgan",
    "title": "Бөрйән солоҡ урманы · Күренеш",
-   "prompt": "The wild-hive forest of the Burzyan bee, view view, There is the sun here",
+   "prompt": "The wild-hive forest of the Burzyan bee, evening over the forest: birds singing, the bees going home, an old bortnik at his tree, he thanks the bees and walks home in peace",
    "seed": 1164553296
+  },
+  {
+   "id": "bashkir-pk-yaman_summit-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Ямантау түбәһе · Бөркөт күҙе",
+   "prompt": "Yamantau summit, the highest peak of the Southern Urals rising above a sea of forest and cloud, a golden eagle level with the summit, it rides the cold wind over the top",
+   "seed": 1827691536
   },
   {
    "id": "bashkir-pk-yaman_summit-entrance",
@@ -216,8 +360,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Инеү",
-   "prompt": "Yamantau summit, entrance view, There is a mountain here",
+   "prompt": "Yamantau summit, a rough trail at the tree line, the first snow underfoot, a climber tying her boots, she pulls the laces tight and looks up",
    "seed": 147677390
+  },
+  {
+   "id": "bashkir-pk-yaman_summit-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Ямантау түбәһе · Юл",
+   "prompt": "Yamantau summit, rocky slopes in fog, twisted pines clinging to the stone, a bear's footprint in the mud, you stop and listen to the quiet",
+   "seed": 273566073
   },
   {
    "id": "bashkir-pk-yaman_summit-centre",
@@ -225,8 +378,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Үҙәк",
-   "prompt": "Yamantau summit, centre view, There is wind here",
+   "prompt": "Yamantau summit, the bare summit at 1,640 m, wind whistling over the stones, the wind itself, it pushes against you as you stand on the top",
    "seed": 1236754983
+  },
+  {
+   "id": "bashkir-pk-yaman_summit-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Ямантау түбәһе · Яҡындан",
+   "prompt": "Yamantau summit, ice crystals on a grey stone, snow in your glove, your own hand, you hold a lump of snow until it melts",
+   "seed": 284616792
   },
   {
    "id": "bashkir-pk-yaman_summit-view",
@@ -234,8 +396,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Ямантау түбәһе · Күренеш",
-   "prompt": "Yamantau summit, view view, There is ice here",
+   "prompt": "Yamantau summit, from the top: ridges of the Urals running away under a huge sky, the climber at the summit, she sits, breathes, and is quiet: the mountain is at peace",
    "seed": 1280472422
+  },
+  {
+   "id": "bashkir-pk-yaman_reserve-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Көньяҡ Урал ҡурсаулығы · Бөркөт күҙе",
+   "prompt": "South Ural Nature Reserve, forest and mountains as far as the eye can see, protected land around Yamantau, a golden eagle over the reserve, it is free to fly anywhere here",
+   "seed": 1507532897
   },
   {
    "id": "bashkir-pk-yaman_reserve-entrance",
@@ -243,8 +414,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Инеү",
-   "prompt": "South Ural Nature Reserve, entrance view, There is a forest here",
+   "prompt": "South Ural Nature Reserve, a wooden gate and a ranger's hut at the edge of the reserve, a ranger in a green coat, she checks your pass and smiles",
    "seed": 1228101512
+  },
+  {
+   "id": "bashkir-pk-yaman_reserve-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Көньяҡ Урал ҡурсаулығы · Юл",
+   "prompt": "South Ural Nature Reserve, pines and white birches, birdsong all around, a woodpecker on a birch, it knocks on the white bark",
+   "seed": 717469796
   },
   {
    "id": "bashkir-pk-yaman_reserve-centre",
@@ -252,8 +432,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Үҙәк",
-   "prompt": "South Ural Nature Reserve, centre view, There is a lake here",
+   "prompt": "South Ural Nature Reserve, a clear mountain lake in the middle of the forest, a deer at the water, it drinks and lifts its head",
    "seed": 1965395462
+  },
+  {
+   "id": "bashkir-pk-yaman_reserve-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Көньяҡ Урал ҡурсаулығы · Яҡындан",
+   "prompt": "South Ural Nature Reserve, a birch leaf floating on the water, a pebble on the shore, your own hand, you skip the pebble across the lake",
+   "seed": 1375643504
   },
   {
    "id": "bashkir-pk-yaman_reserve-view",
@@ -261,8 +450,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Көньяҡ Урал ҡурсаулығы · Күренеш",
-   "prompt": "South Ural Nature Reserve, view view, There is a cliff here",
+   "prompt": "South Ural Nature Reserve, from a cliff: the lake below, clouds over the mountains, the ranger beside you, she says the land is protected so it can stay at peace",
    "seed": 1883610940
+  },
+  {
+   "id": "bashkir-pk-belorets_iremel-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_beloretsk",
+   "title": "Ирәмәл · Бөркөт күҙе",
+   "prompt": "Iremel mountain, a broad bald mountain above taiga forest, the iron town of Beloretsk nearby, a golden eagle over the stone field, it circles above the flat top",
+   "seed": 1373953155
   },
   {
    "id": "bashkir-pk-belorets_iremel-entrance",
@@ -270,8 +468,17 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Инеү",
-   "prompt": "Iremel mountain, entrance view, There is a mountain here",
+   "prompt": "Iremel mountain, a trail into the forest at the mountain's foot, patches of snow, a hiker with a backpack, he steps onto the first boulder",
    "seed": 244333405
+  },
+  {
+   "id": "bashkir-pk-belorets_iremel-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_beloretsk",
+   "title": "Ирәмәл · Юл",
+   "prompt": "Iremel mountain, fields of grey boulders and fog, mountain grass between the stones, a small bird on a grey stone, it sings once and flies",
+   "seed": 1727574968
   },
   {
    "id": "bashkir-pk-belorets_iremel-centre",
@@ -279,8 +486,17 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Үҙәк",
-   "prompt": "Iremel mountain, centre view, There is wind here",
+   "prompt": "Iremel mountain, the windy summit at 1,589 m, the wind, it blows your hat off and you laugh",
    "seed": 1220463759
+  },
+  {
+   "id": "bashkir-pk-belorets_iremel-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_beloretsk",
+   "title": "Ирәмәл · Яҡындан",
+   "prompt": "Iremel mountain, a piece of iron ore and an old blacksmith's hammer, a blacksmith from Beloretsk, he taps the iron and it rings",
+   "seed": 32441604
   },
   {
    "id": "bashkir-pk-belorets_iremel-view",
@@ -288,8 +504,17 @@
    "kind": "pook",
    "locus": "locus_beloretsk",
    "title": "Ирәмәл · Күренеш",
-   "prompt": "Iremel mountain, view view, There is iron here",
+   "prompt": "Iremel mountain, from the top: mountains and sky, no sound but wind, the blacksmith resting, he puts down the hammer: work done, peace",
    "seed": 1351592277
+  },
+  {
+   "id": "bashkir-pk-ufa_kurai-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Бөркөт күҙе",
+   "prompt": "A kurai maker's workshop, an old wooden house on an Ufa street, music drifting out of the window, a golden eagle on the roof, it tilts its head to listen",
+   "seed": 1069539184
   },
   {
    "id": "bashkir-pk-ufa_kurai-entrance",
@@ -297,8 +522,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Инеү",
-   "prompt": "A kurai maker's workshop, entrance view, There is a kurai here",
+   "prompt": "A kurai maker's workshop, a low workshop door, dried kurai stems leaning against the wall, a kurai player at the door, he invites you in with a nod",
    "seed": 1864132203
+  },
+  {
+   "id": "bashkir-pk-ufa_kurai-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Юл",
+   "prompt": "A kurai maker's workshop, bundles of dried meadow stems and a workbench, the maker with a knife, he measures a stem against his hand",
+   "seed": 970327030
   },
   {
    "id": "bashkir-pk-ufa_kurai-centre",
@@ -306,8 +540,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Үҙәк",
-   "prompt": "A kurai maker's workshop, centre view, There is a melody here",
+   "prompt": "A kurai maker's workshop, one note of the kurai filling the room, then a deep second voice under it, the player, he plays and hums two notes at once",
    "seed": 1251879876
+  },
+  {
+   "id": "bashkir-pk-ufa_kurai-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Яҡындан",
+   "prompt": "A kurai maker's workshop, the hollow stem with five holes, fingers on the holes, your own fingers, you cover the holes and blow your first note",
+   "seed": 1069178143
   },
   {
    "id": "bashkir-pk-ufa_kurai-view",
@@ -315,8 +558,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Ҡурай оҫтаханаһы · Күренеш",
-   "prompt": "A kurai maker's workshop, view view, There is a song here",
+   "prompt": "A kurai maker's workshop, a stage in a hall, people listening in silence, the player alone on stage, the last note fades into peace",
    "seed": 1794363904
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Бөркөт күҙе",
+   "prompt": "National Museum: silver and coral ornaments, a grand museum building in the centre of Ufa, a golden eagle on the museum roof, it looks down at visitors on the steps",
+   "seed": 244937441
   },
   {
    "id": "bashkir-pk-ufa_museum_silver-entrance",
@@ -324,8 +576,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Инеү",
-   "prompt": "National Museum: silver and coral ornaments, entrance view, There is a silver coin here",
+   "prompt": "National Museum: silver and coral ornaments, heavy doors and marble stairs, a guard with keys, he opens the hall of folk art",
    "seed": 22819966
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Юл",
+   "prompt": "National Museum: silver and coral ornaments, glass cases of festive dresses and shawls, a mannequin in a red dress, its silver coins catch the light as you pass",
+   "seed": 1936189325
   },
   {
    "id": "bashkir-pk-ufa_museum_silver-centre",
@@ -333,8 +594,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Үҙәк",
-   "prompt": "National Museum: silver and coral ornaments, centre view, There is coral here",
+   "prompt": "National Museum: silver and coral ornaments, a woman's breast ornament covered in silver coins and red coral, a bride from long ago, she turns, and the coins ring softly",
    "seed": 1719168728
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Яҡындан",
+   "prompt": "National Museum: silver and coral ornaments, one silver coin and one coral bead, your own eye at the glass, you count the tiny beads and lose count",
+   "seed": 812319086
   },
   {
    "id": "bashkir-pk-ufa_museum_silver-view",
@@ -342,8 +612,17 @@
    "kind": "pook",
    "locus": "locus_ufa",
    "title": "Милли музей: көмөш һәм мәрйен · Күренеш",
-   "prompt": "National Museum: silver and coral ornaments, view view, There is silver here",
+   "prompt": "National Museum: silver and coral ornaments, the whole hall at once: the art of a people, a family looking together, the grandmother tells the children whose work this is; peace",
    "seed": 765524156
+  },
+  {
+   "id": "bashkir-pk-bizhbulyak_tirma-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Бөркөт күҙе",
+   "prompt": "A felt yurt, a white felt yurt on a green summer pasture by a stream, a golden eagle over the pasture, it circles the smoke rising from the yurt",
+   "seed": 543818276
   },
   {
    "id": "bashkir-pk-bizhbulyak_tirma-entrance",
@@ -351,8 +630,17 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Инеү",
-   "prompt": "A felt yurt, entrance view, There is felt here",
+   "prompt": "A felt yurt, a small wooden door in the felt wall, the host, she lifts the door flap and welcomes you",
    "seed": 1366929170
+  },
+  {
+   "id": "bashkir-pk-bizhbulyak_tirma-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Юл",
+   "prompt": "A felt yurt, sheep grazing around the yurt, hay drying in the sun, a boy with a stick, he herds the sheep away from the door",
+   "seed": 1783683361
   },
   {
    "id": "bashkir-pk-bizhbulyak_tirma-centre",
@@ -360,8 +648,17 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Үҙәк",
-   "prompt": "A felt yurt, centre view, There is a hearth here",
+   "prompt": "A felt yurt, a fire in the hearth at the centre, a cauldron bubbling, the host at the hearth, she stirs the cauldron and the smell fills the yurt",
    "seed": 9878128
+  },
+  {
+   "id": "bashkir-pk-bizhbulyak_tirma-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Яҡындан",
+   "prompt": "A felt yurt, a bowl of koumiss and a cup of tea on a woven rug, your own hand, you take the bowl with both hands, as guests do",
+   "seed": 187370530
   },
   {
    "id": "bashkir-pk-bizhbulyak_tirma-view",
@@ -369,8 +666,17 @@
    "kind": "pook",
    "locus": "locus_bizhbulyak",
    "title": "Тирмә · Күренеш",
-   "prompt": "A felt yurt, view view, There is a rug here",
+   "prompt": "A felt yurt, from the door at evening: clouds over the steppe, the herd at rest, the family on the rug, they drink tea together in quiet peace",
    "seed": 1715530948
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Бөркөт күҙе",
+   "prompt": "The Ural range of the Ural-batyr epic, the long Ural range, said to be the resting place of the hero Ural, a golden eagle along the ridge, it flies the whole length of the mountains",
+   "seed": 1518570326
   },
   {
    "id": "bashkir-pk-yamantau_uraltau-entrance",
@@ -378,8 +684,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Инеү",
-   "prompt": "The Ural range of the Ural-batyr epic, entrance view, There is a storyteller here",
+   "prompt": "The Ural range of the Ural-batyr epic, a fire in the evening, a storyteller with a kurai, the sesen, he plays one note and begins the epic",
    "seed": 334997198
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Юл",
+   "prompt": "The Ural range of the Ural-batyr epic, stone serpents and dragons from the story, guarding the way, a stone dragon, it opens one eye as you pass",
+   "seed": 523853713
   },
   {
    "id": "bashkir-pk-yamantau_uraltau-centre",
@@ -387,8 +702,17 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Үҙәк",
-   "prompt": "The Ural range of the Ural-batyr epic, centre view, There is a hero here",
+   "prompt": "The Ural range of the Ural-batyr epic, the hero Ural with his sword and horse, Ural-batyr, he raises the sword against death itself",
    "seed": 1626227647
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Яҡындан",
+   "prompt": "The Ural range of the Ural-batyr epic, the spring of life: one cup of clear water, the hero's hand, he pours the water out on the earth instead of drinking, so all may live",
+   "seed": 132697889
   },
   {
    "id": "bashkir-pk-yamantau_uraltau-view",
@@ -396,7 +720,7 @@
    "kind": "pook",
    "locus": "locus_yamantau",
    "title": "Уралтау: Урал батыр · Күренеш",
-   "prompt": "The Ural range of the Ural-batyr epic, view view, There is a spring here",
+   "prompt": "The Ural range of the Ural-batyr epic, the people around the fire listening to the end of the epic, the sesen, he ends the story and the people sit in peace",
    "seed": 1661496956
   },
   {
@@ -805,13 +1129,31 @@
    "seed": 1811388429
   },
   {
+   "id": "tatar-pk-kazan_kremlin-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Казан Кремле · Бөркет күзе",
+   "prompt": "Kazan Kremlin, white walls and towers on a hill above the Kazanka and the Volga, the blue domes and four minarets of a great mosque inside, a golden eagle over the white walls, it circles the leaning tower and lands on a minaret",
+   "seed": 1233139584
+  },
+  {
    "id": "tatar-pk-kazan_kremlin-entrance",
    "palace": "tatar",
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Керү",
-   "prompt": "Kazan Kremlin, entrance view, There is a tower here",
+   "prompt": "Kazan Kremlin, a white stone gate tower, its clock above the arch, a guard at the gate, he steps aside and the gate opens onto the Kremlin",
    "seed": 1140489628
+  },
+  {
+   "id": "tatar-pk-kazan_kremlin-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Казан Кремле · Юл",
+   "prompt": "Kazan Kremlin, a street inside the walls, trees and pigeons, old buildings, a pigeon on the path, it walks ahead of you like a guide",
+   "seed": 1843713042
   },
   {
    "id": "tatar-pk-kazan_kremlin-centre",
@@ -819,8 +1161,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Үзәк",
-   "prompt": "Kazan Kremlin, centre view, There is a mosque here",
+   "prompt": "Kazan Kremlin, the Qol Şärif mosque, white with turquoise domes and tall minarets, an imam in the courtyard, he lifts his hands and the call to prayer rises",
    "seed": 1640378722
+  },
+  {
+   "id": "tatar-pk-kazan_kremlin-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Казан Кремле · Якыннан",
+   "prompt": "Kazan Kremlin, a carved white stone and a gold crescent on top of a minaret, your own hand on the warm stone, you trace the old carving with one finger",
+   "seed": 1755912378
   },
   {
    "id": "tatar-pk-kazan_kremlin-view",
@@ -828,8 +1179,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Казан Кремле · Күренеш",
-   "prompt": "Kazan Kremlin, view view, There is history here",
+   "prompt": "Kazan Kremlin, from the wall: the river, the city, mosque and cathedral side by side, the people of Kazan walking below, they pass each other in peace",
    "seed": 559784490
+  },
+  {
+   "id": "tatar-pk-kazan_old_quarter-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Иске Татар бистәсе · Бөркет күзе",
+   "prompt": "Old Tatar Quarter, a quarter of colourful wooden houses and old mosques on the shore of Lake Kaban, a golden eagle above the lake, it skims the water and rises over the rooftops",
+   "seed": 1727220092
   },
   {
    "id": "tatar-pk-kazan_old_quarter-entrance",
@@ -837,8 +1197,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Керү",
-   "prompt": "Old Tatar Quarter, entrance view, There is a street here",
+   "prompt": "Old Tatar Quarter, a narrow street of carved wooden houses with green gates, an old woman at her gate, she waves you in for tea",
    "seed": 125719789
+  },
+  {
+   "id": "tatar-pk-kazan_old_quarter-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Иске Татар бистәсе · Юл",
+   "prompt": "Old Tatar Quarter, trees, wooden houses painted blue and green, birds on the fences, a cat on a windowsill, it watches you pass with half-closed eyes",
+   "seed": 696021809
   },
   {
    "id": "tatar-pk-kazan_old_quarter-centre",
@@ -846,8 +1215,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Үзәк",
-   "prompt": "Old Tatar Quarter, centre view, There is a lake here",
+   "prompt": "Old Tatar Quarter, the Märcani mosque, the first stone mosque of the quarter, Şihabetdin Märcani, the scholar, he opens a book in the mosque's library",
    "seed": 32452316
+  },
+  {
+   "id": "tatar-pk-kazan_old_quarter-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Иске Татар бистәсе · Якыннан",
+   "prompt": "Old Tatar Quarter, a carved wooden window frame with flowers painted on it, your own hand on the wooden door, you knock twice and a voice says кер",
+   "seed": 633888888
   },
   {
    "id": "tatar-pk-kazan_old_quarter-view",
@@ -855,8 +1233,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Иске Татар бистәсе · Күренеш",
-   "prompt": "Old Tatar Quarter, view view, There is a garden here",
+   "prompt": "Old Tatar Quarter, sunset over Lake Kaban, a garden full of flowers, a family in the garden, they sit in the evening light in peace",
    "seed": 725643367
+  },
+  {
+   "id": "tatar-pk-bolgar-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Болгар · Бөркет күзе",
+   "prompt": "Bolgar, ancient white ruins on the green bank of the wide Volga, a golden eagle over the river, it follows the Volga to the old city",
+   "seed": 1530354040
   },
   {
    "id": "tatar-pk-bolgar-entrance",
@@ -864,8 +1251,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Керү",
-   "prompt": "Bolgar, entrance view, There is history here",
+   "prompt": "Bolgar, the stone gateway to the ancient city of the Volga Bulgars, a guide with a map, she points to the year 922 carved on a stone",
    "seed": 1505944820
+  },
+  {
+   "id": "tatar-pk-bolgar-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Болгар · Юл",
+   "prompt": "Bolgar, a path between old stone ruins and green grass, a lark singing over the grass, it rises straight up into the sky",
+   "seed": 138458889
   },
   {
    "id": "tatar-pk-bolgar-centre",
@@ -873,8 +1269,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Үзәк",
-   "prompt": "Bolgar, centre view, There is a river here",
+   "prompt": "Bolgar, the White Mosque and the old minaret, where Islam was accepted in 922, Ibn Fadlan, the traveller from Baghdad, he writes in his notebook what he sees",
    "seed": 119316947
+  },
+  {
+   "id": "tatar-pk-bolgar-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Болгар · Якыннан",
+   "prompt": "Bolgar, an old stone with Arabic letters and a big Quran on a stand, your own hand, you turn one huge page very carefully",
+   "seed": 561827223
   },
   {
    "id": "tatar-pk-bolgar-view",
@@ -882,8 +1287,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Болгар · Күренеш",
-   "prompt": "Bolgar, view view, There is stone here",
+   "prompt": "Bolgar, from the high bank: the Volga, flat and silver, all the way to the horizon, people of many faiths at the river, they look at the same water in peace",
    "seed": 158678315
+  },
+  {
+   "id": "tatar-pk-sviyazhsk-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Зөя · Бөркет күзе",
+   "prompt": "Sviyazhsk island, a small green island town with white churches where three rivers meet, a golden eagle over the water, it circles the island once",
+   "seed": 1867730546
   },
   {
    "id": "tatar-pk-sviyazhsk-entrance",
@@ -891,8 +1305,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Керү",
-   "prompt": "Sviyazhsk island, entrance view, There is a river here",
+   "prompt": "Sviyazhsk island, a long road on a dam across the water to the island, a cyclist on the dam, he rings his bell and rides onto the island",
    "seed": 984237478
+  },
+  {
+   "id": "tatar-pk-sviyazhsk-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Зөя · Юл",
+   "prompt": "Sviyazhsk island, trees and flowers along a quiet lane, birds in the bushes, a monk sweeping the path, he sweeps slowly and nods to you",
+   "seed": 526828560
   },
   {
    "id": "tatar-pk-sviyazhsk-centre",
@@ -900,8 +1323,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Үзәк",
-   "prompt": "Sviyazhsk island, centre view, There is water here",
+   "prompt": "Sviyazhsk island, the river all around the island, water on every side, a fisherman in a boat, he casts his net into the calm water",
    "seed": 1519257204
+  },
+  {
+   "id": "tatar-pk-sviyazhsk-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Зөя · Якыннан",
+   "prompt": "Sviyazhsk island, an old fresco, its paint faded blue and red, a painter restoring the wall, she touches the paint with a tiny brush",
+   "seed": 1289259709
   },
   {
    "id": "tatar-pk-sviyazhsk-view",
@@ -909,8 +1341,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Зөя · Күренеш",
-   "prompt": "Sviyazhsk island, view view, There is peace here",
+   "prompt": "Sviyazhsk island, evening: still water, open sky, the island quiet, the bells of the island, they ring once and then all is calm",
    "seed": 96119508
+  },
+  {
+   "id": "tatar-pk-yelabuga_fort-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Алабуга каласы · Бөркет күзе",
+   "prompt": "Devil's hillfort, Yelabuga, a stone tower on a high wooded bank where two rivers meet, a golden eagle on the tower, it looks down at the rivers",
+   "seed": 900662111
   },
   {
    "id": "tatar-pk-yelabuga_fort-entrance",
@@ -918,8 +1359,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Керү",
-   "prompt": "Devil's hillfort, Yelabuga, entrance view, There is a mountain here",
+   "prompt": "Devil's hillfort, Yelabuga, a steep path up the hill to the old tower, a schoolboy climbing, he races you to the top",
    "seed": 877047748
+  },
+  {
+   "id": "tatar-pk-yelabuga_fort-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Алабуга каласы · Юл",
+   "prompt": "Devil's hillfort, Yelabuga, trees and forest on the slope, birds calling, a woodpecker, it knocks somewhere in the forest",
+   "seed": 854303076
   },
   {
    "id": "tatar-pk-yelabuga_fort-centre",
@@ -927,8 +1377,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Үзәк",
-   "prompt": "Devil's hillfort, Yelabuga, centre view, There is a river here",
+   "prompt": "Devil's hillfort, Yelabuga, the Kama river below, wide and slow, a boat on the water, a boatman, he rows slowly toward the town",
    "seed": 1796803053
+  },
+  {
+   "id": "tatar-pk-yelabuga_fort-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Алабуга каласы · Якыннан",
+   "prompt": "Devil's hillfort, Yelabuga, the rough stone of the old Bulgar tower, your own hand, you count the stones of one row",
+   "seed": 1673708293
   },
   {
    "id": "tatar-pk-yelabuga_fort-view",
@@ -936,8 +1395,17 @@
    "kind": "pook",
    "locus": "Cities & water",
    "title": "Алабуга каласы · Күренеш",
-   "prompt": "Devil's hillfort, Yelabuga, view view, There is a tower here",
+   "prompt": "Devil's hillfort, Yelabuga, from the tower: the rivers, the town of Yelabuga, the sky, the schoolboy beside you, he stops racing and just looks: peace",
    "seed": 1816029061
+  },
+  {
+   "id": "tatar-pk-kazan_ichigi-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Бөркет күзе",
+   "prompt": "An ichigi workshop, a small craft workshop in a Kazan street, a golden eagle on a sign shaped like a boot, it pecks at the painted flower",
+   "seed": 1319334499
   },
   {
    "id": "tatar-pk-kazan_ichigi-entrance",
@@ -945,8 +1413,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Керү",
-   "prompt": "An ichigi workshop, entrance view, There is leather here",
+   "prompt": "An ichigi workshop, a door hung with colourful leather boots, the master craftswoman, she opens the door with leather on her apron",
    "seed": 1998829420
+  },
+  {
+   "id": "tatar-pk-kazan_ichigi-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Юл",
+   "prompt": "An ichigi workshop, shelves of coloured leather and paper patterns, an apprentice cutting shapes, he cuts a red tulip out of leather",
+   "seed": 1765886851
   },
   {
    "id": "tatar-pk-kazan_ichigi-centre",
@@ -954,8 +1431,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Үзәк",
-   "prompt": "An ichigi workshop, centre view, There is a boot here",
+   "prompt": "An ichigi workshop, leather pieces being stitched into a flower pattern, the master with needle and thread, she sews a mosaic flower with tiny stitches",
    "seed": 1234017533
+  },
+  {
+   "id": "tatar-pk-kazan_ichigi-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Якыннан",
+   "prompt": "An ichigi workshop, one finished soft boot, its leather flowers bright, your own fingers, you stroke the soft leather",
+   "seed": 529548327
   },
   {
    "id": "tatar-pk-kazan_ichigi-view",
@@ -963,8 +1449,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Итек остаханәсе · Күренеш",
-   "prompt": "An ichigi workshop, view view, There is a flower here",
+   "prompt": "An ichigi workshop, a festival: dancers in ichigi boots, the dancers, they stamp and turn, and everyone claps in peace",
    "seed": 1102667392
+  },
+  {
+   "id": "tatar-pk-kazan_shamail-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Бөркет күзе",
+   "prompt": "Shamail: calligraphy pictures, an old Tatar house in Kazan, a picture glowing in its window, a golden eagle on the windowsill, it looks at the golden letters inside",
+   "seed": 1110093956
   },
   {
    "id": "tatar-pk-kazan_shamail-entrance",
@@ -972,8 +1467,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Керү",
-   "prompt": "Shamail: calligraphy pictures, entrance view, There is a letter here",
+   "prompt": "Shamail: calligraphy pictures, a door opening into a room with books and pictures on the walls, the host, she shows you the shamail on the wall",
    "seed": 1220857573
+  },
+  {
+   "id": "tatar-pk-kazan_shamail-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Юл",
+   "prompt": "Shamail: calligraphy pictures, paints and colours laid out on a table, the artist, he paints on the back of a sheet of glass",
+   "seed": 800277635
   },
   {
    "id": "tatar-pk-kazan_shamail-centre",
@@ -981,8 +1485,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Үзәк",
-   "prompt": "Shamail: calligraphy pictures, centre view, There is colour here",
+   "prompt": "Shamail: calligraphy pictures, Arabic letters shaped into a mosque, a bird, a ship, the calligrapher, he writes one long letter in a single stroke",
    "seed": 1967033828
+  },
+  {
+   "id": "tatar-pk-kazan_shamail-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Якыннан",
+   "prompt": "Shamail: calligraphy pictures, a reed pen, a sheet of paper, a drop of ink, your own hand, you write your first Arabic letter",
+   "seed": 1276683397
   },
   {
    "id": "tatar-pk-kazan_shamail-view",
@@ -990,8 +1503,17 @@
    "kind": "pook",
    "locus": "Landmarks",
    "title": "Шамаил · Күренеш",
-   "prompt": "Shamail: calligraphy pictures, view view, There is writing here",
+   "prompt": "Shamail: calligraphy pictures, the shamail hanging in a home as a blessing, the family under the picture, they say a blessing and the house is at peace",
    "seed": 751031301
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Бөркет күзе",
+   "prompt": "The Sabantuy field, a big green field by a village, crowds and coloured flags, a golden eagle over the field, it circles the tall greased pole",
+   "seed": 659518417
   },
   {
    "id": "tatar-pk-sabantuy_field-entrance",
@@ -999,8 +1521,17 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Керү",
-   "prompt": "The Sabantuy field, entrance view, There is a spoon here",
+   "prompt": "The Sabantuy field, people streaming in with gifts and towels for the winners, an elder with a towel, he ties the towel to the pole as a prize",
    "seed": 1252818100
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Юл",
+   "prompt": "The Sabantuy field, horse races and running races along the field, a young rider, she gallops past to cheers",
+   "seed": 1091093406
   },
   {
    "id": "tatar-pk-sabantuy_field-centre",
@@ -1008,8 +1539,17 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Үзәк",
-   "prompt": "The Sabantuy field, centre view, There is an egg here",
+   "prompt": "The Sabantuy field, the egg-and-spoon race, children running with spoons in their mouths, a child with an egg on a spoon, she runs very carefully and wins",
    "seed": 1042670852
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Якыннан",
+   "prompt": "The Sabantuy field, one egg balanced on a spoon; a tall wooden pole, your own hand, you hold the spoon steady",
+   "seed": 1267694186
   },
   {
    "id": "tatar-pk-sabantuy_field-view",
@@ -1017,8 +1557,17 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Сабантуй мәйданы · Күренеш",
-   "prompt": "The Sabantuy field, view view, There is wrestling here",
+   "prompt": "The Sabantuy field, the wrestling ring at the end, the winner lifted up with a ram, two wrestlers, they shake hands after the fight: peace",
    "seed": 730210331
+  },
+  {
+   "id": "tatar-pk-tukay_shurale-eagle",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Бөркет күзе",
+   "prompt": "The forest of Tukay's Shurale, a deep dark forest beside the village of Kyrlay, a golden eagle over the treetops, it hears a strange laugh from the woods",
+   "seed": 1677594171
   },
   {
    "id": "tatar-pk-tukay_shurale-entrance",
@@ -1026,8 +1575,17 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Керү",
-   "prompt": "The forest of Tukay's Shurale, entrance view, There is a forest here",
+   "prompt": "The forest of Tukay's Shurale, a path into the forest between old trees, a woodcutter with an axe, he walks in to cut wood at night",
    "seed": 1090701395
+  },
+  {
+   "id": "tatar-pk-tukay_shurale-path",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Юл",
+   "prompt": "The forest of Tukay's Shurale, dark trees, owls, shadows moving, Şüräle, the long-fingered forest spirit, he jumps out and wants to tickle the woodcutter",
+   "seed": 979686690
   },
   {
    "id": "tatar-pk-tukay_shurale-centre",
@@ -1035,8 +1593,17 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Үзәк",
-   "prompt": "The forest of Tukay's Shurale, centre view, There is a poem here",
+   "prompt": "The forest of Tukay's Shurale, a book of Tukay's poems open on a stump, the poet Gabdulla Tukay, he reads the poem aloud and laughs",
    "seed": 645497175
+  },
+  {
+   "id": "tatar-pk-tukay_shurale-close",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Якыннан",
+   "prompt": "The forest of Tukay's Shurale, a split log with a wedge in it, Şüräle's long fingers, they get stuck when the woodcutter pulls the wedge out",
+   "seed": 126636375
   },
   {
    "id": "tatar-pk-tukay_shurale-view",
@@ -1044,7 +1611,7 @@
    "kind": "pook",
    "locus": "Nature",
    "title": "Шүрәле урманы · Күренеш",
-   "prompt": "The forest of Tukay's Shurale, view view, There is a finger here",
+   "prompt": "The forest of Tukay's Shurale, morning: the moon fading over the quiet forest, the woodcutter walking home, he leaves the forest in peace",
    "seed": 1638327780
   },
   {

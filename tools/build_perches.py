@@ -12,7 +12,8 @@ university, a cafe...). You zoom in like an eagle, room by room:
     🔭 lookout Lookout     step back and see it whole; ends on a peace word
 
 Each room = one thing you see + 2 sentences + 3-4 words. You write by hand: the room's `zoom`,
-`words` (3-4 words in the language) and, if you like, `gloss` ({word: English}) and `says`
+`words` (3-4 words in the language) and, if you like, `gloss` ({word: English}; a top-level
+`gloss` in pook.json picks the right sense for every room, e.g. ҡул 'hand', not 'arm') and `says`
 ([{"t", "en"}], sentences of your own), and `avoid` (real sentences that only look like
 they use a room word, e.g. өҫтәлгән 'added' is not өҫтәл 'desk'). This script adds, never by hand:
 
@@ -78,7 +79,8 @@ def and_list(ws, conj):
 def pattern(palace, room, place, ens):
     here, be, conj, this = HERE[palace]
     if room["zoom"] == "eagle":
-        return {"t": f"{this} — {place['name']}.", "en": f"This is {place['en']}.", "src": "pattern"}
+        en = place["en"][0].lower() + place["en"][1:] if place["en"].startswith(("The ", "A ")) else place["en"]
+        return {"t": f"{this} — {place['name']}.", "en": f"This is {en}.", "src": "pattern"}
     ws = room["words"]
     t = f"{here} {and_list(ws, conj)} {be}."
     return {"t": t[0].upper() + t[1:], "en": f"Here you find: {and_list([short(e) for e in ens], 'and')}.", "src": "pattern"}
@@ -123,6 +125,8 @@ def build(palace):
         for r in place["rooms"]:
             r.setdefault("zoom", OLD.get(r.get("room_en"), ""))
             assert r["zoom"] in ZOOM, f"{palace} {place['id']}: room {r.get('room')} has no zoom"
+        place["rooms"].sort(key=lambda r: ZOOM.index(r["zoom"]))  # zoom order first, so a rerun picks the same sentences
+        for r in place["rooms"]:
             if r["zoom"] in NATIVE[palace] and not r.get("room"):
                 r["room"] = NATIVE[palace][r["zoom"]]
             r.setdefault("room_en", ZOOM_EN[r["zoom"]])
@@ -134,8 +138,8 @@ def build(palace):
             r["word"] = r["words"][0]
             out = []
             for w in r["words"]:
-                g = (r.get("gloss") or {}).get(w)
-                hit = {"en": g, "src": r.get("gloss_src", "our gloss")} if g else gl.get(norm(w))
+                g = (r.get("gloss") or {}).get(w) or data.get("gloss", {}).get(w)
+                hit = {"en": g, "src": r.get("gloss_src") or data.get("gloss_src", "our gloss")} if g else gl.get(norm(w))
                 if not hit and r.get("en") and w == r["words"][0] and r["zoom"] in OLD.values():
                     hit = {"en": r["en"], "src": "pook.json"}  # an old room's own hand-kept gloss
                 assert hit, f"{palace} {place['id']} {r['zoom']}: '{w}' is in no dictionary; add it to gloss"

@@ -1,5 +1,19 @@
 {
   "about": "Pook: small real places inside a locus, each with three rooms (Инеү entrance, Үҙәк centre, Күренеш view) like the barangay and nayon of Diwa ng Tahanan. Hand-kept. Facts are short, in our own words, with two sources each where we have them; coordinates only where a source gives them. 'unsure' marks what a speaker should check.",
+  "gloss": {
+    "ауыл": "village",
+    "ҡорт": "bee",
+    "ҡул": "hand",
+    "кәртә": "fence",
+    "тәңкә": "silver coin",
+    "ҡараңғы": "dark",
+    "ҡурайсы": "kurai player",
+    "солоҡ": "log hive in a tree hollow",
+    "тамашасы": "spectator",
+    "ҡурай": "kurai (Bashkir flute)",
+    "бал": "honey"
+  },
+  "gloss_src": "our pick of the dictionary sense (SMOL / Wiktionary list it)",
   "pook": [
     {
       "id": "ufa_salawat",
@@ -19,62 +33,204 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "ҡала",
+            "йылға",
+            "һәйкәл"
+          ],
+          "imago": "Ufa on its high bank, the wide Ağiźel river curling below, a rider of bronze at the cliff's edge",
+          "statue": "a golden eagle level with the rider",
+          "action": "it circles the statue once, then dives toward the square",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ҡала",
+          "words_en": [
+            {
+              "w": "ҡала",
+              "en": "city",
+              "src": "smol"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            },
+            {
+              "w": "һәйкәл",
+              "en": "monument",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "city",
+          "sentence": "Был — Салауат Юлаев һәйкәле.",
+          "sentence_en": "This is Salawat Yulayev Monument.",
+          "sentences": [
+            {
+              "t": "Был — Салауат Юлаев һәйкәле.",
+              "en": "This is Salawat Yulayev Monument.",
+              "src": "pattern"
+            },
+            {
+              "t": "Беҙ матур ҡалала йәшәйбеҙ.",
+              "en": "We live in a beautiful city.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/8203741"
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "халыҡ",
           "en": "people/nation",
-          "sentence": "Бында халыҡ бар.",
-          "sentence_en": "There are people here.",
+          "sentence": "Бында халыҡ, майҙан һәм баҫҡыс бар.",
+          "sentence_en": "Here you find: people, square and ladder.",
           "zoom": "gate",
           "words": [
-            "халыҡ"
+            "халыҡ",
+            "майҙан",
+            "баҫҡыс"
           ],
           "words_en": [
             {
               "w": "халыҡ",
               "en": "people/nation",
               "src": "palace"
+            },
+            {
+              "w": "майҙан",
+              "en": "square",
+              "src": "smol"
+            },
+            {
+              "w": "баҫҡыс",
+              "en": "ladder",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында халыҡ бар.",
-              "en": "There are people here.",
+              "t": "Бында халыҡ, майҙан һәм баҫҡыс бар.",
+              "en": "Here you find: people, square and ladder.",
               "src": "pattern"
             },
             {
-              "t": "1920-се йылдарҙа күпселек граждандарҙың һәм халыҡтарҙың өҫтөнлөк иткән ҡараштары пацифизм һәм изоляция була.",
-              "en": "During the 1920s, the prevailing attitudes of most citizens and nations was that of pacifism and isolation.",
+              "t": "Бында халыҡ бар.",
+              "en": "There are people here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Был – океандың 2,2 миллион квадрат метр майҙанында урынлашҡан,15 утрауы булған архипелаг.",
+              "en": "It is an archipelago with 15 islands spread out over 2.2 million km2 of ocean.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында халыҡ бар.",
+              "en": "There are people here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a stone square with wide steps up to the monument, people gathering",
+          "statue": "a grandfather with his grandchildren",
+          "action": "he lifts the smallest child to see the horse"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "ағас",
+            "эскәмйә",
+            "һуҡмаҡ"
+          ],
+          "imago": "a tree-lined walk along the cliff with benches facing the river",
+          "statue": "a student reading on a bench",
+          "action": "she looks up from her book at the rider",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "ағас",
+          "words_en": [
+            {
+              "w": "ағас",
+              "en": "tree/wood",
+              "src": "palace"
+            },
+            {
+              "w": "эскәмйә",
+              "en": "bench",
+              "src": "smol"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "tree/wood",
+          "sentence": "Бында ағас, эскәмйә һәм һуҡмаҡ бар.",
+          "sentence_en": "Here you find: tree, bench and path.",
+          "sentences": [
+            {
+              "t": "Бында ағас, эскәмйә һәм һуҡмаҡ бар.",
+              "en": "Here you find: tree, bench and path.",
+              "src": "pattern"
+            },
+            {
+              "t": "Шарлауыҡтар янындағы күперҙән йәки һуҡмаҡтан үткәндә, әлбиттə, һыуланасаҡһығыҙ.",
+              "en": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "иркенлек",
           "en": "freedom",
-          "sentence": "Бында иркенлек бар.",
-          "sentence_en": "There is freedom here.",
+          "sentence": "Бында иркенлек, ат һәм батыр бар.",
+          "sentence_en": "Here you find: freedom, horse and hero.",
           "zoom": "heart",
           "words": [
-            "иркенлек"
+            "иркенлек",
+            "ат",
+            "батыр"
           ],
           "words_en": [
             {
               "w": "иркенлек",
               "en": "freedom",
               "src": "palace"
+            },
+            {
+              "w": "ат",
+              "en": "horse",
+              "src": "palace"
+            },
+            {
+              "w": "батыр",
+              "en": "hero/warrior",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Бында иркенлек, ат һәм батыр бар.",
+              "en": "Here you find: freedom, horse and hero.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында иркенлек бар.",
               "en": "There is freedom here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Бындай килешеүҙән һуң был иркенлектең тамамланыуы ихтимал.",
@@ -84,31 +240,107 @@
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында иркенлек бар.",
+              "en": "There is freedom here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the bronze horse rearing, the young hero Salawat raising his whip",
+          "statue": "Salawat Yulayev, poet and batyr",
+          "action": "he reins in the horse at the very edge of the cliff"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "ҡылыс",
+            "йүгән",
+            "таш"
+          ],
+          "imago": "the hero's sword at his side, the bridle in the horse's mouth, the granite base",
+          "statue": "your own hand on the cold granite",
+          "action": "you touch the stone and feel how high the rider stands",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "ҡылыс",
+          "words_en": [
+            {
+              "w": "ҡылыс",
+              "en": "sword",
+              "src": "smol"
+            },
+            {
+              "w": "йүгән",
+              "en": "bridle",
+              "src": "wiktionary"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            }
+          ],
+          "en": "sword",
+          "sentence": "Бында ҡылыс, йүгән һәм таш бар.",
+          "sentence_en": "Here you find: sword, bridle and stone.",
+          "sentences": [
+            {
+              "t": "Бында ҡылыс, йүгән һәм таш бар.",
+              "en": "Here you find: sword, bridle and stone.",
+              "src": "pattern"
+            },
+            {
+              "t": "Был спорт төрө башлыса дуэль форматында үткәрелә, ике ҡылыссы бер-береһенә менән алыша.",
+              "en": "The sport is primarily played in a duel format, one fencer dueling another.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "ил",
           "en": "country/land/homeland",
-          "sentence": "Бында ил бар.",
-          "sentence_en": "There is a country here.",
+          "sentence": "Бында ил, күк һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: country, sky and peace.",
           "zoom": "lookout",
           "words": [
-            "ил"
+            "ил",
+            "күк",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "ил",
               "en": "country/land/homeland",
               "src": "palace"
+            },
+            {
+              "w": "күк",
+              "en": "sky/blue",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында ил, күк һәм тыныслыҡ бар.",
+              "en": "Here you find: country, sky and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында ил бар.",
               "en": "There is a country here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Греция иҫке ил.",
@@ -118,7 +350,17 @@
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында ил бар.",
+              "en": "There is a country here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the cliff: the river, the forests beyond, the whole country under a wide sky",
+          "statue": "the rider's shadow on the river",
+          "action": "it stretches over the land like a promise of freedom and peace"
         }
       ]
     },
@@ -140,96 +382,314 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "тау",
+            "ялан",
+            "ауыл"
+          ],
+          "imago": "one lone cone-shaped hill rising out of flat fields and villages",
+          "statue": "a golden eagle on a warm updraft",
+          "action": "it rises above the hill's sharp top",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "ялан",
+              "en": "field",
+              "src": "smol"
+            },
+            {
+              "w": "ауыл",
+              "en": "village",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "mountain",
+          "sentence": "Был — Торатау.",
+          "sentence_en": "This is Toratau shikhan.",
+          "sentences": [
+            {
+              "t": "Был — Торатау.",
+              "en": "This is Toratau shikhan.",
+              "src": "pattern"
+            },
+            {
+              "t": "Минең өйөм ошо ауылда.",
+              "en": "My house is in this village.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12073319"
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "тау",
           "en": "mountain",
-          "sentence": "Бында тау бар.",
-          "sentence_en": "There is a mountain here.",
+          "sentence": "Бында тау, һуҡмаҡ һәм үлән бар.",
+          "sentence_en": "Here you find: mountain, path and grass.",
           "zoom": "gate",
           "words": [
-            "тау"
+            "тау",
+            "һуҡмаҡ",
+            "үлән"
           ],
           "words_en": [
             {
               "w": "тау",
               "en": "mountain",
               "src": "palace"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
+            },
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Бында тау бар.",
-              "en": "There is a mountain here.",
+              "t": "Бында тау, һуҡмаҡ һәм үлән бар.",
+              "en": "Here you find: mountain, path and grass.",
               "src": "pattern"
             },
             {
-              "t": "Тау станциялары өсөн турист миҙгеленең иң юғары нөктәһе әбейҙәр сыуағына тура килә.",
-              "en": "The tourist season for the hill stations generally peaks during the Indian summer.",
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Шарлауыҡтар янындағы күперҙән йәки һуҡмаҡтан үткәндә, әлбиттə, һыуланасаҡһығыҙ.",
+              "en": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a grassy trail at the foot of the hill",
+          "statue": "a hiker with a stick",
+          "action": "she starts up the steep grassy path"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "ҡая",
+            "сәскә",
+            "ҡош"
+          ],
+          "imago": "limestone rocks, wild flowers and small birds on the slope",
+          "statue": "a lizard on a rock",
+          "action": "it darts into a crack as you pass",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "ҡая",
+          "words_en": [
+            {
+              "w": "ҡая",
+              "en": "cliff",
+              "src": "smol"
+            },
+            {
+              "w": "сәскә",
+              "en": "flower",
+              "src": "palace"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            }
+          ],
+          "en": "cliff",
+          "sentence": "Бында ҡая, сәскә һәм ҡош бар.",
+          "sentence_en": "Here you find: cliff, flower and bird.",
+          "sentences": [
+            {
+              "t": "Бында ҡая, сәскә һәм ҡош бар.",
+              "en": "Here you find: cliff, flower and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Балалар — тормошобоҙҙоң сәскәләре.",
+              "en": "Children are the flowers of our lives.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3154226"
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "таш",
           "en": "stone/rock",
-          "sentence": "Бында таш бар.",
-          "sentence_en": "There is stone here.",
+          "sentence": "Бында таш, ер һәм аҡ бар.",
+          "sentence_en": "Here you find: stone, earth and white.",
           "zoom": "heart",
           "words": [
-            "таш"
+            "таш",
+            "ер",
+            "аҡ"
           ],
           "words_en": [
             {
               "w": "таш",
               "en": "stone/rock",
               "src": "palace"
+            },
+            {
+              "w": "ер",
+              "en": "earth/land/ground",
+              "src": "palace"
+            },
+            {
+              "w": "аҡ",
+              "en": "white",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында таш бар.",
-              "en": "There is stone here.",
+              "t": "Бында таш, ер һәм аҡ бар.",
+              "en": "Here you find: stone, earth and white.",
               "src": "pattern"
             },
             {
-              "t": "Айҙың өҫтө таш һәм саң менән ҡапланған. Уның тышҡы ҡатламы ҡабыҡ тип атала.",
-              "en": "The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.",
+              "t": "Бында таш бар.",
+              "en": "There is stone here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Телевидение репортаждары заводтан аҡ төтөн сыҡҡанын күрһәтә.",
+              "en": "Television reports show white smoke coming from the plant.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында таш бар.",
+              "en": "There is stone here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "white stone of an ancient reef, now a mountain of the geopark",
+          "statue": "a geologist with a magnifying glass",
+          "action": "she shows you a shell turned to stone"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "таш",
+            "япраҡ",
+            "ҡул"
+          ],
+          "imago": "a small white stone and a leaf in your palm",
+          "statue": "your own hand",
+          "action": "you hold a piece of a sea that dried up long ago",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "таш",
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            },
+            {
+              "w": "япраҡ",
+              "en": "leaf",
+              "src": "smol"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "stone/rock",
+          "sentence": "Бында таш, япраҡ һәм ҡул бар.",
+          "sentence_en": "Here you find: stone, leaf and hand.",
+          "sentences": [
+            {
+              "t": "Бында таш, япраҡ һәм ҡул бар.",
+              "en": "Here you find: stone, leaf and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "йылға",
           "en": "river",
-          "sentence": "Бында йылға бар.",
-          "sentence_en": "There is a river here.",
+          "sentence": "Бында йылға, болот һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: river, cloud and peace.",
           "zoom": "lookout",
           "words": [
-            "йылға"
+            "йылға",
+            "болот",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "йылға",
               "en": "river",
               "src": "palace"
+            },
+            {
+              "w": "болот",
+              "en": "cloud",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында йылға, болот һәм тыныслыҡ бар.",
+              "en": "Here you find: river, cloud and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында йылға бар.",
               "en": "There is a river here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
@@ -239,7 +699,17 @@
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында йылға бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the top: the river Ağiźel winding below, clouds floating over the plain",
+          "statue": "two hikers sitting on the summit",
+          "action": "they share water and watch the clouds in silence"
         }
       ]
     },
@@ -261,62 +731,204 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "тау",
+            "ялан",
+            "ҡала"
+          ],
+          "imago": "a second green hill beside Toratau, a town smoking in the distance",
+          "statue": "a golden eagle between two hills",
+          "action": "it glides from one shikhan to the other",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "ялан",
+              "en": "field",
+              "src": "smol"
+            },
+            {
+              "w": "ҡала",
+              "en": "city",
+              "src": "smol"
+            }
+          ],
+          "en": "mountain",
+          "sentence": "Был — Юраҡтау.",
+          "sentence_en": "This is Yuraktau shikhan.",
+          "sentences": [
+            {
+              "t": "Был — Юраҡтау.",
+              "en": "This is Yuraktau shikhan.",
+              "src": "pattern"
+            },
+            {
+              "t": "Беҙ матур ҡалала йәшәйбеҙ.",
+              "en": "We live in a beautiful city.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/8203741"
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "тау",
           "en": "mountain",
-          "sentence": "Бында тау бар.",
-          "sentence_en": "There is a mountain here.",
+          "sentence": "Бында тау, һуҡмаҡ һәм ағас бар.",
+          "sentence_en": "Here you find: mountain, path and tree.",
           "zoom": "gate",
           "words": [
-            "тау"
+            "тау",
+            "һуҡмаҡ",
+            "ағас"
           ],
           "words_en": [
             {
               "w": "тау",
               "en": "mountain",
               "src": "palace"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ағас",
+              "en": "tree/wood",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Бында тау бар.",
-              "en": "There is a mountain here.",
+              "t": "Бында тау, һуҡмаҡ һәм ағас бар.",
+              "en": "Here you find: mountain, path and tree.",
               "src": "pattern"
             },
             {
-              "t": "Тау станциялары өсөн турист миҙгеленең иң юғары нөктәһе әбейҙәр сыуағына тура килә.",
-              "en": "The tourist season for the hill stations generally peaks during the Indian summer.",
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Шарлауыҡтар янындағы күперҙән йәки һуҡмаҡтан үткәндә, әлбиттə, һыуланасаҡһығыҙ.",
+              "en": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a trail through birches at the hill's foot",
+          "statue": "a shepherd's dog",
+          "action": "it runs ahead to show the way"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "үлән",
+            "сәскә",
+            "ҡош"
+          ],
+          "imago": "tall grass and flowers humming with bees",
+          "statue": "a child picking flowers",
+          "action": "she makes a crown and puts it on her head",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "үлән",
+          "words_en": [
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
+            },
+            {
+              "w": "сәскә",
+              "en": "flower",
+              "src": "palace"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            }
+          ],
+          "en": "grass/herb",
+          "sentence": "Бында үлән, сәскә һәм ҡош бар.",
+          "sentence_en": "Here you find: grass, flower and bird.",
+          "sentences": [
+            {
+              "t": "Бында үлән, сәскә һәм ҡош бар.",
+              "en": "Here you find: grass, flower and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Балалар — тормошобоҙҙоң сәскәләре.",
+              "en": "Children are the flowers of our lives.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3154226"
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "ер",
           "en": "earth/land/ground",
-          "sentence": "Бында ер бар.",
-          "sentence_en": "There is earth here.",
+          "sentence": "Бында ер, таш һәм ҡая бар.",
+          "sentence_en": "Here you find: earth, stone and cliff.",
           "zoom": "heart",
           "words": [
-            "ер"
+            "ер",
+            "таш",
+            "ҡая"
           ],
           "words_en": [
             {
               "w": "ер",
               "en": "earth/land/ground",
               "src": "palace"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            },
+            {
+              "w": "ҡая",
+              "en": "cliff",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында ер, таш һәм ҡая бар.",
+              "en": "Here you find: earth, stone and cliff.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында ер бар.",
               "en": "There is earth here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Ҡорос энә ер тартылыу арҡаһында һыу өҫтөндә йөҙә.",
@@ -326,41 +938,127 @@
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында ер бар.",
+              "en": "There is earth here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the hill's rocky heart, earth and old stone under the grass",
+          "statue": "an old man sitting on the rock",
+          "action": "he presses his palm to the warm ground"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "япраҡ",
+            "һыу",
+            "ҡул"
+          ],
+          "imago": "a dew-wet leaf and a cup of cold spring water",
+          "statue": "your own hand",
+          "action": "you drink and the water tastes of stone",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "япраҡ",
+          "words_en": [
+            {
+              "w": "япраҡ",
+              "en": "leaf",
+              "src": "smol"
+            },
+            {
+              "w": "һыу",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "leaf",
+          "sentence": "Бында япраҡ, һыу һәм ҡул бар.",
+          "sentence_en": "Here you find: leaf, water and hand.",
+          "sentences": [
+            {
+              "t": "Бында япраҡ, һыу һәм ҡул бар.",
+              "en": "Here you find: leaf, water and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "күк",
           "en": "sky/blue",
-          "sentence": "Бында күк бар.",
-          "sentence_en": "There is sky here.",
+          "sentence": "Бында күк, ҡояш һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: sky, sun and peace.",
           "zoom": "lookout",
           "words": [
-            "күк"
+            "күк",
+            "ҡояш",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "күк",
               "en": "sky/blue",
               "src": "palace"
+            },
+            {
+              "w": "ҡояш",
+              "en": "sun",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында күк бар.",
-              "en": "There is sky here.",
+              "t": "Бында күк, ҡояш һәм тыныслыҡ бар.",
+              "en": "Here you find: sky, sun and peace.",
               "src": "pattern"
             },
             {
-              "t": "Яуым-төшөмдөң бер өлөшө күк күкрәү һәм йыш йәшендәр менән оҙатылды.",
-              "en": "Some of the rainfall was accompanied by thunderstorms and frequent lightning.",
+              "t": "Бында күк бар.",
+              "en": "There is sky here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Һеҙ Ҡояштың үҙәгенән алыҫлашҡан һайын газ шыйығая бара.",
+              "en": "The gas becomes thinner as you go farther from the center of the Sun.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында күк бар.",
+              "en": "There is sky here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the top: blue sky, the sun over the plain, the other shikhan close by",
+          "statue": "the sun itself",
+          "action": "it breaks through the clouds and lights both hills at once"
         }
       ]
     },
@@ -382,100 +1080,334 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "тау",
+            "йылға",
+            "урман"
+          ],
+          "imago": "a huge stone arch in a forested cliff, a river flowing out of it",
+          "statue": "a golden eagle over the forest",
+          "action": "it drops toward the dark mouth of the cave",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            },
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            }
+          ],
+          "en": "mountain",
+          "sentence": "Был — Шүлгәнташ мәмерйәһе.",
+          "sentence_en": "This is Shulgan-Tash (Kapova) Cave.",
+          "sentences": [
+            {
+              "t": "Был — Шүлгәнташ мәмерйәһе.",
+              "en": "This is Shulgan-Tash (Kapova) Cave.",
+              "src": "pattern"
+            },
+            {
+              "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
+              "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "таш",
           "en": "stone/rock",
-          "sentence": "Бында таш бар.",
-          "sentence_en": "There is stone here.",
+          "sentence": "Бында таш, ҡараңғы һәм ишек бар.",
+          "sentence_en": "Here you find: stone, dark and door.",
           "zoom": "gate",
           "words": [
-            "таш"
+            "таш",
+            "ҡараңғы",
+            "ишек"
           ],
           "words_en": [
             {
               "w": "таш",
               "en": "stone/rock",
               "src": "palace"
+            },
+            {
+              "w": "ҡараңғы",
+              "en": "dark",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Бында таш бар.",
-              "en": "There is stone here.",
+              "t": "Бында таш, ҡараңғы һәм ишек бар.",
+              "en": "Here you find: stone, dark and door.",
               "src": "pattern"
             },
             {
-              "t": "Айҙың өҫтө таш һәм саң менән ҡапланған. Уның тышҡы ҡатламы ҡабыҡ тип атала.",
-              "en": "The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.",
+              "t": "Бында таш бар.",
+              "en": "There is stone here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Ҡараңғы энергия – ул Ғаләмгә даими йоғонто яһаған бөтөнләй күҙгә күренмәҫ көс.",
+              "en": "Dark energy is a completely invisible force that is constantly acting upon the universe.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында таш бар.",
+              "en": "There is stone here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a giant arched entrance, cold air breathing out of the dark",
+          "statue": "a guide with a lamp",
+          "action": "she lifts the lamp and says: follow me"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "һыу",
+            "күл",
+            "йылан"
+          ],
+          "imago": "an underground lake and a narrow passage of wet stone",
+          "statue": "a bat on the ceiling",
+          "action": "it wakes and flutters past your ear",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "һыу",
+          "words_en": [
+            {
+              "w": "һыу",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "күл",
+              "en": "lake",
+              "src": "palace"
+            },
+            {
+              "w": "йылан",
+              "en": "snake/serpent",
+              "src": "palace"
+            }
+          ],
+          "en": "water",
+          "sentence": "Бында һыу, күл һәм йылан бар.",
+          "sentence_en": "Here you find: water, lake and snake.",
+          "sentences": [
+            {
+              "t": "Бында һыу, күл һәм йылан бар.",
+              "en": "Here you find: water, lake and snake.",
+              "src": "pattern"
+            },
+            {
+              "t": "Был урында булғанда күл буйлап кәмәлә йөрөү уңайлы.",
+              "en": "A visit to the site can be conveniently combined with a boat trip to the lake.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "ут",
           "en": "fire",
-          "sentence": "Бында ут бар.",
-          "sentence_en": "There is fire here.",
+          "sentence": "Бында ут, һүрәт һәм ат бар.",
+          "sentence_en": "Here you find: fire, drawing and horse.",
           "zoom": "heart",
           "words": [
-            "ут"
+            "ут",
+            "һүрәт",
+            "ат"
           ],
           "words_en": [
             {
               "w": "ут",
               "en": "fire",
               "src": "palace"
+            },
+            {
+              "w": "һүрәт",
+              "en": "drawing",
+              "src": "smol"
+            },
+            {
+              "w": "ат",
+              "en": "horse",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Бында ут, һүрәт һәм ат бар.",
+              "en": "Here you find: fire, drawing and horse.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында ут бар.",
               "en": "There is fire here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бу һүрәттә нисә ҡыҙ бар?",
+              "en": "How many girls are there in this picture?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3817207"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында ут бар.",
+              "en": "There is fire here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "red ochre paintings of mammoths and horses on the cave wall",
+          "statue": "an ancient painter with red hands",
+          "action": "he blows red dust over his hand onto the stone"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "шәм",
+            "ҡул",
+            "ҡыҙыл"
+          ],
+          "imago": "a flickering candle and a red handprint on the wall",
+          "statue": "your own hand beside the old one",
+          "action": "you hold your hand near the ancient handprint, not touching",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "шәм",
+          "words_en": [
+            {
+              "w": "шәм",
+              "en": "candle",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ҡыҙыл",
+              "en": "red",
+              "src": "smol"
+            }
+          ],
+          "en": "candle",
+          "sentence": "Бында шәм, ҡул һәм ҡыҙыл бар.",
+          "sentence_en": "Here you find: candle, hand and red.",
+          "sentences": [
+            {
+              "t": "Бында шәм, ҡул һәм ҡыҙыл бар.",
+              "en": "Here you find: candle, hand and red.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "йондоҙ",
           "en": "star",
-          "sentence": "Бында йондоҙ бар.",
-          "sentence_en": "There is a star here.",
+          "sentence": "Бында йондоҙ, күк һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: star, sky and peace.",
           "zoom": "lookout",
           "words": [
-            "йондоҙ"
+            "йондоҙ",
+            "күк",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "йондоҙ",
               "en": "star",
               "src": "palace"
+            },
+            {
+              "w": "күк",
+              "en": "sky/blue",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында йондоҙ бар.",
-              "en": "There is a star here.",
+              "t": "Бында йондоҙ, күк һәм тыныслыҡ бар.",
+              "en": "Here you find: star, sky and peace.",
               "src": "pattern"
             },
             {
-              "t": "Кешеләр аҙ йәшәгәнлектән яҡтылыҡ ҡамасауламай, шунлыҡтан һеҙ йондоҙҙарҙы тамаша ҡыла алаһығыҙ.",
-              "en": "As the areas are sparsely populated, and light pollution therefore often not a problem, you will also be able to enjoy the stars.",
+              "t": "Бында йондоҙ бар.",
+              "en": "There is a star here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Яуым-төшөмдөң бер өлөшө күк күкрәү һәм йыш йәшендәр менән оҙатылды.",
+              "en": "Some of the rainfall was accompanied by thunderstorms and frequent lightning.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында йондоҙ бар.",
+              "en": "There is a star here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "outside again: the night sky full of stars over the cave mouth",
+          "statue": "the first star of evening",
+          "action": "it appears exactly above the arch: peace after the dark"
         }
       ]
     },
@@ -498,28 +1430,94 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "урман",
+            "йылға",
+            "тау"
+          ],
+          "imago": "an endless forest of pines and lime trees in the Burzyan hills",
+          "statue": "a golden eagle above the treetops",
+          "action": "it watches bees flash in the sun below",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "урман",
+          "words_en": [
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            },
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            }
+          ],
+          "en": "forest",
+          "sentence": "Был — Бөрйән солоҡ урманы.",
+          "sentence_en": "This is the wild-hive forest of the Burzyan bee.",
+          "sentences": [
+            {
+              "t": "Был — Бөрйән солоҡ урманы.",
+              "en": "This is the wild-hive forest of the Burzyan bee.",
+              "src": "pattern"
+            },
+            {
+              "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
+              "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "урман",
           "en": "forest",
-          "sentence": "Бында урман бар.",
-          "sentence_en": "There is a forest here.",
+          "sentence": "Бында урман, ағас һәм һуҡмаҡ бар.",
+          "sentence_en": "Here you find: forest, tree and path.",
           "zoom": "gate",
           "words": [
-            "урман"
+            "урман",
+            "ағас",
+            "һуҡмаҡ"
           ],
           "words_en": [
             {
               "w": "урман",
               "en": "forest",
               "src": "palace"
+            },
+            {
+              "w": "ағас",
+              "en": "tree/wood",
+              "src": "palace"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
+              "t": "Бында урман, ағас һәм һуҡмаҡ бар.",
+              "en": "Here you find: forest, tree and path.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында урман бар.",
               "en": "There is a forest here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Ҡәнғән ерендә ҙур урмандар булмаған, шуға күрә ағас үтә ҡиммәт булған.",
@@ -529,31 +1527,107 @@
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында урман бар.",
+              "en": "There is a forest here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a forest trail with a rope ladder on a tall pine",
+          "statue": "a bortnik, a wild-hive beekeeper",
+          "action": "he climbs the tree with a rope around his waist"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "ҡарағай",
+            "сәскә",
+            "ҡорт"
+          ],
+          "imago": "pines, lime blossoms and a hum of wild bees",
+          "statue": "a bee on a flower",
+          "action": "it fills its legs with yellow pollen",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "ҡарағай",
+          "words_en": [
+            {
+              "w": "ҡарағай",
+              "en": "pine tree",
+              "src": "wiktionary"
+            },
+            {
+              "w": "сәскә",
+              "en": "flower",
+              "src": "palace"
+            },
+            {
+              "w": "ҡорт",
+              "en": "bee",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "pine tree",
+          "sentence": "Бында ҡарағай, сәскә һәм ҡорт бар.",
+          "sentence_en": "Here you find: pine tree, flower and bee.",
+          "sentences": [
+            {
+              "t": "Бында ҡарағай, сәскә һәм ҡорт бар.",
+              "en": "Here you find: pine tree, flower and bee.",
+              "src": "pattern"
+            },
+            {
+              "t": "Балалар — тормошобоҙҙоң сәскәләре.",
+              "en": "Children are the flowers of our lives.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3154226"
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "һыу",
           "en": "water",
-          "sentence": "Бында һыу бар.",
-          "sentence_en": "There is water here.",
+          "sentence": "Бында һыу, бал һәм солоҡ бар.",
+          "sentence_en": "Here you find: water, honey and log hive in a tree hollow.",
           "zoom": "heart",
           "words": [
-            "һыу"
+            "һыу",
+            "бал",
+            "солоҡ"
           ],
           "words_en": [
             {
               "w": "һыу",
               "en": "water",
               "src": "palace"
+            },
+            {
+              "w": "бал",
+              "en": "honey",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "солоҡ",
+              "en": "log hive in a tree hollow",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
             }
           ],
           "sentences": [
             {
+              "t": "Бында һыу, бал һәм солоҡ бар.",
+              "en": "Here you find: water, honey and log hive in a tree hollow.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында һыу бар.",
               "en": "There is water here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Ҡорос энә ер тартылыу арҡаһында һыу өҫтөндә йөҙә.",
@@ -563,31 +1637,107 @@
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында һыу бар.",
+              "en": "There is water here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a hollow carved high in a tree trunk, full of wild honeycomb",
+          "statue": "the bortnik at the hollow",
+          "action": "he cuts a piece of comb and leaves most for the bees"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "бал",
+            "ҡул",
+            "япраҡ"
+          ],
+          "imago": "dark honey dripping from comb onto a green leaf",
+          "statue": "your own hand",
+          "action": "you taste the honey and it is sharp and sweet",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "бал",
+          "words_en": [
+            {
+              "w": "бал",
+              "en": "honey",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "япраҡ",
+              "en": "leaf",
+              "src": "smol"
+            }
+          ],
+          "en": "honey",
+          "sentence": "Бында бал, ҡул һәм япраҡ бар.",
+          "sentence_en": "Here you find: honey, hand and leaf.",
+          "sentences": [
+            {
+              "t": "Бында бал, ҡул һәм япраҡ бар.",
+              "en": "Here you find: honey, hand and leaf.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "ҡояш",
           "en": "sun",
-          "sentence": "Бында ҡояш бар.",
-          "sentence_en": "There is the sun here.",
+          "sentence": "Бында ҡояш, ҡош һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: sun, bird and peace.",
           "zoom": "lookout",
           "words": [
-            "ҡояш"
+            "ҡояш",
+            "ҡош",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "ҡояш",
               "en": "sun",
               "src": "palace"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында ҡояш, ҡош һәм тыныслыҡ бар.",
+              "en": "Here you find: sun, bird and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында ҡояш бар.",
               "en": "There is the sun here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Һеҙ Ҡояштың үҙәгенән алыҫлашҡан һайын газ шыйығая бара.",
@@ -597,7 +1747,17 @@
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында ҡояш бар.",
+              "en": "There is the sun here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "evening over the forest: birds singing, the bees going home",
+          "statue": "an old bortnik at his tree",
+          "action": "he thanks the bees and walks home in peace"
         }
       ]
     },
@@ -619,96 +1779,308 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "тау",
+            "урман",
+            "болот"
+          ],
+          "imago": "the highest peak of the Southern Urals rising above a sea of forest and cloud",
+          "statue": "a golden eagle level with the summit",
+          "action": "it rides the cold wind over the top",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "болот",
+              "en": "cloud",
+              "src": "palace"
+            }
+          ],
+          "en": "mountain",
+          "sentence": "Был — Ямантау түбәһе.",
+          "sentence_en": "This is Yamantau summit.",
+          "sentences": [
+            {
+              "t": "Был — Ямантау түбәһе.",
+              "en": "This is Yamantau summit.",
+              "src": "pattern"
+            },
+            {
+              "t": "Болоттар, янартау атылыу ысынлап та булғанмы-юҡмы, тигән буталсыҡлыҡ тыуыу мөмкинлеген бирҙе.",
+              "en": "The clouds presented the potential for confusion as to whether an actual eruption had taken place.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "тау",
           "en": "mountain",
-          "sentence": "Бында тау бар.",
-          "sentence_en": "There is a mountain here.",
+          "sentence": "Бында тау, һуҡмаҡ һәм ҡар бар.",
+          "sentence_en": "Here you find: mountain, path and snow.",
           "zoom": "gate",
           "words": [
-            "тау"
+            "тау",
+            "һуҡмаҡ",
+            "ҡар"
           ],
           "words_en": [
             {
               "w": "тау",
               "en": "mountain",
               "src": "palace"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡар",
+              "en": "snow",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Бында тау бар.",
-              "en": "There is a mountain here.",
+              "t": "Бында тау, һуҡмаҡ һәм ҡар бар.",
+              "en": "Here you find: mountain, path and snow.",
               "src": "pattern"
             },
             {
-              "t": "Тау станциялары өсөн турист миҙгеленең иң юғары нөктәһе әбейҙәр сыуағына тура килә.",
-              "en": "The tourist season for the hill stations generally peaks during the Indian summer.",
-              "src": "flores",
-              "url": ""
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бөгөн ҡар яуҙы.",
+              "en": "It snowed today.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/11605559"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a rough trail at the tree line, the first snow underfoot",
+          "statue": "a climber tying her boots",
+          "action": "she pulls the laces tight and looks up"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "ҡая",
+            "томан",
+            "ҡарағай"
+          ],
+          "imago": "rocky slopes in fog, twisted pines clinging to the stone",
+          "statue": "a bear's footprint in the mud",
+          "action": "you stop and listen to the quiet",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "ҡая",
+          "words_en": [
+            {
+              "w": "ҡая",
+              "en": "cliff",
+              "src": "smol"
+            },
+            {
+              "w": "томан",
+              "en": "fog",
+              "src": "smol"
+            },
+            {
+              "w": "ҡарағай",
+              "en": "pine tree",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "cliff",
+          "sentence": "Бында ҡая, томан һәм ҡарағай бар.",
+          "sentence_en": "Here you find: cliff, fog and pine tree.",
+          "sentences": [
+            {
+              "t": "Бында ҡая, томан һәм ҡарағай бар.",
+              "en": "Here you find: cliff, fog and pine tree.",
+              "src": "pattern"
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "ел",
           "en": "wind",
-          "sentence": "Бында ел бар.",
-          "sentence_en": "There is wind here.",
+          "sentence": "Бында ел, түбә һәм бейек бар.",
+          "sentence_en": "Here you find: wind, peak and tall.",
           "zoom": "heart",
           "words": [
-            "ел"
+            "ел",
+            "түбә",
+            "бейек"
           ],
           "words_en": [
             {
               "w": "ел",
               "en": "wind",
               "src": "palace"
+            },
+            {
+              "w": "түбә",
+              "en": "peak",
+              "src": "smol"
+            },
+            {
+              "w": "бейек",
+              "en": "tall",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында ел бар.",
-              "en": "There is wind here.",
+              "t": "Бында ел, түбә һәм бейек бар.",
+              "en": "Here you find: wind, peak and tall.",
               "src": "pattern"
             },
             {
-              "t": "Кешеләрҙең ел һәм тулҡындар менән һауаға эләккән бысранған һыуҙы һулауҙан зыян күреүе ихтимал.",
-              "en": "Humans can be affected by breathing affected water taken into the air by wind and waves.",
-              "src": "flores",
-              "url": ""
+              "t": "Бында ел бар.",
+              "en": "There is wind here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бурдж-Хәлифә әле донъяның иң бейек бинаһы.",
+              "en": "Burj Khalifa is currently the tallest skyscraper in the world.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3921875"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында ел бар.",
+              "en": "There is wind here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the bare summit at 1,640 m, wind whistling over the stones",
+          "statue": "the wind itself",
+          "action": "it pushes against you as you stand on the top"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "таш",
+            "ҡар",
+            "ҡул"
+          ],
+          "imago": "ice crystals on a grey stone, snow in your glove",
+          "statue": "your own hand",
+          "action": "you hold a lump of snow until it melts",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "таш",
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            },
+            {
+              "w": "ҡар",
+              "en": "snow",
+              "src": "palace"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "stone/rock",
+          "sentence": "Бында таш, ҡар һәм ҡул бар.",
+          "sentence_en": "Here you find: stone, snow and hand.",
+          "sentences": [
+            {
+              "t": "Бында таш, ҡар һәм ҡул бар.",
+              "en": "Here you find: stone, snow and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "боҙ",
           "en": "ice",
-          "sentence": "Бында боҙ бар.",
-          "sentence_en": "There is ice here.",
+          "sentence": "Бында боҙ, күк һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: ice, sky and peace.",
           "zoom": "lookout",
           "words": [
-            "боҙ"
+            "боҙ",
+            "күк",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "боҙ",
               "en": "ice",
               "src": "palace"
+            },
+            {
+              "w": "күк",
+              "en": "sky/blue",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында боҙ, күк һәм тыныслыҡ бар.",
+              "en": "Here you find: ice, sky and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында боҙ бар.",
               "en": "There is ice here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Антартиканың эске өлөшөн 2-3 километр боҙ ҡапланған плато тәшкил итә.",
@@ -718,7 +2090,17 @@
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында боҙ бар.",
+              "en": "There is ice here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the top: ridges of the Urals running away under a huge sky",
+          "statue": "the climber at the summit",
+          "action": "she sits, breathes, and is quiet: the mountain is at peace"
         }
       ]
     },
@@ -739,62 +2121,198 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "урман",
+            "тау",
+            "йылға"
+          ],
+          "imago": "forest and mountains as far as the eye can see, protected land around Yamantau",
+          "statue": "a golden eagle over the reserve",
+          "action": "it is free to fly anywhere here",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "урман",
+          "words_en": [
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "en": "forest",
+          "sentence": "Был — Көньяҡ Урал ҡурсаулығы.",
+          "sentence_en": "This is South Ural Nature Reserve.",
+          "sentences": [
+            {
+              "t": "Был — Көньяҡ Урал ҡурсаулығы.",
+              "en": "This is South Ural Nature Reserve.",
+              "src": "pattern"
+            },
+            {
+              "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
+              "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "урман",
           "en": "forest",
-          "sentence": "Бында урман бар.",
-          "sentence_en": "There is a forest here.",
+          "sentence": "Бында урман, кәртә һәм һуҡмаҡ бар.",
+          "sentence_en": "Here you find: forest, fence and path.",
           "zoom": "gate",
           "words": [
-            "урман"
+            "урман",
+            "кәртә",
+            "һуҡмаҡ"
           ],
           "words_en": [
             {
               "w": "урман",
               "en": "forest",
               "src": "palace"
+            },
+            {
+              "w": "кәртә",
+              "en": "fence",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Бында урман бар.",
-              "en": "There is a forest here.",
+              "t": "Бында урман, кәртә һәм һуҡмаҡ бар.",
+              "en": "Here you find: forest, fence and path.",
               "src": "pattern"
             },
             {
-              "t": "Ҡәнғән ерендә ҙур урмандар булмаған, шуға күрә ағас үтә ҡиммәт булған.",
-              "en": "There were no large forests in the land of Canaan, so wood was extremely expensive.",
+              "t": "Бында урман бар.",
+              "en": "There is a forest here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Шарлауыҡтар янындағы күперҙән йәки һуҡмаҡтан үткәндә, әлбиттə, һыуланасаҡһығыҙ.",
+              "en": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында урман бар.",
+              "en": "There is a forest here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a wooden gate and a ranger's hut at the edge of the reserve",
+          "statue": "a ranger in a green coat",
+          "action": "she checks your pass and smiles"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "ҡарағай",
+            "ҡайын",
+            "ҡош"
+          ],
+          "imago": "pines and white birches, birdsong all around",
+          "statue": "a woodpecker on a birch",
+          "action": "it knocks on the white bark",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "ҡарағай",
+          "words_en": [
+            {
+              "w": "ҡарағай",
+              "en": "pine tree",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡайын",
+              "en": "birch",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            }
+          ],
+          "en": "pine tree",
+          "sentence": "Бында ҡарағай, ҡайын һәм ҡош бар.",
+          "sentence_en": "Here you find: pine tree, birch and bird.",
+          "sentences": [
+            {
+              "t": "Бында ҡарағай, ҡайын һәм ҡош бар.",
+              "en": "Here you find: pine tree, birch and bird.",
+              "src": "pattern"
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "күл",
           "en": "lake",
-          "sentence": "Бында күл бар.",
-          "sentence_en": "There is a lake here.",
+          "sentence": "Бында күл, һыу һәм балыҡ бар.",
+          "sentence_en": "Here you find: lake, water and fish.",
           "zoom": "heart",
           "words": [
-            "күл"
+            "күл",
+            "һыу",
+            "балыҡ"
           ],
           "words_en": [
             {
               "w": "күл",
               "en": "lake",
               "src": "palace"
+            },
+            {
+              "w": "һыу",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "балыҡ",
+              "en": "fish",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Бында күл, һыу һәм балыҡ бар.",
+              "en": "Here you find: lake, water and fish.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында күл бар.",
               "en": "There is a lake here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Был урында булғанда күл буйлап кәмәлә йөрөү уңайлы.",
@@ -804,35 +2322,127 @@
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында күл бар.",
+              "en": "There is a lake here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a clear mountain lake in the middle of the forest",
+          "statue": "a deer at the water",
+          "action": "it drinks and lifts its head"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "япраҡ",
+            "таш",
+            "ҡул"
+          ],
+          "imago": "a birch leaf floating on the water, a pebble on the shore",
+          "statue": "your own hand",
+          "action": "you skip the pebble across the lake",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "япраҡ",
+          "words_en": [
+            {
+              "w": "япраҡ",
+              "en": "leaf",
+              "src": "smol"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "leaf",
+          "sentence": "Бында япраҡ, таш һәм ҡул бар.",
+          "sentence_en": "Here you find: leaf, stone and hand.",
+          "sentences": [
+            {
+              "t": "Бында япраҡ, таш һәм ҡул бар.",
+              "en": "Here you find: leaf, stone and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "һай",
           "en": "cliff/ravine/gorge",
-          "sentence": "Бында һай бар.",
-          "sentence_en": "There is a cliff here.",
+          "sentence": "Бында һай, болот һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: cliff, cloud and peace.",
           "zoom": "lookout",
           "words": [
-            "һай"
+            "һай",
+            "болот",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "һай",
               "en": "cliff/ravine/gorge",
               "src": "palace"
+            },
+            {
+              "w": "болот",
+              "en": "cloud",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында һай, болот һәм тыныслыҡ бар.",
+              "en": "Here you find: cliff, cloud and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында һай бар.",
               "en": "There is a cliff here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Болоттар, янартау атылыу ысынлап та булғанмы-юҡмы, тигән буталсыҡлыҡ тыуыу мөмкинлеген бирҙе.",
+              "en": "The clouds presented the potential for confusion as to whether an actual eruption had taken place.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында һай бар.",
+              "en": "There is a cliff here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from a cliff: the lake below, clouds over the mountains",
+          "statue": "the ranger beside you",
+          "action": "she says the land is protected so it can stay at peace"
         }
       ]
     },
@@ -853,106 +2463,334 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "тау",
+            "урман",
+            "ҡала"
+          ],
+          "imago": "a broad bald mountain above taiga forest, the iron town of Beloretsk nearby",
+          "statue": "a golden eagle over the stone field",
+          "action": "it circles above the flat top",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "ҡала",
+              "en": "city",
+              "src": "smol"
+            }
+          ],
+          "en": "mountain",
+          "sentence": "Был — Ирәмәл.",
+          "sentence_en": "This is Iremel mountain.",
+          "sentences": [
+            {
+              "t": "Был — Ирәмәл.",
+              "en": "This is Iremel mountain.",
+              "src": "pattern"
+            },
+            {
+              "t": "Беҙ матур ҡалала йәшәйбеҙ.",
+              "en": "We live in a beautiful city.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/8203741"
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "тау",
           "en": "mountain",
-          "sentence": "Бында тау бар.",
-          "sentence_en": "There is a mountain here.",
+          "sentence": "Бында тау, һуҡмаҡ һәм ҡар бар.",
+          "sentence_en": "Here you find: mountain, path and snow.",
           "zoom": "gate",
           "words": [
-            "тау"
+            "тау",
+            "һуҡмаҡ",
+            "ҡар"
           ],
           "words_en": [
             {
               "w": "тау",
               "en": "mountain",
               "src": "palace"
+            },
+            {
+              "w": "һуҡмаҡ",
+              "en": "path, trail, a transport route other than a road, worn by or",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡар",
+              "en": "snow",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Бында тау бар.",
-              "en": "There is a mountain here.",
+              "t": "Бында тау, һуҡмаҡ һәм ҡар бар.",
+              "en": "Here you find: mountain, path and snow.",
               "src": "pattern"
             },
             {
-              "t": "Тау станциялары өсөн турист миҙгеленең иң юғары нөктәһе әбейҙәр сыуағына тура килә.",
-              "en": "The tourist season for the hill stations generally peaks during the Indian summer.",
-              "src": "flores",
-              "url": ""
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бөгөн ҡар яуҙы.",
+              "en": "It snowed today.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/11605559"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a trail into the forest at the mountain's foot, patches of snow",
+          "statue": "a hiker with a backpack",
+          "action": "he steps onto the first boulder"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "таш",
+            "томан",
+            "үлән"
+          ],
+          "imago": "fields of grey boulders and fog, mountain grass between the stones",
+          "statue": "a small bird on a grey stone",
+          "action": "it sings once and flies",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "таш",
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            },
+            {
+              "w": "томан",
+              "en": "fog",
+              "src": "smol"
+            },
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
+            }
+          ],
+          "en": "stone/rock",
+          "sentence": "Бында таш, томан һәм үлән бар.",
+          "sentence_en": "Here you find: stone, fog and grass.",
+          "sentences": [
+            {
+              "t": "Бында таш, томан һәм үлән бар.",
+              "en": "Here you find: stone, fog and grass.",
+              "src": "pattern"
+            },
+            {
+              "t": "Айҙың өҫтө таш һәм саң менән ҡапланған. Уның тышҡы ҡатламы ҡабыҡ тип атала.",
+              "en": "The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "ел",
           "en": "wind",
-          "sentence": "Бында ел бар.",
-          "sentence_en": "There is wind here.",
+          "sentence": "Бында ел, түбә һәм бейек бар.",
+          "sentence_en": "Here you find: wind, peak and tall.",
           "zoom": "heart",
           "words": [
-            "ел"
+            "ел",
+            "түбә",
+            "бейек"
           ],
           "words_en": [
             {
               "w": "ел",
               "en": "wind",
               "src": "palace"
+            },
+            {
+              "w": "түбә",
+              "en": "peak",
+              "src": "smol"
+            },
+            {
+              "w": "бейек",
+              "en": "tall",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында ел бар.",
-              "en": "There is wind here.",
+              "t": "Бында ел, түбә һәм бейек бар.",
+              "en": "Here you find: wind, peak and tall.",
               "src": "pattern"
             },
             {
-              "t": "Кешеләрҙең ел һәм тулҡындар менән һауаға эләккән бысранған һыуҙы һулауҙан зыян күреүе ихтимал.",
-              "en": "Humans can be affected by breathing affected water taken into the air by wind and waves.",
-              "src": "flores",
-              "url": ""
+              "t": "Бында ел бар.",
+              "en": "There is wind here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бурдж-Хәлифә әле донъяның иң бейек бинаһы.",
+              "en": "Burj Khalifa is currently the tallest skyscraper in the world.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3921875"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында ел бар.",
+              "en": "There is wind here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the windy summit at 1,589 m",
+          "statue": "the wind",
+          "action": "it blows your hat off and you laugh"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "тимер",
+            "сүкеш",
+            "ҡул"
+          ],
+          "imago": "a piece of iron ore and an old blacksmith's hammer",
+          "statue": "a blacksmith from Beloretsk",
+          "action": "he taps the iron and it rings",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "тимер",
+          "words_en": [
+            {
+              "w": "тимер",
+              "en": "iron",
+              "src": "palace"
+            },
+            {
+              "w": "сүкеш",
+              "en": "hammer, mallet",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "iron",
+          "sentence": "Бында тимер, сүкеш һәм ҡул бар.",
+          "sentence_en": "Here you find: iron, hammer and hand.",
+          "sentences": [
+            {
+              "t": "Бында тимер, сүкеш һәм ҡул бар.",
+              "en": "Here you find: iron, hammer and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "тимер",
           "en": "iron",
-          "sentence": "Бында тимер бар.",
-          "sentence_en": "There is iron here.",
+          "sentence": "Бында тимер, күк һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: iron, sky and peace.",
           "zoom": "lookout",
           "words": [
-            "тимер"
+            "тимер",
+            "күк",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "тимер",
               "en": "iron",
               "src": "palace"
+            },
+            {
+              "w": "күк",
+              "en": "sky/blue",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында тимер бар.",
-              "en": "There is iron here.",
+              "t": "Бында тимер, күк һәм тыныслыҡ бар.",
+              "en": "Here you find: iron, sky and peace.",
               "src": "pattern"
             },
             {
-              "t": "Ниһайәт, ағас тәгәрмәстәрҙе тимер менән алмаштыралар. 1767 йылда беренсе тимер рельс юл асыла.",
-              "en": "Eventually, wooden wheels were replaced by iron wheels. In 1767, the first full-iron rails were introduced.",
+              "t": "Бында тимер бар.",
+              "en": "There is iron here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Яуым-төшөмдөң бер өлөшө күк күкрәү һәм йыш йәшендәр менән оҙатылды.",
+              "en": "Some of the rainfall was accompanied by thunderstorms and frequent lightning.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында тимер бар.",
+              "en": "There is iron here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the top: mountains and sky, no sound but wind",
+          "statue": "the blacksmith resting",
+          "action": "he puts down the hammer: work done, peace"
         }
       ]
     },
@@ -975,88 +2813,328 @@
       "unsure": "Bashkir name of the workshop made by us",
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "ҡала",
+            "урам",
+            "бина"
+          ],
+          "imago": "an old wooden house on an Ufa street, music drifting out of the window",
+          "statue": "a golden eagle on the roof",
+          "action": "it tilts its head to listen",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ҡала",
+          "words_en": [
+            {
+              "w": "ҡала",
+              "en": "city",
+              "src": "smol"
+            },
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "smol"
+            },
+            {
+              "w": "бина",
+              "en": "building",
+              "src": "smol"
+            }
+          ],
+          "en": "city",
+          "sentence": "Был — Ҡурай оҫтаханаһы.",
+          "sentence_en": "This is a kurai maker's workshop.",
+          "sentences": [
+            {
+              "t": "Был — Ҡурай оҫтаханаһы.",
+              "en": "This is a kurai maker's workshop.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бинала хаж ҡылыр алдынан изге ҡалаға килгән бик күп хаж ҡылыусы урынлашҡан булған.",
+              "en": "The building housed a number of pilgrims who came to visit the holy city at the eve of hajj pilgrimage.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "ҡурай",
           "en": "kurai flute",
-          "sentence": "Бында ҡурай бар.",
-          "sentence_en": "There is a kurai here.",
+          "sentence": "Бында ҡурай, ишек һәм ҡурайсы бар.",
+          "sentence_en": "Here you find: kurai, door and kurai player.",
           "zoom": "gate",
           "words": [
-            "ҡурай"
+            "ҡурай",
+            "ишек",
+            "ҡурайсы"
           ],
           "words_en": [
             {
               "w": "ҡурай",
-              "en": "kuray (traditional flute)",
-              "src": "palace"
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡурайсы",
+              "en": "kurai player",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
             }
           ],
           "sentences": [
             {
+              "t": "Бында ҡурай, ишек һәм ҡурайсы бар.",
+              "en": "Here you find: kurai, door and kurai player.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында ҡурай бар.",
               "en": "There is a kurai here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында ҡурай бар.",
+              "en": "There is a kurai here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a low workshop door, dried kurai stems leaning against the wall",
+          "statue": "a kurai player at the door",
+          "action": "he invites you in with a nod"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "үлән",
+            "бесән",
+            "таҡта"
+          ],
+          "imago": "bundles of dried meadow stems and a workbench",
+          "statue": "the maker with a knife",
+          "action": "he measures a stem against his hand",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "үлән",
+          "words_en": [
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
+            },
+            {
+              "w": "бесән",
+              "en": "hay, grass cut and dried for use as animal fodder",
+              "src": "wiktionary"
+            },
+            {
+              "w": "таҡта",
+              "en": "board",
+              "src": "smol"
+            }
+          ],
+          "en": "grass/herb",
+          "sentence": "Бында үлән, бесән һәм таҡта бар.",
+          "sentence_en": "Here you find: grass, hay and board.",
+          "sentences": [
+            {
+              "t": "Бында үлән, бесән һәм таҡта бар.",
+              "en": "Here you find: grass, hay and board.",
+              "src": "pattern"
+            },
+            {
+              "t": "Карри – ул үлән һәм тәмлекәстәргә нигеҙләнгән ашамлыҡ, ит йәки йәшелсәләр менән бергә бирелә.",
+              "en": "A curry is a dish based on herbs and spices, together with either meat or vegetables.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "моң",
           "en": "melody",
-          "sentence": "Бында моң бар.",
-          "sentence_en": "There is a melody here.",
+          "sentence": "Бында моң, тауыш һәм һауа бар.",
+          "sentence_en": "Here you find: melody, sound and air.",
           "zoom": "heart",
           "words": [
-            "моң"
+            "моң",
+            "тауыш",
+            "һауа"
           ],
           "words_en": [
             {
               "w": "моң",
               "en": "melody/tune/musical motif",
               "src": "palace"
+            },
+            {
+              "w": "тауыш",
+              "en": "sound",
+              "src": "smol"
+            },
+            {
+              "w": "һауа",
+              "en": "air",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында моң, тауыш һәм һауа бар.",
+              "en": "Here you find: melody, sound and air.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында моң бар.",
               "en": "There is a melody here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Йәһүд ғаиләһенең күпселек тормошо асыҡ һауала үткән.",
+              "en": "Most of the life of the Hebrew family happened in the open air.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында моң бар.",
+              "en": "There is a melody here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "one note of the kurai filling the room, then a deep second voice under it",
+          "statue": "the player",
+          "action": "he plays and hums two notes at once (өҙләү)"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "ҡурай",
+            "ҡул",
+            "бармаҡ"
+          ],
+          "imago": "the hollow stem with five holes, fingers on the holes",
+          "statue": "your own fingers",
+          "action": "you cover the holes and blow your first note",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "ҡурай",
+          "words_en": [
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "бармаҡ",
+              "en": "finger",
+              "src": "smol"
+            }
+          ],
+          "en": "kurai (Bashkir flute)",
+          "sentence": "Бында ҡурай, ҡул һәм бармаҡ бар.",
+          "sentence_en": "Here you find: kurai, hand and finger.",
+          "sentences": [
+            {
+              "t": "Бында ҡурай, ҡул һәм бармаҡ бар.",
+              "en": "Here you find: kurai, hand and finger.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "йыр",
           "en": "song",
-          "sentence": "Бында йыр бар.",
-          "sentence_en": "There is a song here.",
+          "sentence": "Бында йыр, сәхнә һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: song, stage and peace.",
           "zoom": "lookout",
           "words": [
-            "йыр"
+            "йыр",
+            "сәхнә",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "йыр",
               "en": "song",
               "src": "palace"
+            },
+            {
+              "w": "сәхнә",
+              "en": "stage",
+              "src": "smol"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында йыр, сәхнә һәм тыныслыҡ бар.",
+              "en": "Here you find: song, stage and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында йыр бар.",
               "en": "There is a song here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.",
+              "en": "England had experienced a long period of peace after the reconquest of the Danelaw.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында йыр бар.",
+              "en": "There is a song here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a stage in a hall, people listening in silence",
+          "statue": "the player alone on stage",
+          "action": "the last note fades into peace"
         }
       ]
     },
@@ -1079,94 +3157,334 @@
       "unsure": "which Ufa museum shows a breastplate now; check the object names",
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "ҡала",
+            "бина",
+            "урам"
+          ],
+          "imago": "a grand museum building in the centre of Ufa",
+          "statue": "a golden eagle on the museum roof",
+          "action": "it looks down at visitors on the steps",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ҡала",
+          "words_en": [
+            {
+              "w": "ҡала",
+              "en": "city",
+              "src": "smol"
+            },
+            {
+              "w": "бина",
+              "en": "building",
+              "src": "smol"
+            },
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "smol"
+            }
+          ],
+          "en": "city",
+          "sentence": "Был — Милли музей: көмөш һәм мәрйен.",
+          "sentence_en": "This is National Museum: silver and coral ornaments.",
+          "sentences": [
+            {
+              "t": "Был — Милли музей: көмөш һәм мәрйен.",
+              "en": "This is National Museum: silver and coral ornaments.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бинала хаж ҡылыр алдынан изге ҡалаға килгән бик күп хаж ҡылыусы урынлашҡан булған.",
+              "en": "The building housed a number of pilgrims who came to visit the holy city at the eve of hajj pilgrimage.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "тәңкә",
           "en": "silver coin",
-          "sentence": "Бында тәңкә бар.",
-          "sentence_en": "There is a silver coin here.",
+          "sentence": "Бында тәңкә, ишек һәм баҫҡыс бар.",
+          "sentence_en": "Here you find: silver coin, door and ladder.",
           "zoom": "gate",
           "words": [
-            "тәңкә"
+            "тәңкә",
+            "ишек",
+            "баҫҡыс"
           ],
           "words_en": [
             {
               "w": "тәңкә",
-              "en": "ruble",
+              "en": "silver coin",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
               "src": "wiktionary"
+            },
+            {
+              "w": "баҫҡыс",
+              "en": "ladder",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында тәңкә, ишек һәм баҫҡыс бар.",
+              "en": "Here you find: silver coin, door and ladder.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында тәңкә бар.",
               "en": "There is a silver coin here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Юлдың күп өлөшөнә таш баҫҡыстар һалынған, текәрәк урындарҙа ҡорос арҡандар тотонғос булып хеҙмәт итә.",
+              "en": "Stone steps are laid along most of the path, and in the steeper sections steel cables provide a supporting handrail.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында тәңкә бар.",
+              "en": "There is a silver coin here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "heavy doors and marble stairs",
+          "statue": "a guard with keys",
+          "action": "he opens the hall of folk art"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "һүрәт",
+            "кейем",
+            "күлдәк"
+          ],
+          "imago": "glass cases of festive dresses and shawls",
+          "statue": "a mannequin in a red dress",
+          "action": "its silver coins catch the light as you pass",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "һүрәт",
+          "words_en": [
+            {
+              "w": "һүрәт",
+              "en": "drawing",
+              "src": "smol"
+            },
+            {
+              "w": "кейем",
+              "en": "clothes",
+              "src": "smol"
+            },
+            {
+              "w": "күлдәк",
+              "en": "dress",
+              "src": "smol"
+            }
+          ],
+          "en": "drawing",
+          "sentence": "Бында һүрәт, кейем һәм күлдәк бар.",
+          "sentence_en": "Here you find: drawing, clothes and dress.",
+          "sentences": [
+            {
+              "t": "Бында һүрәт, кейем һәм күлдәк бар.",
+              "en": "Here you find: drawing, clothes and dress.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу һүрәттә нисә ҡыҙ бар?",
+              "en": "How many girls are there in this picture?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3817207"
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "мәрйен",
           "en": "coral",
-          "sentence": "Бында мәрйен бар.",
-          "sentence_en": "There is coral here.",
+          "sentence": "Бында мәрйен, яулыҡ һәм ҡыҙыл бар.",
+          "sentence_en": "Here you find: coral, shawl and red.",
           "zoom": "heart",
           "words": [
-            "мәрйен"
+            "мәрйен",
+            "яулыҡ",
+            "ҡыҙыл"
           ],
           "words_en": [
             {
               "w": "мәрйен",
               "en": "coral",
               "src": "wiktionary"
+            },
+            {
+              "w": "яулыҡ",
+              "en": "shawl, headscarf, headkerchief",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡыҙыл",
+              "en": "red",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында мәрйен, яулыҡ һәм ҡыҙыл бар.",
+              "en": "Here you find: coral, shawl and red.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында мәрйен бар.",
               "en": "There is coral here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Был химик матдә рн тип атала. Һеҙ ҡыҙыл кәбеҫтә һутын ҡулланып индикатор яһарға алаһығыҙ.",
+              "en": "This is called a chemical's pH. You can make an indicator using red cabbage juice.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында мәрйен бар.",
+              "en": "There is coral here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a woman's breast ornament covered in silver coins and red coral",
+          "statue": "a bride from long ago",
+          "action": "she turns, and the coins ring softly"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "тәңкә",
+            "ҡул",
+            "аҡ"
+          ],
+          "imago": "one silver coin and one coral bead",
+          "statue": "your own eye at the glass",
+          "action": "you count the tiny beads and lose count",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "тәңкә",
+          "words_en": [
+            {
+              "w": "тәңкә",
+              "en": "silver coin",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "аҡ",
+              "en": "white",
+              "src": "smol"
+            }
+          ],
+          "en": "silver coin",
+          "sentence": "Бында тәңкә, ҡул һәм аҡ бар.",
+          "sentence_en": "Here you find: silver coin, hand and white.",
+          "sentences": [
+            {
+              "t": "Бында тәңкә, ҡул һәм аҡ бар.",
+              "en": "Here you find: silver coin, hand and white.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "көмөш",
           "en": "silver",
-          "sentence": "Бында көмөш бар.",
-          "sentence_en": "There is silver here.",
+          "sentence": "Бында көмөш, халыҡ һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: silver, people and peace.",
           "zoom": "lookout",
           "words": [
-            "көмөш"
+            "көмөш",
+            "халыҡ",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "көмөш",
               "en": "silver",
               "src": "palace"
+            },
+            {
+              "w": "халыҡ",
+              "en": "people/nation",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
-              "t": "Бында көмөш бар.",
-              "en": "There is silver here.",
+              "t": "Бында көмөш, халыҡ һәм тыныслыҡ бар.",
+              "en": "Here you find: silver, people and peace.",
               "src": "pattern"
             },
             {
-              "t": "Кальций һәм калий металл тип иҫәпләнә. Әлбиттә, көмөш йәки алтын кеүек металдар ҙа бар.",
-              "en": "Elements like calcium and potassium are considered metals. Of course, there are also metals like silver and gold.",
+              "t": "Бында көмөш бар.",
+              "en": "There is silver here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.",
+              "en": "England had experienced a long period of peace after the reconquest of the Danelaw.",
               "src": "flores",
               "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында көмөш бар.",
+              "en": "There is silver here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the whole hall at once: the art of a people",
+          "statue": "a family looking together",
+          "action": "the grandmother tells the children whose work this is; peace"
         }
       ]
     },
@@ -1189,88 +3507,328 @@
       "unsure": "a yurt in general, placed at the hearth locus by us",
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "ялан",
+            "ауыл",
+            "йылға"
+          ],
+          "imago": "a white felt yurt on a green summer pasture by a stream",
+          "statue": "a golden eagle over the pasture",
+          "action": "it circles the smoke rising from the yurt",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ялан",
+          "words_en": [
+            {
+              "w": "ялан",
+              "en": "field",
+              "src": "smol"
+            },
+            {
+              "w": "ауыл",
+              "en": "village",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "en": "field",
+          "sentence": "Был — Тирмә.",
+          "sentence_en": "This is a felt yurt.",
+          "sentences": [
+            {
+              "t": "Был — Тирмә.",
+              "en": "This is a felt yurt.",
+              "src": "pattern"
+            },
+            {
+              "t": "Минең өйөм ошо ауылда.",
+              "en": "My house is in this village.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12073319"
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "кейеҙ",
           "en": "felt",
-          "sentence": "Бында кейеҙ бар.",
-          "sentence_en": "There is felt here.",
+          "sentence": "Бында кейеҙ, ишек һәм кәртә бар.",
+          "sentence_en": "Here you find: felt, door and fence.",
           "zoom": "gate",
           "words": [
-            "кейеҙ"
+            "кейеҙ",
+            "ишек",
+            "кәртә"
           ],
           "words_en": [
             {
               "w": "кейеҙ",
               "en": "felt",
               "src": "wiktionary"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кәртә",
+              "en": "fence",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
             }
           ],
           "sentences": [
             {
+              "t": "Бында кейеҙ, ишек һәм кәртә бар.",
+              "en": "Here you find: felt, door and fence.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында кейеҙ бар.",
               "en": "There is felt here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында кейеҙ бар.",
+              "en": "There is felt here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a small wooden door in the felt wall",
+          "statue": "the host",
+          "action": "she lifts the door flap and welcomes you"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "һарыҡ",
+            "бесән",
+            "үлән"
+          ],
+          "imago": "sheep grazing around the yurt, hay drying in the sun",
+          "statue": "a boy with a stick",
+          "action": "he herds the sheep away from the door",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "һарыҡ",
+          "words_en": [
+            {
+              "w": "һарыҡ",
+              "en": "sheep",
+              "src": "smol"
+            },
+            {
+              "w": "бесән",
+              "en": "hay, grass cut and dried for use as animal fodder",
+              "src": "wiktionary"
+            },
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
+            }
+          ],
+          "en": "sheep",
+          "sentence": "Бында һарыҡ, бесән һәм үлән бар.",
+          "sentence_en": "Here you find: sheep, hay and grass.",
+          "sentences": [
+            {
+              "t": "Бында һарыҡ, бесән һәм үлән бар.",
+              "en": "Here you find: sheep, hay and grass.",
+              "src": "pattern"
+            },
+            {
+              "t": "Карри – ул үлән һәм тәмлекәстәргә нигеҙләнгән ашамлыҡ, ит йәки йәшелсәләр менән бергә бирелә.",
+              "en": "A curry is a dish based on herbs and spices, together with either meat or vegetables.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "усаҡ",
           "en": "hearth",
-          "sentence": "Бында усаҡ бар.",
-          "sentence_en": "There is a hearth here.",
+          "sentence": "Бында усаҡ, ҡаҙан һәм ут бар.",
+          "sentence_en": "Here you find: hearth, cauldron and fire.",
           "zoom": "heart",
           "words": [
-            "усаҡ"
+            "усаҡ",
+            "ҡаҙан",
+            "ут"
           ],
           "words_en": [
             {
               "w": "усаҡ",
               "en": "hearth, fireplace",
               "src": "wiktionary"
+            },
+            {
+              "w": "ҡаҙан",
+              "en": "cauldron",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ут",
+              "en": "fire",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Бында усаҡ, ҡаҙан һәм ут бар.",
+              "en": "Here you find: hearth, cauldron and fire.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында усаҡ бар.",
               "en": "There is a hearth here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Хорватияның баш ҡалаһы Загребта тыуған Бобек Белградтың “Партизан”ы өсөн уйнағанда дан ҡаҙанған.",
+              "en": "Born in the Croatian capital, Zagreb, Bobek gained fame while playing for Partizan Belgrade.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында усаҡ бар.",
+              "en": "There is a hearth here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a fire in the hearth at the centre, a cauldron bubbling",
+          "statue": "the host at the hearth",
+          "action": "she stirs the cauldron and the smell fills the yurt"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "ҡымыҙ",
+            "сәй",
+            "ҡул"
+          ],
+          "imago": "a bowl of koumiss and a cup of tea on a woven rug",
+          "statue": "your own hand",
+          "action": "you take the bowl with both hands, as guests do",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "ҡымыҙ",
+          "words_en": [
+            {
+              "w": "ҡымыҙ",
+              "en": "kumys (fermented mare's milk)",
+              "src": "palace"
+            },
+            {
+              "w": "сәй",
+              "en": "tea",
+              "src": "palace"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "kumys (fermented mare's milk)",
+          "sentence": "Бында ҡымыҙ, сәй һәм ҡул бар.",
+          "sentence_en": "Here you find: kumys, tea and hand.",
+          "sentences": [
+            {
+              "t": "Бында ҡымыҙ, сәй һәм ҡул бар.",
+              "en": "Here you find: kumys, tea and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "балаҫ",
           "en": "rug",
-          "sentence": "Бында балаҫ бар.",
-          "sentence_en": "There is a rug here.",
+          "sentence": "Бында балаҫ, болот һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: rug, cloud and peace.",
           "zoom": "lookout",
           "words": [
-            "балаҫ"
+            "балаҫ",
+            "болот",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "балаҫ",
               "en": "rug",
               "src": "smol"
+            },
+            {
+              "w": "болот",
+              "en": "cloud",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында балаҫ, болот һәм тыныслыҡ бар.",
+              "en": "Here you find: rug, cloud and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында балаҫ бар.",
               "en": "There is a rug here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Болоттар, янартау атылыу ысынлап та булғанмы-юҡмы, тигән буталсыҡлыҡ тыуыу мөмкинлеген бирҙе.",
+              "en": "The clouds presented the potential for confusion as to whether an actual eruption had taken place.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында балаҫ бар.",
+              "en": "There is a rug here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the door at evening: clouds over the steppe, the herd at rest",
+          "statue": "the family on the rug",
+          "action": "they drink tea together in quiet peace"
         }
       ]
     },
@@ -1292,88 +3850,328 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "тау",
+            "урман",
+            "йылға"
+          ],
+          "imago": "the long Ural range, said to be the resting place of the hero Ural",
+          "statue": "a golden eagle along the ridge",
+          "action": "it flies the whole length of the mountains",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain",
+              "src": "palace"
+            },
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "en": "mountain",
+          "sentence": "Был — Уралтау: Урал батыр.",
+          "sentence_en": "This is the Ural range of the Ural-batyr epic.",
+          "sentences": [
+            {
+              "t": "Был — Уралтау: Урал батыр.",
+              "en": "This is the Ural range of the Ural-batyr epic.",
+              "src": "pattern"
+            },
+            {
+              "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
+              "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
           "room": "Инеү",
           "room_en": "Entrance",
           "word": "сәсән",
           "en": "storyteller",
-          "sentence": "Бында сәсән бар.",
-          "sentence_en": "There is a storyteller here.",
+          "sentence": "Бында сәсән, ҡурай һәм ут бар.",
+          "sentence_en": "Here you find: Bashkir folk poet and storyteller, kurai and fire.",
           "zoom": "gate",
           "words": [
-            "сәсән"
+            "сәсән",
+            "ҡурай",
+            "ут"
           ],
           "words_en": [
             {
               "w": "сәсән",
               "en": "Bashkir folk poet and storyteller",
               "src": "wiktionary"
+            },
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ут",
+              "en": "fire",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Бында сәсән, ҡурай һәм ут бар.",
+              "en": "Here you find: Bashkir folk poet and storyteller, kurai and fire.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында сәсән бар.",
               "en": "There is a storyteller here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Бында сәсән бар.",
+              "en": "There is a storyteller here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a fire in the evening, a storyteller with a kurai",
+          "statue": "the sesen",
+          "action": "he plays one note and begins the epic"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "аждаһа",
+            "йылан",
+            "таш"
+          ],
+          "imago": "stone serpents and dragons from the story, guarding the way",
+          "statue": "a stone dragon",
+          "action": "it opens one eye as you pass",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "аждаһа",
+          "words_en": [
+            {
+              "w": "аждаһа",
+              "en": "dragon",
+              "src": "wiktionary"
+            },
+            {
+              "w": "йылан",
+              "en": "snake/serpent",
+              "src": "palace"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            }
+          ],
+          "en": "dragon",
+          "sentence": "Бында аждаһа, йылан һәм таш бар.",
+          "sentence_en": "Here you find: dragon, snake and stone.",
+          "sentences": [
+            {
+              "t": "Бында аждаһа, йылан һәм таш бар.",
+              "en": "Here you find: dragon, snake and stone.",
+              "src": "pattern"
+            },
+            {
+              "t": "Айҙың өҫтө таш һәм саң менән ҡапланған. Уның тышҡы ҡатламы ҡабыҡ тип атала.",
+              "en": "The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Үҙәк",
           "room_en": "Centre",
           "word": "батыр",
           "en": "hero",
-          "sentence": "Бында батыр бар.",
-          "sentence_en": "There is a hero here.",
+          "sentence": "Бында батыр, ҡылыс һәм ат бар.",
+          "sentence_en": "Here you find: hero, sword and horse.",
           "zoom": "heart",
           "words": [
-            "батыр"
+            "батыр",
+            "ҡылыс",
+            "ат"
           ],
           "words_en": [
             {
               "w": "батыр",
               "en": "hero/warrior",
               "src": "palace"
+            },
+            {
+              "w": "ҡылыс",
+              "en": "sword",
+              "src": "smol"
+            },
+            {
+              "w": "ат",
+              "en": "horse",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Бында батыр, ҡылыс һәм ат бар.",
+              "en": "Here you find: hero, sword and horse.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында батыр бар.",
               "en": "There is a hero here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Был спорт төрө башлыса дуэль форматында үткәрелә, ике ҡылыссы бер-береһенә менән алыша.",
+              "en": "The sport is primarily played in a duel format, one fencer dueling another.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Бында батыр бар.",
+              "en": "There is a hero here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the hero Ural with his sword and horse",
+          "statue": "Ural-batyr",
+          "action": "he raises the sword against death itself"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "һыу",
+            "ҡул",
+            "ҡаҙан"
+          ],
+          "imago": "the spring of life: one cup of clear water",
+          "statue": "the hero's hand",
+          "action": "he pours the water out on the earth instead of drinking, so all may live",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "һыу",
+          "words_en": [
+            {
+              "w": "һыу",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ҡаҙан",
+              "en": "cauldron",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "water",
+          "sentence": "Бында һыу, ҡул һәм ҡаҙан бар.",
+          "sentence_en": "Here you find: water, hand and cauldron.",
+          "sentences": [
+            {
+              "t": "Бында һыу, ҡул һәм ҡаҙан бар.",
+              "en": "Here you find: water, hand and cauldron.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "шишмә",
           "en": "spring",
-          "sentence": "Бында шишмә бар.",
-          "sentence_en": "There is a spring here.",
+          "sentence": "Бында шишмә, халыҡ һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: spring, people and peace.",
           "zoom": "lookout",
           "words": [
-            "шишмә"
+            "шишмә",
+            "халыҡ",
+            "тыныслыҡ"
           ],
           "words_en": [
             {
               "w": "шишмә",
               "en": "spring/source/wellspring",
               "src": "palace"
+            },
+            {
+              "w": "халыҡ",
+              "en": "people/nation",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
             }
           ],
           "sentences": [
             {
+              "t": "Бында шишмә, халыҡ һәм тыныслыҡ бар.",
+              "en": "Here you find: spring, people and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Бында шишмә бар.",
               "en": "There is a spring here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.",
+              "en": "England had experienced a long period of peace after the reconquest of the Danelaw.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Бында шишмә бар.",
+              "en": "There is a spring here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the people around the fire listening to the end of the epic",
+          "statue": "the sesen",
+          "action": "he ends the story and the people sit in peace"
         }
       ]
     },
@@ -1469,17 +4267,17 @@
             },
             {
               "w": "тамашасы",
-              "en": "viewer, spectator (of television, theater etc.)",
-              "src": "wiktionary"
+              "en": "spectator",
+              "src": "FLORES+ devtest-738 (билетты)"
             }
           ],
           "en": "door",
           "sentence": "Бында ишек, билет һәм тамашасы бар.",
-          "sentence_en": "Here you find: door, ticket and viewer.",
+          "sentence_en": "Here you find: door, ticket and spectator.",
           "sentences": [
             {
               "t": "Бында ишек, билет һәм тамашасы бар.",
-              "en": "Here you find: door, ticket and viewer.",
+              "en": "Here you find: door, ticket and spectator.",
               "src": "pattern"
             },
             {
