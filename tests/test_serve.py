@@ -112,6 +112,17 @@ class OtherSitesTest(unittest.TestCase):
             req = urllib.request.Request(f"http://127.0.0.1:{port}/texts-private", headers={"Host": "evil.example"})
             with self.assertRaises(urllib.error.HTTPError):
                 urllib.request.urlopen(req, timeout=10)
+            for path in ("corpus/open/README.md", "explorer/index.html"):  # any file, with another site's Host
+                req = urllib.request.Request(f"http://127.0.0.1:{port}/{path}", headers={"Host": "evil.test"})
+                with self.assertRaises(urllib.error.HTTPError):
+                    urllib.request.urlopen(req, timeout=10)
+            for path in ("corpus/private/x.md", "app/data/tatar/texts_private.json", ".git/config",
+                         "hunt/tatar-unknown.tsv", "corpus/%70rivate/x.md"):  # private files: never as files
+                with self.assertRaises(urllib.error.HTTPError, msg=path) as cm:
+                    urllib.request.urlopen(f"http://127.0.0.1:{port}/{path}", timeout=10)
+                self.assertEqual(cm.exception.code, 404, path)
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/corpus/open/README.md", timeout=10) as r:
+                self.assertEqual(r.status, 200)
         finally:
             proc.terminate()
             proc.wait(5)
