@@ -142,12 +142,26 @@ def private_texts() -> dict:
     return out
 
 
+def same_site(headers, port: int) -> bool:
+    """Only this page may write or start jobs: the Host must be localhost on our port, any Origin must
+    match it, and the body must be JSON (a plain form or text POST from another website is refused)."""
+    ok = {f"localhost:{port}", f"127.0.0.1:{port}"}
+    if headers.get("Host", "") not in ok:
+        return False
+    origin = headers.get("Origin")
+    if origin is not None and origin not in {"http://" + h for h in ok}:
+        return False
+    return True
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):  # no line per clip in the window
         pass
 
     def do_GET(self):
-        if self.path == "/texts-private":  # private texts are read here, never baked into the page
+        if self.path == "/texts-private":
+            if not same_site(self.headers, self.server.server_address[1]):
+                return self.send_error(403)  # private texts are read here, never baked into the page
             body = json.dumps(private_texts(), ensure_ascii=False).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
@@ -160,6 +174,9 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         if self.path not in ("/pictures", "/inbox", "/corpus", "/run"):
             return self.send_error(404)
+        if not same_site(self.headers, self.server.server_address[1]) or \
+                self.headers.get("Content-Type", "").split(";")[0].strip() != "application/json":
+            return self.send_error(403, "only the BashTat page on this computer may do that")
         try:
             n = int(self.headers.get("Content-Length", 0))
             if n > (40_000_000 if self.path == "/corpus" else 200_000):  # a whole book is fine

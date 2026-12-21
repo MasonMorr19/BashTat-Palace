@@ -4,6 +4,7 @@ import subprocess
 import sys
 import time
 import unittest
+import urllib.error
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -76,6 +77,44 @@ class RunJobTest(unittest.TestCase):
     def test_every_job_bat_exists(self):
         for job, (title, bat) in serve.JOBS.items():
             self.assertTrue((ROOT / bat).exists(), bat)
+
+
+class OtherSitesTest(unittest.TestCase):
+    """Another website open in the browser must not save, start jobs or read private texts."""
+
+    def test_same_site_rule(self):
+        ok = {"Host": "localhost:8600", "Origin": "http://localhost:8600"}
+        self.assertTrue(serve.same_site(ok, 8600))
+        self.assertTrue(serve.same_site({"Host": "127.0.0.1:8600"}, 8600))
+        self.assertFalse(serve.same_site({"Host": "localhost:8600", "Origin": "https://example.com"}, 8600))
+        self.assertFalse(serve.same_site({"Host": "evil.example:8600"}, 8600))
+        self.assertFalse(serve.same_site({"Host": "localhost:8601"}, 8600))
+
+    def test_live_server_refuses_other_sites(self):
+        port = serve.free_port(8670)
+        proc = subprocess.Popen([sys.executable, str(ROOT / "tools" / "serve.py"), "--port", str(port), "--no-browser"],
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        try:
+            proc.stdout.readline()
+            url = f"http://127.0.0.1:{port}/run"
+
+            def post(headers):
+                req = urllib.request.Request(url, data=b'{"job": "nothing"}', headers=headers, method="POST")
+                try:
+                    with urllib.request.urlopen(req, timeout=10) as r:
+                        return r.status
+                except urllib.error.HTTPError as e:
+                    return e.code
+            self.assertEqual(post({"Content-Type": "text/plain", "Origin": "https://example.com"}), 403)
+            self.assertEqual(post({"Content-Type": "application/json", "Origin": "https://example.com"}), 403)
+            self.assertEqual(post({"Content-Type": "text/plain"}), 403)
+            self.assertEqual(post({"Content-Type": "application/json", "Origin": f"http://127.0.0.1:{port}"}), 400)  # reached run_job: unknown job
+            req = urllib.request.Request(f"http://127.0.0.1:{port}/texts-private", headers={"Host": "evil.example"})
+            with self.assertRaises(urllib.error.HTTPError):
+                urllib.request.urlopen(req, timeout=10)
+        finally:
+            proc.terminate()
+            proc.wait(5)
 
 
 if __name__ == "__main__":

@@ -860,6 +860,7 @@
       "If a window seems stuck and its title says Select, press Esc.</p>";
   }
   function runJob(job) {
+    if ((job === "hunt" || job === "push") && !confirm("This puts your open texts, new words and new clips on GitHub (public) when you're online. Private texts stay on this PC. Go ahead?")) return;
     fetch("/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ job: job }) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); })
       .then(function (j) { state.runmsg = "Started " + j.started + " in the window \u201c" + j.window + "\u201d."; render(); })
