@@ -184,7 +184,7 @@ class Explorer(unittest.TestCase):
         for name in ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet", "Sentence Builder",
                      "Audio Dictionary", "Review", "Net Explorer", "Cultural Context", "Truth Unveiled", "Sacred Practice",
                      "Your Journey", "Eleven Pillars", "Verb Lab", "Сәлам course", "Lectures & Books", "Verb Sheet",
-                     "Şiir ve Şarkı", "Pook places", "Example Sentences", "World TV", "Radio & podcasts", "Study files", "Settings"):
+                     "Şiir ve Şarkı", "Perches", "Example Sentences", "World TV", "Radio & podcasts", "Study files", "Settings"):
             self.assertIn(name, app)
         self.assertNotIn("LATER", app)
 

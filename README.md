@@ -129,7 +129,7 @@ It is the browser app laid out like the Streamlit app: a sidebar with the palace
 title. Because it is served from the repo folder, every clip and every picture you
 painted (`palaces/<palace>/pictures/`) shows, with no internet. On a phone-sized window
 the sidebar folds behind ☰. Rooms: Palace, Audio Dictionary, Example
-Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 📍 Pook
+Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 🦅 Perches (small places, six zoom rooms), 📍 Pook
 places (every small place, all wings), 🕊️ Peace Gate (all three Minds: тынычлык, тыныслыҡ, barış and
 Tagalog kapayapaan, each with its root, ending, a sentence, recordings and two sources;
 data in `app/data/shared/peace_gate.json`), 🕸️ Net Explorer (`web/net.html` inside the page;
@@ -357,7 +357,22 @@ In the app it sits at the top of **🕸️ BashkortNet / TatarNet / TürkNet Exp
 
 `app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
 
-## 🏡 Pook: places within a locus
+## 🦅 Perches: places within a locus (six zoom rooms)
+
+Small places are now **Perches**, where the eagle lands: any real place inside a locus, not only
+towns (an arena, a university, a restaurant). Inside, you zoom in: 🦅 **Eagle's eye** → 🚪 **Gate**
+→ 🛤️ **Path** → ❤️ **Heart** → ✋ **Close-up** → 🔭 **Lookout**, which ends on тыныслыҡ / тынычлык.
+Each room follows Diwa ng Tahanan's stairs (I To Be … VII To Intend) and has a scene to picture
+(👁️ what you see, 🗿 who is there, 🎬 what they do: the painter paints exactly this), 3–4 words
+with glosses and sources, a pattern sentence and the best real Tatoeba/FLORES+ sentence with
+its link. The recipe is in [docs/perch-recipe.md](docs/perch-recipe.md); `tools/build_perches.py`
+fills in glosses and sentences (CI `--check`, `tests/test_perches.py`). First full Perches: the
+**Ufa Arena** (Salavat Yulaev's ice) and **Bashkir State University** (Bashkort Mind) and
+**Tubatay**, Kazan's Tatar fast food with its prayer room (Tatar Mind). Older places keep their
+three rooms as Gate / Heart / Lookout until their other rooms are added. The browser room and the
+Streamlit page are both called **🦅 Perches**.
+
+### Older notes: pook
 
 Like the barangay and nayon of Diwa ng Tahanan, a **pook** is a small real place inside a locus, with three rooms: **Инеү** (entrance), **Үҙәк** (centre) and **Күренеш** (view). Each room holds one palace word and a short line, "Бында … бар." (There is … here), with 🔊. The Bashkir palace starts with 8 pook: the Salawat Yulayev Monument (Ufa), Toratau and Yuraktau (Three Shikhans), the Shulgan-Tash cave and the wild-hive forest of the Burzyan bee, the Yamantau summit and the South Ural reserve, and Iremel (Beloretsk). They are hand-kept in `app/data/bashkir/pook.json`. Facts are short, in our own words, with sources linked. Coordinates are added only where a source gives them, and those places appear as gold dots on the Map. `unsure` marks what a speaker should check. The Tatar palace has 5 pook (rooms **Керү**, **Үзәк**, **Күренеш**; line "Монда … бар."): the Kazan Kremlin and the Old Tatar Quarter under Landmarks, and Bolgar, Sviyazhsk (Зөя) and the Yelabuga hillfort under Cities & water (`app/data/tatar/pook.json`). Where a place has a history of conquest, its last room ends on a peace word. Open a wing in the browser app to see its pook.
 

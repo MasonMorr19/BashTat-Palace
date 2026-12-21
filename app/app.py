@@ -987,7 +987,7 @@ pages = [
     "📺 Tatar Mind TV",
     "📇 Verb Sheet",
     "🎶 Şiir ve Şarkı",
-    "📍 Pook places",
+    "🦅 Perches",
     "🌍 World TV",
     "📻 Radio & podcasts",
     "📥 Study files",
@@ -4121,8 +4121,10 @@ elif "Şiir ve Şarkı" in selected_page:
                 st.warning("Still to check: " + s_["unsure"])
 
 # === PAGE: POOK PLACES (Turkish Mind) ===
-elif "Pook places" in selected_page:
-    st.title("📍 Pook: real places, three rooms each")
+elif "Perches" in selected_page:
+    st.title("🦅 Perches: real places, zoom in room by room")
+    st.markdown("*🦅 Eagle's eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout (ends on a peace word). "
+                "Each room: one scene, 3–4 words, a pattern sentence and a real one.*")
     st.markdown({"turkish": "*Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "
                             "\"Burada … var.\" = \"There is … here.\"*",
                  "tatar": "*Walk in: Керү (entrance), Үзәк (centre), Күренеш (view). "
@@ -4138,13 +4140,19 @@ elif "Pook places" in selected_page:
             st.caption(loci.get(x["locus"], {}).get("display_name", x["locus"]))
             for f in x["facts"]:
                 st.markdown(f"- {f}")
-            cols = st.columns(3)
-            for c, r in zip(cols, x["rooms"]):
-                with c:
-                    show_picture(f"pk-{x['id']}-{r.get('room_en', r['room']).lower()}")
-                    st.markdown(f"**{r['room']}** · {r['room_en']}")
+            cols = st.columns(min(len(x["rooms"]), 3))
+            for i, r in enumerate(x["rooms"]):
+                with cols[i % len(cols)]:
+                    show_picture(f"pk-{x['id']}-{r.get('pic') or r.get('room_en', r['room']).lower()}")
+                    st.markdown(f"**{r['room']}** · {r['room_en']}" + (f" · *{r['stair']}*" if r.get("stair") else ""))
+                    if r.get("imago"):
+                        st.caption(f"👁️ {r['imago']} · 🗿 {r.get('statue', '')} · 🎬 {r.get('action', '')}")
+                    if r.get("words_en"):
+                        st.markdown(" · ".join(f"**{w['w']}** {w['en']}" for w in r["words_en"]))
                     st.markdown(f"<div style='font-size:1.5em'>{r['sentence']}</div>", unsafe_allow_html=True)
                     st.caption(r["sentence_en"])
+                    for s in r.get("sentences", [])[1:]:
+                        st.markdown(f"{s['t']}  \n*{s['en']}*" + (f" ([{s['src']}]({s['url']}))" if s.get("url") else ""))
                     if st.button("🔊", key=f"pook_{x['id']}_{r['room']}"):
                         play_audio(r["sentence"])
             if x.get("note"):
