@@ -438,7 +438,8 @@ def read_opt(path):
 def build():
     data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),
             "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
-            "open": {p: open_data(p) for p in CLIP_INDEX}}
+            "open": {p: open_data(p) for p in CLIP_INDEX},
+            "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json")}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from both palaces. Do not edit by hand.\n" \
