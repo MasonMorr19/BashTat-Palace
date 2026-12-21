@@ -39,6 +39,11 @@ jobs:
           python3 tools/import_words.py --check | tee inbox.txt
           { echo ""; echo "### Word inbox"; echo '```'; cat inbox.txt; echo '```'; } >> health.md
 
+      - name: Open texts match their sentences
+        run: |
+          python3 tools/corpus.py --check | tee texts.txt
+          { echo ""; echo "### Open texts"; echo '```'; cat texts.txt; echo '```'; } >> health.md
+
       - name: Tatar Mind data matches the Tatar palace
         run: |
           python3 tools/build_tatar_mind.py --check | tee tatarmind.txt

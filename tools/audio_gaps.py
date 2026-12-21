@@ -27,7 +27,7 @@ DATA = ROOT / "app" / "data"
 CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһҘҙҪҫҠҡҒғ]")
 GLOSS = re.compile(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$")
 # areas that are big and live mostly in the Dictionary: listed, but not recorded unless asked
-OPTIONAL = {"dictionary", "sentences"}
+OPTIONAL = {"dictionary", "sentences", "my texts"}  # "my texts" = whole books: hunt.bat records them
 
 
 def tidy(text: str) -> str:
@@ -117,6 +117,8 @@ def areas(palace: str) -> dict[str, list[str]]:
         a["verbs"] = verb_texts()
         a["grammar"] = grammar_texts()
     a["my words"] = [t for e in o.get("mine", []) for t in (e["w"], e.get("sentence", "")) if t]
+    a["my texts"] = [s for name in ("texts.json", "texts_private.json")
+                     for s, _ in B.read_opt(DATA / palace / name).get("sentences", [])]
     a["dictionary"] = [e[0] for e in o["entries"]]
     a["sentences"] = [s[0] for s in o["sentences"]]
     clean = {}
