@@ -117,7 +117,10 @@ class OtherSitesTest(unittest.TestCase):
                 with self.assertRaises(urllib.error.HTTPError):
                     urllib.request.urlopen(req, timeout=10)
             for path in ("corpus/private/x.md", "app/data/tatar/texts_private.json", ".git/config",
-                         "hunt/tatar-unknown.tsv", "corpus/%70rivate/x.md"):  # private files: never as files
+                         "hunt/tatar-unknown.tsv", "corpus/%70rivate/x.md", "corpus//private/x.md",
+                         "app/data/tatar/texts_private.json.", "app/data/tatar/texts_private.json%20",
+                         "app/data/tatar/texts_private.json::$DATA", "app/data/tatar/TEXTS_~1.JSO",
+                         "palaces//repaint.json"):  # private files: never as files
                 with self.assertRaises(urllib.error.HTTPError, msg=path) as cm:
                     urllib.request.urlopen(f"http://127.0.0.1:{port}/{path}", timeout=10)
                 self.assertEqual(cm.exception.code, 404, path)

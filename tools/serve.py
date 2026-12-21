@@ -143,7 +143,23 @@ def private_texts() -> dict:
     return out
 
 
-PRIVATE_PATHS = ("/corpus/private", "/hunt/", "/inbox/done", "/palaces/repaint.json")
+PRIVATE_DIRS = ("corpus/private", "hunt", "inbox/done", ".git")
+PRIVATE_NAMES = ("texts_private.json", "repaint.json")
+
+
+def private_file(local: str, raw: str, root: pathlib.Path = ROOT) -> bool:
+    """True for files the page must never get as files. Compares the real path on disk, not the URL
+    text, so other spellings (//, trailing dots or spaces, ::$DATA, 8.3 short names) are caught too."""
+    if ":" in raw or "~" in raw or "/." in raw.replace("\\", "/"):
+        return True
+    real = pathlib.Path(os.path.realpath(local)).resolve()
+    base = root.resolve()
+    if real != base and base not in real.parents:
+        return True
+    rel = real.relative_to(base).as_posix().lower().rstrip(". ")
+    if any(rel == d or rel.startswith(d + "/") for d in PRIVATE_DIRS):
+        return True
+    return rel.rsplit("/", 1)[-1].rstrip(". ") in PRIVATE_NAMES or rel.endswith("texts_private.json")
 
 
 def same_site(headers, port: int) -> bool:
@@ -167,8 +183,8 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         if not same_site(self.headers, self.server.server_address[1]):
             self.send_error(403)
             return True
-        path = urllib.parse.unquote(self.path.split("?")[0].split("#")[0]).replace("\\", "/").lower()
-        if path.startswith(PRIVATE_PATHS) or "/." in path or path.endswith("texts_private.json"):
+        raw = urllib.parse.unquote(self.path.split("?")[0].split("#")[0])
+        if private_file(self.translate_path(self.path), raw):
             self.send_error(404)
             return True
         return False
