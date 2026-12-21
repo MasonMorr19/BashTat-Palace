@@ -305,3 +305,9 @@ blockquote { border-left:4px solid #d6d9e0; margin:10px 0; padding:4px 14px; col
 .pickpic.on { border-color: #d4a017; }
 .pnote { width: 100%; margin-top: 6px; }
 #pq { width: min(520px, 100%); }
+
+/* ➕ Add word */
+.awform { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 16px; }
+.awform p { grid-column: 1 / -1; margin: 4px 0 0; }
+.awf { display: flex; flex-direction: column; font-size: 14px; gap: 3px; }
+.awf input, .awf select { font-size: 17px; padding: 6px 8px; border-radius: 8px; border: 1px solid #bbb; }

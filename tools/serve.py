@@ -67,18 +67,43 @@ def save_pictures(req: dict, root: pathlib.Path = ROOT) -> dict:
     return done
 
 
+INBOX_COLS = ["word", "english", "place", "room", "sentence", "sentence_english", "source"]
+
+
+def save_inbox(req: dict, root: pathlib.Path = ROOT) -> dict:
+    """➕ Add word: append rows to inbox/<palace>.tsv. {"rows": [{"palace", "word", "english", ...}]}"""
+    saved = 0
+    for r in req.get("rows") or []:
+        pal = str(r.get("palace", ""))
+        if pal not in ("bashkir", "tatar", "turkish"):
+            raise ValueError(f"bad palace {pal!r}")
+        cells = [" ".join(str(r.get(c, "") or "").split())[:300] for c in INBOX_COLS]
+        if not cells[0] or not cells[1]:
+            raise ValueError("a word and its English meaning are needed")
+        f = root / "inbox" / f"{pal}.tsv"
+        f.parent.mkdir(exist_ok=True)
+        new = not f.is_file() or not f.read_text(encoding="utf-8-sig").strip()
+        with f.open("a", encoding="utf-8", newline="") as out:
+            if new:
+                out.write("\t".join(INBOX_COLS) + "\n")
+            out.write("\t".join(cells) + "\n")
+        saved += 1
+    return {"saved": saved}
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):  # no line per clip in the window
         pass
 
     def do_POST(self):
-        if self.path != "/pictures":
+        if self.path not in ("/pictures", "/inbox"):
             return self.send_error(404)
         try:
             n = int(self.headers.get("Content-Length", 0))
             if n > 200_000:
                 raise ValueError("too big")
-            out, code = save_pictures(json.loads(self.rfile.read(n) or b"{}")), 200
+            req = json.loads(self.rfile.read(n) or b"{}")
+            out, code = (save_pictures(req) if self.path == "/pictures" else save_inbox(req)), 200
         except (ValueError, json.JSONDecodeError) as e:
             out, code = {"error": str(e)}, 400
         body = json.dumps(out).encode("utf-8")
