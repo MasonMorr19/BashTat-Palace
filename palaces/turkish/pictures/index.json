@@ -8,6 +8,48 @@
   "seed": 202182925,
   "title": "Ağrı Dağı · Merkez"
  },
+ "turkish-pk-agri_dagi-close": {
+  "made": "2026-12-20 18:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mount Ararat, Türkiye, a handful of snow from the top, your own hand, you watch it melt",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 61773191,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ağrı Dağı · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mount Ararat, Türkiye, a handful of snow from the top, your own hand, you watch it melt",
+    "seed": 61773191,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-agri_dagi-eagle": {
+  "made": "2026-12-20 18:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mount Ararat, Türkiye, a giant snow mountain rising alone over the plain, a golden eagle beside the peak, it cannot fly as high as the summit",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 128350335,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ağrı Dağı · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mount Ararat, Türkiye, a giant snow mountain rising alone over the plain, a golden eagle beside the peak, it cannot fly as high as the summit",
+    "seed": 128350335,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-agri_dagi-entrance": {
   "made": "2026-12-20 05:46",
   "painter": "stabilityai/sd-turbo",
@@ -16,6 +58,27 @@
   "seconds": 29,
   "seed": 619732581,
   "title": "Ağrı Dağı · Giriş"
+ },
+ "turkish-pk-agri_dagi-path": {
+  "made": "2026-12-20 18:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mount Ararat, Türkiye, rock and wind and snow on the slopes, the wind, it pushes against you",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1465404864,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ağrı Dağı · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mount Ararat, Türkiye, rock and wind and snow on the slopes, the wind, it pushes against you",
+    "seed": 1465404864,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-agri_dagi-view": {
   "made": "2026-12-20 05:47",
@@ -35,6 +98,48 @@
   "seed": 1892413904,
   "title": "İshak Paşa Sarayı · Merkez"
  },
+ "turkish-pk-agri_ishak_pasa-close": {
+  "made": "2026-12-20 19:05",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İshak Paşa Palace, Türkiye, a carpet and a glass of tea, your own hand, you accept the tea with thanks",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1528400573,
+  "shown": 1,
+  "steps": 1,
+  "title": "İshak Paşa Sarayı · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:05",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İshak Paşa Palace, Türkiye, a carpet and a glass of tea, your own hand, you accept the tea with thanks",
+    "seed": 1528400573,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-agri_ishak_pasa-eagle": {
+  "made": "2026-12-20 19:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İshak Paşa Palace, Türkiye, a palace on a rocky hill below Mount Ararat, a golden eagle over the palace, it lands on the dome",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1381525888,
+  "shown": 1,
+  "steps": 1,
+  "title": "İshak Paşa Sarayı · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:03",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İshak Paşa Palace, Türkiye, a palace on a rocky hill below Mount Ararat, a golden eagle over the palace, it lands on the dome",
+    "seed": 1381525888,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-agri_ishak_pasa-entrance": {
   "made": "2026-12-20 05:56",
   "painter": "stabilityai/sd-turbo",
@@ -43,6 +148,27 @@
   "seconds": 29,
   "seed": 8028427,
   "title": "İshak Paşa Sarayı · Giriş"
+ },
+ "turkish-pk-agri_ishak_pasa-path": {
+  "made": "2026-12-20 19:04",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İshak Paşa Palace, Türkiye, a courtyard, columns, windows over the plain, a servant with a tray, he carries tea to the guests",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1708631210,
+  "shown": 1,
+  "steps": 1,
+  "title": "İshak Paşa Sarayı · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:04",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İshak Paşa Palace, Türkiye, a courtyard, columns, windows over the plain, a servant with a tray, he carries tea to the guests",
+    "seed": 1708631210,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-agri_ishak_pasa-view": {
   "made": "2026-12-20 05:57",
@@ -74,6 +200,48 @@
    }
   ]
  },
+ "turkish-pk-aksehir_nasreddin-close": {
+  "made": "2026-12-20 19:23",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the Hodja's big turban, your own hand, you try on the turban",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1770929678,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:23",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the Hodja's big turban, your own hand, you try on the turban",
+    "seed": 1770929678,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-aksehir_nasreddin-eagle": {
+  "made": "2026-12-20 19:21",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the small town of Akşehir by a lake, where Nasreddin Hodja lived, a golden eagle over the town, it sees a man riding a donkey backwards",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 977785066,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:21",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the small town of Akşehir by a lake, where Nasreddin Hodja lived, a golden eagle over the town, it sees a man riding a donkey backwards",
+    "seed": 977785066,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-aksehir_nasreddin-entrance": {
   "made": "2026-12-20 08:09",
   "painter": "stabilityai/sd-turbo",
@@ -90,6 +258,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "Nasreddin Hodja's Akşehir, entrance view, There is a turban here",
     "seed": 1424859153,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-aksehir_nasreddin-path": {
+  "made": "2026-12-20 19:22",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, Türkiye, a street market, a merchant, he laughs at the Hodja's joke",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 95110642,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:22",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, Türkiye, a street market, a merchant, he laughs at the Hodja's joke",
+    "seed": 95110642,
     "steps": 1,
     "v": 1
    }
@@ -125,6 +314,48 @@
   "seed": 887222750,
   "title": "Anıtkabir · Merkez"
  },
+ "turkish-pk-ankara_anitkabir-close": {
+  "made": "2026-12-20 18:27",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Anıtkabir, Türkiye, a word carved in the marble, your own finger, you follow the carved letters",
+  "reroll": 0,
+  "seconds": 61,
+  "seed": 63681964,
+  "shown": 1,
+  "steps": 1,
+  "title": "Anıtkabir · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:27",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Anıtkabir, Türkiye, a word carved in the marble, your own finger, you follow the carved letters",
+    "seed": 63681964,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-ankara_anitkabir-eagle": {
+  "made": "2026-12-20 18:25",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Anıtkabir, Türkiye, a hill above Ankara with a huge stone monument, a golden eagle over the hill, it circles the columns slowly",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 1229181632,
+  "shown": 1,
+  "steps": 1,
+  "title": "Anıtkabir · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:25",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Anıtkabir, Türkiye, a hill above Ankara with a huge stone monument, a golden eagle over the hill, it circles the columns slowly",
+    "seed": 1229181632,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-ankara_anitkabir-entrance": {
   "made": "2026-12-20 05:30",
   "painter": "stabilityai/sd-turbo",
@@ -133,6 +364,27 @@
   "seconds": 29,
   "seed": 902401046,
   "title": "Anıtkabir · Giriş"
+ },
+ "turkish-pk-ankara_anitkabir-path": {
+  "made": "2026-12-20 18:26",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Anıtkabir, Türkiye, trees along the road, statues of people, a flag moving, a schoolgirl with a flag, she walks slowly with her class",
+  "reroll": 0,
+  "seconds": 57,
+  "seed": 1597752779,
+  "shown": 1,
+  "steps": 1,
+  "title": "Anıtkabir · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:26",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Anıtkabir, Türkiye, trees along the road, statues of people, a flag moving, a schoolgirl with a flag, she walks slowly with her class",
+    "seed": 1597752779,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-ankara_anitkabir-view": {
   "made": "2026-12-20 05:31",
@@ -152,6 +404,48 @@
   "seed": 618576336,
   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Merkez"
  },
+ "turkish-pk-ankara_haci_bayram-close": {
+  "made": "2026-12-20 19:03",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, one carved letter in the stone, your own finger, you trace a letter two thousand years old",
+  "reroll": 0,
+  "seconds": 38,
+  "seed": 513521106,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hacı Bayram Camii ve Augustus Tapınağı · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:03",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, one carved letter in the stone, your own finger, you trace a letter two thousand years old",
+    "seed": 513521106,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-ankara_haci_bayram-eagle": {
+  "made": "2026-12-20 19:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, a mosque and a Roman temple side by side on a hill in old Ankara, a golden eagle over both, it sees two times in one place",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 439462662,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hacı Bayram Camii ve Augustus Tapınağı · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:02",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, a mosque and a Roman temple side by side on a hill in old Ankara, a golden eagle over both, it sees two times in one place",
+    "seed": 439462662,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-ankara_haci_bayram-entrance": {
   "made": "2026-12-20 05:55",
   "painter": "stabilityai/sd-turbo",
@@ -160,6 +454,27 @@
   "seconds": 29,
   "seed": 190159519,
   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Giriş"
+ },
+ "turkish-pk-ankara_haci_bayram-path": {
+  "made": "2026-12-20 19:02",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, old stones and columns of the temple, a student with a notebook, he copies the old Latin",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1942727896,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hacı Bayram Camii ve Augustus Tapınağı · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:02",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, old stones and columns of the temple, a student with a notebook, he copies the old Latin",
+    "seed": 1942727896,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-ankara_haci_bayram-view": {
   "made": "2026-12-20 05:56",
@@ -179,6 +494,48 @@
   "seed": 1477383758,
   "title": "Hasankeyf · Merkez"
  },
+ "turkish-pk-batman_hasankeyf-close": {
+  "made": "2026-12-20 18:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hasankeyf on the Tigris, Türkiye, a stone from the old town, wet from the river, your own hand, you keep it as a memory",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1728531215,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hasankeyf · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:47",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hasankeyf on the Tigris, Türkiye, a stone from the old town, wet from the river, your own hand, you keep it as a memory",
+    "seed": 1728531215,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-batman_hasankeyf-eagle": {
+  "made": "2026-12-20 18:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hasankeyf on the Tigris, Türkiye, an old town in cliffs above the Tigris, a golden eagle over the river, it follows the water",
+  "reroll": 0,
+  "seconds": 42,
+  "seed": 1837661873,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hasankeyf · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:45",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hasankeyf on the Tigris, Türkiye, an old town in cliffs above the Tigris, a golden eagle over the river, it follows the water",
+    "seed": 1837661873,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-batman_hasankeyf-entrance": {
   "made": "2026-12-20 05:42",
   "painter": "stabilityai/sd-turbo",
@@ -187,6 +544,27 @@
   "seconds": 29,
   "seed": 1147744300,
   "title": "Hasankeyf · Giriş"
+ },
+ "turkish-pk-batman_hasankeyf-path": {
+  "made": "2026-12-20 18:46",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hasankeyf on the Tigris, Türkiye, a boat on the river and the pillars of an old bridge, a boatman, he rows between the pillars",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1874299489,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hasankeyf · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:46",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hasankeyf on the Tigris, Türkiye, a boat on the river and the pillars of an old bridge, a boatman, he rows between the pillars",
+    "seed": 1874299489,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-batman_hasankeyf-view": {
   "made": "2026-12-20 05:43",
@@ -206,6 +584,48 @@
   "seed": 1093062688,
   "title": "Bursa ve Cumalıkızık · Merkez"
  },
+ "turkish-pk-bursa_cumalikizik-close": {
+  "made": "2026-12-20 18:30",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bursa and Cumalıkızık, Türkiye, one silk thread in your fingers, your own hand, you pull it and it does not break",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 497134420,
+  "shown": 1,
+  "steps": 1,
+  "title": "Bursa ve Cumalıkızık · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:30",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bursa and Cumalıkızık, Türkiye, one silk thread in your fingers, your own hand, you pull it and it does not break",
+    "seed": 497134420,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_cumalikizik-eagle": {
+  "made": "2026-12-20 18:29",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bursa and Cumalıkızık, Türkiye, Bursa at the foot of Uludağ, and a village of old houses above it, a golden eagle over the mountain, it lands on a village roof",
+  "reroll": 0,
+  "seconds": 66,
+  "seed": 208095632,
+  "shown": 1,
+  "steps": 1,
+  "title": "Bursa ve Cumalıkızık · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:29",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bursa and Cumalıkızık, Türkiye, Bursa at the foot of Uludağ, and a village of old houses above it, a golden eagle over the mountain, it lands on a village roof",
+    "seed": 208095632,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_cumalikizik-entrance": {
   "made": "2026-12-20 05:31",
   "painter": "stabilityai/sd-turbo",
@@ -214,6 +634,27 @@
   "seconds": 29,
   "seed": 661328345,
   "title": "Bursa ve Cumalıkızık · Giriş"
+ },
+ "turkish-pk-bursa_cumalikizik-path": {
+  "made": "2026-12-20 18:29",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bursa and Cumalıkızık, Türkiye, Ottoman houses with purple and yellow walls, windows over the street, a cat on a window, it watches you from above",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 1395802356,
+  "shown": 1,
+  "steps": 1,
+  "title": "Bursa ve Cumalıkızık · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:29",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bursa and Cumalıkızık, Türkiye, Ottoman houses with purple and yellow walls, windows over the street, a cat on a window, it watches you from above",
+    "seed": 1395802356,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-bursa_cumalikizik-view": {
   "made": "2026-12-20 05:32",
@@ -245,6 +686,48 @@
    }
   ]
  },
+ "turkish-pk-bursa_iznik-close": {
+  "made": "2026-12-20 19:16",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, Türkiye, a finished tile, blue and red, your own hand, you feel its smooth glaze",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 199153489,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:16",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, Türkiye, a finished tile, blue and red, your own hand, you feel its smooth glaze",
+    "seed": 199153489,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_iznik-eagle": {
+  "made": "2026-12-20 19:14",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, Türkiye, a small town by a lake famous for its tiles, a golden eagle over the lake, it lands on a kiln chimney",
+  "reroll": 0,
+  "seconds": 38,
+  "seed": 132613350,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:14",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, Türkiye, a small town by a lake famous for its tiles, a golden eagle over the lake, it lands on a kiln chimney",
+    "seed": 132613350,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_iznik-entrance": {
   "made": "2026-12-20 08:02",
   "painter": "stabilityai/sd-turbo",
@@ -261,6 +744,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "An İznik tile kiln, entrance view, There is a clay here",
     "seed": 1307951782,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_iznik-path": {
+  "made": "2026-12-20 19:15",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, Türkiye, clay, paints and brushes on a table, the painter, she paints a tulip in blue",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1832055131,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:15",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, Türkiye, clay, paints and brushes on a table, the painter, she paints a tulip in blue",
+    "seed": 1832055131,
     "steps": 1,
     "v": 1
    }
@@ -308,6 +812,48 @@
    }
   ]
  },
+ "turkish-pk-bursa_karagoz-close": {
+  "made": "2026-12-20 19:17",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, Türkiye, a leather puppet with bright colours, your own hand, you move the puppet's arm",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1459566,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:17",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, Türkiye, a leather puppet with bright colours, your own hand, you move the puppet's arm",
+    "seed": 1459566,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_karagoz-eagle": {
+  "made": "2026-12-20 19:16",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, Türkiye, an old theatre in Bursa, children waiting, a golden eagle on the roof, it hears laughter inside",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1413128817,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:16",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, Türkiye, an old theatre in Bursa, children waiting, a golden eagle on the roof, it hears laughter inside",
+    "seed": 1413128817,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_karagoz-entrance": {
   "made": "2026-12-20 08:04",
   "painter": "stabilityai/sd-turbo",
@@ -324,6 +870,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "The Karagöz shadow theatre, entrance view, There is a screen here",
     "seed": 167563845,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_karagoz-path": {
+  "made": "2026-12-20 19:17",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, Türkiye, a light behind a white screen, shadows moving, the puppeteer, he holds two puppets on sticks",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1284991072,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:17",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, Türkiye, a light behind a white screen, shadows moving, the puppeteer, he holds two puppets on sticks",
+    "seed": 1284991072,
     "steps": 1,
     "v": 1
    }
@@ -359,6 +926,48 @@
   "seed": 289049731,
   "title": "Ulu Cami · Merkez"
  },
+ "turkish-pk-bursa_ulu_cami-close": {
+  "made": "2026-12-20 18:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Grand Mosque of Bursa, Türkiye, a reed pen and a line of writing, your own hand, you draw one letter slowly",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 424979941,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ulu Cami · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Grand Mosque of Bursa, Türkiye, a reed pen and a line of writing, your own hand, you draw one letter slowly",
+    "seed": 424979941,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_ulu_cami-eagle": {
+  "made": "2026-12-20 18:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Grand Mosque of Bursa, Türkiye, a mosque with twenty small domes in the old centre of Bursa, a golden eagle over the domes, it counts them: twenty",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 862787908,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ulu Cami · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Grand Mosque of Bursa, Türkiye, a mosque with twenty small domes in the old centre of Bursa, a golden eagle over the domes, it counts them: twenty",
+    "seed": 862787908,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_ulu_cami-entrance": {
   "made": "2026-12-20 05:50",
   "painter": "stabilityai/sd-turbo",
@@ -367,6 +976,27 @@
   "seconds": 29,
   "seed": 908546330,
   "title": "Ulu Cami · Giriş"
+ },
+ "turkish-pk-bursa_ulu_cami-path": {
+  "made": "2026-12-20 18:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Grand Mosque of Bursa, Türkiye, columns covered with big letters, carpets on the floor, a child reading the walls, she spells out a word",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 468446829,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ulu Cami · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Grand Mosque of Bursa, Türkiye, columns covered with big letters, carpets on the floor, a child reading the walls, she spells out a word",
+    "seed": 468446829,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-bursa_ulu_cami-view": {
   "made": "2026-12-20 05:51",
@@ -386,6 +1016,48 @@
   "seed": 219759156,
   "title": "Konuralp (Prusias ad Hypium) · Merkez"
  },
+ "turkish-pk-duzce_konuralp-close": {
+  "made": "2026-12-20 18:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a marble statue in the museum, your own hand, you nearly touch the stone face",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1972722297,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konuralp (Prusias ad Hypium) · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:50",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a marble statue in the museum, your own hand, you nearly touch the stone face",
+    "seed": 1972722297,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-duzce_konuralp-eagle": {
+  "made": "2026-12-20 18:49",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a small town on the ruins of a Roman city, green hills around, a golden eagle over the hills, it finds the shape of an old theatre in the grass",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 973742947,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konuralp (Prusias ad Hypium) · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:49",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a small town on the ruins of a Roman city, green hills around, a golden eagle over the hills, it finds the shape of an old theatre in the grass",
+    "seed": 973742947,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-duzce_konuralp-entrance": {
   "made": "2026-12-20 05:44",
   "painter": "stabilityai/sd-turbo",
@@ -394,6 +1066,27 @@
   "seconds": 29,
   "seed": 1275912188,
   "title": "Konuralp (Prusias ad Hypium) · Giriş"
+ },
+ "turkish-pk-duzce_konuralp-path": {
+  "made": "2026-12-20 18:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Konuralp, the Roman city of Düzce, Türkiye, stones and columns along a Roman road, a schoolboy, he jumps from stone to stone",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1979259599,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konuralp (Prusias ad Hypium) · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:50",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Konuralp, the Roman city of Düzce, Türkiye, stones and columns along a Roman road, a schoolboy, he jumps from stone to stone",
+    "seed": 1979259599,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-duzce_konuralp-view": {
   "made": "2026-12-20 05:45",
@@ -413,6 +1106,48 @@
   "seed": 331609076,
   "title": "Ayasofya · Merkez"
  },
+ "turkish-pk-istanbul_ayasofya-close": {
+  "made": "2026-12-20 18:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia, Türkiye, a mosaic in gold, an old stone floor, your own hand, you touch the marble worn smooth by many feet",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1607260177,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ayasofya · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia, Türkiye, a mosaic in gold, an old stone floor, your own hand, you touch the marble worn smooth by many feet",
+    "seed": 1607260177,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_ayasofya-eagle": {
+  "made": "2026-12-20 18:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia, Türkiye, a huge dome and four minarets by the sea, a golden eagle above the great dome, it circles in the light",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1381962109,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ayasofya · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia, Türkiye, a huge dome and four minarets by the sea, a golden eagle above the great dome, it circles in the light",
+    "seed": 1381962109,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_ayasofya-entrance": {
   "made": "2026-12-20 05:47",
   "painter": "stabilityai/sd-turbo",
@@ -421,6 +1156,27 @@
   "seconds": 29,
   "seed": 1512100689,
   "title": "Ayasofya · Giriş"
+ },
+ "turkish-pk-istanbul_ayasofya-path": {
+  "made": "2026-12-20 18:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia, Türkiye, marble columns and high windows, a guide, he points up at the dome",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1445912806,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ayasofya · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia, Türkiye, marble columns and high windows, a guide, he points up at the dome",
+    "seed": 1445912806,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-istanbul_ayasofya-view": {
   "made": "2026-12-20 05:48",
@@ -452,6 +1208,48 @@
    }
   ]
  },
+ "turkish-pk-istanbul_ebru-close": {
+  "made": "2026-12-20 19:12",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, Türkiye, a single drop of paint on the water, your own hand, you drop the colour and watch it spread",
+  "reroll": 0,
+  "seconds": 39,
+  "seed": 136864748,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:12",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, Türkiye, a single drop of paint on the water, your own hand, you drop the colour and watch it spread",
+    "seed": 136864748,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_ebru-eagle": {
+  "made": "2026-12-20 19:11",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, Türkiye, a small studio in an old Istanbul street, a golden eagle on the windowsill, it watches the colours swirl",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1574887666,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:11",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, Türkiye, a small studio in an old Istanbul street, a golden eagle on the windowsill, it watches the colours swirl",
+    "seed": 1574887666,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_ebru-entrance": {
   "made": "2026-12-20 07:59",
   "painter": "stabilityai/sd-turbo",
@@ -468,6 +1266,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "An ebru studio, entrance view, There is a drop here",
     "seed": 1065327827,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_ebru-path": {
+  "made": "2026-12-20 19:11",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, Türkiye, paints, brushes and water, the apprentice, he shakes paint from the brush",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 409676225,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:11",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, Türkiye, paints, brushes and water, the apprentice, he shakes paint from the brush",
+    "seed": 409676225,
     "steps": 1,
     "v": 1
    }
@@ -503,6 +1322,48 @@
   "seed": 904463866,
   "title": "İstanbul'un Tarihi Alanları · Merkez"
  },
+ "turkish-pk-istanbul_historic-close": {
+  "made": "2026-12-20 18:25",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Historic Areas of Istanbul, Türkiye, a worn stone of the old walls, your own hand, you touch stone that has seen empires",
+  "reroll": 0,
+  "seconds": 49,
+  "seed": 1279053896,
+  "shown": 1,
+  "steps": 1,
+  "title": "İstanbul'un Tarihi Alanları · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:25",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Historic Areas of Istanbul, Türkiye, a worn stone of the old walls, your own hand, you touch stone that has seen empires",
+    "seed": 1279053896,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_historic-eagle": {
+  "made": "2026-12-20 18:23",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Historic Areas of Istanbul, Türkiye, the old city on its peninsula between two seas, domes and minarets everywhere, a golden eagle over the Bosphorus, it glides from Asia to Europe in one breath",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 196948148,
+  "shown": 1,
+  "steps": 1,
+  "title": "İstanbul'un Tarihi Alanları · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:23",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Historic Areas of Istanbul, Türkiye, the old city on its peninsula between two seas, domes and minarets everywhere, a golden eagle over the Bosphorus, it glides from Asia to Europe in one breath",
+    "seed": 196948148,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_historic-entrance": {
   "made": "2026-12-20 05:28",
   "painter": "stabilityai/sd-turbo",
@@ -511,6 +1372,27 @@
   "seconds": 29,
   "seed": 78849321,
   "title": "İstanbul'un Tarihi Alanları · Giriş"
+ },
+ "turkish-pk-istanbul_historic-path": {
+  "made": "2026-12-20 18:24",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Historic Areas of Istanbul, Türkiye, a covered bazaar, ferries and gulls on the water, a ferry captain, he sounds the horn as the ferry leaves",
+  "reroll": 0,
+  "seconds": 52,
+  "seed": 241799161,
+  "shown": 1,
+  "steps": 1,
+  "title": "İstanbul'un Tarihi Alanları · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:24",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Historic Areas of Istanbul, Türkiye, a covered bazaar, ferries and gulls on the water, a ferry captain, he sounds the horn as the ferry leaves",
+    "seed": 241799161,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-istanbul_historic-view": {
   "made": "2026-12-20 05:29",
@@ -542,6 +1424,48 @@
    }
   ]
  },
+ "turkish-pk-istanbul_kahvehane-close": {
+  "made": "2026-12-20 19:14",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, Türkiye, a small cup and its saucer, your own hand, you turn the cup upside down to read the grounds",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 113365282,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:14",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, Türkiye, a small cup and its saucer, your own hand, you turn the cup upside down to read the grounds",
+    "seed": 113365282,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_kahvehane-eagle": {
+  "made": "2026-12-20 19:13",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, Türkiye, an old coffeehouse on a busy Istanbul square, a golden eagle on the awning, it smells the coffee",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1000034615,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:13",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, Türkiye, an old coffeehouse on a busy Istanbul square, a golden eagle on the awning, it smells the coffee",
+    "seed": 1000034615,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_kahvehane-entrance": {
   "made": "2026-12-20 08:01",
   "painter": "stabilityai/sd-turbo",
@@ -558,6 +1482,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "A coffeehouse, entrance view, There is a coffee pot here",
     "seed": 582002365,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_kahvehane-path": {
+  "made": "2026-12-20 19:13",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, Türkiye, chairs, tables, men playing backgammon, two old friends, they argue happily over the game",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1280036748,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:13",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, Türkiye, chairs, tables, men playing backgammon, two old friends, they argue happily over the game",
+    "seed": 1280036748,
     "steps": 1,
     "v": 1
    }
@@ -593,6 +1538,48 @@
   "seed": 561432967,
   "title": "Süleymaniye Camii · Merkez"
  },
+ "turkish-pk-istanbul_suleymaniye-close": {
+  "made": "2026-12-20 18:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Süleymaniye Mosque, Türkiye, a carpet's pattern and water drops, your own hand, you feel the soft wool",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 77698803,
+  "shown": 1,
+  "steps": 1,
+  "title": "Süleymaniye Camii · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Süleymaniye Mosque, Türkiye, a carpet's pattern and water drops, your own hand, you feel the soft wool",
+    "seed": 77698803,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-istanbul_suleymaniye-eagle": {
+  "made": "2026-12-20 18:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Süleymaniye Mosque, Türkiye, a great mosque on a hill above the Golden Horn, a golden eagle over the four minarets, it lands on the top of one",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1681124006,
+  "shown": 1,
+  "steps": 1,
+  "title": "Süleymaniye Camii · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Süleymaniye Mosque, Türkiye, a great mosque on a hill above the Golden Horn, a golden eagle over the four minarets, it lands on the top of one",
+    "seed": 1681124006,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_suleymaniye-entrance": {
   "made": "2026-12-20 05:49",
   "painter": "stabilityai/sd-turbo",
@@ -601,6 +1588,27 @@
   "seconds": 29,
   "seed": 528968337,
   "title": "Süleymaniye Camii · Giriş"
+ },
+ "turkish-pk-istanbul_suleymaniye-path": {
+  "made": "2026-12-20 18:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Süleymaniye Mosque, Türkiye, a garden with trees and the tomb of Sinan the architect, Mimar Sinan, he measures the garden with his eyes",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 146578631,
+  "shown": 1,
+  "steps": 1,
+  "title": "Süleymaniye Camii · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Süleymaniye Mosque, Türkiye, a garden with trees and the tomb of Sinan the architect, Mimar Sinan, he measures the garden with his eyes",
+    "seed": 146578631,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-istanbul_suleymaniye-view": {
   "made": "2026-12-20 05:50",
@@ -620,6 +1628,48 @@
   "seed": 1739267891,
   "title": "Konak Saat Kulesi · Merkez"
  },
+ "turkish-pk-izmir_clock_tower-close": {
+  "made": "2026-12-20 18:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmir Clock Tower, Türkiye, a small cup of tea and a pocket watch, your own hand, you check the time against the tower",
+  "reroll": 0,
+  "seconds": 43,
+  "seed": 112801786,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konak Saat Kulesi · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmir Clock Tower, Türkiye, a small cup of tea and a pocket watch, your own hand, you check the time against the tower",
+    "seed": 112801786,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-izmir_clock_tower-eagle": {
+  "made": "2026-12-20 18:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmir Clock Tower, Türkiye, İzmir on its bay, and a small white clock tower on the square, a golden eagle over the bay, it lands on top of the clock",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 181382012,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konak Saat Kulesi · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmir Clock Tower, Türkiye, İzmir on its bay, and a small white clock tower on the square, a golden eagle over the bay, it lands on top of the clock",
+    "seed": 181382012,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-izmir_clock_tower-entrance": {
   "made": "2026-12-20 05:39",
   "painter": "stabilityai/sd-turbo",
@@ -628,6 +1678,27 @@
   "seconds": 30,
   "seed": 295398932,
   "title": "Konak Saat Kulesi · Giriş"
+ },
+ "turkish-pk-izmir_clock_tower-path": {
+  "made": "2026-12-20 18:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmir Clock Tower, Türkiye, the old bazaar, narrow streets, pigeons, a girl feeding pigeons, they fly up all at once",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 84883697,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konak Saat Kulesi · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmir Clock Tower, Türkiye, the old bazaar, narrow streets, pigeons, a girl feeding pigeons, they fly up all at once",
+    "seed": 84883697,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-izmir_clock_tower-view": {
   "made": "2026-12-20 05:40",
@@ -647,6 +1718,48 @@
   "seed": 372610335,
   "title": "Sen Polikarp Kilisesi · Merkez"
  },
+ "turkish-pk-izmir_st_polycarp-close": {
+  "made": "2026-12-20 18:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Church of St. Polycarp, Türkiye, a candle and a prayer book, your own hand, you light a candle for someone you love",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 297467835,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sen Polikarp Kilisesi · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:59",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Church of St. Polycarp, Türkiye, a candle and a prayer book, your own hand, you light a candle for someone you love",
+    "seed": 297467835,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-izmir_st_polycarp-eagle": {
+  "made": "2026-12-20 18:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Church of St. Polycarp, Türkiye, the oldest church in İzmir, behind a quiet wall in the city, a golden eagle over the roof, it lands by the bell",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1939652133,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sen Polikarp Kilisesi · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Church of St. Polycarp, Türkiye, the oldest church in İzmir, behind a quiet wall in the city, a golden eagle over the roof, it lands by the bell",
+    "seed": 1939652133,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-izmir_st_polycarp-entrance": {
   "made": "2026-12-20 05:52",
   "painter": "stabilityai/sd-turbo",
@@ -655,6 +1768,27 @@
   "seconds": 29,
   "seed": 1887649174,
   "title": "Sen Polikarp Kilisesi · Giriş"
+ },
+ "turkish-pk-izmir_st_polycarp-path": {
+  "made": "2026-12-20 18:59",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Church of St. Polycarp, Türkiye, painted walls with old pictures, candles burning, a painter's picture of St Polycarp, it glows in the candlelight",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1794654907,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sen Polikarp Kilisesi · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:59",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Church of St. Polycarp, Türkiye, painted walls with old pictures, candles burning, a painter's picture of St Polycarp, it glows in the candlelight",
+    "seed": 1794654907,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-izmir_st_polycarp-view": {
   "made": "2026-12-20 05:53",
@@ -674,6 +1808,48 @@
   "seed": 62811632,
   "title": "Kazan Kremlini · Merkez"
  },
+ "turkish-pk-kazan_bridge-close": {
+  "made": "2026-12-20 18:36",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Türkiye, a dictionary and a pencil, your own hand, you write a Turkish word and its Tatar twin",
+  "reroll": 0,
+  "seconds": 57,
+  "seed": 268408916,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kazan Kremlini · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:36",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Türkiye, a dictionary and a pencil, your own hand, you write a Turkish word and its Tatar twin",
+    "seed": 268408916,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kazan_bridge-eagle": {
+  "made": "2026-12-20 18:34",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Türkiye, Kazan's white kremlin on the Volga, the city where Turkish and Tatar meet, a golden eagle from Anatolia, it flies north and lands on the Kazan walls",
+  "reroll": 0,
+  "seconds": 56,
+  "seed": 366354980,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kazan Kremlini · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:34",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Türkiye, Kazan's white kremlin on the Volga, the city where Turkish and Tatar meet, a golden eagle from Anatolia, it flies north and lands on the Kazan walls",
+    "seed": 366354980,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kazan_bridge-entrance": {
   "made": "2026-12-20 05:34",
   "painter": "stabilityai/sd-turbo",
@@ -682,6 +1858,27 @@
   "seconds": 29,
   "seed": 1612478934,
   "title": "Kazan Kremlini · Giriş"
+ },
+ "turkish-pk-kazan_bridge-path": {
+  "made": "2026-12-20 18:35",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Türkiye, a street with a mosque and a church side by side, two neighbours, they wave to each other across the street",
+  "reroll": 0,
+  "seconds": 57,
+  "seed": 1691539127,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kazan Kremlini · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:35",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Türkiye, a street with a mosque and a church side by side, two neighbours, they wave to each other across the street",
+    "seed": 1691539127,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-kazan_bridge-view": {
   "made": "2026-12-20 05:35",
@@ -701,6 +1898,48 @@
   "seed": 374076347,
   "title": "Kul Şerif Camii ve Müjde Katedrali · Merkez"
  },
+ "turkish-pk-kazan_kul_sharif-close": {
+  "made": "2026-12-20 19:08",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a candle and a carpet, your own hand, you light a candle and sit on the carpet",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1645779253,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kul Şerif Camii ve Müjde Katedrali · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:08",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a candle and a carpet, your own hand, you light a candle and sit on the carpet",
+    "seed": 1645779253,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kazan_kul_sharif-eagle": {
+  "made": "2026-12-20 19:07",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a mosque and a cathedral inside one white kremlin on the Volga, a golden eagle between them, it lands between a minaret and a bell tower",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 37785031,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kul Şerif Camii ve Müjde Katedrali · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:07",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a mosque and a cathedral inside one white kremlin on the Volga, a golden eagle between them, it lands between a minaret and a bell tower",
+    "seed": 37785031,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kazan_kul_sharif-entrance": {
   "made": "2026-12-20 05:59",
   "painter": "stabilityai/sd-turbo",
@@ -709,6 +1948,27 @@
   "seconds": 29,
   "seed": 1709299523,
   "title": "Kul Şerif Camii ve Müjde Katedrali · Giriş"
+ },
+ "turkish-pk-kazan_kul_sharif-path": {
+  "made": "2026-12-20 19:08",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a street between trees and a leaning tower, a child, she runs between the two buildings",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 590513810,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kul Şerif Camii ve Müjde Katedrali · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:08",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a street between trees and a leaning tower, a child, she runs between the two buildings",
+    "seed": 590513810,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-kazan_kul_sharif-view": {
   "made": "2026-12-20 06:00",
@@ -740,6 +2000,48 @@
    }
   ]
  },
+ "turkish-pk-kazan_otag-close": {
+  "made": "2026-12-20 19:24",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, Türkiye, a piece of felt and a cup of tea, your own hand, you sit on the felt and drink",
+  "reroll": 0,
+  "seconds": 33,
+  "seed": 51174353,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:24",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, Türkiye, a piece of felt and a cup of tea, your own hand, you sit on the felt and drink",
+    "seed": 51174353,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kazan_otag-eagle": {
+  "made": "2026-12-20 19:23",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, Türkiye, a round felt tent on the steppe, the home of Turkic peoples, a golden eagle over the steppe, it lands on the tent's smoke hole",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 191946991,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:23",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, Türkiye, a round felt tent on the steppe, the home of Turkic peoples, a golden eagle over the steppe, it lands on the tent's smoke hole",
+    "seed": 191946991,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kazan_otag-entrance": {
   "made": "2026-12-20 08:11",
   "painter": "stabilityai/sd-turbo",
@@ -756,6 +2058,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "The felt yurt, entrance view, There is a felt here",
     "seed": 252523122,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kazan_otag-path": {
+  "made": "2026-12-20 19:24",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, Türkiye, horses and sheep outside, wool drying, a boy with a horse, he brushes the horse",
+  "reroll": 0,
+  "seconds": 34,
+  "seed": 1277831532,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:24",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, Türkiye, horses and sheep outside, wool drying, a boy with a horse, he brushes the horse",
+    "seed": 1277831532,
     "steps": 1,
     "v": 1
    }
@@ -791,6 +2114,48 @@
   "seed": 1617802739,
   "title": "İzmit, 17 Ağustos 1999 · Merkez"
  },
+ "turkish-pk-kocaeli_1999-close": {
+  "made": "2026-12-20 18:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a loaf of bread and a cup of water passed from hand to hand, your own hand, you pass the bread on",
+  "reroll": 0,
+  "seconds": 54,
+  "seed": 1552903818,
+  "shown": 1,
+  "steps": 1,
+  "title": "İzmit, 17 Ağustos 1999 · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a loaf of bread and a cup of water passed from hand to hand, your own hand, you pass the bread on",
+    "seed": 1552903818,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-kocaeli_1999-eagle": {
+  "made": "2026-12-20 18:37",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, İzmit on its gulf, the city that was shaken in 1999, a golden eagle over the gulf, it looks down at the rebuilt houses",
+  "reroll": 0,
+  "seconds": 55,
+  "seed": 552213458,
+  "shown": 1,
+  "steps": 1,
+  "title": "İzmit, 17 Ağustos 1999 · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:37",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, İzmit on its gulf, the city that was shaken in 1999, a golden eagle over the gulf, it looks down at the rebuilt houses",
+    "seed": 552213458,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kocaeli_1999-entrance": {
   "made": "2026-12-20 05:36",
   "painter": "stabilityai/sd-turbo",
@@ -799,6 +2164,27 @@
   "seconds": 30,
   "seed": 1592901697,
   "title": "İzmit, 17 Ağustos 1999 · Giriş"
+ },
+ "turkish-pk-kocaeli_1999-path": {
+  "made": "2026-12-20 18:38",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a street of new houses where old ones fell, a child drawing on a wall, she draws a house with a heart",
+  "reroll": 0,
+  "seconds": 56,
+  "seed": 1403678596,
+  "shown": 1,
+  "steps": 1,
+  "title": "İzmit, 17 Ağustos 1999 · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:38",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a street of new houses where old ones fell, a child drawing on a wall, she draws a house with a heart",
+    "seed": 1403678596,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-kocaeli_1999-view": {
   "made": "2026-12-20 05:37",
@@ -818,6 +2204,48 @@
   "seed": 1952377521,
   "title": "Alaeddin Camii · Merkez"
  },
+ "turkish-pk-konya_alaeddin-close": {
+  "made": "2026-12-20 19:01",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Alaeddin Mosque, Türkiye, a reed flute and a carpet, your own hand, you cover the holes of the ney",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1155385479,
+  "shown": 1,
+  "steps": 1,
+  "title": "Alaeddin Camii · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:01",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Alaeddin Mosque, Türkiye, a reed flute and a carpet, your own hand, you cover the holes of the ney",
+    "seed": 1155385479,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_alaeddin-eagle": {
+  "made": "2026-12-20 19:00",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Alaeddin Mosque, Türkiye, a mosque on a green hill in the middle of Konya, a golden eagle over the hill, it lands on the old walls",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1927279446,
+  "shown": 1,
+  "steps": 1,
+  "title": "Alaeddin Camii · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:00",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Alaeddin Mosque, Türkiye, a mosque on a green hill in the middle of Konya, a golden eagle over the hill, it lands on the old walls",
+    "seed": 1927279446,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-konya_alaeddin-entrance": {
   "made": "2026-12-20 05:53",
   "painter": "stabilityai/sd-turbo",
@@ -826,6 +2254,27 @@
   "seconds": 29,
   "seed": 771469900,
   "title": "Alaeddin Camii · Giriş"
+ },
+ "turkish-pk-konya_alaeddin-path": {
+  "made": "2026-12-20 19:00",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Alaeddin Mosque, Türkiye, trees and columns from older buildings, a gardener, he waters the trees",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 64544645,
+  "shown": 1,
+  "steps": 1,
+  "title": "Alaeddin Camii · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:00",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Alaeddin Mosque, Türkiye, trees and columns from older buildings, a gardener, he waters the trees",
+    "seed": 64544645,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-konya_alaeddin-view": {
   "made": "2026-12-20 05:54",
@@ -857,6 +2306,48 @@
    }
   ]
  },
+ "turkish-pk-konya_catalhoyuk-close": {
+  "made": "2026-12-20 19:21",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, Türkiye, a stone tool and clay, your own hand, you hold a tool nine thousand years old",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 6978951,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:21",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, Türkiye, a stone tool and clay, your own hand, you hold a tool nine thousand years old",
+    "seed": 6978951,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_catalhoyuk-eagle": {
+  "made": "2026-12-20 19:20",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, Türkiye, a low mound on the plain, the ruins of a town nine thousand years old, a golden eagle over the mound, it sees roofs without streets",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1255255229,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:20",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, Türkiye, a low mound on the plain, the ruins of a town nine thousand years old, a golden eagle over the mound, it sees roofs without streets",
+    "seed": 1255255229,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-konya_catalhoyuk-entrance": {
   "made": "2026-12-20 08:07",
   "painter": "stabilityai/sd-turbo",
@@ -873,6 +2364,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "Çatalhöyük Neolithic town, entrance view, There is a roof here",
     "seed": 1997616149,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_catalhoyuk-path": {
+  "made": "2026-12-20 19:20",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, Türkiye, houses packed side by side, painted walls, a child of the old town, she draws on the wall",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 1332429093,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:20",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, Türkiye, houses packed side by side, painted walls, a child of the old town, she draws on the wall",
+    "seed": 1332429093,
     "steps": 1,
     "v": 1
    }
@@ -920,6 +2432,48 @@
    }
   ]
  },
+ "turkish-pk-konya_kilim-close": {
+  "made": "2026-12-20 19:19",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, Türkiye, one thread in your fingers, your own hand, you add one knot to the kilim",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1452609430,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:19",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, Türkiye, one thread in your fingers, your own hand, you add one knot to the kilim",
+    "seed": 1452609430,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_kilim-eagle": {
+  "made": "2026-12-20 19:18",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, Türkiye, a village house on the plain, a golden eagle over the village, it sees a carpet drying in the sun",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 27363138,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:18",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, Türkiye, a village house on the plain, a golden eagle over the village, it sees a carpet drying in the sun",
+    "seed": 27363138,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-konya_kilim-entrance": {
   "made": "2026-12-20 08:06",
   "painter": "stabilityai/sd-turbo",
@@ -936,6 +2490,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "A village kilim loom, entrance view, There is a wool here",
     "seed": 1108874068,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_kilim-path": {
+  "made": "2026-12-20 19:19",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, Türkiye, wool and coloured threads, a girl spinning wool, she spins it into thread",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1949309762,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:19",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, Türkiye, wool and coloured threads, a girl spinning wool, she spins it into thread",
+    "seed": 1949309762,
     "steps": 1,
     "v": 1
    }
@@ -971,6 +2546,48 @@
   "seed": 1712436794,
   "title": "Mevlânâ Müzesi · Merkez"
  },
+ "turkish-pk-konya_mevlana-close": {
+  "made": "2026-12-20 18:33",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mevlana Museum, Türkiye, a reed flute and a book of Rumi's poems, your own hand, you open the book: 'Come, come, whoever you are'",
+  "reroll": 0,
+  "seconds": 56,
+  "seed": 952892528,
+  "shown": 1,
+  "steps": 1,
+  "title": "Mevlânâ Müzesi · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:33",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mevlana Museum, Türkiye, a reed flute and a book of Rumi's poems, your own hand, you open the book: 'Come, come, whoever you are'",
+    "seed": 952892528,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_mevlana-eagle": {
+  "made": "2026-12-20 18:31",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mevlana Museum, Türkiye, a green-tiled dome in the city of Konya, roses in the garden, a golden eagle over the green dome, it circles while a flute plays below",
+  "reroll": 0,
+  "seconds": 53,
+  "seed": 486558547,
+  "shown": 1,
+  "steps": 1,
+  "title": "Mevlânâ Müzesi · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:31",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mevlana Museum, Türkiye, a green-tiled dome in the city of Konya, roses in the garden, a golden eagle over the green dome, it circles while a flute plays below",
+    "seed": 486558547,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-konya_mevlana-entrance": {
   "made": "2026-12-20 05:33",
   "painter": "stabilityai/sd-turbo",
@@ -979,6 +2596,27 @@
   "seconds": 30,
   "seed": 1605169880,
   "title": "Mevlânâ Müzesi · Giriş"
+ },
+ "turkish-pk-konya_mevlana-path": {
+  "made": "2026-12-20 18:32",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mevlana Museum, Türkiye, roses, candles and a fountain on the way to the shrine, a gardener, he hands you one rose",
+  "reroll": 0,
+  "seconds": 54,
+  "seed": 654628782,
+  "shown": 1,
+  "steps": 1,
+  "title": "Mevlânâ Müzesi · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:32",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mevlana Museum, Türkiye, roses, candles and a fountain on the way to the shrine, a gardener, he hands you one rose",
+    "seed": 654628782,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-konya_mevlana-view": {
   "made": "2026-12-20 05:34",
@@ -998,6 +2636,48 @@
   "seed": 335992503,
   "title": "Sinop Kalesi Cezaevi · Merkez"
  },
+ "turkish-pk-sinop_fortress_prison-close": {
+  "made": "2026-12-20 19:10",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop Fortress Prison, Türkiye, a book and a pencil, your own hand, you write the word freedom",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1128512493,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop Kalesi Cezaevi · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:10",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop Fortress Prison, Türkiye, a book and a pencil, your own hand, you write the word freedom",
+    "seed": 1128512493,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-sinop_fortress_prison-eagle": {
+  "made": "2026-12-20 19:09",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop Fortress Prison, Türkiye, an old fortress prison by the sea, a golden eagle over the walls, it flies free above the towers",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 271997530,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop Kalesi Cezaevi · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:09",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop Fortress Prison, Türkiye, an old fortress prison by the sea, a golden eagle over the walls, it flies free above the towers",
+    "seed": 271997530,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-sinop_fortress_prison-entrance": {
   "made": "2026-12-20 06:01",
   "painter": "stabilityai/sd-turbo",
@@ -1006,6 +2686,27 @@
   "seconds": 29,
   "seed": 212963305,
   "title": "Sinop Kalesi Cezaevi · Giriş"
+ },
+ "turkish-pk-sinop_fortress_prison-path": {
+  "made": "2026-12-20 19:10",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop Fortress Prison, Türkiye, a courtyard and a small barred window, a prisoner from long ago, he looks at the sky through the bars",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 768673382,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop Kalesi Cezaevi · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:10",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop Fortress Prison, Türkiye, a courtyard and a small barred window, a prisoner from long ago, he looks at the sky through the bars",
+    "seed": 768673382,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-sinop_fortress_prison-view": {
   "made": "2026-12-20 06:02",
@@ -1025,6 +2726,48 @@
   "seed": 1470675961,
   "title": "Sinop · Merkez"
  },
+ "turkish-pk-sinop_harbour-close": {
+  "made": "2026-12-20 18:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop, the harbour of peace, Türkiye, the wooden barrel, your own hand, you knock on it and it sounds hollow",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1248529801,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:48",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop, the harbour of peace, Türkiye, the wooden barrel, your own hand, you knock on it and it sounds hollow",
+    "seed": 1248529801,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-sinop_harbour-eagle": {
+  "made": "2026-12-20 18:47",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop, the harbour of peace, Türkiye, a calm harbour on the Black Sea, the most northern point of Turkey, a golden eagle over the harbour, it lands on the lighthouse",
+  "reroll": 0,
+  "seconds": 35,
+  "seed": 545484496,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:47",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop, the harbour of peace, Türkiye, a calm harbour on the Black Sea, the most northern point of Turkey, a golden eagle over the harbour, it lands on the lighthouse",
+    "seed": 545484496,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-sinop_harbour-entrance": {
   "made": "2026-12-20 05:43",
   "painter": "stabilityai/sd-turbo",
@@ -1033,6 +2776,27 @@
   "seconds": 29,
   "seed": 1033043451,
   "title": "Sinop · Giriş"
+ },
+ "turkish-pk-sinop_harbour-path": {
+  "made": "2026-12-20 18:48",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop, the harbour of peace, Türkiye, fish on the quay, gulls, a lighthouse, a gull, it steals a fish and flies away",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 777885615,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:48",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop, the harbour of peace, Türkiye, fish on the quay, gulls, a lighthouse, a gull, it steals a fish and flies away",
+    "seed": 777885615,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-sinop_harbour-view": {
   "made": "2026-12-20 05:44",
@@ -1052,6 +2816,48 @@
   "seed": 1349052198,
   "title": "Trabzon Ayasofyası · Merkez"
  },
+ "turkish-pk-trabzon_ayasofya-close": {
+  "made": "2026-12-20 19:06",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia of Trabzon, Türkiye, a small painted stone, your own hand, you nearly touch the colour",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 1801507461,
+  "shown": 1,
+  "steps": 1,
+  "title": "Trabzon Ayasofyası · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 19:06",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia of Trabzon, Türkiye, a small painted stone, your own hand, you nearly touch the colour",
+    "seed": 1801507461,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-trabzon_ayasofya-eagle": {
+  "made": "2026-12-20 19:05",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia of Trabzon, Türkiye, a stone church on a hill above the Black Sea, a golden eagle over the sea, it circles the bell tower",
+  "reroll": 0,
+  "seconds": 36,
+  "seed": 1485751866,
+  "shown": 1,
+  "steps": 1,
+  "title": "Trabzon Ayasofyası · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 19:05",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia of Trabzon, Türkiye, a stone church on a hill above the Black Sea, a golden eagle over the sea, it circles the bell tower",
+    "seed": 1485751866,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-trabzon_ayasofya-entrance": {
   "made": "2026-12-20 05:58",
   "painter": "stabilityai/sd-turbo",
@@ -1060,6 +2866,27 @@
   "seconds": 29,
   "seed": 991713251,
   "title": "Trabzon Ayasofyası · Giriş"
+ },
+ "turkish-pk-trabzon_ayasofya-path": {
+  "made": "2026-12-20 19:06",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia of Trabzon, Türkiye, columns and painted walls, a painter of long ago, he mixes blue paint",
+  "reroll": 0,
+  "seconds": 37,
+  "seed": 747745115,
+  "shown": 1,
+  "steps": 1,
+  "title": "Trabzon Ayasofyası · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 19:06",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia of Trabzon, Türkiye, columns and painted walls, a painter of long ago, he mixes blue paint",
+    "seed": 747745115,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-trabzon_ayasofya-view": {
   "made": "2026-12-20 05:59",
@@ -1079,6 +2906,48 @@
   "seed": 184523736,
   "title": "Sümela Manastırı · Merkez"
  },
+ "turkish-pk-trabzon_sumela-close": {
+  "made": "2026-12-20 18:45",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sümela Monastery, Türkiye, one candle and the cold rock wall, your own hand, you shield the flame from the wind",
+  "reroll": 0,
+  "seconds": 42,
+  "seed": 1862819527,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sümela Manastırı · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:45",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sümela Monastery, Türkiye, one candle and the cold rock wall, your own hand, you shield the flame from the wind",
+    "seed": 1862819527,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-trabzon_sumela-eagle": {
+  "made": "2026-12-20 18:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sümela Monastery, Türkiye, a monastery hanging on a cliff in a green misty valley, a golden eagle in the fog, it appears and disappears in the clouds",
+  "reroll": 0,
+  "seconds": 40,
+  "seed": 445045525,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sümela Manastırı · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sümela Monastery, Türkiye, a monastery hanging on a cliff in a green misty valley, a golden eagle in the fog, it appears and disappears in the clouds",
+    "seed": 445045525,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-trabzon_sumela-entrance": {
   "made": "2026-12-20 05:40",
   "painter": "stabilityai/sd-turbo",
@@ -1087,6 +2956,27 @@
   "seconds": 29,
   "seed": 27940132,
   "title": "Sümela Manastırı · Giriş"
+ },
+ "turkish-pk-trabzon_sumela-path": {
+  "made": "2026-12-20 18:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sümela Monastery, Türkiye, forest and cloud all around, a bird in the mist, you hear it before you see it",
+  "reroll": 0,
+  "seconds": 42,
+  "seed": 1006823192,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sümela Manastırı · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:44",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sümela Monastery, Türkiye, forest and cloud all around, a bird in the mist, you hear it before you see it",
+    "seed": 1006823192,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-trabzon_sumela-view": {
   "made": "2026-12-20 05:41",
@@ -1106,6 +2996,48 @@
   "seed": 273549853,
   "title": "Truva Ören Yeri · Merkez"
  },
+ "turkish-pk-troy-close": {
+  "made": "2026-12-20 18:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Archaeological Site of Troy, Türkiye, a small stone from the oldest layer, your own hand, you hold three thousand years in your palm",
+  "reroll": 0,
+  "seconds": 32,
+  "seed": 1888963980,
+  "shown": 1,
+  "steps": 1,
+  "title": "Truva Ören Yeri · Yakından",
+  "versions": [
+   {
+    "made": "2026-12-20 18:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Archaeological Site of Troy, Türkiye, a small stone from the oldest layer, your own hand, you hold three thousand years in your palm",
+    "seed": 1888963980,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-troy-eagle": {
+  "made": "2026-12-20 18:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Archaeological Site of Troy, Türkiye, a low hill near the Dardanelles, layers of ancient cities, a golden eagle over the ruins, it sees nine cities stacked like pages",
+  "reroll": 0,
+  "seconds": 54,
+  "seed": 1502968693,
+  "shown": 1,
+  "steps": 1,
+  "title": "Truva Ören Yeri · Kartal gözü",
+  "versions": [
+   {
+    "made": "2026-12-20 18:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Archaeological Site of Troy, Türkiye, a low hill near the Dardanelles, layers of ancient cities, a golden eagle over the ruins, it sees nine cities stacked like pages",
+    "seed": 1502968693,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-troy-entrance": {
   "made": "2026-12-20 05:37",
   "painter": "stabilityai/sd-turbo",
@@ -1114,6 +3046,27 @@
   "seconds": 29,
   "seed": 942895798,
   "title": "Truva Ören Yeri · Giriş"
+ },
+ "turkish-pk-troy-path": {
+  "made": "2026-12-20 18:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Archaeological Site of Troy, Türkiye, a stone path between broken columns, a tourist with a guide, he listens to the story of Troy",
+  "reroll": 0,
+  "seconds": 38,
+  "seed": 1418815619,
+  "shown": 1,
+  "steps": 1,
+  "title": "Truva Ören Yeri · Yol",
+  "versions": [
+   {
+    "made": "2026-12-20 18:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Archaeological Site of Troy, Türkiye, a stone path between broken columns, a tourist with a guide, he listens to the story of Troy",
+    "seed": 1418815619,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-troy-view": {
   "made": "2026-12-20 05:38",
@@ -1143,13 +3096,32 @@
   "title": "Mısır Çarşısı – Spice Bazaar"
  },
  "turkish-st_tr_03": {
-  "made": "2026-12-20 05:04",
+  "made": "2026-12-20 16:38",
   "painter": "stabilityai/sd-turbo",
   "prompt": "Grand Bazaar, the city on two seas, with market, bazaar, money, price",
-  "reroll": 0,
-  "seconds": 27,
-  "seed": 962734760,
-  "title": "Kapalıçarşı – Grand Bazaar"
+  "reroll": 1,
+  "seconds": 329,
+  "seed": 962734761,
+  "shown": 1,
+  "steps": 4,
+  "title": "Kapalıçarşı – Grand Bazaar",
+  "versions": [
+   {
+    "made": "2026-12-20 05:04",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Grand Bazaar, the city on two seas, with market, bazaar, money, price",
+    "seed": 962734760,
+    "v": 1
+   },
+   {
+    "made": "2026-12-20 16:38",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Grand Bazaar, the city on two seas, with market, bazaar, money, price",
+    "seed": 962734761,
+    "steps": 4,
+    "v": 2
+   }
+  ]
  },
  "turkish-st_tr_04": {
   "made": "2026-12-20 05:04",
@@ -1161,13 +3133,32 @@
   "title": "Boğaz vapuru – Bosphorus ferry"
  },
  "turkish-st_tr_05": {
-  "made": "2026-12-20 05:05",
-  "painter": "stabilityai/sd-turbo",
-  "prompt": "Sultanahmet, the city on two seas, with red, blue, green",
+  "made": "2026-12-20 16:32",
+  "painter": "black-forest-labs/FLUX.1-schnell",
+  "prompt": "Sultanahmet, the city on two seas, with , blue, green with trees and minarets around.",
   "reroll": 0,
-  "seconds": 29,
+  "seconds": 32,
   "seed": 734982281,
-  "title": "Sultanahmet – the Blue Mosque square"
+  "shown": 2,
+  "steps": 1,
+  "title": "Sultanahmet – the Blue Mosque square",
+  "versions": [
+   {
+    "made": "2026-12-20 05:05",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sultanahmet, the city on two seas, with red, blue, green",
+    "seed": 734982281,
+    "v": 1
+   },
+   {
+    "made": "2026-12-20 16:32",
+    "painter": "black-forest-labs/FLUX.1-schnell",
+    "prompt": "Sultanahmet, the city on two seas, with , blue, green with trees and minarets around.",
+    "seed": 734982281,
+    "steps": 1,
+    "v": 2
+   }
+  ]
  },
  "turkish-st_tr_06": {
   "made": "2026-12-20 05:05",
