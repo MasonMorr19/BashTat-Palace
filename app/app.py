@@ -1094,7 +1094,7 @@ if "Palace" in selected_page:
         locus_display = {
             "Ufa": "🦅 Өфө – Eagle's Perch",
             "TwoFountains": "⛲ Ике Фонтан – Meeting of Waters",
-            "ThreeShihans": "🏔️ Өс Шиһан – Toratau, Yuraktau, Kushtau",
+            "ThreeShihans": "🏔️ Өс шихан – Toratau, Yuraktau, Kushtau",
             "Shulgan-Tash": "🐦⬛ Шүлгәнташ – Crow's Archive",
             "Yamantau": "🔥🕊️ Ямантау – Anqa's Ascent",
             "Beloretsk": "🕊️ Белорет – Ringdove's Forge",

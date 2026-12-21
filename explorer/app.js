@@ -35,7 +35,9 @@
   // Clips: next to the page on your computer, from the public repo when hosted.
   function clipUrls(p, clip) {
     var local = CLIPROOT + p.clipBase + clip + ".mp3", online = D.raw + p.clipBase + clip + ".mp3";
-    return HOSTED ? [online] : [local, online];
+    // The same file lives beside palaces/ in the ZIP and under web/ in a checkout.
+    if (HOSTED) return [online];
+    return CLIPROOT === "" ? [local, "../" + local, online] : [local, online];
   }
   // Pictures painted by tools/paint (palaces/<palace>/pictures/<palace>-<id>.jpg); hidden until one exists.
   function picture(p, id, cls) {
@@ -57,13 +59,16 @@
     probe.onerror = function () { if (v > 1) { img.dataset.v = "1"; img.src = base + ".v1.jpg"; } };
     probe.src = base + ".v" + v + ".jpg";
   }
-  function play(p, clip) {
+  function play(p, clip, done) {
     var urls = clipUrls(p, clip), i = 0;
     (function next() {
-      if (i >= urls.length) return;
-      var a = new Audio(urls[i++]);
-      a.onerror = next;
-      a.play().catch(next);
+      if (i >= urls.length) { if (done) done(); return; }
+      var a = new Audio(urls[i++]), failed = false;
+      // A missing file can fire both an error event and a rejected play promise.
+      function retry() { if (!failed) { failed = true; next(); } }
+      if (done) a.onended = done;
+      a.onerror = retry;
+      a.play().catch(retry);
     })();
   }
 
@@ -95,10 +100,9 @@
   }
 
   function viewSearch(p) {
-    var q = state.q.toLowerCase(), hits = [];
-    p.wings.forEach(function (w) { w.stations.forEach(function (s) { s.words.forEach(function (x) {
-      if (x.w.toLowerCase().indexOf(q) >= 0 || (x.en || "").toLowerCase().indexOf(q) >= 0) hits.push(x);
-    }); }); });
+    var q = state.q.toLowerCase(), hits = allWords(p).filter(function (x) {
+      return x.w.toLowerCase().indexOf(q) >= 0 || x.en.toLowerCase().indexOf(q) >= 0;
+    });
     return "<p>" + hits.length + " found</p><div class='grid'>" + hits.slice(0, 60).map(function (x) { return wordCard(p, x); }).join("") + "</div>";
   }
 
@@ -151,8 +155,9 @@
         '<div class="big">' + esc(s.seal.sentence_tt) + "</div><div>" + esc(s.seal.sentence_en) + "</div></div>";
     }
     h += '<div class="grid">' + s.words.map(function (x) { return wordCard(p, x); }).join("") + "</div>";
-    if (s.lines && s.lines.length) {
-      h += '<div class="panel"><h4>Say it here</h4>' + s.lines.map(function (l) {
+    var lines = (s.lines || []).filter(function (l) { return !s.words.some(function (x) { return x.w === l.tt && x.en === l.en; }); });
+    if (lines.length) {
+      h += '<div class="panel"><h4>Say it here</h4>' + lines.map(function (l) {
         return '<div class="big">' + esc(l.tt) + (l.clip ? ' <button class="btn play" data-clip="' + esc(l.clip) + '">▶ Listen</button>' : "") +
           '</div><div class="beats">' + esc(l.beats) + "</div><div>" + esc(l.en) + "</div>";
       }).join("") + "</div>";
@@ -162,8 +167,11 @@
       if (x && x.tt) h += '<div class="panel"><h4>' + (k === "listen" ? "Listen" : "Speak") + '</h4><div class="big">' + esc(x.tt) + "</div><div>" + esc(x.en) + "</div></div>";
     });
     if (s.more && s.more.length) {
-      h += '<div class="panel"><h4>More words at this station (glosses to come)</h4><div class="chips">' +
-        s.more.map(function (m) { return "<span>" + esc(m.w) + "</span>"; }).join("") + "</div></div>";
+      h += '<div class="panel"><h4>More words at this station</h4><p class="meta">Meanings still to check · not in Review yet</p><div class="chips">' +
+        s.more.map(function (m) {
+          return m.clip ? '<button class="btn" data-clip="' + esc(m.clip) + '" aria-label="Listen: ' + esc(m.w) + '">▶ ' + esc(m.w) + "</button>"
+            : "<span>" + esc(m.w) + "</span>";
+        }).join("") + "</div></div>";
     }
     if (s.outro) h += '<div class="panel">' + esc(s.outro) + "</div>";
     h += '<button class="btn" id="light">' + (lit[s.id] ? "🏮 Lantern lit. Walk it again any time" : "Light a lantern here (I walked this station)") + "</button>";
@@ -172,9 +180,11 @@
 
   // ---- Review: gentle Leitner boxes. No streaks, no "due" pressure. ----
   function allWords(p) {
-    var out = [];
+    // One review record per card key, even when the walk revisits a word.
+    var out = [], seen = new Set();
     p.wings.forEach(function (w) { w.stations.forEach(function (s) { s.words.forEach(function (x) {
-      if (x.en) out.push(x);
+      var key = cardKey(p, x);
+      if (x.en && !seen.has(key)) { seen.add(key); out.push(x); }
     }); }); });
     return out;
   }
@@ -1386,16 +1396,17 @@
       if (i >= ws.length) return;
       var x = bankWord(ws[i++]);
       if (!x || !x.clip) { next(); return; }
-      var urls = clipUrls(p, x.clip), a = new Audio(urls[0]);
-      a.onended = next; a.onerror = function () { if (urls[1]) { a = new Audio(urls[1]); a.onended = next; a.play().catch(next); } else next(); };
-      a.play().catch(a.onerror);
+      play(p, x.clip, next);
     })();
   }
   // One MP3 made by joining the words' clips (MP3 frames join cleanly). Works on localhost (BashTat.bat).
   function downloadWords(ws, name) {
     var p = palace(), parts = ws.map(function (w) { var x = bankWord(w); return x && x.clip ? clipUrls(p, x.clip) : null; });
     if (parts.some(function (u) { return !u; })) { toast("Some words have no recording, so there is no audio file to make."); return; }
-    function get(urls) { return fetch(urls[0]).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).catch(function () { if (!urls[1]) throw 0; return fetch(urls[1]).then(function (r) { if (!r.ok) throw 0; return r.blob(); }); }); }
+    function get(urls) {
+      return fetch(urls[0]).then(function (r) { if (!r.ok) throw Error("Clip unavailable"); return r.blob(); })
+        .catch(function (err) { if (urls.length === 1) throw err; return get(urls.slice(1)); });
+    }
     Promise.all(parts.map(get)).then(function (blobs) {
       var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(blobs, { type: "audio/mpeg" })); a.download = name; document.body.appendChild(a); a.click(); a.remove();
     }).catch(function () { toast("The clips could not be read here. Open BashTat with BashTat.bat (localhost) and try again."); });

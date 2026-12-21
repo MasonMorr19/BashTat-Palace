@@ -18,7 +18,7 @@
    "kind": "station",
    "locus": "TwoFountains",
    "title": "Meeting Point – Where Dialogue Flows",
-   "prompt": "The Meeting Point, Two Fountains, Bashkortostan, southern Ural mountains, with time, word",
+   "prompt": "The Meeting Point, Two Fountains, Bashkortostan, southern Ural mountains, with conversation, city, road",
    "seed": 795583775
   },
   {
@@ -27,7 +27,7 @@
    "kind": "station",
    "locus": "ThreeShihans",
    "title": "Ancient Reef – Where Time Crystallizes",
-   "prompt": "The Ancient Reef, Three Shihans, Bashkortostan, southern Ural mountains, with mysterious/secret",
+   "prompt": "The Ancient Reef, Three Shihans, Bashkortostan, southern Ural mountains, with thought, cliff, wealth",
    "seed": 1431420907
   },
   {
@@ -63,7 +63,7 @@
    "kind": "station",
    "locus": "SevenGirls",
    "title": "Dancing Waters – Where Beauty Becomes Eternal",
-   "prompt": "The Dancing Waters, Seven Girls, Bashkortostan, southern Ural mountains, with dance, star",
+   "prompt": "The Dancing Waters, Seven Girls, Bashkortostan, southern Ural mountains, with girl, dance, star",
    "seed": 287717185
   },
   {
@@ -909,7 +909,7 @@
    "kind": "station",
    "locus": "Emotion",
    "title": "Баш бүлмәсе – The Head Room",
-   "prompt": "The Head Room, Kazan, Tatarstan, on the Volga, with head",
+   "prompt": "The Head Room, Kazan, Tatarstan, on the Volga, with head, think, remember",
    "seed": 314342215
   },
   {
@@ -990,7 +990,7 @@
    "kind": "station",
    "locus": "Grammar",
    "title": "Сорау почмагы – The Question Corner",
-   "prompt": "The Question Corner, Kazan, Tatarstan, on the Volga",
+   "prompt": "The Question Corner, Kazan, Tatarstan, on the Volga, with answer, say, explain",
    "seed": 1112951817
   },
   {
@@ -999,7 +999,7 @@
    "kind": "station",
    "locus": "Grammar",
    "title": "Бәйләгечләр почмагы – The Connector Corner",
-   "prompt": "The Connector Corner, Kazan, Tatarstan, on the Volga",
+   "prompt": "The Connector Corner, Kazan, Tatarstan, on the Volga, with and, but, but, however",
    "seed": 1504834385
   },
   {
@@ -1008,7 +1008,7 @@
    "kind": "station",
    "locus": "Grammar",
    "title": "Сорау сүзләре – The Question Words Room",
-   "prompt": "The Question Words Room, Kazan, Tatarstan, on the Volga",
+   "prompt": "The Question Words Room, Kazan, Tatarstan, on the Volga, with who, what, what kind of",
    "seed": 1842605837
   },
   {

@@ -12,6 +12,9 @@ permissions:
 jobs:
   health:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash  # pipefail: a failed generator must not be hidden by tee
     steps:
       - uses: actions/checkout@v4
 
@@ -24,7 +27,10 @@ jobs:
           python3 tools/vault.py check | tee ../../tatar.txt
           { echo ""; echo "### Tatar vault"; echo '```'; cat ../../tatar.txt; echo '```'; } >> ../../health.md
 
-      - name: Explorer data matches both palaces
+      - name: Bashkir cards match the imported palace and reviewed senses
+        run: python3 tools/build_bashkir_mind.py --check
+
+      - name: Explorer data matches all three palaces
         run: |
           python3 tools/build_explorer.py --check | tee explorer.txt
           { echo ""; echo "### Explorer"; echo '```'; cat explorer.txt; echo '```'; } >> health.md

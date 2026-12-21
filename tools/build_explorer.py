@@ -4,8 +4,8 @@
     python tools/build_explorer.py --check   # fail if explorer/data.js is out of date (CI)
 
 Sources (read only, never edited here):
-- Tatar:   palaces/tatar/tatar_db.json   (made from the Tatar Vault by palaces/tatar/tools/vault.py)
-- Bashkir: palaces/bashkir/app/data/loci.json and words.json, palaces/bashkir/app/audio_bak/index.json
+- Tatar:   palaces/tatar/tatar_db.json + app/data/tatar (build_tatar_mind.py)
+- Bashkir: app/data/bashkir (build_bashkir_mind.py), palaces/bashkir/app/audio_bak/index.json
 
 The same data.js feeds the page you open on your computer and the Streamlit app
 (streamlit_app.py inlines it), so the two cannot drift apart. No dates, sorted
@@ -79,15 +79,15 @@ def read(path):
 
 
 def bashkir():
-    return loci_palace("bashkir", "Bashkir palace", "Башҡорт", "palaces/bashkir/app/data/", BAK_AUDIO)
+    return loci_palace("bashkir", "Bashkir palace", "Башҡорт", "app/data/bashkir/", BAK_AUDIO)
 
 
 def turkish():
     """Turkish Mind (Gül): same loci/words format as the Bashkir app, kept in app/data/turkish."""
-    return loci_palace("turkish", "Turkish palace", "Türkçe", "app/data/turkish/", TR_AUDIO, by_station=True)
+    return loci_palace("turkish", "Turkish palace", "Türkçe", "app/data/turkish/", TR_AUDIO)
 
 
-def loci_palace(pid, title, native, data, audio, by_station=False):
+def loci_palace(pid, title, native, data, audio):
     """A palace in the enhanced-app format: loci.json (stations) + words.json ("bashkir" = the word)."""
     loci = read(data + "loci.json")
     words = read(data + "words.json")
@@ -103,13 +103,13 @@ def loci_palace(pid, title, native, data, audio, by_station=False):
             "note": mp.get("mnemonic", ""), "clip": k if k in clips else "",
         }
 
+    places = pook(pid)
     wings = []
     for name, loc in loci.items():
         stations = []
         for s in loc.get("stations", []):
-            # by_station (Turkish): each station shows the words it lists; Bashkir shows its locus's words
-            own = [card(known[x]) for x in s.get("words", []) if x in known] if by_station else []
-            mine = own or [card(w) for w in words if w.get("memory_palace", {}).get("locus") == name]
+            # A word can belong to several stops even though it only has one home locus.
+            mine = [card(known[x]) for x in s.get("words", []) if x in known]
             listed = [x for x in s.get("words", []) if x not in known]
             stations.append({
                 "id": s["id"], "title": s.get("display_name") or s.get("name", ""),
@@ -122,7 +122,7 @@ def loci_palace(pid, title, native, data, audio, by_station=False):
         wings.append({
             "id": loc["id"], "name": loc.get("display_name", name), "symbol": loc.get("symbol", ""),
             "about": desc.get("long") or desc.get("short", ""), "stations": stations,
-            "pook": [x for x in pook(pid) if x["locus"] in (loc["id"], name)],
+            "pook": [x for x in places if x["locus"] in (loc["id"], name)],
         })
     return {"id": pid, "name": title, "native": native, "clipBase": audio, "wings": wings}
 
@@ -143,37 +143,42 @@ def pook(palace):
 
 def tatar():
     db = read("palaces/tatar/tatar_db.json")
-    nouns = {n["s"]: n for n in db["vocab"]["nouns"]}
-    verbs = {v["inf"]: v for v in db["vocab"]["verbs"]}
+    loci = read("app/data/tatar/loci.json")
+    vault = {s["id"]: s for s in db["palace"]["stations"]}
+    words = {w["bashkir"]: w for w in read("app/data/tatar/words.json")}
     exprs = {e["tt"]: e for e in db["vocab"]["expressions"]}
     idx = ROOT / TAT_AUDIO / "index.json"
     clips = json.loads(idx.read_text(encoding="utf-8")) if idx.is_file() else {}
 
     def card(word):
-        v = nouns.get(word) or verbs.get(word) or {}
-        return {"w": word, "en": v.get("en", ""), "pos": "verb" if word in verbs else "noun",
-                "beats": beats(word), "note": v.get("note", ""),
+        v = words[word]
+        return {"w": word, "en": v["english"], "pos": v["pos"],
+                "beats": beats(word), "note": v["memory_palace"]["mnemonic"],
                 "clip": clip_key(word) if clip_key(word) in clips else ""}
 
-    wings, order = {}, []
-    for s in db["palace"]["stations"]:
-        zone = s.get("zone", "Other")
-        if zone not in wings:
-            wings[zone] = {"id": "zone_" + clip_key(zone)[:8], "name": zone, "symbol": "", "about": "",
-                           "stations": [], "pook": [x for x in pook("tatar") if x["locus"] == zone]}
-            order.append(zone)
-        wings[zone]["stations"].append({
-            "id": s["id"], "title": f'{s["locus"]} · {s.get("locus_en", "")}',
-            "intro": s.get("note", ""), "outro": "",
-            "words": [card(w) for w in s.get("vocab", [])],
-            "lines": [{"tt": x, "en": exprs.get(x, {}).get("en", ""), "beats": beats(x), "clip": recorded("tatar", x)}
-                      for x in s.get("expressions", [])],
-            "listen": s.get("listen", {}), "speak": s.get("speak", {}),
-            "seal": s.get("seal", {}), "more": [],
-        })
+    places = pook("tatar")
+    wings = []
+    for loc in loci.values():
+        zone = loc["display_name"]
+        stations = []
+        for stop in loc["stations"]:
+            # Extra scenes have a study cue but no invented Vault drills or seals.
+            s = vault.get(stop["id"], {})
+            title = f'{s["locus"]} · {s.get("locus_en", "")}' if s else stop["display_name"]
+            stations.append({
+                "id": stop["id"], "title": title,
+                "intro": s.get("note", "") if s else stop["opening_meditation"], "outro": "",
+                "words": [card(w) for w in stop["words"]],
+                "lines": [{"tt": x, "en": exprs.get(x, {}).get("en", ""), "beats": beats(x),
+                           "clip": recorded("tatar", x)} for x in s.get("expressions", [])],
+                "listen": s.get("listen", {}), "speak": s.get("speak", {}),
+                "seal": s.get("seal", {}), "more": [],
+            })
+        wings.append({"id": "zone_" + clip_key(zone)[:8], "name": zone, "symbol": "", "about": "",
+                      "stations": stations, "pook": [x for x in places if x["locus"] == zone]})
     return {
         "id": "tatar", "name": "Tatar palace", "native": "Татар",
-        "clipBase": TAT_AUDIO, "route": db["palace"].get("route", ""), "wings": [wings[z] for z in order],
+        "clipBase": TAT_AUDIO, "route": db["palace"].get("route", ""), "wings": wings,
     }
 
 

@@ -27,10 +27,43 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | | Bashkort Mind | Tatar Mind |
 |---|---|---|
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 stations of the Kazan walk |
-| Words | 190, all with MMS-bak voice clips | 359 (nouns + verbs from the Tatar Vault); MMS-tat clips once recorded (957 texts) |
+| Walk cards (unique / placements) | 208 / 213, all with audio | 311 / 342, all with audio |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
 | Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (149 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
+
+**Station vocabulary.** Search and Review count a word once per language even when
+the walk visits it twice. Two Fountains, Three Shikhans and Seven Girls now have
+9, 5 and 9 cards. Five words return from other stops; 18 new senses were selected
+from both Google SMOL/GATITOS (CC BY 4.0) and Wiktionary via Kaikki (CC BY-SA 4.0).
+See [the lexicon](app/data/bashkir/lexicon.json) for entries, credits and URLs,
+and [the Bashkir builder](tools/build_bashkir_mind.py) for the selected meanings.
+The builder also disambiguates nine reused IDs so matching search results
+don't share audio button keys in Streamlit.
+The remaining 74 unglossed entries are playable under “More words” rather than
+turning unconfirmed guesses into review cards.
+The single-file player tries the ZIP's adjacent clips and then the checkout's
+parent folder before using an online fallback.
+
+The [Tatar builder](tools/build_tatar_mind.py) places 63 previously unassigned
+Vault words and promotes 27 existing Grammar expressions to study cards.
+Question Corner, Connector Corner and Question Words now have 5, 12 and 13 cards.
+The two bound suffix pairs stay under “Say it here.” The Tatar inventory has
+505 entries, including 194 not yet placed on the walk.
+
+After changing station vocabulary, run the relevant builder then refresh dependents:
+
+```sh
+python tools/build_bashkir_mind.py
+python tools/build_tatar_mind.py
+python tools/build_perches.py
+python tools/paint/make_prompts.py
+python tools/build_net.py
+python tools/build_explorer.py
+```
+
+Use `--check` on each to verify without writing. The imported Bashkir cards and
+the Tatar Vault remain the originals; don't hand-edit the generated app data.
 
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
 
@@ -144,7 +177,7 @@ songs without lyrics), 📥 Study files, and the Bashkort Mind's ✨ Golden Ligh
 legacy proverb and the 10 Ural-Batyr stations), ⚖️ Independence (the twelve reasons)
 and 📚 Four Birds (birds, quiz, Kierkegaard and Wittgenstein; its data now lives in
 `app/data/bashkir/four_birds.json`, read by both apps), ⚔️ Ural-Batyr Epic (10 chapters:
-story, memory palace, vocabulary, unveiling), 📖 Cultural Context (the 190 words by word,
+story, memory palace, vocabulary, unveiling), 📖 Cultural Context (browse by word,
 by OCM code or by theme) and 🌟 Truth Unveiled (proverbs, timeline, cultural facts and the
 duality); in every Mind 🧘 Sacred Practice (breathing and silence timers, a logismoi log,
 self-acting progress) and 📈 Your Journey (Kierkegaard's three stages from your review cards,

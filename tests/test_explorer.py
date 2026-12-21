@@ -45,6 +45,63 @@ class Beats(unittest.TestCase):
 
 
 class Explorer(unittest.TestCase):
+    def test_station_coverage(self):
+        for p in data()["palaces"]:
+            for wing in p["wings"]:
+                self.assertTrue(wing["stations"], wing["id"])
+                for s in wing["stations"]:
+                    cards = s["words"]
+                    self.assertTrue(cards, s["id"])
+                    self.assertEqual(len({x["w"] for x in cards}), len(cards), s["id"])
+                    for x in cards:
+                        self.assertTrue(x["w"].strip() and x["en"].strip() and x["clip"], (s["id"], x["w"]))
+
+    def test_bashkir_station_lists_are_preserved(self):
+        import build_bashkir_mind as ba
+        words, generated = ba.build()
+        self.assertEqual(words, bx.read("app/data/bashkir/words.json"))
+        self.assertEqual(generated, bx.read("app/data/bashkir/loci.json"))
+        self.assertEqual(len({w["bashkir"] for w in words}), len(words))
+        self.assertEqual(len({w["id"] for w in words}), len(words))
+        loci = bx.read("palaces/bashkir/app/data/loci.json")
+        listed = {s["id"]: s["words"] for loc in loci.values() for s in loc["stations"]}
+        reviewed = ba.reviewed(bx.read("app/data/bashkir/lexicon.json"))
+        self.assertTrue(set(reviewed) <= {term for terms in listed.values() for term in terms})
+        by_word = {w["bashkir"]: w for w in words}
+        for study, meaning, refs in reviewed.values():
+            self.assertEqual(by_word[study]["english"], meaning)
+            self.assertEqual(len(set(refs)), 2)
+            self.assertEqual(by_word[study]["cultural_context"]["sources"], refs)
+        for wing in bx.bashkir()["wings"]:
+            for s in wing["stations"]:
+                self.assertFalse(s["more"])
+                expected = [reviewed[w][0] if w in reviewed else w for w in listed[s["id"]]]
+                self.assertEqual([x["w"] for x in s["words"]], expected)
+
+    def test_tatar_walk_includes_study_scenes_and_vault_stops(self):
+        walk = [s for wing in bx.tatar()["wings"] for s in wing["stations"]]
+        stops = {s["id"]: s for s in walk}
+        self.assertEqual(len(stops), len(walk))
+        for s in bx.read("palaces/tatar/tatar_db.json")["palace"]["stations"]:
+            self.assertTrue(set(s["vocab"]) <= {x["w"] for x in stops[s["id"]]["words"]})
+        for scene in bx.read("tools/tatar_study_stations.json"):
+            stop = stops[scene["id"]]
+            self.assertEqual(stop["intro"], scene["scene"])
+            self.assertEqual([x["w"] for x in stop["words"]], scene["words"])
+        self.assertEqual({x["w"] for s in walk for x in s["words"]},
+                         {w["bashkir"] for w in bx.read("app/data/tatar/words.json")})
+
+    def test_grammar_cards_reuse_vault_translations(self):
+        grammar = next(w for w in bx.tatar()["wings"] if w["name"] == "Grammar")
+        for s in grammar["stations"]:
+            cards = {x["w"]: x for x in s["words"]}
+            for line in s["lines"]:
+                if line["tt"].startswith("-"):
+                    self.assertNotIn(line["tt"], cards)
+                else:
+                    self.assertEqual(cards[line["tt"]]["en"], line["en"])
+                    self.assertEqual(cards[line["tt"]]["pos"], "expression")
+
     def test_data_is_up_to_date(self):
         self.assertEqual((ROOT / "explorer" / "data.js").read_text(encoding="utf-8"), bx.build())
 

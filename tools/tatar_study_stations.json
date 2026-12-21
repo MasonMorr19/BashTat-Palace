@@ -1,0 +1,149 @@
+[
+  {
+    "wing": "CitiesWater",
+    "id": "st_city_board",
+    "title": "Departure board",
+    "scene": "Trace five city names on a route map. Find the watch factory, then plan the journey.",
+    "words": ["Чистай", "Бөгелмә", "Нурлат", "Иннополис", "Стәрлетамак", "завод", "сәгать заводы", "сәяхәт итү"]
+  },
+  {
+    "wing": "Nature",
+    "id": "st_waterfront",
+    "title": "At the waterfront",
+    "scene": "Follow a ray over the sea. Point to the fish below and trace a flight above the water.",
+    "words": ["нур", "дөнья", "диңгез", "балык", "очу", "йөзү", "карап тору", "сизү"]
+  },
+  {
+    "wing": "Nature",
+    "id": "st_farmyard",
+    "title": "Farmyard gate",
+    "scene": "Walk past the animals one at a time. Close your eyes and name them on the way back.",
+    "words": ["эт", "песи", "сыер", "сарык", "дуңгыз", "тавык", "күркә"]
+  },
+  {
+    "wing": "People",
+    "id": "st_playground",
+    "title": "The games pavilion",
+    "scene": "Imagine a football rolling past a chessboard. Listen for a flute and follow the players.",
+    "words": ["футбол", "шахмат", "уйнау", "курай", "йөгерү", "чабу", "сикерү", "ишетү", "кызык"]
+  },
+  {
+    "wing": "CivicPlaces",
+    "id": "st_language_desk",
+    "title": "Language desk",
+    "scene": "Put a letter between two dictionaries. Translate it, read it through and send it.",
+    "words": ["чит", "инглиз теле", "татар теле", "хат", "тәрҗемә итү", "укып бетерү", "укып утыру", "язып кую", "җибәрү", "кабатлау"]
+  },
+  {
+    "wing": "UseCases",
+    "id": "st_pantry",
+    "title": "The kitchen pantry",
+    "scene": "Choose ingredients from the shelf, then cut, add, mix and stir them at the stove.",
+    "words": ["сыр", "тәмләткеч", "макарон", "он", "борыч", "сарымсак", "аш пешерү", "кыздыру", "кисү", "салу", "кушу", "болгату"]
+  },
+  {
+    "wing": "UseCases",
+    "id": "st_fruit_stall",
+    "title": "Fruit stall",
+    "scene": "Choose fruit by shape and colour. Buy one piece, then taste it.",
+    "words": ["җиләк-җимеш", "җиләк", "әфлисун", "карбыз", "кавын", "йөзем", "банан", "лимон", "сатып алу", "ашап карау"]
+  },
+  {
+    "wing": "UseCases",
+    "id": "st_table",
+    "title": "Setting the table",
+    "scene": "Lay out five objects, pour a drink and sit down for a bite.",
+    "words": ["кашык", "пычак", "чәнечке", "тәлинкә", "чынаяк", "эчемлек", "кофе", "сок", "газлы су", "ашарга утыру", "ашап алу"]
+  },
+  {
+    "wing": "Description",
+    "id": "st_tasting",
+    "title": "Tasting counter",
+    "scene": "Imagine four samples. Describe each taste, decide what you want, then give your opinion.",
+    "words": ["тозлы", "баллы", "ачы", "әче", "теләү", "фикер", "риза", "каршы", "килешү"]
+  },
+  {
+    "wing": "Description",
+    "id": "st_wardrobe",
+    "title": "Open wardrobe",
+    "scene": "Choose an outfit, put it on and find a pair of shoes to match.",
+    "words": ["кием", "чалбар", "итәк", "кофта", "футболка", "шорты", "оек", "туфли", "сандали", "итек", "кию"]
+  },
+  {
+    "wing": "Description",
+    "id": "st_seasons",
+    "title": "Four seasons coat rack",
+    "scene": "Move through the four seasons, choosing a coat, a hat and accessories for each.",
+    "words": ["җәйге", "кышкы", "язгы", "көзге", "куртка", "пальто", "тун", "бияләй", "шарф", "бүрек", "шапка", "яулык"]
+  },
+  {
+    "wing": "Description",
+    "id": "st_fitting",
+    "title": "Fitting room",
+    "scene": "Try two outfits in the mirror. Compare comfort, fit and style in pairs.",
+    "words": ["уңайлы", "уңайсыз", "килешле", "килешсез", "зәвыклы", "зәвыксыз", "карау"]
+  },
+  {
+    "wing": "Description",
+    "id": "st_swatches",
+    "title": "Paint swatches",
+    "scene": "Lay the colour samples beside a drawing and sort them from light to dark.",
+    "words": ["төс", "ачык", "караңгы", "зәңгәрсу", "көрән", "алсу", "соры", "шәмәхә", "рәсем"]
+  },
+  {
+    "wing": "Body",
+    "id": "st_portrait",
+    "title": "Portrait mirror",
+    "scene": "Start with a silhouette, add hair and facial details, then step back and describe the portrait.",
+    "words": ["буй", "уртача", "нечкә", "калын", "бөдрә", "дулкынлы", "җирән", "сакал", "мыек", "сакаллы", "мыеклы", "кендек", "күкрәк"]
+  },
+  {
+    "wing": "Health",
+    "id": "st_clinic",
+    "title": "Clinic waiting room",
+    "scene": "Imagine waiting for help, describing your condition and taking a break after treatment.",
+    "words": ["хәл", "дәвалау", "дәвалану", "борчылу", "ярдәм итү", "ял итү", "көтеп тору", "утыру"]
+  },
+  {
+    "wing": "Emotion",
+    "id": "st_reactions",
+    "title": "Surprise party",
+    "scene": "Imagine a friend opening the door. Describe the first feeling, then the reaction that follows.",
+    "words": ["үпкәләү", "каушау", "шатлану", "курку", "сөю", "көлеп җибәрү", "елап җибәрү"]
+  },
+  {
+    "wing": "Family",
+    "id": "st_morning",
+    "title": "From bed to the front door",
+    "scene": "Rehearse a morning routine, then retrace the steps to bedtime.",
+    "words": ["уяну", "уянып китү", "тору", "юу", "чыгып китү", "кайту", "яту", "йокларга яту", "йоклап китү"]
+  },
+  {
+    "wing": "Family",
+    "id": "st_moving",
+    "title": "Moving day",
+    "scene": "Pack the television, look for the key, move in and decide where everything goes.",
+    "words": ["телевизор", "ачкыч", "табу", "эзләү", "күчену", "яшәү", "ясау", "кую", "калдыру"]
+  },
+  {
+    "wing": "Direction",
+    "id": "st_platform",
+    "title": "On the platform",
+    "scene": "Follow a passenger boarding, getting off and carrying things in different directions.",
+    "words": ["чыгу", "менү", "төшү", "әкрен", "туктату", "алып килү", "алып бару", "алып китү", "барып килү"]
+  },
+  {
+    "wing": "People",
+    "id": "st_doorstep",
+    "title": "A visit at the doorstep",
+    "scene": "Arrive, exchange greetings, tell a story, thank your host and say goodbye.",
+    "words": ["кереп килү", "танышу", "исәнләшү", "кул бирү", "сөйләү", "рәхмәт әйтү", "саубуллашу"]
+  },
+  {
+    "wing": "Time",
+    "id": "st_workbench",
+    "title": "The project clock",
+    "scene": "Imagine a clock above a workbench. Start a task, keep going and finish it.",
+    "words": ["уйлап табу", "мөмкин", "булдыру", "башлау", "башлап җибәрү", "дәвам итү", "бетерү", "эшләп бетерү", "бетү"]
+  }
+]
