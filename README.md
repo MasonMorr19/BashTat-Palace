@@ -155,6 +155,11 @@ then OCM code, then keywords), tap-to-remove words, 🔊 the sentence in the rec
 word by word, ⬇️ an MP3 made by joining the word clips (open with BashTat.bat), and a
 phrasebook. ⚙️ Settings (every Mind) sets the browser voice speed, saves or loads all your
 progress as one JSON file, resets it (tap twice), and shows your stage and the About text.
+Its 🖼️ **Pictures** part finds any painted picture (type "Blue Mosque"): tap a kept version
+to show it first everywhere (with BashTat.bat open it is copied to `<id>.jpg` and
+`index.json` "shown"), or tick 🎨 Repaint with a note ("six minarets, blue tiles inside").
+The list is saved to `palaces/repaint.json` (on this PC only), and `paint_all.bat` paints
+those first, adds your note to the prompt, keeps every old version, then drops them from the list.
 
 | File | What it does |
 |------|--------------|

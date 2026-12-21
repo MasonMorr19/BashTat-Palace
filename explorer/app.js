@@ -39,8 +39,10 @@
   }
   // Pictures painted by tools/paint (palaces/<palace>/pictures/<palace>-<id>.jpg); hidden until one exists.
   function picture(p, id, cls) {
-    var path = "palaces/" + p.id + "/pictures/" + p.id + "-" + id + ".jpg";
+    var first = (picPrefs().first || {})[p.id + "-" + id];
+    var path = "palaces/" + p.id + "/pictures/" + p.id + "-" + id + (first ? ".v" + first : "") + ".jpg";
     var online = D.raw + path, tries = HOSTED ? [online] : [CLIPROOT + path, "../" + path, online];
+    if (first) tries = tries.concat(tries.map(function (u) { return u.replace(/\.v\d+\.jpg$/, ".jpg"); }));  // that version is gone: show the usual one
     return '<span class="picbox"><img class="' + (cls || "pic") + '" alt="" loading="lazy" src="' + esc(tries[0]) + '" data-next="' +
       esc(tries.slice(1).join("|")) + '" onerror="var n=this.dataset.next.split(\'|\').filter(Boolean);' +
       'if(n.length){this.dataset.next=n.slice(1).join(\'|\');this.src=n[0];}else this.parentNode.remove();">' +
@@ -1134,6 +1136,35 @@
   var BKEY = "bashtat-phrasebook-v1", SKEY = "bashtat-settings-v1";
   function bstore() { try { return JSON.parse(localStorage.getItem(BKEY) || "[]"); } catch (e) { return []; } }
   function bsave(b) { try { localStorage.setItem(BKEY, JSON.stringify(b)); } catch (e) { /* private mode */ } }
+  // Settings > Pictures: which kept version shows first, and which pictures to repaint (with a note).
+  var PKEY = "bashtat-pictures-v1", LOCALHOST = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  function picPrefs() { try { var x = JSON.parse(localStorage.getItem(PKEY) || "{}"); } catch (e) { x = {}; } x.first = x.first || {}; x.repaint = x.repaint || []; return x; }
+  function savePicPrefs(x, send) {
+    localStorage.setItem(PKEY, JSON.stringify(x));
+    if (!send || !LOCALHOST) { state.pmsg = LOCALHOST ? "Saved." : "Saved in this browser. Open BashTat.bat to save it into the palace folder too."; return render(); }
+    fetch("/pictures", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(send) })
+      .then(function (r) { return r.json(); }).then(function (j) { state.pmsg = j.error ? "Not saved: " + j.error : "Saved in the palace folder" + (j.repaint ? " (" + j.repaint + " to repaint)" : "") + "."; render(); })
+      .catch(function () { state.pmsg = "Saved in this browser only (the BashTat window is closed)."; render(); });
+  }
+  function picUrl(x, v) { var f = "palaces/" + x.palace + "/pictures/" + x.id + (v ? ".v" + v : "") + ".jpg"; return HOSTED ? D.raw + f : CLIPROOT + f; }
+  function viewPictures() {
+    var P = D.pics || [], pref = picPrefs(), q = (state.pq || "").toLowerCase(), rp = {};
+    pref.repaint.forEach(function (r) { rp[r.id] = r; });
+    var hits = P.filter(function (x) { return !q ? rp[x.id] || x.versions.length >= 1 : (x.title + " " + x.locus + " " + x.id).toLowerCase().indexOf(q) >= 0; }).slice(0, 40);
+    var rows = hits.map(function (x) {
+      var vs = x.versions.length ? x.versions : (x.has ? [0] : []), chosen = pref.first[x.id] || x.shown;
+      var thumbs = vs.map(function (v) {
+        return '<button class="pickpic' + (v && v === chosen ? " on" : "") + '" data-pfirst="' + esc(x.id) + '" data-v="' + v + '" title="' + (v ? "Show version " + v + " first" : "The picture shown now") + '"><img loading="lazy" alt="" src="' + esc(picUrl(x, v)) + '" onerror="this.parentNode.remove()"><span>' + (v ? "v" + v : "now") + "</span></button>";
+      }).join("");
+      return '<div class="card picrow"><p><b>' + esc(x.title) + '</b> <span class="meta">' + esc(x.palace + " · " + x.locus) + "</span></p><div class=\"row\">" + (thumbs || '<span class="meta">Not painted yet.</span>') + "</div>" +
+        '<label><input type="checkbox" data-prep="' + esc(x.id) + '"' + (rp[x.id] ? " checked" : "") + "> 🎨 Repaint</label> " +
+        '<input class="pnote" data-pnote="' + esc(x.id) + '" placeholder="What should change? e.g. six minarets, blue tiles inside" value="' + esc((rp[x.id] || {}).note || "") + '"></div>';
+    }).join("");
+    return "<h3>🖼️ Pictures</h3><p>Tap a version to show it first everywhere. Tick 🎨 Repaint (add a note if you like) and paint_all.bat paints those first, keeping every old version.</p>" +
+      '<input id="pq" placeholder="Find a picture (e.g. Blue Mosque, Sultanahmet, Ufa)" value="' + esc(state.pq || "") + '"> <span class="meta">' + (q ? hits.length + " shown" : "Showing repainted pictures and your repaint list. Type to find any of the " + P.length + "") + "</span>" +
+      (state.pmsg ? '<p class="ok">' + esc(state.pmsg) + "</p>" : "") + '<div class="pics">' + rows + "</div>" +
+      (pref.repaint.length ? '<p><b>Repaint list:</b> ' + pref.repaint.map(function (r) { return esc(r.id); }).join(", ") + ' <button class="btn" id="psend">💾 Save repaint list</button></p>' : "");
+  }
   function settings() { try { var s = JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) { s = {}; } s.rate = s.rate || 0.85; return s; }
   function bankWord(w) { var B = ((D.rooms || {}).builder || {}).bank || [], hit = null; B.forEach(function (c) { c[1].forEach(function (x) { if (x.w === w) hit = x; }); }); return hit; }
   // Play the recorded clip of each word, one after another (every Bashkir word has one).
@@ -1189,7 +1220,7 @@
     var s = settings(), j = jstore(), m = mastered(p), lang = lname(p);
     var stage = m >= 500 && j.truth ? ["🟣 Religious (Identity Seeker)", "You're making " + lang + " part of who you are."] :
       m >= 100 || j.reviews >= 200 ? ["🟡 Ethical (Committed Learner)", "You've chosen to commit. Daily practice is your path."] : ["🔵 Aesthetic (Curious Explorer)", "Exploration and curiosity drive you. Beautiful!"];
-    return "<h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
+    return viewPictures() + "<hr><h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
       '<label>Browser voice speed <input type="range" id="srate" min="0.5" max="1.5" step="0.05" value="' + s.rate + '"> <b>' + s.rate.toFixed(2) + "</b></label>" +
       '<p><button class="btn" data-say="' + esc({ bashkir: "Сәләм", tatar: "Сәлам", turkish: "Merhaba" }[p.id] || "Сәләм") + '">🔊 Try it</button></p>' +
       "<h3>🔄 Your progress</h3><p>Everything you do here (lanterns, review boxes, Verb Lab scores, journey, phrasebook) is kept in this browser on this computer. Save a copy to move it to another computer or keep it safe.</p>" +
@@ -1244,8 +1275,13 @@
   document.addEventListener("click", function (e) {
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend");
     if (!t) return;
+    if (t.dataset.pfirst) {
+      var pf = picPrefs(), v = +t.dataset.v;
+      if (v) { pf.first[t.dataset.pfirst] = v; var one = {}; one[t.dataset.pfirst] = v; savePicPrefs(pf, { first: one }); } return;
+    }
+    if (t.id === "psend") { var pr = picPrefs(); savePicPrefs(pr, { repaint: pr.repaint }); return; }
     if (t.dataset.pgclip) { var pc = t.dataset.pgclip.split("|"), pp = D.palaces.filter(function (x) { return x.id === pc[0]; })[0]; if (pp) play(pp, pc[1]); return; }
     if (t.dataset.pg) {
       if (t.dataset.pg === "again") { state.pgq = 0; state.pgSaid = null; }
@@ -1307,8 +1343,18 @@
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
+    if (e.target.id === "pq") { state.pq = e.target.value; state.pmsg = ""; render(); var pq = document.getElementById("pq"); pq.focus(); pq.setSelectionRange(pq.value.length, pq.value.length); }
   });
   document.addEventListener("change", function (e) {
+    if (e.target.dataset && (e.target.dataset.prep || e.target.dataset.pnote)) {
+      var pp = picPrefs(), id = e.target.dataset.prep || e.target.dataset.pnote, row = pp.repaint.filter(function (r) { return r.id === id; })[0];
+      if (e.target.dataset.prep) {
+        if (e.target.checked && !row) pp.repaint.push({ id: id, note: (document.querySelector('[data-pnote="' + id + '"]') || {}).value || "" });
+        if (!e.target.checked) pp.repaint = pp.repaint.filter(function (r) { return r.id !== id; });
+      } else if (row) row.note = e.target.value;
+      else if (e.target.value) pp.repaint.push({ id: id, note: e.target.value });
+      savePicPrefs(pp, { repaint: pp.repaint }); return;
+    }
     if (e.target.id === "tuprov" || e.target.id === "tufact") { state[e.target.id] = e.target.value; render(); }
     if (e.target.id === "ccw") { state.ccw = e.target.value; render(); }
     if (e.target.id === "spw") { state.spw = e.target.value; render(); }

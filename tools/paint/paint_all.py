@@ -78,6 +78,28 @@ def todo(items: list, palace: str | None) -> list:
     return out
 
 
+REPAINT = paint.ROOT / "palaces" / "repaint.json"
+
+
+def repaint_list(items: list, palace: str | None) -> list:
+    """Pictures you ticked in Settings > Pictures (palaces/repaint.json), each with your note."""
+    if not REPAINT.is_file():
+        return []
+    by_id = {it["id"]: it for it in items}
+    out = []
+    for r in json.loads(REPAINT.read_text(encoding="utf-8")):
+        it = by_id.get(r.get("id"))
+        if it and (not palace or it["palace"] == palace):
+            out.append(it | {"note": r.get("note", ""), "repaint": True})
+    return out
+
+
+def drop_from_repaint(pid: str):
+    if REPAINT.is_file():
+        rows = [r for r in json.loads(REPAINT.read_text(encoding="utf-8")) if r.get("id") != pid]
+        REPAINT.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def hm(seconds: float) -> str:
     m = int(seconds // 60)
     return f"{m // 60} h {m % 60:02d} min" if m >= 60 else f"{m} min"
@@ -91,11 +113,12 @@ def main(argv=None):
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
     data = json.loads(paint.PROMPTS.read_text(encoding="utf-8"))
     total = [i for i in data["items"] if not a.palace or i["palace"] == a.palace]
-    left = todo(data["items"], a.palace)
+    again = repaint_list(data["items"], a.palace)
+    left = again + [it for it in todo(data["items"], a.palace) if it["id"] not in {x["id"] for x in again}]
     if a.limit:
         left = left[:a.limit]
     print(f"BashTat paint: {len(total) - len(todo(data['items'], a.palace))} of {len(total)} pictures made; "
-          f"painting {len(left)} now (offline, {paint.LOCAL}).")
+          f"painting {len(left)} now (offline, {paint.LOCAL}), {len(again)} of them repaints you asked for.")
     if not left:
         print("Nothing to paint. All pictures are made.")
         return
@@ -117,8 +140,12 @@ def main(argv=None):
             live_page(data["items"], it, line)
         idx = paint.read_index(it["palace"])
         prompt = idx.get(it["id"], {}).get("prompt", it["prompt"])
+        if it.get("note"):  # your words from Settings > Pictures, e.g. "six minarets, blue tiles inside"
+            prompt = f"{prompt}, {it['note']}"
         t0 = time.time()
-        paint.paint(it, prompt, "local", False, data["style"], data["negative"])
+        paint.paint(it, prompt, "local", bool(it.get("repaint")), data["style"], data["negative"])
+        if it.get("repaint"):
+            drop_from_repaint(it["id"])
         times.append(time.time() - t0)
         avg = sum(times[-10:]) / len(times[-10:])
         line = f"{n:,} of {len(left):,} done | {avg:.0f} s a picture | about {hm(avg * (len(left) - n))} left"
