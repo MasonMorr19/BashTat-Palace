@@ -70,6 +70,8 @@ def palace_walk(palace: str) -> list[str]:
             out.append(x["name"])
             for r in x.get("rooms", []):
                 out += [r.get("word", ""), r.get("sentence", "")]
+                out += [w["w"] for w in r.get("words_en", [])]          # Perch rooms: every word
+                out += [s["t"] for s in r.get("sentences", [])]       # and every sentence
     return out
 
 

@@ -1,5 +1,24 @@
 {
   "about": "Pook: small real places inside a wing of the Tatar palace, each with three rooms (Керү entrance, Үзәк centre, Күренеш view). Hand-kept. Facts are short, in our own words, with sources; coordinates only where a source gives them. 'unsure' marks what still needs checking. Where a place has a history of conquest, its last room ends on a peace word.",
+  "gloss": {
+    "тынычлык": "peace",
+    "елга": "river",
+    "күк": "sky",
+    "ат": "horse",
+    "кыр": "field",
+    "көрәш": "wrestling (köräş)",
+    "күн": "leather",
+    "язу": "writing",
+    "чәчәк": "flower",
+    "агач": "tree",
+    "җен": "spirit (jinn)",
+    "буяу": "paint",
+    "хәреф": "letter",
+    "кашык": "spoon",
+    "йөгерү": "running",
+    "ай": "moon"
+  },
+  "gloss_src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)",
   "pook": [
     {
       "id": "kazan_kremlin",
@@ -19,106 +38,334 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "кала",
+            "елга",
+            "күк"
+          ],
+          "imago": "white walls and towers on a hill above the Kazanka and the Volga, the blue domes and four minarets of a great mosque inside",
+          "statue": "a golden eagle over the white walls",
+          "action": "it circles the leaning tower and lands on a minaret",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "кала",
+          "words_en": [
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
+            },
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "күк",
+              "en": "sky",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "en": "city, town",
+          "sentence": "Бу — Казан Кремле.",
+          "sentence_en": "This is Kazan Kremlin.",
+          "sentences": [
+            {
+              "t": "Бу — Казан Кремле.",
+              "en": "This is Kazan Kremlin.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу елгамы?",
+              "en": "Is it a river?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3993557"
+            }
+          ]
+        },
+        {
           "room": "Керү",
           "room_en": "Entrance",
           "word": "манара",
           "en": "tower, minaret",
-          "sentence": "Монда манара бар.",
-          "sentence_en": "There is a tower here.",
+          "sentence": "Монда манара, капка һәм таш бар.",
+          "sentence_en": "Here you find: tower, gate and stone.",
           "zoom": "gate",
           "words": [
-            "манара"
+            "манара",
+            "капка",
+            "таш"
           ],
           "words_en": [
             {
               "w": "манара",
               "en": "tower, minaret",
               "src": "palace"
+            },
+            {
+              "w": "капка",
+              "en": "gate",
+              "src": "wiktionary"
+            },
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Монда манара бар.",
-              "en": "There is a tower here.",
+              "t": "Монда манара, капка һәм таш бар.",
+              "en": "Here you find: tower, gate and stone.",
               "src": "pattern"
             },
             {
-              "t": "Манара ишелеп төшәчәк.",
-              "en": "The tower is going to collapse.",
+              "t": "Монда манара бар.",
+              "en": "There is a tower here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Капка ябылды.",
+              "en": "The gate closed.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/6144434"
+              "url": "https://tatoeba.org/sentences/show/13303527"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда манара бар.",
+              "en": "There is a tower here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a white stone gate tower, its clock above the arch",
+          "statue": "a guard at the gate",
+          "action": "he steps aside and the gate opens onto the Kremlin"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "урам",
+            "агач",
+            "кош"
+          ],
+          "imago": "a street inside the walls, trees and pigeons, old buildings",
+          "statue": "a pigeon on the path",
+          "action": "it walks ahead of you like a guide",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "урам",
+          "words_en": [
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "palace"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "street",
+          "sentence": "Монда урам, агач һәм кош бар.",
+          "sentence_en": "Here you find: street, tree and bird.",
+          "sentences": [
+            {
+              "t": "Монда урам, агач һәм кош бар.",
+              "en": "Here you find: street, tree and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "мәчет",
           "en": "mosque",
-          "sentence": "Монда мәчет бар.",
-          "sentence_en": "There is a mosque here.",
+          "sentence": "Монда мәчет, манара һәм гарәп бар.",
+          "sentence_en": "Here you find: mosque, tower and Arab.",
           "zoom": "heart",
           "words": [
-            "мәчет"
+            "мәчет",
+            "манара",
+            "гарәп"
           ],
           "words_en": [
             {
               "w": "мәчет",
               "en": "mosque",
               "src": "palace"
+            },
+            {
+              "w": "манара",
+              "en": "tower, minaret",
+              "src": "palace"
+            },
+            {
+              "w": "гарәп",
+              "en": "Arab",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Монда мәчет бар.",
-              "en": "There is a mosque here.",
+              "t": "Монда мәчет, манара һәм гарәп бар.",
+              "en": "Here you find: mosque, tower and Arab.",
               "src": "pattern"
             },
             {
-              "t": "Ул мәчеткә кайтты.",
-              "en": "He returned to the mosque.",
+              "t": "Монда мәчет бар.",
+              "en": "There is a mosque here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Севильядагы кафедраль чиркәү гөмбәзе элек мәчет манарасы булган.",
+              "en": "The steeple of the cathedral of Seville used to be a minaret.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/13797061"
+              "url": "https://tatoeba.org/sentences/show/5037318"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда мәчет бар.",
+              "en": "There is a mosque here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the Qol Şärif mosque, white with turquoise domes and tall minarets",
+          "statue": "an imam in the courtyard",
+          "action": "he lifts his hands and the call to prayer rises"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "таш",
+            "кул",
+            "алтын"
+          ],
+          "imago": "a carved white stone and a gold crescent on top of a minaret",
+          "statue": "your own hand on the warm stone",
+          "action": "you trace the old carving with one finger",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "таш",
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            },
+            {
+              "w": "алтын",
+              "en": "gold",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "stone",
+          "sentence": "Монда таш, кул һәм алтын бар.",
+          "sentence_en": "Here you find: stone, hand and gold.",
+          "sentences": [
+            {
+              "t": "Монда таш, кул һәм алтын бар.",
+              "en": "Here you find: stone, hand and gold.",
+              "src": "pattern"
+            },
+            {
+              "t": "Алтын – ул бары тик сары таш кына.",
+              "en": "Gold is nothing but a yellow rock.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13580138"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "тарих",
           "en": "history",
-          "sentence": "Монда тарих бар.",
-          "sentence_en": "There is history here.",
+          "sentence": "Монда тарих, халык һәм тынычлык бар.",
+          "sentence_en": "Here you find: history, a people and peace.",
           "zoom": "lookout",
           "words": [
-            "тарих"
+            "тарих",
+            "халык",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "тарих",
               "en": "history",
               "src": "palace"
+            },
+            {
+              "w": "халык",
+              "en": "a people, the folk",
+              "src": "palace"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда тарих бар.",
-              "en": "There is history here.",
+              "t": "Монда тарих, халык һәм тынычлык бар.",
+              "en": "Here you find: history, a people and peace.",
               "src": "pattern"
             },
             {
-              "t": "Ул тарихчы.",
-              "en": "He's a historian.",
+              "t": "Монда тарих бар.",
+              "en": "There is history here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Татарларның, бөтен яктан да тарихи халыкның, хакыйкый тарихы әле язылмаган.",
+              "en": "The true history of Tatars, of the people in every respect historical, is not written yet.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/3402777"
+              "url": "https://tatoeba.org/sentences/show/6171772"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда тарих бар.",
+              "en": "There is history here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the wall: the river, the city, mosque and cathedral side by side",
+          "statue": "the people of Kazan walking below",
+          "action": "they pass each other in peace"
         }
       ]
     },
@@ -140,106 +387,334 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "кала",
+            "күл",
+            "мәчет"
+          ],
+          "imago": "a quarter of colourful wooden houses and old mosques on the shore of Lake Kaban",
+          "statue": "a golden eagle above the lake",
+          "action": "it skims the water and rises over the rooftops",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "кала",
+          "words_en": [
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
+            },
+            {
+              "w": "күл",
+              "en": "lake",
+              "src": "palace"
+            },
+            {
+              "w": "мәчет",
+              "en": "mosque",
+              "src": "palace"
+            }
+          ],
+          "en": "city, town",
+          "sentence": "Бу — Иске Татар бистәсе.",
+          "sentence_en": "This is Old Tatar Quarter.",
+          "sentences": [
+            {
+              "t": "Бу — Иске Татар бистәсе.",
+              "en": "This is Old Tatar Quarter.",
+              "src": "pattern"
+            },
+            {
+              "t": "Берсекөнгә кадәр калам.",
+              "en": "I'll stay until the day after tomorrow.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/2904367"
+            }
+          ]
+        },
+        {
           "room": "Керү",
           "room_en": "Entrance",
           "word": "урам",
           "en": "street",
-          "sentence": "Монда урам бар.",
-          "sentence_en": "There is a street here.",
+          "sentence": "Монда урам, ишек һәм йорт бар.",
+          "sentence_en": "Here you find: street, door and house.",
           "zoom": "gate",
           "words": [
-            "урам"
+            "урам",
+            "ишек",
+            "йорт"
           ],
           "words_en": [
             {
               "w": "урам",
               "en": "street",
               "src": "palace"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "palace"
+            },
+            {
+              "w": "йорт",
+              "en": "house",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Монда урам бар.",
-              "en": "There is a street here.",
+              "t": "Монда урам, ишек һәм йорт бар.",
+              "en": "Here you find: street, door and house.",
               "src": "pattern"
             },
             {
-              "t": "Том урамда уйный.",
-              "en": "Tom plays outside.",
+              "t": "Монда урам бар.",
+              "en": "There is a street here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Ишек ябыла.",
+              "en": "The door is closing.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/4004897"
+              "url": "https://tatoeba.org/sentences/show/14111631"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда урам бар.",
+              "en": "There is a street here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a narrow street of carved wooden houses with green gates",
+          "statue": "an old woman at her gate",
+          "action": "she waves you in for tea"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "агач",
+            "өй",
+            "кош"
+          ],
+          "imago": "trees, wooden houses painted blue and green, birds on the fences",
+          "statue": "a cat on a windowsill",
+          "action": "it watches you pass with half-closed eyes",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "агач",
+          "words_en": [
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "өй",
+              "en": "house, home",
+              "src": "palace"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "tree",
+          "sentence": "Монда агач, өй һәм кош бар.",
+          "sentence_en": "Here you find: tree, house and bird.",
+          "sentences": [
+            {
+              "t": "Монда агач, өй һәм кош бар.",
+              "en": "Here you find: tree, house and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "күл",
           "en": "lake",
-          "sentence": "Монда күл бар.",
-          "sentence_en": "There is a lake here.",
+          "sentence": "Монда күл, мәчет һәм манара бар.",
+          "sentence_en": "Here you find: lake, mosque and tower.",
           "zoom": "heart",
           "words": [
-            "күл"
+            "күл",
+            "мәчет",
+            "манара"
           ],
           "words_en": [
             {
               "w": "күл",
               "en": "lake",
               "src": "palace"
+            },
+            {
+              "w": "мәчет",
+              "en": "mosque",
+              "src": "palace"
+            },
+            {
+              "w": "манара",
+              "en": "tower, minaret",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Монда күл бар.",
-              "en": "There is a lake here.",
+              "t": "Монда күл, мәчет һәм манара бар.",
+              "en": "Here you find: lake, mosque and tower.",
               "src": "pattern"
             },
             {
-              "t": "Бу күл тирәнме?",
-              "en": "How deep is this lake?",
+              "t": "Монда күл бар.",
+              "en": "There is a lake here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Севильядагы кафедраль чиркәү гөмбәзе элек мәчет манарасы булган.",
+              "en": "The steeple of the cathedral of Seville used to be a minaret.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/3996738"
+              "url": "https://tatoeba.org/sentences/show/5037318"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда күл бар.",
+              "en": "There is a lake here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the Märcani mosque, the first stone mosque of the quarter",
+          "statue": "Şihabetdin Märcani, the scholar",
+          "action": "he opens a book in the mosque's library"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "ишек",
+            "кул",
+            "агач"
+          ],
+          "imago": "a carved wooden window frame with flowers painted on it",
+          "statue": "your own hand on the wooden door",
+          "action": "you knock twice and a voice says кер (come in)",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "ишек",
+          "words_en": [
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "palace"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "en": "door",
+          "sentence": "Монда ишек, кул һәм агач бар.",
+          "sentence_en": "Here you find: door, hand and tree.",
+          "sentences": [
+            {
+              "t": "Монда ишек, кул һәм агач бар.",
+              "en": "Here you find: door, hand and tree.",
+              "src": "pattern"
+            },
+            {
+              "t": "Агачлар сирәгәя башлады.",
+              "en": "The trees began to thin.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13573202"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "бакча",
           "en": "garden",
-          "sentence": "Монда бакча бар.",
-          "sentence_en": "There is a garden here.",
+          "sentence": "Монда бакча, кояш һәм тынычлык бар.",
+          "sentence_en": "Here you find: garden, sun and peace.",
           "zoom": "lookout",
           "words": [
-            "бакча"
+            "бакча",
+            "кояш",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "бакча",
               "en": "garden",
               "src": "palace"
+            },
+            {
+              "w": "кояш",
+              "en": "sun",
+              "src": "wiktionary"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда бакча бар.",
-              "en": "There is a garden here.",
+              "t": "Монда бакча, кояш һәм тынычлык бар.",
+              "en": "Here you find: garden, sun and peace.",
               "src": "pattern"
             },
             {
-              "t": "Бакча өй артында.",
-              "en": "The garden is behind the house.",
+              "t": "Монда бакча бар.",
+              "en": "There is a garden here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Кояш кайда?",
+              "en": "Where is the sun?",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/752144"
+              "url": "https://tatoeba.org/sentences/show/3997980"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда бакча бар.",
+              "en": "There is a garden here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "sunset over Lake Kaban, a garden full of flowers",
+          "statue": "a family in the garden",
+          "action": "they sit in the evening light in peace"
         }
       ]
     },
@@ -261,61 +736,44 @@
       "unsure": "one source so far; coordinates still to add",
       "rooms": [
         {
-          "room": "Керү",
-          "room_en": "Entrance",
-          "word": "тарих",
-          "en": "history",
-          "sentence": "Монда тарих бар.",
-          "sentence_en": "There is history here.",
-          "zoom": "gate",
+          "zoom": "eagle",
           "words": [
-            "тарих"
+            "елга",
+            "кала",
+            "кояш"
           ],
-          "words_en": [
-            {
-              "w": "тарих",
-              "en": "history",
-              "src": "palace"
-            }
-          ],
-          "sentences": [
-            {
-              "t": "Монда тарих бар.",
-              "en": "There is history here.",
-              "src": "pattern"
-            },
-            {
-              "t": "Ул тарихчы.",
-              "en": "He's a historian.",
-              "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/3402777"
-            }
-          ],
-          "stair": "II · To Live",
-          "pic": "entrance"
-        },
-        {
-          "room": "Үзәк",
-          "room_en": "Centre",
+          "imago": "ancient white ruins on the green bank of the wide Volga",
+          "statue": "a golden eagle over the river",
+          "action": "it follows the Volga to the old city",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
           "word": "елга",
-          "en": "river",
-          "sentence": "Монда елга бар.",
-          "sentence_en": "There is a river here.",
-          "zoom": "heart",
-          "words": [
-            "елга"
-          ],
           "words_en": [
             {
               "w": "елга",
               "en": "river",
-              "src": "palace"
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кояш",
+              "en": "sun",
+              "src": "wiktionary"
             }
           ],
+          "en": "river",
+          "sentence": "Бу — Болгар.",
+          "sentence_en": "This is Bolgar.",
           "sentences": [
             {
-              "t": "Монда елга бар.",
-              "en": "There is a river here.",
+              "t": "Бу — Болгар.",
+              "en": "This is Bolgar.",
               "src": "pattern"
             },
             {
@@ -324,22 +782,32 @@
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/3993557"
             }
-          ],
-          "stair": "IV · To Imagine",
-          "pic": "centre"
+          ]
         },
         {
-          "room": "Күренеш",
-          "room_en": "View",
-          "word": "таш",
-          "en": "stone",
-          "sentence": "Монда таш бар.",
-          "sentence_en": "There is stone here.",
-          "zoom": "lookout",
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "тарих",
+          "en": "history",
+          "sentence": "Монда тарих, капка һәм таш бар.",
+          "sentence_en": "Here you find: history, gate and stone.",
+          "zoom": "gate",
           "words": [
+            "тарих",
+            "капка",
             "таш"
           ],
           "words_en": [
+            {
+              "w": "тарих",
+              "en": "history",
+              "src": "palace"
+            },
+            {
+              "w": "капка",
+              "en": "gate",
+              "src": "wiktionary"
+            },
             {
               "w": "таш",
               "en": "stone",
@@ -348,19 +816,254 @@
           ],
           "sentences": [
             {
-              "t": "Монда таш бар.",
-              "en": "There is stone here.",
+              "t": "Монда тарих, капка һәм таш бар.",
+              "en": "Here you find: history, gate and stone.",
               "src": "pattern"
             },
             {
-              "t": "Кемдер аңа таш атты.",
-              "en": "Someone threw a rock at him.",
+              "t": "Монда тарих бар.",
+              "en": "There is history here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Капка ябылды.",
+              "en": "The gate closed.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/14135287"
+              "url": "https://tatoeba.org/sentences/show/13303527"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда тарих бар.",
+              "en": "There is history here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the stone gateway to the ancient city of the Volga Bulgars",
+          "statue": "a guide with a map",
+          "action": "she points to the year 922 carved on a stone"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "юл",
+            "кош",
+            "агач"
+          ],
+          "imago": "a path between old stone ruins and green grass",
+          "statue": "a lark singing over the grass",
+          "action": "it rises straight up into the sky",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "юл",
+          "words_en": [
+            {
+              "w": "юл",
+              "en": "road, way, path",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "en": "road, way, path",
+          "sentence": "Монда юл, кош һәм агач бар.",
+          "sentence_en": "Here you find: road, bird and tree.",
+          "sentences": [
+            {
+              "t": "Монда юл, кош һәм агач бар.",
+              "en": "Here you find: road, bird and tree.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
+            }
+          ]
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "елга",
+          "en": "river",
+          "sentence": "Монда елга, мәчет һәм манара бар.",
+          "sentence_en": "Here you find: river, mosque and tower.",
+          "zoom": "heart",
+          "words": [
+            "елга",
+            "мәчет",
+            "манара"
+          ],
+          "words_en": [
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "мәчет",
+              "en": "mosque",
+              "src": "palace"
+            },
+            {
+              "w": "манара",
+              "en": "tower, minaret",
+              "src": "palace"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда елга, мәчет һәм манара бар.",
+              "en": "Here you find: river, mosque and tower.",
+              "src": "pattern"
+            },
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Севильядагы кафедраль чиркәү гөмбәзе элек мәчет манарасы булган.",
+              "en": "The steeple of the cathedral of Seville used to be a minaret.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/5037318"
+            }
+          ],
+          "stair": "IV · To Imagine",
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the White Mosque and the old minaret, where Islam was accepted in 922",
+          "statue": "Ibn Fadlan, the traveller from Baghdad",
+          "action": "he writes in his notebook what he sees"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "таш",
+            "китап",
+            "кул"
+          ],
+          "imago": "an old stone with Arabic letters and a big Quran on a stand",
+          "statue": "your own hand",
+          "action": "you turn one huge page very carefully",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "таш",
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            },
+            {
+              "w": "китап",
+              "en": "book",
+              "src": "palace"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            }
+          ],
+          "en": "stone",
+          "sentence": "Монда таш, китап һәм кул бар.",
+          "sentence_en": "Here you find: stone, book and hand.",
+          "sentences": [
+            {
+              "t": "Монда таш, китап һәм кул бар.",
+              "en": "Here you find: stone, book and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Аңа китапларны бир.",
+              "en": "Give him the books.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13802217"
+            }
+          ]
+        },
+        {
+          "room": "Күренеш",
+          "room_en": "View",
+          "word": "таш",
+          "en": "stone",
+          "sentence": "Монда таш, халык һәм тынычлык бар.",
+          "sentence_en": "Here you find: stone, a people and peace.",
+          "zoom": "lookout",
+          "words": [
+            "таш",
+            "халык",
+            "тынычлык"
+          ],
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            },
+            {
+              "w": "халык",
+              "en": "a people, the folk",
+              "src": "palace"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда таш, халык һәм тынычлык бар.",
+              "en": "Here you find: stone, a people and peace.",
+              "src": "pattern"
+            },
+            {
+              "t": "Монда таш бар.",
+              "en": "There is stone here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Халык усалланды.",
+              "en": "The people have become angry.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4788171"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда таш бар.",
+              "en": "There is stone here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the high bank: the Volga, flat and silver, all the way to the horizon",
+          "statue": "people of many faiths at the river",
+          "action": "they look at the same water in peace"
         }
       ]
     },
@@ -382,27 +1085,44 @@
       "unsure": "one source so far",
       "rooms": [
         {
-          "room": "Керү",
-          "room_en": "Entrance",
-          "word": "елга",
-          "en": "river",
-          "sentence": "Монда елга бар.",
-          "sentence_en": "There is a river here.",
-          "zoom": "gate",
+          "zoom": "eagle",
           "words": [
-            "елга"
+            "елга",
+            "кала",
+            "көймә"
           ],
+          "imago": "a small green island town with white churches where three rivers meet",
+          "statue": "a golden eagle over the water",
+          "action": "it circles the island once",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "елга",
           "words_en": [
             {
               "w": "елга",
               "en": "river",
-              "src": "palace"
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
+            },
+            {
+              "w": "көймә",
+              "en": "boat",
+              "src": "wiktionary"
             }
           ],
+          "en": "river",
+          "sentence": "Бу — Зөя.",
+          "sentence_en": "This is Sviyazhsk island.",
           "sentences": [
             {
-              "t": "Монда елга бар.",
-              "en": "There is a river here.",
+              "t": "Бу — Зөя.",
+              "en": "This is Sviyazhsk island.",
               "src": "pattern"
             },
             {
@@ -411,33 +1131,158 @@
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/3993557"
             }
+          ]
+        },
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "елга",
+          "en": "river",
+          "sentence": "Монда елга, күпер һәм юл бар.",
+          "sentence_en": "Here you find: river, bridge and road.",
+          "zoom": "gate",
+          "words": [
+            "елга",
+            "күпер",
+            "юл"
+          ],
+          "words_en": [
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "күпер",
+              "en": "bridge",
+              "src": "palace"
+            },
+            {
+              "w": "юл",
+              "en": "road, way, path",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда елга, күпер һәм юл бар.",
+              "en": "Here you find: river, bridge and road.",
+              "src": "pattern"
+            },
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Елга ага.",
+              "en": "The river flows.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4773073"
+            }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a long road on a dam across the water to the island",
+          "statue": "a cyclist on the dam",
+          "action": "he rings his bell and rides onto the island"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "агач",
+            "чәчәк",
+            "кош"
+          ],
+          "imago": "trees and flowers along a quiet lane, birds in the bushes",
+          "statue": "a monk sweeping the path",
+          "action": "he sweeps slowly and nods to you",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "агач",
+          "words_en": [
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "чәчәк",
+              "en": "flower",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "tree",
+          "sentence": "Монда агач, чәчәк һәм кош бар.",
+          "sentence_en": "Here you find: tree, flower and bird.",
+          "sentences": [
+            {
+              "t": "Монда агач, чәчәк һәм кош бар.",
+              "en": "Here you find: tree, flower and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "су",
           "en": "water",
-          "sentence": "Монда су бар.",
-          "sentence_en": "There is water here.",
+          "sentence": "Монда су, таш һәм балык бар.",
+          "sentence_en": "Here you find: water, stone and fish.",
           "zoom": "heart",
           "words": [
-            "су"
+            "су",
+            "таш",
+            "балык"
           ],
           "words_en": [
             {
               "w": "су",
               "en": "water",
               "src": "palace"
+            },
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            },
+            {
+              "w": "балык",
+              "en": "fish",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Монда су, таш һәм балык бар.",
+              "en": "Here you find: water, stone and fish.",
+              "src": "pattern"
+            },
+            {
               "t": "Монда су бар.",
               "en": "There is water here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Су ага.",
@@ -447,41 +1292,127 @@
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда су бар.",
+              "en": "There is water here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the river all around the island, water on every side",
+          "statue": "a fisherman in a boat",
+          "action": "he casts his net into the calm water"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "буяу",
+            "кул",
+            "төс"
+          ],
+          "imago": "an old fresco, its paint faded blue and red",
+          "statue": "a painter restoring the wall",
+          "action": "she touches the paint with a tiny brush",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "буяу",
+          "words_en": [
+            {
+              "w": "буяу",
+              "en": "paint",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            },
+            {
+              "w": "төс",
+              "en": "colour",
+              "src": "palace"
+            }
+          ],
+          "en": "paint",
+          "sentence": "Монда буяу, кул һәм төс бар.",
+          "sentence_en": "Here you find: paint, hand and colour.",
+          "sentences": [
+            {
+              "t": "Монда буяу, кул һәм төс бар.",
+              "en": "Here you find: paint, hand and colour.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кул гына селтәде.",
+              "en": "He just waved his hand.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/2818936"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "тынычлык",
           "en": "peace, calm",
-          "sentence": "Монда тынычлык бар.",
-          "sentence_en": "There is peace here.",
+          "sentence": "Монда тынычлык, күк һәм кояш бар.",
+          "sentence_en": "Here you find: peace, sky and sun.",
           "zoom": "lookout",
           "words": [
-            "тынычлык"
+            "тынычлык",
+            "күк",
+            "кояш"
           ],
           "words_en": [
             {
               "w": "тынычлык",
-              "en": "peace, calm",
-              "src": "pook.json"
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "күк",
+              "en": "sky",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кояш",
+              "en": "sun",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Монда тынычлык бар.",
-              "en": "There is peace here.",
+              "t": "Монда тынычлык, күк һәм кояш бар.",
+              "en": "Here you find: peace, sky and sun.",
               "src": "pattern"
             },
             {
-              "t": "Этемне тынычлыкта калдыр.",
-              "en": "Leave my dog alone.",
+              "t": "Монда тынычлык бар.",
+              "en": "There is peace here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Кояш кайда?",
+              "en": "Where is the sun?",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/13433557"
+              "url": "https://tatoeba.org/sentences/show/3997980"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда тынычлык бар.",
+              "en": "There is peace here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "evening: still water, open sky, the island quiet",
+          "statue": "the bells of the island",
+          "action": "they ring once and then all is calm"
         }
       ]
     },
@@ -504,61 +1435,44 @@
       ],
       "rooms": [
         {
-          "room": "Керү",
-          "room_en": "Entrance",
-          "word": "тау",
-          "en": "mountain, hill",
-          "sentence": "Монда тау бар.",
-          "sentence_en": "There is a mountain here.",
-          "zoom": "gate",
+          "zoom": "eagle",
           "words": [
-            "тау"
+            "тау",
+            "елга",
+            "кала"
           ],
+          "imago": "a stone tower on a high wooded bank where two rivers meet",
+          "statue": "a golden eagle on the tower",
+          "action": "it looks down at the rivers",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "тау",
           "words_en": [
             {
               "w": "тау",
               "en": "mountain, hill",
               "src": "palace"
-            }
-          ],
-          "sentences": [
-            {
-              "t": "Монда тау бар.",
-              "en": "There is a mountain here.",
-              "src": "pattern"
             },
-            {
-              "t": "Шәһәр тау итәгендә урнашкан.",
-              "en": "The city is located at the foot of the mountain.",
-              "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/14112885"
-            }
-          ],
-          "stair": "II · To Live",
-          "pic": "entrance"
-        },
-        {
-          "room": "Үзәк",
-          "room_en": "Centre",
-          "word": "елга",
-          "en": "river",
-          "sentence": "Монда елга бар.",
-          "sentence_en": "There is a river here.",
-          "zoom": "heart",
-          "words": [
-            "елга"
-          ],
-          "words_en": [
             {
               "w": "елга",
               "en": "river",
-              "src": "palace"
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
             }
           ],
+          "en": "mountain, hill",
+          "sentence": "Бу — Алабуга каласы.",
+          "sentence_en": "This is Devil's hillfort, Yelabuga.",
           "sentences": [
             {
-              "t": "Монда елга бар.",
-              "en": "There is a river here.",
+              "t": "Бу — Алабуга каласы.",
+              "en": "This is Devil's hillfort, Yelabuga.",
               "src": "pattern"
             },
             {
@@ -567,43 +1481,288 @@
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/3993557"
             }
+          ]
+        },
+        {
+          "room": "Керү",
+          "room_en": "Entrance",
+          "word": "тау",
+          "en": "mountain, hill",
+          "sentence": "Монда тау, юл һәм таш бар.",
+          "sentence_en": "Here you find: mountain, road and stone.",
+          "zoom": "gate",
+          "words": [
+            "тау",
+            "юл",
+            "таш"
+          ],
+          "words_en": [
+            {
+              "w": "тау",
+              "en": "mountain, hill",
+              "src": "palace"
+            },
+            {
+              "w": "юл",
+              "en": "road, way, path",
+              "src": "wiktionary"
+            },
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда тау, юл һәм таш бар.",
+              "en": "Here you find: mountain, road and stone.",
+              "src": "pattern"
+            },
+            {
+              "t": "Монда тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Тау битеннән аска кайсы юл иң җиңел?",
+              "en": "Which path down the hill is the easiest?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13477223"
+            }
+          ],
+          "stair": "II · To Live",
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда тау бар.",
+              "en": "There is a mountain here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a steep path up the hill to the old tower",
+          "statue": "a schoolboy climbing",
+          "action": "he races you to the top"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "агач",
+            "урман",
+            "кош"
+          ],
+          "imago": "trees and forest on the slope, birds calling",
+          "statue": "a woodpecker",
+          "action": "it knocks somewhere in the forest",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "агач",
+          "words_en": [
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "tree",
+          "sentence": "Монда агач, урман һәм кош бар.",
+          "sentence_en": "Here you find: tree, forest and bird.",
+          "sentences": [
+            {
+              "t": "Монда агач, урман һәм кош бар.",
+              "en": "Here you find: tree, forest and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ханаан җирендә зур урманнар булмаган, шуңа күрә агач бик кыйбат торган.",
+              "en": "There were no large forests in the land of Canaan, so wood was extremely expensive.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "room": "Үзәк",
+          "room_en": "Centre",
+          "word": "елга",
+          "en": "river",
+          "sentence": "Монда елга, су һәм көймә бар.",
+          "sentence_en": "Here you find: river, water and boat.",
+          "zoom": "heart",
+          "words": [
+            "елга",
+            "су",
+            "көймә"
+          ],
+          "words_en": [
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "су",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "көймә",
+              "en": "boat",
+              "src": "wiktionary"
+            }
+          ],
+          "sentences": [
+            {
+              "t": "Монда елга, су һәм көймә бар.",
+              "en": "Here you find: river, water and boat.",
+              "src": "pattern"
+            },
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "1963 елда дамба төзелгәч, утырманы елга буйлап тараткан сезонлы су басулар туктатылды.",
+              "en": "After the dam was built in 1963, the seasonal floods that would spread sediment throughout the river were halted.",
+              "src": "flores",
+              "url": ""
+            }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда елга бар.",
+              "en": "There is a river here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the Kama river below, wide and slow, a boat on the water",
+          "statue": "a boatman",
+          "action": "he rows slowly toward the town"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "таш",
+            "кул",
+            "кар"
+          ],
+          "imago": "the rough stone of the old Bulgar tower",
+          "statue": "your own hand",
+          "action": "you count the stones of one row",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "таш",
+          "words_en": [
+            {
+              "w": "таш",
+              "en": "stone",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            },
+            {
+              "w": "кар",
+              "en": "snow",
+              "src": "palace"
+            }
+          ],
+          "en": "stone",
+          "sentence": "Монда таш, кул һәм кар бар.",
+          "sentence_en": "Here you find: stone, hand and snow.",
+          "sentences": [
+            {
+              "t": "Монда таш, кул һәм кар бар.",
+              "en": "Here you find: stone, hand and snow.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кар ява.",
+              "en": "It is snowing.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4783605"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "манара",
           "en": "tower, minaret",
-          "sentence": "Монда манара бар.",
-          "sentence_en": "There is a tower here.",
+          "sentence": "Монда манара, күк һәм тынычлык бар.",
+          "sentence_en": "Here you find: tower, sky and peace.",
           "zoom": "lookout",
           "words": [
-            "манара"
+            "манара",
+            "күк",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "манара",
               "en": "tower, minaret",
               "src": "palace"
+            },
+            {
+              "w": "күк",
+              "en": "sky",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда манара бар.",
-              "en": "There is a tower here.",
+              "t": "Монда манара, күк һәм тынычлык бар.",
+              "en": "Here you find: tower, sky and peace.",
               "src": "pattern"
             },
             {
-              "t": "Манара ишелеп төшәчәк.",
-              "en": "The tower is going to collapse.",
+              "t": "Монда манара бар.",
+              "en": "There is a tower here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Күк нинди зәңгәр!",
+              "en": "How blue the sky is!",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/6144434"
+              "url": "https://tatoeba.org/sentences/show/446960"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда манара бар.",
+              "en": "There is a tower here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "from the tower: the rivers, the town of Yelabuga, the sky",
+          "statue": "the schoolboy beside you",
+          "action": "he stops racing and just looks: peace"
         }
       ]
     },
@@ -626,94 +1785,328 @@
       "unsure": "Tatar name of the workshop made by us; читек not yet in our dictionary",
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "кала",
+            "урам",
+            "өй"
+          ],
+          "imago": "a small craft workshop in a Kazan street",
+          "statue": "a golden eagle on a sign shaped like a boot",
+          "action": "it pecks at the painted flower",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "кала",
+          "words_en": [
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
+            },
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "palace"
+            },
+            {
+              "w": "өй",
+              "en": "house, home",
+              "src": "palace"
+            }
+          ],
+          "en": "city, town",
+          "sentence": "Бу — Итек остаханәсе.",
+          "sentence_en": "This is An ichigi (leather-mosaic boot) workshop.",
+          "sentences": [
+            {
+              "t": "Бу — Итек остаханәсе.",
+              "en": "This is An ichigi (leather-mosaic boot) workshop.",
+              "src": "pattern"
+            },
+            {
+              "t": "Өй иске.",
+              "en": "The house is old.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13301804"
+            }
+          ]
+        },
+        {
           "room": "Керү",
           "room_en": "Entrance",
           "word": "күн",
           "en": "leather",
-          "sentence": "Монда күн бар.",
-          "sentence_en": "There is leather here.",
+          "sentence": "Монда күн, ишек һәм кием бар.",
+          "sentence_en": "Here you find: leather, door and clothes.",
           "zoom": "gate",
           "words": [
-            "күн"
+            "күн",
+            "ишек",
+            "кием"
           ],
           "words_en": [
             {
               "w": "күн",
-              "en": "skin, leather",
-              "src": "wiktionary"
+              "en": "leather",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "palace"
+            },
+            {
+              "w": "кием",
+              "en": "clothes, clothing",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Монда күн, ишек һәм кием бар.",
+              "en": "Here you find: leather, door and clothes.",
+              "src": "pattern"
+            },
+            {
               "t": "Монда күн бар.",
               "en": "There is leather here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Ишек ябыла.",
+              "en": "The door is closing.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14111631"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда күн бар.",
+              "en": "There is leather here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a door hung with colourful leather boots",
+          "statue": "the master craftswoman",
+          "action": "she opens the door with leather on her apron"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "төс",
+            "буяу",
+            "кәгазь"
+          ],
+          "imago": "shelves of coloured leather and paper patterns",
+          "statue": "an apprentice cutting shapes",
+          "action": "he cuts a red tulip out of leather",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "төс",
+          "words_en": [
+            {
+              "w": "төс",
+              "en": "colour",
+              "src": "palace"
+            },
+            {
+              "w": "буяу",
+              "en": "paint",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кәгазь",
+              "en": "paper",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "colour",
+          "sentence": "Монда төс, буяу һәм кәгазь бар.",
+          "sentence_en": "Here you find: colour, paint and paper.",
+          "sentences": [
+            {
+              "t": "Монда төс, буяу һәм кәгазь бар.",
+              "en": "Here you find: colour, paint and paper.",
+              "src": "pattern"
+            },
+            {
+              "t": "Безгә кәгазь кирәк.",
+              "en": "We need paper.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/10566204"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "итек",
           "en": "boot",
-          "sentence": "Монда итек бар.",
-          "sentence_en": "There is a boot here.",
+          "sentence": "Монда итек, инә һәм җеп бар.",
+          "sentence_en": "Here you find: boots, needle and thread.",
           "zoom": "heart",
           "words": [
-            "итек"
+            "итек",
+            "инә",
+            "җеп"
           ],
           "words_en": [
             {
               "w": "итек",
               "en": "boots (leather/felt)",
               "src": "palace"
+            },
+            {
+              "w": "инә",
+              "en": "needle",
+              "src": "wiktionary"
+            },
+            {
+              "w": "җеп",
+              "en": "thread",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
+              "t": "Монда итек, инә һәм җеп бар.",
+              "en": "Here you find: boots, needle and thread.",
+              "src": "pattern"
+            },
+            {
               "t": "Монда итек бар.",
               "en": "There is a boot here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда итек бар.",
+              "en": "There is a boot here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "leather pieces being stitched into a flower pattern",
+          "statue": "the master with needle and thread",
+          "action": "she sews a mosaic flower with tiny stitches"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "күн",
+            "кул",
+            "бармак"
+          ],
+          "imago": "one finished soft boot, its leather flowers bright",
+          "statue": "your own fingers",
+          "action": "you stroke the soft leather",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "күн",
+          "words_en": [
+            {
+              "w": "күн",
+              "en": "leather",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            },
+            {
+              "w": "бармак",
+              "en": "finger",
+              "src": "palace"
+            }
+          ],
+          "en": "leather",
+          "sentence": "Монда күн, кул һәм бармак бар.",
+          "sentence_en": "Here you find: leather, hand and finger.",
+          "sentences": [
+            {
+              "t": "Монда күн, кул һәм бармак бар.",
+              "en": "Here you find: leather, hand and finger.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кешенең кул чугы аяк табанына караганда кыскарак, бармак сөякләре төзрәк.",
+              "en": "The human hand is shorter than the foot, with straighter phalanges.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "чәчәк",
           "en": "flower",
-          "sentence": "Монда чәчәк бар.",
-          "sentence_en": "There is a flower here.",
+          "sentence": "Монда чәчәк, халык һәм тынычлык бар.",
+          "sentence_en": "Here you find: flower, a people and peace.",
           "zoom": "lookout",
           "words": [
-            "чәчәк"
+            "чәчәк",
+            "халык",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "чәчәк",
               "en": "flower",
-              "src": "wiktionary"
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "халык",
+              "en": "a people, the folk",
+              "src": "palace"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда чәчәк бар.",
-              "en": "There is a flower here.",
+              "t": "Монда чәчәк, халык һәм тынычлык бар.",
+              "en": "Here you find: flower, a people and peace.",
               "src": "pattern"
             },
             {
-              "t": "Бу чәчәкләр чынмы?",
-              "en": "Are these flowers real?",
+              "t": "Монда чәчәк бар.",
+              "en": "There is a flower here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Халык усалланды.",
+              "en": "The people have become angry.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/7048950"
+              "url": "https://tatoeba.org/sentences/show/4788171"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда чәчәк бар.",
+              "en": "There is a flower here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a festival: dancers in ichigi boots",
+          "statue": "the dancers",
+          "action": "they stamp and turn, and everyone claps in peace"
         }
       ]
     },
@@ -736,106 +2129,334 @@
       "unsure": "one source each for the glass technique and the home use",
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "кала",
+            "өй",
+            "урам"
+          ],
+          "imago": "an old Tatar house in Kazan, a picture glowing in its window",
+          "statue": "a golden eagle on the windowsill",
+          "action": "it looks at the golden letters inside",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "кала",
+          "words_en": [
+            {
+              "w": "кала",
+              "en": "city, town",
+              "src": "wiktionary"
+            },
+            {
+              "w": "өй",
+              "en": "house, home",
+              "src": "palace"
+            },
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "palace"
+            }
+          ],
+          "en": "city, town",
+          "sentence": "Бу — Шамаил.",
+          "sentence_en": "This is Shamail: calligraphy pictures.",
+          "sentences": [
+            {
+              "t": "Бу — Шамаил.",
+              "en": "This is Shamail: calligraphy pictures.",
+              "src": "pattern"
+            },
+            {
+              "t": "Өй иске.",
+              "en": "The house is old.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13301804"
+            }
+          ]
+        },
+        {
           "room": "Керү",
           "room_en": "Entrance",
           "word": "хәреф",
           "en": "letter",
-          "sentence": "Монда хәреф бар.",
-          "sentence_en": "There is a letter here.",
+          "sentence": "Монда хәреф, ишек һәм китап бар.",
+          "sentence_en": "Here you find: letter, door and book.",
           "zoom": "gate",
           "words": [
-            "хәреф"
+            "хәреф",
+            "ишек",
+            "китап"
           ],
           "words_en": [
             {
               "w": "хәреф",
-              "en": "letter, character (of the alphabet)",
-              "src": "wiktionary"
+              "en": "letter",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "palace"
+            },
+            {
+              "w": "китап",
+              "en": "book",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Монда хәреф бар.",
-              "en": "There is a letter here.",
+              "t": "Монда хәреф, ишек һәм китап бар.",
+              "en": "Here you find: letter, door and book.",
               "src": "pattern"
             },
             {
-              "t": "Бу — хәреф.",
-              "en": "This is a letter.",
+              "t": "Монда хәреф бар.",
+              "en": "There is a letter here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Ишек ябыла.",
+              "en": "The door is closing.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/3624181"
+              "url": "https://tatoeba.org/sentences/show/14111631"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда хәреф бар.",
+              "en": "There is a letter here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a door opening into a room with books and pictures on the walls",
+          "statue": "the host",
+          "action": "she shows you the shamail on the wall"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "буяу",
+            "төс",
+            "алтын"
+          ],
+          "imago": "paints and colours laid out on a table",
+          "statue": "the artist",
+          "action": "he paints on the back of a sheet of glass",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "буяу",
+          "words_en": [
+            {
+              "w": "буяу",
+              "en": "paint",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "төс",
+              "en": "colour",
+              "src": "palace"
+            },
+            {
+              "w": "алтын",
+              "en": "gold",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "paint",
+          "sentence": "Монда буяу, төс һәм алтын бар.",
+          "sentence_en": "Here you find: paint, colour and gold.",
+          "sentences": [
+            {
+              "t": "Монда буяу, төс һәм алтын бар.",
+              "en": "Here you find: paint, colour and gold.",
+              "src": "pattern"
+            },
+            {
+              "t": "Алтын тимердән авыррак.",
+              "en": "Gold is heavier than iron.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/1362140"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "төс",
           "en": "colour",
-          "sentence": "Монда төс бар.",
-          "sentence_en": "There is colour here.",
+          "sentence": "Монда төс, хәреф һәм гарәп бар.",
+          "sentence_en": "Here you find: colour, letter and Arab.",
           "zoom": "heart",
           "words": [
-            "төс"
+            "төс",
+            "хәреф",
+            "гарәп"
           ],
           "words_en": [
             {
               "w": "төс",
               "en": "colour",
               "src": "palace"
+            },
+            {
+              "w": "хәреф",
+              "en": "letter",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "гарәп",
+              "en": "Arab",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Монда төс бар.",
-              "en": "There is colour here.",
+              "t": "Монда төс, хәреф һәм гарәп бар.",
+              "en": "Here you find: colour, letter and Arab.",
               "src": "pattern"
             },
             {
-              "t": "Зәңгәр төс сиңа килешә.",
-              "en": "Blue looks good on you.",
+              "t": "Монда төс бар.",
+              "en": "There is colour here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Без гарәпләр.",
+              "en": "We are Arabs.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/3448443"
+              "url": "https://tatoeba.org/sentences/show/404590"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда төс бар.",
+              "en": "There is colour here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "Arabic letters shaped into a mosque, a bird, a ship",
+          "statue": "the calligrapher",
+          "action": "he writes one long letter in a single stroke"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "каләм",
+            "кәгазь",
+            "кул"
+          ],
+          "imago": "a reed pen, a sheet of paper, a drop of ink",
+          "statue": "your own hand",
+          "action": "you write your first Arabic letter",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "каләм",
+          "words_en": [
+            {
+              "w": "каләм",
+              "en": "pen, pencil",
+              "src": "palace"
+            },
+            {
+              "w": "кәгазь",
+              "en": "paper",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            }
+          ],
+          "en": "pen, pencil",
+          "sentence": "Монда каләм, кәгазь һәм кул бар.",
+          "sentence_en": "Here you find: pen, paper and hand.",
+          "sentences": [
+            {
+              "t": "Монда каләм, кәгазь һәм кул бар.",
+              "en": "Here you find: pen, paper and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Безгә кәгазь кирәк.",
+              "en": "We need paper.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/10566204"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "язу",
           "en": "writing",
-          "sentence": "Монда язу бар.",
-          "sentence_en": "There is writing here.",
+          "sentence": "Монда язу, өй һәм тынычлык бар.",
+          "sentence_en": "Here you find: writing, house and peace.",
           "zoom": "lookout",
           "words": [
-            "язу"
+            "язу",
+            "өй",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "язу",
-              "en": "write",
+              "en": "writing",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "өй",
+              "en": "house, home",
               "src": "palace"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда язу бар.",
-              "en": "There is writing here.",
+              "t": "Монда язу, өй һәм тынычлык бар.",
+              "en": "Here you find: writing, house and peace.",
               "src": "pattern"
             },
             {
-              "t": "Ул миңа язу бирде.",
-              "en": "He handed a note to me.",
+              "t": "Монда язу бар.",
+              "en": "There is writing here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бакча өй артында.",
+              "en": "The garden is behind the house.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/14121527"
+              "url": "https://tatoeba.org/sentences/show/752144"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда язу бар.",
+              "en": "There is writing here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the shamail hanging in a home as a blessing",
+          "statue": "the family under the picture",
+          "action": "they say a blessing and the house is at peace"
         }
       ]
     },
@@ -857,106 +2478,334 @@
       ],
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "авыл",
+            "агач",
+            "кош"
+          ],
+          "imago": "a big green field by a village, crowds and coloured flags",
+          "statue": "a golden eagle over the field",
+          "action": "it circles the tall greased pole",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "авыл",
+          "words_en": [
+            {
+              "w": "авыл",
+              "en": "village",
+              "src": "palace"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "village",
+          "sentence": "Бу — Сабантуй мәйданы.",
+          "sentence_en": "This is the Sabantuy field.",
+          "sentences": [
+            {
+              "t": "Бу — Сабантуй мәйданы.",
+              "en": "This is the Sabantuy field.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
+            }
+          ]
+        },
+        {
           "room": "Керү",
           "room_en": "Entrance",
           "word": "кашык",
           "en": "spoon",
-          "sentence": "Монда кашык бар.",
-          "sentence_en": "There is a spoon here.",
+          "sentence": "Монда кашык, халык һәм бүләк бар.",
+          "sentence_en": "Here you find: spoon, a people and gift.",
           "zoom": "gate",
           "words": [
-            "кашык"
+            "кашык",
+            "халык",
+            "бүләк"
           ],
           "words_en": [
             {
               "w": "кашык",
               "en": "spoon",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "халык",
+              "en": "a people, the folk",
+              "src": "palace"
+            },
+            {
+              "w": "бүләк",
+              "en": "gift",
               "src": "palace"
             }
           ],
           "sentences": [
             {
-              "t": "Монда кашык бар.",
-              "en": "There is a spoon here.",
+              "t": "Монда кашык, халык һәм бүләк бар.",
+              "en": "Here you find: spoon, a people and gift.",
               "src": "pattern"
             },
             {
-              "t": "Ингредиентларны кашык белән болгатыгыз.",
-              "en": "Use a spoon to mix the ingredients.",
+              "t": "Монда кашык бар.",
+              "en": "There is a spoon here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бу бүләкләр.",
+              "en": "These are gifts.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/14078842"
+              "url": "https://tatoeba.org/sentences/show/13211948"
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда кашык бар.",
+              "en": "There is a spoon here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "people streaming in with gifts and towels for the winners",
+          "statue": "an elder with a towel",
+          "action": "he ties the towel to the pole as a prize"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "йөгерү",
+            "ярыш",
+            "ат"
+          ],
+          "imago": "horse races and running races along the field",
+          "statue": "a young rider",
+          "action": "she gallops past to cheers",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "йөгерү",
+          "words_en": [
+            {
+              "w": "йөгерү",
+              "en": "running",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "ярыш",
+              "en": "competition, contest",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ат",
+              "en": "horse",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "en": "running",
+          "sentence": "Монда йөгерү, ярыш һәм ат бар.",
+          "sentence_en": "Here you find: running, competition and horse.",
+          "sentences": [
+            {
+              "t": "Монда йөгерү, ярыш һәм ат бар.",
+              "en": "Here you find: running, competition and horse.",
+              "src": "pattern"
+            },
+            {
+              "t": "Том ярышта җиңде.",
+              "en": "Tom won the race.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/11490960"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "йомырка",
           "en": "egg",
-          "sentence": "Монда йомырка бар.",
-          "sentence_en": "There is an egg here.",
+          "sentence": "Монда йомырка, кашык һәм уен бар.",
+          "sentence_en": "Here you find: egg, spoon and game.",
           "zoom": "heart",
           "words": [
-            "йомырка"
+            "йомырка",
+            "кашык",
+            "уен"
           ],
           "words_en": [
             {
               "w": "йомырка",
               "en": "egg",
               "src": "palace"
+            },
+            {
+              "w": "кашык",
+              "en": "spoon",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "уен",
+              "en": "game",
+              "src": "wiktionary"
             }
           ],
           "sentences": [
             {
-              "t": "Монда йомырка бар.",
-              "en": "There is an egg here.",
+              "t": "Монда йомырка, кашык һәм уен бар.",
+              "en": "Here you find: egg, spoon and game.",
               "src": "pattern"
             },
             {
-              "t": "Майонез йомыркадан әзерләнә.",
-              "en": "Mayonnaise is made from eggs.",
+              "t": "Монда йомырка бар.",
+              "en": "There is an egg here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бу уен түгел!",
+              "en": "This is not a game.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/13569286"
+              "url": "https://tatoeba.org/sentences/show/3297762"
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда йомырка бар.",
+              "en": "There is an egg here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the egg-and-spoon race, children running with spoons in their mouths",
+          "statue": "a child with an egg on a spoon",
+          "action": "she runs very carefully and wins"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "йомырка",
+            "кул",
+            "багана"
+          ],
+          "imago": "one egg balanced on a spoon; a tall wooden pole",
+          "statue": "your own hand",
+          "action": "you hold the spoon steady",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "йомырка",
+          "words_en": [
+            {
+              "w": "йомырка",
+              "en": "egg",
+              "src": "palace"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            },
+            {
+              "w": "багана",
+              "en": "post, pole, pillar, column",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "egg",
+          "sentence": "Монда йомырка, кул һәм багана бар.",
+          "sentence_en": "Here you find: egg, hand and post.",
+          "sentences": [
+            {
+              "t": "Монда йомырка, кул һәм багана бар.",
+              "en": "Here you find: egg, hand and post.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кул гына селтәде.",
+              "en": "He just waved his hand.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/2818936"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "көрәш",
           "en": "wrestling",
-          "sentence": "Монда көрәш бар.",
-          "sentence_en": "There is wrestling here.",
+          "sentence": "Монда көрәш, халык һәм тынычлык бар.",
+          "sentence_en": "Here you find: wrestling, a people and peace.",
           "zoom": "lookout",
           "words": [
-            "көрәш"
+            "көрәш",
+            "халык",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "көрәш",
-              "en": "struggle, fight",
-              "src": "wiktionary"
+              "en": "wrestling (köräş)",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "халык",
+              "en": "a people, the folk",
+              "src": "palace"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда көрәш бар.",
-              "en": "There is wrestling here.",
+              "t": "Монда көрәш, халык һәм тынычлык бар.",
+              "en": "Here you find: wrestling, a people and peace.",
               "src": "pattern"
             },
             {
-              "t": "Сез көрәшергә тиеш.",
-              "en": "You have to fight.",
+              "t": "Монда көрәш бар.",
+              "en": "There is wrestling here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Бүген халыкара Ислам шомлылыгына каршы көрәш көне.",
+              "en": "Today is International Day Against Islamophobia.",
               "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/13379065"
+              "url": "https://tatoeba.org/sentences/show/13803798"
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда көрәш бар.",
+              "en": "There is wrestling here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "the wrestling ring at the end, the winner lifted up with a ram",
+          "statue": "two wrestlers",
+          "action": "they shake hands after the fight: peace"
         }
       ]
     },
@@ -979,62 +2828,204 @@
       "unsure": "a forest of the poem, not one mapped place",
       "rooms": [
         {
+          "zoom": "eagle",
+          "words": [
+            "урман",
+            "авыл",
+            "елга"
+          ],
+          "imago": "a deep dark forest beside the village of Kyrlay",
+          "statue": "a golden eagle over the treetops",
+          "action": "it hears a strange laugh from the woods",
+          "room": "Бөркет күзе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "урман",
+          "words_en": [
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "авыл",
+              "en": "village",
+              "src": "palace"
+            },
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "en": "forest",
+          "sentence": "Бу — Шүрәле урманы.",
+          "sentence_en": "This is the forest of Tukay's Shurale.",
+          "sentences": [
+            {
+              "t": "Бу — Шүрәле урманы.",
+              "en": "This is the forest of Tukay's Shurale.",
+              "src": "pattern"
+            },
+            {
+              "t": "Бу елгамы?",
+              "en": "Is it a river?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3993557"
+            }
+          ]
+        },
+        {
           "room": "Керү",
           "room_en": "Entrance",
           "word": "урман",
           "en": "forest",
-          "sentence": "Монда урман бар.",
-          "sentence_en": "There is a forest here.",
+          "sentence": "Монда урман, юл һәм агач бар.",
+          "sentence_en": "Here you find: forest, road and tree.",
           "zoom": "gate",
           "words": [
-            "урман"
+            "урман",
+            "юл",
+            "агач"
           ],
           "words_en": [
             {
               "w": "урман",
               "en": "forest",
               "src": "palace"
+            },
+            {
+              "w": "юл",
+              "en": "road, way, path",
+              "src": "wiktionary"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
-              "t": "Монда урман бар.",
-              "en": "There is a forest here.",
+              "t": "Монда урман, юл һәм агач бар.",
+              "en": "Here you find: forest, road and tree.",
               "src": "pattern"
             },
             {
-              "t": "Ул урманга китте.",
-              "en": "She went to the woods.",
-              "src": "tatoeba",
-              "url": "https://tatoeba.org/sentences/show/13535249"
+              "t": "Монда урман бар.",
+              "en": "There is a forest here.",
+              "src": "palace pattern (recorded)"
+            },
+            {
+              "t": "Ханаан җирендә зур урманнар булмаган, шуңа күрә агач бик кыйбат торган.",
+              "en": "There were no large forests in the land of Canaan, so wood was extremely expensive.",
+              "src": "flores",
+              "url": ""
             }
           ],
           "stair": "II · To Live",
-          "pic": "entrance"
+          "pic": "entrance",
+          "says": [
+            {
+              "t": "Монда урман бар.",
+              "en": "There is a forest here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a path into the forest between old trees",
+          "statue": "a woodcutter with an axe",
+          "action": "he walks in to cut wood at night"
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "кош",
+            "җен",
+            "кар"
+          ],
+          "imago": "dark trees, owls, shadows moving",
+          "statue": "Şüräle, the long-fingered forest spirit",
+          "action": "he jumps out and wants to tickle the woodcutter",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "кош",
+          "words_en": [
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            },
+            {
+              "w": "җен",
+              "en": "spirit (jinn)",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кар",
+              "en": "snow",
+              "src": "palace"
+            }
+          ],
+          "en": "bird",
+          "sentence": "Монда кош, җен һәм кар бар.",
+          "sentence_en": "Here you find: bird, spirit and snow.",
+          "sentences": [
+            {
+              "t": "Монда кош, җен һәм кар бар.",
+              "en": "Here you find: bird, spirit and snow.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кар ява.",
+              "en": "It is snowing.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4783605"
+            }
+          ]
         },
         {
           "room": "Үзәк",
           "room_en": "Centre",
           "word": "шигырь",
           "en": "poem",
-          "sentence": "Монда шигырь бар.",
-          "sentence_en": "There is a poem here.",
+          "sentence": "Монда шигырь, китап һәм җыр бар.",
+          "sentence_en": "Here you find: poem, book and song.",
           "zoom": "heart",
           "words": [
-            "шигырь"
+            "шигырь",
+            "китап",
+            "җыр"
           ],
           "words_en": [
             {
               "w": "шигырь",
               "en": "poem",
               "src": "palace"
+            },
+            {
+              "w": "китап",
+              "en": "book",
+              "src": "palace"
+            },
+            {
+              "w": "җыр",
+              "en": "song",
+              "src": "palace"
             }
           ],
           "sentences": [
             {
+              "t": "Монда шигырь, китап һәм җыр бар.",
+              "en": "Here you find: poem, book and song.",
+              "src": "pattern"
+            },
+            {
               "t": "Монда шигырь бар.",
               "en": "There is a poem here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Шәп шигырь.",
@@ -1044,31 +3035,107 @@
             }
           ],
           "stair": "IV · To Imagine",
-          "pic": "centre"
+          "pic": "centre",
+          "says": [
+            {
+              "t": "Монда шигырь бар.",
+              "en": "There is a poem here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "a book of Tukay's poems open on a stump",
+          "statue": "the poet Gabdulla Tukay",
+          "action": "he reads the poem aloud and laughs"
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "утын",
+            "агач",
+            "кул"
+          ],
+          "imago": "a split log with a wedge in it",
+          "statue": "Şüräle's long fingers",
+          "action": "they get stuck when the woodcutter pulls the wedge out",
+          "room": "Якыннан",
+          "room_en": "Close-up",
+          "stair": "V–VI · To Reason, to Understand",
+          "pic": "close",
+          "word": "утын",
+          "words_en": [
+            {
+              "w": "утын",
+              "en": "firewood",
+              "src": "wiktionary"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кул",
+              "en": "hand",
+              "src": "palace"
+            }
+          ],
+          "en": "firewood",
+          "sentence": "Монда утын, агач һәм кул бар.",
+          "sentence_en": "Here you find: firewood, tree and hand.",
+          "sentences": [
+            {
+              "t": "Монда утын, агач һәм кул бар.",
+              "en": "Here you find: firewood, tree and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Агачлар сирәгәя башлады.",
+              "en": "The trees began to thin.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13573202"
+            }
+          ]
         },
         {
           "room": "Күренеш",
           "room_en": "View",
           "word": "бармак",
           "en": "finger",
-          "sentence": "Монда бармак бар.",
-          "sentence_en": "There is a finger here.",
+          "sentence": "Монда бармак, ай һәм тынычлык бар.",
+          "sentence_en": "Here you find: finger, moon and peace.",
           "zoom": "lookout",
           "words": [
-            "бармак"
+            "бармак",
+            "ай",
+            "тынычлык"
           ],
           "words_en": [
             {
               "w": "бармак",
               "en": "finger",
               "src": "palace"
+            },
+            {
+              "w": "ай",
+              "en": "moon",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "тынычлык",
+              "en": "peace",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             }
           ],
           "sentences": [
             {
+              "t": "Монда бармак, ай һәм тынычлык бар.",
+              "en": "Here you find: finger, moon and peace.",
+              "src": "pattern"
+            },
+            {
               "t": "Монда бармак бар.",
               "en": "There is a finger here.",
-              "src": "pattern"
+              "src": "palace pattern (recorded)"
             },
             {
               "t": "Бармакларым өшеде.",
@@ -1078,7 +3145,17 @@
             }
           ],
           "stair": "VII · To Intend",
-          "pic": "view"
+          "pic": "view",
+          "says": [
+            {
+              "t": "Монда бармак бар.",
+              "en": "There is a finger here.",
+              "src": "palace pattern (recorded)"
+            }
+          ],
+          "imago": "morning: the moon fading over the quiet forest",
+          "statue": "the woodcutter walking home",
+          "action": "he leaves the forest in peace"
         }
       ]
     },
@@ -1332,7 +3409,7 @@
             {
               "w": "кашык",
               "en": "spoon",
-              "src": "palace"
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
             },
             {
               "w": "тәлинкә",
