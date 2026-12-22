@@ -211,7 +211,7 @@
   // Each Perch has a single painting per zoom. The same scene anchors all four voices.
   function natureRooms(p, place) {
     var art = D.palaces.find(function (x) { return x.id === "russian"; });
-    var labels = {eagle:"Eagle’s eye", gate:"Gate", path:"Path", heart:"Heart", close:"Close-up", lookout:"Lookout"};
+    var labels = {eagle:"🦅 Eagle’s eye", gate:"🚪 Gate", path:"🛤️ Path", heart:"❤️ Heart", close:"✋ Close-up", listen:"👂 Listen", lookout:"🔭 Lookout"};
     return place.rooms.map(function (room, i) {
       var cards = room.words.map(function (en) {
         var row = D.nature[en], word = row[p.id];
@@ -225,7 +225,7 @@
           (D.clips[p.id][word] ? 'data-clip="' + D.clips[p.id][word] + '">▶ Listen' : 'disabled>Not recorded') +
           '</button><details><summary>Ask &amp; answer</summary>' + shortExchange(p, en) +
           '</details><details><summary>Compare voices</summary>' + peers +
-          '<small>Rus–Bash · I · p. ' + esc(row.page) + '</small></details></div>';
+          '<small>' + esc(row.source === "bank" ? "Wiktionary ru + en · Apertium" : "Rus–Bash · I · p. " + row.page) + '</small></details></div>';
       }).join("");
       return '<section class="nature-room"><div><h4>' + (i + 1) + ' · ' + labels[room.zoom] + '</h4>' +
         picture(art, room.id, "pic") + '</div>' + cards + '</section>';
@@ -236,16 +236,16 @@
   function viewPook(p, w) {
     if (!w.pook || !w.pook.length) return "";
     if (w.illustrated) return "<h3>" + esc(w.symbol + " " + w.name) + " · four voices</h3>" + w.pook.map(function (place) {
-      return '<details class="panel nature-place"><summary>' + esc(place.name) + ' · 12 words</summary>' +
+      return '<details class="panel nature-place"><summary>' + esc(place.name) + ' · ' + place.rooms.length + ' pictures · ' + place.rooms.reduce(function (n, r) { return n + r.words.length; }, 0) + ' words</summary>' +
         natureRooms(p, place) + "</details>";
     }).join("");
-    var h = "<h3>🦅 Perches in " + esc(w.name.split(" – ")[0]) + '</h3><p class="meta">Zoom in like an eagle: 🦅 Eagle\'s eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout.</p>';
+    var h = "<h3>🦅 Perches in " + esc(w.name.split(" – ")[0]) + '</h3><p class="meta">Zoom in like an eagle: 🦅 Eagle\'s eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 👂 Listen → 🔭 Lookout.</p>';
     w.pook.forEach(function (x) {
       h += '<div class="pook"><h4><button class="cell" data-say="' + esc(x.name) + '">' + esc(x.name) + "</button> " + esc(x.en) +
         ' <span class="meta">' + esc(x.kind) + "</span></h4>" +
         "<ul>" + x.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
         '<table class="rooms"><tr><th>Room</th><th>Scene</th><th>Words</th><th>Say it here</th></tr>' + x.rooms.map(function (r) {
-          var ZI = { eagle: "🦅", gate: "🚪", path: "🛤️", heart: "❤️", close: "✋", lookout: "🔭" };
+          var ZI = { eagle: "🦅", gate: "🚪", path: "🛤️", heart: "❤️", close: "✋", listen: "👂", lookout: "🔭" };
           var words = (r.words_en && r.words_en.length ? r.words_en : [{ w: r.word, en: r.en }]).map(function (x) {
             return '<button class="cell" data-say="' + esc(x.w) + '">' + esc(x.w) + '</button> <span class="en">' + esc(x.en) + "</span>"; }).join("<br>");
           var sents = (r.sentences && r.sentences.length ? r.sentences : [{ t: r.sentence, en: r.sentence_en, src: "pattern" }]).map(function (s) {
@@ -913,14 +913,14 @@
       n += w.pook.length;
       h = w.illustrated ? viewPook(p, w) + h : h + viewPook(p, w);
     } });
-    return '<p class="meta">' + n + " Perches within the loci, six rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
+    return '<p class="meta">' + n + " Perches within the loci, seven rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
       (h || '<div class="panel">No pook places in this palace yet.</div>');
   }
 
   // ---- ➕ Add word: the word inbox. On BashTat.bat (localhost) a word goes straight into inbox/<palace>.tsv;
   // opened as a plain file it waits in this browser (localStorage "bashtat-inbox-v1") until you download it.
   // import_words.bat brings either into the palace (tools/import_words.py). ----
-  var IKEY = "bashtat-inbox-v1", ZOOMS = [["", "(any room)"], ["eagle", "🦅 Eagle's eye"], ["gate", "🚪 Gate"], ["path", "🛤️ Path"], ["heart", "❤️ Heart"], ["close", "✋ Close-up"], ["lookout", "🔭 Lookout"]];
+  var IKEY = "bashtat-inbox-v1", ZOOMS = [["", "(any room)"], ["eagle", "🦅 Eagle's eye"], ["gate", "🚪 Gate"], ["path", "🛤️ Path"], ["heart", "❤️ Heart"], ["close", "✋ Close-up"], ["listen", "👂 Listen"], ["lookout", "🔭 Lookout"]];
   function inboxLoad() { try { return JSON.parse(localStorage.getItem(IKEY) || "[]"); } catch (e) { return []; } }
   function inboxSave(a) { try { localStorage.setItem(IKEY, JSON.stringify(a)); } catch (e) { /* private mode */ } }
   function onServer() { return /^https?:$/.test(location.protocol) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname); }

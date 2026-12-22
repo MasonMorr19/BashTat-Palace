@@ -78,7 +78,7 @@ class TurkishMind(unittest.TestCase):
         self.assertEqual([x["id"] for x in d["pook"] if x.get("special")], ["sinop_harbour"])
         for x in d["pook"]:
             self.assertIn(x["locus"], loci, x["id"])
-            self.assertEqual([r["room"] for r in x["rooms"]], ["Kartal gözü", "Giriş", "Yol", "Merkez", "Yakından", "Manzara"], x["id"])
+            self.assertEqual([r["room"] for r in x["rooms"]], ["Kartal gözü", "Giriş", "Yol", "Merkez", "Yakından", "Dinle", "Manzara"], x["id"])
             self.assertTrue(x["sources"] and x["facts"], x["id"])
             if len(x["sources"]) < 2 or x.get("lat") is None:
                 self.assertIn("unsure", x, x["id"]) if len(x["sources"]) < 2 else None

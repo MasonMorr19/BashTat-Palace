@@ -259,7 +259,7 @@
      "action": "you touch stone that has seen empires",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -293,6 +293,49 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "martı",
+      "vapur",
+      "ezan"
+     ],
+     "imago": "gulls crying, a ferry's horn, the call to prayer over the water",
+     "statue": "a simit seller",
+     "action": "he calls out over the noise",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "martı",
+     "words_en": [
+      {
+       "w": "martı",
+       "en": "seagull",
+       "src": "palace"
+      },
+      {
+       "w": "vapur",
+       "en": "ferry",
+       "src": "palace"
+      },
+      {
+       "w": "ezan",
+       "en": "call to prayer",
+       "src": "palace"
+      }
+     ],
+     "en": "seagull",
+     "sentence": "Burada martı, vapur ve ezan var.",
+     "sentence_en": "Here you find: seagull, ferry and call to prayer.",
+     "sentences": [
+      {
+       "t": "Burada martı, vapur ve ezan var.",
+       "en": "Here you find: seagull, ferry and call to prayer.",
+       "src": "pattern"
       }
      ]
     },
@@ -609,7 +652,7 @@
      "action": "you follow the carved letters",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -643,6 +686,55 @@
        "en": "We are writing.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/4977474"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "rüzgâr",
+      "adım",
+      "sessizlik"
+     ],
+     "imago": "wind over the wide square, slow footsteps, then silence",
+     "statue": "a guard",
+     "action": "he stands without a sound",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "rüzgâr",
+     "words_en": [
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "adım",
+       "en": "first-person singular possessive of ad",
+       "src": "wiktionary"
+      },
+      {
+       "w": "sessizlik",
+       "en": "silence",
+       "src": "palace"
+      }
+     ],
+     "en": "wind",
+     "sentence": "Burada rüzgâr, adım ve sessizlik var.",
+     "sentence_en": "Here you find: wind, first-person singular possessive of ad and silence.",
+     "sentences": [
+      {
+       "t": "Burada rüzgâr, adım ve sessizlik var.",
+       "en": "Here you find: wind, first-person singular possessive of ad and silence.",
+       "src": "pattern"
+      },
+      {
+       "t": "Hava rüzgârlı.",
+       "en": "It's windy!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8225942"
       }
      ]
     },
@@ -958,7 +1050,7 @@
      "action": "you pull it and it does not break",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "ipek",
      "words_en": [
@@ -992,6 +1084,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "horoz",
+      "çocuk",
+      "çeşme"
+     ],
+     "imago": "a rooster, children playing, water running from the village fountain",
+     "statue": "a woman selling jam",
+     "action": "she greets every visitor",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "horoz",
+     "words_en": [
+      {
+       "w": "horoz",
+       "en": "rooster, cock, chanticleer, an adult male of the species Gal",
+       "src": "wiktionary"
+      },
+      {
+       "w": "çocuk",
+       "en": "child",
+       "src": "palace"
+      },
+      {
+       "w": "çeşme",
+       "en": "fountain",
+       "src": "palace"
+      }
+     ],
+     "en": "rooster, cock, chanticleer, an adult male of the species Gal",
+     "sentence": "Burada horoz, çocuk ve çeşme var.",
+     "sentence_en": "Here you find: rooster, child and fountain.",
+     "sentences": [
+      {
+       "t": "Burada horoz, çocuk ve çeşme var.",
+       "en": "Here you find: rooster, child and fountain.",
+       "src": "pattern"
+      },
+      {
+       "t": "Kaybol, çocuk!",
+       "en": "Get lost, kid!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/4918260"
       }
      ]
     },
@@ -1308,7 +1449,7 @@
      "action": "you open the book: 'Come, come, whoever you are'",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "ney",
      "words_en": [
@@ -1342,6 +1483,55 @@
        "en": "It's this book.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/355660"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ney",
+      "nefes",
+      "sessizlik"
+     ],
+     "imago": "the reed flute's long breath, then a deep silence",
+     "statue": "a ney player",
+     "action": "he breathes the music out slowly",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ney",
+     "words_en": [
+      {
+       "w": "ney",
+       "en": "reed flute",
+       "src": "palace"
+      },
+      {
+       "w": "nefes",
+       "en": "breath",
+       "src": "wiktionary"
+      },
+      {
+       "w": "sessizlik",
+       "en": "silence",
+       "src": "palace"
+      }
+     ],
+     "en": "reed flute",
+     "sentence": "Burada ney, nefes ve sessizlik var.",
+     "sentence_en": "Here you find: reed flute, breath and silence.",
+     "sentences": [
+      {
+       "t": "Burada ney, nefes ve sessizlik var.",
+       "en": "Here you find: reed flute, breath and silence.",
+       "src": "pattern"
+      },
+      {
+       "t": "O ney?",
+       "en": "She's what?",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8342812"
       }
      ]
     },
@@ -1657,7 +1847,7 @@
      "action": "you write a Turkish word and its Tatar twin",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "kitap",
      "words_en": [
@@ -1691,6 +1881,55 @@
        "en": "It's this book.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/355660"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "dil",
+      "şarkı",
+      "sohbet"
+     ],
+     "imago": "Tatar and Turkish voices answering each other, a song between friends",
+     "statue": "two students",
+     "action": "they find the same word in both languages",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "dil",
+     "words_en": [
+      {
+       "w": "dil",
+       "en": "language; tongue",
+       "src": "palace"
+      },
+      {
+       "w": "şarkı",
+       "en": "song",
+       "src": "palace"
+      },
+      {
+       "w": "sohbet",
+       "en": "conversation, friendly talk",
+       "src": "palace"
+      }
+     ],
+     "en": "language; tongue",
+     "sentence": "Burada dil, şarkı ve sohbet var.",
+     "sentence_en": "Here you find: language, song and conversation.",
+     "sentences": [
+      {
+       "t": "Burada dil, şarkı ve sohbet var.",
+       "en": "Here you find: language, song and conversation.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ben şarkıcıyım.",
+       "en": "I am a singer.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/12621863"
       }
      ]
     },
@@ -2007,7 +2246,7 @@
      "action": "you pass the bread on",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "ekmek",
      "words_en": [
@@ -2041,6 +2280,55 @@
        "en": "This is bread.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/8326616"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ses",
+      "yardım",
+      "komşu"
+     ],
+     "imago": "voices calling, neighbours answering, help on the way",
+     "statue": "a rescuer with a helmet",
+     "action": "he asks for quiet to hear a voice",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ses",
+     "words_en": [
+      {
+       "w": "ses",
+       "en": "voice; sound",
+       "src": "palace"
+      },
+      {
+       "w": "yardım",
+       "en": "help",
+       "src": "palace"
+      },
+      {
+       "w": "komşu",
+       "en": "neighbour",
+       "src": "palace"
+      }
+     ],
+     "en": "voice; sound",
+     "sentence": "Burada ses, yardım ve komşu var.",
+     "sentence_en": "Here you find: voice, help and neighbour.",
+     "sentences": [
+      {
+       "t": "Burada ses, yardım ve komşu var.",
+       "en": "Here you find: voice, help and neighbour.",
+       "src": "pattern"
+      },
+      {
+       "t": "Biz komşuyuz.",
+       "en": "We're neighbors.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/2015691"
       }
      ]
     },
@@ -2355,7 +2643,7 @@
      "action": "you hold three thousand years in your palm",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -2389,6 +2677,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "rüzgâr",
+      "kuş",
+      "taş"
+     ],
+     "imago": "the wind over the old stones, birds above the plain",
+     "statue": "a child at the wooden horse",
+     "action": "she listens for the stories in the stones",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "rüzgâr",
+     "words_en": [
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "kuş",
+       "en": "bird",
+       "src": "palace"
+      },
+      {
+       "w": "taş",
+       "en": "stone",
+       "src": "palace"
+      }
+     ],
+     "en": "wind",
+     "sentence": "Burada rüzgâr, kuş ve taş var.",
+     "sentence_en": "Here you find: wind, bird and stone.",
+     "sentences": [
+      {
+       "t": "Burada rüzgâr, kuş ve taş var.",
+       "en": "Here you find: wind, bird and stone.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güzel kuş!",
+       "en": "Beautiful bird!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/3698314"
       }
      ]
     },
@@ -2704,7 +3041,7 @@
      "action": "you check the time against the tower",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "saat",
      "words_en": [
@@ -2738,6 +3075,55 @@
        "en": "It's tea time.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/8206663"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "saat",
+      "güvercin",
+      "deniz"
+     ],
+     "imago": "the clock striking the hour, pigeons rising, the sea nearby",
+     "statue": "a man feeding pigeons",
+     "action": "he scatters seed when the clock strikes",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "saat",
+     "words_en": [
+      {
+       "w": "saat",
+       "en": "clock",
+       "src": "our pick of the dictionary sense (Wiktionary via kaikki lists it)"
+      },
+      {
+       "w": "güvercin",
+       "en": "dove, pigeon",
+       "src": "palace"
+      },
+      {
+       "w": "deniz",
+       "en": "sea",
+       "src": "palace"
+      }
+     ],
+     "en": "clock",
+     "sentence": "Burada saat, güvercin ve deniz var.",
+     "sentence_en": "Here you find: clock, dove and sea.",
+     "sentences": [
+      {
+       "t": "Burada saat, güvercin ve deniz var.",
+       "en": "Here you find: clock, dove and sea.",
+       "src": "pattern"
+      },
+      {
+       "t": "Deniz derindir.",
+       "en": "The sea is deep.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/5110408"
       }
      ]
     },
@@ -2795,10 +3181,10 @@
        "src": "palace pattern (recorded)"
       },
       {
-       "t": "Deniz derindir.",
-       "en": "The sea is deep.",
+       "t": "Deniz haşindir.",
+       "en": "The sea is rough.",
        "src": "tatoeba",
-       "url": "https://tatoeba.org/sentences/show/5110408"
+       "url": "https://tatoeba.org/sentences/show/1477709"
       }
      ]
     }
@@ -3053,7 +3439,7 @@
      "action": "you shield the flame from the wind",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "mum",
      "words_en": [
@@ -3087,6 +3473,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "şelale",
+      "rüzgâr",
+      "kuş"
+     ],
+     "imago": "a waterfall in the valley below the cliff, wind and birds",
+     "statue": "a walker on the path",
+     "action": "she stops to hear the falling water",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "şelale",
+     "words_en": [
+      {
+       "w": "şelale",
+       "en": "waterfall, falls, cascade, cataract, a flow of water over th",
+       "src": "wiktionary"
+      },
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "kuş",
+       "en": "bird",
+       "src": "palace"
+      }
+     ],
+     "en": "waterfall, falls, cascade, cataract, a flow of water over th",
+     "sentence": "Burada şelale, rüzgâr ve kuş var.",
+     "sentence_en": "Here you find: waterfall, wind and bird.",
+     "sentences": [
+      {
+       "t": "Burada şelale, rüzgâr ve kuş var.",
+       "en": "Here you find: waterfall, wind and bird.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güzel kuş!",
+       "en": "Beautiful bird!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/3698314"
       }
      ]
     },
@@ -3403,7 +3838,7 @@
      "action": "you keep it as a memory",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -3437,6 +3872,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "nehir",
+      "rüzgâr",
+      "kuş"
+     ],
+     "imago": "the Tigris flowing, wind in the cliffs, swallows",
+     "statue": "a boatman",
+     "action": "he tells the story of the old bridge",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "nehir",
+     "words_en": [
+      {
+       "w": "nehir",
+       "en": "river",
+       "src": "palace"
+      },
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "kuş",
+       "en": "bird",
+       "src": "palace"
+      }
+     ],
+     "en": "river",
+     "sentence": "Burada nehir, rüzgâr ve kuş var.",
+     "sentence_en": "Here you find: river, wind and bird.",
+     "sentences": [
+      {
+       "t": "Burada nehir, rüzgâr ve kuş var.",
+       "en": "Here you find: river, wind and bird.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güzel kuş!",
+       "en": "Beautiful bird!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/3698314"
       }
      ]
     },
@@ -3755,7 +4239,7 @@
      "action": "you knock on it and it sounds hollow",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "fıçı",
      "words_en": [
@@ -3789,6 +4273,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "dalga",
+      "martı",
+      "gemi"
+     ],
+     "imago": "waves on the harbour wall, gulls, a ship's bell",
+     "statue": "a fisherman mending nets",
+     "action": "he hums while he works",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "dalga",
+     "words_en": [
+      {
+       "w": "dalga",
+       "en": "wave",
+       "src": "palace"
+      },
+      {
+       "w": "martı",
+       "en": "seagull",
+       "src": "palace"
+      },
+      {
+       "w": "gemi",
+       "en": "ship",
+       "src": "palace"
+      }
+     ],
+     "en": "wave",
+     "sentence": "Burada dalga, martı ve gemi var.",
+     "sentence_en": "Here you find: wave, seagull and ship.",
+     "sentences": [
+      {
+       "t": "Burada dalga, martı ve gemi var.",
+       "en": "Here you find: wave, seagull and ship.",
+       "src": "pattern"
+      },
+      {
+       "t": "Dalga geçme.",
+       "en": "Don't kid around.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/2574739"
       }
      ]
     },
@@ -4105,7 +4638,7 @@
      "action": "you nearly touch the stone face",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "heykel",
      "words_en": [
@@ -4139,6 +4672,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "seyirci",
+      "alkış",
+      "ses"
+     ],
+     "imago": "imagined audience clapping in the old Roman theatre",
+     "statue": "a guide on the stage",
+     "action": "she claps once and the stones answer",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "seyirci",
+     "words_en": [
+      {
+       "w": "seyirci",
+       "en": "audience, spectator",
+       "src": "palace"
+      },
+      {
+       "w": "alkış",
+       "en": "a male given name",
+       "src": "wiktionary"
+      },
+      {
+       "w": "ses",
+       "en": "voice; sound",
+       "src": "palace"
+      }
+     ],
+     "en": "audience, spectator",
+     "sentence": "Burada seyirci, alkış ve ses var.",
+     "sentence_en": "Here you find: audience, a male given name and voice.",
+     "sentences": [
+      {
+       "t": "Burada seyirci, alkış ve ses var.",
+       "en": "Here you find: audience, a male given name and voice.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ben alkışladım.",
+       "en": "I clapped my hands.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/1258558"
       }
      ]
     },
@@ -4455,7 +5037,7 @@
      "action": "you watch it melt",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "kar",
      "words_en": [
@@ -4489,6 +5071,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "rüzgâr",
+      "kar",
+      "kartal"
+     ],
+     "imago": "the wind on the snowfields, an eagle crying",
+     "statue": "a climber at the tent",
+     "action": "she listens to the wind before dawn",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "rüzgâr",
+     "words_en": [
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "kar",
+       "en": "snow",
+       "src": "palace"
+      },
+      {
+       "w": "kartal",
+       "en": "a male given name",
+       "src": "wiktionary"
+      }
+     ],
+     "en": "wind",
+     "sentence": "Burada rüzgâr, kar ve kartal var.",
+     "sentence_en": "Here you find: wind, snow and a male given name.",
+     "sentences": [
+      {
+       "t": "Burada rüzgâr, kar ve kartal var.",
+       "en": "Here you find: wind, snow and a male given name.",
+       "src": "pattern"
+      },
+      {
+       "t": "Hava rüzgârlı.",
+       "en": "It's windy!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8225942"
       }
      ]
     },
@@ -4804,7 +5435,7 @@
      "action": "you touch the marble worn smooth by many feet",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -4838,6 +5469,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ses",
+      "adım",
+      "sessizlik"
+     ],
+     "imago": "soft footsteps and whispers rising into the huge dome",
+     "statue": "visitors looking up",
+     "action": "they lower their voices",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ses",
+     "words_en": [
+      {
+       "w": "ses",
+       "en": "voice; sound",
+       "src": "palace"
+      },
+      {
+       "w": "adım",
+       "en": "first-person singular possessive of ad",
+       "src": "wiktionary"
+      },
+      {
+       "w": "sessizlik",
+       "en": "silence",
+       "src": "palace"
+      }
+     ],
+     "en": "voice; sound",
+     "sentence": "Burada ses, adım ve sessizlik var.",
+     "sentence_en": "Here you find: voice, first-person singular possessive of ad and silence.",
+     "sentences": [
+      {
+       "t": "Burada ses, adım ve sessizlik var.",
+       "en": "Here you find: voice, first-person singular possessive of ad and silence.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ses kesildi.",
+       "en": "The sound died away.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/1483958"
       }
      ]
     },
@@ -5153,7 +5833,7 @@
      "action": "you feel the soft wool",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "halı",
      "words_en": [
@@ -5187,6 +5867,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ezan",
+      "güvercin",
+      "çeşme"
+     ],
+     "imago": "the call to prayer, pigeons in the courtyard, the fountain",
+     "statue": "an old man at the fountain",
+     "action": "he washes his hands and listens",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ezan",
+     "words_en": [
+      {
+       "w": "ezan",
+       "en": "call to prayer",
+       "src": "palace"
+      },
+      {
+       "w": "güvercin",
+       "en": "dove, pigeon",
+       "src": "palace"
+      },
+      {
+       "w": "çeşme",
+       "en": "fountain",
+       "src": "palace"
+      }
+     ],
+     "en": "call to prayer",
+     "sentence": "Burada ezan, güvercin ve çeşme var.",
+     "sentence_en": "Here you find: call to prayer, dove and fountain.",
+     "sentences": [
+      {
+       "t": "Burada ezan, güvercin ve çeşme var.",
+       "en": "Here you find: call to prayer, dove and fountain.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güvercin ötüyor.",
+       "en": "The pigeon is cooing.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/2098815"
       }
      ]
     },
@@ -5503,7 +6232,7 @@
      "action": "you draw one letter slowly",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "kalem",
      "words_en": [
@@ -5537,6 +6266,55 @@
        "en": "People now write messages on computer screens, never having to come close to a sharpener.",
        "src": "flores",
        "url": ""
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "su",
+      "çeşme",
+      "sessizlik"
+     ],
+     "imago": "water splashing in the fountain inside the mosque",
+     "statue": "a child at the fountain",
+     "action": "she puts her hand in the cool water",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "su",
+     "words_en": [
+      {
+       "w": "su",
+       "en": "water",
+       "src": "palace"
+      },
+      {
+       "w": "çeşme",
+       "en": "fountain",
+       "src": "palace"
+      },
+      {
+       "w": "sessizlik",
+       "en": "silence",
+       "src": "palace"
+      }
+     ],
+     "en": "water",
+     "sentence": "Burada su, çeşme ve sessizlik var.",
+     "sentence_en": "Here you find: water, fountain and silence.",
+     "sentences": [
+      {
+       "t": "Burada su, çeşme ve sessizlik var.",
+       "en": "Here you find: water, fountain and silence.",
+       "src": "pattern"
+      },
+      {
+       "t": "Sessizlik var.",
+       "en": "There is silence.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/4130509"
       }
      ]
     },
@@ -5852,7 +6630,7 @@
      "action": "you light a candle for someone you love",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "mum",
      "words_en": [
@@ -5886,6 +6664,55 @@
        "en": "It's this book.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/355660"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ilahi",
+      "çan",
+      "sessizlik"
+     ],
+     "imago": "a hymn and a single bell, then quiet",
+     "statue": "a choir",
+     "action": "they sing softly",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ilahi",
+     "words_en": [
+      {
+       "w": "ilahi",
+       "en": "hymn",
+       "src": "palace"
+      },
+      {
+       "w": "çan",
+       "en": "bell",
+       "src": "palace"
+      },
+      {
+       "w": "sessizlik",
+       "en": "silence",
+       "src": "palace"
+      }
+     ],
+     "en": "hymn",
+     "sentence": "Burada ilahi, çan ve sessizlik var.",
+     "sentence_en": "Here you find: hymn, bell and silence.",
+     "sentences": [
+      {
+       "t": "Burada ilahi, çan ve sessizlik var.",
+       "en": "Here you find: hymn, bell and silence.",
+       "src": "pattern"
+      },
+      {
+       "t": "Sessizlik var.",
+       "en": "There is silence.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/4130509"
       }
      ]
     },
@@ -6200,7 +7027,7 @@
      "action": "you cover the holes of the ney",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "ney",
      "words_en": [
@@ -6234,6 +7061,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ney",
+      "rüzgâr",
+      "kuş"
+     ],
+     "imago": "a ney on the hill, wind in the trees, birds",
+     "statue": "a student under a tree",
+     "action": "he closes his eyes to listen",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ney",
+     "words_en": [
+      {
+       "w": "ney",
+       "en": "reed flute",
+       "src": "palace"
+      },
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "kuş",
+       "en": "bird",
+       "src": "palace"
+      }
+     ],
+     "en": "reed flute",
+     "sentence": "Burada ney, rüzgâr ve kuş var.",
+     "sentence_en": "Here you find: reed flute, wind and bird.",
+     "sentences": [
+      {
+       "t": "Burada ney, rüzgâr ve kuş var.",
+       "en": "Here you find: reed flute, wind and bird.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güzel kuş!",
+       "en": "Beautiful bird!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/3698314"
       }
      ]
     },
@@ -6550,7 +7426,7 @@
      "action": "you trace a letter two thousand years old",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -6584,6 +7460,55 @@
        "en": "We are writing.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/4977474"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ezan",
+      "güvercin",
+      "ses"
+     ],
+     "imago": "the call to prayer beside the old temple, pigeons, voices",
+     "statue": "a teacher with pupils",
+     "action": "she reads the old letters aloud",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ezan",
+     "words_en": [
+      {
+       "w": "ezan",
+       "en": "call to prayer",
+       "src": "palace"
+      },
+      {
+       "w": "güvercin",
+       "en": "dove, pigeon",
+       "src": "palace"
+      },
+      {
+       "w": "ses",
+       "en": "voice; sound",
+       "src": "palace"
+      }
+     ],
+     "en": "call to prayer",
+     "sentence": "Burada ezan, güvercin ve ses var.",
+     "sentence_en": "Here you find: call to prayer, dove and voice.",
+     "sentences": [
+      {
+       "t": "Burada ezan, güvercin ve ses var.",
+       "en": "Here you find: call to prayer, dove and voice.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güvercin ötüyor.",
+       "en": "The pigeon is cooing.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/2098815"
       }
      ]
     },
@@ -6898,7 +7823,7 @@
      "action": "you accept the tea with thanks",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "halı",
      "words_en": [
@@ -6932,6 +7857,55 @@
        "en": "Tea without ice.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/1119225"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "rüzgâr",
+      "konuk",
+      "müzik"
+     ],
+     "imago": "wind on the hills and music for guests in the old hall",
+     "statue": "a musician",
+     "action": "he plays for the guests",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "rüzgâr",
+     "words_en": [
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "konuk",
+       "en": "guest",
+       "src": "palace"
+      },
+      {
+       "w": "müzik",
+       "en": "music",
+       "src": "palace"
+      }
+     ],
+     "en": "wind",
+     "sentence": "Burada rüzgâr, konuk ve müzik var.",
+     "sentence_en": "Here you find: wind, guest and music.",
+     "sentences": [
+      {
+       "t": "Burada rüzgâr, konuk ve müzik var.",
+       "en": "Here you find: wind, guest and music.",
+       "src": "pattern"
+      },
+      {
+       "t": "Hava rüzgârlı.",
+       "en": "It's windy!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8225942"
       }
      ]
     },
@@ -7246,7 +8220,7 @@
      "action": "you nearly touch the colour",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "resim",
      "words_en": [
@@ -7280,6 +8254,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "çan",
+      "deniz",
+      "rüzgâr"
+     ],
+     "imago": "a bell, the Black Sea below, the wind on the hill",
+     "statue": "a painter of frescoes",
+     "action": "she stops brushing to listen",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "çan",
+     "words_en": [
+      {
+       "w": "çan",
+       "en": "bell",
+       "src": "palace"
+      },
+      {
+       "w": "deniz",
+       "en": "sea",
+       "src": "palace"
+      },
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      }
+     ],
+     "en": "bell",
+     "sentence": "Burada çan, deniz ve rüzgâr var.",
+     "sentence_en": "Here you find: bell, sea and wind.",
+     "sentences": [
+      {
+       "t": "Burada çan, deniz ve rüzgâr var.",
+       "en": "Here you find: bell, sea and wind.",
+       "src": "pattern"
+      },
+      {
+       "t": "Deniz derindir.",
+       "en": "The sea is deep.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/5110408"
       }
      ]
     },
@@ -7337,10 +8360,10 @@
        "src": "palace pattern (recorded)"
       },
       {
-       "t": "Deniz derindir.",
-       "en": "The sea is deep.",
+       "t": "Deniz haşindir.",
+       "en": "The sea is rough.",
        "src": "tatoeba",
-       "url": "https://tatoeba.org/sentences/show/5110408"
+       "url": "https://tatoeba.org/sentences/show/1477709"
       }
      ]
     }
@@ -7595,7 +8618,7 @@
      "action": "you light a candle and sit on the carpet",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "mum",
      "words_en": [
@@ -7629,6 +8652,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ezan",
+      "çan",
+      "barış"
+     ],
+     "imago": "the call to prayer and a church bell side by side",
+     "statue": "two neighbours",
+     "action": "they wave across the square",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ezan",
+     "words_en": [
+      {
+       "w": "ezan",
+       "en": "call to prayer",
+       "src": "palace"
+      },
+      {
+       "w": "çan",
+       "en": "bell",
+       "src": "palace"
+      },
+      {
+       "w": "barış",
+       "en": "peace",
+       "src": "palace"
+      }
+     ],
+     "en": "call to prayer",
+     "sentence": "Burada ezan, çan ve barış var.",
+     "sentence_en": "Here you find: call to prayer, bell and peace.",
+     "sentences": [
+      {
+       "t": "Burada ezan, çan ve barış var.",
+       "en": "Here you find: call to prayer, bell and peace.",
+       "src": "pattern"
+      },
+      {
+       "t": "Barış ve aşk.",
+       "en": "Peace and love...",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/5541084"
       }
      ]
     },
@@ -7943,7 +9015,7 @@
      "action": "you write the word freedom",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "kitap",
      "words_en": [
@@ -7977,6 +9049,55 @@
        "en": "It's this book.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/355660"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "dalga",
+      "rüzgâr",
+      "martı"
+     ],
+     "imago": "waves on the old walls, the wind, gulls",
+     "statue": "a visitor at the window",
+     "action": "she hears the sea through the stones",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "dalga",
+     "words_en": [
+      {
+       "w": "dalga",
+       "en": "wave",
+       "src": "palace"
+      },
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "martı",
+       "en": "seagull",
+       "src": "palace"
+      }
+     ],
+     "en": "wave",
+     "sentence": "Burada dalga, rüzgâr ve martı var.",
+     "sentence_en": "Here you find: wave, wind and seagull.",
+     "sentences": [
+      {
+       "t": "Burada dalga, rüzgâr ve martı var.",
+       "en": "Here you find: wave, wind and seagull.",
+       "src": "pattern"
+      },
+      {
+       "t": "Dalga geçme.",
+       "en": "Don't kid around.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/2574739"
       }
      ]
     },
@@ -8293,7 +9414,7 @@
      "action": "you drop the colour and watch it spread",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "fırça",
      "words_en": [
@@ -8327,6 +9448,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "su",
+      "fırça",
+      "damla"
+     ],
+     "imago": "drops of paint falling softly on water",
+     "statue": "the ebru artist",
+     "action": "she flicks the brush and the colours spread",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "su",
+     "words_en": [
+      {
+       "w": "su",
+       "en": "water",
+       "src": "palace"
+      },
+      {
+       "w": "fırça",
+       "en": "brush",
+       "src": "palace"
+      },
+      {
+       "w": "damla",
+       "en": "drop",
+       "src": "palace"
+      }
+     ],
+     "en": "water",
+     "sentence": "Burada su, fırça ve damla var.",
+     "sentence_en": "Here you find: water, brush and drop.",
+     "sentences": [
+      {
+       "t": "Burada su, fırça ve damla var.",
+       "en": "Here you find: water, brush and drop.",
+       "src": "pattern"
+      },
+      {
+       "t": "Fırçam nerede?",
+       "en": "Where's my brush?",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/3080726"
       }
      ]
     },
@@ -8643,7 +9813,7 @@
      "action": "you turn the cup upside down to read the grounds",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "fincan",
      "words_en": [
@@ -8677,6 +9847,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "tavla",
+      "sohbet",
+      "kahkaha"
+     ],
+     "imago": "backgammon dice rattling, talk and laughter",
+     "statue": "two old friends",
+     "action": "they laugh at the same joke again",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "tavla",
+     "words_en": [
+      {
+       "w": "tavla",
+       "en": "backgammon",
+       "src": "palace"
+      },
+      {
+       "w": "sohbet",
+       "en": "conversation, friendly talk",
+       "src": "palace"
+      },
+      {
+       "w": "kahkaha",
+       "en": "loud laugh",
+       "src": "palace"
+      }
+     ],
+     "en": "backgammon",
+     "sentence": "Burada tavla, sohbet ve kahkaha var.",
+     "sentence_en": "Here you find: backgammon, conversation and loud laugh.",
+     "sentences": [
+      {
+       "t": "Burada tavla, sohbet ve kahkaha var.",
+       "en": "Here you find: backgammon, conversation and loud laugh.",
+       "src": "pattern"
+      },
+      {
+       "t": "O kahkaha attı.",
+       "en": "She burst into laughter.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/5524733"
       }
      ]
     },
@@ -8992,7 +10211,7 @@
      "action": "you feel its smooth glaze",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "çini",
      "words_en": [
@@ -9026,6 +10245,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ateş",
+      "fırın",
+      "çark"
+     ],
+     "imago": "the kiln roaring, the potter's wheel turning",
+     "statue": "a potter",
+     "action": "he hums with the wheel",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ateş",
+     "words_en": [
+      {
+       "w": "ateş",
+       "en": "fire",
+       "src": "our pick of the dictionary sense (Wiktionary via kaikki lists it)"
+      },
+      {
+       "w": "fırın",
+       "en": "kiln, oven",
+       "src": "palace"
+      },
+      {
+       "w": "çark",
+       "en": "A wheel-shaped piece of machinery, like a cogwheel or a gear",
+       "src": "wiktionary"
+      }
+     ],
+     "en": "fire",
+     "sentence": "Burada ateş, fırın ve çark var.",
+     "sentence_en": "Here you find: fire, kiln and A wheel-shaped piece of machinery.",
+     "sentences": [
+      {
+       "t": "Burada ateş, fırın ve çark var.",
+       "en": "Here you find: fire, kiln and A wheel-shaped piece of machinery.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ateşe at.",
+       "en": "Throw it into the fire.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8265876"
       }
      ]
     },
@@ -9341,7 +10609,7 @@
      "action": "you move the puppet's arm",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "kukla",
      "words_en": [
@@ -9375,6 +10643,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "kahkaha",
+      "ses",
+      "perde"
+     ],
+     "imago": "laughter behind the screen, puppet voices",
+     "statue": "the puppeteer",
+     "action": "he changes his voice for each puppet",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "kahkaha",
+     "words_en": [
+      {
+       "w": "kahkaha",
+       "en": "loud laugh",
+       "src": "palace"
+      },
+      {
+       "w": "ses",
+       "en": "voice; sound",
+       "src": "palace"
+      },
+      {
+       "w": "perde",
+       "en": "screen, curtain",
+       "src": "our pick of the dictionary sense (Wiktionary via kaikki lists it)"
+      }
+     ],
+     "en": "loud laugh",
+     "sentence": "Burada kahkaha, ses ve perde var.",
+     "sentence_en": "Here you find: loud laugh, voice and screen.",
+     "sentences": [
+      {
+       "t": "Burada kahkaha, ses ve perde var.",
+       "en": "Here you find: loud laugh, voice and screen.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ses kesildi.",
+       "en": "The sound died away.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/1483958"
       }
      ]
     },
@@ -9691,7 +11008,7 @@
      "action": "you add one knot to the kilim",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "iplik",
      "words_en": [
@@ -9725,6 +11042,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "tezgâh",
+      "iplik",
+      "şarkı"
+     ],
+     "imago": "the loom thumping, wool pulled tight, a work song",
+     "statue": "a weaver",
+     "action": "she sings as she weaves",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "tezgâh",
+     "words_en": [
+      {
+       "w": "tezgâh",
+       "en": "loom",
+       "src": "palace"
+      },
+      {
+       "w": "iplik",
+       "en": "thread, yarn",
+       "src": "palace"
+      },
+      {
+       "w": "şarkı",
+       "en": "song",
+       "src": "palace"
+      }
+     ],
+     "en": "loom",
+     "sentence": "Burada tezgâh, iplik ve şarkı var.",
+     "sentence_en": "Here you find: loom, thread and song.",
+     "sentences": [
+      {
+       "t": "Burada tezgâh, iplik ve şarkı var.",
+       "en": "Here you find: loom, thread and song.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ben şarkıcıyım.",
+       "en": "I am a singer.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/12621863"
       }
      ]
     },
@@ -10040,7 +11406,7 @@
      "action": "you hold a tool nine thousand years old",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "taş",
      "words_en": [
@@ -10074,6 +11440,55 @@
        "en": "We helped out.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/9927873"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "rüzgâr",
+      "ateş",
+      "ses"
+     ],
+     "imago": "wind over the mound, a hearth fire, imagined voices on the roofs",
+     "statue": "an archaeologist",
+     "action": "she brushes the earth and listens",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "rüzgâr",
+     "words_en": [
+      {
+       "w": "rüzgâr",
+       "en": "wind",
+       "src": "palace"
+      },
+      {
+       "w": "ateş",
+       "en": "fire",
+       "src": "our pick of the dictionary sense (Wiktionary via kaikki lists it)"
+      },
+      {
+       "w": "ses",
+       "en": "voice; sound",
+       "src": "palace"
+      }
+     ],
+     "en": "wind",
+     "sentence": "Burada rüzgâr, ateş ve ses var.",
+     "sentence_en": "Here you find: wind, fire and voice.",
+     "sentences": [
+      {
+       "t": "Burada rüzgâr, ateş ve ses var.",
+       "en": "Here you find: wind, fire and voice.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ateşe at.",
+       "en": "Throw it into the fire.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8265876"
       }
      ]
     },
@@ -10390,7 +11805,7 @@
      "action": "you try on the turban",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "kavuk",
      "words_en": [
@@ -10424,6 +11839,55 @@
        "en": "It's this book.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/355660"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "kahkaha",
+      "fıkra",
+      "eşek"
+     ],
+     "imago": "laughter in the square at a Hodja story, a donkey braying",
+     "statue": "a storyteller",
+     "action": "he tells the joke and everyone laughs",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "kahkaha",
+     "words_en": [
+      {
+       "w": "kahkaha",
+       "en": "loud laugh",
+       "src": "palace"
+      },
+      {
+       "w": "fıkra",
+       "en": "short funny story, anecdote",
+       "src": "palace"
+      },
+      {
+       "w": "eşek",
+       "en": "donkey",
+       "src": "palace"
+      }
+     ],
+     "en": "loud laugh",
+     "sentence": "Burada kahkaha, fıkra ve eşek var.",
+     "sentence_en": "Here you find: loud laugh, short funny story and donkey.",
+     "sentences": [
+      {
+       "t": "Burada kahkaha, fıkra ve eşek var.",
+       "en": "Here you find: loud laugh, short funny story and donkey.",
+       "src": "pattern"
+      },
+      {
+       "t": "Güzel eşek!",
+       "en": "Nice ass!",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/4198208"
       }
      ]
     },
@@ -10740,7 +12204,7 @@
      "action": "you sit on the felt and drink",
      "room": "Yakından",
      "room_en": "Close-up",
-     "stair": "V–VI · To Reason, to Understand",
+     "stair": "V · To Reason",
      "pic": "close",
      "word": "keçe",
      "words_en": [
@@ -10774,6 +12238,55 @@
        "en": "Tea without ice.",
        "src": "tatoeba",
        "url": "https://tatoeba.org/sentences/show/1119225"
+      }
+     ]
+    },
+    {
+     "zoom": "listen",
+     "words": [
+      "ateş",
+      "çay",
+      "masal"
+     ],
+     "imago": "the fire in the felt tent, tea, a story",
+     "statue": "a grandmother",
+     "action": "she tells a tale from both peoples",
+     "room": "Dinle",
+     "room_en": "Listen",
+     "stair": "VI · To Understand",
+     "pic": "listen",
+     "word": "ateş",
+     "words_en": [
+      {
+       "w": "ateş",
+       "en": "fire",
+       "src": "our pick of the dictionary sense (Wiktionary via kaikki lists it)"
+      },
+      {
+       "w": "çay",
+       "en": "tea",
+       "src": "palace"
+      },
+      {
+       "w": "masal",
+       "en": "fairy tale",
+       "src": "wiktionary"
+      }
+     ],
+     "en": "fire",
+     "sentence": "Burada ateş, çay ve masal var.",
+     "sentence_en": "Here you find: fire, tea and fairy tale.",
+     "sentences": [
+      {
+       "t": "Burada ateş, çay ve masal var.",
+       "en": "Here you find: fire, tea and fairy tale.",
+       "src": "pattern"
+      },
+      {
+       "t": "Ateşe at.",
+       "en": "Throw it into the fire.",
+       "src": "tatoeba",
+       "url": "https://tatoeba.org/sentences/show/8265876"
       }
      ]
     },

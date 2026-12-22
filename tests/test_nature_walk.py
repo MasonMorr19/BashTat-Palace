@@ -35,7 +35,8 @@ class NatureWalk(unittest.TestCase):
         concepts, places = walk.load()
         self.assertEqual(set(walk.AUDIO), {p["id"] for p in data["palaces"]})
         self.assertEqual(data["nature"], concepts)
-        self.assertEqual(len(concepts), 72)
+        self.assertGreaterEqual(len(concepts), 154)
+        self.assertEqual(sum(len(r["words"]) for p in places for r in p["rooms"]), len(concepts))
         ids = set()
         for p in data["palaces"]:
             wings = [w for w in p["wings"] if w.get("illustrated")]
@@ -51,7 +52,7 @@ class NatureWalk(unittest.TestCase):
                 self.assertEqual(station["id"], perch["station"])
                 self.assertEqual(perch["rooms"], place["rooms"])
                 self.assertEqual([r["zoom"] for r in perch["rooms"]], list(walk.ZOOMS))
-                self.assertEqual(len(station["words"]), 12)
+                self.assertEqual(len(station["words"]), 2 * len(walk.ZOOMS))
                 for card in station["words"]:
                     self.assertEqual(card["w"], concepts[card["en"]][p["id"]])
                     lines = data["practiceLines"][p["id"]][card["en"]]

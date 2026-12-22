@@ -7,7 +7,7 @@
 
 Open [Words in context](explorer/index.html#contexts) for four aligned columns:
 Bashkir, Tatar, Turkish and Russian. Search in any of those languages or English.
-**Dictionary finds** has 24 selected comparisons; **All** adds the 72 painted
+**Dictionary finds** has 24 selected comparisons; **All** adds the 154 painted
 walk concepts. The 24 comparisons do not add duplicate Review cards.
 
 **In context** adds 12 real examples when the optional local FLORES+ pack
@@ -19,9 +19,10 @@ comparison data shipped in the single-file export. See the
 ## Everyday life and Nature walk
 
 Open [Everyday life](explorer/index.html#everyday/russian/home) for a house,
-covered market and schoolroom, or [Nature walk](explorer/index.html#nature/russian/grove)
-for the birch grove, island crossing and meadow trail. Each place has six painted scenes with two words
-apiece. Press **Listen** for the active Mind, expand **Compare voices** to
+covered market, schoolroom, kitchen table and town library, or [Nature walk](explorer/index.html#nature/russian/grove)
+for the birch grove, island crossing, meadow trail, mountain spring, winter field and village orchard.
+Each place has **seven** painted scenes (🦅 Eagle's eye, 🚪 Gate, 🛤️ Path, ❤️ Heart, ✋ Close-up,
+👂 Listen, 🔭 Lookout) with two words apiece: 14 words a place, 154 in all. Press **Listen** for the active Mind, expand **Compare voices** to
 hear the other three, or switch Minds while keeping your place in the scene.
 The paintings are memory cues, not identification guides.
 
@@ -35,9 +36,23 @@ words you missed, without changing the regular Review schedule.
 | Bashkort | 33 | 3 | 342 |
 | Tatar | 21 | 15 | 559 |
 | Turkish | 25 | 11 | 659 |
-| Russian | 36 | 0 | 72 |
+| Russian | 36 | 0 | 154 (with the 2026-12-22 places) |
 
-The six Perches are shared across languages. The
+The eleven Perches are shared across languages.
+
+### Where new Russian–Bashkir pairs come from: the open word bank
+
+The learner's Russian–Bashkir volume is copyrighted, so it is only a local check (`tools/check_rus_bash.py`,
+words with a `page` in [words.tsv](palaces/russian/words.tsv)). New words come from
+[`app/data/russian/bank.tsv`](app/data/russian/bank.tsv), made by `python tools/ru_ba_bank.py --kaikki <file>`
+from the [kaikki.org extraction of Russian Wiktionary](https://kaikki.org/ruwiktionary/) (CC BY-SA). A pair is kept
+only when two independent sources agree: Russian Wiktionary's translation table gives the Bashkir word, **and**
+English Wiktionary (our Bashkir lexicon) glosses that Bashkir word with one of the Russian word's English
+translations. The Tatar word is the Apertium tat-bak twin, kept only if Russian Wiktionary or the Tatar lexicon
+agrees; the Turkish word comes from Russian Wiktionary and must match the Turkish lexicon or the Apertium tur-tat
+twin. Each row's `checks` column says which checks it passed. 1,297 pairs pass; 694 also have Tatar and Turkish,
+a ready pool for new rooms and picture prompts. Walk words taken from it have `source` = `bank` (the app shows
+"Wiktionary ru + en · Apertium"); `tools/nature_walk.py` refuses a `bank` word that is not in the bank. The
 [Russian source notes](palaces/russian/README.md) explain the selected
 dictionary entries and page numbers. The four-language material supplements
 the original walks without changing the existing Vault station IDs. The
@@ -164,7 +179,9 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
   and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
   and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`
   (`tools/artifact/packs.js` serves both). The 🔁 alternate pictures (`.v1.jpg`) are left out.
-  The build stops within 8 MiB of the size limit or past 500 files (V_1: 168 files, 242 MiB).
+  FLORES+ example-sentence clips (long news lines, ~60 MB) are left out since V_1.1, unless a Perch room quotes the line;
+  they still show as text and ▶ uses the browser's voice. Tatoeba sentences, words, lines and verb forms keep their clips.
+  The build stops within 8 MiB of the size limit or past 500 files (V_1: 168 files, 242 MiB; V_1.1: 130 files, 191 MiB).
 - Only files already in this public repo go in, and the build stops if a blocked name appears.
 - PC-only parts (saving words to the inbox folder, ▶ jobs, private texts, downloads) do not work there;
   your progress stays in your own browser.
@@ -258,7 +275,7 @@ It is the browser app laid out like the Streamlit app: a sidebar with the palace
 title. Because it is served from the repo folder, every clip and every picture you
 painted (`palaces/<palace>/pictures/`) shows, with no internet. On a phone-sized window
 the sidebar folds behind ☰. Rooms: Palace, Audio Dictionary, Example
-Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 🦅 Perches (small places, six zoom rooms), 📍 Pook
+Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 🦅 Perches (small places, seven zoom rooms), 📍 Pook
 places (every small place, all wings), 🕊️ Peace Gate (all three Minds: тынычлык, тыныслыҡ, barış and
 Tagalog kapayapaan, each with its root, ending, a sentence, recordings and two sources;
 data in `app/data/shared/peace_gate.json`), 🕸️ Net Explorer (`web/net.html` inside the page;
@@ -301,7 +318,7 @@ those first, adds your note to the prompt, keeps every old version, then drops t
 | `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
 | `fix_letters.bat` | Fixes how the offline voices say ң (Tatar, Bashkir) and ҙ (Bashkir): a 10-minute listen test, your pick per letter, then an offline re-record of every clip with that letter (stop/resume safe). See "Fixing ң and ҙ" below |
 | `find_media.bat` | Searches open radio, podcast and TV directories (radio-browser.info, Apple Podcasts search, iptv-org) in Tatar, Bashkir and Turkish words, keeps only what plays from your PC, and writes `app/data/world/media_found.json` (room 📻 Radio & podcasts) and `playlists/found_<lang>.m3u` (World TV, VLC) |
-| `paint.bat` | The paint app (http://127.0.0.1:8766): a picture for every station and pook room of the three Minds (`app/data/paint/prompts.json`, 432 prompts: every station and every Perch room. Each prompt names the place and its land (Bashkortostan, Tatarstan, Türkiye) and the room's scene; landmark stations use a hand-written scene from `app/data/paint/station_scenes.json`, so the Blue Mosque is painted as a mosque with six minarets, not as its colour words; prompts are cut at about 55 words so the offline painter reads all of it). Paint on the PC (SD-Turbo, offline) or online (FLUX.1-schnell on your free Hugging Face minutes); edit the prompt, 🔁 for another try; choose 4 steps to watch the picture improve step by step. Every paint is kept (`<id>.v1.jpg`, `.v2.jpg`, …); click a small picture to choose which one the palace shows, and 🔁 in the walk rotates through them all (🎨 Repaint in the walk opens the paint app at that picture). Pictures go to `palaces/<palace>/pictures/` and show at each station and pook room when you walk a palace (Streamlit and the browser page) |
+| `paint.bat` | The paint app (http://127.0.0.1:8766): a picture for every station and pook room of the three Minds (`app/data/paint/prompts.json`, 585 prompts: every station and every Perch room. Each prompt names the place and its land (Bashkortostan, Tatarstan, Türkiye) and the room's scene; landmark stations use a hand-written scene from `app/data/paint/station_scenes.json`, so the Blue Mosque is painted as a mosque with six minarets, not as its colour words; prompts are cut at about 55 words so the offline painter reads all of it). Paint on the PC (SD-Turbo, offline) or online (FLUX.1-schnell on your free Hugging Face minutes); edit the prompt, 🔁 for another try; choose 4 steps to watch the picture improve step by step. Every paint is kept (`<id>.v1.jpg`, `.v2.jpg`, …); click a small picture to choose which one the palace shows, and 🔁 in the walk rotates through them all (🎨 Repaint in the walk opens the paint app at that picture). Pictures go to `palaces/<palace>/pictures/` and show at each station and pook room when you walk a palace (Streamlit and the browser page) |
 | `paint_all.bat` | Paints every missing picture of all three Minds offline (SD-Turbo on the PC), in a window that shows "N of 432 done, about X left". Never overwrites a picture you made. A live gallery opens in your browser (`palaces/painting_now.html`, reloads every 5 s): the picture being painted with its prompt, then every finished one, newest first. `stop_painting.bat` pauses it after the current picture; run it again to carry on. Commit `palaces/*/pictures/` to put them on GitHub |
 | `import_words.bat` | **Word inbox.** Collect words anywhere, even offline, then bring them in. Type rows into `inbox/bashkir.tsv`, `inbox/tatar.tsv` or `inbox/turkish.tsv` (Excel or Notepad, TAB between columns: word, english, place, room, sentence, sentence_english, source; only word and english are needed), or use the app's **➕ Add word** room: on BashTat.bat it writes straight into the inbox; opened as a file it keeps the words and downloads `bashtat-inbox-<palace>-<date>.tsv`, which the import picks up from Downloads. `tools/import_words.py` skips words the palace already has, finds twins in the other Minds (Apertium twin list, or the same English meaning), adds the rest to `app/data/<palace>/my_words.json` (kept apart from `lexicon.json`, which `import_open.py` rebuilds), archives the rows in `inbox/done/`, and leaves rows that need fixing in the inbox. Your words then show in the Dictionary (✍️ yours), Example Sentences, the ➕ Add word room, and `audio_gaps.py` area "my words", so `record_audio.bat` records them next. `--dry-run` shows what would happen. This repo is public: whatever you write in the word, sentence and source columns goes public once committed, so keep private notes out |
 | `hunt.bat` | **📚 Text hunt.** Bring in books and texts you find. In the app's 📚 Text hunt room, choose a `.txt` or `.md` file (or paste text): it cuts it into sentences, says how many words your dictionary knows, finds inside their endings, or doesn't know yet, and lists the new words with ➕ inbox buttons. Choose whether it can be shared: **🌍 open** (public domain, CC, your own writing; give the source and licence) is kept in `corpus/open/<palace>/` and goes to GitHub; **🔒 private** (a book you own) is kept in `corpus/private/<palace>/`, which is git-ignored, and its sentences show only on BashTat.bat. Then double-click `hunt.bat`: it cuts every text into sentences (`tools/corpus.py build` → `app/data/<palace>/texts.json`, and `texts_private.json` on this PC), imports the word inbox, records the sentences offline (area "my texts" of `audio_gaps.py`; Bashkir and Tatar, Turkish has no text recorder yet), rebuilds the app, and runs `push_recordings.py`, which now also brings open texts, their sentences, your words and the inbox files, and never a private text or its clips. Offline, the commit waits on this PC as a branch; run it again when you're online. The words your texts use that the dictionary lacks are in `hunt/<palace>-unknown.tsv`, most frequent first: write their English in the inbox and run `import_words.bat`. Saving texts needs BashTat.bat (localhost); `record_audio.bat` option 1 skips "my texts", so it never records a whole book by surprise. **▶ buttons:** on BashTat.bat the Text hunt, ➕ Add word and ⚙️ Settings rooms have ▶ buttons (Process my texts, Import my words, Record missing audio, Paint missing pictures, Push to GitHub, Pause). Each starts that .bat in its own titled window (POST `/run` in `tools/serve.py`, which starts only the helpers listed in `JOBS`), so you never leave the page; when the window finishes, press F5 to see the result. **Safety:** `serve.py` answers saves, ▶ jobs and private texts only for its own page (Host must be localhost/127.0.0.1 on its port, any Origin must match, saves must be JSON), so another website open in the browser can't use it; every file read checks the Host too, and private files (`corpus/private`, `texts_private.json`, `hunt/`, `.git`) are never served as files; ▶ Process my texts and ▶ Push to GitHub ask before anything goes public |
@@ -478,7 +495,7 @@ Until a clip exists, 🔊 falls back to the browser's Russian voice.
 `python3 tools/build_net.py` turns the four palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 3,200 nodes and 5,900 links:
 
 - every palace word, with its station and locus;
-- every **Perch** (🦅 small place) with its locus, and the words of its six zoom rooms (edge `perch`, with the room), plus the words you added through the word inbox (`my_words.json`, marked `mine`, with their twins). This lifts the palace words to Bashkir 261, Tatar 511, Turkish 623;
+- every **Perch** (🦅 small place) with its locus, and the words of its seven zoom rooms (edge `perch`, with the room), plus the words you added through the word inbox (`my_words.json`, marked `mine`, with their twins). This lifts the palace words to Bashkir 261, Tatar 511, Turkish 623;
 - Tatar–Bashkir and Turkish–Tatar **twins** from Apertium, always `verified: false`;
 - **OCM themes**, the shared floor. Bashkir 178/261 words have themes from the palace. Tatar 232/511 and Turkish 612/623 inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which. The 257 Tatar words that sit at no station wait for the LaBSE sorter;
 - the BashkortNet relations (ISA, HAS_PART …);
@@ -490,11 +507,14 @@ In the app it sits at the top of **🕸️ BashkortNet / TatarNet / TürkNet Exp
 
 `app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
 
-## 🦅 Perches: places within a locus (six zoom rooms)
+## 🦅 Perches: places within a locus (seven zoom rooms)
 
 Small places are now **Perches**, where the eagle lands: any real place inside a locus, not only
 towns (an arena, a university, a restaurant). Inside, you zoom in: 🦅 **Eagle's eye** → 🚪 **Gate**
-→ 🛤️ **Path** → ❤️ **Heart** → ✋ **Close-up** → 🔭 **Lookout**, which ends on тыныслыҡ / тынычлык.
+→ 🛤️ **Path** → ❤️ **Heart** → ✋ **Close-up** → 👂 **Listen** → 🔭 **Lookout**, which ends on тыныслыҡ / тынычлык.
+👂 **Listen** (added 2026-12-22, VI · To Understand; Close-up is now V · To Reason) is the sounds of the place: the drip in
+Shulgan-Tash, the ney in Konya, backgammon dice in the coffeehouse. So every place has seven pictures and at least
+14 words (two a picture is the floor; Perches have three).
 Each room follows Diwa ng Tahanan's stairs (I To Be … VII To Intend) and has a scene to picture
 (👁️ what you see, 🗿 who is there, 🎬 what they do: the painter paints exactly this), 3–4 words
 with glosses and sources, a pattern sentence and the best real Tatoeba/FLORES+ sentence with

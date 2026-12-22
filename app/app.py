@@ -4175,7 +4175,7 @@ elif "Perches" in selected_page:
                 st.image(str(image), width=320)
             for en in room["words"]:
                 row = entries[en]
-                st.markdown(f"**{row[current_palace()]}** · {en} · Rus–Bash I p. {row['page']}")
+                st.markdown(f"**{row[current_palace()]}** · {en} · {nature_walk.note(row)}")
                 if st.button("▶ " + row[current_palace()], key="nature_" + en):
                     play_audio(row[current_palace()])
                 question, answer = nature_walk.dialogue(current_palace(), row[current_palace()])
@@ -4186,7 +4186,7 @@ elif "Perches" in selected_page:
     if current_palace() == "russian":
         st.stop()
     st.subheader("Real places")
-    st.markdown("*🦅 Eagle's eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout (ends on a peace word). "
+    st.markdown("*🦅 Eagle's eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 👂 Listen → 🔭 Lookout (ends on a peace word). "
                 "Each room: one scene, 3–4 words, a pattern sentence and a real one.*")
     st.markdown({"turkish": "*Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "
                             "\"Burada … var.\" = \"There is … here.\"*",

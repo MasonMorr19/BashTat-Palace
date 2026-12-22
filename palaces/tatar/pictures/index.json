@@ -59,6 +59,27 @@
   "seed": 1505944820,
   "title": "Болгар · Керү"
  },
+ "tatar-pk-bolgar-listen": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, wind over the green ruins, the Volga far below, larks singing, a pilgrim on the grass, he sits still and listens to the larks",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1192023124,
+  "shown": 1,
+  "steps": 1,
+  "title": "Болгар · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, wind over the green ruins, the Volga far below, larks singing, a pilgrim on the grass, he sits still and listens to the larks",
+    "seed": 1192023124,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-bolgar-path": {
   "made": "2026-12-20 18:01",
   "painter": "stabilityai/sd-turbo",
@@ -173,6 +194,27 @@
    }
   ]
  },
+ "tatar-pk-kazan_ichigi-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, the soft sound of a needle pulling thread through leather, the master boot-maker, he stitches one small piece at a time",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1064081708,
+  "shown": 1,
+  "steps": 1,
+  "title": "Итек остаханәсе · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, the soft sound of a needle pulling thread through leather, the master boot-maker, he stitches one small piece at a time",
+    "seed": 1064081708,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_ichigi-path": {
   "made": "2026-12-20 18:09",
   "painter": "stabilityai/sd-turbo",
@@ -275,6 +317,27 @@
   "seed": 1140489628,
   "title": "Казан Кремле · Керү"
  },
+ "tatar-pk-kazan_kremlin-listen": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a church bell and the call to prayer sounding over the same walls, wind on the river, an old couple on a bench, they listen to both and smile",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 491804347,
+  "shown": 1,
+  "steps": 1,
+  "title": "Казан Кремле · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a church bell and the call to prayer sounding over the same walls, wind on the river, an old couple on a bench, they listen to both and smile",
+    "seed": 491804347,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_kremlin-path": {
   "made": "2026-12-20 17:56",
   "painter": "stabilityai/sd-turbo",
@@ -364,6 +427,27 @@
   "seconds": 28,
   "seed": 125719789,
   "title": "Иске Татар бистәсе · Керү"
+ },
+ "tatar-pk-kazan_old_quarter-listen": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a wooden door creaking, children laughing, a cat on the porch, a grandmother on the steps, she calls the children home for tea",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 695619457,
+  "shown": 1,
+  "steps": 1,
+  "title": "Иске Татар бистәсе · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a wooden door creaking, children laughing, a cat on the porch, a grandmother on the steps, she calls the children home for tea",
+    "seed": 695619457,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-kazan_old_quarter-path": {
   "made": "2026-12-20 17:59",
@@ -474,6 +558,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "Shamail: calligraphy pictures, entrance view, There is a letter here",
     "seed": 1220857573,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-pk-kazan_shamail-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a reed pen scratching on paper in a quiet room, the calligrapher, she holds her breath on a long stroke",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1291724762,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шамаил · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a reed pen scratching on paper in a quiet room, the calligrapher, she holds her breath on a long stroke",
+    "seed": 1291724762,
     "steps": 1,
     "v": 1
    }
@@ -605,6 +710,27 @@
    }
   ]
  },
+ "tatar-pk-kazan_tubatay-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, tea poured, friends laughing and talking at the table, a family with their tray, they talk over each other happily",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 799318293,
+  "shown": 1,
+  "steps": 1,
+  "title": "Түбәтәй · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, tea poured, friends laughing and talking at the table, a family with their tray, they talk over each other happily",
+    "seed": 799318293,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-kazan_tubatay-lookout": {
   "made": "2026-12-20 18:22",
   "painter": "stabilityai/sd-turbo",
@@ -731,6 +857,27 @@
    }
   ]
  },
+ "tatar-pk-sabantuy_field-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, songs, an accordion and a kurai, the whole field cheering, the crowd around the wrestlers, they shout the winner's name",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1017725837,
+  "shown": 1,
+  "steps": 1,
+  "title": "Сабантуй мәйданы · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, songs, an accordion and a kurai, the whole field cheering, the crowd around the wrestlers, they shout the winner's name",
+    "seed": 1017725837,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-sabantuy_field-path": {
   "made": "2026-12-20 18:14",
   "painter": "stabilityai/sd-turbo",
@@ -832,6 +979,27 @@
   "seconds": 29,
   "seed": 984237478,
   "title": "Зөя · Керү"
+ },
+ "tatar-pk-sviyazhsk-listen": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, church bells across the water, small waves at the shore, gulls, a ferryman, he ties up his boat as the bells ring",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1717054081,
+  "shown": 1,
+  "steps": 1,
+  "title": "Зөя · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, church bells across the water, small waves at the shore, gulls, a ferryman, he ties up his boat as the bells ring",
+    "seed": 1717054081,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-pk-sviyazhsk-path": {
   "made": "2026-12-20 18:04",
@@ -947,6 +1115,27 @@
    }
   ]
  },
+ "tatar-pk-tukay_shurale-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, wind in the dark forest, branches creaking, an owl calling, a woodcutter, he hears a laugh in the trees and laughs back",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 11703117,
+  "shown": 1,
+  "steps": 1,
+  "title": "Шүрәле урманы · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, wind in the dark forest, branches creaking, an owl calling, a woodcutter, he hears a laugh in the trees and laughs back",
+    "seed": 11703117,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-tukay_shurale-path": {
   "made": "2026-12-20 18:16",
   "painter": "stabilityai/sd-turbo",
@@ -1049,6 +1238,27 @@
   "seed": 877047748,
   "title": "Алабуга каласы · Керү"
  },
+ "tatar-pk-yelabuga_fort-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, wind through the pines on the hill above the Kama, a woodpecker, a walker on the rampart, she listens to the forest breathing",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 942989779,
+  "shown": 1,
+  "steps": 1,
+  "title": "Алабуга каласы · Тыңла",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, wind through the pines on the hill above the Kama, a woodpecker, a walker on the rampart, she listens to the forest breathing",
+    "seed": 942989779,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-pk-yelabuga_fort-path": {
   "made": "2026-12-20 18:06",
   "painter": "stabilityai/sd-turbo",
@@ -1133,6 +1343,48 @@
   "seed": 1186824163,
   "title": "Чәй табыны – The Çäy Table"
  },
+ "tatar-st_city_board": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Departure board, Kazan, Tatarstan, on the Volga, with Chistopol, Bugulma, Nurlat",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 710776772,
+  "shown": 1,
+  "steps": 1,
+  "title": "Departure board",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Departure board, Kazan, Tatarstan, on the Volga, with Chistopol, Bugulma, Nurlat",
+    "seed": 710776772,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_clinic": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Clinic waiting room, Kazan, Tatarstan, on the Volga, with state, condition, cure, treat, be treated, get treatment",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 931228285,
+  "shown": 1,
+  "steps": 1,
+  "title": "Clinic waiting room",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Clinic waiting room, Kazan, Tatarstan, on the Volga, with state, condition, cure, treat, be treated, get treatment",
+    "seed": 931228285,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_connector_corner": {
   "made": "2026-12-20 04:49",
   "painter": "stabilityai/sd-turbo",
@@ -1160,6 +1412,27 @@
   "seed": 810126807,
   "title": "Юл чаты – The Crossroads"
  },
+ "tatar-st_doorstep": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A visit at the doorstep, Kazan, Tatarstan, on the Volga, with drop in, come by, meet, get acquainted, greet, say hello",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1860249986,
+  "shown": 1,
+  "steps": 1,
+  "title": "A visit at the doorstep",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A visit at the doorstep, Kazan, Tatarstan, on the Volga, with drop in, come by, meet, get acquainted, greet, say hello",
+    "seed": 1860249986,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_family_hearth": {
   "made": "2026-12-20 04:43",
   "painter": "stabilityai/sd-turbo",
@@ -1168,6 +1441,48 @@
   "seconds": 30,
   "seed": 951016272,
   "title": "Гаилә учагы – The Family Hearth"
+ },
+ "tatar-st_farmyard": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Farmyard gate, Kazan, Tatarstan, on the Volga, with dog, cat, cow",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 844878407,
+  "shown": 1,
+  "steps": 1,
+  "title": "Farmyard gate",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Farmyard gate, Kazan, Tatarstan, on the Volga, with dog, cat, cow",
+    "seed": 844878407,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_fitting": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Fitting room, Kazan, Tatarstan, on the Volga, with comfortable, convenient, uncomfortable, awkward, becoming, well-suited, proper",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1071654025,
+  "shown": 1,
+  "steps": 1,
+  "title": "Fitting room",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Fitting room, Kazan, Tatarstan, on the Volga, with comfortable, convenient, uncomfortable, awkward, becoming, well-suited, proper",
+    "seed": 1071654025,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-st_forest_hiking": {
   "made": "2026-12-20 04:52",
@@ -1186,6 +1501,27 @@
   "seconds": 30,
   "seed": 1181947592,
   "title": "Дуслык бүлмәсе – The Friendship Room"
+ },
+ "tatar-st_fruit_stall": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Fruit stall, Kazan, Tatarstan, on the Volga, with fruit , berries, berry, orange",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1875080772,
+  "shown": 1,
+  "steps": 1,
+  "title": "Fruit stall",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Fruit stall, Kazan, Tatarstan, on the Volga, with fruit , berries, berry, orange",
+    "seed": 1875080772,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-st_future_window": {
   "made": "2026-12-20 04:47",
@@ -1241,6 +1577,27 @@
   "seed": 1916592598,
   "title": "Кол Шәриф – Kul Sharif Mosque"
  },
+ "tatar-st_language_desk": {
+  "made": "2026-12-22 14:50",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Language desk, Kazan, Tatarstan, on the Volga, with foreign, outside, English, Tatar",
+  "reroll": 0,
+  "seconds": 13,
+  "seed": 1135030720,
+  "shown": 1,
+  "steps": 1,
+  "title": "Language desk",
+  "versions": [
+   {
+    "made": "2026-12-22 14:50",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Language desk, Kazan, Tatarstan, on the Volga, with foreign, outside, English, Tatar",
+    "seed": 1135030720,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_lecture_hall": {
   "made": "2026-12-20 04:42",
   "painter": "stabilityai/sd-turbo",
@@ -1268,6 +1625,48 @@
   "seed": 1537272053,
   "title": "Базар – The Market"
  },
+ "tatar-st_morning": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "From bed to the front door, Kazan, Tatarstan, on the Volga, with wake up, wake up, get up, stand",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 714327375,
+  "shown": 1,
+  "steps": 1,
+  "title": "From bed to the front door",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "From bed to the front door, Kazan, Tatarstan, on the Volga, with wake up, wake up, get up, stand",
+    "seed": 714327375,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_moving": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Moving day, Kazan, Tatarstan, on the Volga, with television, key, find",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1666439608,
+  "shown": 1,
+  "steps": 1,
+  "title": "Moving day",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Moving day, Kazan, Tatarstan, on the Volga, with television, key, find",
+    "seed": 1666439608,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_paint_room": {
   "made": "2026-12-20 04:56",
   "painter": "stabilityai/sd-turbo",
@@ -1276,6 +1675,27 @@
   "seconds": 29,
   "seed": 850355209,
   "title": "Төсләр бүлмәсе – The Color Room"
+ },
+ "tatar-st_pantry": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The kitchen pantry, Kazan, Tatarstan, on the Volga, with cheese, seasoning, spice, pasta, macaroni",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 508177779,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen pantry",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The kitchen pantry, Kazan, Tatarstan, on the Volga, with cheese, seasoning, spice, pasta, macaroni",
+    "seed": 508177779,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-st_permission_room": {
   "made": "2026-12-20 04:53",
@@ -1295,6 +1715,69 @@
   "seed": 180204995,
   "title": "Даруханә – The Pharmacy"
  },
+ "tatar-st_platform": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "On the platform, Kazan, Tatarstan, on the Volga, with exit, go out, climb, board, descend, get off",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 73480905,
+  "shown": 1,
+  "steps": 1,
+  "title": "On the platform",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "On the platform, Kazan, Tatarstan, on the Volga, with exit, go out, climb, board, descend, get off",
+    "seed": 73480905,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_playground": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The games pavilion, Kazan, Tatarstan, on the Volga, with soccer, football, chess, play",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 228144169,
+  "shown": 1,
+  "steps": 1,
+  "title": "The games pavilion",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The games pavilion, Kazan, Tatarstan, on the Volga, with soccer, football, chess, play",
+    "seed": 228144169,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_portrait": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Portrait mirror, Kazan, Tatarstan, on the Volga, with height, stature, average, medium, thin, slender, fine",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 155000959,
+  "shown": 1,
+  "steps": 1,
+  "title": "Portrait mirror",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Portrait mirror, Kazan, Tatarstan, on the Volga, with height, stature, average, medium, thin, slender, fine",
+    "seed": 155000959,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_question_corner": {
   "made": "2026-12-20 04:49",
   "painter": "stabilityai/sd-turbo",
@@ -1313,6 +1796,48 @@
   "seed": 1842605837,
   "title": "Сорау сүзләре – The Question Words Room"
  },
+ "tatar-st_reactions": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Surprise party, Kazan, Tatarstan, on the Volga, with be offended, take umbrage, be glad, rejoice, fear, be afraid",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1777925576,
+  "shown": 1,
+  "steps": 1,
+  "title": "Surprise party",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Surprise party, Kazan, Tatarstan, on the Volga, with be offended, take umbrage, be glad, rejoice, fear, be afraid",
+    "seed": 1777925576,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_seasons": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Four seasons coat rack, Kazan, Tatarstan, on the Volga, with summer, winter, spring",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1185786366,
+  "shown": 1,
+  "steps": 1,
+  "title": "Four seasons coat rack",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Four seasons coat rack, Kazan, Tatarstan, on the Volga, with summer, winter, spring",
+    "seed": 1185786366,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_soyembika": {
   "made": "2026-12-20 04:41",
   "painter": "stabilityai/sd-turbo",
@@ -1322,6 +1847,27 @@
   "seed": 1337519758,
   "title": "Сөембикә манарасы – Söyembikä Tower"
  },
+ "tatar-st_swatches": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Paint swatches, Kazan, Tatarstan, on the Volga, with colour, bright, light , dark",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1408314440,
+  "shown": 1,
+  "steps": 1,
+  "title": "Paint swatches",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Paint swatches, Kazan, Tatarstan, on the Volga, with colour, bright, light , dark",
+    "seed": 1408314440,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_symptoms": {
   "made": "2026-12-20 04:51",
   "painter": "stabilityai/sd-turbo",
@@ -1330,6 +1876,48 @@
   "seconds": 30,
   "seed": 1592502739,
   "title": "Симптомнар бүлмәсе – The Symptoms Room"
+ },
+ "tatar-st_table": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Setting the table, Kazan, Tatarstan, on the Volga, with spoon, knife, fork",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 70498112,
+  "shown": 1,
+  "steps": 1,
+  "title": "Setting the table",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Setting the table, Kazan, Tatarstan, on the Volga, with spoon, knife, fork",
+    "seed": 70498112,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_tasting": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Tasting counter, Kazan, Tatarstan, on the Volga, with salty, sweet, bitter",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 887611862,
+  "shown": 1,
+  "steps": 1,
+  "title": "Tasting counter",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Tasting counter, Kazan, Tatarstan, on the Volga, with salty, sweet, bitter",
+    "seed": 887611862,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "tatar-st_time_road": {
   "made": "2026-12-20 04:48",
@@ -1367,6 +1955,48 @@
   "seed": 1134818358,
   "title": "Салават Юлаев һәйкәле – Salavat Yulaev Monument (Ufa)"
  },
+ "tatar-st_wardrobe": {
+  "made": "2026-12-22 14:53",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Open wardrobe, Kazan, Tatarstan, on the Volga, with clothes, clothing, pants, trousers, skirt",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 106538101,
+  "shown": 1,
+  "steps": 1,
+  "title": "Open wardrobe",
+  "versions": [
+   {
+    "made": "2026-12-22 14:53",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Open wardrobe, Kazan, Tatarstan, on the Volga, with clothes, clothing, pants, trousers, skirt",
+    "seed": 106538101,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "tatar-st_waterfront": {
+  "made": "2026-12-22 14:52",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "At the waterfront, Kazan, Tatarstan, on the Volga, with light, ray, world, sea",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 428914969,
+  "shown": 1,
+  "steps": 1,
+  "title": "At the waterfront",
+  "versions": [
+   {
+    "made": "2026-12-22 14:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "At the waterfront, Kazan, Tatarstan, on the Volga, with light, ray, world, sea",
+    "seed": 428914969,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "tatar-st_weather": {
   "made": "2026-12-20 04:52",
   "painter": "stabilityai/sd-turbo",
@@ -1375,5 +2005,26 @@
   "seconds": 29,
   "seed": 1751295088,
   "title": "Көн торышы бүлмәсе – The Weather Room"
+ },
+ "tatar-st_workbench": {
+  "made": "2026-12-22 14:51",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The project clock, Kazan, Tatarstan, on the Volga, with figure out, invent, possible, permitted, manage, pull off",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 647782388,
+  "shown": 1,
+  "steps": 1,
+  "title": "The project clock",
+  "versions": [
+   {
+    "made": "2026-12-22 14:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The project clock, Kazan, Tatarstan, on the Volga, with figure out, invent, possible, permitted, manage, pull off",
+    "seed": 647782388,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  }
 }

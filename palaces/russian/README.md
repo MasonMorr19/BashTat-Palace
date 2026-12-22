@@ -1,14 +1,17 @@
 # Russian Mind · two illustrated walks and dictionary comparisons
 
-Choose **Russian Mind → Palace → Nature walk**. The birch grove, island crossing
-and meadow trail are imagined memory scenes, not claims about real sites.
-Each Perch pairs two concepts in each of six views. In Explorer, **Compare voices**
+Choose **Russian Mind → Palace → Nature walk**. The birch grove, island crossing,
+meadow trail, mountain spring, winter field and village orchard are imagined memory
+scenes, not claims about real sites. Each Perch pairs two concepts in each of seven
+views (the seventh, 👂 Listen, added 2026-12-22). In Explorer, **Compare voices**
 plays the other three languages without moving your place or recording a review.
 
 [words.tsv](words.tsv) holds individual headwords, short English sense labels
-and source page numbers. [perches.json](perches.json) orders the scenes and
+and their source: `book` with a page number (the local volume), or `bank` for a pair
+from the open, twice-checked word bank [bank.tsv](../../app/data/russian/bank.tsv)
+(`tools/ru_ba_bank.py`, Russian + English Wiktionary and Apertium; see the main README). [perches.json](perches.json) orders the scenes and
 holds the Nature art prompts. [everyday.json](everyday.json) adds a home,
-market and schoolroom. Edits here do not require renumbering any older walk.
+market, schoolroom, kitchen table and town library. Edits here do not require renumbering any older walk.
 
 ## From Russian–Bashkir to all four Minds
 

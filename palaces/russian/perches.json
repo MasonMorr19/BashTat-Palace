@@ -40,6 +40,13 @@
       },
       {
         "words": [
+          "cuckoo",
+          "owl"
+        ],
+        "prompt": "A grey cuckoo calling from a high birch branch while a round-eyed owl dozes in an oak hollow below, soft evening light filtering through the leaves"
+      },
+      {
+        "words": [
           "leaf",
           "nut"
         ],
@@ -85,6 +92,13 @@
           "rain"
         ],
         "prompt": "One sparkling raindrop on a reed, soft rain rippling the lake behind it"
+      },
+      {
+        "words": [
+          "duck",
+          "swan"
+        ],
+        "prompt": "A brown duck paddling among the reeds as a white swan glides past with neck curved, ripples spreading across the calm lake at dawn"
       },
       {
         "words": [
@@ -136,10 +150,182 @@
       },
       {
         "words": [
+          "bee",
+          "sparrow"
+        ],
+        "prompt": "A fuzzy honeybee hovering over clover while a small brown sparrow sits on a fence post nearby, singing, warm summer meadow"
+      },
+      {
+        "words": [
           "frog",
           "snake"
         ],
         "prompt": "Green frog on a lily pad, slender grass snake on a distant sunlit bank, tranquil pond"
+      }
+    ]
+  },
+  {
+    "id": "mountain",
+    "name": "The mountain spring",
+    "rooms": [
+      {
+        "words": [
+          "mountain",
+          "sun"
+        ],
+        "prompt": "Bird's-eye view of rounded green Ural-like mountains under a rising golden sun, mist lying in the valleys"
+      },
+      {
+        "words": [
+          "cave",
+          "rock"
+        ],
+        "prompt": "The dark mouth of a limestone cave in a tall grey rock face, ferns and small birches growing from the cracks"
+      },
+      {
+        "words": [
+          "pine",
+          "elk"
+        ],
+        "prompt": "A tall red-barked pine beside a forest track where a calm elk with broad antlers stands among the trunks"
+      },
+      {
+        "words": [
+          "river",
+          "fish"
+        ],
+        "prompt": "A clear fast mountain river over pebbles, a silver fish leaping upstream, sunlight sparkling on the water"
+      },
+      {
+        "words": [
+          "violet",
+          "snail"
+        ],
+        "prompt": "Close-up of a small purple violet in wet moss with a striped snail climbing its stem, morning dew"
+      },
+      {
+        "words": [
+          "falcon",
+          "wolf"
+        ],
+        "prompt": "A falcon calling as it circles overhead while a grey wolf on a distant ridge lifts its head to listen"
+      },
+      {
+        "words": [
+          "sky",
+          "star"
+        ],
+        "prompt": "A wide twilight sky over the mountain ridge with the first bright star appearing above a calm lake"
+      }
+    ]
+  },
+  {
+    "id": "winter",
+    "name": "The winter field",
+    "rooms": [
+      {
+        "words": [
+          "winter",
+          "field"
+        ],
+        "prompt": "Aerial view of a wide white winter field with a line of dark forest at the edge and a lone track crossing it"
+      },
+      {
+        "words": [
+          "fence",
+          "snow"
+        ],
+        "prompt": "A crooked wooden fence half buried in deep soft snow, with a small gate leading into the field"
+      },
+      {
+        "words": [
+          "ice",
+          "fog"
+        ],
+        "prompt": "A frozen stream covered in clear blue ice, pale fog drifting low over the banks at sunrise"
+      },
+      {
+        "words": [
+          "fire",
+          "smoke"
+        ],
+        "prompt": "A small campfire glowing orange in the snow, grey smoke curling upward toward bare birch branches"
+      },
+      {
+        "words": [
+          "scarf",
+          "sleeve"
+        ],
+        "prompt": "Close-up of a hand-knitted red scarf with snowflakes on it and the woollen sleeve of a warm coat"
+      },
+      {
+        "words": [
+          "crow",
+          "magpie"
+        ],
+        "prompt": "A black crow and a black-and-white magpie calling to each other from snowy fence posts"
+      },
+      {
+        "words": [
+          "moon",
+          "night"
+        ],
+        "prompt": "A full moon over the silent snowy field at night, blue shadows and a warm lit window far away"
+      }
+    ]
+  },
+  {
+    "id": "orchard",
+    "name": "The village orchard",
+    "rooms": [
+      {
+        "words": [
+          "garden",
+          "village"
+        ],
+        "prompt": "Bird's-eye view of a small village of wooden houses, each with a green garden and fruit trees"
+      },
+      {
+        "words": [
+          "well",
+          "rope"
+        ],
+        "prompt": "An old wooden village well with a coiled rope and a bucket on the edge, at the orchard gate"
+      },
+      {
+        "words": [
+          "apple",
+          "grape"
+        ],
+        "prompt": "A path under apple trees heavy with red apples and a trellis of dark purple grapes along a wall"
+      },
+      {
+        "words": [
+          "sunflower",
+          "dandelion"
+        ],
+        "prompt": "A tall sunflower turning to the sun above a patch of yellow dandelions and white seed clocks"
+      },
+      {
+        "words": [
+          "egg",
+          "chick"
+        ],
+        "prompt": "Close-up of a speckled egg in a straw nest beside a fluffy yellow chick just hatched"
+      },
+      {
+        "words": [
+          "rooster",
+          "nightingale"
+        ],
+        "prompt": "A proud rooster crowing on a fence at dawn while a small nightingale sings in the apple branches"
+      },
+      {
+        "words": [
+          "summer",
+          "evening"
+        ],
+        "prompt": "A warm summer evening over the orchard, long golden light, fireflies beginning to glow"
       }
     ]
   }

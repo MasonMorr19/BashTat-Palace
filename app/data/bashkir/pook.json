@@ -264,7 +264,7 @@
           "action": "you touch the stone and feel how high the rider stands",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "ҡылыс",
           "words_en": [
@@ -296,6 +296,55 @@
             {
               "t": "Был спорт төрө башлыса дуэль форматында үткәрелә, ике ҡылыссы бер-береһенә менән алыша.",
               "en": "The sport is primarily played in a duel format, one fencer dueling another.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ел",
+            "ҡош",
+            "йыр"
+          ],
+          "imago": "wind off the river, pigeons over the square, a song from the riverbank",
+          "statue": "a boy with a kurai on the steps",
+          "action": "he plays and the pigeons rise",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ел",
+          "words_en": [
+            {
+              "w": "ел",
+              "en": "wind",
+              "src": "palace"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            },
+            {
+              "w": "йыр",
+              "en": "song",
+              "src": "palace"
+            }
+          ],
+          "en": "wind",
+          "sentence": "Бында ел, ҡош һәм йыр бар.",
+          "sentence_en": "Here you find: wind, bird and song.",
+          "sentences": [
+            {
+              "t": "Бында ел, ҡош һәм йыр бар.",
+              "en": "Here you find: wind, bird and song.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кешеләрҙең ел һәм тулҡындар менән һауаға эләккән бысранған һыуҙы һулауҙан зыян күреүе ихтимал.",
+              "en": "Humans can be affected by breathing affected water taken into the air by wind and waves.",
               "src": "flores",
               "url": ""
             }
@@ -613,7 +662,7 @@
           "action": "you hold a piece of a sea that dried up long ago",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "таш",
           "words_en": [
@@ -647,6 +696,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ел",
+            "үлән",
+            "ҡурай"
+          ],
+          "imago": "feather grass hissing in the wind on the bare slope",
+          "statue": "a shepherd resting on the grass",
+          "action": "he plays a slow kurai tune to the wind",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ел",
+          "words_en": [
+            {
+              "w": "ел",
+              "en": "wind",
+              "src": "palace"
+            },
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
+            },
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "wind",
+          "sentence": "Бында ел, үлән һәм ҡурай бар.",
+          "sentence_en": "Here you find: wind, grass and kurai.",
+          "sentences": [
+            {
+              "t": "Бында ел, үлән һәм ҡурай бар.",
+              "en": "Here you find: wind, grass and kurai.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кешеләрҙең ел һәм тулҡындар менән һауаға эләккән бысранған һыуҙы һулауҙан зыян күреүе ихтимал.",
+              "en": "Humans can be affected by breathing affected water taken into the air by wind and waves.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -962,7 +1060,7 @@
           "action": "you drink and the water tastes of stone",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "япраҡ",
           "words_en": [
@@ -996,6 +1094,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "бөжәк",
+            "ел",
+            "үлән"
+          ],
+          "imago": "insects humming in the warm grass of the hillside",
+          "statue": "a child lying in the grass",
+          "action": "she counts the buzzing she can hear",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "бөжәк",
+          "words_en": [
+            {
+              "w": "бөжәк",
+              "en": "insect",
+              "src": "smol"
+            },
+            {
+              "w": "ел",
+              "en": "wind",
+              "src": "palace"
+            },
+            {
+              "w": "үлән",
+              "en": "grass/herb",
+              "src": "palace"
+            }
+          ],
+          "en": "insect",
+          "sentence": "Бында бөжәк, ел һәм үлән бар.",
+          "sentence_en": "Here you find: insect, wind and grass.",
+          "sentences": [
+            {
+              "t": "Бында бөжәк, ел һәм үлән бар.",
+              "en": "Here you find: insect, wind and grass.",
+              "src": "pattern"
+            },
+            {
+              "t": "Күпселек бөжәктәр ҡанаттарын арҡа буйлап йыйып һалыу һәләтенә эйә.",
+              "en": "Most insects have the advantage of being able to fold their wings back along the body.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -1311,7 +1458,7 @@
           "action": "you hold your hand near the ancient handprint, not touching",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "шәм",
           "words_en": [
@@ -1345,6 +1492,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "тамсы",
+            "һыу",
+            "таш"
+          ],
+          "imago": "water dripping from the cave roof onto stone, echoing in the dark",
+          "statue": "a guide with a lamp",
+          "action": "she holds a finger to her lips so you can hear each drop",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "тамсы",
+          "words_en": [
+            {
+              "w": "тамсы",
+              "en": "drip, drop (of water)",
+              "src": "wiktionary"
+            },
+            {
+              "w": "һыу",
+              "en": "water",
+              "src": "palace"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            }
+          ],
+          "en": "drip, drop (of water)",
+          "sentence": "Бында тамсы, һыу һәм таш бар.",
+          "sentence_en": "Here you find: drip, water and stone.",
+          "sentences": [
+            {
+              "t": "Бында тамсы, һыу һәм таш бар.",
+              "en": "Here you find: drip, water and stone.",
+              "src": "pattern"
+            },
+            {
+              "t": "Ҡорос энә ер тартылыу арҡаһында һыу өҫтөндә йөҙә.",
+              "en": "The steel needle floats on top of the water because of surface tension.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -1661,7 +1857,7 @@
           "action": "you taste the honey and it is sharp and sweet",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "бал",
           "words_en": [
@@ -1695,6 +1891,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡорт",
+            "бал",
+            "ағас"
+          ],
+          "imago": "the low hum of wild bees inside an old hollow pine",
+          "statue": "a beekeeper on a rope",
+          "action": "he listens at the trunk before he climbs",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡорт",
+          "words_en": [
+            {
+              "w": "ҡорт",
+              "en": "bee",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "бал",
+              "en": "honey",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ағас",
+              "en": "tree/wood",
+              "src": "palace"
+            }
+          ],
+          "en": "bee",
+          "sentence": "Бында ҡорт, бал һәм ағас бар.",
+          "sentence_en": "Here you find: bee, honey and tree.",
+          "sentences": [
+            {
+              "t": "Бында ҡорт, бал һәм ағас бар.",
+              "en": "Here you find: bee, honey and tree.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мэри - китап ҡорто.",
+              "en": "Mary is a bookworm.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/2852395"
             }
           ]
         },
@@ -2004,7 +2249,7 @@
           "action": "you hold a lump of snow until it melts",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "таш",
           "words_en": [
@@ -2038,6 +2283,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ел",
+            "ҡар",
+            "таш"
+          ],
+          "imago": "only the wind over snow and stones at the top",
+          "statue": "a hiker taking off her hood",
+          "action": "she hears nothing but the wind",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ел",
+          "words_en": [
+            {
+              "w": "ел",
+              "en": "wind",
+              "src": "palace"
+            },
+            {
+              "w": "ҡар",
+              "en": "snow",
+              "src": "palace"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            }
+          ],
+          "en": "wind",
+          "sentence": "Бында ел, ҡар һәм таш бар.",
+          "sentence_en": "Here you find: wind, snow and stone.",
+          "sentences": [
+            {
+              "t": "Бында ел, ҡар һәм таш бар.",
+              "en": "Here you find: wind, snow and stone.",
+              "src": "pattern"
+            },
+            {
+              "t": "Буран ваҡытында бик ҡыҫҡа ваҡыт эсендә батып ҡалырлыҡ ҡар яуып ташлауы ихтимал.",
+              "en": "During blizzards, enough snow to get you stuck can fall in very little time.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -2346,7 +2640,7 @@
           "action": "you skip the pebble across the lake",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "япраҡ",
           "words_en": [
@@ -2380,6 +2674,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "бүре",
+            "ҡош",
+            "йылға"
+          ],
+          "imago": "a wolf's far howl, birdsong, a river rushing",
+          "statue": "a ranger by the fire",
+          "action": "he names each sound in the dark",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "бүре",
+          "words_en": [
+            {
+              "w": "бүре",
+              "en": "wolf",
+              "src": "palace"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            },
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            }
+          ],
+          "en": "wolf",
+          "sentence": "Бында бүре, ҡош һәм йылға бар.",
+          "sentence_en": "Here you find: wolf, bird and river.",
+          "sentences": [
+            {
+              "t": "Бында бүре, ҡош һәм йылға бар.",
+              "en": "Here you find: wolf, bird and river.",
+              "src": "pattern"
+            },
+            {
+              "t": "Төркиә авиакомпанияһы 2014 йылға 30 Африка илендәге 39 йүнәлешкә оса.",
+              "en": "Turkish Airlines flies to 39 destinations in 30 African countries as of 2014.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -2694,7 +3037,7 @@
           "action": "he taps the iron and it rings",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "тимер",
           "words_en": [
@@ -2728,6 +3071,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "йылға",
+            "ел",
+            "ҡош"
+          ],
+          "imago": "a stream under the stone fields, wind and a lone bird",
+          "statue": "two walkers on the trail",
+          "action": "they stop to hear the water under the rocks",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "йылға",
+          "words_en": [
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            },
+            {
+              "w": "ел",
+              "en": "wind",
+              "src": "palace"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            }
+          ],
+          "en": "river",
+          "sentence": "Бында йылға, ел һәм ҡош бар.",
+          "sentence_en": "Here you find: river, wind and bird.",
+          "sentences": [
+            {
+              "t": "Бында йылға, ел һәм ҡош бар.",
+              "en": "Here you find: river, wind and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
+              "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -3038,7 +3430,7 @@
           "action": "you cover the holes and blow your first note",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "ҡурай",
           "words_en": [
@@ -3072,6 +3464,49 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡурай",
+            "көй",
+            "тын"
+          ],
+          "imago": "a new kurai tried for the first time, one long breath of melody",
+          "statue": "the kurai maker",
+          "action": "he blows softly and smiles at the sound",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡурай",
+          "words_en": [
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "көй",
+              "en": "melody, tune",
+              "src": "wiktionary"
+            },
+            {
+              "w": "тын",
+              "en": "breath",
+              "src": "smol"
+            }
+          ],
+          "en": "kurai (Bashkir flute)",
+          "sentence": "Бында ҡурай, көй һәм тын бар.",
+          "sentence_en": "Here you find: kurai, melody and breath.",
+          "sentences": [
+            {
+              "t": "Бында ҡурай, көй һәм тын бар.",
+              "en": "Here you find: kurai, melody and breath.",
+              "src": "pattern"
             }
           ]
         },
@@ -3388,7 +3823,7 @@
           "action": "you count the tiny beads and lose count",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "тәңкә",
           "words_en": [
@@ -3422,6 +3857,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "тәңкә",
+            "көмөш",
+            "тауыш"
+          ],
+          "imago": "silver coins on a breastplate chiming as a dancer turns",
+          "statue": "a museum guide",
+          "action": "she shakes the replica so you hear the silver",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "тәңкә",
+          "words_en": [
+            {
+              "w": "тәңкә",
+              "en": "silver coin",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "көмөш",
+              "en": "silver",
+              "src": "palace"
+            },
+            {
+              "w": "тауыш",
+              "en": "sound",
+              "src": "smol"
+            }
+          ],
+          "en": "silver coin",
+          "sentence": "Бында тәңкә, көмөш һәм тауыш бар.",
+          "sentence_en": "Here you find: silver coin, silver and sound.",
+          "sentences": [
+            {
+              "t": "Бында тәңкә, көмөш һәм тауыш бар.",
+              "en": "Here you find: silver coin, silver and sound.",
+              "src": "pattern"
+            },
+            {
+              "t": "Аккордеонда тауышты өҫтәү өсөн һеҙ ныҡ баҫып сильфон йә тиҙлек ҡулланаһығыҙ.",
+              "en": "On the accordion, to get extra volume, you use the bellows with more pressure or speed.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -3732,7 +4216,7 @@
           "action": "you take the bowl with both hands, as guests do",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "ҡымыҙ",
           "words_en": [
@@ -3766,6 +4250,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ут",
+            "сәй",
+            "әкиәт"
+          ],
+          "imago": "the fire crackling in the yurt, tea poured, a story told",
+          "statue": "a grandmother on the felt",
+          "action": "she begins: once upon a time",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ут",
+          "words_en": [
+            {
+              "w": "ут",
+              "en": "fire",
+              "src": "palace"
+            },
+            {
+              "w": "сәй",
+              "en": "tea",
+              "src": "palace"
+            },
+            {
+              "w": "әкиәт",
+              "en": "fairy tale/folk tale",
+              "src": "palace"
+            }
+          ],
+          "en": "fire",
+          "sentence": "Бында ут, сәй һәм әкиәт бар.",
+          "sentence_en": "Here you find: fire, tea and fairy tale.",
+          "sentences": [
+            {
+              "t": "Бында ут, сәй һәм әкиәт бар.",
+              "en": "Here you find: fire, tea and fairy tale.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кәшәнәнең әкиәти байлыҡтары унда һаҡланмай, ә Ҡаһирәләге Мысыр музейына күсерелгән.",
+              "en": "The fabulous riches of the tomb are no longer in it, but have been removed to the Egyptian Museum in Cairo.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -4075,7 +4608,7 @@
           "action": "he pours the water out on the earth instead of drinking, so all may live",
           "room": "Яҡындан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "һыу",
           "words_en": [
@@ -4109,6 +4642,55 @@
               "en": "I don't want to sign it.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡурай",
+            "йыр",
+            "тауыш"
+          ],
+          "imago": "a singer chanting the Ural-batyr epic to a kurai",
+          "statue": "a storyteller in an embroidered cap",
+          "action": "his voice rises like the mountains",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡурай",
+          "words_en": [
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "йыр",
+              "en": "song",
+              "src": "palace"
+            },
+            {
+              "w": "тауыш",
+              "en": "sound",
+              "src": "smol"
+            }
+          ],
+          "en": "kurai (Bashkir flute)",
+          "sentence": "Бында ҡурай, йыр һәм тауыш бар.",
+          "sentence_en": "Here you find: kurai, song and sound.",
+          "sentences": [
+            {
+              "t": "Бында ҡурай, йыр һәм тауыш бар.",
+              "en": "Here you find: kurai, song and sound.",
+              "src": "pattern"
+            },
+            {
+              "t": "Аккордеонда тауышты өҫтәү өсөн һеҙ ныҡ баҫып сильфон йә тиҙлек ҡулланаһығыҙ.",
+              "en": "On the accordion, to get extra volume, you use the bellows with more pressure or speed.",
+              "src": "flores",
+              "url": ""
             }
           ]
         },
@@ -4447,8 +5029,57 @@
           "imago": "a hockey stick, a helmet and a pair of mittens on a bench",
           "statue": "a child in a too-big helmet",
           "action": "the child pulls on mittens and grips the stick with both hands",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close"
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "тауыш",
+            "йыр",
+            "ҡул"
+          ],
+          "imago": "a crowd singing and clapping together under the arena roof",
+          "statue": "two friends in the stands",
+          "action": "they clap in time with everyone",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "тауыш",
+          "words_en": [
+            {
+              "w": "тауыш",
+              "en": "sound",
+              "src": "smol"
+            },
+            {
+              "w": "йыр",
+              "en": "song",
+              "src": "palace"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "sound",
+          "sentence": "Бында тауыш, йыр һәм ҡул бар.",
+          "sentence_en": "Here you find: sound, song and hand.",
+          "sentences": [
+            {
+              "t": "Бында тауыш, йыр һәм ҡул бар.",
+              "en": "Here you find: sound, song and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
         },
         {
           "zoom": "lookout",
@@ -4768,8 +5399,57 @@
           "imago": "a desk with one pencil and an open notebook",
           "statue": "your own hand",
           "action": "you write your first Bashkir sentence in the notebook",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close"
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡыңғырау",
+            "дәрес",
+            "тауыш"
+          ],
+          "imago": "the bell for the lesson and voices in the corridor",
+          "statue": "a student with books",
+          "action": "she hurries in as the bell rings",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡыңғырау",
+          "words_en": [
+            {
+              "w": "ҡыңғырау",
+              "en": "bell",
+              "src": "wiktionary"
+            },
+            {
+              "w": "дәрес",
+              "en": "class",
+              "src": "smol"
+            },
+            {
+              "w": "тауыш",
+              "en": "sound",
+              "src": "smol"
+            }
+          ],
+          "en": "bell",
+          "sentence": "Бында ҡыңғырау, дәрес һәм тауыш бар.",
+          "sentence_en": "Here you find: bell, class and sound.",
+          "sentences": [
+            {
+              "t": "Бында ҡыңғырау, дәрес һәм тауыш бар.",
+              "en": "Here you find: bell, class and sound.",
+              "src": "pattern"
+            },
+            {
+              "t": "Аккордеонда тауышты өҫтәү өсөн һеҙ ныҡ баҫып сильфон йә тиҙлек ҡулланаһығыҙ.",
+              "en": "On the accordion, to get extra volume, you use the bellows with more pressure or speed.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
         },
         {
           "zoom": "lookout",

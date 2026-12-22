@@ -269,7 +269,7 @@
           "action": "you trace the old carving with one finger",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "таш",
           "words_en": [
@@ -303,6 +303,59 @@
               "en": "Gold is nothing but a yellow rock.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/13580138"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "кыңгырау",
+            "азан",
+            "җил"
+          ],
+          "imago": "a church bell and the call to prayer sounding over the same walls, wind on the river",
+          "statue": "an old couple on a bench",
+          "action": "they listen to both and smile",
+          "gloss": {
+            "кыңгырау": "bell"
+          },
+          "gloss_src": "Russian Wiktionary + Apertium (app/data/russian/bank.tsv)",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "кыңгырау",
+          "words_en": [
+            {
+              "w": "кыңгырау",
+              "en": "bell",
+              "src": "Russian Wiktionary + Apertium (app/data/russian/bank.tsv)"
+            },
+            {
+              "w": "азан",
+              "en": "adhan (call to prayer)",
+              "src": "wiktionary"
+            },
+            {
+              "w": "җил",
+              "en": "wind, gale",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "bell",
+          "sentence": "Монда кыңгырау, азан һәм җил бар.",
+          "sentence_en": "Here you find: bell, adhan and wind.",
+          "sentences": [
+            {
+              "t": "Монда кыңгырау, азан һәм җил бар.",
+              "en": "Here you find: bell, adhan and wind.",
+              "src": "pattern"
+            },
+            {
+              "t": "Башында җил уйный.",
+              "en": "He has his head in the clouds.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/8086814"
             }
           ]
         },
@@ -618,7 +671,7 @@
           "action": "you knock twice and a voice says кер (come in)",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "ишек",
           "words_en": [
@@ -652,6 +705,55 @@
               "en": "The trees began to thin.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/13573202"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ишек",
+            "бала",
+            "мәче"
+          ],
+          "imago": "a wooden door creaking, children laughing, a cat on the porch",
+          "statue": "a grandmother on the steps",
+          "action": "she calls the children home for tea",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ишек",
+          "words_en": [
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "palace"
+            },
+            {
+              "w": "бала",
+              "en": "child",
+              "src": "palace"
+            },
+            {
+              "w": "мәче",
+              "en": "cat",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "door",
+          "sentence": "Монда ишек, бала һәм мәче бар.",
+          "sentence_en": "Here you find: door, child and cat.",
+          "sentences": [
+            {
+              "t": "Монда ишек, бала һәм мәче бар.",
+              "en": "Here you find: door, child and cat.",
+              "src": "pattern"
+            },
+            {
+              "t": "Алар балалар.",
+              "en": "They're children.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4004601"
             }
           ]
         },
@@ -967,7 +1069,7 @@
           "action": "you turn one huge page very carefully",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "таш",
           "words_en": [
@@ -1001,6 +1103,55 @@
               "en": "Give him the books.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/13802217"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "җил",
+            "елга",
+            "кош"
+          ],
+          "imago": "wind over the green ruins, the Volga far below, larks singing",
+          "statue": "a pilgrim on the grass",
+          "action": "he sits still and listens to the larks",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "җил",
+          "words_en": [
+            {
+              "w": "җил",
+              "en": "wind, gale",
+              "src": "wiktionary"
+            },
+            {
+              "w": "елга",
+              "en": "river",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "wind, gale",
+          "sentence": "Монда җил, елга һәм кош бар.",
+          "sentence_en": "Here you find: wind, river and bird.",
+          "sentences": [
+            {
+              "t": "Монда җил, елга һәм кош бар.",
+              "en": "Here you find: wind, river and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Елга ага.",
+              "en": "The river flows.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4773073"
             }
           ]
         },
@@ -1316,7 +1467,7 @@
           "action": "she touches the paint with a tiny brush",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "буяу",
           "words_en": [
@@ -1350,6 +1501,59 @@
               "en": "He just waved his hand.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/2818936"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "кыңгырау",
+            "дулкын",
+            "кош"
+          ],
+          "imago": "church bells across the water, small waves at the shore, gulls",
+          "statue": "a ferryman",
+          "action": "he ties up his boat as the bells ring",
+          "gloss": {
+            "кыңгырау": "bell"
+          },
+          "gloss_src": "Russian Wiktionary + Apertium (app/data/russian/bank.tsv)",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "кыңгырау",
+          "words_en": [
+            {
+              "w": "кыңгырау",
+              "en": "bell",
+              "src": "Russian Wiktionary + Apertium (app/data/russian/bank.tsv)"
+            },
+            {
+              "w": "дулкын",
+              "en": "wave (moving disturbance, undulation)",
+              "src": "wiktionary"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "bell",
+          "sentence": "Монда кыңгырау, дулкын һәм кош бар.",
+          "sentence_en": "Here you find: bell, wave and bird.",
+          "sentences": [
+            {
+              "t": "Монда кыңгырау, дулкын һәм кош бар.",
+              "en": "Here you find: bell, wave and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Курыкканга кош күренә.",
+              "en": "Fear has many eyes.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/7052913"
             }
           ]
         },
@@ -1666,7 +1870,7 @@
           "action": "you count the stones of one row",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "таш",
           "words_en": [
@@ -1700,6 +1904,55 @@
               "en": "It is snowing.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/4783605"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "җил",
+            "агач",
+            "кош"
+          ],
+          "imago": "wind through the pines on the hill above the Kama, a woodpecker",
+          "statue": "a walker on the rampart",
+          "action": "she listens to the forest breathing",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "җил",
+          "words_en": [
+            {
+              "w": "җил",
+              "en": "wind, gale",
+              "src": "wiktionary"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "wind, gale",
+          "sentence": "Монда җил, агач һәм кош бар.",
+          "sentence_en": "Here you find: wind, tree and bird.",
+          "sentences": [
+            {
+              "t": "Монда җил, агач һәм кош бар.",
+              "en": "Here you find: wind, tree and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
             }
           ]
         },
@@ -2010,7 +2263,7 @@
           "action": "you stroke the soft leather",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "күн",
           "words_en": [
@@ -2044,6 +2297,49 @@
               "en": "The human hand is shorter than the foot, with straighter phalanges.",
               "src": "flores",
               "url": ""
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "инә",
+            "җеп",
+            "күн"
+          ],
+          "imago": "the soft sound of a needle pulling thread through leather",
+          "statue": "the master boot-maker",
+          "action": "he stitches one small piece at a time",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "инә",
+          "words_en": [
+            {
+              "w": "инә",
+              "en": "needle",
+              "src": "wiktionary"
+            },
+            {
+              "w": "җеп",
+              "en": "thread",
+              "src": "wiktionary"
+            },
+            {
+              "w": "күн",
+              "en": "leather",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            }
+          ],
+          "en": "needle",
+          "sentence": "Монда инә, җеп һәм күн бар.",
+          "sentence_en": "Here you find: needle, thread and leather.",
+          "sentences": [
+            {
+              "t": "Монда инә, җеп һәм күн бар.",
+              "en": "Here you find: needle, thread and leather.",
+              "src": "pattern"
             }
           ]
         },
@@ -2360,7 +2656,7 @@
           "action": "you write your first Arabic letter",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "каләм",
           "words_en": [
@@ -2394,6 +2690,55 @@
               "en": "We need paper.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/10566204"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "каләм",
+            "кәгазь",
+            "тынлык"
+          ],
+          "imago": "a reed pen scratching on paper in a quiet room",
+          "statue": "the calligrapher",
+          "action": "she holds her breath on a long stroke",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "каләм",
+          "words_en": [
+            {
+              "w": "каләм",
+              "en": "pen, pencil",
+              "src": "palace"
+            },
+            {
+              "w": "кәгазь",
+              "en": "paper",
+              "src": "wiktionary"
+            },
+            {
+              "w": "тынлык",
+              "en": "silence",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "pen, pencil",
+          "sentence": "Монда каләм, кәгазь һәм тынлык бар.",
+          "sentence_en": "Here you find: pen, paper and silence.",
+          "sentences": [
+            {
+              "t": "Монда каләм, кәгазь һәм тынлык бар.",
+              "en": "Here you find: pen, paper and silence.",
+              "src": "pattern"
+            },
+            {
+              "t": "Каләм кылычтан көчлерәк.",
+              "en": "The pen is mightier than the sword.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13231262"
             }
           ]
         },
@@ -2709,7 +3054,7 @@
           "action": "you hold the spoon steady",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "йомырка",
           "words_en": [
@@ -2743,6 +3088,55 @@
               "en": "He just waved his hand.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/2818936"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "җыр",
+            "курай",
+            "халык"
+          ],
+          "imago": "songs, an accordion and a kurai, the whole field cheering",
+          "statue": "the crowd around the wrestlers",
+          "action": "they shout the winner's name",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "җыр",
+          "words_en": [
+            {
+              "w": "җыр",
+              "en": "song",
+              "src": "palace"
+            },
+            {
+              "w": "курай",
+              "en": "quray (reed flute)",
+              "src": "palace"
+            },
+            {
+              "w": "халык",
+              "en": "a people, the folk",
+              "src": "palace"
+            }
+          ],
+          "en": "song",
+          "sentence": "Монда җыр, курай һәм халык бар.",
+          "sentence_en": "Here you find: song, quray and a people.",
+          "sentences": [
+            {
+              "t": "Монда җыр, курай һәм халык бар.",
+              "en": "Here you find: song, quray and a people.",
+              "src": "pattern"
+            },
+            {
+              "t": "Халык усалланды.",
+              "en": "The people have become angry.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4788171"
             }
           ]
         },
@@ -3059,7 +3453,7 @@
           "action": "they get stuck when the woodcutter pulls the wedge out",
           "room": "Якыннан",
           "room_en": "Close-up",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close",
           "word": "утын",
           "words_en": [
@@ -3093,6 +3487,55 @@
               "en": "The trees began to thin.",
               "src": "tatoeba",
               "url": "https://tatoeba.org/sentences/show/13573202"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "җил",
+            "агач",
+            "кош"
+          ],
+          "imago": "wind in the dark forest, branches creaking, an owl calling",
+          "statue": "a woodcutter",
+          "action": "he hears a laugh in the trees and laughs back",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "җил",
+          "words_en": [
+            {
+              "w": "җил",
+              "en": "wind, gale",
+              "src": "wiktionary"
+            },
+            {
+              "w": "агач",
+              "en": "tree",
+              "src": "our pick of the dictionary sense (Wiktionary / palace words; тынычлык: Tatoeba 14144654)"
+            },
+            {
+              "w": "кош",
+              "en": "bird",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "wind, gale",
+          "sentence": "Монда җил, агач һәм кош бар.",
+          "sentence_en": "Here you find: wind, tree and bird.",
+          "sentences": [
+            {
+              "t": "Монда җил, агач һәм кош бар.",
+              "en": "Here you find: wind, tree and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Кош күктә.",
+              "en": "The bird is in the sky.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/4436908"
             }
           ]
         },
@@ -3441,8 +3884,57 @@
           "imago": "one spoon, one plate, one cup of hot tea with milk",
           "statue": "your own hand",
           "action": "you stir the tea and the spoon clinks",
-          "stair": "V–VI · To Reason, to Understand",
+          "stair": "V · To Reason",
           "pic": "close"
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "чәй",
+            "көлү",
+            "сөйләшү"
+          ],
+          "imago": "tea poured, friends laughing and talking at the table",
+          "statue": "a family with their tray",
+          "action": "they talk over each other happily",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "чәй",
+          "words_en": [
+            {
+              "w": "чәй",
+              "en": "tea",
+              "src": "palace"
+            },
+            {
+              "w": "көлү",
+              "en": "laugh",
+              "src": "palace"
+            },
+            {
+              "w": "сөйләшү",
+              "en": "talk, converse",
+              "src": "palace"
+            }
+          ],
+          "en": "tea",
+          "sentence": "Монда чәй, көлү һәм сөйләшү бар.",
+          "sentence_en": "Here you find: tea, laugh and talk.",
+          "sentences": [
+            {
+              "t": "Монда чәй, көлү һәм сөйләшү бар.",
+              "en": "Here you find: tea, laugh and talk.",
+              "src": "pattern"
+            },
+            {
+              "t": "Сөйләшүләр ничек бара?",
+              "en": "How does a negotiation work?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/13541599"
+            }
+          ]
         },
         {
           "zoom": "lookout",

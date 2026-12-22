@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Perches: fill in each small place's six zoom rooms from the hand-kept app/data/<palace>/pook.json.
+"""Perches: fill in each small place's seven zoom rooms from the hand-kept app/data/<palace>/pook.json.
 
 The recipe (docs/perch-recipe.md): a Perch is a small real place inside a locus (an arena, a
 university, a cafe...). You zoom in like an eagle, room by room:
@@ -9,6 +9,7 @@ university, a cafe...). You zoom in like an eagle, room by room:
     🛤️ path   Path         what you pass on the way in
     ❤️ heart  Heart        why people come
     ✋ close  Close-up     one small thing you can touch
+    👂 listen Listen       stop and listen: the sounds of the place (added 2026-12-22, so 7 pictures)
     🔭 lookout Lookout     step back and see it whole; ends on a peace word
 
 Each room = one thing you see + 2 sentences + 3-4 words. You write by hand: the room's `zoom`,
@@ -39,19 +40,19 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Turkish pook.json is made from the Türkiye Vault: write its rooms in the vault's pook/ notes, and
 # tools/turkish_vault.py build calls enrich("turkish", ...) itself. This script writes these two:
 PALACES = ("bashkir", "tatar")
-ZOOM = ["eagle", "gate", "path", "heart", "close", "lookout"]
+ZOOM = ["eagle", "gate", "path", "heart", "close", "listen", "lookout"]
 # The zoom rooms walk Diwa ng Tahanan's stairs (I To Be ... VII To Intend), so a room's scene,
 # figure and action can borrow the same way of seeing: imago (what you see), statue (who is there),
-# action (what they do). Close-up both reasons and understands (V-VI); the Lookout intends (VII).
+# action (what they do). Close-up reasons (V), Listen understands (VI); the Lookout intends (VII).
 STAIR = {"eagle": "I · To Be", "gate": "II · To Live", "path": "III · To Think", "heart": "IV · To Imagine",
-         "close": "V–VI · To Reason, to Understand", "lookout": "VII · To Intend"}
-ZOOM_EN = {"eagle": "Eagle's eye", "gate": "Gate", "path": "Path", "heart": "Heart", "close": "Close-up", "lookout": "Lookout"}
+         "close": "V · To Reason", "listen": "VI · To Understand", "lookout": "VII · To Intend"}
+ZOOM_EN = {"eagle": "Eagle's eye", "gate": "Gate", "path": "Path", "heart": "Heart", "close": "Close-up", "listen": "Listen", "lookout": "Lookout"}
 OLD = {"Entrance": "gate", "Centre": "heart", "View": "lookout"}
 # Native room names: the old three were already in pook.json; the new three are plain words from
 # the dictionaries (бөркөт/бөркет 'eagle' + күҙ/күз 'eye', юл 'path', яҡындан/якыннан 'from close').
-NATIVE = {"bashkir": {"eagle": "Бөркөт күҙе", "gate": "Инеү", "path": "Юл", "heart": "Үҙәк", "close": "Яҡындан", "lookout": "Күренеш"},
-          "tatar": {"eagle": "Бөркет күзе", "gate": "Керү", "path": "Юл", "heart": "Үзәк", "close": "Якыннан", "lookout": "Күренеш"},
-          "turkish": {"eagle": "Kartal gözü", "gate": "Giriş", "path": "Yol", "heart": "Merkez", "close": "Yakından", "lookout": "Manzara"}}
+NATIVE = {"bashkir": {"eagle": "Бөркөт күҙе", "gate": "Инеү", "path": "Юл", "heart": "Үҙәк", "close": "Яҡындан", "listen": "Тыңла", "lookout": "Күренеш"},
+          "tatar": {"eagle": "Бөркет күзе", "gate": "Керү", "path": "Юл", "heart": "Үзәк", "close": "Якыннан", "listen": "Тыңла", "lookout": "Күренеш"},
+          "turkish": {"eagle": "Kartal gözü", "gate": "Giriş", "path": "Yol", "heart": "Merkez", "close": "Yakından", "listen": "Dinle", "lookout": "Manzara"}}
 HERE = {"bashkir": ("Бында", "бар", "һәм", "Был"), "tatar": ("Монда", "бар", "һәм", "Бу"),
         "turkish": ("Burada", "var", "ve", "Bu")}
 PEACE = {"bashkir": "тыныслыҡ", "tatar": "тынычлык", "turkish": "barış"}
@@ -172,7 +173,7 @@ def enrich(palace, data):
         place["rooms"].sort(key=lambda r: ZOOM.index(r["zoom"]))
         zs = [r["zoom"] for r in place["rooms"]]
         assert len(zs) == len(set(zs)), f"{palace} {place['id']}: a zoom room twice"
-        if len(zs) == 6:
+        if zs[-1] == "lookout":
             last = place["rooms"][-1]
             assert PEACE[palace] in [norm(w) for w in last["words"]], f"{palace} {place['id']}: the Lookout must end on {PEACE[palace]}"
     return data

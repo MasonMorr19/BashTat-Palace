@@ -121,6 +121,15 @@
    "seed": 519724667
   },
   {
+   "id": "bashkir-pk-ufa_salawat-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Салауат Юлаев һәйкәле · Тыңла",
+   "prompt": "Salawat Yulayev Monument, Bashkortostan, southern Ural mountains, wind off the river, pigeons over the square, a song from the riverbank, a boy with a kurai on the steps, he plays and the pigeons rise",
+   "seed": 1868385788
+  },
+  {
    "id": "bashkir-pk-ufa_salawat-view",
    "palace": "bashkir",
    "kind": "pook",
@@ -173,6 +182,15 @@
    "title": "Торатау · Яҡындан",
    "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, a small white stone and a leaf in your palm, your own hand, you hold a piece of a sea that dried up long ago",
    "seed": 351436162
+  },
+  {
+   "id": "bashkir-pk-shihan_toratau-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Торатау · Тыңла",
+   "prompt": "Toratau shikhan, Bashkortostan, southern Ural mountains, feather grass hissing in the wind on the bare slope, a shepherd resting on the grass, he plays a slow kurai tune to the wind",
+   "seed": 1494773390
   },
   {
    "id": "bashkir-pk-shihan_toratau-view",
@@ -229,6 +247,15 @@
    "seed": 692883876
   },
   {
+   "id": "bashkir-pk-shihan_yuraktau-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Юраҡтау · Тыңла",
+   "prompt": "Yuraktau shikhan, Bashkortostan, southern Ural mountains, insects humming in the warm grass of the hillside, a child lying in the grass, she counts the buzzing she can hear",
+   "seed": 1402446781
+  },
+  {
    "id": "bashkir-pk-shihan_yuraktau-view",
    "palace": "bashkir",
    "kind": "pook",
@@ -281,6 +308,15 @@
    "title": "Шүлгәнташ мәмерйәһе · Яҡындан",
    "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, a flickering candle and a red handprint on the wall, your own hand beside the old one, you hold your hand near the ancient handprint, not touching",
    "seed": 812306103
+  },
+  {
+   "id": "bashkir-pk-shulgan_cave-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Шүлгәнташ мәмерйәһе · Тыңла",
+   "prompt": "Shulgan-Tash Cave, Bashkortostan, southern Ural mountains, water dripping from the cave roof onto stone, echoing in the dark, a guide with a lamp, she holds a finger to her lips so you can hear each drop",
+   "seed": 1892503262
   },
   {
    "id": "bashkir-pk-shulgan_cave-view",
@@ -337,6 +373,15 @@
    "seed": 99639103
   },
   {
+   "id": "bashkir-pk-shulgan_bees-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_shulgan",
+   "title": "Бөрйән солоҡ урманы · Тыңла",
+   "prompt": "The wild-hive forest of the Burzyan bee, Bashkortostan, southern Ural mountains, the low hum of wild bees inside an old hollow pine, a beekeeper on a rope, he listens at the trunk before he climbs",
+   "seed": 510681421
+  },
+  {
    "id": "bashkir-pk-shulgan_bees-view",
    "palace": "bashkir",
    "kind": "pook",
@@ -389,6 +434,15 @@
    "title": "Ямантау түбәһе · Яҡындан",
    "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, ice crystals on a grey stone, snow in your glove, your own hand, you hold a lump of snow until it melts",
    "seed": 284616792
+  },
+  {
+   "id": "bashkir-pk-yaman_summit-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Ямантау түбәһе · Тыңла",
+   "prompt": "Yamantau summit, Bashkortostan, southern Ural mountains, only the wind over snow and stones at the top, a hiker taking off her hood, she hears nothing but the wind",
+   "seed": 1806238415
   },
   {
    "id": "bashkir-pk-yaman_summit-view",
@@ -445,6 +499,15 @@
    "seed": 1375643504
   },
   {
+   "id": "bashkir-pk-yaman_reserve-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Көньяҡ Урал ҡурсаулығы · Тыңла",
+   "prompt": "South Ural Nature Reserve, Bashkortostan, southern Ural mountains, a wolf's far howl, birdsong, a river rushing, a ranger by the fire, he names each sound in the dark",
+   "seed": 138554980
+  },
+  {
    "id": "bashkir-pk-yaman_reserve-view",
    "palace": "bashkir",
    "kind": "pook",
@@ -497,6 +560,15 @@
    "title": "Ирәмәл · Яҡындан",
    "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a piece of iron ore and an old blacksmith's hammer, a blacksmith from Beloretsk, he taps the iron and it rings",
    "seed": 32441604
+  },
+  {
+   "id": "bashkir-pk-belorets_iremel-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_beloretsk",
+   "title": "Ирәмәл · Тыңла",
+   "prompt": "Iremel mountain, Bashkortostan, southern Ural mountains, a stream under the stone fields, wind and a lone bird, two walkers on the trail, they stop to hear the water under the rocks",
+   "seed": 1626721147
   },
   {
    "id": "bashkir-pk-belorets_iremel-view",
@@ -553,6 +625,15 @@
    "seed": 1069178143
   },
   {
+   "id": "bashkir-pk-ufa_kurai-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Ҡурай оҫтаханаһы · Тыңла",
+   "prompt": "A kurai maker's workshop, Bashkortostan, southern Ural mountains, a new kurai tried for the first time, one long breath of melody, the kurai maker, he blows softly and smiles at the sound",
+   "seed": 46331789
+  },
+  {
    "id": "bashkir-pk-ufa_kurai-view",
    "palace": "bashkir",
    "kind": "pook",
@@ -605,6 +686,15 @@
    "title": "Милли музей: көмөш һәм мәрйен · Яҡындан",
    "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, one silver coin and one coral bead, your own eye at the glass, you count the tiny beads and lose count",
    "seed": 812319086
+  },
+  {
+   "id": "bashkir-pk-ufa_museum_silver-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Милли музей: көмөш һәм мәрйен · Тыңла",
+   "prompt": "National Museum: silver and coral ornaments, Bashkortostan, southern Ural mountains, silver coins on a breastplate chiming as a dancer turns, a museum guide, she shakes the replica so you hear the silver",
+   "seed": 632758404
   },
   {
    "id": "bashkir-pk-ufa_museum_silver-view",
@@ -661,6 +751,15 @@
    "seed": 187370530
   },
   {
+   "id": "bashkir-pk-bizhbulyak_tirma-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_bizhbulyak",
+   "title": "Тирмә · Тыңла",
+   "prompt": "A felt yurt, Bashkortostan, southern Ural mountains, the fire crackling in the yurt, tea poured, a story told, a grandmother on the felt, she begins: once upon a time",
+   "seed": 1167840417
+  },
+  {
    "id": "bashkir-pk-bizhbulyak_tirma-view",
    "palace": "bashkir",
    "kind": "pook",
@@ -713,6 +812,15 @@
    "title": "Уралтау: Урал батыр · Яҡындан",
    "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, the spring of life: one cup of clear water, the hero's hand, he pours the water out on the earth instead of drinking, so all may live",
    "seed": 132697889
+  },
+  {
+   "id": "bashkir-pk-yamantau_uraltau-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_yamantau",
+   "title": "Уралтау: Урал батыр · Тыңла",
+   "prompt": "The Ural range of the Ural-batyr epic, Bashkortostan, southern Ural mountains, a singer chanting the Ural-batyr epic to a kurai, a storyteller in an embroidered cap, his voice rises like the mountains",
+   "seed": 81050841
   },
   {
    "id": "bashkir-pk-yamantau_uraltau-view",
@@ -769,6 +877,15 @@
    "seed": 1093514229
   },
   {
+   "id": "bashkir-pk-ufa_arena-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Өфө-Арена · Тыңла",
+   "prompt": "the Ufa Arena, Bashkortostan, southern Ural mountains, a crowd singing and clapping together under the arena roof, two friends in the stands, they clap in time with everyone",
+   "seed": 114294084
+  },
+  {
    "id": "bashkir-pk-ufa_arena-lookout",
    "palace": "bashkir",
    "kind": "pook",
@@ -821,6 +938,15 @@
    "title": "Башҡорт дәүләт университеты · Яҡындан",
    "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, a desk with one pencil and an open notebook, your own hand, you write your first Bashkir sentence in the notebook",
    "seed": 791633618
+  },
+  {
+   "id": "bashkir-pk-ufa_bsu-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Башҡорт дәүләт университеты · Тыңла",
+   "prompt": "Bashkir State University, Bashkortostan, southern Ural mountains, the bell for the lesson and voices in the corridor, a student with books, she hurries in as the bell rings",
+   "seed": 1331944508
   },
   {
    "id": "bashkir-pk-ufa_bsu-lookout",
@@ -1363,6 +1489,15 @@
    "seed": 1755912378
   },
   {
+   "id": "tatar-pk-kazan_kremlin-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Казан Кремле · Тыңла",
+   "prompt": "Kazan Kremlin, Kazan, Tatarstan, on the Volga, a church bell and the call to prayer sounding over the same walls, wind on the river, an old couple on a bench, they listen to both and smile",
+   "seed": 491804347
+  },
+  {
    "id": "tatar-pk-kazan_kremlin-view",
    "palace": "tatar",
    "kind": "pook",
@@ -1415,6 +1550,15 @@
    "title": "Иске Татар бистәсе · Якыннан",
    "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a carved wooden window frame with flowers painted on it, your own hand on the wooden door, you knock twice and a voice says кер",
    "seed": 633888888
+  },
+  {
+   "id": "tatar-pk-kazan_old_quarter-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Иске Татар бистәсе · Тыңла",
+   "prompt": "Old Tatar Quarter, Kazan, Tatarstan, on the Volga, a wooden door creaking, children laughing, a cat on the porch, a grandmother on the steps, she calls the children home for tea",
+   "seed": 695619457
   },
   {
    "id": "tatar-pk-kazan_old_quarter-view",
@@ -1471,6 +1615,15 @@
    "seed": 561827223
   },
   {
+   "id": "tatar-pk-bolgar-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Болгар · Тыңла",
+   "prompt": "Bolgar, Kazan, Tatarstan, on the Volga, wind over the green ruins, the Volga far below, larks singing, a pilgrim on the grass, he sits still and listens to the larks",
+   "seed": 1192023124
+  },
+  {
    "id": "tatar-pk-bolgar-view",
    "palace": "tatar",
    "kind": "pook",
@@ -1523,6 +1676,15 @@
    "title": "Зөя · Якыннан",
    "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, an old fresco, its paint faded blue and red, a painter restoring the wall, she touches the paint with a tiny brush",
    "seed": 1289259709
+  },
+  {
+   "id": "tatar-pk-sviyazhsk-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Зөя · Тыңла",
+   "prompt": "Sviyazhsk island, Kazan, Tatarstan, on the Volga, church bells across the water, small waves at the shore, gulls, a ferryman, he ties up his boat as the bells ring",
+   "seed": 1717054081
   },
   {
    "id": "tatar-pk-sviyazhsk-view",
@@ -1579,6 +1741,15 @@
    "seed": 1673708293
   },
   {
+   "id": "tatar-pk-yelabuga_fort-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Cities & water",
+   "title": "Алабуга каласы · Тыңла",
+   "prompt": "Devil's hillfort, Yelabuga, Kazan, Tatarstan, on the Volga, wind through the pines on the hill above the Kama, a woodpecker, a walker on the rampart, she listens to the forest breathing",
+   "seed": 942989779
+  },
+  {
    "id": "tatar-pk-yelabuga_fort-view",
    "palace": "tatar",
    "kind": "pook",
@@ -1631,6 +1802,15 @@
    "title": "Итек остаханәсе · Якыннан",
    "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, one finished soft boot, its leather flowers bright, your own fingers, you stroke the soft leather",
    "seed": 529548327
+  },
+  {
+   "id": "tatar-pk-kazan_ichigi-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Итек остаханәсе · Тыңла",
+   "prompt": "An ichigi workshop, Kazan, Tatarstan, on the Volga, the soft sound of a needle pulling thread through leather, the master boot-maker, he stitches one small piece at a time",
+   "seed": 1064081708
   },
   {
    "id": "tatar-pk-kazan_ichigi-view",
@@ -1687,6 +1867,15 @@
    "seed": 1276683397
   },
   {
+   "id": "tatar-pk-kazan_shamail-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Шамаил · Тыңла",
+   "prompt": "Shamail: calligraphy pictures, Kazan, Tatarstan, on the Volga, a reed pen scratching on paper in a quiet room, the calligrapher, she holds her breath on a long stroke",
+   "seed": 1291724762
+  },
+  {
    "id": "tatar-pk-kazan_shamail-view",
    "palace": "tatar",
    "kind": "pook",
@@ -1739,6 +1928,15 @@
    "title": "Сабантуй мәйданы · Якыннан",
    "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, one egg balanced on a spoon; a tall wooden pole, your own hand, you hold the spoon steady",
    "seed": 1267694186
+  },
+  {
+   "id": "tatar-pk-sabantuy_field-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Сабантуй мәйданы · Тыңла",
+   "prompt": "The Sabantuy field, Kazan, Tatarstan, on the Volga, songs, an accordion and a kurai, the whole field cheering, the crowd around the wrestlers, they shout the winner's name",
+   "seed": 1017725837
   },
   {
    "id": "tatar-pk-sabantuy_field-view",
@@ -1795,6 +1993,15 @@
    "seed": 126636375
   },
   {
+   "id": "tatar-pk-tukay_shurale-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Nature",
+   "title": "Шүрәле урманы · Тыңла",
+   "prompt": "The forest of Tukay's Shurale, Kazan, Tatarstan, on the Volga, wind in the dark forest, branches creaking, an owl calling, a woodcutter, he hears a laugh in the trees and laughs back",
+   "seed": 11703117
+  },
+  {
    "id": "tatar-pk-tukay_shurale-view",
    "palace": "tatar",
    "kind": "pook",
@@ -1847,6 +2054,15 @@
    "title": "Түбәтәй · Якыннан",
    "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, one spoon, one plate, one cup of hot tea with milk, your own hand, you stir the tea and the spoon clinks",
    "seed": 1439822962
+  },
+  {
+   "id": "tatar-pk-kazan_tubatay-listen",
+   "palace": "tatar",
+   "kind": "pook",
+   "locus": "Landmarks",
+   "title": "Түбәтәй · Тыңла",
+   "prompt": "Tubatay, the Tatar fast-food restaurant, Kazan, Tatarstan, on the Volga, tea poured, friends laughing and talking at the table, a family with their tray, they talk over each other happily",
+   "seed": 799318293
   },
   {
    "id": "tatar-pk-kazan_tubatay-lookout",
@@ -2452,6 +2668,15 @@
    "seed": 1279053896
   },
   {
+   "id": "turkish-pk-istanbul_historic-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "İstanbul'un Tarihi Alanları · Dinle",
+   "prompt": "Historic Areas of Istanbul, Türkiye, gulls crying, a ferry's horn, the call to prayer over the water, a simit seller, he calls out over the noise",
+   "seed": 296071640
+  },
+  {
    "id": "turkish-pk-istanbul_historic-view",
    "palace": "turkish",
    "kind": "pook",
@@ -2504,6 +2729,15 @@
    "title": "Anıtkabir · Yakından",
    "prompt": "Anıtkabir, Türkiye, a word carved in the marble, your own finger, you follow the carved letters",
    "seed": 63681964
+  },
+  {
+   "id": "turkish-pk-ankara_anitkabir-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Anıtkabir · Dinle",
+   "prompt": "Anıtkabir, Türkiye, wind over the wide square, slow footsteps, then silence, a guard, he stands without a sound",
+   "seed": 1498878757
   },
   {
    "id": "turkish-pk-ankara_anitkabir-view",
@@ -2560,6 +2794,15 @@
    "seed": 497134420
   },
   {
+   "id": "turkish-pk-bursa_cumalikizik-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Bursa ve Cumalıkızık · Dinle",
+   "prompt": "Bursa and Cumalıkızık, Türkiye, a rooster, children playing, water running from the village fountain, a woman selling jam, she greets every visitor",
+   "seed": 383765881
+  },
+  {
    "id": "turkish-pk-bursa_cumalikizik-view",
    "palace": "turkish",
    "kind": "pook",
@@ -2612,6 +2855,15 @@
    "title": "Mevlânâ Müzesi · Yakından",
    "prompt": "Mevlana Museum, Türkiye, a reed flute and a book of Rumi's poems, your own hand, you open the book: 'Come, come, whoever you are'",
    "seed": 952892528
+  },
+  {
+   "id": "turkish-pk-konya_mevlana-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Mevlânâ Müzesi · Dinle",
+   "prompt": "Mevlana Museum, Türkiye, the reed flute's long breath, then a deep silence, a ney player, he breathes the music out slowly",
+   "seed": 1459453651
   },
   {
    "id": "turkish-pk-konya_mevlana-view",
@@ -2668,6 +2920,15 @@
    "seed": 268408916
   },
   {
+   "id": "turkish-pk-kazan_bridge-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kazan Kremlini · Dinle",
+   "prompt": "Kazan Kremlin, Türkiye, Tatar and Turkish voices answering each other, a song between friends, two students, they find the same word in both languages",
+   "seed": 556710543
+  },
+  {
    "id": "turkish-pk-kazan_bridge-view",
    "palace": "turkish",
    "kind": "pook",
@@ -2720,6 +2981,15 @@
    "title": "İzmit, 17 Ağustos 1999 · Yakından",
    "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, a loaf of bread and a cup of water passed from hand to hand, your own hand, you pass the bread on",
    "seed": 1552903818
+  },
+  {
+   "id": "turkish-pk-kocaeli_1999-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kocaeli",
+   "title": "İzmit, 17 Ağustos 1999 · Dinle",
+   "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, voices calling, neighbours answering, help on the way, a rescuer with a helmet, he asks for quiet to hear a voice",
+   "seed": 680391703
   },
   {
    "id": "turkish-pk-kocaeli_1999-view",
@@ -2776,6 +3046,15 @@
    "seed": 1888963980
   },
   {
+   "id": "turkish-pk-troy-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Troy",
+   "title": "Truva Ören Yeri · Dinle",
+   "prompt": "Archaeological Site of Troy, Türkiye, the wind over the old stones, birds above the plain, a child at the wooden horse, she listens for the stories in the stones",
+   "seed": 338253320
+  },
+  {
    "id": "turkish-pk-troy-view",
    "palace": "turkish",
    "kind": "pook",
@@ -2828,6 +3107,15 @@
    "title": "Konak Saat Kulesi · Yakından",
    "prompt": "İzmir Clock Tower, Türkiye, a small cup of tea and a pocket watch, your own hand, you check the time against the tower",
    "seed": 112801786
+  },
+  {
+   "id": "turkish-pk-izmir_clock_tower-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Konak Saat Kulesi · Dinle",
+   "prompt": "İzmir Clock Tower, Türkiye, the clock striking the hour, pigeons rising, the sea nearby, a man feeding pigeons, he scatters seed when the clock strikes",
+   "seed": 890342694
   },
   {
    "id": "turkish-pk-izmir_clock_tower-view",
@@ -2884,6 +3172,15 @@
    "seed": 1862819527
   },
   {
+   "id": "turkish-pk-trabzon_sumela-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Sümela Manastırı · Dinle",
+   "prompt": "Sümela Monastery, Türkiye, a waterfall in the valley below the cliff, wind and birds, a walker on the path, she stops to hear the falling water",
+   "seed": 485463703
+  },
+  {
    "id": "turkish-pk-trabzon_sumela-view",
    "palace": "turkish",
    "kind": "pook",
@@ -2936,6 +3233,15 @@
    "title": "Hasankeyf · Yakından",
    "prompt": "Hasankeyf on the Tigris, Türkiye, a stone from the old town, wet from the river, your own hand, you keep it as a memory",
    "seed": 1728531215
+  },
+  {
+   "id": "turkish-pk-batman_hasankeyf-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Batman",
+   "title": "Hasankeyf · Dinle",
+   "prompt": "Hasankeyf on the Tigris, Türkiye, the Tigris flowing, wind in the cliffs, swallows, a boatman, he tells the story of the old bridge",
+   "seed": 1023671550
   },
   {
    "id": "turkish-pk-batman_hasankeyf-view",
@@ -2992,6 +3298,15 @@
    "seed": 1248529801
   },
   {
+   "id": "turkish-pk-sinop_harbour-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop · Dinle",
+   "prompt": "Sinop, the harbour of peace, Türkiye, waves on the harbour wall, gulls, a ship's bell, a fisherman mending nets, he hums while he works",
+   "seed": 288015051
+  },
+  {
    "id": "turkish-pk-sinop_harbour-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3044,6 +3359,15 @@
    "title": "Konuralp (Prusias ad Hypium) · Yakından",
    "prompt": "Konuralp, the Roman city of Düzce, Türkiye, a marble statue in the museum, your own hand, you nearly touch the stone face",
    "seed": 1972722297
+  },
+  {
+   "id": "turkish-pk-duzce_konuralp-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Duzce",
+   "title": "Konuralp (Prusias ad Hypium) · Dinle",
+   "prompt": "Konuralp, the Roman city of Düzce, Türkiye, imagined audience clapping in the old Roman theatre, a guide on the stage, she claps once and the stones answer",
+   "seed": 1725515924
   },
   {
    "id": "turkish-pk-duzce_konuralp-view",
@@ -3100,6 +3424,15 @@
    "seed": 61773191
   },
   {
+   "id": "turkish-pk-agri_dagi-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "Ağrı Dağı · Dinle",
+   "prompt": "Mount Ararat, Türkiye, the wind on the snowfields, an eagle crying, a climber at the tent, she listens to the wind before dawn",
+   "seed": 1892527067
+  },
+  {
    "id": "turkish-pk-agri_dagi-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3152,6 +3485,15 @@
    "title": "Ayasofya · Yakından",
    "prompt": "Hagia Sophia, Türkiye, a mosaic in gold, an old stone floor, your own hand, you touch the marble worn smooth by many feet",
    "seed": 1607260177
+  },
+  {
+   "id": "turkish-pk-istanbul_ayasofya-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ayasofya · Dinle",
+   "prompt": "Hagia Sophia, Türkiye, soft footsteps and whispers rising into the huge dome, visitors looking up, they lower their voices",
+   "seed": 778574524
   },
   {
    "id": "turkish-pk-istanbul_ayasofya-view",
@@ -3208,6 +3550,15 @@
    "seed": 77698803
   },
   {
+   "id": "turkish-pk-istanbul_suleymaniye-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Süleymaniye Camii · Dinle",
+   "prompt": "Süleymaniye Mosque, Türkiye, the call to prayer, pigeons in the courtyard, the fountain, an old man at the fountain, he washes his hands and listens",
+   "seed": 110249940
+  },
+  {
    "id": "turkish-pk-istanbul_suleymaniye-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3260,6 +3611,15 @@
    "title": "Ulu Cami · Yakından",
    "prompt": "Grand Mosque of Bursa, Türkiye, a reed pen and a line of writing, your own hand, you draw one letter slowly",
    "seed": 424979941
+  },
+  {
+   "id": "turkish-pk-bursa_ulu_cami-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Ulu Cami · Dinle",
+   "prompt": "Grand Mosque of Bursa, Türkiye, water splashing in the fountain inside the mosque, a child at the fountain, she puts her hand in the cool water",
+   "seed": 190168584
   },
   {
    "id": "turkish-pk-bursa_ulu_cami-view",
@@ -3316,6 +3676,15 @@
    "seed": 297467835
   },
   {
+   "id": "turkish-pk-izmir_st_polycarp-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Izmir",
+   "title": "Sen Polikarp Kilisesi · Dinle",
+   "prompt": "Church of St. Polycarp, Türkiye, a hymn and a single bell, then quiet, a choir, they sing softly",
+   "seed": 298354616
+  },
+  {
    "id": "turkish-pk-izmir_st_polycarp-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3368,6 +3737,15 @@
    "title": "Alaeddin Camii · Yakından",
    "prompt": "Alaeddin Mosque, Türkiye, a reed flute and a carpet, your own hand, you cover the holes of the ney",
    "seed": 1155385479
+  },
+  {
+   "id": "turkish-pk-konya_alaeddin-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Alaeddin Camii · Dinle",
+   "prompt": "Alaeddin Mosque, Türkiye, a ney on the hill, wind in the trees, birds, a student under a tree, he closes his eyes to listen",
+   "seed": 817349196
   },
   {
    "id": "turkish-pk-konya_alaeddin-view",
@@ -3424,6 +3802,15 @@
    "seed": 513521106
   },
   {
+   "id": "turkish-pk-ankara_haci_bayram-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Ankara",
+   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Dinle",
+   "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, the call to prayer beside the old temple, pigeons, voices, a teacher with pupils, she reads the old letters aloud",
+   "seed": 51493983
+  },
+  {
    "id": "turkish-pk-ankara_haci_bayram-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3476,6 +3863,15 @@
    "title": "İshak Paşa Sarayı · Yakından",
    "prompt": "İshak Paşa Palace, Türkiye, a carpet and a glass of tea, your own hand, you accept the tea with thanks",
    "seed": 1528400573
+  },
+  {
+   "id": "turkish-pk-agri_ishak_pasa-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Agri",
+   "title": "İshak Paşa Sarayı · Dinle",
+   "prompt": "İshak Paşa Palace, Türkiye, wind on the hills and music for guests in the old hall, a musician, he plays for the guests",
+   "seed": 1846770397
   },
   {
    "id": "turkish-pk-agri_ishak_pasa-view",
@@ -3532,6 +3928,15 @@
    "seed": 1801507461
   },
   {
+   "id": "turkish-pk-trabzon_ayasofya-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Trabzon",
+   "title": "Trabzon Ayasofyası · Dinle",
+   "prompt": "Hagia Sophia of Trabzon, Türkiye, a bell, the Black Sea below, the wind on the hill, a painter of frescoes, she stops brushing to listen",
+   "seed": 1284925566
+  },
+  {
    "id": "turkish-pk-trabzon_ayasofya-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3584,6 +3989,15 @@
    "title": "Kul Şerif Camii ve Müjde Katedrali · Yakından",
    "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, a candle and a carpet, your own hand, you light a candle and sit on the carpet",
    "seed": 1645779253
+  },
+  {
+   "id": "turkish-pk-kazan_kul_sharif-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Kul Şerif Camii ve Müjde Katedrali · Dinle",
+   "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, the call to prayer and a church bell side by side, two neighbours, they wave across the square",
+   "seed": 251180711
   },
   {
    "id": "turkish-pk-kazan_kul_sharif-view",
@@ -3640,6 +4054,15 @@
    "seed": 1128512493
   },
   {
+   "id": "turkish-pk-sinop_fortress_prison-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Sinop",
+   "title": "Sinop Kalesi Cezaevi · Dinle",
+   "prompt": "Sinop Fortress Prison, Türkiye, waves on the old walls, the wind, gulls, a visitor at the window, she hears the sea through the stones",
+   "seed": 955892188
+  },
+  {
    "id": "turkish-pk-sinop_fortress_prison-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3692,6 +4115,15 @@
    "title": "Ebru atölyesi · Yakından",
    "prompt": "An ebru studio, Türkiye, a single drop of paint on the water, your own hand, you drop the colour and watch it spread",
    "seed": 136864748
+  },
+  {
+   "id": "turkish-pk-istanbul_ebru-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Ebru atölyesi · Dinle",
+   "prompt": "An ebru studio, Türkiye, drops of paint falling softly on water, the ebru artist, she flicks the brush and the colours spread",
+   "seed": 1107790388
   },
   {
    "id": "turkish-pk-istanbul_ebru-view",
@@ -3748,6 +4180,15 @@
    "seed": 113365282
   },
   {
+   "id": "turkish-pk-istanbul_kahvehane-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Istanbul",
+   "title": "Kahvehane · Dinle",
+   "prompt": "A coffeehouse, Türkiye, backgammon dice rattling, talk and laughter, two old friends, they laugh at the same joke again",
+   "seed": 128380195
+  },
+  {
    "id": "turkish-pk-istanbul_kahvehane-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3800,6 +4241,15 @@
    "title": "İznik çini fırını · Yakından",
    "prompt": "An İznik tile kiln, Türkiye, a finished tile, blue and red, your own hand, you feel its smooth glaze",
    "seed": 199153489
+  },
+  {
+   "id": "turkish-pk-bursa_iznik-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "İznik çini fırını · Dinle",
+   "prompt": "An İznik tile kiln, Türkiye, the kiln roaring, the potter's wheel turning, a potter, he hums with the wheel",
+   "seed": 1166457780
   },
   {
    "id": "turkish-pk-bursa_iznik-view",
@@ -3856,6 +4306,15 @@
    "seed": 1459566
   },
   {
+   "id": "turkish-pk-bursa_karagoz-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Bursa",
+   "title": "Karagöz perdesi · Dinle",
+   "prompt": "The Karagöz shadow theatre, Türkiye, laughter behind the screen, puppet voices, the puppeteer, he changes his voice for each puppet",
+   "seed": 226230557
+  },
+  {
    "id": "turkish-pk-bursa_karagoz-view",
    "palace": "turkish",
    "kind": "pook",
@@ -3908,6 +4367,15 @@
    "title": "Kilim tezgâhı · Yakından",
    "prompt": "A village kilim loom, Türkiye, one thread in your fingers, your own hand, you add one knot to the kilim",
    "seed": 1452609430
+  },
+  {
+   "id": "turkish-pk-konya_kilim-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Kilim tezgâhı · Dinle",
+   "prompt": "A village kilim loom, Türkiye, the loom thumping, wool pulled tight, a work song, a weaver, she sings as she weaves",
+   "seed": 63581505
   },
   {
    "id": "turkish-pk-konya_kilim-view",
@@ -3964,6 +4432,15 @@
    "seed": 6978951
   },
   {
+   "id": "turkish-pk-konya_catalhoyuk-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Çatalhöyük · Dinle",
+   "prompt": "Çatalhöyük Neolithic town, Türkiye, wind over the mound, a hearth fire, imagined voices on the roofs, an archaeologist, she brushes the earth and listens",
+   "seed": 1787428524
+  },
+  {
    "id": "turkish-pk-konya_catalhoyuk-view",
    "palace": "turkish",
    "kind": "pook",
@@ -4016,6 +4493,15 @@
    "title": "Nasreddin Hoca, Akşehir · Yakından",
    "prompt": "Nasreddin Hodja's Akşehir, Türkiye, the Hodja's big turban, your own hand, you try on the turban",
    "seed": 1770929678
+  },
+  {
+   "id": "turkish-pk-aksehir_nasreddin-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Konya",
+   "title": "Nasreddin Hoca, Akşehir · Dinle",
+   "prompt": "Nasreddin Hodja's Akşehir, Türkiye, laughter in the square at a Hodja story, a donkey braying, a storyteller, he tells the joke and everyone laughs",
+   "seed": 1212460778
   },
   {
    "id": "turkish-pk-aksehir_nasreddin-view",
@@ -4072,6 +4558,15 @@
    "seed": 51174353
   },
   {
+   "id": "turkish-pk-kazan_otag-listen",
+   "palace": "turkish",
+   "kind": "pook",
+   "locus": "Kazan",
+   "title": "Keçe otağ · Dinle",
+   "prompt": "The felt yurt, Türkiye, the fire in the felt tent, tea, a story, a grandmother, she tells a tale from both peoples",
+   "seed": 1411355956
+  },
+  {
    "id": "turkish-pk-kazan_otag-view",
    "palace": "turkish",
    "kind": "pook",
@@ -4124,6 +4619,15 @@
    "title": "The birch grove · mushroom / moss",
    "prompt": "A chestnut brown mushroom rising from velvety emerald moss, macro view",
    "seed": 34204632
+  },
+  {
+   "id": "russian-nature-grove-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · cuckoo / owl",
+   "prompt": "A grey cuckoo calling from a high birch branch while a round-eyed owl dozes in an oak hollow below, soft evening light filtering through the leaves",
+   "seed": 937331406
   },
   {
    "id": "russian-nature-grove-lookout",
@@ -4180,6 +4684,15 @@
    "seed": 451734666
   },
   {
+   "id": "russian-nature-island-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · duck / swan",
+   "prompt": "A brown duck paddling among the reeds as a white swan glides past with neck curved, ripples spreading across the calm lake at dawn",
+   "seed": 1133131316
+  },
+  {
    "id": "russian-nature-island-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4234,6 +4747,15 @@
    "seed": 1461321389
   },
   {
+   "id": "russian-nature-tracks-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · bee / sparrow",
+   "prompt": "A fuzzy honeybee hovering over clover while a small brown sparrow sits on a fence post nearby, singing, warm summer meadow",
+   "seed": 423437651
+  },
+  {
    "id": "russian-nature-tracks-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4241,6 +4763,195 @@
    "title": "The meadow trail · frog / snake",
    "prompt": "Green frog on a lily pad, slender grass snake on a distant sunlit bank, tranquil pond",
    "seed": 408486641
+  },
+  {
+   "id": "russian-nature-mountain-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · mountain / sun",
+   "prompt": "Bird's-eye view of rounded green Ural-like mountains under a rising golden sun, mist lying in the valleys",
+   "seed": 196495372
+  },
+  {
+   "id": "russian-nature-mountain-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · cave / rock",
+   "prompt": "The dark mouth of a limestone cave in a tall grey rock face, ferns and small birches growing from the cracks",
+   "seed": 500804075
+  },
+  {
+   "id": "russian-nature-mountain-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · pine / elk",
+   "prompt": "A tall red-barked pine beside a forest track where a calm elk with broad antlers stands among the trunks",
+   "seed": 2482815
+  },
+  {
+   "id": "russian-nature-mountain-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · river / fish",
+   "prompt": "A clear fast mountain river over pebbles, a silver fish leaping upstream, sunlight sparkling on the water",
+   "seed": 1109339419
+  },
+  {
+   "id": "russian-nature-mountain-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · violet / snail",
+   "prompt": "Close-up of a small purple violet in wet moss with a striped snail climbing its stem, morning dew",
+   "seed": 1591015183
+  },
+  {
+   "id": "russian-nature-mountain-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · falcon / wolf",
+   "prompt": "A falcon calling as it circles overhead while a grey wolf on a distant ridge lifts its head to listen",
+   "seed": 1706323344
+  },
+  {
+   "id": "russian-nature-mountain-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · sky / star",
+   "prompt": "A wide twilight sky over the mountain ridge with the first bright star appearing above a calm lake",
+   "seed": 1801714956
+  },
+  {
+   "id": "russian-nature-winter-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · winter / field",
+   "prompt": "Aerial view of a wide white winter field with a line of dark forest at the edge and a lone track crossing it",
+   "seed": 178623410
+  },
+  {
+   "id": "russian-nature-winter-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · fence / snow",
+   "prompt": "A crooked wooden fence half buried in deep soft snow, with a small gate leading into the field",
+   "seed": 231845094
+  },
+  {
+   "id": "russian-nature-winter-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · ice / fog",
+   "prompt": "A frozen stream covered in clear blue ice, pale fog drifting low over the banks at sunrise",
+   "seed": 60871221
+  },
+  {
+   "id": "russian-nature-winter-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · fire / smoke",
+   "prompt": "A small campfire glowing orange in the snow, grey smoke curling upward toward bare birch branches",
+   "seed": 1451888424
+  },
+  {
+   "id": "russian-nature-winter-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · scarf / sleeve",
+   "prompt": "Close-up of a hand-knitted red scarf with snowflakes on it and the woollen sleeve of a warm coat",
+   "seed": 1875681182
+  },
+  {
+   "id": "russian-nature-winter-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · crow / magpie",
+   "prompt": "A black crow and a black-and-white magpie calling to each other from snowy fence posts",
+   "seed": 1296768574
+  },
+  {
+   "id": "russian-nature-winter-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · moon / night",
+   "prompt": "A full moon over the silent snowy field at night, blue shadows and a warm lit window far away",
+   "seed": 1440490108
+  },
+  {
+   "id": "russian-nature-orchard-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · garden / village",
+   "prompt": "Bird's-eye view of a small village of wooden houses, each with a green garden and fruit trees",
+   "seed": 836699862
+  },
+  {
+   "id": "russian-nature-orchard-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · well / rope",
+   "prompt": "An old wooden village well with a coiled rope and a bucket on the edge, at the orchard gate",
+   "seed": 253890272
+  },
+  {
+   "id": "russian-nature-orchard-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · apple / grape",
+   "prompt": "A path under apple trees heavy with red apples and a trellis of dark purple grapes along a wall",
+   "seed": 230792410
+  },
+  {
+   "id": "russian-nature-orchard-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · sunflower / dandelion",
+   "prompt": "A tall sunflower turning to the sun above a patch of yellow dandelions and white seed clocks",
+   "seed": 1592757634
+  },
+  {
+   "id": "russian-nature-orchard-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · egg / chick",
+   "prompt": "Close-up of a speckled egg in a straw nest beside a fluffy yellow chick just hatched",
+   "seed": 317030436
+  },
+  {
+   "id": "russian-nature-orchard-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · rooster / nightingale",
+   "prompt": "A proud rooster crowing on a fence at dawn while a small nightingale sings in the apple branches",
+   "seed": 1723647016
+  },
+  {
+   "id": "russian-nature-orchard-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · summer / evening",
+   "prompt": "A warm summer evening over the orchard, long golden light, fireflies beginning to glow",
+   "seed": 428940234
   },
   {
    "id": "russian-everyday-home-eagle",
@@ -4286,6 +4997,15 @@
    "title": "A house at sunset · sofa / carpet",
    "prompt": "A velvet green sofa on a patterned red wool carpet in a welcoming sitting room",
    "seed": 142662780
+  },
+  {
+   "id": "russian-everyday-home-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · cat / cradle",
+   "prompt": "A ginger cat curled up purring beside a wooden rocking cradle with an embroidered quilt, lamplight in a quiet bedroom",
+   "seed": 832597846
   },
   {
    "id": "russian-everyday-home-lookout",
@@ -4342,6 +5062,15 @@
    "seed": 377229699
   },
   {
+   "id": "russian-everyday-market-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · scales / money",
+   "prompt": "Old brass market scales with apples in one pan and iron weights in the other, a few coins and a folded banknote on the wooden counter",
+   "seed": 75774220
+  },
+  {
    "id": "russian-everyday-market-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4396,6 +5125,15 @@
    "seed": 825548648
   },
   {
+   "id": "russian-everyday-classroom-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · bell / song",
+   "prompt": "A small brass school bell on the teacher's desk beside an open songbook with musical notes, children's coats on hooks behind",
+   "seed": 325520336
+  },
+  {
    "id": "russian-everyday-classroom-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4403,6 +5141,132 @@
    "title": "The schoolroom · ball / chalk",
    "prompt": "A red ball on a school playground next to a thick piece of white chalk and a chalk circle",
    "seed": 316889465
+  },
+  {
+   "id": "russian-everyday-kitchen-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · tablecloth / chair",
+   "prompt": "View from above of a kitchen with a round table under an embroidered white tablecloth and wooden chairs around it",
+   "seed": 182681179
+  },
+  {
+   "id": "russian-everyday-kitchen-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · refrigerator / coffee",
+   "prompt": "A kitchen doorway with a white refrigerator and a steaming pot of coffee on the counter beside it",
+   "seed": 110848347
+  },
+  {
+   "id": "russian-everyday-kitchen-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · flour / bread",
+   "prompt": "A wooden board dusted with flour and a fresh round loaf of bread cooling on it",
+   "seed": 483036587
+  },
+  {
+   "id": "russian-everyday-kitchen-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · samovar / tea",
+   "prompt": "A shining brass samovar at the centre of the table with glasses of amber tea and a sugar bowl",
+   "seed": 1083147412
+  },
+  {
+   "id": "russian-everyday-kitchen-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · spoon / knife",
+   "prompt": "Close-up of a carved wooden spoon and a small bread knife laid side by side on the tablecloth",
+   "seed": 1085185550
+  },
+  {
+   "id": "russian-everyday-kitchen-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · soup / pan",
+   "prompt": "A pot of soup bubbling gently and a frying pan sizzling on the stove, steam rising",
+   "seed": 1995306139
+  },
+  {
+   "id": "russian-everyday-kitchen-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · candle / guest",
+   "prompt": "A candle lit on the table as a smiling guest arrives at the door with a gift, warm welcome",
+   "seed": 416483957
+  },
+  {
+   "id": "russian-everyday-library-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · library / building",
+   "prompt": "A small old stone library building with tall windows and a green roof in a town square, seen from above",
+   "seed": 786936389
+  },
+  {
+   "id": "russian-everyday-library-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · staircase / lift",
+   "prompt": "A wide wooden staircase in the library hall beside an old lift with a brass door",
+   "seed": 118268558
+  },
+  {
+   "id": "russian-everyday-library-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · dictionary / notebook",
+   "prompt": "A thick open dictionary on a reading table next to a notebook with handwritten notes",
+   "seed": 1513188168
+  },
+  {
+   "id": "russian-everyday-library-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · reader / writer",
+   "prompt": "A reader in an armchair turning pages while a writer at a desk by the window writes with a pen",
+   "seed": 529630112
+  },
+  {
+   "id": "russian-everyday-library-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · letter / signature",
+   "prompt": "Close-up of a handwritten letter on cream paper ending with a looping ink signature",
+   "seed": 286267314
+  },
+  {
+   "id": "russian-everyday-library-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · poem / voice",
+   "prompt": "A person reading a poem aloud from a small book to a quiet circle of listeners",
+   "seed": 137461868
+  },
+  {
+   "id": "russian-everyday-library-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · history / memory",
+   "prompt": "Shelves of old history books and framed photographs of the town, soft afternoon light, a place of memory",
+   "seed": 1693510295
   }
  ]
 }
