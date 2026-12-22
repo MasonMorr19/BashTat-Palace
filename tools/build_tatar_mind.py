@@ -18,12 +18,90 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "palaces" / "tatar" / "tatar_db.json"
 OUT = ROOT / "app" / "data" / "tatar"
+STUDY_STATIONS = ROOT / "tools/tatar_study_stations.json"
 
 ZONE_SYMBOL = {
     "Landmarks": "🕌", "Civic places": "🏛️", "Cities & water": "🌊", "Nature": "🌲", "Time": "⏳",
     "Grammar": "🧩", "Health": "🩺", "People": "👥", "Emotion": "💗", "Description": "🎨",
     "Body": "🫀", "Direction": "🧭", "Family": "🏠", "Use cases": "🗣️",
 }
+
+
+# Give already translated, unplaced Vault words a stop on the walk. No new
+# dictionary senses here. Keep existing tt_ IDs stable by assigning after import.
+PLACEMENTS = {
+    "st_kul_sharif": ["шәһәр", "башкала"],
+    "st_soyembika": ["тарих", "түбәтәй"],
+    "st_bauman": ["парк", "бакча", "күрше"],
+    "st_lecture_hall": ["дәреслек", "ручка", "такта", "язу"],
+    "st_heart_room": ["җан", "көлү", "елау", "елмаю"],
+    "st_head_room": ["уйлау", "хәтерләү", "оныту", "аңлау"],
+    "st_ufa_gate": ["авыл", "ил", "сәяхәт"],
+    "st_ufa_monument": ["елга", "тау", "күрү"],
+    "st_body": ["чәч", "бит", "муен", "җилкә", "бармак", "тез", "арка"],
+    "st_question_corner": ["җавап", "әйтү", "аңлату"],
+    "st_pharmacy": ["табип", "сәламәтлек", "ярдәм"],
+    "st_symptoms": ["авыру", "авырту"],
+    "st_permission_room": ["ярау", "кирәк"],
+    "st_forest_hiking": ["күл", "ял"],
+    "st_chay_table": ["шикәр", "ипи", "каймак"],
+    "st_market": ["яшелчә", "суган", "кишер", "кәбестә", "кыяр", "помидор"],
+    "st_ashkhana": ["ашханә", "ризык", "дөге", "пешерү"],
+    "st_train_ufa": ["көтү", "соңару", "туктау"],
+    "st_conversation": ["туган тел", "чит тел", "тәрҗемә"],
+}
+
+
+def add_study_cards(loci, words, db):
+    stops = {s["id"]: (key, s) for key, loc in loci.items() for s in loc["stations"]}
+    by_word = {w["bashkir"]: w for w in words}
+    for sid, terms in PLACEMENTS.items():
+        key, stop = stops[sid]
+        for term in terms:
+            mp = by_word[term]["memory_palace"]
+            if not mp["locus"]:
+                mp.update(locus=key, bird=loci[key]["display_name"], station=stop["number"])
+                stop["words"].append(term)
+
+    # Grammar has expressions instead of nouns/verbs. Keep bound suffixes in
+    # the phrase panel; the standalone items can also be reviewed with audio.
+    expressions = {e["tt"]: e for e in db["vocab"]["expressions"]}
+    for station in db["palace"]["stations"]:
+        if station["zone"] != "Grammar":
+            continue
+        key, stop = stops[station["id"]]
+        for term in station["expressions"]:
+            if term.startswith("-") or term in stop["words"]:
+                continue
+            stop["words"].append(term)
+            if term not in by_word:
+                row = {
+                    "id": f"tt_expr_{len(words) + 1:03d}", "bashkir": term,
+                    "ipa": "", "russian": "", "pos": "expression", "english": expressions[term]["en"],
+                    "memory_palace": {"locus": key, "bird": station["zone"],
+                                      "station": stop["number"], "mnemonic": ""},
+                    "cultural_context": {"ocm_codes": [], "significance": "Grammar",
+                                         "sources": ["Tatar Vault · expressions"]},
+                }
+                by_word[term] = row
+                words.append(row)
+
+    # Append within the existing wings. Vault stops and card IDs keep their order.
+    for scene in json.loads(STUDY_STATIONS.read_text(encoding="utf-8")):
+        key, sid = scene["wing"], scene["id"]
+        loc = loci[key]
+        number = len(loc["stations"]) + 1
+        if sid in stops or not scene["words"]:
+            raise ValueError(f"Duplicate or empty station: {sid}")
+        stop = {"id": sid, "number": number, "name": scene["title"],
+                "display_name": scene["title"], "words": scene["words"],
+                "opening_meditation": scene["scene"], "closing_meditation": ""}
+        for term in stop["words"]:
+            if term not in by_word or by_word[term]["memory_palace"]["locus"]:
+                raise ValueError(f"{sid}: unknown or already assigned term: {term}")
+            by_word[term]["memory_palace"].update(locus=key, bird=loc["display_name"], station=number)
+        stops[sid] = key, stop
+        loc["stations"].append(stop)
 
 
 def slug(text):
@@ -90,6 +168,7 @@ def build():
             "memory_palace": {"locus": "", "bird": "", "station": 0, "mnemonic": v.get("note", "")},
             "cultural_context": {"ocm_codes": [], "significance": v.get("cat", ""), "sources": ["Tatar Vault"]},
         })
+    add_study_cards(loci, words, db)
     return {
         "words.json": words,
         "loci.json": loci,

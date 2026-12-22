@@ -4648,9 +4648,9 @@
   "pos": "noun",
   "english": "doctor",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
    "mnemonic": "LOANWORD HARMONY: back endings (табипка) despite front и"
   },
   "cultural_context": {
@@ -4669,9 +4669,9 @@
   "pos": "noun",
   "english": "health",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4690,9 +4690,9 @@
   "pos": "noun",
   "english": "answer",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4711,9 +4711,9 @@
   "pos": "noun",
   "english": "hair",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4732,9 +4732,9 @@
   "pos": "noun",
   "english": "face",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": "йөз also = face (and = hundred)"
   },
   "cultural_context": {
@@ -4753,9 +4753,9 @@
   "pos": "noun",
   "english": "neck",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4774,9 +4774,9 @@
   "pos": "noun",
   "english": "shoulder",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4795,9 +4795,9 @@
   "pos": "noun",
   "english": "finger",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4816,9 +4816,9 @@
   "pos": "noun",
   "english": "knee",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4837,9 +4837,9 @@
   "pos": "noun",
   "english": "back, spine",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4858,9 +4858,9 @@
   "pos": "noun",
   "english": "soul",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
    "mnemonic": "Сөям җаным тәнем белән = I love with my soul and body."
   },
   "cultural_context": {
@@ -4879,9 +4879,9 @@
   "pos": "noun",
   "english": "necessary, needed",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
    "mnemonic": "Predicate modal, not a regular noun: ... кирәк = need to .... Negative conditional Кирәкмәсә дә = even if it isn't needed (кирәк behaves like a defective C-stem: кирәк+мә+сә)."
   },
   "cultural_context": {
@@ -4900,9 +4900,9 @@
   "pos": "noun",
   "english": "tübätäy (men's cap)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -4921,9 +4921,9 @@
   "pos": "noun",
   "english": "quray (reed flute)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "Bashkir national instrument; its flower is on the Bashkortostan flag."
   },
   "cultural_context": {
@@ -4942,9 +4942,9 @@
   "pos": "noun",
   "english": "city",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
    "mnemonic": "шәһәрдә = in the city (front). Bashkir: ҡала is the everyday word."
   },
   "cultural_context": {
@@ -4963,9 +4963,9 @@
   "pos": "noun",
   "english": "village",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
    "mnemonic": "Авыл учагы = the village hearth — the innermost ring."
   },
   "cultural_context": {
@@ -4984,9 +4984,9 @@
   "pos": "noun",
   "english": "capital city",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
    "mnemonic": "баш (head) + кала (city): Казан — Татарстанның башкаласы."
   },
   "cultural_context": {
@@ -5005,9 +5005,9 @@
   "pos": "noun",
   "english": "river",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
    "mnemonic": "Стәрле елгасы = the Sterlya river. Volga = Идел, Kama = Чулман, Belaya = Агыйдел."
   },
   "cultural_context": {
@@ -5026,9 +5026,9 @@
   "pos": "noun",
   "english": "factory",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "LOANWORD: заводта (back). Нурлатта шикәр заводы бар."
   },
   "cultural_context": {
@@ -5047,9 +5047,9 @@
   "pos": "noun",
   "english": "sugar",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
    "mnemonic": "шикәр заводы = sugar refinery (Nurlat's landmark)."
   },
   "cultural_context": {
@@ -5068,9 +5068,9 @@
   "pos": "noun",
   "english": "watch factory",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "Чистай's Vostok factory — Командирские watches. Izafet: сәгать заводы."
   },
   "cultural_context": {
@@ -5089,9 +5089,9 @@
   "pos": "noun",
   "english": "mountain, hill",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
    "mnemonic": "The Sterlitamak shikhans: Торатау, Юрактау, Куштау — тау = mountain in each name."
   },
   "cultural_context": {
@@ -5110,9 +5110,9 @@
   "pos": "noun",
   "english": "Chistopol",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "Tatar name of Chistopol, on the Кама (Tatar: Чулман)."
   },
   "cultural_context": {
@@ -5131,9 +5131,9 @@
   "pos": "noun",
   "english": "Bugulma",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "Front harmony: Бөгелмәдә = in Bugulma."
   },
   "cultural_context": {
@@ -5152,9 +5152,9 @@
   "pos": "noun",
   "english": "Nurlat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "From нур = light (Arabic loan): the 'radiant' town."
   },
   "cultural_context": {
@@ -5173,9 +5173,9 @@
   "pos": "noun",
   "english": "Innopolis",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "LOANWORD HARMONY: Иннополиска (back endings)."
   },
   "cultural_context": {
@@ -5194,9 +5194,9 @@
   "pos": "noun",
   "english": "Sterlitamak",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "Стәрле + тамак = mouth of the Sterlya. Bashkir: Стәрлетамаҡ (к→ҡ)."
   },
   "cultural_context": {
@@ -5215,9 +5215,9 @@
   "pos": "noun",
   "english": "light, ray",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "Arabic loan; root of Нурлат and the name Нурия."
   },
   "cultural_context": {
@@ -5236,9 +5236,9 @@
   "pos": "noun",
   "english": "rest, break",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
    "mnemonic": "ял итү = to rest; ял көне = day off."
   },
   "cultural_context": {
@@ -5257,9 +5257,9 @@
   "pos": "noun",
   "english": "help",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
    "mnemonic": "ярдәм итү = to help (+ dative: Колинга ярдәм итәм)."
   },
   "cultural_context": {
@@ -5278,9 +5278,9 @@
   "pos": "noun",
   "english": "journey, travel",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
    "mnemonic": "сәяхәт итү = to travel."
   },
   "cultural_context": {
@@ -5299,9 +5299,9 @@
   "pos": "noun",
   "english": "translation",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
    "mnemonic": "тәрҗемә итү = to translate."
   },
   "cultural_context": {
@@ -5320,9 +5320,9 @@
   "pos": "noun",
   "english": "television",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "Телевизор карамаячакмын = I will not watch TV."
   },
   "cultural_context": {
@@ -5341,9 +5341,9 @@
   "pos": "noun",
   "english": "neighbor",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
    "mnemonic": "дустанә күршеләр = friendly neighbors."
   },
   "cultural_context": {
@@ -5362,9 +5362,9 @@
   "pos": "noun",
   "english": "canteen, cafeteria",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 3,
    "mnemonic": "аш + ханә = meal-house."
   },
   "cultural_context": {
@@ -5383,9 +5383,9 @@
   "pos": "noun",
   "english": "country, land",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
    "mnemonic": "Туган ил = homeland."
   },
   "cultural_context": {
@@ -5404,9 +5404,9 @@
   "pos": "noun",
   "english": "world",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "Ends in я → back endings: дөньяда = in the world."
   },
   "cultural_context": {
@@ -5425,9 +5425,9 @@
   "pos": "noun",
   "english": "sea",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "диңгезгә таба = toward the sea."
   },
   "cultural_context": {
@@ -5446,9 +5446,9 @@
   "pos": "noun",
   "english": "lake",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
    "mnemonic": "Кабан күле = Kaban Lake, Kazan's legend-lake."
   },
   "cultural_context": {
@@ -5467,9 +5467,9 @@
   "pos": "noun",
   "english": "letter",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "хат язу = write a letter."
   },
   "cultural_context": {
@@ -5488,9 +5488,9 @@
   "pos": "noun",
   "english": "key",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "ач (open!) + -кыч = the opener. Ачкычны эзлим = I'm looking for the key."
   },
   "cultural_context": {
@@ -5509,9 +5509,9 @@
   "pos": "noun",
   "english": "dog",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": "Эттән куркам = I'm afraid of the dog — fear takes the ABLATIVE."
   },
   "cultural_context": {
@@ -5530,9 +5530,9 @@
   "pos": "noun",
   "english": "cat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": "Also мәче."
   },
   "cultural_context": {
@@ -5551,9 +5551,9 @@
   "pos": "noun",
   "english": "soccer, football",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5572,9 +5572,9 @@
   "pos": "noun",
   "english": "chess",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5593,9 +5593,9 @@
   "pos": "noun",
   "english": "park",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5614,9 +5614,9 @@
   "pos": "noun",
   "english": "garden",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
    "mnemonic": "бала бакчасы = kindergarten (child-garden)."
   },
   "cultural_context": {
@@ -5635,9 +5635,9 @@
   "pos": "noun",
   "english": "history",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
    "mnemonic": "Тарихны яратам = I love history."
   },
   "cultural_context": {
@@ -5656,9 +5656,9 @@
   "pos": "noun",
   "english": "textbook",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
    "mnemonic": "дәрес (lesson) + -лек. Contrast дәфтәр = notebook."
   },
   "cultural_context": {
@@ -5677,9 +5677,9 @@
   "pos": "noun",
   "english": "picture, drawing",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5698,9 +5698,9 @@
   "pos": "noun",
   "english": "pen",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
    "mnemonic": "LOAN (Russian). Synonym of каләм."
   },
   "cultural_context": {
@@ -5719,9 +5719,9 @@
   "pos": "noun",
   "english": "board, blackboard",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5740,9 +5740,9 @@
   "pos": "noun",
   "english": "interesting, funny, fun",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "Кызык! = How interesting/fun! Adj кызыклы = interesting."
   },
   "cultural_context": {
@@ -5761,9 +5761,9 @@
   "pos": "noun",
   "english": "mother tongue, native language",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
    "mnemonic": "туган (born/native) + тел. Contrast чит тел."
   },
   "cultural_context": {
@@ -5782,9 +5782,9 @@
   "pos": "noun",
   "english": "foreign language",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
    "mnemonic": "чит (foreign) + тел."
   },
   "cultural_context": {
@@ -5803,9 +5803,9 @@
   "pos": "noun",
   "english": "foreign, outside; stranger",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5824,9 +5824,9 @@
   "pos": "noun",
   "english": "English (language)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "инглиз = English. Инглиз телендә = in English."
   },
   "cultural_context": {
@@ -5845,9 +5845,9 @@
   "pos": "noun",
   "english": "Tatar (language)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "Татарча = in Tatar / the Tatar way."
   },
   "cultural_context": {
@@ -5866,9 +5866,9 @@
   "pos": "noun",
   "english": "food, provisions",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 3,
    "mnemonic": "General 'food'. Contrast аш = soup/dish."
   },
   "cultural_context": {
@@ -5887,9 +5887,9 @@
   "pos": "noun",
   "english": "bread",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
    "mnemonic": "Common word for bread; synonym икмәк."
   },
   "cultural_context": {
@@ -5908,9 +5908,9 @@
   "pos": "noun",
   "english": "cheese",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5929,9 +5929,9 @@
   "pos": "noun",
   "english": "seasoning, spice(s)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "From тәмле (tasty) + -ткеч 'thing that makes'."
   },
   "cultural_context": {
@@ -5950,9 +5950,9 @@
   "pos": "noun",
   "english": "rice",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -5971,9 +5971,9 @@
   "pos": "noun",
   "english": "pasta, macaroni",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -5992,9 +5992,9 @@
   "pos": "noun",
   "english": "flour",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6013,9 +6013,9 @@
   "pos": "noun",
   "english": "sour cream",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6034,9 +6034,9 @@
   "pos": "noun",
   "english": "cow (сыер ите = beef)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6055,9 +6055,9 @@
   "pos": "noun",
   "english": "sheep (сарык ите = lamb, mutton)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6076,9 +6076,9 @@
   "pos": "noun",
   "english": "pig (дуңгыз ите = pork)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6097,9 +6097,9 @@
   "pos": "noun",
   "english": "chicken, hen (тавык ите = chicken meat)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6118,9 +6118,9 @@
   "pos": "noun",
   "english": "turkey (күркә ите = turkey meat)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6139,9 +6139,9 @@
   "pos": "noun",
   "english": "fish",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6160,9 +6160,9 @@
   "pos": "noun",
   "english": "vegetable(s)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 2,
    "mnemonic": "яшел (green) + -чә."
   },
   "cultural_context": {
@@ -6181,9 +6181,9 @@
   "pos": "noun",
   "english": "onion",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6202,9 +6202,9 @@
   "pos": "noun",
   "english": "carrot",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6223,9 +6223,9 @@
   "pos": "noun",
   "english": "cabbage",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6244,9 +6244,9 @@
   "pos": "noun",
   "english": "cucumber",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6265,9 +6265,9 @@
   "pos": "noun",
   "english": "tomato",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 2,
    "mnemonic": "LOAN. Also тәмәтүл (dialect)."
   },
   "cultural_context": {
@@ -6286,9 +6286,9 @@
   "pos": "noun",
   "english": "pepper",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "Both the vegetable and the spice."
   },
   "cultural_context": {
@@ -6307,9 +6307,9 @@
   "pos": "noun",
   "english": "garlic",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6328,9 +6328,9 @@
   "pos": "noun",
   "english": "fruit (collective), berries",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6349,9 +6349,9 @@
   "pos": "noun",
   "english": "berry",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": "кура җиләге = raspberry; җир җиләге = strawberry."
   },
   "cultural_context": {
@@ -6370,9 +6370,9 @@
   "pos": "noun",
   "english": "orange (fruit)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": "LOAN-ish; back endings. әфлисун төсле = the colour orange."
   },
   "cultural_context": {
@@ -6391,9 +6391,9 @@
   "pos": "noun",
   "english": "watermelon",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6412,9 +6412,9 @@
   "pos": "noun",
   "english": "melon",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6433,9 +6433,9 @@
   "pos": "noun",
   "english": "raisin(s), grapes",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6454,9 +6454,9 @@
   "pos": "noun",
   "english": "banana",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -6475,9 +6475,9 @@
   "pos": "noun",
   "english": "lemon",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -6496,9 +6496,9 @@
   "pos": "noun",
   "english": "beverage, drink",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "From эчү (to drink)."
   },
   "cultural_context": {
@@ -6517,9 +6517,9 @@
   "pos": "noun",
   "english": "coffee",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "LOAN; largely indeclinable."
   },
   "cultural_context": {
@@ -6538,9 +6538,9 @@
   "pos": "noun",
   "english": "juice",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "LOAN (Russian). Native: җиләк-җимеш согы / шифалы су."
   },
   "cultural_context": {
@@ -6559,9 +6559,9 @@
   "pos": "noun",
   "english": "soda, sparkling water",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "газлы = gassy/fizzy + су (water)."
   },
   "cultural_context": {
@@ -6580,9 +6580,9 @@
   "pos": "noun",
   "english": "spoon",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "аш кашыгы = tablespoon; чәй кашыгы = teaspoon."
   },
   "cultural_context": {
@@ -6601,9 +6601,9 @@
   "pos": "noun",
   "english": "knife",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6622,9 +6622,9 @@
   "pos": "noun",
   "english": "fork",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6643,9 +6643,9 @@
   "pos": "noun",
   "english": "plate",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6664,9 +6664,9 @@
   "pos": "noun",
   "english": "cup, teacup",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6685,9 +6685,9 @@
   "pos": "noun",
   "english": "salty",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "From тоз (salt)."
   },
   "cultural_context": {
@@ -6706,9 +6706,9 @@
   "pos": "noun",
   "english": "sweet",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "From бал (honey). Contrast татлы; opposite ачы/әче."
   },
   "cultural_context": {
@@ -6727,9 +6727,9 @@
   "pos": "noun",
   "english": "bitter; hot/spicy",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Minimal pair with әче (sour)."
   },
   "cultural_context": {
@@ -6748,9 +6748,9 @@
   "pos": "noun",
   "english": "sour",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Minimal pair with ачы (bitter)."
   },
   "cultural_context": {
@@ -6769,9 +6769,9 @@
   "pos": "noun",
   "english": "clothes, clothing",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "From кию (to wear). Баш киеме = headwear; аяк киеме = footwear."
   },
   "cultural_context": {
@@ -6790,9 +6790,9 @@
   "pos": "noun",
   "english": "pants, trousers",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6811,9 +6811,9 @@
   "pos": "noun",
   "english": "skirt",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "Loan synonym: юбка."
   },
   "cultural_context": {
@@ -6832,9 +6832,9 @@
   "pos": "noun",
   "english": "blouse, cardigan",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -6853,9 +6853,9 @@
   "pos": "noun",
   "english": "t-shirt",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -6874,9 +6874,9 @@
   "pos": "noun",
   "english": "shorts",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -6895,9 +6895,9 @@
   "pos": "noun",
   "english": "jacket",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -6916,9 +6916,9 @@
   "pos": "noun",
   "english": "coat, overcoat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "LOAN; indeclinable in careful speech."
   },
   "cultural_context": {
@@ -6937,9 +6937,9 @@
   "pos": "noun",
   "english": "fur coat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -6958,9 +6958,9 @@
   "pos": "noun",
   "english": "sock, stocking",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "Takes back endings: оекка."
   },
   "cultural_context": {
@@ -6979,9 +6979,9 @@
   "pos": "noun",
   "english": "mitten",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7000,9 +7000,9 @@
   "pos": "noun",
   "english": "scarf",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -7021,9 +7021,9 @@
   "pos": "noun",
   "english": "fur hat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "Traditional Tatar fur hat."
   },
   "cultural_context": {
@@ -7042,9 +7042,9 @@
   "pos": "noun",
   "english": "hat (cap)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "LOAN. Native баш киеме = headwear (any)."
   },
   "cultural_context": {
@@ -7063,9 +7063,9 @@
   "pos": "noun",
   "english": "headscarf, kerchief",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7084,9 +7084,9 @@
   "pos": "noun",
   "english": "shoes (dress shoes)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -7105,9 +7105,9 @@
   "pos": "noun",
   "english": "sandals",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "LOAN."
   },
   "cultural_context": {
@@ -7126,9 +7126,9 @@
   "pos": "noun",
   "english": "boots (leather/felt)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "Loan synonym: сапоги (rubber/wool boots)."
   },
   "cultural_context": {
@@ -7147,9 +7147,9 @@
   "pos": "noun",
   "english": "comfortable, convenient",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7168,9 +7168,9 @@
   "pos": "noun",
   "english": "uncomfortable, awkward",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7189,9 +7189,9 @@
   "pos": "noun",
   "english": "becoming, well-suited, proper",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": "From килешү (to suit)."
   },
   "cultural_context": {
@@ -7210,9 +7210,9 @@
   "pos": "noun",
   "english": "unbecoming, improper",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7231,9 +7231,9 @@
   "pos": "noun",
   "english": "tasteful, elegant",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": "зәвык = taste (aesthetic)."
   },
   "cultural_context": {
@@ -7252,9 +7252,9 @@
   "pos": "noun",
   "english": "tasteless, in bad taste",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7273,9 +7273,9 @@
   "pos": "noun",
   "english": "summer (adj.)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "From җәй. e.g. җәйге кием = summer clothes."
   },
   "cultural_context": {
@@ -7294,9 +7294,9 @@
   "pos": "noun",
   "english": "winter (adj.)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "From кыш."
   },
   "cultural_context": {
@@ -7315,9 +7315,9 @@
   "pos": "noun",
   "english": "spring (adj.)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "From яз."
   },
   "cultural_context": {
@@ -7336,9 +7336,9 @@
   "pos": "noun",
   "english": "autumn/fall (adj.)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
    "mnemonic": "From көз. Homonym: көзге = mirror."
   },
   "cultural_context": {
@@ -7357,9 +7357,9 @@
   "pos": "noun",
   "english": "colour",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": "Нинди төстә? = What colour? -Х төсле / төстәге = of colour X."
   },
   "cultural_context": {
@@ -7378,9 +7378,9 @@
   "pos": "noun",
   "english": "bright, light (of colour); open",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": "ачык зәңгәр = light blue."
   },
   "cultural_context": {
@@ -7399,9 +7399,9 @@
   "pos": "noun",
   "english": "dark",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": "караңгы яшел = dark green."
   },
   "cultural_context": {
@@ -7420,9 +7420,9 @@
   "pos": "noun",
   "english": "light blue, bluish",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7441,9 +7441,9 @@
   "pos": "noun",
   "english": "brown",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7462,9 +7462,9 @@
   "pos": "noun",
   "english": "pink",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7483,9 +7483,9 @@
   "pos": "noun",
   "english": "grey",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7504,9 +7504,9 @@
   "pos": "noun",
   "english": "purple, violet",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
    "mnemonic": "Named after Şamaxı; classwork gloss: purple. (әфлисун төсле = orange.)"
   },
   "cultural_context": {
@@ -7525,9 +7525,9 @@
   "pos": "noun",
   "english": "navel, bellybutton",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7546,9 +7546,9 @@
   "pos": "noun",
   "english": "chest, breast",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7567,9 +7567,9 @@
   "pos": "noun",
   "english": "beard",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7588,9 +7588,9 @@
   "pos": "noun",
   "english": "moustache",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7609,9 +7609,9 @@
   "pos": "noun",
   "english": "height, stature",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": "озын буйлы = tall; кыска буйлы = short (of a person)."
   },
   "cultural_context": {
@@ -7630,9 +7630,9 @@
   "pos": "noun",
   "english": "average, medium",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7651,9 +7651,9 @@
   "pos": "noun",
   "english": "thin, slender, fine",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7672,9 +7672,9 @@
   "pos": "noun",
   "english": "thick",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7693,9 +7693,9 @@
   "pos": "noun",
   "english": "curly",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": "бөдрә чәч = curly hair."
   },
   "cultural_context": {
@@ -7714,9 +7714,9 @@
   "pos": "noun",
   "english": "wavy",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": "дулкын = wave; дулкынлы чәч = wavy hair. (туры чәч = straight hair.)"
   },
   "cultural_context": {
@@ -7735,9 +7735,9 @@
   "pos": "noun",
   "english": "red-haired, ginger",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": "җирән чәчле = red-haired. (сары чәчле = blonde; кара чәчле = dark-haired.)"
   },
   "cultural_context": {
@@ -7756,9 +7756,9 @@
   "pos": "noun",
   "english": "bearded",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7777,9 +7777,9 @@
   "pos": "noun",
   "english": "with a moustache",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7798,9 +7798,9 @@
   "pos": "noun",
   "english": "state, condition; strength, energy",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "Хәлең ничек? = How are you? Хәлем юк = I have no energy."
   },
   "cultural_context": {
@@ -7819,9 +7819,9 @@
   "pos": "noun",
   "english": "agreeable, willing; content",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Мин риза = I agree / I'm for it."
   },
   "cultural_context": {
@@ -7840,9 +7840,9 @@
   "pos": "noun",
   "english": "against; opposite, facing",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Мин каршы = I'm against it. …гә каршы = against / opposite."
   },
   "cultural_context": {
@@ -7861,9 +7861,9 @@
   "pos": "noun",
   "english": "thought, opinion, idea",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Минемчә / минем фикеремчә = in my opinion."
   },
   "cultural_context": {
@@ -7882,9 +7882,9 @@
   "pos": "noun",
   "english": "slow, slowly",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "Әкренрәк = slower. Contrast тиз (fast)."
   },
   "cultural_context": {
@@ -7903,9 +7903,9 @@
   "pos": "noun",
   "english": "possible, permitted",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "…рга мөмкинме? = May I…? Мөмкин түгел = not allowed."
   },
   "cultural_context": {
@@ -7924,9 +7924,9 @@
   "pos": "verb",
   "english": "be late",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
    "mnemonic": "автобуска соңару = to miss/be late for the bus"
   },
   "cultural_context": {
@@ -7945,9 +7945,9 @@
   "pos": "verb",
   "english": "leave behind, miss (a thing)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7966,9 +7966,9 @@
   "pos": "verb",
   "english": "be offended, take umbrage",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -7987,9 +7987,9 @@
   "pos": "verb",
   "english": "be flustered, lose one's footing",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8008,9 +8008,9 @@
   "pos": "verb",
   "english": "get up, stand",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8029,9 +8029,9 @@
   "pos": "verb",
   "english": "manage, pull off",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8050,9 +8050,9 @@
   "pos": "verb",
   "english": "understand",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8071,9 +8071,9 @@
   "pos": "verb",
   "english": "explain",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8092,9 +8092,9 @@
   "pos": "verb",
   "english": "lie down",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8113,9 +8113,9 @@
   "pos": "verb",
   "english": "be ill",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 2,
    "mnemonic": "irregular present авырый; regular conditional авырса"
   },
   "cultural_context": {
@@ -8134,9 +8134,9 @@
   "pos": "verb",
   "english": "ache, hurt",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 2,
    "mnemonic": "башым авырта = my head aches"
   },
   "cultural_context": {
@@ -8155,9 +8155,9 @@
   "pos": "verb",
   "english": "see",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
    "mnemonic": "Атна-6 homework: Без күрсәк. Күреп булса (да) = if/even if it's possible to see."
   },
   "cultural_context": {
@@ -8176,9 +8176,9 @@
   "pos": "verb",
   "english": "move, relocate",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "Атна-6 homework negative: Мин күченмәсәм = if I don't move."
   },
   "cultural_context": {
@@ -8197,9 +8197,9 @@
   "pos": "verb",
   "english": "live, reside",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "Монда яшәп булса да = even if it's possible to live here."
   },
   "cultural_context": {
@@ -8218,9 +8218,9 @@
   "pos": "verb",
   "english": "be allowed, be fitting",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
    "mnemonic": "Negative ярамау = not be allowed: Ярамаса да = even if it's not allowed."
   },
   "cultural_context": {
@@ -8239,9 +8239,9 @@
   "pos": "verb",
   "english": "want, wish",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Теләмәсәк тә = even if we don't want to."
   },
   "cultural_context": {
@@ -8260,9 +8260,9 @@
   "pos": "verb",
   "english": "forget",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
    "mnemonic": "Онытсаң да = even if you forget."
   },
   "cultural_context": {
@@ -8281,9 +8281,9 @@
   "pos": "verb",
   "english": "sit, sit down",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": ""
   },
   "cultural_context": {
@@ -8302,9 +8302,9 @@
   "pos": "verb",
   "english": "write",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
    "mnemonic": "Peg: a JAZZ pianist scribbling the solo — яз!"
   },
   "cultural_context": {
@@ -8323,9 +8323,9 @@
   "pos": "verb",
   "english": "say",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
    "mnemonic": "Peg: you shout 'EIGHT!' — the only thing you say. Рәхмәт әйтү = to thank."
   },
   "cultural_context": {
@@ -8344,9 +8344,9 @@
   "pos": "verb",
   "english": "think",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
    "mnemonic": "Peg: an OIL LAmp flicks on over the thinker's head. уйлап табу = figure out."
   },
   "cultural_context": {
@@ -8365,9 +8365,9 @@
   "pos": "verb",
   "english": "remember",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
    "mnemonic": "хәтер = memory (the palace's own word!) + -лә = verb it. Peg: the HAT-TAILOR sews memories into your hat lining."
   },
   "cultural_context": {
@@ -8386,9 +8386,9 @@
   "pos": "verb",
   "english": "look, watch",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
    "mnemonic": "Peg: you can't stop looking at the shiny CAR. Телевизор карау = watch TV."
   },
   "cultural_context": {
@@ -8407,9 +8407,9 @@
   "pos": "verb",
   "english": "hear",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "Peg: everything within EARSHOT — ишет. Voiceless т: ишетте."
   },
   "cultural_context": {
@@ -8428,9 +8428,9 @@
   "pos": "verb",
   "english": "feel, sense",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "Peg: a hunch SEIZes you."
   },
   "cultural_context": {
@@ -8449,9 +8449,9 @@
   "pos": "verb",
   "english": "find",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "VOICING: тап → таба, future табачакмын. Peg: TAP the ground — treasure!"
   },
   "cultural_context": {
@@ -8470,9 +8470,9 @@
   "pos": "verb",
   "english": "search, look for",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "эз = footprint, track → эзлә = follow the footprints."
   },
   "cultural_context": {
@@ -8491,9 +8491,9 @@
   "pos": "verb",
   "english": "wake up",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "Peg: a giant morning YAWN — уян! уянып китү = wake with a start."
   },
   "cultural_context": {
@@ -8512,9 +8512,9 @@
   "pos": "verb",
   "english": "wear, put on",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
    "mnemonic": "Peg: you wear a giant KEY on a chain. киену (get dressed) is its reflexive cousin, already in the spine."
   },
   "cultural_context": {
@@ -8533,9 +8533,9 @@
   "pos": "verb",
   "english": "wash",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "One-letter verb! Peg: the hose sprays YOU — to wash."
   },
   "cultural_context": {
@@ -8554,9 +8554,9 @@
   "pos": "verb",
   "english": "cook",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 3,
    "mnemonic": "Peg: the PRESSURE-cooker hisses. аш пешерү = cook a meal."
   },
   "cultural_context": {
@@ -8575,9 +8575,9 @@
   "pos": "verb",
   "english": "begin, start (something)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "баш = head → 'head it' = begin. Contrast башлану (begin by itself, already in the spine): дәрес башлана vs мин дәресне башлыйм."
   },
   "cultural_context": {
@@ -8596,9 +8596,9 @@
   "pos": "verb",
   "english": "finish (something)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "Peg: BETTER finish it. укып бетерү = finish reading."
   },
   "cultural_context": {
@@ -8617,9 +8617,9 @@
   "pos": "verb",
   "english": "end, run out",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "Peg: the BET is settled — over. Сөт бетте = the milk ran out."
   },
   "cultural_context": {
@@ -8638,9 +8638,9 @@
   "pos": "verb",
   "english": "stop (oneself)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
    "mnemonic": "Peg: the TUK-TUK screeches to a halt."
   },
   "cultural_context": {
@@ -8659,9 +8659,9 @@
   "pos": "verb",
   "english": "stop (something)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "тукта + causative -т: you make it stop. Автобусны туктат!"
   },
   "cultural_context": {
@@ -8680,9 +8680,9 @@
   "pos": "verb",
   "english": "wait",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
    "mnemonic": "Peg: waiting at the door in your COAT. көтеп тору = wait around."
   },
   "cultural_context": {
@@ -8701,9 +8701,9 @@
   "pos": "verb",
   "english": "laugh",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
    "mnemonic": "Peg: you CURL up laughing. көлеп җибәрү = burst out laughing."
   },
   "cultural_context": {
@@ -8722,9 +8722,9 @@
   "pos": "verb",
   "english": "cry",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
    "mnemonic": "Peg: a YELL, then tears. елап җибәрү = burst into tears."
   },
   "cultural_context": {
@@ -8743,9 +8743,9 @@
   "pos": "verb",
   "english": "smile",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
    "mnemonic": "GLIDE STEM: елмай → елмаячакмын (й drops before я). Peg: ела (cry) flips into елмай (smile) — the same tears, curved up."
   },
   "cultural_context": {
@@ -8764,9 +8764,9 @@
   "pos": "verb",
   "english": "be glad, rejoice",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": "шат = glad (мин бик шат!) + -лан = become glad."
   },
   "cultural_context": {
@@ -8785,9 +8785,9 @@
   "pos": "verb",
   "english": "fear, be afraid",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": "VOICING + SYNCOPE: курык → курка, куркачакмын. Peg: the dog barks 'КУРК!' and you jump."
   },
   "cultural_context": {
@@ -8806,9 +8806,9 @@
   "pos": "verb",
   "english": "love (deeply)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": "GLIDE STEM: сөй → сөячәкмен. Сөям җаным-тәнем белән — the poetic verb of love; ярату is the everyday one."
   },
   "cultural_context": {
@@ -8827,9 +8827,9 @@
   "pos": "verb",
   "english": "tell, narrate",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "Peg: the bard drizzles SOY-LA sauce on the tale. Contrast сөйләшү (converse WITH someone, reciprocal -ш)."
   },
   "cultural_context": {
@@ -8848,9 +8848,9 @@
   "pos": "verb",
   "english": "make, do",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "Peg: with a SAW you make a birdhouse — я-SAW."
   },
   "cultural_context": {
@@ -8869,9 +8869,9 @@
   "pos": "verb",
   "english": "put, place",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
    "mnemonic": "GLIDE STEM: куй → куячакмын. Peg: you put the KOI in the pond. язып кую = jot down."
   },
   "cultural_context": {
@@ -8890,9 +8890,9 @@
   "pos": "verb",
   "english": "run",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "Peg: spill the YOGURT and run."
   },
   "cultural_context": {
@@ -8911,9 +8911,9 @@
   "pos": "verb",
   "english": "dash, gallop",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "VOICING: чап → чаба, чабачакмын. Peg: the horse CHOPs at full gallop."
   },
   "cultural_context": {
@@ -8932,9 +8932,9 @@
   "pos": "verb",
   "english": "fly",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "Peg: the OSTRICH finally lifts off. очкыч = the flyer = airplane."
   },
   "cultural_context": {
@@ -8953,9 +8953,9 @@
   "pos": "verb",
   "english": "swim",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "Peg: йөз also means 100 (and face!) — swim 100 laps."
   },
   "cultural_context": {
@@ -8974,9 +8974,9 @@
   "pos": "verb",
   "english": "jump",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "Peg: the hide-and-SEEKer jumps out."
   },
   "cultural_context": {
@@ -8995,9 +8995,9 @@
   "pos": "verb",
   "english": "exit, go out",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "VOICING: чык → чыга, чыгачакмын. Peg: CHECK out and walk out. чыгып китү = head out."
   },
   "cultural_context": {
@@ -9016,9 +9016,9 @@
   "pos": "verb",
   "english": "climb, board",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "Peg: MEN climbing the ladder. Автобуска менү = board the bus (dative!)."
   },
   "cultural_context": {
@@ -9037,9 +9037,9 @@
   "pos": "verb",
   "english": "descend, get off",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "Peg: slide down on your TUSH. төш also = dream & noon — three words in one."
   },
   "cultural_context": {
@@ -9058,9 +9058,9 @@
   "pos": "verb",
   "english": "meet, get acquainted",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "таны (recognize) + -ш (each other). Takes белән: Ашот белән таныштым. Танышуыбызга шат!"
   },
   "cultural_context": {
@@ -9079,9 +9079,9 @@
   "pos": "verb",
   "english": "greet, say hello",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "исән (alive & well) + -ләш = trade 'be-well's — the verb behind Исәнмесез!"
   },
   "cultural_context": {
@@ -9100,9 +9100,9 @@
   "pos": "verb",
   "english": "say goodbye",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "сау бул (stay healthy) + -лаш = trade goodbyes — the verb behind Сау булыгыз!"
   },
   "cultural_context": {
@@ -9121,9 +9121,9 @@
   "pos": "verb",
   "english": "play",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
    "mnemonic": "Peg: 'Уй-на!' shout the kids in the yard. Теннис уйнау, курайда уйнау."
   },
   "cultural_context": {
@@ -9142,9 +9142,9 @@
   "pos": "verb",
   "english": "send",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "Peg: you send a JIBBERing voice message. As an auxiliary = suddenness: көлеп җибәрү."
   },
   "cultural_context": {
@@ -9163,9 +9163,9 @@
   "pos": "verb",
   "english": "fall asleep",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'sleeping + go off'."
   },
   "cultural_context": {
@@ -9184,9 +9184,9 @@
   "pos": "verb",
   "english": "wake up (suddenly)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'waking + go off'."
   },
   "cultural_context": {
@@ -9205,9 +9205,9 @@
   "pos": "verb",
   "english": "head out, leave",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'exiting + go off'."
   },
   "cultural_context": {
@@ -9226,9 +9226,9 @@
   "pos": "verb",
   "english": "drop in, come by",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + килү: 'entering + come'."
   },
   "cultural_context": {
@@ -9247,9 +9247,9 @@
   "pos": "verb",
   "english": "run an errand (go & come back)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + килү: 'going + come'."
   },
   "cultural_context": {
@@ -9268,9 +9268,9 @@
   "pos": "verb",
   "english": "bring (here)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + килү: 'taking + come'."
   },
   "cultural_context": {
@@ -9289,9 +9289,9 @@
   "pos": "verb",
   "english": "take, carry, lead (there)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + бару: 'taking + go'."
   },
   "cultural_context": {
@@ -9310,9 +9310,9 @@
   "pos": "verb",
   "english": "take away",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + китү: 'taking + go off'."
   },
   "cultural_context": {
@@ -9331,9 +9331,9 @@
   "pos": "verb",
   "english": "burst out laughing",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + җибәрү (sudden): 'laughing + send'."
   },
   "cultural_context": {
@@ -9352,9 +9352,9 @@
   "pos": "verb",
   "english": "burst into tears",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + җибәрү (sudden): 'crying + send'."
   },
   "cultural_context": {
@@ -9373,9 +9373,9 @@
   "pos": "verb",
   "english": "kick off, start off",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + җибәрү (sudden): 'starting + send'."
   },
   "cultural_context": {
@@ -9394,9 +9394,9 @@
   "pos": "verb",
   "english": "finish reading",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + бетерү (completive): 'reading + finish'."
   },
   "cultural_context": {
@@ -9415,9 +9415,9 @@
   "pos": "verb",
   "english": "finish (a job)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + бетерү (completive): 'working + finish'."
   },
   "cultural_context": {
@@ -9436,9 +9436,9 @@
   "pos": "verb",
   "english": "jot down, note",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + кую (for later): 'writing + put'. Glide: язып куячакмын."
   },
   "cultural_context": {
@@ -9457,9 +9457,9 @@
   "pos": "verb",
   "english": "grab a bite",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + алу (quick, for oneself): 'eating + take'."
   },
   "cultural_context": {
@@ -9478,9 +9478,9 @@
   "pos": "verb",
   "english": "be reading (seated)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + утыру (continuous): 'reading + sit'."
   },
   "cultural_context": {
@@ -9499,9 +9499,9 @@
   "pos": "verb",
   "english": "wait around",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + тору (continuous): 'waiting + stand'."
   },
   "cultural_context": {
@@ -9520,9 +9520,9 @@
   "pos": "verb",
   "english": "look on, keep watching",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + тору (continuous): 'looking + stand'."
   },
   "cultural_context": {
@@ -9541,9 +9541,9 @@
   "pos": "verb",
   "english": "figure out, invent",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ① converb + табу: 'thinking + find'. Voicing: уйлап табачакмын."
   },
   "cultural_context": {
@@ -9562,9 +9562,9 @@
   "pos": "verb",
   "english": "rest, take a break",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: ял (rest) + do."
   },
   "cultural_context": {
@@ -9583,9 +9583,9 @@
   "pos": "verb",
   "english": "help",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: ярдәм (help) + do. Колинга ярдәм итәм (dative!)."
   },
   "cultural_context": {
@@ -9604,9 +9604,9 @@
   "pos": "verb",
   "english": "travel",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: сәяхәт (journey) + do."
   },
   "cultural_context": {
@@ -9625,9 +9625,9 @@
   "pos": "verb",
   "english": "translate",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: тәрҗемә (translation) + do."
   },
   "cultural_context": {
@@ -9646,9 +9646,9 @@
   "pos": "verb",
   "english": "continue",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + итү: дәвам (continuation) + do."
   },
   "cultural_context": {
@@ -9667,9 +9667,9 @@
   "pos": "verb",
   "english": "thank",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + әйтү: say a рәхмәт."
   },
   "cultural_context": {
@@ -9688,9 +9688,9 @@
   "pos": "verb",
   "english": "shake hands; lend a hand",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + бирү: give a hand."
   },
   "cultural_context": {
@@ -9709,9 +9709,9 @@
   "pos": "verb",
   "english": "buy",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. The classic: 'sell-and-take' = buy. Already met at the Market."
   },
   "cultural_context": {
@@ -9730,9 +9730,9 @@
   "pos": "verb",
   "english": "cook (a meal)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ② noun + пешерү: cook the аш."
   },
   "cultural_context": {
@@ -9751,9 +9751,9 @@
   "pos": "verb",
   "english": "go to bed",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ③ infinitive + яту: lie down to-sleep."
   },
   "cultural_context": {
@@ -9772,9 +9772,9 @@
   "pos": "verb",
   "english": "sit down to eat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
    "mnemonic": "COMPOUND — only the last verb conjugates, the first word is frozen. ③ infinitive + утыру: sit to-eat."
   },
   "cultural_context": {
@@ -9793,9 +9793,9 @@
   "pos": "verb",
   "english": "return, come back",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
    "mnemonic": "Voiceless т: кайтты = he returned. Өйгә кайтам = I head home; эштән кайтам = I come back from work."
   },
   "cultural_context": {
@@ -9814,9 +9814,9 @@
   "pos": "verb",
   "english": "fry, roast",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "Cooking verb (кыздырырга). Causative -дыр. итне кыздыру = fry the meat."
   },
   "cultural_context": {
@@ -9835,9 +9835,9 @@
   "pos": "verb",
   "english": "cut, slice",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "Cooking verb (кисәргә). Икмәк кисү = slice bread."
   },
   "cultural_context": {
@@ -9856,9 +9856,9 @@
   "pos": "verb",
   "english": "put in, pour, add",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "Cooking verb (салырга). Ашка тоз салу = put salt in the soup. Also 'to lay down'."
   },
   "cultural_context": {
@@ -9877,9 +9877,9 @@
   "pos": "verb",
   "english": "add, combine, mix in",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "Cooking verb (кушырга). Онга су кушу = add water to the flour."
   },
   "cultural_context": {
@@ -9898,9 +9898,9 @@
   "pos": "verb",
   "english": "stir",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
    "mnemonic": "Cooking verb (болгатырга). Causative of болгану (to be stirred/churn). Ашны болгату = stir the soup."
   },
   "cultural_context": {
@@ -9919,9 +9919,9 @@
   "pos": "verb",
   "english": "taste, try (a food)",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
    "mnemonic": "COMPOUND (ашап карарга) — only карау conjugates; ашап is frozen. Lit. 'eat-and-see'. Ашны ашап кара = taste the food."
   },
   "cultural_context": {
@@ -9940,9 +9940,9 @@
   "pos": "verb",
   "english": "cure, treat",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "Health verb (дәваларга). Table treats a patient. Contrast reflexive дәвалану."
   },
   "cultural_context": {
@@ -9961,9 +9961,9 @@
   "pos": "verb",
   "english": "be treated, get treatment",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "Health verb (дәваланырга). Reflexive -н of дәвалау: to undergo treatment / be cured."
   },
   "cultural_context": {
@@ -9982,9 +9982,9 @@
   "pos": "verb",
   "english": "worry, be anxious",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
    "mnemonic": "Health/emotion verb (борчылырга). Борчылма = don't worry."
   },
   "cultural_context": {
@@ -10003,9 +10003,9 @@
   "pos": "verb",
   "english": "agree; suit, match",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
    "mnemonic": "Мин килешәм = I agree; Мин килешмим = I disagree. Also 'to suit' → килешле = becoming."
   },
   "cultural_context": {
@@ -10024,9 +10024,9 @@
   "pos": "verb",
   "english": "repeat, review",
   "memory_palace": {
-   "locus": "",
-   "bird": "",
-   "station": 0,
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
    "mnemonic": "Кабатлагыз әле, зинһар = Please repeat. Also 'to revise/review' lessons."
   },
   "cultural_context": {
@@ -10034,6 +10034,573 @@
    "significance": "",
    "sources": [
     "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_479",
+  "bashkir": "мени",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "really?! (emphatic/surprised question)",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_480",
+  "bashkir": "түгел",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "is not, not (negates a non-verbal predicate)",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_481",
+  "bashkir": "һәм",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "and",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_482",
+  "bashkir": "ләкин",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "but",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_483",
+  "bashkir": "әмма",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "but, however",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_484",
+  "bashkir": "яки",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "or",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_485",
+  "bashkir": "чөнки",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "because",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_486",
+  "bashkir": "аннары",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "then, after that",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_487",
+  "bashkir": "шуңа күрә",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "therefore, that's why",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_488",
+  "bashkir": "бергә",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "together",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_489",
+  "bashkir": "тагын",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "again; more",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_490",
+  "bashkir": "бик",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "very",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_491",
+  "bashkir": "тиз",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "fast, quickly",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_492",
+  "bashkir": "гына / генә",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "only, just",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_493",
+  "bashkir": "кем",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "who",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_494",
+  "bashkir": "нәрсә",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "what",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_495",
+  "bashkir": "нинди",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "what kind of",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_496",
+  "bashkir": "кайда",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "where (at)",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_497",
+  "bashkir": "кая",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "where to",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_498",
+  "bashkir": "кайдан",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "where from",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_499",
+  "bashkir": "Кайчан?",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "When?",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_500",
+  "bashkir": "ничек",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "how",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_501",
+  "bashkir": "нигә",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "why",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_502",
+  "bashkir": "ни өчен",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "why, for what",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_503",
+  "bashkir": "ничә",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "how many",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_504",
+  "bashkir": "күпме",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "how much",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
+   ]
+  }
+ },
+ {
+  "id": "tt_expr_505",
+  "bashkir": "кайсы",
+  "ipa": "",
+  "russian": "",
+  "pos": "expression",
+  "english": "which (one)",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": ""
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Grammar",
+   "sources": [
+    "Tatar Vault · expressions"
    ]
   }
  }

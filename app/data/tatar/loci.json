@@ -19,7 +19,9 @@
     "words": [
      "мәчет",
      "керү",
-     "Казан"
+     "Казан",
+     "шәһәр",
+     "башкала"
     ],
     "opening_meditation": "Dative -кә on Кол Шәриф (front). Greet on arrival. Listen: Мин Кол Шәрифкә керәм. (I enter Kul Sharif.)",
     "closing_meditation": "Seal кил (to come): A massive wooden ship's KEEL. The Keel crashes through the air into the mosque courtyard. It has ARRIVED. Кунаклар килде. = The guests came."
@@ -33,7 +35,9 @@
      "манара",
      "калфак",
      "әби",
-     "калу"
+     "калу",
+     "тарих",
+     "түбәтәй"
     ],
     "opening_meditation": "The leaning tower of the last queen. Past definite калдым; question particle -мы on каласың. Listen: Мин Казанда калдым. (I stayed in Kazan.)",
     "closing_meditation": "Seal кал (to stay): Әби wearing a giant Калфак (Kal-Fuk). She strikes her staff into the leaning bricks. She REFUSES to move. She STAYS. Мин Казанда калдым. = I stayed in Kazan."
@@ -46,7 +50,10 @@
     "words": [
      "урам",
      "кибет",
-     "бару"
+     "бару",
+     "парк",
+     "бакча",
+     "күрше"
     ],
     "opening_meditation": "Kazan's walking street. Dative of motion (кибеткә, front); урамында = possessive + locative. The Kazan Walk tab drills this locus through all cases. Listen: Мин кибеткә барам. (I am going to the store.)",
     "closing_meditation": "Seal бар (to go): A rowdy patron walking out of a BAR. He walks down the street tossing coins. He is GOING. Мин кибеткә барам. = I am going to the store."
@@ -77,7 +84,11 @@
      "хәтер",
      "халык",
      "өйрәнү",
-     "сөйләшү"
+     "сөйләшү",
+     "дәреслек",
+     "ручка",
+     "такта",
+     "язу"
     ],
     "opening_meditation": "Bind Chulpan Khismatova's lecture here. Speaking prompt = your own 'why I study Tatar'. Listen: Тел — халыкның хәтере. (Language is a people's memory.)",
     "closing_meditation": "Seal аңла (to understand): A monk in lotus position. He chants 'ON-LAH' and his eyes glow gold with UNDERSTANDING. Мин сине аңлыйм. = I understand you."
@@ -96,6 +107,26 @@
      "китапханә"
     ],
     "opening_meditation": "Ross and Kefeli live here — Kazan's Muslim history as palace context. Listen: Мин бу китапны укыйм. (I am reading this book.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_language_desk",
+    "number": 3,
+    "name": "Language desk",
+    "display_name": "Language desk",
+    "words": [
+     "чит",
+     "инглиз теле",
+     "татар теле",
+     "хат",
+     "тәрҗемә итү",
+     "укып бетерү",
+     "укып утыру",
+     "язып кую",
+     "җибәрү",
+     "кабатлау"
+    ],
+    "opening_meditation": "Put a letter between two dictionaries. Translate it, read it through and send it.",
     "closing_meditation": ""
    }
   ],
@@ -156,6 +187,42 @@
     ],
     "opening_meditation": "сатып алу = compound verb 'sell-and-take' = buy; only алу conjugates, сатып stays as a fixed converb. Listen: Дустым туган көненә чакырса, матур бүләк сатып алырга кирәк. (If my friend invites me to their birthday, I need to buy a nice gift.)",
     "closing_meditation": ""
+   },
+   {
+    "id": "st_playground",
+    "number": 3,
+    "name": "The games pavilion",
+    "display_name": "The games pavilion",
+    "words": [
+     "футбол",
+     "шахмат",
+     "уйнау",
+     "курай",
+     "йөгерү",
+     "чабу",
+     "сикерү",
+     "ишетү",
+     "кызык"
+    ],
+    "opening_meditation": "Imagine a football rolling past a chessboard. Listen for a flute and follow the players.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_doorstep",
+    "number": 4,
+    "name": "A visit at the doorstep",
+    "display_name": "A visit at the doorstep",
+    "words": [
+     "кереп килү",
+     "танышу",
+     "исәнләшү",
+     "кул бирү",
+     "сөйләү",
+     "рәхмәт әйтү",
+     "саубуллашу"
+    ],
+    "opening_meditation": "Arrive, exchange greetings, tell a story, thank your host and say goodbye.",
+    "closing_meditation": ""
    }
   ],
   "themes": [],
@@ -182,7 +249,11 @@
      "йөрәк",
      "мәхәббәт",
      "сагыну",
-     "ярату"
+     "ярату",
+     "җан",
+     "көлү",
+     "елау",
+     "елмаю"
     ],
     "opening_meditation": "All heart-seated feelings live here. Verb ярату vs noun мәхәббәт. Listen: Йөрәккә ут кабу — мин сине сагынам. (The heart catches fire — I miss you.)",
     "closing_meditation": "Seal ярат (to love): A giant YARD-RAT in a tuxedo. The rat proposes marriage to the Heart with a diamond ring. Мин сине яратам. = I love you."
@@ -193,9 +264,30 @@
     "name": "The Head Room",
     "display_name": "Баш бүлмәсе – The Head Room",
     "words": [
-     "баш"
+     "баш",
+     "уйлау",
+     "хәтерләү",
+     "оныту",
+     "аңлау"
     ],
     "opening_meditation": "Head-seated idioms + general mood states. Listen: Баш түбәгә тию — мин бик шат! (Head to the ceiling — I am overjoyed!)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_reactions",
+    "number": 3,
+    "name": "Surprise party",
+    "display_name": "Surprise party",
+    "words": [
+     "үпкәләү",
+     "каушау",
+     "шатлану",
+     "курку",
+     "сөю",
+     "көлеп җибәрү",
+     "елап җибәрү"
+    ],
+    "opening_meditation": "Imagine a friend opening the door. Describe the first feeling, then the reaction that follows.",
     "closing_meditation": ""
    }
   ],
@@ -223,7 +315,10 @@
      "Уфа",
      "өй",
      "сату",
-     "алу"
+     "алу",
+     "авыл",
+     "ил",
+     "сәяхәт"
     ],
     "opening_meditation": "Bridge station to the planned Bashkir-heritage Ufa palace; authentic Ufa text as the reading sample. Listen: Мин Уфада өй сатып алам. (I am buying a house in Ufa.)",
     "closing_meditation": ""
@@ -235,9 +330,30 @@
     "display_name": "Салават Юлаев һәйкәле – Salavat Yulaev Monument (Ufa)",
     "words": [
      "бару",
-     "ат"
+     "ат",
+     "елга",
+     "тау",
+     "күрү"
     ],
     "opening_meditation": "Outer-frame Bashkir layer (Bizhbulyak -> Ufa -> Bashkortostan). Compare бару (Tatar) / барыу (Bashkir) — the -у vs -ыу infinitive split shows up across many verb pairs. ат (horse) is a perfect cognate, identical in both languages — the statue itself is Salavat Yulaev on horseback. Listen: Салауат Юлаев атта бара. (Salavat Yulaev rides on horseback (lit. goes by horse).)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_city_board",
+    "number": 3,
+    "name": "Departure board",
+    "display_name": "Departure board",
+    "words": [
+     "Чистай",
+     "Бөгелмә",
+     "Нурлат",
+     "Иннополис",
+     "Стәрлетамак",
+     "завод",
+     "сәгать заводы",
+     "сәяхәт итү"
+    ],
+    "opening_meditation": "Trace five city names on a route map. Find the watch factory, then plan the journey.",
     "closing_meditation": ""
    }
   ],
@@ -281,9 +397,39 @@
      "яңак",
      "бил",
      "тырнак",
-     "үпкә"
+     "үпкә",
+     "чәч",
+     "бит",
+     "муен",
+     "җилкә",
+     "бармак",
+     "тез",
+     "арка"
     ],
     "opening_meditation": "Body vocabulary — the literal seat of the Heart Room and Head Room idioms. Pair with авырту: X-ым авырта = my X aches. Listen: Минем башым авырта. (My head aches.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_portrait",
+    "number": 2,
+    "name": "Portrait mirror",
+    "display_name": "Portrait mirror",
+    "words": [
+     "буй",
+     "уртача",
+     "нечкә",
+     "калын",
+     "бөдрә",
+     "дулкынлы",
+     "җирән",
+     "сакал",
+     "мыек",
+     "сакаллы",
+     "мыеклы",
+     "кендек",
+     "күкрәк"
+    ],
+    "opening_meditation": "Start with a silhouette, add hair and facial details, then step back and describe the portrait.",
     "closing_meditation": ""
    }
   ],
@@ -321,6 +467,25 @@
      "күпер"
     ],
     "opening_meditation": "Motion to a direction takes the dative (уңга, сулга, төньякка). Spatial postpositions (янында, эчендә) take possessive + locative. Listen: Уңга бор, аннары туры бар. (Turn right, then go straight.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_platform",
+    "number": 2,
+    "name": "On the platform",
+    "display_name": "On the platform",
+    "words": [
+     "чыгу",
+     "менү",
+     "төшү",
+     "әкрен",
+     "туктату",
+     "алып килү",
+     "алып бару",
+     "алып китү",
+     "барып килү"
+    ],
+    "opening_meditation": "Follow a passenger boarding, getting off and carrying things in different directions.",
     "closing_meditation": ""
    }
   ],
@@ -429,6 +594,25 @@
     ],
     "opening_meditation": "Days are Persian-built (шәмбе); җомга is the Arabic mosque-day. Seasons hide pegs: яз (spring) = яз (write!), көз (autumn) is one dot from күз (eye). Months are loans — locative tells the story: гыйнварда, февральдә. Listen: Бүген дүшәмбе, иртәгә сишәмбе була. (Today is Monday; tomorrow will be Tuesday.)",
     "closing_meditation": ""
+   },
+   {
+    "id": "st_workbench",
+    "number": 5,
+    "name": "The project clock",
+    "display_name": "The project clock",
+    "words": [
+     "уйлап табу",
+     "мөмкин",
+     "булдыру",
+     "башлау",
+     "башлап җибәрү",
+     "дәвам итү",
+     "бетерү",
+     "эшләп бетерү",
+     "бетү"
+    ],
+    "opening_meditation": "Imagine a clock above a workbench. Start a task, keep going and finish it.",
+    "closing_meditation": ""
    }
   ],
   "themes": [],
@@ -451,7 +635,13 @@
     "number": 1,
     "name": "The Question Corner",
     "display_name": "Сорау почмагы – The Question Corner",
-    "words": [],
+    "words": [
+     "җавап",
+     "әйтү",
+     "аңлату",
+     "мени",
+     "түгел"
+    ],
     "opening_meditation": "From the Тыр-мер slide: -мы/-ме asks a yes/no question, түгел negates a noun predicate (Биштә түгel), -дыр/-дер softens a statement into a guess. Stack them: Биштәме? Биштә түгел. Listen: Әмир ничәдә килә? — Биштәдер. (What time does Amir come? — Probably at five.)",
     "closing_meditation": ""
    },
@@ -460,7 +650,20 @@
     "number": 2,
     "name": "The Connector Corner",
     "display_name": "Бәйләгечләр почмагы – The Connector Corner",
-    "words": [],
+    "words": [
+     "һәм",
+     "ләкин",
+     "әмма",
+     "яки",
+     "чөнки",
+     "аннары",
+     "шуңа күрә",
+     "бергә",
+     "тагын",
+     "бик",
+     "тиз",
+     "гына / генә"
+    ],
     "opening_meditation": "The glue room. һәм joins, ләкин/әмма turn, чөнки explains, аннары sequences, шуңа күрә concludes; modifiers tune (бик тиз, бергә, тагын, бер генә). Both drill lines reuse worksheet compounds: ял итү, йокларга яту. Listen: Иртәгә мин укыйм, ләкин берсекөнгә ял итәчәкмен. (Tomorrow I study, but the day after tomorrow I will rest.)",
     "closing_meditation": ""
    },
@@ -469,7 +672,21 @@
     "number": 3,
     "name": "The Question Words Room",
     "display_name": "Сорау сүзләре – The Question Words Room",
-    "words": [],
+    "words": [
+     "кем",
+     "нәрсә",
+     "нинди",
+     "кайда",
+     "кая",
+     "кайдан",
+     "Кайчан?",
+     "ничек",
+     "нигә",
+     "ни өчен",
+     "ничә",
+     "күпме",
+     "кайсы"
+    ],
     "opening_meditation": "Every exam question starts here. The place trio mirrors the cases: кайда (at, -да) · кая (to, -га) · кайдан (from, -дан). ничә + SINGULAR noun: ничә китап, not *китаплар. Listen: Син кайда яшисең? Кайчан киләсең? (Where do you live? When are you coming?)",
     "closing_meditation": ""
    }
@@ -500,7 +717,10 @@
      "ашказаны",
      "сату",
      "алу",
-     "хастаханә"
+     "хастаханә",
+     "табип",
+     "сәламәтлек",
+     "ярдәм"
     ],
     "opening_meditation": "Pairs the plain conditional (барсаң, бу дару ал) against its concessive twin (барсаң да, ...) — the same stem, opposite logic, just by adding да/дә. Listen: Даруханәгә барсаң, бу дару ал. (If you go to the pharmacy, take this medicine.)",
     "closing_meditation": ""
@@ -519,7 +739,9 @@
      "сызлау",
      "болгану",
      "әйләнү",
-     "тию"
+     "тию",
+     "авыру",
+     "авырту"
     ],
     "opening_meditation": "Advice worksheet pattern: [body part] + [symptom verb, conditional] + кирәк. Same frame for every ailment — баш авыртса, салкын тисә, ашказаны авыртса, теш сызласа, күз арса, күңел болганса. Listen: Баш авыртса, дару эчәргә кирәк. (If your head hurts, you need to take medicine.)",
     "closing_meditation": ""
@@ -543,6 +765,24 @@
      "спорт"
     ],
     "opening_meditation": "Тазарырга! / Ябыгырга! — the slide's two bare-infinitive imperatives, body-positive vs. body-critical framing side by side. Listen: Тәнем сәламәт булсын. (May my body be healthy.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_clinic",
+    "number": 4,
+    "name": "Clinic waiting room",
+    "display_name": "Clinic waiting room",
+    "words": [
+     "хәл",
+     "дәвалау",
+     "дәвалану",
+     "борчылу",
+     "ярдәм итү",
+     "ял итү",
+     "көтеп тору",
+     "утыру"
+    ],
+    "opening_meditation": "Imagine waiting for help, describing your condition and taking a break after treatment.",
     "closing_meditation": ""
    }
   ],
@@ -588,9 +828,46 @@
      "урман",
      "хайкинг",
      "сорау",
-     "йөрү"
+     "йөрү",
+     "күл",
+     "ял"
     ],
     "opening_meditation": "Reunites урман and хайкинг, which already lived in vocab.nouns but had no station of their own. Listen: Сорамасалар, без хайкингка урманга бармыйбыз. (If they don't ask, we don't go hiking to the forest.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_waterfront",
+    "number": 3,
+    "name": "At the waterfront",
+    "display_name": "At the waterfront",
+    "words": [
+     "нур",
+     "дөнья",
+     "диңгез",
+     "балык",
+     "очу",
+     "йөзү",
+     "карап тору",
+     "сизү"
+    ],
+    "opening_meditation": "Follow a ray over the sea. Point to the fish below and trace a flight above the water.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_farmyard",
+    "number": 4,
+    "name": "Farmyard gate",
+    "display_name": "Farmyard gate",
+    "words": [
+     "эт",
+     "песи",
+     "сыер",
+     "сарык",
+     "дуңгыз",
+     "тавык",
+     "күркә"
+    ],
+    "opening_meditation": "Walk past the animals one at a time. Close your eyes and name them on the way back.",
     "closing_meditation": ""
    }
   ],
@@ -618,9 +895,49 @@
      "рөхсәт",
      "итү",
      "тыңлау",
-     "белү"
+     "белү",
+     "ярау",
+     "кирәк"
     ],
     "opening_meditation": "рөхсәт итү = light-verb compound (permission + 'do'); only итү conjugates, рөхсәт stays fixed. Listen: Әнием рөхсәт итмәсә, мин аны тыңламыйм. (If my mother doesn't permit it, I don't listen to her/it.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_morning",
+    "number": 2,
+    "name": "From bed to the front door",
+    "display_name": "From bed to the front door",
+    "words": [
+     "уяну",
+     "уянып китү",
+     "тору",
+     "юу",
+     "чыгып китү",
+     "кайту",
+     "яту",
+     "йокларга яту",
+     "йоклап китү"
+    ],
+    "opening_meditation": "Rehearse a morning routine, then retrace the steps to bedtime.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_moving",
+    "number": 3,
+    "name": "Moving day",
+    "display_name": "Moving day",
+    "words": [
+     "телевизор",
+     "ачкыч",
+     "табу",
+     "эзләү",
+     "күчену",
+     "яшәү",
+     "ясау",
+     "кую",
+     "калдыру"
+    ],
+    "opening_meditation": "Pack the television, look for the key, move in and decide where everything goes.",
     "closing_meditation": ""
    }
   ],
@@ -651,7 +968,10 @@
      "кунак",
      "табын",
      "эчү",
-     "ашау"
+     "ашау",
+     "шикәр",
+     "ипи",
+     "каймак"
     ],
     "opening_meditation": "The hospitality script — the innermost hearth ring made speakable. Plural imperatives: эчегез (front), ашагыз (back). Bashkir: Рәхим итегеҙ. Listen: Рәхим итегез! Чәй эчегез, чәк-чәк ашагыз. (Welcome! Drink tea, eat çäk-çäk.)",
     "closing_meditation": ""
@@ -671,7 +991,13 @@
      "сату",
      "алу",
      "түләү",
-     "базар"
+     "базар",
+     "яшелчә",
+     "суган",
+     "кишер",
+     "кәбестә",
+     "кыяр",
+     "помидор"
     ],
     "opening_meditation": "Bargaining frame: Бу ... күпме тора? → price in сум → сатып алу (compound 'buy'). Bashkir: Был күпме тора? Listen: Бу калфак күпме тора? — Мең сум. (How much is this kalfak? — A thousand rubles.)",
     "closing_meditation": ""
@@ -694,7 +1020,11 @@
      "алма",
      "бәрәңге",
      "йомырка",
-     "тоз"
+     "тоз",
+     "ашханә",
+     "ризык",
+     "дөге",
+     "пешерү"
     ],
     "opening_meditation": "Ordering frame: dative миңа + imperative бирегез + зинһар. ашханә = аш (meal) + ханә (house), like даруханә. Listen: Миңа аш һәм икмәк бирегез, зинһар. (Please give me soup and bread.)",
     "closing_meditation": ""
@@ -711,7 +1041,10 @@
      "сәгать",
      "китү",
      "бару",
-     "түләү"
+     "түләү",
+     "көтү",
+     "соңару",
+     "туктау"
     ],
     "opening_meditation": "Travel frame that rides the Ufa Gate bridge. Loanword harmony: билетка, поездга. Bashkir: Өфөгә (Уфа → Өфө). Listen: Поезд Уфага кайчан китә? — Сәгать биштә. (When does the train to Ufa leave? — At five o'clock.)",
     "closing_meditation": ""
@@ -727,9 +1060,75 @@
      "җыр",
      "дәрес",
      "җырлау",
-     "бию"
+     "бию",
+     "туган тел",
+     "чит тел",
+     "тәрҗемә"
     ],
     "opening_meditation": "The politeness switch is just the ending: син + -сыңмы (friend) vs Сез + -сызмы (polite/plural). Opener recipe: Гафу итегез + question; soften answers with бераз; accept with Ярый, invite with Әйдә(гез). Drill live pairs in the Sentence Cog's conversation panel. Listen: Гафу итегез, сез татарча сөйләшәсезме? — Әйе, бераз сөйләшәм. (Excuse me, do you speak Tatar? — Yes, I speak a little.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_pantry",
+    "number": 6,
+    "name": "The kitchen pantry",
+    "display_name": "The kitchen pantry",
+    "words": [
+     "сыр",
+     "тәмләткеч",
+     "макарон",
+     "он",
+     "борыч",
+     "сарымсак",
+     "аш пешерү",
+     "кыздыру",
+     "кисү",
+     "салу",
+     "кушу",
+     "болгату"
+    ],
+    "opening_meditation": "Choose ingredients from the shelf, then cut, add, mix and stir them at the stove.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_fruit_stall",
+    "number": 7,
+    "name": "Fruit stall",
+    "display_name": "Fruit stall",
+    "words": [
+     "җиләк-җимеш",
+     "җиләк",
+     "әфлисун",
+     "карбыз",
+     "кавын",
+     "йөзем",
+     "банан",
+     "лимон",
+     "сатып алу",
+     "ашап карау"
+    ],
+    "opening_meditation": "Choose fruit by shape and colour. Buy one piece, then taste it.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_table",
+    "number": 8,
+    "name": "Setting the table",
+    "display_name": "Setting the table",
+    "words": [
+     "кашык",
+     "пычак",
+     "чәнечке",
+     "тәлинкә",
+     "чынаяк",
+     "эчемлек",
+     "кофе",
+     "сок",
+     "газлы су",
+     "ашарга утыру",
+     "ашап алу"
+    ],
+    "opening_meditation": "Lay out five objects, pour a drink and sit down for a bite.",
     "closing_meditation": ""
    }
   ],
@@ -796,6 +1195,104 @@
      "күлмәк"
     ],
     "opening_meditation": "The postposition drill-room: everything is somewhere relative to the furniture. Sentence recipe: [place phrase] + [thing] + бар/юк — Өстәл астында сумка юк. Listen: Китап өстәл өстендә ята. (The book lies on the table.)",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_tasting",
+    "number": 3,
+    "name": "Tasting counter",
+    "display_name": "Tasting counter",
+    "words": [
+     "тозлы",
+     "баллы",
+     "ачы",
+     "әче",
+     "теләү",
+     "фикер",
+     "риза",
+     "каршы",
+     "килешү"
+    ],
+    "opening_meditation": "Imagine four samples. Describe each taste, decide what you want, then give your opinion.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_wardrobe",
+    "number": 4,
+    "name": "Open wardrobe",
+    "display_name": "Open wardrobe",
+    "words": [
+     "кием",
+     "чалбар",
+     "итәк",
+     "кофта",
+     "футболка",
+     "шорты",
+     "оек",
+     "туфли",
+     "сандали",
+     "итек",
+     "кию"
+    ],
+    "opening_meditation": "Choose an outfit, put it on and find a pair of shoes to match.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_seasons",
+    "number": 5,
+    "name": "Four seasons coat rack",
+    "display_name": "Four seasons coat rack",
+    "words": [
+     "җәйге",
+     "кышкы",
+     "язгы",
+     "көзге",
+     "куртка",
+     "пальто",
+     "тун",
+     "бияләй",
+     "шарф",
+     "бүрек",
+     "шапка",
+     "яулык"
+    ],
+    "opening_meditation": "Move through the four seasons, choosing a coat, a hat and accessories for each.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_fitting",
+    "number": 6,
+    "name": "Fitting room",
+    "display_name": "Fitting room",
+    "words": [
+     "уңайлы",
+     "уңайсыз",
+     "килешле",
+     "килешсез",
+     "зәвыклы",
+     "зәвыксыз",
+     "карау"
+    ],
+    "opening_meditation": "Try two outfits in the mirror. Compare comfort, fit and style in pairs.",
+    "closing_meditation": ""
+   },
+   {
+    "id": "st_swatches",
+    "number": 7,
+    "name": "Paint swatches",
+    "display_name": "Paint swatches",
+    "words": [
+     "төс",
+     "ачык",
+     "караңгы",
+     "зәңгәрсу",
+     "көрән",
+     "алсу",
+     "соры",
+     "шәмәхә",
+     "рәсем"
+    ],
+    "opening_meditation": "Lay the colour samples beside a drawing and sort them from light to dark.",
     "closing_meditation": ""
    }
   ],
