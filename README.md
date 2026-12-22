@@ -154,6 +154,22 @@ the one BashTat app** (user's choice, 2026-12-20): every Streamlit room has move
 it (PRs 66-77), with the Streamlit look. The Streamlit app still runs and stays until
 you decide to retire it.
 
+**BashTat on the web (claude.ai artifact):** https://claude.ai/artifact/SphZKsrzVT8x41VDXPYuMo
+is the same browser app (Bashkort, Tatar, Turkish and Russian Mind) with every clip and picture, for any phone or computer. Its version
+(`tools/artifact/VERSION`, V_1, V_1.1 ...) shows under the title. Build it with
+`python3 tools/build_artifact.py` (bumps the version; `--same` keeps it; needs ffmpeg and Pillow),
+then upload the folder with the artifact tool's `publish_files` (slug `d11d6b04-65ad-4720-8539-e897d5ec35fe`,
+at most 256 files and 64 MiB a call; the first call with mode `replace`). Differences from the PC app, on purpose:
+- One artifact version may hold at most 256 MiB and 512 files, so clips are re-encoded from 24 to 16 kbps mono
+  and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
+  and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`
+  (`tools/artifact/packs.js` serves both). The 🔁 alternate pictures (`.v1.jpg`) are left out.
+  The build stops within 8 MiB of the size limit or past 500 files (V_1: 168 files, 242 MiB).
+- Only files already in this public repo go in, and the build stops if a blocked name appears.
+- PC-only parts (saving words to the inbox folder, ▶ jobs, private texts, downloads) do not work there;
+  your progress stays in your own browser.
+- The page starts private; the owner makes it public with Share on its page.
+
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
 person) and spoken when tapped; 🧱 build a form from tiles (one tile is a wrong-harmony
