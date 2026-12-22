@@ -1,21 +1,22 @@
 {
  "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
  "counts": {
-  "nodes": 3391,
-  "edges": 6730,
+  "nodes": 3491,
+  "edges": 6982,
   "by_kind": {
    "at": 1397,
    "in": 178,
-   "perch": 861,
+   "perch": 1005,
    "rel": 906,
    "root": 5,
    "theme": 1787,
+   "translation": 108,
    "twin": 1596
   },
   "ocm_floor": {
-   "Bashkir": "178/348",
-   "Tatar": "498/538",
-   "Turkish": "613/623"
+   "Bashkir": "178/373",
+   "Tatar": "498/568",
+   "Turkish": "613/646"
   }
  },
  "nodes": [
@@ -932,6 +933,14 @@
    "palace": false
   },
   {
+   "id": "ba:баҡа",
+   "kind": "word",
+   "lang": "ba",
+   "text": "баҡа",
+   "gloss": "frog",
+   "palace": true
+  },
+  {
    "id": "ba:баҡса",
    "kind": "word",
    "lang": "ba",
@@ -1153,7 +1162,7 @@
    "lang": "ba",
    "text": "болан",
    "gloss": "elk",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:болат",
@@ -1210,6 +1219,14 @@
    "text": "борт",
    "gloss": "bee tree",
    "palace": false
+  },
+  {
+   "id": "ba:ботаҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ботаҡ",
+   "gloss": "branch",
+   "palace": true
   },
   {
    "id": "ba:боҙ",
@@ -1442,6 +1459,14 @@
    "text": "бәхет",
    "gloss": "happiness",
    "palace": false
+  },
+  {
+   "id": "ba:бәшмәк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "бәшмәк",
+   "gloss": "mushroom",
+   "palace": true
   },
   {
    "id": "ba:бөгөм",
@@ -2097,7 +2122,7 @@
    "lang": "ba",
    "text": "имән",
    "gloss": "oak",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:инглиз теле",
@@ -2266,6 +2291,14 @@
    "text": "ишетеү",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:ишкәк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ишкәк",
+   "gloss": "oar",
+   "palace": true
   },
   {
    "id": "ba:июль",
@@ -3060,6 +3093,14 @@
    "palace": false
   },
   {
+   "id": "ba:күбәләк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "күбәләк",
+   "gloss": "butterfly",
+   "palace": true
+  },
+  {
    "id": "ba:күгелйем",
    "kind": "word",
    "lang": "ba",
@@ -3144,8 +3185,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "күпер",
-   "gloss": "",
-   "palace": false
+   "gloss": "bridge",
+   "palace": true
   },
   {
    "id": "ba:күпме",
@@ -3232,8 +3273,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "кәмә",
-   "gloss": "",
-   "palace": false
+   "gloss": "boat",
+   "palace": true
   },
   {
    "id": "ba:кәр",
@@ -3796,6 +3837,14 @@
    "palace": false
   },
   {
+   "id": "ba:мүк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "мүк",
+   "gloss": "moss",
+   "palace": true
+  },
+  {
    "id": "ba:мәктәп",
    "kind": "word",
    "lang": "ba",
@@ -4162,6 +4211,14 @@
    "text": "отпуск",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:оя",
+   "kind": "word",
+   "lang": "ba",
+   "text": "оя",
+   "gloss": "nest",
+   "palace": true
   },
   {
    "id": "ba:оҙон",
@@ -4908,6 +4965,14 @@
    "palace": true
   },
   {
+   "id": "ba:сәтләүек",
+   "kind": "word",
+   "lang": "ba",
+   "text": "сәтләүек",
+   "gloss": "nut",
+   "palace": true
+  },
+  {
    "id": "ba:сәхнә",
    "kind": "word",
    "lang": "ba",
@@ -5001,7 +5066,7 @@
    "lang": "ba",
    "text": "тамсы",
    "gloss": "drop",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:тамыр",
@@ -5009,7 +5074,7 @@
    "lang": "ba",
    "text": "тамыр",
    "gloss": "root",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:танау",
@@ -5180,6 +5245,14 @@
    "palace": true
   },
   {
+   "id": "ba:тейен",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тейен",
+   "gloss": "squirrel",
+   "palace": true
+  },
+  {
    "id": "ba:тел",
    "kind": "word",
    "lang": "ba",
@@ -5250,6 +5323,14 @@
    "text": "тереклек һыуы",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:терпе",
+   "kind": "word",
+   "lang": "ba",
+   "text": "терпе",
+   "gloss": "hedgehog",
+   "palace": true
   },
   {
    "id": "ba:территория",
@@ -5564,6 +5645,14 @@
    "palace": false
   },
   {
+   "id": "ba:тулҡын",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тулҡын",
+   "gloss": "wave",
+   "palace": true
+  },
+  {
    "id": "ba:тулҡынлы",
    "kind": "word",
    "lang": "ba",
@@ -5876,6 +5965,14 @@
    "palace": true
   },
   {
+   "id": "ba:төлкө",
+   "kind": "word",
+   "lang": "ba",
+   "text": "төлкө",
+   "gloss": "fox",
+   "palace": true
+  },
+  {
    "id": "ba:төн",
    "kind": "word",
    "lang": "ba",
@@ -6154,6 +6251,14 @@
    "text": "ут яғыу",
    "gloss": "making fire",
    "palace": false
+  },
+  {
+   "id": "ba:утрау",
+   "kind": "word",
+   "lang": "ba",
+   "text": "утрау",
+   "gloss": "island",
+   "palace": true
   },
   {
    "id": "ba:утын",
@@ -6628,6 +6733,14 @@
    "palace": false
   },
   {
+   "id": "ba:шыршы",
+   "kind": "word",
+   "lang": "ba",
+   "text": "шыршы",
+   "gloss": "spruce",
+   "palace": true
+  },
+  {
    "id": "ba:шүлгән",
    "kind": "word",
    "lang": "ba",
@@ -7068,6 +7181,14 @@
    "palace": true
   },
   {
+   "id": "ba:яр",
+   "kind": "word",
+   "lang": "ba",
+   "text": "яр",
+   "gloss": "shore",
+   "palace": true
+  },
+  {
    "id": "ba:ярат-",
    "kind": "word",
    "lang": "ba",
@@ -7436,6 +7557,14 @@
    "palace": false
   },
   {
+   "id": "ba:ҡабыҡ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡабыҡ",
+   "gloss": "bark",
+   "palace": true
+  },
+  {
    "id": "ba:ҡаймаҡ",
    "kind": "word",
    "lang": "ba",
@@ -7537,7 +7666,7 @@
    "lang": "ba",
    "text": "ҡанат",
    "gloss": "wing",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:ҡанун",
@@ -8068,6 +8197,14 @@
    "palace": true
   },
   {
+   "id": "ba:ҡуян",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡуян",
+   "gloss": "hare",
+   "palace": true
+  },
+  {
    "id": "ba:ҡыйыулыҡ",
    "kind": "word",
    "lang": "ba",
@@ -8089,6 +8226,14 @@
    "lang": "ba",
    "text": "ҡымыҙ",
    "gloss": "kumys (fermented mare's milk)",
+   "palace": true
+  },
+  {
+   "id": "ba:ҡырмыҫҡа",
+   "kind": "word",
+   "lang": "ba",
+   "text": "ҡырмыҫҡа",
+   "gloss": "ant",
    "palace": true
   },
   {
@@ -10164,6 +10309,21 @@
    "text": "Уралтау: Урал батыр · The Ural range of the Ural-batyr epic"
   },
   {
+   "id": "perch:nature:grove",
+   "kind": "perch",
+   "text": "The birch grove"
+  },
+  {
+   "id": "perch:nature:island",
+   "kind": "perch",
+   "text": "The island crossing"
+  },
+  {
+   "id": "perch:nature:tracks",
+   "kind": "perch",
+   "text": "The meadow trail"
+  },
+  {
    "id": "perch:tatar:bolgar",
    "kind": "perch",
    "palace_id": "tatar",
@@ -10414,6 +10574,294 @@
    "kind": "root",
    "text": "S-L-M",
    "gloss": "peace, safety, wholeness (Arabic salām, salāma)"
+  },
+  {
+   "id": "ru:бабочка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "бабочка",
+   "gloss": "butterfly",
+   "palace": true
+  },
+  {
+   "id": "ru:белка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "белка",
+   "gloss": "squirrel",
+   "palace": true
+  },
+  {
+   "id": "ru:берег",
+   "kind": "word",
+   "lang": "ru",
+   "text": "берег",
+   "gloss": "shore",
+   "palace": true
+  },
+  {
+   "id": "ru:берёза",
+   "kind": "word",
+   "lang": "ru",
+   "text": "берёза",
+   "gloss": "birch",
+   "palace": true
+  },
+  {
+   "id": "ru:весло",
+   "kind": "word",
+   "lang": "ru",
+   "text": "весло",
+   "gloss": "oar",
+   "palace": true
+  },
+  {
+   "id": "ru:ветер",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ветер",
+   "gloss": "wind",
+   "palace": true
+  },
+  {
+   "id": "ru:ветка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ветка",
+   "gloss": "branch",
+   "palace": true
+  },
+  {
+   "id": "ru:волна",
+   "kind": "word",
+   "lang": "ru",
+   "text": "волна",
+   "gloss": "wave",
+   "palace": true
+  },
+  {
+   "id": "ru:гнездо",
+   "kind": "word",
+   "lang": "ru",
+   "text": "гнездо",
+   "gloss": "nest",
+   "palace": true
+  },
+  {
+   "id": "ru:гриб",
+   "kind": "word",
+   "lang": "ru",
+   "text": "гриб",
+   "gloss": "mushroom",
+   "palace": true
+  },
+  {
+   "id": "ru:дерево",
+   "kind": "word",
+   "lang": "ru",
+   "text": "дерево",
+   "gloss": "tree",
+   "palace": true
+  },
+  {
+   "id": "ru:дождь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "дождь",
+   "gloss": "rain",
+   "palace": true
+  },
+  {
+   "id": "ru:дуб",
+   "kind": "word",
+   "lang": "ru",
+   "text": "дуб",
+   "gloss": "oak",
+   "palace": true
+  },
+  {
+   "id": "ru:ель",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ель",
+   "gloss": "spruce",
+   "palace": true
+  },
+  {
+   "id": "ru:заяц",
+   "kind": "word",
+   "lang": "ru",
+   "text": "заяц",
+   "gloss": "hare",
+   "palace": true
+  },
+  {
+   "id": "ru:змея",
+   "kind": "word",
+   "lang": "ru",
+   "text": "змея",
+   "gloss": "snake",
+   "palace": true
+  },
+  {
+   "id": "ru:камень",
+   "kind": "word",
+   "lang": "ru",
+   "text": "камень",
+   "gloss": "stone",
+   "palace": true
+  },
+  {
+   "id": "ru:капля",
+   "kind": "word",
+   "lang": "ru",
+   "text": "капля",
+   "gloss": "drop",
+   "palace": true
+  },
+  {
+   "id": "ru:кора",
+   "kind": "word",
+   "lang": "ru",
+   "text": "кора",
+   "gloss": "bark",
+   "palace": true
+  },
+  {
+   "id": "ru:корень",
+   "kind": "word",
+   "lang": "ru",
+   "text": "корень",
+   "gloss": "root",
+   "palace": true
+  },
+  {
+   "id": "ru:крыло",
+   "kind": "word",
+   "lang": "ru",
+   "text": "крыло",
+   "gloss": "wing",
+   "palace": true
+  },
+  {
+   "id": "ru:лес",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лес",
+   "gloss": "forest",
+   "palace": true
+  },
+  {
+   "id": "ru:лиса",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лиса",
+   "gloss": "fox",
+   "palace": true
+  },
+  {
+   "id": "ru:лист",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лист",
+   "gloss": "leaf",
+   "palace": true
+  },
+  {
+   "id": "ru:лодка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лодка",
+   "gloss": "boat",
+   "palace": true
+  },
+  {
+   "id": "ru:лягушка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лягушка",
+   "gloss": "frog",
+   "palace": true
+  },
+  {
+   "id": "ru:медведь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "медведь",
+   "gloss": "bear",
+   "palace": true
+  },
+  {
+   "id": "ru:мост",
+   "kind": "word",
+   "lang": "ru",
+   "text": "мост",
+   "gloss": "bridge",
+   "palace": true
+  },
+  {
+   "id": "ru:мох",
+   "kind": "word",
+   "lang": "ru",
+   "text": "мох",
+   "gloss": "moss",
+   "palace": true
+  },
+  {
+   "id": "ru:муравей",
+   "kind": "word",
+   "lang": "ru",
+   "text": "муравей",
+   "gloss": "ant",
+   "palace": true
+  },
+  {
+   "id": "ru:облако",
+   "kind": "word",
+   "lang": "ru",
+   "text": "облако",
+   "gloss": "cloud",
+   "palace": true
+  },
+  {
+   "id": "ru:озеро",
+   "kind": "word",
+   "lang": "ru",
+   "text": "озеро",
+   "gloss": "lake",
+   "palace": true
+  },
+  {
+   "id": "ru:олень",
+   "kind": "word",
+   "lang": "ru",
+   "text": "олень",
+   "gloss": "deer",
+   "palace": true
+  },
+  {
+   "id": "ru:орех",
+   "kind": "word",
+   "lang": "ru",
+   "text": "орех",
+   "gloss": "nut",
+   "palace": true
+  },
+  {
+   "id": "ru:остров",
+   "kind": "word",
+   "lang": "ru",
+   "text": "остров",
+   "gloss": "island",
+   "palace": true
+  },
+  {
+   "id": "ru:ёж",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ёж",
+   "gloss": "hedgehog",
+   "palace": true
   },
   {
    "id": "st:bashkir:Beloretsk:4",
@@ -11186,6 +11634,14 @@
    "palace": false
   },
   {
+   "id": "tr:ada",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ada",
+   "gloss": "island",
+   "palace": true
+  },
+  {
    "id": "tr:af",
    "kind": "word",
    "lang": "tr",
@@ -11536,6 +11992,14 @@
    "text": "ayna",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:ayı",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ayı",
+   "gloss": "bear",
+   "palace": true
   },
   {
    "id": "tr:aziz",
@@ -12167,6 +12631,14 @@
    "lang": "tr",
    "text": "dakika",
    "gloss": "minute",
+   "palace": true
+  },
+  {
+   "id": "tr:dal",
+   "kind": "word",
+   "lang": "tr",
+   "text": "dal",
+   "gloss": "branch",
    "palace": true
   },
   {
@@ -12994,6 +13466,14 @@
    "palace": false
   },
   {
+   "id": "tr:geyik",
+   "kind": "word",
+   "lang": "tr",
+   "text": "geyik",
+   "gloss": "deer",
+   "palace": true
+  },
+  {
    "id": "tr:geç",
    "kind": "word",
    "lang": "tr",
@@ -13642,6 +14122,14 @@
    "palace": true
   },
   {
+   "id": "tr:huş",
+   "kind": "word",
+   "lang": "tr",
+   "text": "huş",
+   "gloss": "birch",
+   "palace": true
+  },
+  {
    "id": "tr:höyük",
    "kind": "word",
    "lang": "tr",
@@ -13954,6 +14442,22 @@
    "palace": true
   },
   {
+   "id": "tr:kabuk",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kabuk",
+   "gloss": "bark",
+   "palace": true
+  },
+  {
+   "id": "tr:kabuklu yemiş",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kabuklu yemiş",
+   "gloss": "nut",
+   "palace": true
+  },
+  {
    "id": "tr:kadim",
    "kind": "word",
    "lang": "tr",
@@ -14074,6 +14578,14 @@
    "palace": true
   },
   {
+   "id": "tr:kanat",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kanat",
+   "gloss": "wing",
+   "palace": true
+  },
+  {
    "id": "tr:kandil",
    "kind": "word",
    "lang": "tr",
@@ -14104,6 +14616,14 @@
    "text": "kara",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:kara yosunu",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kara yosunu",
+   "gloss": "moss",
+   "palace": true
   },
   {
    "id": "tr:karala",
@@ -14160,6 +14680,14 @@
    "text": "kart",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:karınca",
+   "kind": "word",
+   "lang": "tr",
+   "text": "karınca",
+   "gloss": "ant",
+   "palace": true
   },
   {
    "id": "tr:karşı",
@@ -14442,6 +14970,14 @@
    "palace": true
   },
   {
+   "id": "tr:kirpi",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kirpi",
+   "gloss": "hedgehog",
+   "palace": true
+  },
+  {
    "id": "tr:kirpik",
    "kind": "word",
    "lang": "tr",
@@ -14618,6 +15154,14 @@
    "palace": true
   },
   {
+   "id": "tr:kurbağa",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kurbağa",
+   "gloss": "frog",
+   "palace": true
+  },
+  {
    "id": "tr:kurt",
    "kind": "word",
    "lang": "tr",
@@ -14655,6 +15199,14 @@
    "lang": "tr",
    "text": "kuş",
    "gloss": "bird",
+   "palace": true
+  },
+  {
+   "id": "tr:kök",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kök",
+   "gloss": "root",
    "palace": true
   },
   {
@@ -14711,6 +15263,14 @@
    "lang": "tr",
    "text": "külah",
    "gloss": "felt hat of the dervish",
+   "palace": true
+  },
+  {
+   "id": "tr:kürek",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kürek",
+   "gloss": "oar",
    "palace": true
   },
   {
@@ -14842,6 +15402,14 @@
    "palace": true
   },
   {
+   "id": "tr:ladin",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ladin",
+   "gloss": "spruce",
+   "palace": true
+  },
+  {
    "id": "tr:lahana",
    "kind": "word",
    "lang": "tr",
@@ -14954,6 +15522,14 @@
    "palace": false
   },
   {
+   "id": "tr:mantar",
+   "kind": "word",
+   "lang": "tr",
+   "text": "mantar",
+   "gloss": "mushroom",
+   "palace": true
+  },
+  {
    "id": "tr:mart",
    "kind": "word",
    "lang": "tr",
@@ -15063,6 +15639,14 @@
    "lang": "tr",
    "text": "meydan",
    "gloss": "square (in a town)",
+   "palace": true
+  },
+  {
+   "id": "tr:meşe",
+   "kind": "word",
+   "lang": "tr",
+   "text": "meşe",
+   "gloss": "oak",
    "palace": true
   },
   {
@@ -16122,6 +16706,14 @@
    "palace": true
   },
   {
+   "id": "tr:sincap",
+   "kind": "word",
+   "lang": "tr",
+   "text": "sincap",
+   "gloss": "squirrel",
+   "palace": true
+  },
+  {
    "id": "tr:sis",
    "kind": "word",
    "lang": "tr",
@@ -16442,6 +17034,14 @@
    "palace": true
   },
   {
+   "id": "tr:tavşan",
+   "kind": "word",
+   "lang": "tr",
+   "text": "tavşan",
+   "gloss": "hare",
+   "palace": true
+  },
+  {
    "id": "tr:taze",
    "kind": "word",
    "lang": "tr",
@@ -16567,6 +17167,14 @@
    "lang": "tr",
    "text": "teşekkür ederim",
    "gloss": "thank you",
+   "palace": true
+  },
+  {
+   "id": "tr:tilki",
+   "kind": "word",
+   "lang": "tr",
+   "text": "tilki",
+   "gloss": "fox",
    "palace": true
   },
   {
@@ -16834,6 +17442,14 @@
    "palace": true
   },
   {
+   "id": "tr:yaprak",
+   "kind": "word",
+   "lang": "tr",
+   "text": "yaprak",
+   "gloss": "leaf",
+   "palace": true
+  },
+  {
    "id": "tr:yardım",
    "kind": "word",
    "lang": "tr",
@@ -17090,6 +17706,14 @@
    "palace": true
   },
   {
+   "id": "tr:yuva",
+   "kind": "word",
+   "lang": "tr",
+   "text": "yuva",
+   "gloss": "nest",
+   "palace": true
+  },
+  {
    "id": "tr:yön",
    "kind": "word",
    "lang": "tr",
@@ -17183,6 +17807,14 @@
    "lang": "tr",
    "text": "yıl",
    "gloss": "year",
+   "palace": true
+  },
+  {
+   "id": "tr:yılan",
+   "kind": "word",
+   "lang": "tr",
+   "text": "yılan",
+   "gloss": "snake",
    "palace": true
   },
   {
@@ -18318,8 +18950,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "аю",
-   "gloss": "",
-   "palace": false
+   "gloss": "bear",
+   "palace": true
   },
   {
    "id": "tt:аяк",
@@ -18400,6 +19032,14 @@
    "text": "байрак",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:бака",
+   "kind": "word",
+   "lang": "tt",
+   "text": "бака",
+   "gloss": "frog",
+   "palace": true
   },
   {
    "id": "tt:бакча",
@@ -18866,6 +19506,14 @@
    "palace": false
   },
   {
+   "id": "tt:болан",
+   "kind": "word",
+   "lang": "tt",
+   "text": "болан",
+   "gloss": "deer",
+   "palace": true
+  },
+  {
    "id": "tt:болгану",
    "kind": "word",
    "lang": "tt",
@@ -18886,8 +19534,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "болыт",
-   "gloss": "",
-   "palace": false
+   "gloss": "cloud",
+   "palace": true
   },
   {
    "id": "tt:борчылу",
@@ -18911,6 +19559,14 @@
    "lang": "tt",
    "text": "борыч",
    "gloss": "pepper",
+   "palace": true
+  },
+  {
+   "id": "tt:ботак",
+   "kind": "word",
+   "lang": "tt",
+   "text": "ботак",
+   "gloss": "branch",
    "palace": true
   },
   {
@@ -19466,6 +20122,14 @@
    "palace": false
   },
   {
+   "id": "tt:гөмбә",
+   "kind": "word",
+   "lang": "tt",
+   "text": "гөмбә",
+   "gloss": "mushroom",
+   "palace": true
+  },
+  {
    "id": "tt:гөмбәз",
    "kind": "word",
    "lang": "tt",
@@ -19590,8 +20254,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "дулкын",
-   "gloss": "",
-   "palace": false
+   "gloss": "wave",
+   "palace": true
   },
   {
    "id": "tt:дулкынлы",
@@ -19782,8 +20446,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "елан",
-   "gloss": "",
-   "palace": false
+   "gloss": "snake",
+   "palace": true
   },
   {
    "id": "tt:елап җибәрү",
@@ -20015,6 +20679,14 @@
    "lang": "tt",
    "text": "имтихан",
    "gloss": "exam",
+   "palace": true
+  },
+  {
+   "id": "tt:имән",
+   "kind": "word",
+   "lang": "tt",
+   "text": "имән",
+   "gloss": "oak",
    "palace": true
   },
   {
@@ -20250,6 +20922,14 @@
    "palace": true
   },
   {
+   "id": "tt:ишкәк",
+   "kind": "word",
+   "lang": "tt",
+   "text": "ишкәк",
+   "gloss": "oar",
+   "palace": true
+  },
+  {
    "id": "tt:ишәк",
    "kind": "word",
    "lang": "tt",
@@ -20474,6 +21154,14 @@
    "palace": false
   },
   {
+   "id": "tt:кабык",
+   "kind": "word",
+   "lang": "tt",
+   "text": "кабык",
+   "gloss": "bark",
+   "palace": true
+  },
+  {
    "id": "tt:кавын",
    "kind": "word",
    "lang": "tt",
@@ -20518,8 +21206,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "каен",
-   "gloss": "",
-   "palace": false
+   "gloss": "birch",
+   "palace": true
   },
   {
    "id": "tt:казан",
@@ -20671,6 +21359,14 @@
    "lang": "tt",
    "text": "каләм",
    "gloss": "pen, pencil",
+   "palace": true
+  },
+  {
+   "id": "tt:канат",
+   "kind": "word",
+   "lang": "tt",
+   "text": "канат",
+   "gloss": "wing",
    "palace": true
   },
   {
@@ -20935,6 +21631,14 @@
    "lang": "tt",
    "text": "кереп килү",
    "gloss": "drop in, come by",
+   "palace": true
+  },
+  {
+   "id": "tt:керпе",
+   "kind": "word",
+   "lang": "tt",
+   "text": "керпе",
+   "gloss": "hedgehog",
    "palace": true
   },
   {
@@ -21498,6 +22202,14 @@
    "palace": true
   },
   {
+   "id": "tt:куян",
+   "kind": "word",
+   "lang": "tt",
+   "text": "куян",
+   "gloss": "hare",
+   "palace": true
+  },
+  {
    "id": "tt:куәт",
    "kind": "word",
    "lang": "tt",
@@ -21578,6 +22290,14 @@
    "palace": false
   },
   {
+   "id": "tt:кырмыска",
+   "kind": "word",
+   "lang": "tt",
+   "text": "кырмыска",
+   "gloss": "ant",
+   "palace": true
+  },
+  {
    "id": "tt:кырык",
    "kind": "word",
    "lang": "tt",
@@ -21654,8 +22374,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "күбәләк",
-   "gloss": "",
-   "palace": false
+   "gloss": "butterfly",
+   "palace": true
   },
   {
    "id": "tt:күгәрчен",
@@ -22282,6 +23002,14 @@
    "palace": true
   },
   {
+   "id": "tt:мүк",
+   "kind": "word",
+   "lang": "tt",
+   "text": "мүк",
+   "gloss": "moss",
+   "palace": true
+  },
+  {
    "id": "tt:мәгарә",
    "kind": "word",
    "lang": "tt",
@@ -22647,6 +23375,14 @@
    "lang": "tt",
    "text": "очу",
    "gloss": "fly",
+   "palace": true
+  },
+  {
+   "id": "tt:оя",
+   "kind": "word",
+   "lang": "tt",
+   "text": "оя",
+   "gloss": "nest",
    "palace": true
   },
   {
@@ -23570,6 +24306,22 @@
    "palace": false
   },
   {
+   "id": "tt:тамчы",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тамчы",
+   "gloss": "drop",
+   "palace": true
+  },
+  {
+   "id": "tt:тамыр",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тамыр",
+   "gloss": "root",
+   "palace": true
+  },
+  {
    "id": "tt:танышу",
    "kind": "word",
    "lang": "tt",
@@ -23727,6 +24479,14 @@
    "lang": "tt",
    "text": "теш",
    "gloss": "tooth",
+   "palace": true
+  },
+  {
+   "id": "tt:тиен",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тиен",
+   "gloss": "squirrel",
    "palace": true
   },
   {
@@ -24170,6 +24930,14 @@
    "palace": false
   },
   {
+   "id": "tt:төлке",
+   "kind": "word",
+   "lang": "tt",
+   "text": "төлке",
+   "gloss": "fox",
+   "palace": true
+  },
+  {
    "id": "tt:төн",
    "kind": "word",
    "lang": "tt",
@@ -24392,6 +25160,14 @@
    "text": "ут",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:утрау",
+   "kind": "word",
+   "lang": "tt",
+   "text": "утрау",
+   "gloss": "island",
+   "palace": true
   },
   {
    "id": "tt:утыз",
@@ -24786,6 +25562,14 @@
    "palace": false
   },
   {
+   "id": "tt:чикләвек",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чикләвек",
+   "gloss": "nut",
+   "palace": true
+  },
+  {
    "id": "tt:чират",
    "kind": "word",
    "lang": "tt",
@@ -24880,6 +25664,14 @@
    "text": "чынбарлык",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:чыршы",
+   "kind": "word",
+   "lang": "tt",
+   "text": "чыршы",
+   "gloss": "spruce",
+   "palace": true
   },
   {
    "id": "tt:чүкеч",
@@ -25486,8 +26278,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "яр",
-   "gloss": "",
-   "palace": false
+   "gloss": "shore",
+   "palace": true
   },
   {
    "id": "tt:ярату",
@@ -25566,8 +26358,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "яфрак",
-   "gloss": "",
-   "palace": false
+   "gloss": "leaf",
+   "palace": true
   },
   {
    "id": "tt:яхшы",
@@ -25646,8 +26438,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "яңгыр",
-   "gloss": "",
-   "palace": false
+   "gloss": "rain",
+   "palace": true
   },
   {
    "id": "tt:яһүд",
@@ -25710,8 +26502,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "җил",
-   "gloss": "",
-   "palace": false
+   "gloss": "wind",
+   "palace": true
   },
   {
    "id": "tt:җилкә",
@@ -34133,6 +34925,12 @@
    "room": "path"
   },
   {
+   "a": "ba:айыу",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "ba:ат",
    "b": "perch:bashkir:shulgan_cave",
    "kind": "perch",
@@ -34179,6 +34977,12 @@
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:ағас",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "ba:аҡ",
@@ -34233,6 +35037,12 @@
    "b": "perch:bashkir:yamantau_uraltau",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:баҡа",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ba:баҡса",
@@ -34325,6 +35135,12 @@
    "room": "eagle"
   },
   {
+   "a": "ba:болан",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "ba:болот",
    "b": "perch:bashkir:bizhbulyak_tirma",
    "kind": "perch",
@@ -34349,6 +35165,18 @@
    "room": "eagle"
   },
   {
+   "a": "ba:болот",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:ботаҡ",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "ba:боҙ",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
@@ -34359,6 +35187,12 @@
    "b": "perch:bashkir:yaman_summit",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "ba:бәшмәк",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "ba:дәрес",
@@ -34385,6 +35219,12 @@
    "room": "heart"
   },
   {
+   "a": "ba:ел",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "ba:ер",
    "b": "perch:bashkir:shihan_toratau",
    "kind": "perch",
@@ -34401,6 +35241,12 @@
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "ba:имән",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "ba:иркенлек",
@@ -34445,6 +35291,12 @@
    "room": "gate"
   },
   {
+   "a": "ba:ишкәк",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "ba:йондоҙ",
    "b": "perch:bashkir:shulgan_cave",
    "kind": "perch",
@@ -34461,6 +35313,12 @@
    "b": "perch:bashkir:yamantau_uraltau",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:йылан",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ba:йылға",
@@ -34559,6 +35417,12 @@
    "room": "heart"
   },
   {
+   "a": "ba:күбәләк",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ba:күк",
    "b": "perch:bashkir:belorets_iremel",
    "kind": "perch",
@@ -34601,8 +35465,26 @@
    "room": "heart"
   },
   {
+   "a": "ba:күл",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "ba:күлдәк",
    "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:күпер",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:кәмә",
+   "b": "perch:nature:island",
    "kind": "perch",
    "room": "path"
   },
@@ -34643,8 +35525,20 @@
    "room": "heart"
   },
   {
+   "a": "ba:мүк",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ba:мәрйен",
    "b": "perch:bashkir:ufa_museum_silver",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:оя",
+   "b": "perch:nature:tracks",
    "kind": "perch",
    "room": "heart"
   },
@@ -34697,6 +35591,12 @@
    "room": "gate"
   },
   {
+   "a": "ba:сәтләүек",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "ba:сәхнә",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
@@ -34707,6 +35607,18 @@
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ba:тамсы",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:тамыр",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:тау",
@@ -34817,6 +35729,12 @@
    "room": "path"
   },
   {
+   "a": "ba:таш",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:таяҡ",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
@@ -34829,10 +35747,22 @@
    "room": "path"
   },
   {
+   "a": "ba:тейен",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "ba:тел",
    "b": "perch:bashkir:ufa_bsu",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:терпе",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:тимер",
@@ -34851,6 +35781,12 @@
    "b": "perch:bashkir:yaman_summit",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:тулҡын",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:тыныслыҡ",
@@ -34955,6 +35891,12 @@
    "room": "gate"
   },
   {
+   "a": "ba:төлкө",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "ba:уйын",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
@@ -35015,6 +35957,12 @@
    "room": "eagle"
   },
   {
+   "a": "ba:урман",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "ba:усаҡ",
    "b": "perch:bashkir:bizhbulyak_tirma",
    "kind": "perch",
@@ -35037,6 +35985,12 @@
    "b": "perch:bashkir:yamantau_uraltau",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ba:утрау",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "ba:уҡытыусы",
@@ -35093,6 +36047,12 @@
    "room": "close"
   },
   {
+   "a": "ba:шыршы",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "ba:шәм",
    "b": "perch:bashkir:shulgan_cave",
    "kind": "perch",
@@ -35123,6 +36083,12 @@
    "room": "eagle"
   },
   {
+   "a": "ba:ямғыр",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ba:япраҡ",
    "b": "perch:bashkir:shihan_toratau",
    "kind": "perch",
@@ -35147,6 +36113,18 @@
    "room": "close"
   },
   {
+   "a": "ba:япраҡ",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:яр",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "ba:ярыш",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
@@ -35159,10 +36137,22 @@
    "room": "heart"
   },
   {
+   "a": "ba:ҡабыҡ",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:ҡайын",
    "b": "perch:bashkir:yaman_reserve",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:ҡайын",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "ba:ҡала",
@@ -35205,6 +36195,12 @@
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "ba:ҡанат",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:ҡар",
@@ -35399,6 +36395,12 @@
    "room": "gate"
   },
   {
+   "a": "ba:ҡуян",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "ba:ҡылыс",
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
@@ -35413,6 +36415,12 @@
   {
    "a": "ba:ҡымыҙ",
    "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡырмыҫҡа",
+   "b": "perch:nature:tracks",
    "kind": "perch",
    "room": "close"
   },
@@ -35579,6 +36587,228 @@
    "room": "close"
   },
   {
+   "a": "ru:бабочка",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ru:белка",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ru:берег",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ru:берёза",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ru:весло",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ru:ветер",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ru:ветка",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ru:волна",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ru:гнездо",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ru:гриб",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ru:дерево",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ru:дождь",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ru:дуб",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ru:ель",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ru:заяц",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ru:змея",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ru:камень",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ru:капля",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ru:кора",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ru:корень",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ru:крыло",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ru:лес",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ru:лиса",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ru:лист",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ru:лодка",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ru:лягушка",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ru:медведь",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ru:мост",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ru:мох",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ru:муравей",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ru:облако",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ru:озеро",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ru:олень",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ru:орех",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ru:остров",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ru:ёж",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:ada",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "tr:anı",
    "b": "perch:turkish:batman_hasankeyf",
    "kind": "perch",
@@ -35667,6 +36897,18 @@
    "b": "perch:turkish:sinop_fortress_prison",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tr:ayı",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:ağaç",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "tr:ağaç",
@@ -35946,6 +37188,12 @@
   },
   {
    "a": "tr:bulut",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:bulut",
    "b": "perch:turkish:agri_dagi",
    "kind": "perch",
    "room": "eagle"
@@ -35991,6 +37239,24 @@
    "b": "perch:turkish:istanbul_kahvehane",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tr:dal",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:dalga",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:damla",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tr:damla",
@@ -36503,6 +37769,12 @@
    "room": "gate"
   },
   {
+   "a": "tr:geyik",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "tr:gökyüzü",
    "b": "perch:turkish:agri_dagi",
    "kind": "perch",
@@ -36537,6 +37809,12 @@
    "b": "perch:turkish:troy",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "tr:göl",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "tr:göl",
@@ -36695,6 +37973,12 @@
    "room": "lookout"
   },
   {
+   "a": "tr:huş",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tr:höyük",
    "b": "perch:turkish:konya_catalhoyuk",
    "kind": "perch",
@@ -36729,6 +38013,18 @@
    "b": "perch:turkish:konya_kilim",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tr:kabuk",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kabuklu yemiş",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "tr:kahve",
@@ -36775,6 +38071,12 @@
   {
    "a": "tr:kalıntı",
    "b": "perch:turkish:troy",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:kanat",
+   "b": "perch:nature:tracks",
    "kind": "perch",
    "room": "heart"
   },
@@ -36929,10 +38231,22 @@
    "room": "gate"
   },
   {
+   "a": "tr:kara yosunu",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "tr:karo",
    "b": "perch:turkish:bursa_iznik",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "tr:karınca",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tr:katedral",
@@ -36966,6 +38280,12 @@
   },
   {
    "a": "tr:kayık",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kayık",
    "b": "perch:turkish:batman_hasankeyf",
    "kind": "perch",
    "room": "path"
@@ -36975,6 +38295,12 @@
    "b": "perch:turkish:sinop_harbour",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tr:kelebek",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tr:kemer",
@@ -37017,6 +38343,12 @@
    "b": "perch:turkish:trabzon_ayasofya",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "tr:kirpi",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tr:kitap",
@@ -37133,10 +38465,28 @@
    "room": "heart"
   },
   {
+   "a": "tr:kurbağa",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "tr:kuş",
    "b": "perch:turkish:trabzon_sumela",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tr:kök",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:köprü",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "tr:köprü",
@@ -37193,6 +38543,24 @@
    "room": "eagle"
   },
   {
+   "a": "tr:kürek",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tr:kıyı",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tr:ladin",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "tr:lale",
    "b": "perch:turkish:bursa_iznik",
    "kind": "perch",
@@ -37221,6 +38589,12 @@
    "b": "perch:turkish:trabzon_sumela",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tr:mantar",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tr:martı",
@@ -37307,6 +38681,12 @@
    "room": "gate"
   },
   {
+   "a": "tr:meşe",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tr:mihrap",
    "b": "perch:turkish:istanbul_suleymaniye",
    "kind": "perch",
@@ -37389,6 +38769,12 @@
    "b": "perch:turkish:kazan_otag",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tr:orman",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "tr:orman",
@@ -37524,6 +38910,12 @@
   },
   {
    "a": "tr:rüzgâr",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:rüzgâr",
    "b": "perch:turkish:agri_dagi",
    "kind": "perch",
    "room": "path"
@@ -37599,6 +38991,12 @@
    "b": "perch:turkish:istanbul_historic",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "tr:sincap",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tr:sohbet",
@@ -37787,6 +39185,18 @@
    "room": "path"
   },
   {
+   "a": "tr:tavşan",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tr:taş",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "tr:taş",
    "b": "perch:turkish:agri_dagi",
    "kind": "perch",
@@ -37907,6 +39317,12 @@
    "room": "heart"
   },
   {
+   "a": "tr:tilki",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tr:tiyatro",
    "b": "perch:turkish:duzce_konuralp",
    "kind": "perch",
@@ -37937,6 +39353,12 @@
    "room": "path"
   },
   {
+   "a": "tr:yaprak",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "tr:yardım",
    "b": "perch:turkish:kocaeli_1999",
    "kind": "perch",
@@ -37965,6 +39387,12 @@
    "b": "perch:turkish:ankara_haci_bayram",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tr:yağmur",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tr:yol",
@@ -38015,6 +39443,12 @@
    "room": "path"
   },
   {
+   "a": "tr:yuva",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "tr:yün",
    "b": "perch:turkish:kazan_otag",
    "kind": "perch",
@@ -38025,6 +39459,12 @@
    "b": "perch:turkish:konya_kilim",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tr:yılan",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "tr:zirve",
@@ -38352,6 +39792,12 @@
   },
   {
    "a": "tt:агач",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:агач",
    "b": "perch:tatar:bolgar",
    "kind": "perch",
    "room": "path"
@@ -38429,10 +39875,22 @@
    "room": "eagle"
   },
   {
+   "a": "tt:аю",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tt:багана",
    "b": "perch:tatar:sabantuy_field",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "tt:бака",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "tt:бакча",
@@ -38457,6 +39915,24 @@
    "b": "perch:tatar:tukay_shurale",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "tt:болан",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:болыт",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:ботак",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tt:буяу",
@@ -38507,14 +39983,32 @@
    "room": "heart"
   },
   {
+   "a": "tt:гөмбә",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "tt:дога",
    "b": "perch:tatar:kazan_tubatay",
    "kind": "perch",
    "room": "path"
   },
   {
+   "a": "tt:дулкын",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "tt:дус",
    "b": "perch:tatar:kazan_tubatay",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:елан",
+   "b": "perch:nature:tracks",
    "kind": "perch",
    "room": "lookout"
   },
@@ -38547,6 +40041,12 @@
    "b": "perch:tatar:yelabuga_fort",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "tt:имән",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "tt:инә",
@@ -38585,6 +40085,12 @@
    "room": "gate"
   },
   {
+   "a": "tt:ишкәк",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "tt:йомырка",
    "b": "perch:tatar:sabantuy_field",
    "kind": "perch",
@@ -38601,6 +40107,18 @@
    "b": "perch:tatar:sabantuy_field",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tt:кабык",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:каен",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "tt:кала",
@@ -38651,6 +40169,12 @@
    "room": "close"
   },
   {
+   "a": "tt:канат",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "tt:капка",
    "b": "perch:tatar:bolgar",
    "kind": "perch",
@@ -38685,6 +40209,12 @@
    "b": "perch:tatar:sabantuy_field",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tt:керпе",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tt:кибет",
@@ -38831,10 +40361,28 @@
    "room": "close"
   },
   {
+   "a": "tt:куян",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:кырмыска",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "tt:кыстыбый",
    "b": "perch:tatar:kazan_tubatay",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tt:күбәләк",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tt:күк",
@@ -38856,6 +40404,12 @@
   },
   {
    "a": "tt:күл",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:күл",
    "b": "perch:tatar:kazan_old_quarter",
    "kind": "perch",
    "room": "eagle"
@@ -38863,6 +40417,12 @@
   {
    "a": "tt:күн",
    "b": "perch:tatar:kazan_ichigi",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "tt:күпер",
+   "b": "perch:nature:island",
    "kind": "perch",
    "room": "gate"
   },
@@ -38883,6 +40443,12 @@
    "b": "perch:tatar:kazan_shamail",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "tt:көймә",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tt:көймә",
@@ -38927,6 +40493,12 @@
    "room": "lookout"
   },
   {
+   "a": "tt:мүк",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "tt:мәчет",
    "b": "perch:tatar:bolgar",
    "kind": "perch",
@@ -38951,6 +40523,12 @@
    "room": "path"
   },
   {
+   "a": "tt:оя",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "tt:су",
    "b": "perch:tatar:kazan_tubatay",
    "kind": "perch",
@@ -38965,6 +40543,18 @@
   {
    "a": "tt:су",
    "b": "perch:tatar:yelabuga_fort",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:тамчы",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:тамыр",
+   "b": "perch:nature:grove",
    "kind": "perch",
    "room": "heart"
   },
@@ -38988,6 +40578,12 @@
   },
   {
    "a": "tt:таш",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:таш",
    "b": "perch:tatar:bolgar",
    "kind": "perch",
    "room": "gate"
@@ -39009,6 +40605,12 @@
    "b": "perch:tatar:yelabuga_fort",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tt:тиен",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tt:тынычлык",
@@ -39077,6 +40679,12 @@
    "room": "close"
   },
   {
+   "a": "tt:төлке",
+   "b": "perch:nature:tracks",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tt:төс",
    "b": "perch:tatar:kazan_ichigi",
    "kind": "perch",
@@ -39132,6 +40740,12 @@
   },
   {
    "a": "tt:урман",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "tt:урман",
    "b": "perch:tatar:tukay_shurale",
    "kind": "perch",
    "room": "eagle"
@@ -39141,6 +40755,12 @@
    "b": "perch:tatar:yelabuga_fort",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tt:утрау",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "tt:утын",
@@ -39179,10 +40799,22 @@
    "room": "gate"
   },
   {
+   "a": "tt:чикләвек",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "tt:чират",
    "b": "perch:tatar:kazan_tubatay",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tt:чыршы",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tt:чәй",
@@ -39245,10 +40877,28 @@
    "room": "lookout"
   },
   {
+   "a": "tt:яр",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tt:ярыш",
    "b": "perch:tatar:sabantuy_field",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tt:яфрак",
+   "b": "perch:nature:grove",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:яңгыр",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tt:җен",
@@ -39261,6 +40911,12 @@
    "b": "perch:tatar:kazan_ichigi",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tt:җил",
+   "b": "perch:nature:island",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "tt:җыр",
@@ -55479,6 +57135,762 @@
    "b": "ocm:592",
    "kind": "theme",
    "via": "station Description 2 · Inside the House"
+  },
+  {
+   "a": "ru:бабочка",
+   "b": "ba:күбәләк",
+   "kind": "translation",
+   "via": "butterfly",
+   "source": "Nature walk · butterfly"
+  },
+  {
+   "a": "ru:бабочка",
+   "b": "tr:kelebek",
+   "kind": "translation",
+   "via": "butterfly",
+   "source": "Nature walk · butterfly"
+  },
+  {
+   "a": "ru:бабочка",
+   "b": "tt:күбәләк",
+   "kind": "translation",
+   "via": "butterfly",
+   "source": "Nature walk · butterfly"
+  },
+  {
+   "a": "ru:белка",
+   "b": "ba:тейен",
+   "kind": "translation",
+   "via": "squirrel",
+   "source": "Nature walk · squirrel"
+  },
+  {
+   "a": "ru:белка",
+   "b": "tr:sincap",
+   "kind": "translation",
+   "via": "squirrel",
+   "source": "Nature walk · squirrel"
+  },
+  {
+   "a": "ru:белка",
+   "b": "tt:тиен",
+   "kind": "translation",
+   "via": "squirrel",
+   "source": "Nature walk · squirrel"
+  },
+  {
+   "a": "ru:берег",
+   "b": "ba:яр",
+   "kind": "translation",
+   "via": "shore",
+   "source": "Nature walk · shore"
+  },
+  {
+   "a": "ru:берег",
+   "b": "tr:kıyı",
+   "kind": "translation",
+   "via": "shore",
+   "source": "Nature walk · shore"
+  },
+  {
+   "a": "ru:берег",
+   "b": "tt:яр",
+   "kind": "translation",
+   "via": "shore",
+   "source": "Nature walk · shore"
+  },
+  {
+   "a": "ru:берёза",
+   "b": "ba:ҡайын",
+   "kind": "translation",
+   "via": "birch",
+   "source": "Nature walk · birch"
+  },
+  {
+   "a": "ru:берёза",
+   "b": "tr:huş",
+   "kind": "translation",
+   "via": "birch",
+   "source": "Nature walk · birch"
+  },
+  {
+   "a": "ru:берёза",
+   "b": "tt:каен",
+   "kind": "translation",
+   "via": "birch",
+   "source": "Nature walk · birch"
+  },
+  {
+   "a": "ru:весло",
+   "b": "ba:ишкәк",
+   "kind": "translation",
+   "via": "oar",
+   "source": "Nature walk · oar"
+  },
+  {
+   "a": "ru:весло",
+   "b": "tr:kürek",
+   "kind": "translation",
+   "via": "oar",
+   "source": "Nature walk · oar"
+  },
+  {
+   "a": "ru:весло",
+   "b": "tt:ишкәк",
+   "kind": "translation",
+   "via": "oar",
+   "source": "Nature walk · oar"
+  },
+  {
+   "a": "ru:ветер",
+   "b": "ba:ел",
+   "kind": "translation",
+   "via": "wind",
+   "source": "Nature walk · wind"
+  },
+  {
+   "a": "ru:ветер",
+   "b": "tr:rüzgâr",
+   "kind": "translation",
+   "via": "wind",
+   "source": "Nature walk · wind"
+  },
+  {
+   "a": "ru:ветер",
+   "b": "tt:җил",
+   "kind": "translation",
+   "via": "wind",
+   "source": "Nature walk · wind"
+  },
+  {
+   "a": "ru:ветка",
+   "b": "ba:ботаҡ",
+   "kind": "translation",
+   "via": "branch",
+   "source": "Nature walk · branch"
+  },
+  {
+   "a": "ru:ветка",
+   "b": "tr:dal",
+   "kind": "translation",
+   "via": "branch",
+   "source": "Nature walk · branch"
+  },
+  {
+   "a": "ru:ветка",
+   "b": "tt:ботак",
+   "kind": "translation",
+   "via": "branch",
+   "source": "Nature walk · branch"
+  },
+  {
+   "a": "ru:волна",
+   "b": "ba:тулҡын",
+   "kind": "translation",
+   "via": "wave",
+   "source": "Nature walk · wave"
+  },
+  {
+   "a": "ru:волна",
+   "b": "tr:dalga",
+   "kind": "translation",
+   "via": "wave",
+   "source": "Nature walk · wave"
+  },
+  {
+   "a": "ru:волна",
+   "b": "tt:дулкын",
+   "kind": "translation",
+   "via": "wave",
+   "source": "Nature walk · wave"
+  },
+  {
+   "a": "ru:гнездо",
+   "b": "ba:оя",
+   "kind": "translation",
+   "via": "nest",
+   "source": "Nature walk · nest"
+  },
+  {
+   "a": "ru:гнездо",
+   "b": "tr:yuva",
+   "kind": "translation",
+   "via": "nest",
+   "source": "Nature walk · nest"
+  },
+  {
+   "a": "ru:гнездо",
+   "b": "tt:оя",
+   "kind": "translation",
+   "via": "nest",
+   "source": "Nature walk · nest"
+  },
+  {
+   "a": "ru:гриб",
+   "b": "ba:бәшмәк",
+   "kind": "translation",
+   "via": "mushroom",
+   "source": "Nature walk · mushroom"
+  },
+  {
+   "a": "ru:гриб",
+   "b": "tr:mantar",
+   "kind": "translation",
+   "via": "mushroom",
+   "source": "Nature walk · mushroom"
+  },
+  {
+   "a": "ru:гриб",
+   "b": "tt:гөмбә",
+   "kind": "translation",
+   "via": "mushroom",
+   "source": "Nature walk · mushroom"
+  },
+  {
+   "a": "ru:дерево",
+   "b": "ba:ағас",
+   "kind": "translation",
+   "via": "tree",
+   "source": "Nature walk · tree"
+  },
+  {
+   "a": "ru:дерево",
+   "b": "tr:ağaç",
+   "kind": "translation",
+   "via": "tree",
+   "source": "Nature walk · tree"
+  },
+  {
+   "a": "ru:дерево",
+   "b": "tt:агач",
+   "kind": "translation",
+   "via": "tree",
+   "source": "Nature walk · tree"
+  },
+  {
+   "a": "ru:дождь",
+   "b": "ba:ямғыр",
+   "kind": "translation",
+   "via": "rain",
+   "source": "Nature walk · rain"
+  },
+  {
+   "a": "ru:дождь",
+   "b": "tr:yağmur",
+   "kind": "translation",
+   "via": "rain",
+   "source": "Nature walk · rain"
+  },
+  {
+   "a": "ru:дождь",
+   "b": "tt:яңгыр",
+   "kind": "translation",
+   "via": "rain",
+   "source": "Nature walk · rain"
+  },
+  {
+   "a": "ru:дуб",
+   "b": "ba:имән",
+   "kind": "translation",
+   "via": "oak",
+   "source": "Nature walk · oak"
+  },
+  {
+   "a": "ru:дуб",
+   "b": "tr:meşe",
+   "kind": "translation",
+   "via": "oak",
+   "source": "Nature walk · oak"
+  },
+  {
+   "a": "ru:дуб",
+   "b": "tt:имән",
+   "kind": "translation",
+   "via": "oak",
+   "source": "Nature walk · oak"
+  },
+  {
+   "a": "ru:ель",
+   "b": "ba:шыршы",
+   "kind": "translation",
+   "via": "spruce",
+   "source": "Nature walk · spruce"
+  },
+  {
+   "a": "ru:ель",
+   "b": "tr:ladin",
+   "kind": "translation",
+   "via": "spruce",
+   "source": "Nature walk · spruce"
+  },
+  {
+   "a": "ru:ель",
+   "b": "tt:чыршы",
+   "kind": "translation",
+   "via": "spruce",
+   "source": "Nature walk · spruce"
+  },
+  {
+   "a": "ru:заяц",
+   "b": "ba:ҡуян",
+   "kind": "translation",
+   "via": "hare",
+   "source": "Nature walk · hare"
+  },
+  {
+   "a": "ru:заяц",
+   "b": "tr:tavşan",
+   "kind": "translation",
+   "via": "hare",
+   "source": "Nature walk · hare"
+  },
+  {
+   "a": "ru:заяц",
+   "b": "tt:куян",
+   "kind": "translation",
+   "via": "hare",
+   "source": "Nature walk · hare"
+  },
+  {
+   "a": "ru:змея",
+   "b": "ba:йылан",
+   "kind": "translation",
+   "via": "snake",
+   "source": "Nature walk · snake"
+  },
+  {
+   "a": "ru:змея",
+   "b": "tr:yılan",
+   "kind": "translation",
+   "via": "snake",
+   "source": "Nature walk · snake"
+  },
+  {
+   "a": "ru:змея",
+   "b": "tt:елан",
+   "kind": "translation",
+   "via": "snake",
+   "source": "Nature walk · snake"
+  },
+  {
+   "a": "ru:камень",
+   "b": "ba:таш",
+   "kind": "translation",
+   "via": "stone",
+   "source": "Nature walk · stone"
+  },
+  {
+   "a": "ru:камень",
+   "b": "tr:taş",
+   "kind": "translation",
+   "via": "stone",
+   "source": "Nature walk · stone"
+  },
+  {
+   "a": "ru:камень",
+   "b": "tt:таш",
+   "kind": "translation",
+   "via": "stone",
+   "source": "Nature walk · stone"
+  },
+  {
+   "a": "ru:капля",
+   "b": "ba:тамсы",
+   "kind": "translation",
+   "via": "drop",
+   "source": "Nature walk · drop"
+  },
+  {
+   "a": "ru:капля",
+   "b": "tr:damla",
+   "kind": "translation",
+   "via": "drop",
+   "source": "Nature walk · drop"
+  },
+  {
+   "a": "ru:капля",
+   "b": "tt:тамчы",
+   "kind": "translation",
+   "via": "drop",
+   "source": "Nature walk · drop"
+  },
+  {
+   "a": "ru:кора",
+   "b": "ba:ҡабыҡ",
+   "kind": "translation",
+   "via": "bark",
+   "source": "Nature walk · bark"
+  },
+  {
+   "a": "ru:кора",
+   "b": "tr:kabuk",
+   "kind": "translation",
+   "via": "bark",
+   "source": "Nature walk · bark"
+  },
+  {
+   "a": "ru:кора",
+   "b": "tt:кабык",
+   "kind": "translation",
+   "via": "bark",
+   "source": "Nature walk · bark"
+  },
+  {
+   "a": "ru:корень",
+   "b": "ba:тамыр",
+   "kind": "translation",
+   "via": "root",
+   "source": "Nature walk · root"
+  },
+  {
+   "a": "ru:корень",
+   "b": "tr:kök",
+   "kind": "translation",
+   "via": "root",
+   "source": "Nature walk · root"
+  },
+  {
+   "a": "ru:корень",
+   "b": "tt:тамыр",
+   "kind": "translation",
+   "via": "root",
+   "source": "Nature walk · root"
+  },
+  {
+   "a": "ru:крыло",
+   "b": "ba:ҡанат",
+   "kind": "translation",
+   "via": "wing",
+   "source": "Nature walk · wing"
+  },
+  {
+   "a": "ru:крыло",
+   "b": "tr:kanat",
+   "kind": "translation",
+   "via": "wing",
+   "source": "Nature walk · wing"
+  },
+  {
+   "a": "ru:крыло",
+   "b": "tt:канат",
+   "kind": "translation",
+   "via": "wing",
+   "source": "Nature walk · wing"
+  },
+  {
+   "a": "ru:лес",
+   "b": "ba:урман",
+   "kind": "translation",
+   "via": "forest",
+   "source": "Nature walk · forest"
+  },
+  {
+   "a": "ru:лес",
+   "b": "tr:orman",
+   "kind": "translation",
+   "via": "forest",
+   "source": "Nature walk · forest"
+  },
+  {
+   "a": "ru:лес",
+   "b": "tt:урман",
+   "kind": "translation",
+   "via": "forest",
+   "source": "Nature walk · forest"
+  },
+  {
+   "a": "ru:лиса",
+   "b": "ba:төлкө",
+   "kind": "translation",
+   "via": "fox",
+   "source": "Nature walk · fox"
+  },
+  {
+   "a": "ru:лиса",
+   "b": "tr:tilki",
+   "kind": "translation",
+   "via": "fox",
+   "source": "Nature walk · fox"
+  },
+  {
+   "a": "ru:лиса",
+   "b": "tt:төлке",
+   "kind": "translation",
+   "via": "fox",
+   "source": "Nature walk · fox"
+  },
+  {
+   "a": "ru:лист",
+   "b": "ba:япраҡ",
+   "kind": "translation",
+   "via": "leaf",
+   "source": "Nature walk · leaf"
+  },
+  {
+   "a": "ru:лист",
+   "b": "tr:yaprak",
+   "kind": "translation",
+   "via": "leaf",
+   "source": "Nature walk · leaf"
+  },
+  {
+   "a": "ru:лист",
+   "b": "tt:яфрак",
+   "kind": "translation",
+   "via": "leaf",
+   "source": "Nature walk · leaf"
+  },
+  {
+   "a": "ru:лодка",
+   "b": "ba:кәмә",
+   "kind": "translation",
+   "via": "boat",
+   "source": "Nature walk · boat"
+  },
+  {
+   "a": "ru:лодка",
+   "b": "tr:kayık",
+   "kind": "translation",
+   "via": "boat",
+   "source": "Nature walk · boat"
+  },
+  {
+   "a": "ru:лодка",
+   "b": "tt:көймә",
+   "kind": "translation",
+   "via": "boat",
+   "source": "Nature walk · boat"
+  },
+  {
+   "a": "ru:лягушка",
+   "b": "ba:баҡа",
+   "kind": "translation",
+   "via": "frog",
+   "source": "Nature walk · frog"
+  },
+  {
+   "a": "ru:лягушка",
+   "b": "tr:kurbağa",
+   "kind": "translation",
+   "via": "frog",
+   "source": "Nature walk · frog"
+  },
+  {
+   "a": "ru:лягушка",
+   "b": "tt:бака",
+   "kind": "translation",
+   "via": "frog",
+   "source": "Nature walk · frog"
+  },
+  {
+   "a": "ru:медведь",
+   "b": "ba:айыу",
+   "kind": "translation",
+   "via": "bear",
+   "source": "Nature walk · bear"
+  },
+  {
+   "a": "ru:медведь",
+   "b": "tr:ayı",
+   "kind": "translation",
+   "via": "bear",
+   "source": "Nature walk · bear"
+  },
+  {
+   "a": "ru:медведь",
+   "b": "tt:аю",
+   "kind": "translation",
+   "via": "bear",
+   "source": "Nature walk · bear"
+  },
+  {
+   "a": "ru:мост",
+   "b": "ba:күпер",
+   "kind": "translation",
+   "via": "bridge",
+   "source": "Nature walk · bridge"
+  },
+  {
+   "a": "ru:мост",
+   "b": "tr:köprü",
+   "kind": "translation",
+   "via": "bridge",
+   "source": "Nature walk · bridge"
+  },
+  {
+   "a": "ru:мост",
+   "b": "tt:күпер",
+   "kind": "translation",
+   "via": "bridge",
+   "source": "Nature walk · bridge"
+  },
+  {
+   "a": "ru:мох",
+   "b": "ba:мүк",
+   "kind": "translation",
+   "via": "moss",
+   "source": "Nature walk · moss"
+  },
+  {
+   "a": "ru:мох",
+   "b": "tr:kara yosunu",
+   "kind": "translation",
+   "via": "moss",
+   "source": "Nature walk · moss"
+  },
+  {
+   "a": "ru:мох",
+   "b": "tt:мүк",
+   "kind": "translation",
+   "via": "moss",
+   "source": "Nature walk · moss"
+  },
+  {
+   "a": "ru:муравей",
+   "b": "ba:ҡырмыҫҡа",
+   "kind": "translation",
+   "via": "ant",
+   "source": "Nature walk · ant"
+  },
+  {
+   "a": "ru:муравей",
+   "b": "tr:karınca",
+   "kind": "translation",
+   "via": "ant",
+   "source": "Nature walk · ant"
+  },
+  {
+   "a": "ru:муравей",
+   "b": "tt:кырмыска",
+   "kind": "translation",
+   "via": "ant",
+   "source": "Nature walk · ant"
+  },
+  {
+   "a": "ru:облако",
+   "b": "ba:болот",
+   "kind": "translation",
+   "via": "cloud",
+   "source": "Nature walk · cloud"
+  },
+  {
+   "a": "ru:облако",
+   "b": "tr:bulut",
+   "kind": "translation",
+   "via": "cloud",
+   "source": "Nature walk · cloud"
+  },
+  {
+   "a": "ru:облако",
+   "b": "tt:болыт",
+   "kind": "translation",
+   "via": "cloud",
+   "source": "Nature walk · cloud"
+  },
+  {
+   "a": "ru:озеро",
+   "b": "ba:күл",
+   "kind": "translation",
+   "via": "lake",
+   "source": "Nature walk · lake"
+  },
+  {
+   "a": "ru:озеро",
+   "b": "tr:göl",
+   "kind": "translation",
+   "via": "lake",
+   "source": "Nature walk · lake"
+  },
+  {
+   "a": "ru:озеро",
+   "b": "tt:күл",
+   "kind": "translation",
+   "via": "lake",
+   "source": "Nature walk · lake"
+  },
+  {
+   "a": "ru:олень",
+   "b": "ba:болан",
+   "kind": "translation",
+   "via": "deer",
+   "source": "Nature walk · deer"
+  },
+  {
+   "a": "ru:олень",
+   "b": "tr:geyik",
+   "kind": "translation",
+   "via": "deer",
+   "source": "Nature walk · deer"
+  },
+  {
+   "a": "ru:олень",
+   "b": "tt:болан",
+   "kind": "translation",
+   "via": "deer",
+   "source": "Nature walk · deer"
+  },
+  {
+   "a": "ru:орех",
+   "b": "ba:сәтләүек",
+   "kind": "translation",
+   "via": "nut",
+   "source": "Nature walk · nut"
+  },
+  {
+   "a": "ru:орех",
+   "b": "tr:kabuklu yemiş",
+   "kind": "translation",
+   "via": "nut",
+   "source": "Nature walk · nut"
+  },
+  {
+   "a": "ru:орех",
+   "b": "tt:чикләвек",
+   "kind": "translation",
+   "via": "nut",
+   "source": "Nature walk · nut"
+  },
+  {
+   "a": "ru:остров",
+   "b": "ba:утрау",
+   "kind": "translation",
+   "via": "island",
+   "source": "Nature walk · island"
+  },
+  {
+   "a": "ru:остров",
+   "b": "tr:ada",
+   "kind": "translation",
+   "via": "island",
+   "source": "Nature walk · island"
+  },
+  {
+   "a": "ru:остров",
+   "b": "tt:утрау",
+   "kind": "translation",
+   "via": "island",
+   "source": "Nature walk · island"
+  },
+  {
+   "a": "ru:ёж",
+   "b": "ba:терпе",
+   "kind": "translation",
+   "via": "hedgehog",
+   "source": "Nature walk · hedgehog"
+  },
+  {
+   "a": "ru:ёж",
+   "b": "tr:kirpi",
+   "kind": "translation",
+   "via": "hedgehog",
+   "source": "Nature walk · hedgehog"
+  },
+  {
+   "a": "ru:ёж",
+   "b": "tt:керпе",
+   "kind": "translation",
+   "via": "hedgehog",
+   "source": "Nature walk · hedgehog"
   },
   {
    "a": "tr:abla",

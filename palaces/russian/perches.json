@@ -1,0 +1,146 @@
+[
+  {
+    "id": "grove",
+    "name": "The birch grove",
+    "rooms": [
+      {
+        "words": [
+          "forest",
+          "tree"
+        ],
+        "prompt": "A lone sunlit tree in a clearing, surrounded by a dense forest on a rolling hillside"
+      },
+      {
+        "words": [
+          "birch",
+          "oak"
+        ],
+        "prompt": "A slender white birch and a broad old oak framing the entrance to a woodland path"
+      },
+      {
+        "words": [
+          "spruce",
+          "branch"
+        ],
+        "prompt": "A low evergreen spruce branch covered in short green needles beside a narrow trail"
+      },
+      {
+        "words": [
+          "root",
+          "bark"
+        ],
+        "prompt": "Exposed twisting tree roots gripping the earth beneath deeply ridged bark"
+      },
+      {
+        "words": [
+          "mushroom",
+          "moss"
+        ],
+        "prompt": "A chestnut brown mushroom rising from velvety emerald moss, macro view"
+      },
+      {
+        "words": [
+          "leaf",
+          "nut"
+        ],
+        "prompt": "A single golden oak leaf beside a brown hazelnut on a flat rock at sunset"
+      }
+    ]
+  },
+  {
+    "id": "island",
+    "name": "The island crossing",
+    "rooms": [
+      {
+        "words": [
+          "lake",
+          "island"
+        ],
+        "prompt": "An aerial view of a small pine island in a blue mountain lake at dawn"
+      },
+      {
+        "words": [
+          "bridge",
+          "shore"
+        ],
+        "prompt": "A wooden footbridge leading to a pebbly shore through reeds"
+      },
+      {
+        "words": [
+          "boat",
+          "oar"
+        ],
+        "prompt": "A wooden rowing boat with one long wooden oar resting across it"
+      },
+      {
+        "words": [
+          "wave",
+          "stone"
+        ],
+        "prompt": "A small wave breaking over a smooth grey stone in clear lake water"
+      },
+      {
+        "words": [
+          "drop",
+          "rain"
+        ],
+        "prompt": "One sparkling raindrop on a reed, soft rain rippling the lake behind it"
+      },
+      {
+        "words": [
+          "cloud",
+          "wind"
+        ],
+        "prompt": "Wind bending tall shoreline grasses below a long white cloud over the lake"
+      }
+    ]
+  },
+  {
+    "id": "tracks",
+    "name": "The meadow trail",
+    "rooms": [
+      {
+        "words": [
+          "deer",
+          "hare"
+        ],
+        "prompt": "A graceful deer grazing with a small brown hare in a meadow seen from a hill"
+      },
+      {
+        "words": [
+          "bear",
+          "fox"
+        ],
+        "prompt": "A distant brown bear on the far side of a stream and a red fox on the near bank"
+      },
+      {
+        "words": [
+          "squirrel",
+          "hedgehog"
+        ],
+        "prompt": "A red squirrel on a log looking down at a little hedgehog on the path"
+      },
+      {
+        "words": [
+          "nest",
+          "wing"
+        ],
+        "prompt": "A small bird opening its wing at a woven nest among leafy branches"
+      },
+      {
+        "words": [
+          "ant",
+          "butterfly"
+        ],
+        "prompt": "A bright blue butterfly and a tiny black ant on a wildflower, macro nature study"
+      },
+      {
+        "words": [
+          "frog",
+          "snake"
+        ],
+        "prompt": "Green frog on a lily pad, slender grass snake on a distant sunlit bank, tranquil pond"
+      }
+    ]
+  }
+]

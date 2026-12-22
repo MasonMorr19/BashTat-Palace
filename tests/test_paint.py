@@ -15,7 +15,7 @@ class TestPaint(unittest.TestCase):
     def test_prompts_current_and_peaceful(self):
         d = make_prompts.build()
         self.assertEqual(json.loads(make_prompts.OUT.read_text(encoding="utf-8")), d)
-        self.assertEqual({i["palace"] for i in d["items"]}, {"bashkir", "tatar", "turkish"})
+        self.assertEqual({i["palace"] for i in d["items"]}, {"bashkir", "tatar", "turkish", "russian"})
         self.assertEqual(len({i["id"] for i in d["items"]}), len(d["items"]))
         self.assertIn("no text", d["style"])
         self.assertIn("weapons", d["negative"])

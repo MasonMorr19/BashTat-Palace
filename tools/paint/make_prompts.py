@@ -1,4 +1,4 @@
-"""Picture prompts for every station and pook room of the three Minds (Bashkir, Tatar, Turkish).
+"""Picture prompts for every station and pook room of all four Minds.
 
     python tools/paint/make_prompts.py          # writes app/data/paint/prompts.json
     python tools/paint/make_prompts.py --check  # health: fails if it would change
@@ -18,6 +18,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+import nature_walk  # noqa: E402
 DATA = ROOT / "app" / "data"
 OUT = DATA / "paint" / "prompts.json"
 PALACES = ["bashkir", "tatar", "turkish"]
@@ -96,8 +98,9 @@ def build() -> dict:
                               "title": f"{pk['name']} · {r['room']}",
                               "prompt": fit(f"{clean(pk['en'])}, {REGION[palace]}, " + (scene if scene else f"{r.get('room_en', '').lower()} view" + (f", {sent}" if sent else ""))),
                               "seed": seed(pid)})
+    items.extend(nature_walk.prompts(seed))
     return {"about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py "
-                     "from loci.json, pook.json, words.json and station_scenes.json. Edit in the app; this file is regenerated.",
+                     "from loci.json, pook.json, words.json and station_scenes.json plus the shared nature walk. Edit in the app; this file is regenerated.",
             "style": STYLE, "negative": NEGATIVE, "items": items}
 
 

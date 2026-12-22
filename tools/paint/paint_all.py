@@ -1,4 +1,4 @@
-"""Paint every missing picture of the three Minds, offline, one after another, with a progress line.
+"""Paint every missing picture of the four Minds, offline, one after another, with a progress line.
 
     python tools/paint/paint_all.py                 # all palaces, only pictures not made yet
     python tools/paint/paint_all.py --palace tatar  # one palace
@@ -31,7 +31,7 @@ STOP = paint.ROOT / "palaces" / "STOP_PAINT"
 LIVE = "palaces/painting_now.html"
 
 
-def live_page(items: list, now: dict | None, line: str) -> Path:
+def live_page(items: list, now: dict | None, line: str, *, action="Painting", output=LIVE) -> Path:
     """Write the live gallery (palaces/painting_now.html, reloads every 5 s): the picture being
     painted with its prompt, then every finished picture, newest first. Works offline."""
     root = paint.ROOT / "palaces"
@@ -42,15 +42,25 @@ def live_page(items: list, now: dict | None, line: str) -> Path:
             made.append((f.stat().st_mtime, it))
     made.sort(key=lambda x: -x[0])
     e = html.escape
+
+    def tracks(item):
+        return "".join(
+            f"<h3>{e(en)}</h3>" + "".join(
+                f'<button data-src="{e(src)}"><small>{e(lang.title())}</small> ▶ {e(word)}</button>'
+                for lang, word, src in group if (root / src).is_file())
+            for en, group in item.get("tracks", {}).items())
+
+    nature = any(it.get("tracks") for it in items)
+    title = "Nature walk · four voices" if nature else "BashTat painting"
     cards = "".join(
-        f'<figure><img src="{e(it["palace"])}/pictures/{e(it["id"])}.jpg?{int(t)}" loading="lazy">'
-        f'<figcaption><b>{e(it["palace"].title())}</b> · {e(it["title"])}</figcaption></figure>'
+        f'<figure><img src="{e(it["palace"])}/pictures/{e(it["id"])}.jpg?{int(t)}" loading="lazy" alt="{e(it["title"])}">'
+        f'<figcaption><b>{e(it["title"])}</b>{tracks(it)}</figcaption></figure>'
         for t, it in made)
-    head = (f'<div class="now"><div class="spin"></div><div><h2>Painting now: {e(now["title"])}</h2>'
+    head = (f'<div class="now"><div class="spin"></div><div><h2>{e(action)} now: {e(now["title"])}</h2>'
             f'<p>{e(now["palace"].title())} · {e(now["kind"])} · <i>{e(now["prompt"])}</i></p></div></div>'
-            if now else "<div class='now'><h2>Not painting right now</h2></div>")
+            if now else "")
     refresh = '<meta http-equiv="refresh" content="5">' if now else ""
-    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8">{refresh}<title>BashTat painting</title>
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{refresh}<title>{title}</title>
 <style>body{{font-family:system-ui,sans-serif;background:#f6f1e7;margin:0;padding:20px 28px;color:#222}}
 h1{{margin:0 0 6px}} .line{{color:#555;margin:0 0 14px}}
 .now{{display:flex;gap:16px;align-items:center;background:#fff;border-left:6px solid #c0392b;border-radius:12px;padding:14px 18px;margin-bottom:18px;box-shadow:0 2px 8px #0002}}
@@ -60,10 +70,21 @@ h1{{margin:0 0 6px}} .line{{color:#555;margin:0 0 14px}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}}
 figure{{margin:0;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 6px #0002}}
 figure img{{width:100%;display:block;aspect-ratio:1}} figcaption{{padding:8px 10px;font-size:.9em}}
-figure:first-child{{outline:3px solid #d4a017}}</style></head><body>
-<h1>🎨 BashTat painting</h1><p class="line">{e(line)}</p>{head}
-<div class="grid">{cards}</div></body></html>"""
-    out = paint.ROOT / LIVE
+figure:first-child{{outline:3px solid #d4a017}}
+button{{font:inherit;width:100%;text-align:right;cursor:pointer;color:#154f40;background:#f5faf7;border:0;padding:9px;margin:2px 0;border-radius:5px}}
+button:hover,button:focus{{background:#dceee7}} small{{float:left}} h3{{margin:12px 0 4px;color:#674721}}</style></head><body>
+<h1>🎨 {title}</h1><p class="line">{e(line)}</p>{head}
+<div class="grid">{cards}</div>
+<audio id="voice"></audio><script>
+document.addEventListener('click', function(event) {{
+  const button = event.target.closest('button[data-src]');
+  if (!button) return;
+  const voice = document.getElementById('voice');
+  voice.src = button.dataset.src;
+  voice.play().catch(() => button.title = "Recording unavailable");
+}});
+</script></body></html>"""
+    out = paint.ROOT / output
     out.write_text(page, encoding="utf-8")
     return out
 
@@ -107,7 +128,7 @@ def hm(seconds: float) -> str:
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--palace", choices=["bashkir", "tatar", "turkish"])
+    ap.add_argument("--palace", choices=["bashkir", "tatar", "turkish", "russian"])
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args(argv)
     os.environ.setdefault("HF_HUB_OFFLINE", "1")

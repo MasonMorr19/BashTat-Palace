@@ -1,13 +1,45 @@
 # BashTat Palace
 
-**BashTat** (БашТат) is one app with three memory palaces: **Bashkir**, **Tatar** and, since December 2026, **Turkish**. Each palace keeps its own folder, vault and voice. **BashTat Net** links twin words across the two, and **BashTat Explorer** is the app that opens both.
+**BashTat** (БашТат) is one offline study app for **Bashkir**, **Tatar**,
+**Turkish** and **Russian**. Each Mind keeps its own progress and recordings.
+
+## Nature walk · four voices
+
+Open [Explorer](explorer/index.html#nature/russian/grove) and choose **Palace →
+Nature walk**, or open **Perches**. Start in the birch grove, cross the island
+and follow the meadow trail. Each place has six painted scenes with two words
+apiece. Press **Listen** for the active Mind, expand **Compare voices** to
+hear the other three, or switch Minds while keeping your place in the scene.
+The paintings are memory cues, not identification guides.
+
+| Mind | New unique words | Returning words | Unique review cards in total |
+|---|---:|---:|---:|
+| Bashkort | 27 | 9 | 309 |
+| Tatar | 33 | 3 | 538 |
+| Turkish | 24 | 12 | 634 |
+| Russian | 36 | 0 | 36 |
+
+The three new Perches are shared, not twelve different locations. The
+[Russian source notes](palaces/russian/README.md) explain the 36 selected
+dictionary entries and page numbers. The four-language route supplements
+the original walks without changing the existing Vault station IDs. The
+Russian Mind starts with these scenes, its own review queue and dictionary;
+language-specific courses like the Tatar Verb Lab remain in their own Minds.
+
+Run [nature_media.bat](nature_media.bat) to fill missing clips and paintings
+offline with cached MMS voices and SD-Turbo. The launcher opens the live
+gallery, logs progress and refreshes the generated browser files. Pause with
+[stop_nature.bat](stop_nature.bat) and restart the same launcher to resume.
+Use `python tools/nature_media.py --list` to count gaps without running models.
+Run only one media job at a time. No PDFs, cloud inference or account login
+are needed to study.
 
 
 Coding agents (Codex, Claude Code): start with [AGENTS.md](AGENTS.md) for the layout, the checks and the rules.
 
-## The app: Bashkort Mind and Tatar Mind
+## The four Minds
 
-**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding both palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind** or **🌹 Turkish Mind (Gül)** at the top of the sidebar; each keeps its own progress.
+**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding four palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind**, **🌹 Turkish Mind (Gül)** or **🌲 Russian Mind** at the top of the sidebar; each keeps its own progress.
 
 **🌹 Turkish Mind (Gül)** (new, December 2026) walks İstanbul → Kocaeli → Düzce → Bursa → Troy → İzmir → Konya → Ankara →
 Batman → Ağrı Dağı → Trabzon → Kazan → Sinop: 13 loci, 61 stations, 610 words, 329 of them with their Tatar equivalent,
@@ -27,7 +59,7 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 | | Bashkort Mind | Tatar Mind |
 |---|---|---|
 | Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 Vault stations + 21 study scenes |
-| Walk cards (unique / placements) | 282 / 287, all with audio | 505 / 536, all with audio |
+| Original walks, excluding Nature (unique / placements) | 282 / 287, all with audio | 505 / 536, all with audio |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
 | Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (149 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
 | Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
@@ -96,11 +128,10 @@ not the printed page. English glosses select a sense; they are not exhaustive.
 Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
 
 **BashTat in one file:** `web/bashtat.html` runs in any browser with no install
-(all three palaces: Bashkort, Tatar and Turkish Mind; the walk, word cards with beats and Listen, a gentle Leitner
+(all four palaces: Bashkort, Tatar, Turkish and Russian Mind; the walk, word cards with beats and Listen, a gentle Leitner
 review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
 list). The app's "📥 Study files" room downloads it, or a zip with every clip
-(Bashkir, Tatar and Turkish) beside it for no internet at all. The Anki deck has a
-Turkish Mind sub-deck and the study PDF a Turkish Mind part. **This browser app is
+(Bashkir, Tatar, Turkish and Russian) and the 18 Nature walk pictures. The Anki deck and study PDF include all four Minds. **This browser app is
 the one BashTat app** (user's choice, 2026-12-20): every Streamlit room has moved into
 it (PRs 66-77), with the Streamlit look. The Streamlit app still runs and stays until
 you decide to retire it.
@@ -227,7 +258,7 @@ those first, adds your note to the prompt, keeps every old version, then drops t
 
 | File | What it does |
 |------|--------------|
-| `BashTat.bat` | **The one app** in your browser at http://localhost:8600 (all three palaces, clips and paintings, offline). Keep its window open while you study |
+| `BashTat.bat` | **The one app** in your browser at http://localhost:8600 (all four palaces, clips and paintings, offline). Keep its window open while you study |
 | `run_app.bat` / `run_app.ps1` | Starts the app (both palaces) at http://localhost:8501; installs `requirements.txt` the first time |
 | `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
 | `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
@@ -249,7 +280,7 @@ those first, adds your note to the prompt, keeps every old version, then drops t
 |--------|---------------|
 | `palaces/bashkir/` | Bashkir palace: app from Bashkort_Dictionary, MMS-bak clips, voice tools from Basqort, later a Bashkir vault |
 | `palaces/tatar/` | Tatar palace: the Obsidian "Tatar Vault", `tools/vault.py`, the Nested Hearth page |
-| `net/` | BashTat Net: one offline graph over all three palaces (`bashtat_net.json`, Cypher copy, hand-kept `roots.json` and `station_ocm.json`); viewer in `web/net.html` |
+| `net/` | BashTat Net: one offline graph over all four palaces (`bashtat_net.json`, Cypher copy, hand-kept `roots.json` and `station_ocm.json`); viewer in `web/net.html` |
 | `app/` | **The BashTat app** (grown from the Bashkir enhanced app): `app.py`, `modules/`, `data/bashkir/`, `data/tatar/` (generated) |
 | `streamlit_app.py` | Starts `app/app.py`; the same file locally and on Streamlit Cloud |
 | `explorer/` | The light offline page (`index.html`, `app.js`, `style.css`, generated `data.js`) |
@@ -410,7 +441,7 @@ Until a clip exists, 🔊 falls back to the browser's Russian voice.
 
 ## BashTat Net: one graph for every Mind
 
-`python3 tools/build_net.py` turns the three palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 3,200 nodes and 5,900 links:
+`python3 tools/build_net.py` turns the four palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 3,200 nodes and 5,900 links:
 
 - every palace word, with its station and locus;
 - every **Perch** (🦅 small place) with its locus, and the words of its six zoom rooms (edge `perch`, with the room), plus the words you added through the word inbox (`my_words.json`, marked `mine`, with their twins). This lifts the palace words to Bashkir 261, Tatar 511, Turkish 623;

@@ -23,6 +23,7 @@
   }
   // What each palace speaks: its language code, the browser voice to fall back on, its twin.
   var LANGS = {
+    russian: { code: "ru", voice: "ru-RU", voiceName: "Russian", mind: "Russian Mind", land: "Russia", twin: "", twinCode: "" },
     bashkir: { code: "ba", voice: "ru-RU", voiceName: "Russian", mind: "Bashkort Mind", land: "Bashkortostan", twin: "Tatar", twinCode: "tt" },
     tatar: { code: "tt", voice: "ru-RU", voiceName: "Russian", mind: "Tatar Mind", land: "Tatarstan", twin: "Bashkir", twinCode: "ba" },
     turkish: { code: "tr", voice: "tr-TR", voiceName: "Turkish", mind: "Turkish Mind", land: "Türkiye", twin: "", twinCode: "" }
@@ -115,12 +116,39 @@
       h += '<div class="wing" data-station="' + esc(s.id) + '"><h3>' + (lit[s.id] ? "🏮 " : "") + esc(s.title) + "</h3><p>" +
         s.words.length + " words</p></div>";
     });
-    return h + "</div>" + viewPook(p, w);
+    return h + "</div>" + (w.id === "nature" ? "" : viewPook(p, w));
+  }
+
+  // Each Perch has a single painting per zoom. The same scene anchors all four voices.
+  function natureRooms(p, place) {
+    var art = D.palaces.find(function (x) { return x.id === "russian"; });
+    var labels = {eagle:"Eagle’s eye", gate:"Gate", path:"Path", heart:"Heart", close:"Close-up", lookout:"Lookout"};
+    return place.rooms.map(function (room, i) {
+      var cards = room.words.map(function (en) {
+        var row = D.nature[en], word = row[p.id];
+        var peers = D.palaces.filter(function (other) { return other.id !== p.id; }).map(function (other) {
+          var text = row[other.id], clip = D.clips[other.id][text];
+          return '<button class="nature-peer" ' + (clip ? 'data-pgclip="' + other.id + '|' + clip + '"' : 'disabled') +
+            '><small>' + esc(lname(other)) + '</small><span lang="' + L(other).code + '">' + esc(text) + '</span> ▶</button>';
+        }).join("");
+        return '<div class="word"><div class="w" lang="' + L(p).code + '">' + esc(word) + '</div>' +
+          '<div class="en">' + esc(en) + '</div><button class="btn play" ' +
+          (D.clips[p.id][word] ? 'data-clip="' + D.clips[p.id][word] + '">▶ Listen' : 'disabled>Not recorded') +
+          '</button><details><summary>Compare voices</summary>' + peers +
+          '<small>Rus–Bash · I · p. ' + esc(row.page) + '</small></details></div>';
+      }).join("");
+      return '<section class="nature-room"><div><h4>' + (i + 1) + ' · ' + labels[room.zoom] + '</h4>' +
+        picture(art, room.id, "pic") + '</div>' + cards + '</section>';
+    }).join("");
   }
 
   // 🏡 Pook: small real places inside this locus, each with three rooms (entrance, centre, view)
   function viewPook(p, w) {
     if (!w.pook || !w.pook.length) return "";
+    if (w.id === "nature") return "<h3>🌲 Nature walk · four voices</h3>" + w.pook.map(function (place) {
+      return '<details class="panel nature-place"><summary>' + esc(place.name) + ' · 12 words</summary>' +
+        natureRooms(p, place) + "</details>";
+    }).join("");
     var h = "<h3>🦅 Perches in " + esc(w.name.split(" – ")[0]) + '</h3><p class="meta">Zoom in like an eagle: 🦅 Eagle\'s eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout.</p>';
     w.pook.forEach(function (x) {
       h += '<div class="pook"><h4><button class="cell" data-say="' + esc(x.name) + '">' + esc(x.name) + "</button> " + esc(x.en) +
@@ -147,14 +175,20 @@
   function viewStation(p, w, s) {
     var lit = store();
     var h = '<p class="crumbs"><a data-home>' + esc(p.name) + "</a> › <a data-wing-back>" + esc(w.name) + "</a> › " + esc(s.title) + "</p>";
-    h += picture(p, s.id);
+    if (s.nature) {
+      h += '<div class="row">' + w.stations.map(function (other) {
+        return '<button class="pill" data-station="' + esc(other.id) + '"' +
+          (other.id === s.id ? ' aria-current="step" disabled' : '') + '>' + esc(other.title) + '</button>';
+      }).join("") + '</div><p class="meta">Switch Minds to stay in this scene, or compare the four recordings below.</p>';
+    } else h += picture(p, s.id);
     if (s.intro) h += '<div class="panel">' + esc(s.intro) + "</div>";
     if (s.seal && s.seal.root) {
       h += '<div class="panel"><h4>Seal</h4><div class="big">' + esc(s.seal.root) + " · " + esc(s.seal.en) + "</div>" +
         "<div>Peg: " + esc(s.seal.peg) + "</div><div>Statue: " + esc(s.seal.statue) + "</div><div>Action: " + esc(s.seal.action) + "</div>" +
         '<div class="big">' + esc(s.seal.sentence_tt) + "</div><div>" + esc(s.seal.sentence_en) + "</div></div>";
     }
-    h += '<div class="grid">' + s.words.map(function (x) { return wordCard(p, x); }).join("") + "</div>";
+    h += s.nature ? natureRooms(p, w.pook.find(function (place) { return place.id === s.nature; })) :
+      '<div class="grid">' + s.words.map(function (x) { return wordCard(p, x); }).join("") + "</div>";
     var lines = (s.lines || []).filter(function (l) { return !s.words.some(function (x) { return x.w === l.tt && x.en === l.en; }); });
     if (lines.length) {
       h += '<div class="panel"><h4>Say it here</h4>' + lines.map(function (l) {
@@ -667,7 +701,7 @@
     var q = (state.dq || "").trim().toLowerCase();
     function hit(a, b) { return String(a).toLowerCase().indexOf(q) >= 0 || String(b).toLowerCase().indexOf(q) >= 0; }
     var S = state.tab === "sents"; // 💬 Example Sentences room; otherwise 🔊 Audio Dictionary
-    var seen = {}, own = q && !S ? allWords(p).filter(function (w) {
+    var seen = {}, own = (q || p.id === "russian") && !S ? allWords(p).filter(function (w) {
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
     var ent = S ? [] : q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
     var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
@@ -675,14 +709,14 @@
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + (S ? o.sentences.length.toLocaleString() + " example sentences · " + PER + " a page · type to search, or flip with ← →" :
-      o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
+      (p.id === "russian" ? allWords(p).length + " recorded palace words" : o.entries.length.toLocaleString() + " open dictionary entries") + (q ? "" : " · type to search") +
       (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
     if (form) h += '<div class="panel"><b>' + esc(state.dq.trim()) + '</b> = <button class="cell" data-say="' + esc(form.stem) + '">' + esc(form.stem) + "</button>" +
       ' <span class="en">' + esc(form.en) + "</span> + " + form.chain.map(function (c) { return '<span class="chip">' + esc(c) + "</span>"; }).join(" + ") +
       '<div class="meta">Found inside its endings (a guess from the common endings, app/data/shared/endings.json).</div></div>';
-    if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, 30).map(function (w) {
+    if (own.length) h += "<h3>In your palace</h3>" + own.slice(0, p.id === "russian" ? own.length : 30).map(function (w) {
       return '<div class="drow"><button class="cell" data-say="' + esc(w.w) + '" lang="' + L(p).code + '">' + esc(w.w) + '</button> <span class="en">' + esc(w.en) + "</span></div>";
     }).join("");
     if (ent.length) h += "<h3>Dictionary</h3>" + ent.slice(0, 80).map(function (e) {
@@ -737,7 +771,10 @@
   // ---- 🦅 Perches (small places, once called pook): every small real place in this palace, wing by wing ----
   function viewPookAll(p) {
     var h = "", n = 0;
-    p.wings.forEach(function (w) { if (w.pook && w.pook.length) { n += w.pook.length; h += viewPook(p, w); } });
+    p.wings.forEach(function (w) { if (w.pook && w.pook.length) {
+      n += w.pook.length;
+      h = w.id === "nature" ? viewPook(p, w) + h : h + viewPook(p, w);
+    } });
     return '<p class="meta">' + n + " Perches within the loci, six rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
       (h || '<div class="panel">No pook places in this palace yet.</div>');
   }
@@ -750,7 +787,7 @@
   function inboxSave(a) { try { localStorage.setItem(IKEY, JSON.stringify(a)); } catch (e) { /* private mode */ } }
   function onServer() { return /^https?:$/.test(location.protocol) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname); }
   function viewAddWord(p) {
-    var perches = []; p.wings.forEach(function (w) { (w.pook || []).forEach(function (x) { perches.push(x); }); });
+    var perches = []; p.wings.forEach(function (w) { if (w.id !== "nature") (w.pook || []).forEach(function (x) { perches.push(x); }); });
     var waiting = inboxLoad(), mine = ((D.open || {})[p.id] || {}).mine || [];
     function f(id, label, ph) { return '<label class="awf">' + label + '<input id="' + id + '" placeholder="' + esc(ph) + '"></label>'; }
     var h = '<p class="meta">Collect words anywhere, even offline: from a sign, a song, a book, a talk with a friend. ' +
@@ -911,7 +948,7 @@
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
   function viewNet() {
     var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
-    return '<p class="meta">One graph for all three Minds: words, their twins, the S-L-M peace root and the OCM themes. ' +
+    return '<p class="meta">One graph for all four Minds: words, their twins, the S-L-M peace root and the OCM themes. ' +
       'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
       '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';
   }
@@ -1138,8 +1175,8 @@
     return '<div class="panel"><h4>One file</h4><p><a class="pill" href="' + esc(one) + '" download>⬇️ bashtat.html</a> runs in any browser with no install: ' +
       "every palace, the walk, word cards, Review, the dictionaries and sentences. Clips play from next to it or online.</p></div>" +
       '<div class="panel"><h4>Everything offline, Anki and print</h4><p>These are made on the PC from the repo folder:</p><ul>' +
-      "<li><b>Zip with every clip</b> (Bashkir, Tatar, Turkish): <code>python -c \"import sys; sys.path.insert(0,'tools'); import build_explorer as b; open('BashTat.zip','wb').write(b.study_zip())\"</code></li>" +
-      "<li><b>Anki deck</b> (three sub-decks): <code>python tools/build_anki.py</code></li>" +
+      "<li><b>Zip with every clip and the nature paintings</b> (Bashkir, Tatar, Turkish, Russian): <code>python -c \"import sys; sys.path.insert(0,'tools'); import build_explorer as b; open('BashTat.zip','wb').write(b.study_zip())\"</code></li>" +
+      "<li><b>Anki deck</b> (four sub-decks): <code>python tools/build_anki.py</code></li>" +
       "<li><b>Study PDF</b> with a ▶ link and QR code per word: <code>python tools/build_pdf.py</code></li></ul>" +
       '<p class="meta">The old Streamlit app still has one-click buttons for these until this room gets them.</p></div>';
   }
@@ -1148,7 +1185,7 @@
   // ---- 🧘 Sacred Practice, 📈 Your Journey (every Mind) and 📚 The Eleven Pillars (Bashkort Mind).
   // Lists come from app/data/shared/practice.json, the same file the Streamlit rooms read.
   // Your progress here stays in this browser (localStorage "bashtat-journey-v1"). ----
-  var JKEY = "bashtat-journey-v1", LANGNAME = { bashkir: "Bashkir", tatar: "Tatar", turkish: "Turkish" };
+  var JKEY = "bashtat-journey-v1", LANGNAME = { bashkir: "Bashkir", tatar: "Tatar", turkish: "Turkish", russian: "Russian" };
   function jstore() { try { var j = JSON.parse(localStorage.getItem(JKEY) || "{}"); } catch (e) { j = {}; }
     j.reviews = j.reviews || 0; j.days = j.days || {}; j.refl = j.refl || []; j.logi = j.logi || []; j.practices = j.practices || 0; j.ms = j.ms || {}; return j; }
   function jsave(j) { try { localStorage.setItem(JKEY, JSON.stringify(j)); } catch (e) { /* private mode */ } }
@@ -1445,12 +1482,12 @@
       m >= 100 || j.reviews >= 200 ? ["🟡 Ethical (Committed Learner)", "You've chosen to commit. Daily practice is your path."] : ["🔵 Aesthetic (Curious Explorer)", "Exploration and curiosity drive you. Beautiful!"];
     return viewPictures() + "<hr><h3>▶ Helpers on this PC</h3>" + runButtons(["hunt", "import_words", "record", "paint_all", "push", "stop_recording", "stop_painting"]) + "<hr><h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
       '<label>Browser voice speed <input type="range" id="srate" min="0.5" max="1.5" step="0.05" value="' + s.rate + '"> <b>' + s.rate.toFixed(2) + "</b></label>" +
-      '<p><button class="btn" data-say="' + esc({ bashkir: "Сәләм", tatar: "Сәлам", turkish: "Merhaba" }[p.id] || "Сәләм") + '">🔊 Try it</button></p>' +
+      '<p><button class="btn" data-say="' + esc({ bashkir: "Сәләм", tatar: "Сәлам", turkish: "Merhaba", russian: "лес" }[p.id]) + '">🔊 Try it</button></p>' +
       "<h3>🔄 Your progress</h3><p>Everything you do here (lanterns, review boxes, Verb Lab scores, journey, phrasebook) is kept in this browser on this computer. Save a copy to move it to another computer or keep it safe.</p>" +
       '<div class="row"><button class="btn" id="sexport">⬇️ Save my progress (JSON)</button> <label class="btn">⬆️ Load progress <input type="file" id="simport" accept=".json,application/json" hidden></label> <button class="btn" id="sreset">' +
       (state.sresetArm ? "⚠️ Tap again to erase all progress" : "♻️ Reset all progress") + "</button></div>" + (state.smsg ? '<p class="ok">' + esc(state.smsg) + "</p>" : "") +
       '<hr><h3>🎯 Your existential stage</h3><div class="panel"><h3>' + stage[0] + "</h3><p>" + esc(stage[1]) + "</p><hr><p><b>Words mastered:</b> " + m + "</p><p><b>Reviews completed:</b> " + j.reviews + "</p><p><b>Reflections written:</b> " + j.refl.length + "</p><p><b>Truth Unveiled:</b> " + (j.truth ? "✅ Yes" : "❌ Not yet") + "</p></div>" +
-      "<hr><h3>📖 About</h3><p><b>BashTat</b>: three Minds (Bashkort, Tatar, Turkish) in one memory palace app, drawing on:</p>" +
+      "<hr><h3>📖 About</h3><p><b>BashTat</b>: four Minds (Bashkort, Tatar, Turkish, Russian) in one memory palace app, drawing on:</p>" +
       "<ul><li><b>🔢 Epistemology:</b> Wittgenstein's limits of language, Hurley's logic, Plato's dialogues</li><li><b>🙏 Theology:</b> Ibn Arabi's Four Birds, the Way of a Pilgrim, the Mountain of Silence</li>" +
       "<li><b>⚖️ Existence:</b> Kierkegaard's three stages, Peter Tyler's mystical pedagogy</li><li><b>🤝 Anthropology:</b> Eriksen, Kirsch, OCM/eHRAF cultural codes</li>" +
       "<li><b>🛠️ Tools:</b> the method of loci, Leitner boxes (1, 2, 4, 8, 16 days), the one offline Net, breathing and silence practice</li></ul>" +
@@ -1467,11 +1504,14 @@
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
-    var ICON = { bashkir: "🦅", tatar: "🕌", turkish: "🌹" };
+    var ICON = { bashkir: "🦅", tatar: "🕌", turkish: "🌹", russian: "🌲" };
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + (ICON[x.id] || "") + " " + esc(L(x).mind) + "</button>";
     }).join("");
-    var tabs = ROOMS.filter(function (t) { return !t[2] || t[2].indexOf(p.id) >= 0; });
+    var tabs = ROOMS.filter(function (t) {
+      if (p.id === "russian") return ["palace","dict","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      return !t[2] || t[2].indexOf(p.id) >= 0;
+    });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
     document.getElementById("tabs").innerHTML = tabs.map(function (t) {
       return '<button data-tab="' + t[0] + '" aria-pressed="' + (t[0] === state.tab) + '">' + t[1] + "</button>";
@@ -1552,7 +1592,12 @@
     if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     stopTimer(); state.jmsg = ""; state.sresetArm = false; state.smsg = "";
-    if (t.dataset.palace) { state = { palace: t.dataset.palace, tab: state.tab, wing: null, station: null, q: "", flip: false, rev: state.rev }; }
+    if (t.dataset.palace) {
+      var nature = state.tab === "palace" && state.wing === "nature";
+      var place = nature && state.station && findStation(findWing(palace(), "nature"), state.station);
+      state = { palace: t.dataset.palace, tab: state.tab, wing: nature ? "nature" : null,
+        station: place ? t.dataset.palace + "_nature_" + place.nature : null, q: "", flip: false, rev: state.rev };
+    }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
     else if (t.id === "flip") { state.flip = true; render(); return; }
     else if (t.dataset.grade) { grade(palace(), t.dataset.grade); }
@@ -1620,5 +1665,13 @@
     if (e.target.closest("[data-tab],[data-palace]")) document.body.classList.remove("sideopen");
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
+  // A bookmark opens a specific scene without writing to the learner's progress.
+  var route = location.hash.match(/^#nature\/([a-z]+)\/([a-z]+)$/);
+  if (route) {
+    var start = D.palaces.find(function (x) { return x.id === route[1]; });
+    var walk = start && findWing(start, "nature");
+    var first = walk && walk.stations.find(function (x) { return x.nature === route[2]; });
+    if (first) { state.palace = start.id; state.wing = walk.id; state.station = first.id; }
+  }
   render();
 })();

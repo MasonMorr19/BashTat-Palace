@@ -30,6 +30,7 @@ from utils.retry import RetryConfig
 # BashTat repo tools: beats (syllable chunks) and the offline Explorer page
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from build_explorer import beats, inline_page as explorer_page, map_page, study_zip  # noqa: E402
+import nature_walk  # noqa: E402
 
 # --- Audio Setup with Retry Logic ---
 try:
@@ -65,7 +66,8 @@ MMS_AUDIO_DIR = Path(__file__).resolve().parent.parent / "palaces" / "bashkir" /
 MMS_TATAR_DIR = Path(__file__).resolve().parent.parent / "palaces" / "tatar" / "audio_tat"
 # Turkish clips (recorded later on the laptop; until then gTTS's own Turkish voice speaks)
 TURKISH_DIR = Path(__file__).resolve().parent.parent / "palaces" / "turkish" / "audio_tr"
-CLIP_DIRS = {"bashkir": MMS_AUDIO_DIR, "tatar": MMS_TATAR_DIR, "turkish": TURKISH_DIR}
+CLIP_DIRS = {"bashkir": MMS_AUDIO_DIR, "tatar": MMS_TATAR_DIR, "turkish": TURKISH_DIR,
+             "russian": nature_walk.SOURCE / "audio_rus"}
 
 
 def mms_clip(text: str):
@@ -246,6 +248,10 @@ PALACES = {
         "name": "Turkish Mind", "lang": "Turkish", "native": "Türkçe", "icon": "🌹",
         "title": "🏰 Gül · The Memory Palace of Anatolia: İstanbul to Kazan", "tts": "tr", "voice": "Edge Turkish",
     },
+    "russian": {
+        "name": "Russian Mind", "lang": "Russian", "native": "Русский", "icon": "🌲",
+        "title": "🌲 Russian Mind · Nature walk", "tts": "ru",
+    },
 }
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
@@ -313,11 +319,33 @@ _PRACTICE = _load_json("shared", "practice.json", {"distractions": [], "prompts"
 # --- Data Loading ---
 def load_words():
     """Load vocabulary data."""
-    return _load_json(current_palace(), "words.json", [])
+    lang = current_palace()
+    words = _load_json(lang, "words.json", [])
+    known = {w["bashkir"] for w in words}
+    entries, places = nature_walk.load()
+    for i, place in enumerate(places, 1):
+        for room in place["rooms"]:
+            for en in room["words"]:
+                row = entries[en]
+                if row[lang] not in known:
+                    words.append({"id": "nature_" + en, "bashkir": row[lang], "english": en,
+                                  "russian": row["russian"], "ipa": "", "pos": "noun",
+                                  "memory_palace": {"locus": "nature", "bird": "", "station": i,
+                                                    "mnemonic": place["name"]},
+                                  "cultural_context": {"ocm_codes": [], "significance": "Nature"}})
+    return words
 
 def load_loci():
     """Load memory palace locations."""
-    return _load_json(current_palace(), "loci.json", {})
+    lang = current_palace()
+    loci = _load_json(lang, "loci.json", {})
+    entries, places = nature_walk.load()
+    loci["nature"] = {"display_name": "Nature walk", "symbol": "🌲", "bird": "",
+                      "description": {"short": "Three imagined scenes shared by four Minds."},
+                      "stations": [{"id": lang + "_nature_" + p["id"], "number": n, "name": p["name"],
+                                    "words": [entries[en][lang] for r in p["rooms"] for en in r["words"]]}
+                                   for n, p in enumerate(places, 1)]}
+    return loci
 
 def load_patterns():
     """Load sentence patterns."""
@@ -995,6 +1023,8 @@ pages = [
 ]
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY)]
+elif current_palace() == "russian":
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Audio Dictionary", "Review", "Perches", "Your Journey", "Study files"))]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
     pages = [p for p in pages if not any(t in p for t in hidden)]
@@ -1161,7 +1191,13 @@ if "Palace" in selected_page:
             station_words = station.get('words', [])
 
             with st.expander(f"📍 Station {station.get('number', '?')}: {station_name}", expanded=True):
-                show_picture(station.get("id", selected_locus), width=420)
+                if selected_locus == "nature":
+                    place = nature_walk.load()[1][station["number"] - 1]
+                    image = nature_walk.SOURCE / "pictures" / ("russian-" + place["rooms"][0]["id"] + ".jpg")
+                    if image.exists():
+                        st.image(str(image), width=420)
+                else:
+                    show_picture(station.get("id", selected_locus), width=420)
                 # Opening meditation
                 opening_med = station.get('opening_meditation', '')
                 if opening_med:
@@ -4122,7 +4158,24 @@ elif "Şiir ve Şarkı" in selected_page:
 
 # === PAGE: POOK PLACES (Turkish Mind) ===
 elif "Perches" in selected_page:
-    st.title("🦅 Perches: real places, zoom in room by room")
+    st.title("🦅 Perches · zoom in room by room")
+    entries, places = nature_walk.load()
+    st.subheader("🌲 Nature walk · three imagined places")
+    chosen = st.selectbox("Perch", [place["name"] for place in places])
+    place = next(x for x in places if x["name"] == chosen)
+    for room in place["rooms"]:
+        with st.expander(room["zoom"].title() + " · " + " / ".join(room["words"]), expanded=room["zoom"] == "eagle"):
+            image = nature_walk.SOURCE / "pictures" / ("russian-" + room["id"] + ".jpg")
+            if image.exists():
+                st.image(str(image), width=320)
+            for en in room["words"]:
+                row = entries[en]
+                st.markdown(f"**{row[current_palace()]}** · {en} · Rus–Bash I p. {row['page']}")
+                if st.button("▶ " + row[current_palace()], key="nature_" + en):
+                    play_audio(row[current_palace()])
+    if current_palace() == "russian":
+        st.stop()
+    st.subheader("Real places")
     st.markdown("*🦅 Eagle's eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout (ends on a peace word). "
                 "Each room: one scene, 3–4 words, a pattern sentence and a real one.*")
     st.markdown({"turkish": "*Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "

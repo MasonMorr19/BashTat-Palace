@@ -1,4 +1,4 @@
-"""Build the one data file BashTat Explorer reads, from both palaces.
+"""Build the one data file BashTat Explorer reads, from all four palaces.
 
     python tools/build_explorer.py           # write explorer/data.js and web/bashtat.html
     python tools/build_explorer.py --check   # fail if explorer/data.js is out of date (CI)
@@ -17,6 +17,11 @@ import pathlib
 import re
 import sys
 import unicodedata
+
+if __package__:
+    from . import nature_walk
+else:
+    import nature_walk
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "explorer" / "data.js"
@@ -339,13 +344,13 @@ def tv():
     return out
 
 
-CLIP_INDEX = {"bashkir": BAK_AUDIO, "tatar": TAT_AUDIO, "turkish": TR_AUDIO}
+CLIP_INDEX = nature_walk.AUDIO
 
 
 def clip_map(palace):
     """{tidied text: clip key} for every clip recorded for this palace (its index.json), so the
     page can play a real recording wherever a text has one (verb forms, grammar, sentences...)."""
-    idx = read(ROOT / CLIP_INDEX[palace] / "index.json")
+    idx = read_opt(ROOT / CLIP_INDEX[palace] / "index.json")
     have = {f.stem for f in (ROOT / CLIP_INDEX[palace]).glob("*.mp3")}
     out = {}
     for k, v in sorted(idx.items()):
@@ -446,9 +451,40 @@ def read_opt(path):
     return read(path) if path.is_file() else {}
 
 
+def add_nature(palaces, clips):
+    """Share the same visual route while keeping progress unique to each language."""
+    words, places = nature_walk.load()
+    palaces.append({"id": "russian", "name": "Russian palace", "native": "Русский",
+                    "clipBase": CLIP_INDEX["russian"], "wings": []})
+    for palace in palaces:
+        lang = palace["id"]
+        wing = {"id": "nature", "name": "Nature walk", "symbol": "🌲",
+                "about": "Three imagined Perches. Follow the same pictures in four languages.",
+                "stations": [], "pook": []}
+        for place in places:
+            sid = lang + "_nature_" + place["id"]
+            cards = []
+            for room in place["rooms"]:
+                for concept in room["words"]:
+                    entry = words[concept]
+                    term = entry[lang]
+                    cards.append({"w": term, "en": concept, "clip": clips[lang].get(term, ""),
+                                  "beats": term if lang == "russian" else beats(term),
+                                  "note": "Rus–Bash I · p. " + entry["page"]})
+            wing["stations"].append({"id": sid, "title": place["name"], "words": cards,
+                                     "nature": place["id"], "more": []})
+            wing["pook"].append({"id": place["id"], "name": place["name"], "station": sid,
+                                 "rooms": place["rooms"]})
+        palace["wings"].append(wing)
+    return words
+
+
 def build():
-    data = {"app": "BashTat", "raw": RAW, "palaces": [bashkir(), tatar(), turkish()], "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),
-            "places": places(), "clips": {p: clip_map(p) for p in CLIP_INDEX},
+    palaces = [bashkir(), tatar(), turkish()]
+    clips = {p: clip_map(p) for p in CLIP_INDEX}
+    nature = add_nature(palaces, clips)
+    data = {"app": "BashTat", "raw": RAW, "palaces": palaces, "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),
+            "places": places(), "clips": clips, "nature": nature,
             "open": {p: open_data(p) for p in CLIP_INDEX},
             "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json")}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
@@ -519,9 +555,12 @@ def study_zip() -> bytes:
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:  # mp3s don't shrink
         z.writestr("BashTat/bashtat.html", inline_page(hosted=False))
         z.write(ROOT / "web" / "net.html", "BashTat/net.html")  # the 🕸️ Net Explorer room opens it
-        for base in (BAK_AUDIO, TAT_AUDIO, TR_AUDIO):
+        for base in CLIP_INDEX.values():
             for f in sorted((ROOT / base).glob("*.mp3")):
                 z.write(f, "BashTat/" + base + f.name)
+        for f in sorted((nature_walk.SOURCE / "pictures").glob("russian-nature-*.jpg")):
+            if ".v" not in f.name:
+                z.write(f, "BashTat/palaces/russian/pictures/" + f.name)
     return buf.getvalue()
 
 
@@ -532,7 +571,7 @@ def main():
             sys.exit("explorer/data.js is out of date: run python tools/build_explorer.py")
         if not WEB.is_file() or WEB.read_text(encoding="utf-8") != inline_page(hosted=False):
             sys.exit("web/bashtat.html is out of date: run python tools/build_explorer.py")
-        print("explorer/data.js and web/bashtat.html match the three palaces")
+        print("explorer/data.js and web/bashtat.html match the four palaces")
         return
     OUT.write_text(text, encoding="utf-8")
     WEB.parent.mkdir(exist_ok=True)

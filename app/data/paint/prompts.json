@@ -1,5 +1,5 @@
 {
- "about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py from loci.json, pook.json, words.json and station_scenes.json. Edit in the app; this file is regenerated.",
+ "about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py from loci.json, pook.json, words.json and station_scenes.json plus the shared nature walk. Edit in the app; this file is regenerated.",
  "style": "soft watercolour storybook illustration, warm peaceful light, no text, no letters",
  "negative": "text, letters, watermark, weapons, blood, violence, distorted faces, extra fingers",
  "items": [
@@ -4079,6 +4079,168 @@
    "title": "Keçe otağ · Manzara",
    "prompt": "The felt yurt, Türkiye, the evening steppe, guests from Bashkortostan, Tatarstan and Türkiye, they share one fire: peace",
    "seed": 1831752325
+  },
+  {
+   "id": "russian-nature-grove-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · forest / tree",
+   "prompt": "A lone sunlit tree in a clearing, surrounded by a dense forest on a rolling hillside",
+   "seed": 358471136
+  },
+  {
+   "id": "russian-nature-grove-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · birch / oak",
+   "prompt": "A slender white birch and a broad old oak framing the entrance to a woodland path",
+   "seed": 124372845
+  },
+  {
+   "id": "russian-nature-grove-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · spruce / branch",
+   "prompt": "A low evergreen spruce branch covered in short green needles beside a narrow trail",
+   "seed": 127829169
+  },
+  {
+   "id": "russian-nature-grove-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · root / bark",
+   "prompt": "Exposed twisting tree roots gripping the earth beneath deeply ridged bark",
+   "seed": 1082809257
+  },
+  {
+   "id": "russian-nature-grove-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · mushroom / moss",
+   "prompt": "A chestnut brown mushroom rising from velvety emerald moss, macro view",
+   "seed": 34204632
+  },
+  {
+   "id": "russian-nature-grove-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · leaf / nut",
+   "prompt": "A single golden oak leaf beside a brown hazelnut on a flat rock at sunset",
+   "seed": 401307962
+  },
+  {
+   "id": "russian-nature-island-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · lake / island",
+   "prompt": "An aerial view of a small pine island in a blue mountain lake at dawn",
+   "seed": 951832570
+  },
+  {
+   "id": "russian-nature-island-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · bridge / shore",
+   "prompt": "A wooden footbridge leading to a pebbly shore through reeds",
+   "seed": 1067436951
+  },
+  {
+   "id": "russian-nature-island-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · boat / oar",
+   "prompt": "A wooden rowing boat with one long wooden oar resting across it",
+   "seed": 1277468247
+  },
+  {
+   "id": "russian-nature-island-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · wave / stone",
+   "prompt": "A small wave breaking over a smooth grey stone in clear lake water",
+   "seed": 201461300
+  },
+  {
+   "id": "russian-nature-island-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · drop / rain",
+   "prompt": "One sparkling raindrop on a reed, soft rain rippling the lake behind it",
+   "seed": 451734666
+  },
+  {
+   "id": "russian-nature-island-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · cloud / wind",
+   "prompt": "Wind bending tall shoreline grasses below a long white cloud over the lake",
+   "seed": 1033625217
+  },
+  {
+   "id": "russian-nature-tracks-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · deer / hare",
+   "prompt": "A graceful deer grazing with a small brown hare in a meadow seen from a hill",
+   "seed": 1629747540
+  },
+  {
+   "id": "russian-nature-tracks-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · bear / fox",
+   "prompt": "A distant brown bear on the far side of a stream and a red fox on the near bank",
+   "seed": 1577700328
+  },
+  {
+   "id": "russian-nature-tracks-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · squirrel / hedgehog",
+   "prompt": "A red squirrel on a log looking down at a little hedgehog on the path",
+   "seed": 1390675403
+  },
+  {
+   "id": "russian-nature-tracks-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · nest / wing",
+   "prompt": "A small bird opening its wing at a woven nest among leafy branches",
+   "seed": 1254609374
+  },
+  {
+   "id": "russian-nature-tracks-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · ant / butterfly",
+   "prompt": "A bright blue butterfly and a tiny black ant on a wildflower, macro nature study",
+   "seed": 1461321389
+  },
+  {
+   "id": "russian-nature-tracks-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · frog / snake",
+   "prompt": "Green frog on a lily pad, slender grass snake on a distant sunlit bank, tranquil pond",
+   "seed": 408486641
   }
  ]
 }

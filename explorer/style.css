@@ -311,3 +311,25 @@ blockquote { border-left:4px solid #d6d9e0; margin:10px 0; padding:4px 14px; col
 .awform p { grid-column: 1 / -1; margin: 4px 0 0; }
 .awf { display: flex; flex-direction: column; font-size: 14px; gap: 3px; }
 .awf input, .awf select { font-size: 17px; padding: 6px 8px; border-radius: 8px; border: 1px solid #bbb; }
+
+/* The same two cards sit beside each painting in all four languages. */
+.nature-room { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:18px 0; align-items:stretch; }
+.nature-room h4 { color:var(--soft); margin:0 0 8px; }
+.nature-room .pic { display:block; width:100%; max-width:100%; aspect-ratio:1; object-fit:cover; margin:0; border-radius:12px; }
+.nature-room .word { min-width:0; overflow-wrap:anywhere; }
+.nature-room .word .play { margin:14px 0; }
+.nature-room summary, .nature-place > summary { cursor:pointer; color:var(--accent); font-weight:600; }
+.nature-room details { margin-top:auto; }
+.nature-peer { display:flex; align-items:center; flex-wrap:wrap; gap:6px; width:100%; padding:8px 0;
+    background:none; color:var(--ink); border:none; border-top:1px solid var(--line); font:inherit; cursor:pointer; }
+.nature-peer small { color:var(--soft); margin-right:auto; }
+.nature-peer:hover { color:var(--accent); }
+@media(max-width:960px) {
+  .nature-room { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .nature-room > :first-child { grid-column:1 / -1; text-align:center; }
+  .nature-room .picbox { max-width:320px; }
+}
+@media(max-width:600px) {
+  .nature-room { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .nature-room .word .w { font-size:1.8rem; }
+}

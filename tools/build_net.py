@@ -26,6 +26,11 @@ Edges (a -> b, kind):
 python3 tools/build_net.py           build
 python3 tools/build_net.py --check   fail if the files are not what the build would write
 """
+if __package__:
+    from . import nature_walk
+else:
+    import nature_walk
+
 import argparse
 import html
 import json
@@ -216,6 +221,21 @@ def build(root=ROOT):
             for w in r.get("words", []):
                 wid = word(w["lang"], w["text"], w.get("gloss", ""))
                 edge(wid, rid, "root", source=w.get("source", ""))
+
+    # Shared scenes are translation links, not claims of common ancestry.
+    if (root / "palaces/russian/words.tsv").is_file():
+        concepts, scenes = nature_walk.load()
+        for scene in scenes:
+            perch = node("perch:nature:" + scene["id"], kind="perch", text=scene["name"])
+            for room in scene["rooms"]:
+                for en in room["words"]:
+                    entry = concepts[en]
+                    ru = word("ru", entry["russian"], en, palace=True)
+                    edge(ru, perch, "perch", room=room["zoom"])
+                    for palace, lang in PALACES:
+                        wid = word(lang, entry[palace], en, palace=True)
+                        edge(wid, perch, "perch", room=room["zoom"])
+                        edge(ru, wid, "translation", via=en, source="Nature walk · " + en)
 
     nodes_out = sorted(nodes.values(), key=lambda n: n["id"])
     edges_out = sorted(edges, key=lambda e: (e["kind"], e["a"], e["b"], e.get("rel", "")))

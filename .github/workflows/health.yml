@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: BashTat invariants (three palaces, provenance, Net edges, no caches)
+      - name: BashTat invariants (four palaces, provenance, Net edges, no caches)
         run: python3 tools/check.py --summary health.md
 
       - name: Tatar app matches the Tatar Vault
@@ -30,7 +30,7 @@ jobs:
       - name: Bashkir cards match the imported palace and reviewed senses
         run: python3 tools/build_bashkir_mind.py --check
 
-      - name: Explorer data matches all three palaces
+      - name: Explorer data matches all four palaces
         run: |
           python3 tools/build_explorer.py --check | tee explorer.txt
           { echo ""; echo "### Explorer"; echo '```'; cat explorer.txt; echo '```'; } >> health.md

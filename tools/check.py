@@ -29,8 +29,8 @@ def problems(root=ROOT):
     out = []
     man = load_manifest(root)
     ids = [p["id"] for p in man["palaces"]]
-    if sorted(ids) != ["bashkir", "tatar", "turkish"]:
-        out.append(f"expected exactly three palaces (bashkir, tatar, turkish), got {ids}")
+    if sorted(ids) != ["bashkir", "russian", "tatar", "turkish"]:
+        out.append(f"expected four palaces (bashkir, tatar, turkish, russian), got {ids}")
     for p in man["palaces"]:
         folder = root / p["folder"]
         if not folder.is_dir():
