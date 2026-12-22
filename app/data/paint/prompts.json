@@ -4126,6 +4126,15 @@
    "seed": 34204632
   },
   {
+   "id": "russian-nature-grove-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · cuckoo / owl",
+   "prompt": "A grey cuckoo calling from a high birch branch while a round-eyed owl dozes in an oak hollow below, soft evening light filtering through the leaves",
+   "seed": 937331406
+  },
+  {
    "id": "russian-nature-grove-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4178,6 +4187,15 @@
    "title": "The island crossing · drop / rain",
    "prompt": "One sparkling raindrop on a reed, soft rain rippling the lake behind it",
    "seed": 451734666
+  },
+  {
+   "id": "russian-nature-island-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · duck / swan",
+   "prompt": "A brown duck paddling among the reeds as a white swan glides past with neck curved, ripples spreading across the calm lake at dawn",
+   "seed": 1133131316
   },
   {
    "id": "russian-nature-island-lookout",
@@ -4234,6 +4252,15 @@
    "seed": 1461321389
   },
   {
+   "id": "russian-nature-tracks-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · bee / sparrow",
+   "prompt": "A fuzzy honeybee hovering over clover while a small brown sparrow sits on a fence post nearby, singing, warm summer meadow",
+   "seed": 423437651
+  },
+  {
    "id": "russian-nature-tracks-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4241,6 +4268,195 @@
    "title": "The meadow trail · frog / snake",
    "prompt": "Green frog on a lily pad, slender grass snake on a distant sunlit bank, tranquil pond",
    "seed": 408486641
+  },
+  {
+   "id": "russian-nature-mountain-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · mountain / sun",
+   "prompt": "Bird's-eye view of rounded green Ural-like mountains under a rising golden sun, mist lying in the valleys",
+   "seed": 196495372
+  },
+  {
+   "id": "russian-nature-mountain-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · cave / rock",
+   "prompt": "The dark mouth of a limestone cave in a tall grey rock face, ferns and small birches growing from the cracks",
+   "seed": 500804075
+  },
+  {
+   "id": "russian-nature-mountain-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · pine / elk",
+   "prompt": "A tall red-barked pine beside a forest track where a calm elk with broad antlers stands among the trunks",
+   "seed": 2482815
+  },
+  {
+   "id": "russian-nature-mountain-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · river / fish",
+   "prompt": "A clear fast mountain river over pebbles, a silver fish leaping upstream, sunlight sparkling on the water",
+   "seed": 1109339419
+  },
+  {
+   "id": "russian-nature-mountain-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · violet / snail",
+   "prompt": "Close-up of a small purple violet in wet moss with a striped snail climbing its stem, morning dew",
+   "seed": 1591015183
+  },
+  {
+   "id": "russian-nature-mountain-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · falcon / wolf",
+   "prompt": "A falcon calling as it circles overhead while a grey wolf on a distant ridge lifts its head to listen",
+   "seed": 1706323344
+  },
+  {
+   "id": "russian-nature-mountain-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "mountain",
+   "title": "The mountain spring · sky / star",
+   "prompt": "A wide twilight sky over the mountain ridge with the first bright star appearing above a calm lake",
+   "seed": 1801714956
+  },
+  {
+   "id": "russian-nature-winter-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · winter / field",
+   "prompt": "Aerial view of a wide white winter field with a line of dark forest at the edge and a lone track crossing it",
+   "seed": 178623410
+  },
+  {
+   "id": "russian-nature-winter-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · fence / snow",
+   "prompt": "A crooked wooden fence half buried in deep soft snow, with a small gate leading into the field",
+   "seed": 231845094
+  },
+  {
+   "id": "russian-nature-winter-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · ice / fog",
+   "prompt": "A frozen stream covered in clear blue ice, pale fog drifting low over the banks at sunrise",
+   "seed": 60871221
+  },
+  {
+   "id": "russian-nature-winter-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · fire / smoke",
+   "prompt": "A small campfire glowing orange in the snow, grey smoke curling upward toward bare birch branches",
+   "seed": 1451888424
+  },
+  {
+   "id": "russian-nature-winter-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · scarf / sleeve",
+   "prompt": "Close-up of a hand-knitted red scarf with snowflakes on it and the woollen sleeve of a warm coat",
+   "seed": 1875681182
+  },
+  {
+   "id": "russian-nature-winter-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · crow / magpie",
+   "prompt": "A black crow and a black-and-white magpie calling to each other from snowy fence posts",
+   "seed": 1296768574
+  },
+  {
+   "id": "russian-nature-winter-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "winter",
+   "title": "The winter field · moon / night",
+   "prompt": "A full moon over the silent snowy field at night, blue shadows and a warm lit window far away",
+   "seed": 1440490108
+  },
+  {
+   "id": "russian-nature-orchard-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · garden / village",
+   "prompt": "Bird's-eye view of a small village of wooden houses, each with a green garden and fruit trees",
+   "seed": 836699862
+  },
+  {
+   "id": "russian-nature-orchard-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · well / rope",
+   "prompt": "An old wooden village well with a coiled rope and a bucket on the edge, at the orchard gate",
+   "seed": 253890272
+  },
+  {
+   "id": "russian-nature-orchard-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · apple / grape",
+   "prompt": "A path under apple trees heavy with red apples and a trellis of dark purple grapes along a wall",
+   "seed": 230792410
+  },
+  {
+   "id": "russian-nature-orchard-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · sunflower / dandelion",
+   "prompt": "A tall sunflower turning to the sun above a patch of yellow dandelions and white seed clocks",
+   "seed": 1592757634
+  },
+  {
+   "id": "russian-nature-orchard-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · egg / chick",
+   "prompt": "Close-up of a speckled egg in a straw nest beside a fluffy yellow chick just hatched",
+   "seed": 317030436
+  },
+  {
+   "id": "russian-nature-orchard-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · rooster / nightingale",
+   "prompt": "A proud rooster crowing on a fence at dawn while a small nightingale sings in the apple branches",
+   "seed": 1723647016
+  },
+  {
+   "id": "russian-nature-orchard-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "orchard",
+   "title": "The village orchard · summer / evening",
+   "prompt": "A warm summer evening over the orchard, long golden light, fireflies beginning to glow",
+   "seed": 428940234
   },
   {
    "id": "russian-everyday-home-eagle",
@@ -4286,6 +4502,15 @@
    "title": "A house at sunset · sofa / carpet",
    "prompt": "A velvet green sofa on a patterned red wool carpet in a welcoming sitting room",
    "seed": 142662780
+  },
+  {
+   "id": "russian-everyday-home-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · cat / cradle",
+   "prompt": "A ginger cat curled up purring beside a wooden rocking cradle with an embroidered quilt, lamplight in a quiet bedroom",
+   "seed": 832597846
   },
   {
    "id": "russian-everyday-home-lookout",
@@ -4342,6 +4567,15 @@
    "seed": 377229699
   },
   {
+   "id": "russian-everyday-market-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · scales / money",
+   "prompt": "Old brass market scales with apples in one pan and iron weights in the other, a few coins and a folded banknote on the wooden counter",
+   "seed": 75774220
+  },
+  {
    "id": "russian-everyday-market-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4396,6 +4630,15 @@
    "seed": 825548648
   },
   {
+   "id": "russian-everyday-classroom-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · bell / song",
+   "prompt": "A small brass school bell on the teacher's desk beside an open songbook with musical notes, children's coats on hooks behind",
+   "seed": 325520336
+  },
+  {
    "id": "russian-everyday-classroom-lookout",
    "palace": "russian",
    "kind": "pook",
@@ -4403,6 +4646,132 @@
    "title": "The schoolroom · ball / chalk",
    "prompt": "A red ball on a school playground next to a thick piece of white chalk and a chalk circle",
    "seed": 316889465
+  },
+  {
+   "id": "russian-everyday-kitchen-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · tablecloth / chair",
+   "prompt": "View from above of a kitchen with a round table under an embroidered white tablecloth and wooden chairs around it",
+   "seed": 182681179
+  },
+  {
+   "id": "russian-everyday-kitchen-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · refrigerator / coffee",
+   "prompt": "A kitchen doorway with a white refrigerator and a steaming pot of coffee on the counter beside it",
+   "seed": 110848347
+  },
+  {
+   "id": "russian-everyday-kitchen-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · flour / bread",
+   "prompt": "A wooden board dusted with flour and a fresh round loaf of bread cooling on it",
+   "seed": 483036587
+  },
+  {
+   "id": "russian-everyday-kitchen-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · samovar / tea",
+   "prompt": "A shining brass samovar at the centre of the table with glasses of amber tea and a sugar bowl",
+   "seed": 1083147412
+  },
+  {
+   "id": "russian-everyday-kitchen-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · spoon / knife",
+   "prompt": "Close-up of a carved wooden spoon and a small bread knife laid side by side on the tablecloth",
+   "seed": 1085185550
+  },
+  {
+   "id": "russian-everyday-kitchen-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · soup / pan",
+   "prompt": "A pot of soup bubbling gently and a frying pan sizzling on the stove, steam rising",
+   "seed": 1995306139
+  },
+  {
+   "id": "russian-everyday-kitchen-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "kitchen",
+   "title": "The kitchen table · candle / guest",
+   "prompt": "A candle lit on the table as a smiling guest arrives at the door with a gift, warm welcome",
+   "seed": 416483957
+  },
+  {
+   "id": "russian-everyday-library-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · library / building",
+   "prompt": "A small old stone library building with tall windows and a green roof in a town square, seen from above",
+   "seed": 786936389
+  },
+  {
+   "id": "russian-everyday-library-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · staircase / lift",
+   "prompt": "A wide wooden staircase in the library hall beside an old lift with a brass door",
+   "seed": 118268558
+  },
+  {
+   "id": "russian-everyday-library-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · dictionary / notebook",
+   "prompt": "A thick open dictionary on a reading table next to a notebook with handwritten notes",
+   "seed": 1513188168
+  },
+  {
+   "id": "russian-everyday-library-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · reader / writer",
+   "prompt": "A reader in an armchair turning pages while a writer at a desk by the window writes with a pen",
+   "seed": 529630112
+  },
+  {
+   "id": "russian-everyday-library-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · letter / signature",
+   "prompt": "Close-up of a handwritten letter on cream paper ending with a looping ink signature",
+   "seed": 286267314
+  },
+  {
+   "id": "russian-everyday-library-listen",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · poem / voice",
+   "prompt": "A person reading a poem aloud from a small book to a quiet circle of listeners",
+   "seed": 137461868
+  },
+  {
+   "id": "russian-everyday-library-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "library",
+   "title": "The town library · history / memory",
+   "prompt": "Shelves of old history books and framed photographs of the town, soft afternoon light, a place of memory",
+   "seed": 1693510295
   }
  ]
 }

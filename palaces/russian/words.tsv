@@ -1,73 +1,155 @@
-english	russian	bashkir	tatar	turkish	page
-forest	лес	урман	урман	orman	527
-tree	дерево	ағас	агач	ağaç	272
-birch	берёза	ҡайын	каен	huş	75
-oak	дуб	имән	имән	meşe	305
-spruce	ель	шыршы	чыршы	ladin	312
-branch	ветка	ботаҡ	ботак	dal	136
-root	корень	тамыр	тамыр	kök	490
-bark	кора	ҡабыҡ	кабык	kabuk	489
-mushroom	гриб	бәшмәк	гөмбә	mantar	250
-moss	мох	мүк	мүк	kara yosunu	584
-leaf	лист	япраҡ	яфрак	yaprak	532
-nut	орех	сәтләүек	чикләвек	kabuklu yemiş	764
-lake	озеро	күл	күл	göl	748
-island	остров	утрау	утрау	ada	772
-bridge	мост	күпер	күпер	köprü	583
-shore	берег	яр	яр	kıyı	74
-boat	лодка	кәмә	көймә	kayık	536
-oar	весло	ишкәк	ишкәк	kürek	135
-wave	волна	тулҡын	дулкын	dalga	168
-stone	камень	таш	таш	taş	443
-drop	капля	тамсы	тамчы	damla	447
-rain	дождь	ямғыр	яңгыр	yağmur	288
-cloud	облако	болот	болыт	bulut	715
-wind	ветер	ел	җил	rüzgâr	136
-deer	олень	болан	болан	geyik	754
-hare	заяц	ҡуян	куян	tavşan	388
-bear	медведь	айыу	аю	ayı	554
-fox	лиса	төлкө	төлке	tilki	532
-squirrel	белка	тейен	тиен	sincap	72
-hedgehog	ёж	терпе	керпе	kirpi	311
-nest	гнездо	оя	оя	yuva	236
-wing	крыло	ҡанат	канат	kanat	511
-ant	муравей	ҡырмыҫҡа	кырмыска	karınca	588
-butterfly	бабочка	күбәләк	күбәләк	kelebek	54
-frog	лягушка	баҡа	бака	kurbağa	542
-snake	змея	йылан	елан	yılan	396
-house	дом	өй	өй	ev	292
-roof	крыша	түбә	түбә	çatı	511
-door	дверь	ишек	ишек	kapı	261
-key	ключ	асҡыс	ачкыч	anahtar	466
-window	окно	тәҙрә	тәрәзә	pencere	750
-curtain	занавеска	ҡорған	пәрдә	perde	361
-lamp	лампа	лампа	лампа	lamba	521
-vase	ваза	ваза	ваза	vazo	119
-sofa	диван	диван	диван	kanepe	277
-carpet	ковёр	келәм	келәм	halı	468
-bed	кровать	карауат	карават	yatak	506
-blanket	одеяло	юрған	юрган	yorgan	743
-watermelon	арбуз	ҡарбуз	карбыз	karpuz	43
-melon	дыня	ҡауын	кавын	kavun	308
-carrot	морковь	кишер	кишер	havuç	582
-onion	лук	һуған	суган	soğan	538
-cucumber	огурец	ҡыяр	кыяр	salatalık	743
-cabbage	капуста	кәбеҫтә	кәбестә	lahana	448
-banana	банан	банан	банан	muz	58
-lemon	лимон	лимон	лимон	limon	531
-milk	молоко	һөт	сөт	süt	578
-honey	мёд	бал	бал	bal	554
-cherry	вишня	сейә	чия	vişne	151
-pear	груша	груша	груша	armut	253
-book	книга	китап	китап	kitap	466
-newspaper	газета	гәзит	газета	gazete	222
-map	карта	карта	карта	harita	450
-calendar	календарь	календарь	календарь	takvim	442
-pencil	карандаш	ҡәләм	карандаш	kurşun kalem	448
-ruler	линейка	һыҙғыс	сызгыч	cetvel	531
-paper	бумага	ҡағыҙ	кәгазь	kâğıt	112
-envelope	конверт	конверт	конверт	zarf	480
-paint	краска	буяу	буяу	boya	500
-album	альбом	альбом	альбом	albüm	31
-ball	мяч	туп	туп	top	592
-chalk	мел	аҡбур	акбур	tebeşir	556
+english	russian	bashkir	tatar	turkish	page	source
+forest	лес	урман	урман	orman	527	book
+tree	дерево	ағас	агач	ağaç	272	book
+birch	берёза	ҡайын	каен	huş	75	book
+oak	дуб	имән	имән	meşe	305	book
+spruce	ель	шыршы	чыршы	ladin	312	book
+branch	ветка	ботаҡ	ботак	dal	136	book
+root	корень	тамыр	тамыр	kök	490	book
+bark	кора	ҡабыҡ	кабык	kabuk	489	book
+mushroom	гриб	бәшмәк	гөмбә	mantar	250	book
+moss	мох	мүк	мүк	kara yosunu	584	book
+leaf	лист	япраҡ	яфрак	yaprak	532	book
+nut	орех	сәтләүек	чикләвек	kabuklu yemiş	764	book
+lake	озеро	күл	күл	göl	748	book
+island	остров	утрау	утрау	ada	772	book
+bridge	мост	күпер	күпер	köprü	583	book
+shore	берег	яр	яр	kıyı	74	book
+boat	лодка	кәмә	көймә	kayık	536	book
+oar	весло	ишкәк	ишкәк	kürek	135	book
+wave	волна	тулҡын	дулкын	dalga	168	book
+stone	камень	таш	таш	taş	443	book
+drop	капля	тамсы	тамчы	damla	447	book
+rain	дождь	ямғыр	яңгыр	yağmur	288	book
+cloud	облако	болот	болыт	bulut	715	book
+wind	ветер	ел	җил	rüzgâr	136	book
+deer	олень	болан	болан	geyik	754	book
+hare	заяц	ҡуян	куян	tavşan	388	book
+bear	медведь	айыу	аю	ayı	554	book
+fox	лиса	төлкө	төлке	tilki	532	book
+squirrel	белка	тейен	тиен	sincap	72	book
+hedgehog	ёж	терпе	керпе	kirpi	311	book
+nest	гнездо	оя	оя	yuva	236	book
+wing	крыло	ҡанат	канат	kanat	511	book
+ant	муравей	ҡырмыҫҡа	кырмыска	karınca	588	book
+butterfly	бабочка	күбәләк	күбәләк	kelebek	54	book
+frog	лягушка	баҡа	бака	kurbağa	542	book
+snake	змея	йылан	елан	yılan	396	book
+house	дом	өй	өй	ev	292	book
+roof	крыша	түбә	түбә	çatı	511	book
+door	дверь	ишек	ишек	kapı	261	book
+key	ключ	асҡыс	ачкыч	anahtar	466	book
+window	окно	тәҙрә	тәрәзә	pencere	750	book
+curtain	занавеска	ҡорған	пәрдә	perde	361	book
+lamp	лампа	лампа	лампа	lamba	521	book
+vase	ваза	ваза	ваза	vazo	119	book
+sofa	диван	диван	диван	kanepe	277	book
+carpet	ковёр	келәм	келәм	halı	468	book
+bed	кровать	карауат	карават	yatak	506	book
+blanket	одеяло	юрған	юрган	yorgan	743	book
+watermelon	арбуз	ҡарбуз	карбыз	karpuz	43	book
+melon	дыня	ҡауын	кавын	kavun	308	book
+carrot	морковь	кишер	кишер	havuç	582	book
+onion	лук	һуған	суган	soğan	538	book
+cucumber	огурец	ҡыяр	кыяр	salatalık	743	book
+cabbage	капуста	кәбеҫтә	кәбестә	lahana	448	book
+banana	банан	банан	банан	muz	58	book
+lemon	лимон	лимон	лимон	limon	531	book
+milk	молоко	һөт	сөт	süt	578	book
+honey	мёд	бал	бал	bal	554	book
+cherry	вишня	сейә	чия	vişne	151	book
+pear	груша	груша	груша	armut	253	book
+book	книга	китап	китап	kitap	466	book
+newspaper	газета	гәзит	газета	gazete	222	book
+map	карта	карта	карта	harita	450	book
+calendar	календарь	календарь	календарь	takvim	442	book
+pencil	карандаш	ҡәләм	карандаш	kurşun kalem	448	book
+ruler	линейка	һыҙғыс	сызгыч	cetvel	531	book
+paper	бумага	ҡағыҙ	кәгазь	kâğıt	112	book
+envelope	конверт	конверт	конверт	zarf	480	book
+paint	краска	буяу	буяу	boya	500	book
+album	альбом	альбом	альбом	albüm	31	book
+ball	мяч	туп	туп	top	592	book
+chalk	мел	аҡбур	акбур	tebeşir	556	book
+cuckoo	кукушка	кәкүк	күке	guguk		bank
+owl	сова	ябалаҡ	ябалак	baykuş		bank
+duck	утка	өйрәк	үрдәк	ördek		bank
+swan	лебедь	аҡҡош	аккош	kuğu		bank
+bee	пчела	ҡорт	корт	arı		bank
+sparrow	воробей	турғай	чыпчык	serçe		bank
+cat	кошка	бесәй	мәче	kedi		bank
+cradle	колыбель	бишек	бишек	beşik		bank
+scales	весы	үлсәү	үлчәү	terazi		bank
+money	деньги	аҡса	акча	para		bank
+bell	колокол	ҡыңғырау	кыңгырау	çan		bank
+song	песня	йыр	җыр	şarkı		bank
+mountain	гора	тау	тау	dağ		bank
+sun	солнце	ҡояш	кояш	güneş		bank
+cave	пещера	мәмерйә	мәгарә	mağara		bank
+rock	скала	ҡая	кыя	kaya		bank
+pine	сосна	ҡарағай	нарат	çam		bank
+elk	лось	мышы	поши	sığın		bank
+river	река	йылға	елга	ırmak		bank
+fish	рыба	балыҡ	балык	balık		bank
+violet	фиалка	миләүшә	миләүшә	menekşe		bank
+snail	улитка	ҡусҡар	кучкар	salyangoz		bank
+falcon	сокол	ыласын	лачын	doğan		bank
+wolf	волк	бүре	бүре	kurt		bank
+sky	небо	күк	күк	gök		bank
+star	звезда	йондоҙ	йолдыз	yıldız		bank
+winter	зима	ҡыш	кыш	kış		bank
+field	поле	ялан	кыр	alan		bank
+fence	забор	ҡойма	койма	çit		bank
+snow	снег	ҡар	кар	kar		bank
+ice	лёд	боҙ	боз	buz		bank
+fog	туман	томан	томан	sis		bank
+fire	огонь	ут	ут	ateş		bank
+smoke	дым	төтөн	төтен	duman		bank
+scarf	шарф	шарф	шарф	eşarp		bank
+sleeve	рукав	ең	җиң	kol		bank
+crow	ворона	ҡарға	карга	karga		bank
+magpie	сорока	һайыҫҡан	саескан	saksağan		bank
+moon	луна	ай	ай	ay		bank
+night	ночь	төн	төн	gece		bank
+garden	сад	баҡса	бакча	bahçe		bank
+village	деревня	ауыл	авыл	köy		bank
+well	колодец	ҡойо	кое	kuyu		bank
+rope	верёвка	бау	бау	urgan		bank
+apple	яблоко	алма	алма	elma		bank
+grape	виноград	йөҙөм	йөзем	üzüm		bank
+sunflower	подсолнечник	көнбағыш	көнбагыш	ayçiçeği		bank
+dandelion	одуванчик	бәпембә	тузганак	karahindiba		bank
+egg	яйцо	йомортҡа	йомырка	yumurta		bank
+chick	цыплёнок	себеш	чебеш	civciv		bank
+rooster	петух	әтәс	әтәч	horoz		bank
+nightingale	соловей	һандуғас	сандугач	bülbül		bank
+summer	лето	йәй	җәй	yaz		bank
+evening	вечер	кис	кич	akşam		bank
+tablecloth	скатерть	ашъяулыҡ	ашъяулык	masa örtüsü		bank
+chair	стул	ултырғыс	утыргыч	sandalye		bank
+refrigerator	холодильник	һыуытҡыс	суыткыч	buzdolabı		bank
+coffee	кофе	ҡәһүә	каһвә	kahve		bank
+flour	мука	он	он	un		bank
+bread	хлеб	икмәк	икмәк	ekmek		bank
+samovar	самовар	самауыр	самавыр	semaver		bank
+tea	чай	сәй	чәй	çay		bank
+spoon	ложка	ҡалаҡ	калак	kaşık		bank
+knife	нож	бысаҡ	пычак	bıçak		bank
+soup	суп	аш	аш	çorba		bank
+pan	сковорода	таба	таба	tava		bank
+candle	свеча	шәм	шәм	mum		bank
+guest	гость	ҡунаҡ	кунак	misafir		bank
+library	библиотека	китапхана	китапханә	kütüphane		bank
+building	здание	бина	бина	yapı		bank
+staircase	лестница	баҫҡыс	баскыч	merdiven		bank
+lift	лифт	лифт	лифт	asansör		bank
+dictionary	словарь	һүҙлек	сүзлек	sözlük		bank
+notebook	тетрадь	дәфтәр	дәфтәр	defter		bank
+reader	читатель	уҡыусы	укучы	okur		bank
+writer	писатель	яҙыусы	язучы	yazar		bank
+letter	письмо	хат	хат	mektup		bank
+signature	подпись	имза	имза	imza		bank
+poem	стихотворение	шиғыр	шигырь	şiir		bank
+voice	голос	тауыш	аваз	ses		bank
+history	история	тарих	тарих	tarih		bank
+memory	память	иҫ	ис	hafıza		bank

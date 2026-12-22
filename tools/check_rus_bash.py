@@ -15,7 +15,7 @@ def normalize(text):
 
 def check(directory):
     import pymupdf
-    words = list(load()[0].values()) + comparisons()
+    words = [w for w in load()[0].values() if w.get("page")] + comparisons()
     missing = []
     for start, end in [(1, 200), (201, 400), (401, 600), (601, 808)]:
         filename = directory / f"Rus-Bash Dictionary pg {start}-{end}.pdf"

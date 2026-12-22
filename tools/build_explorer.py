@@ -461,7 +461,8 @@ def add_nature(palaces, clips):
         wings = {}
         for route, (name, symbol) in nature_walk.ROUTES.items():
             wings[route] = {"id": route, "name": name, "symbol": symbol, "illustrated": True,
-                            "about": "Three imagined Perches. Follow the same pictures in four languages.",
+                            "about": f"{sum(p['walk'] == route for p in places)} imagined Perches, seven pictures each, two words a picture. "
+                                     "Follow the same pictures in four languages.",
                             "stations": [], "pook": []}
             palace["wings"].append(wings[route])
         for place in places:
@@ -474,7 +475,7 @@ def add_nature(palaces, clips):
                     term = entry[lang]
                     cards.append({"w": term, "en": concept, "clip": clips[lang].get(term, ""),
                                   "beats": term if lang == "russian" else beats(term),
-                                  "note": "Rus–Bash I · p. " + entry["page"]})
+                                  "note": nature_walk.note(entry)})
             wing["stations"].append({"id": sid, "title": place["name"], "words": cards,
                                      "nature": place["id"], "more": []})
             wing["pook"].append({"id": place["id"], "name": place["name"], "station": sid,
