@@ -83,6 +83,27 @@
    }
   ]
  },
+ "russian-everyday-classroom-listen": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A small brass school bell on the teacher's desk beside an open songbook with musical notes, children's coats on hooks behind",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 325520336,
+  "shown": 1,
+  "steps": 1,
+  "title": "The schoolroom · bell / song",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A small brass school bell on the teacher's desk beside an open songbook with musical notes, children's coats on hooks behind",
+    "seed": 325520336,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "russian-everyday-classroom-lookout": {
   "made": "2026-12-21 18:42",
   "painter": "stabilityai/sd-turbo",
@@ -209,6 +230,27 @@
    }
   ]
  },
+ "russian-everyday-home-listen": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A ginger cat curled up purring beside a wooden rocking cradle with an embroidered quilt, lamplight in a quiet bedroom",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 832597846,
+  "shown": 1,
+  "steps": 1,
+  "title": "A house at sunset · cat / cradle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A ginger cat curled up purring beside a wooden rocking cradle with an embroidered quilt, lamplight in a quiet bedroom",
+    "seed": 832597846,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "russian-everyday-home-lookout": {
   "made": "2026-12-21 18:32",
   "painter": "stabilityai/sd-turbo",
@@ -246,6 +288,300 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "White framed open window and a long blue curtain billowing in a sunlit hallway",
     "seed": 884178402,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-close": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Close-up of a carved wooden spoon and a small bread knife laid side by side on the tablecloth",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1085185550,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · spoon / knife",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close-up of a carved wooden spoon and a small bread knife laid side by side on the tablecloth",
+    "seed": 1085185550,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-eagle": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "View from above of a kitchen with a round table under an embroidered white tablecloth and wooden chairs around it",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 182681179,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · tablecloth / chair",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "View from above of a kitchen with a round table under an embroidered white tablecloth and wooden chairs around it",
+    "seed": 182681179,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-gate": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A kitchen doorway with a white refrigerator and a steaming pot of coffee on the counter beside it",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 110848347,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · refrigerator / coffee",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A kitchen doorway with a white refrigerator and a steaming pot of coffee on the counter beside it",
+    "seed": 110848347,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-heart": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A shining brass samovar at the centre of the table with glasses of amber tea and a sugar bowl",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1083147412,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · samovar / tea",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A shining brass samovar at the centre of the table with glasses of amber tea and a sugar bowl",
+    "seed": 1083147412,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-listen": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A pot of soup bubbling gently and a frying pan sizzling on the stove, steam rising",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1995306139,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · soup / pan",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A pot of soup bubbling gently and a frying pan sizzling on the stove, steam rising",
+    "seed": 1995306139,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-lookout": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A candle lit on the table as a smiling guest arrives at the door with a gift, warm welcome",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 416483957,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · candle / guest",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A candle lit on the table as a smiling guest arrives at the door with a gift, warm welcome",
+    "seed": 416483957,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-kitchen-path": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A wooden board dusted with flour and a fresh round loaf of bread cooling on it",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 483036587,
+  "shown": 1,
+  "steps": 1,
+  "title": "The kitchen table · flour / bread",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A wooden board dusted with flour and a fresh round loaf of bread cooling on it",
+    "seed": 483036587,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-close": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Close-up of a handwritten letter on cream paper ending with a looping ink signature",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 286267314,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · letter / signature",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close-up of a handwritten letter on cream paper ending with a looping ink signature",
+    "seed": 286267314,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-eagle": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A small old stone library building with tall windows and a green roof in a town square, seen from above",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 786936389,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · library / building",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A small old stone library building with tall windows and a green roof in a town square, seen from above",
+    "seed": 786936389,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-gate": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A wide wooden staircase in the library hall beside an old lift with a brass door",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 118268558,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · staircase / lift",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A wide wooden staircase in the library hall beside an old lift with a brass door",
+    "seed": 118268558,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-heart": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A reader in an armchair turning pages while a writer at a desk by the window writes with a pen",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 529630112,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · reader / writer",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A reader in an armchair turning pages while a writer at a desk by the window writes with a pen",
+    "seed": 529630112,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-listen": {
+  "made": "2026-12-22 14:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A person reading a poem aloud from a small book to a quiet circle of listeners",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 137461868,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · poem / voice",
+  "versions": [
+   {
+    "made": "2026-12-22 14:44",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A person reading a poem aloud from a small book to a quiet circle of listeners",
+    "seed": 137461868,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-lookout": {
+  "made": "2026-12-22 14:44",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Shelves of old history books and framed photographs of the town, soft afternoon light, a place of memory",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1693510295,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · history / memory",
+  "versions": [
+   {
+    "made": "2026-12-22 14:44",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Shelves of old history books and framed photographs of the town, soft afternoon light, a place of memory",
+    "seed": 1693510295,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-library-path": {
+  "made": "2026-12-22 14:43",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A thick open dictionary on a reading table next to a notebook with handwritten notes",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1513188168,
+  "shown": 1,
+  "steps": 1,
+  "title": "The town library · dictionary / notebook",
+  "versions": [
+   {
+    "made": "2026-12-22 14:43",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A thick open dictionary on a reading table next to a notebook with handwritten notes",
+    "seed": 1513188168,
     "steps": 1,
     "v": 1
    }
@@ -330,6 +666,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "Two ripe bananas beside a large whole lemon on a striped market awning table",
     "seed": 242008420,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-everyday-market-listen": {
+  "made": "2026-12-22 14:42",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Old brass market scales with apples in one pan and iron weights in the other, a few coins and a folded banknote on the wooden counter",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 75774220,
+  "shown": 1,
+  "steps": 1,
+  "title": "The covered market · scales / money",
+  "versions": [
+   {
+    "made": "2026-12-22 14:42",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Old brass market scales with apples in one pan and iron weights in the other, a few coins and a folded banknote on the wooden counter",
+    "seed": 75774220,
     "steps": 1,
     "v": 1
    }
@@ -461,6 +818,27 @@
    }
   ]
  },
+ "russian-nature-grove-listen": {
+  "made": "2026-12-22 14:38",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A grey cuckoo calling from a high birch branch while a round-eyed owl dozes in an oak hollow below, soft evening light filtering through the leaves",
+  "reroll": 0,
+  "seconds": 20,
+  "seed": 937331406,
+  "shown": 1,
+  "steps": 1,
+  "title": "The birch grove · cuckoo / owl",
+  "versions": [
+   {
+    "made": "2026-12-22 14:38",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A grey cuckoo calling from a high birch branch while a round-eyed owl dozes in an oak hollow below, soft evening light filtering through the leaves",
+    "seed": 937331406,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "russian-nature-grove-lookout": {
   "made": "2026-12-21 13:59",
   "painter": "stabilityai/sd-turbo",
@@ -587,6 +965,27 @@
    }
   ]
  },
+ "russian-nature-island-listen": {
+  "made": "2026-12-22 14:38",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A brown duck paddling among the reeds as a white swan glides past with neck curved, ripples spreading across the calm lake at dawn",
+  "reroll": 0,
+  "seconds": 9,
+  "seed": 1133131316,
+  "shown": 1,
+  "steps": 1,
+  "title": "The island crossing · duck / swan",
+  "versions": [
+   {
+    "made": "2026-12-22 14:38",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A brown duck paddling among the reeds as a white swan glides past with neck curved, ripples spreading across the calm lake at dawn",
+    "seed": 1133131316,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "russian-nature-island-lookout": {
   "made": "2026-12-21 14:07",
   "painter": "stabilityai/sd-turbo",
@@ -624,6 +1023,300 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "A wooden rowing boat with one long wooden oar resting across it",
     "seed": 1277468247,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-close": {
+  "made": "2026-12-22 14:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Close-up of a small purple violet in wet moss with a striped snail climbing its stem, morning dew",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1591015183,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · violet / snail",
+  "versions": [
+   {
+    "made": "2026-12-22 14:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close-up of a small purple violet in wet moss with a striped snail climbing its stem, morning dew",
+    "seed": 1591015183,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-eagle": {
+  "made": "2026-12-22 14:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bird's-eye view of rounded green Ural-like mountains under a rising golden sun, mist lying in the valleys",
+  "reroll": 0,
+  "seconds": 21,
+  "seed": 196495372,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · mountain / sun",
+  "versions": [
+   {
+    "made": "2026-12-22 14:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bird's-eye view of rounded green Ural-like mountains under a rising golden sun, mist lying in the valleys",
+    "seed": 196495372,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-gate": {
+  "made": "2026-12-22 14:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The dark mouth of a limestone cave in a tall grey rock face, ferns and small birches growing from the cracks",
+  "reroll": 0,
+  "seconds": 10,
+  "seed": 500804075,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · cave / rock",
+  "versions": [
+   {
+    "made": "2026-12-22 14:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The dark mouth of a limestone cave in a tall grey rock face, ferns and small birches growing from the cracks",
+    "seed": 500804075,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-heart": {
+  "made": "2026-12-22 14:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A clear fast mountain river over pebbles, a silver fish leaping upstream, sunlight sparkling on the water",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1109339419,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · river / fish",
+  "versions": [
+   {
+    "made": "2026-12-22 14:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A clear fast mountain river over pebbles, a silver fish leaping upstream, sunlight sparkling on the water",
+    "seed": 1109339419,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-listen": {
+  "made": "2026-12-22 14:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A falcon calling as it circles overhead while a grey wolf on a distant ridge lifts its head to listen",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1706323344,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · falcon / wolf",
+  "versions": [
+   {
+    "made": "2026-12-22 14:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A falcon calling as it circles overhead while a grey wolf on a distant ridge lifts its head to listen",
+    "seed": 1706323344,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-lookout": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A wide twilight sky over the mountain ridge with the first bright star appearing above a calm lake",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1801714956,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · sky / star",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A wide twilight sky over the mountain ridge with the first bright star appearing above a calm lake",
+    "seed": 1801714956,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-mountain-path": {
+  "made": "2026-12-22 14:39",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A tall red-barked pine beside a forest track where a calm elk with broad antlers stands among the trunks",
+  "reroll": 0,
+  "seconds": 15,
+  "seed": 2482815,
+  "shown": 1,
+  "steps": 1,
+  "title": "The mountain spring · pine / elk",
+  "versions": [
+   {
+    "made": "2026-12-22 14:39",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A tall red-barked pine beside a forest track where a calm elk with broad antlers stands among the trunks",
+    "seed": 2482815,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-close": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Close-up of a speckled egg in a straw nest beside a fluffy yellow chick just hatched",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 317030436,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · egg / chick",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close-up of a speckled egg in a straw nest beside a fluffy yellow chick just hatched",
+    "seed": 317030436,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-eagle": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bird's-eye view of a small village of wooden houses, each with a green garden and fruit trees",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 836699862,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · garden / village",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bird's-eye view of a small village of wooden houses, each with a green garden and fruit trees",
+    "seed": 836699862,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-gate": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An old wooden village well with a coiled rope and a bucket on the edge, at the orchard gate",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 253890272,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · well / rope",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An old wooden village well with a coiled rope and a bucket on the edge, at the orchard gate",
+    "seed": 253890272,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-heart": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A tall sunflower turning to the sun above a patch of yellow dandelions and white seed clocks",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1592757634,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · sunflower / dandelion",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A tall sunflower turning to the sun above a patch of yellow dandelions and white seed clocks",
+    "seed": 1592757634,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-listen": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A proud rooster crowing on a fence at dawn while a small nightingale sings in the apple branches",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1723647016,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · rooster / nightingale",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A proud rooster crowing on a fence at dawn while a small nightingale sings in the apple branches",
+    "seed": 1723647016,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-lookout": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A warm summer evening over the orchard, long golden light, fireflies beginning to glow",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 428940234,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · summer / evening",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A warm summer evening over the orchard, long golden light, fireflies beginning to glow",
+    "seed": 428940234,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-orchard-path": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A path under apple trees heavy with red apples and a trellis of dark purple grapes along a wall",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 230792410,
+  "shown": 1,
+  "steps": 1,
+  "title": "The village orchard · apple / grape",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A path under apple trees heavy with red apples and a trellis of dark purple grapes along a wall",
+    "seed": 230792410,
     "steps": 1,
     "v": 1
    }
@@ -713,6 +1406,27 @@
    }
   ]
  },
+ "russian-nature-tracks-listen": {
+  "made": "2026-12-22 14:38",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A fuzzy honeybee hovering over clover while a small brown sparrow sits on a fence post nearby, singing, warm summer meadow",
+  "reroll": 0,
+  "seconds": 13,
+  "seed": 423437651,
+  "shown": 1,
+  "steps": 1,
+  "title": "The meadow trail · bee / sparrow",
+  "versions": [
+   {
+    "made": "2026-12-22 14:38",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A fuzzy honeybee hovering over clover while a small brown sparrow sits on a fence post nearby, singing, warm summer meadow",
+    "seed": 423437651,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "russian-nature-tracks-lookout": {
   "made": "2026-12-21 14:14",
   "painter": "stabilityai/sd-turbo",
@@ -750,6 +1464,153 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "A red squirrel on a log looking down at a little hedgehog on the path",
     "seed": 1390675403,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-close": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Close-up of a hand-knitted red scarf with snowflakes on it and the woollen sleeve of a warm coat",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1875681182,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · scarf / sleeve",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close-up of a hand-knitted red scarf with snowflakes on it and the woollen sleeve of a warm coat",
+    "seed": 1875681182,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-eagle": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Aerial view of a wide white winter field with a line of dark forest at the edge and a lone track crossing it",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 178623410,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · winter / field",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Aerial view of a wide white winter field with a line of dark forest at the edge and a lone track crossing it",
+    "seed": 178623410,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-gate": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A crooked wooden fence half buried in deep soft snow, with a small gate leading into the field",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 231845094,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · fence / snow",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A crooked wooden fence half buried in deep soft snow, with a small gate leading into the field",
+    "seed": 231845094,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-heart": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A small campfire glowing orange in the snow, grey smoke curling upward toward bare birch branches",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1451888424,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · fire / smoke",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A small campfire glowing orange in the snow, grey smoke curling upward toward bare birch branches",
+    "seed": 1451888424,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-listen": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A black crow and a black-and-white magpie calling to each other from snowy fence posts",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1296768574,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · crow / magpie",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A black crow and a black-and-white magpie calling to each other from snowy fence posts",
+    "seed": 1296768574,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-lookout": {
+  "made": "2026-12-22 14:41",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A full moon over the silent snowy field at night, blue shadows and a warm lit window far away",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1440490108,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · moon / night",
+  "versions": [
+   {
+    "made": "2026-12-22 14:41",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A full moon over the silent snowy field at night, blue shadows and a warm lit window far away",
+    "seed": 1440490108,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "russian-nature-winter-path": {
+  "made": "2026-12-22 14:40",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A frozen stream covered in clear blue ice, pale fog drifting low over the banks at sunrise",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 60871221,
+  "shown": 1,
+  "steps": 1,
+  "title": "The winter field · ice / fog",
+  "versions": [
+   {
+    "made": "2026-12-22 14:40",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A frozen stream covered in clear blue ice, pale fog drifting low over the banks at sunrise",
+    "seed": 60871221,
     "steps": 1,
     "v": 1
    }

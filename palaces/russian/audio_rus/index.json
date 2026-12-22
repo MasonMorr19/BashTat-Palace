@@ -1,8 +1,26 @@
 {
+ "026f813c0f714b76f9fe763c056f0a46": {
+  "crisp": true,
+  "said": "это мука",
+  "text": "Это мука.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "0359c6381cdb5fd421d0b558b79ffeda": {
+  "crisp": true,
+  "said": "это яблоко",
+  "text": "Это яблоко.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "06f9ba5cb7e1a1b3f8581466a011e95e": {
   "crisp": true,
   "said": "это дождь",
   "text": "Это дождь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "0782f211bd0fa0cca167c88a79c0db9d": {
+  "crisp": true,
+  "said": "это хлеб",
+  "text": "Это хлеб.",
   "voice": "facebook/mms-tts-rus"
  },
  "078b334bdb19adf950f0d2e18bd12e0d": {
@@ -17,6 +35,18 @@
   "text": "Это ель.",
   "voice": "facebook/mms-tts-rus"
  },
+ "085da5b028064bf0ea5de8204d57e811": {
+  "crisp": true,
+  "said": "это стул",
+  "text": "Это стул.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "0919b71f81c1c284af2ea8a41591b8ef": {
+  "crisp": true,
+  "said": "рыба",
+  "text": "рыба",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0ae1cdffe19f2bdfc7aac55c25acd842": {
   "crisp": true,
   "said": "это дыня",
@@ -27,6 +57,12 @@
   "crisp": true,
   "said": "запах",
   "text": "запах",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "0ce2f8cee252b8b9413cf2e62b7de1b0": {
+  "crisp": true,
+  "said": "хлеб",
+  "text": "хлеб",
   "voice": "facebook/mms-tts-rus"
  },
  "0d6d44837bc17e01bd18898f8a0bd3fd": {
@@ -41,10 +77,22 @@
   "text": "Это кровать.",
   "voice": "facebook/mms-tts-rus"
  },
+ "0f4cfb0aa77c1fd45bcf2207e25f8719": {
+  "crisp": true,
+  "said": "это подсолнечник",
+  "text": "Это подсолнечник.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0fe9ef886410f763de45bec48356b8e3": {
   "crisp": true,
   "said": "что это",
   "text": "Что это?",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "10cbd6eb8852cb51791acf54f54388ba": {
+  "crisp": true,
+  "said": "это стихотворение",
+  "text": "Это стихотворение.",
   "voice": "facebook/mms-tts-rus"
  },
  "11102017c177e52022b2e36f35971d29": {
@@ -65,6 +113,12 @@
   "text": "Это белка.",
   "voice": "facebook/mms-tts-rus"
  },
+ "1252340b32e6bca9611c04b919efa4f5": {
+  "crisp": true,
+  "said": "лед",
+  "text": "лёд",
+  "voice": "facebook/mms-tts-rus"
+ },
  "12602c1dd0417c113c27e467ab2b1a9c": {
   "crisp": true,
   "said": "это корень",
@@ -75,6 +129,12 @@
   "crisp": true,
   "said": "это мед",
   "text": "Это мёд.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "13d91ac701253da7f20b6df5157dc877": {
+  "crisp": true,
+  "said": "колодец",
+  "text": "колодец",
   "voice": "facebook/mms-tts-rus"
  },
  "161dc8a602034b373d6d0862a0c6f748": {
@@ -89,16 +149,76 @@
   "text": "лук",
   "voice": "facebook/mms-tts-rus"
  },
+ "16bf57cf91cfc65a502c8336c15c458c": {
+  "crisp": true,
+  "said": "это гора",
+  "text": "Это гора.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "180e09462ed5bfdf97392b8e80bd88ea": {
+  "crisp": true,
+  "said": "это пчела",
+  "text": "Это пчела.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "183e77c721feb2f09e2e003ec9ee0464": {
+  "crisp": true,
+  "said": "это лето",
+  "text": "Это лето.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "18e86cd968375583a114457a1b228a10": {
+  "crisp": true,
+  "said": "это сосна",
+  "text": "Это сосна.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "19574492901093bd9589aaa85b859052": {
   "crisp": true,
   "said": "это банан",
   "text": "Это банан.",
   "voice": "facebook/mms-tts-rus"
  },
+ "1aaa4172645fece0a8e70b9fe679501f": {
+  "crisp": true,
+  "said": "это тетрадь",
+  "text": "Это тетрадь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1ac5bb924ab8420222cc5ce70c7e24e2": {
+  "crisp": true,
+  "said": "подпись",
+  "text": "подпись",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1afa148eb41f2e7103f21410bf48346c": {
+  "crisp": true,
+  "said": "яблоко",
+  "text": "яблоко",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1b154879c7ea4edfdabef1b2f7fcf184": {
+  "crisp": true,
+  "said": "ночь",
+  "text": "ночь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1b2144263ec11ca85453095063ec0bef": {
+  "crisp": true,
+  "said": "забор",
+  "text": "забор",
+  "voice": "facebook/mms-tts-rus"
+ },
  "1b2b9a03f4bb0cfb9875a4d9b170f27f": {
   "crisp": true,
   "said": "это лес",
   "text": "Это лес.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1b32f99bb81958e6122af1fe0159c246": {
+  "crisp": true,
+  "said": "это волк",
+  "text": "Это волк.",
   "voice": "facebook/mms-tts-rus"
  },
  "1b425e57e082016471722c6bdf7cd5b9": {
@@ -161,6 +281,12 @@
   "text": "Это лампа.",
   "voice": "facebook/mms-tts-rus"
  },
+ "22a68c39e3f1d7567e67793d3d35f1d4": {
+  "crisp": true,
+  "said": "это песня",
+  "text": "Это песня.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "236a80bfdd0a66a1b4d6af0175533e91": {
   "crisp": true,
   "said": "волна",
@@ -197,10 +323,22 @@
   "text": "календарь",
   "voice": "facebook/mms-tts-rus"
  },
+ "26ce82364b91b61a5f5ff1b76700fbde": {
+  "crisp": true,
+  "said": "подсолнечник",
+  "text": "подсолнечник",
+  "voice": "facebook/mms-tts-rus"
+ },
  "279fda04fb949cfc4ed7b79aae63778b": {
   "crisp": true,
   "said": "облако",
   "text": "облако",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "28becc37066745cfe18b6ceb044265b5": {
+  "crisp": true,
+  "said": "здание",
+  "text": "здание",
   "voice": "facebook/mms-tts-rus"
  },
  "291f377694d12bc58c0d7210f54c9e7c": {
@@ -209,10 +347,64 @@
   "text": "диван",
   "voice": "facebook/mms-tts-rus"
  },
+ "2933a45c0129d942e0451b2d41aea463": {
+  "crisp": true,
+  "said": "это сова",
+  "text": "Это сова.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "29a0aad37d388272336a8110d418de4d": {
+  "crisp": true,
+  "said": "это забор",
+  "text": "Это забор.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2b91be736c8cd09dbf7d02a52d4381b6": {
+  "crisp": true,
+  "said": "это огонь",
+  "text": "Это огонь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2d8b6937c4f2c225a0a2b1c824a66fac": {
+  "crisp": true,
+  "said": "это небо",
+  "text": "Это небо.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2dc45c1e83b904fbd4b6c6835948e241": {
+  "crisp": true,
+  "said": "гора",
+  "text": "гора",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2e7fc04f40cecc39f374d5be5830c892": {
+  "crisp": true,
+  "said": "яйцо",
+  "text": "яйцо",
+  "voice": "facebook/mms-tts-rus"
+ },
  "317bbce3fe3674261d3cd74dbc8c23dc": {
   "crisp": true,
   "said": "коза",
   "text": "коза",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "327984655c463c58011dc47008321db8": {
+  "crisp": true,
+  "said": "это память",
+  "text": "Это память.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "32f3eff1afc47876105e46d35969da88": {
+  "crisp": true,
+  "said": "читатель",
+  "text": "читатель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "3458632fa9b5d3c0cdb14e2e0497bf0d": {
+  "crisp": true,
+  "said": "луна",
+  "text": "луна",
   "voice": "facebook/mms-tts-rus"
  },
  "354364524b542f04a9b04e59bf1e90b9": {
@@ -239,10 +431,34 @@
   "text": "змея",
   "voice": "facebook/mms-tts-rus"
  },
+ "36300c06d667ec6aca2d6c741daa31c4": {
+  "crisp": true,
+  "said": "нож",
+  "text": "нож",
+  "voice": "facebook/mms-tts-rus"
+ },
  "3672fb90b1ea084407ffbec2f183b8ae": {
   "crisp": true,
   "said": "лебедь",
   "text": "лебедь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "3860994d308f66825d151ce22d609897": {
+  "crisp": true,
+  "said": "лето",
+  "text": "лето",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "39d3711a08570251a79c616538d22934": {
+  "crisp": true,
+  "said": "это колокол",
+  "text": "Это колокол.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "3ac7f565cd3dd60a832cd761d5fb9607": {
+  "crisp": true,
+  "said": "это петух",
+  "text": "Это петух.",
   "voice": "facebook/mms-tts-rus"
  },
  "3b7c6728984d4546ad02ebeba1868d2c": {
@@ -261,6 +477,12 @@
   "crisp": true,
   "said": "занавеска",
   "text": "занавеска",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "3c69f30acee7c0e03ac66851b7957445": {
+  "crisp": true,
+  "said": "суп",
+  "text": "суп",
   "voice": "facebook/mms-tts-rus"
  },
  "3ced18aa4be1bae1dc938f55542c0ff3": {
@@ -293,16 +515,52 @@
   "text": "карандаш",
   "voice": "facebook/mms-tts-rus"
  },
+ "4369510933affb37caafc67d62f966e5": {
+  "crisp": true,
+  "said": "это пещера",
+  "text": "Это пещера.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "44bd1327c93270f615f7532641235458": {
+  "crisp": true,
+  "said": "это лифт",
+  "text": "Это лифт.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "44e4751ea8fb1a0a68c82600077b8a1b": {
+  "crisp": true,
+  "said": "деньги",
+  "text": "деньги",
+  "voice": "facebook/mms-tts-rus"
+ },
  "44f4c08c02718a58b44db44045eb9bdd": {
   "crisp": true,
   "said": "это лимон",
   "text": "Это лимон.",
   "voice": "facebook/mms-tts-rus"
  },
+ "45fd8b03e82f0552d05743bcad257e6c": {
+  "crisp": true,
+  "said": "кукушка",
+  "text": "кукушка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4704a05e0f53afabe27065b72c714243": {
+  "crisp": true,
+  "said": "это суп",
+  "text": "Это суп.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "477411d3a558e71b534407ffb19381dd": {
   "crisp": true,
   "said": "это весло",
   "text": "Это весло.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "47bf6df7d2515d8dba66ca51c58c393d": {
+  "crisp": true,
+  "said": "пещера",
+  "text": "пещера",
   "voice": "facebook/mms-tts-rus"
  },
  "47e2e037be918e7b1a652f3fea286a4a": {
@@ -323,16 +581,46 @@
   "text": "дуб",
   "voice": "facebook/mms-tts-rus"
  },
+ "4d25b6f9f5db57f6fc6837c67f26f728": {
+  "crisp": true,
+  "said": "это ворона",
+  "text": "Это ворона.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4d7c03121e8a015e761fcd22c6f4f9ce": {
+  "crisp": true,
+  "said": "пчела",
+  "text": "пчела",
+  "voice": "facebook/mms-tts-rus"
+ },
  "4d8634b1b2acb7352fc8cc242613ab85": {
   "crisp": true,
   "said": "наука",
   "text": "наука",
   "voice": "facebook/mms-tts-rus"
  },
+ "4f77de71d127b0d27c2c86d2e9ea970c": {
+  "crisp": true,
+  "said": "это ложка",
+  "text": "Это ложка.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5035edc8ae38a93ca23c5820175a6d4e": {
   "crisp": true,
   "said": "это занавеска",
   "text": "Это занавеска.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "514c968d98f7a3ce1720e9dc94e2d1ed": {
+  "crisp": true,
+  "said": "это поле",
+  "text": "Это поле.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "51fceb6fea33d4c848478d567d5ec9ed": {
+  "crisp": true,
+  "said": "это снег",
+  "text": "Это снег.",
   "voice": "facebook/mms-tts-rus"
  },
  "5357697c1b34fc0e77d6ea021670e9f9": {
@@ -353,10 +641,40 @@
   "text": "мяч",
   "voice": "facebook/mms-tts-rus"
  },
+ "549670f1c148b36c5c53ecb7f4293d85": {
+  "crisp": true,
+  "said": "поле",
+  "text": "поле",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "55255a6b99f57bae989a5e51bdab3543": {
+  "crisp": true,
+  "said": "свеча",
+  "text": "свеча",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "567136873e70d017ddc1b66cbaeabd2c": {
+  "crisp": true,
+  "said": "весы",
+  "text": "весы",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "570e51a3bb4b2ee98cc0eeae81c18ee4": {
+  "crisp": true,
+  "said": "это скатерть",
+  "text": "Это скатерть.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "57220c9eda74568e5e37c055643a0bad": {
   "crisp": true,
   "said": "книга",
   "text": "книга",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "575cb936f090ddb9edbfde62ddf9b18c": {
+  "crisp": true,
+  "said": "чай",
+  "text": "чай",
   "voice": "facebook/mms-tts-rus"
  },
  "577d0ba7e37e163a5115cca2b4f91dca": {
@@ -377,6 +695,12 @@
   "text": "корень",
   "voice": "facebook/mms-tts-rus"
  },
+ "5bfc618791a9e5972cb5dd976359a9dc": {
+  "crisp": true,
+  "said": "гость",
+  "text": "гость",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5c03a57892e58b520882c5a2a94c96f3": {
   "crisp": true,
   "said": "это крыша",
@@ -395,6 +719,18 @@
   "text": "весло",
   "voice": "facebook/mms-tts-rus"
  },
+ "5cfa60ffc1714c8aff5b733a28e2c667": {
+  "crisp": true,
+  "said": "писатель",
+  "text": "писатель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5cfb598f45202b028118b87e6c602c9e": {
+  "crisp": true,
+  "said": "это солнце",
+  "text": "Это солнце.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5d4b89960d9662fce8c056afd0ae1682": {
   "crisp": true,
   "said": "это мост",
@@ -407,10 +743,22 @@
   "text": "Это капуста.",
   "voice": "facebook/mms-tts-rus"
  },
+ "5dbc71ebf3ea00ce52c51d9d2db507e0": {
+  "crisp": true,
+  "said": "мука",
+  "text": "мука",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5dd26e6d3107a321092adf1448f07532": {
   "crisp": true,
   "said": "мед",
   "text": "мёд",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5e4c1257a470ed2e678f1c5abcb44a39": {
+  "crisp": true,
+  "said": "скала",
+  "text": "скала",
   "voice": "facebook/mms-tts-rus"
  },
  "5eb1e98f8c236389c3274a3734cd7534": {
@@ -419,10 +767,58 @@
   "text": "Это календарь.",
   "voice": "facebook/mms-tts-rus"
  },
+ "5f41bb4f10e9745bc1ff20b10b8502fb": {
+  "crisp": true,
+  "said": "сова",
+  "text": "сова",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5f6d1e248ea63dd11c67b95dadeee532": {
+  "crisp": true,
+  "said": "история",
+  "text": "история",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5fa4abc41c6dfa0b479e95cb38c4289e": {
+  "crisp": true,
+  "said": "лось",
+  "text": "лось",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "615076aeec09422507c6ffb62f1ca5c7": {
+  "crisp": true,
+  "said": "это лебедь",
+  "text": "Это лебедь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "640601d144a3613b6821586daa86b1a1": {
+  "crisp": true,
+  "said": "это самовар",
+  "text": "Это самовар.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6429290b47914e53dbb83ba7a896b65f": {
   "crisp": true,
   "said": "это кора",
   "text": "Это кора.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "64d227cbce89b12f891475396ea7c40e": {
+  "crisp": true,
+  "said": "это письмо",
+  "text": "Это письмо.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6636fad5f53c93ce5427713f1280f368": {
+  "crisp": true,
+  "said": "это сорока",
+  "text": "Это сорока.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6703f2f04ccb4691b7fe5347117ef3e4": {
+  "crisp": true,
+  "said": "сорока",
+  "text": "сорока",
   "voice": "facebook/mms-tts-rus"
  },
  "671004a5aee4e50d89adf1c94a53cd10": {
@@ -431,10 +827,34 @@
   "text": "крыша",
   "voice": "facebook/mms-tts-rus"
  },
+ "6748032de1f0d6135140ebb46b92de26": {
+  "crisp": true,
+  "said": "это лед",
+  "text": "Это лёд.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6b94c45ea9cf13e528ddec11cf59fd69": {
+  "crisp": true,
+  "said": "голос",
+  "text": "голос",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6bc3b2f513153c98debdb2b6377182da": {
   "crisp": true,
   "said": "это ковер",
   "text": "Это ковёр.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6cc53a0d7b4a8176ca737a8c784dcc3f": {
+  "crisp": true,
+  "said": "это виноград",
+  "text": "Это виноград.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6d15f461c8b743a5a845cacdd13e0b60": {
+  "crisp": true,
+  "said": "это подпись",
+  "text": "Это подпись.",
   "voice": "facebook/mms-tts-rus"
  },
  "6fbc59957b2dc2a209ae27480bfa78e5": {
@@ -449,10 +869,34 @@
   "text": "Это берёза.",
   "voice": "facebook/mms-tts-rus"
  },
+ "708983b42e436c33f466a9a0a761dfa0": {
+  "crisp": true,
+  "said": "соловей",
+  "text": "соловей",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "722b5e1ec2b7a23823e42140b4573c3f": {
+  "crisp": true,
+  "said": "это деньги",
+  "text": "Это деньги.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "72b8bcb6cda933e15f081f8a67900ca6": {
   "crisp": true,
   "said": "это карта",
   "text": "Это карта.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "72bd10d3a9292f82c9bf58e99064a1e4": {
+  "crisp": true,
+  "said": "это рыба",
+  "text": "Это рыба.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7332b0b8f436ff2d14e5c6b29039c56b": {
+  "crisp": true,
+  "said": "это кофе",
+  "text": "Это кофе.",
   "voice": "facebook/mms-tts-rus"
  },
  "739ca776e7c26b39876203ae6e1aa37d": {
@@ -461,10 +905,52 @@
   "text": "гнездо",
   "voice": "facebook/mms-tts-rus"
  },
+ "73abbe1ec717469971dcf5018593a556": {
+  "crisp": true,
+  "said": "это колодец",
+  "text": "Это колодец.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "74e22bf40d17e8cbad1b35d64f1a9ddb": {
+  "crisp": true,
+  "said": "это история",
+  "text": "Это история.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "753cfcac3a43e7cf942dc9ee5e3dfc3c": {
+  "crisp": true,
+  "said": "небо",
+  "text": "небо",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "75cdbfc37971948fd9dcc639dd6a131b": {
+  "crisp": true,
+  "said": "это свеча",
+  "text": "Это свеча.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "77b3570a5aecc7ee37f972f4f4c9898a": {
   "crisp": true,
   "said": "это лодка",
   "text": "Это лодка.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "77d425fa609d564e6bc4e06ebfc698c3": {
+  "crisp": true,
+  "said": "цыпленок",
+  "text": "цыплёнок",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "79586228187de9eff4c5229984f7ef43": {
+  "crisp": true,
+  "said": "это веревка",
+  "text": "Это верёвка.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7974a83ca223f6b3c23030a7309adca6": {
+  "crisp": true,
+  "said": "это дым",
+  "text": "Это дым.",
   "voice": "facebook/mms-tts-rus"
  },
  "79923ad9e01d44770c5467be5496a9ed": {
@@ -479,10 +965,22 @@
   "text": "мама",
   "voice": "facebook/mms-tts-rus"
  },
+ "79e7945e2857ae3022daa55271886b91": {
+  "crisp": true,
+  "said": "туман",
+  "text": "туман",
+  "voice": "facebook/mms-tts-rus"
+ },
  "79ea1a77f66437c40461017deb802591": {
   "crisp": true,
   "said": "вишня",
   "text": "вишня",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7a2bc969adf4f2684a89088dade66f87": {
+  "crisp": true,
+  "said": "это гость",
+  "text": "Это гость.",
   "voice": "facebook/mms-tts-rus"
  },
  "7da470cd2d0c5668cab374fe9c929298": {
@@ -501,6 +999,24 @@
   "crisp": true,
   "said": "это бумага",
   "text": "Это бумага.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7fde886f5f7a66d01ddb5509108caa19": {
+  "crisp": true,
+  "said": "холодильник",
+  "text": "холодильник",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7fe4d731a6742aff9bdd6f7744a5c06c": {
+  "crisp": true,
+  "said": "петух",
+  "text": "петух",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8017178fcdd41b3b9ca7a9ffa2390639": {
+  "crisp": true,
+  "said": "колокол",
+  "text": "колокол",
   "voice": "facebook/mms-tts-rus"
  },
  "81b54908b55a5f095519b3f14c53294a": {
@@ -551,6 +1067,24 @@
   "text": "ветер",
   "voice": "facebook/mms-tts-rus"
  },
+ "87664e5d4375a7c89e31dc1eb36d175b": {
+  "crisp": true,
+  "said": "это чай",
+  "text": "Это чай.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8779a4ccd0dcdfe706b7fa5ef20368b9": {
+  "crisp": true,
+  "said": "это вечер",
+  "text": "Это вечер.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "88c074db318e77b23ec04fd0d6e9162c": {
+  "crisp": true,
+  "said": "улитка",
+  "text": "улитка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "89aa98f46405a278f992b1ff26cf79da": {
   "crisp": true,
   "said": "конверт",
@@ -561,6 +1095,18 @@
   "crisp": true,
   "said": "ковер",
   "text": "ковёр",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8b08d1aded609a138d1e813b3df81c69": {
+  "crisp": true,
+  "said": "огонь",
+  "text": "огонь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8b244a00c6574f361e1b85467e59673c": {
+  "crisp": true,
+  "said": "это нож",
+  "text": "Это нож.",
   "voice": "facebook/mms-tts-rus"
  },
  "8b48136557ae2e16c033c0d25dffc6b1": {
@@ -587,10 +1133,40 @@
   "text": "Это карандаш.",
   "voice": "facebook/mms-tts-rus"
  },
+ "8d93aa2092d26cb0982d1613246b7b2e": {
+  "crisp": true,
+  "said": "это колыбель",
+  "text": "Это колыбель.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8f31965819b1b07aeac7e4b9ac63c11c": {
+  "crisp": true,
+  "said": "письмо",
+  "text": "письмо",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9097f2a5cc691059097bf43d0b910ac8": {
+  "crisp": true,
+  "said": "зима",
+  "text": "зима",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9108bfc4c42f809a1e2de4b0a7598d47": {
+  "crisp": true,
+  "said": "песня",
+  "text": "песня",
+  "voice": "facebook/mms-tts-rus"
+ },
  "9206f84199161e0b71cc27c68b171fa6": {
   "crisp": true,
   "said": "мелодия",
   "text": "мелодия",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "93b00e895f9e8205d351fffd18bbf99f": {
+  "crisp": true,
+  "said": "это здание",
+  "text": "Это здание.",
   "voice": "facebook/mms-tts-rus"
  },
  "93c65ac403bad1bc1873e428891f8059": {
@@ -605,6 +1181,24 @@
   "text": "библиотека",
   "voice": "facebook/mms-tts-rus"
  },
+ "951c4fd94ecf52220f434b3efbce6466": {
+  "crisp": true,
+  "said": "колыбель",
+  "text": "колыбель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "96669db67c1f7d0b5c3ba1c14c4973b9": {
+  "crisp": true,
+  "said": "лестница",
+  "text": "лестница",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "967693ad25eb937e963a8b597aa89325": {
+  "crisp": true,
+  "said": "это луна",
+  "text": "Это луна.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "980de4067e3cb0bc631f9df80fd694bc": {
   "crisp": true,
   "said": "ветка",
@@ -615,6 +1209,12 @@
   "crisp": true,
   "said": "это берег",
   "text": "Это берег.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9981477ee11038a5f9d3830f35f91f7f": {
+  "crisp": true,
+  "said": "это библиотека",
+  "text": "Это библиотека.",
   "voice": "facebook/mms-tts-rus"
  },
  "9a544a812de884c0026b84571a7b26f8": {
@@ -641,10 +1241,34 @@
   "text": "деревня",
   "voice": "facebook/mms-tts-rus"
  },
+ "9d0dcec8c38b2f8b3354a09b0ba5f7b3": {
+  "crisp": true,
+  "said": "это рукав",
+  "text": "Это рукав.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9d400756c608b478fb7156b9795a88e8": {
+  "crisp": true,
+  "said": "кошка",
+  "text": "кошка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "9dadf3b5632f9681da1750d9f4ba0fb0": {
   "crisp": true,
   "said": "это змея",
   "text": "Это змея.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9f7113ebf4c65a9892c269810c0fe929": {
+  "crisp": true,
+  "said": "дым",
+  "text": "дым",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9fc831db4a4909c82c3fd07fbd799b53": {
+  "crisp": true,
+  "said": "это писатель",
+  "text": "Это писатель.",
   "voice": "facebook/mms-tts-rus"
  },
  "a1c24b6bd247022228f198c689cbfbd9": {
@@ -653,10 +1277,28 @@
   "text": "Это вишня.",
   "voice": "facebook/mms-tts-rus"
  },
+ "a1ee727fc3d0764fe8f35715d4f9563a": {
+  "crisp": true,
+  "said": "это цыпленок",
+  "text": "Это цыплёнок.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "a3cb66af02e82685a7c79600faf65c3e": {
   "crisp": true,
   "said": "мел",
   "text": "мел",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a4caa524334607112e6f2f0d9ee75e99": {
+  "crisp": true,
+  "said": "шарф",
+  "text": "шарф",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a4d4880007fe1574c891f4289233680e": {
+  "crisp": true,
+  "said": "это улитка",
+  "text": "Это улитка.",
   "voice": "facebook/mms-tts-rus"
  },
  "a501e45c6aa0411484dabf54c9692de5": {
@@ -675,6 +1317,12 @@
   "crisp": true,
   "said": "лягушка",
   "text": "лягушка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a72272f1791bd2b5c8a4823c83b3d4da": {
+  "crisp": true,
+  "said": "скатерть",
+  "text": "скатерть",
   "voice": "facebook/mms-tts-rus"
  },
  "aa70e7e9fb0bf6da5c427a125b122a1c": {
@@ -701,6 +1349,12 @@
   "text": "кровать",
   "voice": "facebook/mms-tts-rus"
  },
+ "ae82d22ac9d0bbf565792ded64377d12": {
+  "crisp": true,
+  "said": "фиалка",
+  "text": "фиалка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "aff66fb77a62d6e6df6a9c28bd2d1e8e": {
   "crisp": true,
   "said": "дом",
@@ -711,6 +1365,12 @@
   "crisp": true,
   "said": "крыло",
   "text": "крыло",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b188a765d2537164f060dd5e3bf240d0": {
+  "crisp": true,
+  "said": "это сковорода",
+  "text": "Это сковорода.",
   "voice": "facebook/mms-tts-rus"
  },
  "b3188d8cb2c0fc0207b1a91e9a33a205": {
@@ -725,10 +1385,34 @@
   "text": "бровь",
   "voice": "facebook/mms-tts-rus"
  },
+ "b3a3545204090ab27ba38f8f2188dc30": {
+  "crisp": true,
+  "said": "это зима",
+  "text": "Это зима.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b3db18452e66cd3243554604d2034a63": {
   "crisp": true,
   "said": "это орех",
   "text": "Это орех.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b56c89268b67f62789dffcdd78e34d21": {
+  "crisp": true,
+  "said": "лифт",
+  "text": "лифт",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b58752e3c3d8182beac10cf0033f7329": {
+  "crisp": true,
+  "said": "сосна",
+  "text": "сосна",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b6562fca5407835959a783c280e4018d": {
+  "crisp": true,
+  "said": "сковорода",
+  "text": "сковорода",
   "voice": "facebook/mms-tts-rus"
  },
  "b68e0ed7cfc4babfc1d33e61c53a9d08": {
@@ -743,16 +1427,64 @@
   "text": "глаз",
   "voice": "facebook/mms-tts-rus"
  },
+ "b8f8c47ba32fcbf247f40e993965ad01": {
+  "crisp": true,
+  "said": "река",
+  "text": "река",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ba362107ce4500d4635d1e5b3712ddc2": {
+  "crisp": true,
+  "said": "это кукушка",
+  "text": "Это кукушка.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ba7993e607cc6d24356863c03077dbea": {
+  "crisp": true,
+  "said": "это фиалка",
+  "text": "Это фиалка.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "baafde31e4d43cf3ffbe98ac09a372b4": {
   "crisp": true,
   "said": "огурец",
   "text": "огурец",
   "voice": "facebook/mms-tts-rus"
  },
+ "bb00613934c94e4788b4006295bbe7ea": {
+  "crisp": true,
+  "said": "это утка",
+  "text": "Это утка.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "bb8d01fcb6ed63549c989b24f487cea1": {
   "crisp": true,
   "said": "белка",
   "text": "белка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "bbb2058fb8ead89cb0c238e658b74144": {
+  "crisp": true,
+  "said": "память",
+  "text": "память",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "bc0a50feecc39f9fc2eb252a7a9bc1cb": {
+  "crisp": true,
+  "said": "это река",
+  "text": "Это река.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "bceae715a52be0b3d18ee0e41cc67dee": {
+  "crisp": true,
+  "said": "это ночь",
+  "text": "Это ночь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "be5bb99417ed8d89c23b86c75795df5a": {
+  "crisp": true,
+  "said": "стихотворение",
+  "text": "стихотворение",
   "voice": "facebook/mms-tts-rus"
  },
  "be8862f1852e636f43bce516cebb3d15": {
@@ -773,6 +1505,12 @@
   "text": "адрес",
   "voice": "facebook/mms-tts-rus"
  },
+ "bfdbeac4cada8c57e03e15f2a731a36e": {
+  "crisp": true,
+  "said": "снег",
+  "text": "снег",
+  "voice": "facebook/mms-tts-rus"
+ },
  "c05cce73fca4503a70dad55559a4550d": {
   "crisp": true,
   "said": "это дуб",
@@ -783,6 +1521,18 @@
   "crisp": true,
   "said": "бабочка",
   "text": "бабочка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c1b755fc12bbcafde260c192c796aa4c": {
+  "crisp": true,
+  "said": "это деревня",
+  "text": "Это деревня.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c1b7cd5452149b4e050d55d8c4e02a33": {
+  "crisp": true,
+  "said": "тетрадь",
+  "text": "тетрадь",
   "voice": "facebook/mms-tts-rus"
  },
  "c1fc838c078f47d36a82ab4ea4b6731b": {
@@ -803,10 +1553,22 @@
   "text": "ключ",
   "voice": "facebook/mms-tts-rus"
  },
+ "c418015e58b24948ab7d45432cca6d60": {
+  "crisp": true,
+  "said": "это сад",
+  "text": "Это сад.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "c5e1da89aa5f32bc72d5699c5f1457de": {
   "crisp": true,
   "said": "дыня",
   "text": "дыня",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c60fd0987ce56e395f49a8a583aa4567": {
+  "crisp": true,
+  "said": "это голос",
+  "text": "Это голос.",
   "voice": "facebook/mms-tts-rus"
  },
  "c73b871fabf52e8987f89f51d7a0ea52": {
@@ -821,16 +1583,52 @@
   "text": "Это ключ.",
   "voice": "facebook/mms-tts-rus"
  },
+ "c9e901b96ffd429305ec244dc876e46a": {
+  "crisp": true,
+  "said": "это лось",
+  "text": "Это лось.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ca27635d03364fc60d684393b05e6e22": {
+  "crisp": true,
+  "said": "это яйцо",
+  "text": "Это яйцо.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ca2cdb7837d071cf6a2f97ecd0a66df5": {
   "crisp": true,
   "said": "это лук",
   "text": "Это лук.",
   "voice": "facebook/mms-tts-rus"
  },
+ "cba9841b5b204240ab48f08effc7097b": {
+  "crisp": true,
+  "said": "это соловей",
+  "text": "Это соловей.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "cc8356e130302616e97053fb7578dd75": {
+  "crisp": true,
+  "said": "одуванчик",
+  "text": "одуванчик",
+  "voice": "facebook/mms-tts-rus"
+ },
  "cef57e711bcc7c176b067d2b5cdafaf6": {
   "crisp": true,
   "said": "это ветер",
   "text": "Это ветер.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "cf6572e26bc8049335d70ffb66baf5de": {
+  "crisp": true,
+  "said": "это холодильник",
+  "text": "Это холодильник.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "cf7d79efba149e3e91320c9301475ba7": {
+  "crisp": true,
+  "said": "это кошка",
+  "text": "Это кошка.",
   "voice": "facebook/mms-tts-rus"
  },
  "cf8fc3d9b508521a261b16f059fd43ac": {
@@ -845,16 +1643,40 @@
   "text": "бумага",
   "voice": "facebook/mms-tts-rus"
  },
+ "d04c671a320e47bb42707b5da5caf940": {
+  "crisp": true,
+  "said": "это читатель",
+  "text": "Это читатель.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d0b97d8bcb2bed273e703abcba1e19d8": {
   "crisp": true,
   "said": "ваза",
   "text": "ваза",
   "voice": "facebook/mms-tts-rus"
  },
+ "d0c0dda3ebc1463ae77e4f6e62e1b9a2": {
+  "crisp": true,
+  "said": "это воробей",
+  "text": "Это воробей.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d1fdca054ba4a074daa49c70a50715c6": {
   "crisp": true,
   "said": "внимание",
   "text": "внимание",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d203f99483b3e9aa0b56a8b2503a4c58": {
+  "crisp": true,
+  "said": "это одуванчик",
+  "text": "Это одуванчик.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d254be19218ecb5ddf3b7de232c41e7f": {
+  "crisp": true,
+  "said": "это словарь",
+  "text": "Это словарь.",
   "voice": "facebook/mms-tts-rus"
  },
  "d28c088d53f0b422f52d681a367c535a": {
@@ -873,6 +1695,24 @@
   "crisp": true,
   "said": "верблюд",
   "text": "верблюд",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d4c20baef3e3d0e83be15338470c6e15": {
+  "crisp": true,
+  "said": "стул",
+  "text": "стул",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d61be649354c6fe1ec07d8dfd5658b46": {
+  "crisp": true,
+  "said": "веревка",
+  "text": "верёвка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d663766da99295bc60a1109aa3653fec": {
+  "crisp": true,
+  "said": "рукав",
+  "text": "рукав",
   "voice": "facebook/mms-tts-rus"
  },
  "d6cc98dc407bb1a8c79f3ecd138b4c66": {
@@ -899,6 +1739,12 @@
   "text": "заяц",
   "voice": "facebook/mms-tts-rus"
  },
+ "d8ac97d20ef78e13190eea9365565468": {
+  "crisp": true,
+  "said": "сокол",
+  "text": "сокол",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d9fc31174cfbeee382714e5fc00f7a47": {
   "crisp": true,
   "said": "дерево",
@@ -911,10 +1757,34 @@
   "text": "Это груша.",
   "voice": "facebook/mms-tts-rus"
  },
+ "db925209e39649f8bfc98dcd9230efc9": {
+  "crisp": true,
+  "said": "это лестница",
+  "text": "Это лестница.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "debaca219c94dd4c0d9e80e542b7ab40": {
   "crisp": true,
   "said": "это заяц",
   "text": "Это заяц.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e2b66ddd4383316793fca24ee5e0f7f5": {
+  "crisp": true,
+  "said": "утка",
+  "text": "утка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e2d4fffe6fdfaab75a217803867a8fdd": {
+  "crisp": true,
+  "said": "это весы",
+  "text": "Это весы.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e3049687b90135c7ee464a87467e686f": {
+  "crisp": true,
+  "said": "звезда",
+  "text": "звезда",
   "voice": "facebook/mms-tts-rus"
  },
  "e3ca7398a710f0c150ca90233b27fc0c": {
@@ -923,10 +1793,34 @@
   "text": "Это остров.",
   "voice": "facebook/mms-tts-rus"
  },
+ "e42264daa15af87248863e72cfb15872": {
+  "crisp": true,
+  "said": "волк",
+  "text": "волк",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e443716c24bb1146eb6d1776b7a4d7f2": {
+  "crisp": true,
+  "said": "кофе",
+  "text": "кофе",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e49dcc378e581073275014a0ac5af712": {
+  "crisp": true,
+  "said": "сад",
+  "text": "сад",
+  "voice": "facebook/mms-tts-rus"
+ },
  "e4afcde0e62f7bcbce3aaa9543851a0e": {
   "crisp": true,
   "said": "жеребец",
   "text": "жеребец",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e548f3106be0be7be84f78f7f9d75b44": {
+  "crisp": true,
+  "said": "это скала",
+  "text": "Это скала.",
   "voice": "facebook/mms-tts-rus"
  },
  "e74eab4018fed519b9b85acb7bb25ab4": {
@@ -935,10 +1829,40 @@
   "text": "капля",
   "voice": "facebook/mms-tts-rus"
  },
+ "e92ac8c659d4d3bd5df0861cc26dcf9b": {
+  "crisp": true,
+  "said": "это шарф",
+  "text": "Это шарф.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ea71f15153edf8c62f20104e330f8fd1": {
+  "crisp": true,
+  "said": "солнце",
+  "text": "солнце",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ea9104cb522f83e70d1dcabed4d6c519": {
   "crisp": true,
   "said": "окно",
   "text": "окно",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "eaf1c43845e70ea2cfd1d54584c2f105": {
+  "crisp": true,
+  "said": "виноград",
+  "text": "виноград",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "eb84c8257ad454aa61b12e08accd53b4": {
+  "crisp": true,
+  "said": "вечер",
+  "text": "вечер",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ed17e4f37f732805c5e8a4772337fe16": {
+  "crisp": true,
+  "said": "воробей",
+  "text": "воробей",
   "voice": "facebook/mms-tts-rus"
  },
  "f0fc85b9cbc88614156bed9afff4a3fe": {
@@ -953,10 +1877,22 @@
   "text": "Это гриб.",
   "voice": "facebook/mms-tts-rus"
  },
+ "f3858ff113ae4f5c0edb02066f27f491": {
+  "crisp": true,
+  "said": "словарь",
+  "text": "словарь",
+  "voice": "facebook/mms-tts-rus"
+ },
  "f475e6907e5b841cb1ac3080824297c8": {
   "crisp": true,
   "said": "нос",
   "text": "нос",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "f4ca0ac47cd6900f95c3dfde8cdbe887": {
+  "crisp": true,
+  "said": "самовар",
+  "text": "самовар",
   "voice": "facebook/mms-tts-rus"
  },
  "f771574c8f17930832e9c11d2a1fd2f2": {
@@ -989,6 +1925,12 @@
   "text": "Это диван.",
   "voice": "facebook/mms-tts-rus"
  },
+ "fb7301f905ae21634d09b6656a37c2bb": {
+  "crisp": true,
+  "said": "это звезда",
+  "text": "Это звезда.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "fbc676c735688182ea46ec3fb68c58d4": {
   "crisp": true,
   "said": "лес",
@@ -999,6 +1941,18 @@
   "crisp": true,
   "said": "одеяло",
   "text": "одеяло",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "fd03aed1004cdbabc57e49cebf2f5a87": {
+  "crisp": true,
+  "said": "это сокол",
+  "text": "Это сокол.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "fd7aa937d69fbbbc4a5990683b8cfb12": {
+  "crisp": true,
+  "said": "это туман",
+  "text": "Это туман.",
   "voice": "facebook/mms-tts-rus"
  },
  "fd82b6db3233dfd0e9963ad1b024c037": {
