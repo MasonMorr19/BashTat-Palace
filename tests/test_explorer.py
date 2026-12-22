@@ -248,7 +248,7 @@ class Explorer(unittest.TestCase):
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
         tr = data()["palaces"][2]
-        n = sum(len(s["words"]) for w in tr["wings"] if w["id"] != "nature" for s in w["stations"])
+        n = sum(len(s["words"]) for w in tr["wings"] if not w.get("illustrated") for s in w["stations"])
         self.assertEqual(n, len(json.loads((ROOT / "app/data/turkish/words.json").read_text(encoding="utf-8"))))
         self.assertTrue(all(x["clip"] for w in tr["wings"] for s in w["stations"] for x in s["words"]))
         self.assertEqual(data()["open"]["turkish"]["sentences"][0][0], "Bu kitap.")

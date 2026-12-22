@@ -51,7 +51,7 @@ def live_page(items: list, now: dict | None, line: str, *, action="Painting", ou
             for en, group in item.get("tracks", {}).items())
 
     nature = any(it.get("tracks") for it in items)
-    title = "Nature walk · four voices" if nature else "BashTat painting"
+    title = "Illustrated walks · four voices" if nature else "BashTat painting"
     cards = "".join(
         f'<figure><img src="{e(it["palace"])}/pictures/{e(it["id"])}.jpg?{int(t)}" loading="lazy" alt="{e(it["title"])}">'
         f'<figcaption><b>{e(it["title"])}</b>{tracks(it)}</figcaption></figure>'

@@ -6,7 +6,7 @@ import time
 import traceback
 import webbrowser
 
-from nature_walk import AUDIO, ROOT, load, prompts
+from nature_walk import AUDIO, ROOT, load, prompts, dialogue, comparisons
 
 sys.path.insert(0, str(ROOT / "tools/paint"))
 import make_prompts
@@ -35,10 +35,14 @@ def index(folder):
 
 
 def pending(words):
+    extra = comparisons()
     for lang, base in AUDIO.items():
         folder = ROOT / base
         idx = index(folder)
-        for text in dict.fromkeys(r[lang] for r in words.values()):
+        texts = [r[lang] for r in words.values()]
+        texts.extend(r[lang] for r in extra)
+        texts += [line for row in words.values() for line in dialogue(lang, row[lang])]
+        for text in dict.fromkeys(texts):
             key = clip_key(text)
             if key not in idx or not (folder / (key + ".mp3")).is_file():
                 yield lang, text
@@ -57,13 +61,26 @@ def gallery_items(words, places):
     return items
 
 
-def record(lang, text, voice):
+def replace_file(tmp, target):
+    # On Windows, another reader can briefly hold a file without delete sharing.
+    for attempt in range(9):
+        try:
+            tmp.replace(target)
+            return
+        except PermissionError:
+            if attempt == 8:
+                raise
+            time.sleep(min(0.1 * 2**attempt, 2))
+
+
+def record(lang, text, voice, indexes):
     import av
     import numpy as np
     import torch
     from transformers import AutoTokenizer, VitsModel
     mid = MODELS[lang]
     if mid not in voice:
+        torch.set_num_threads(min(2, os.cpu_count() or 1))
         voice.clear()
         voice[mid] = (AutoTokenizer.from_pretrained(mid), VitsModel.from_pretrained(mid).eval())
     tok, model = voice[mid]
@@ -75,7 +92,7 @@ def record(lang, text, voice):
     elif lang == "bashkir":
         said = ba.said(text, "bak", vocab)
     else:
-        said = text.lower()
+        said = text.lower().rstrip("?.")
         if "ё" not in vocab:
             said = said.replace("ё", "е")
         if set(said) - vocab:
@@ -99,12 +116,18 @@ def record(lang, text, voice):
         frame.sample_rate = rate
         for packet in stream.encode(frame) + stream.encode(None):
             out.mux(packet)
-    tmp.replace(folder / (key + ".mp3"))
-    idx = index(folder)
+    replace_file(tmp, folder / (key + ".mp3"))
+    if lang not in indexes:
+        indexes[lang] = index(folder)
+    idx = indexes[lang]
     idx[key] = {"voice": mid, "text": text, "said": said, "crisp": True}
+
+
+def checkpoint(lang, idx):
+    folder = ROOT / AUDIO[lang]
     tmp = folder / "index.nature.tmp"
     tmp.write_text(json.dumps(idx, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    tmp.replace(folder / "index.json")
+    replace_file(tmp, folder / "index.json")
 
 
 def run():
@@ -113,17 +136,20 @@ def run():
     pictures = gallery_items(words, places)
     clips = list(pending(words))
     missing = paint_all.todo(pictures, None)
-    log(f"Nature walk: {len(clips)} recordings, {len(missing)} paintings missing")
+    log(f"Illustrated walks: {len(clips)} recordings, {len(missing)} paintings missing")
     if "--list" in sys.argv:
         return
     STOP.unlink(missing_ok=True)
-    voice = {}
+    voice, indexes = {}, {}
     jobs = [("Recording", {"palace": lang, "title": text, "kind": "audio",
                            "prompt": MODELS[lang]}) for lang, text in clips]
     jobs.extend(("Painting", item) for item in missing)
     times = {"Recording": [], "Painting": []}
+    refreshed = 0.0
     for i, (action, item) in enumerate(jobs):
         if STOP.exists():
+            for lang, idx in indexes.items():
+                checkpoint(lang, idx)
             line = f"Paused at {i}/{len(jobs)}. Run again to resume."
             log(line)
             paint_all.live_page(pictures, None, line, output=LIVE)
@@ -133,18 +159,27 @@ def run():
         left = sum(avg[k] for k, _ in jobs[i:])
         line = f"{i}/{len(jobs)} complete · about {int(left // 60)} min {int(left % 60)} s left, plus model loading"
         log(f"{line} · {action}: {item['title']}")
-        page = paint_all.live_page(pictures, item, line, action=action, output=LIVE)
-        if not i and "--no-browser" not in sys.argv:
-            webbrowser.open_new(page.as_uri())
+        if not i or action == "Painting" or time.monotonic() - refreshed >= 5:
+            page = paint_all.live_page(pictures, item, line, action=action, output=LIVE)
+            refreshed = time.monotonic()
+            if not i and "--no-browser" not in sys.argv:
+                webbrowser.open_new(page.as_uri())
         start = time.monotonic()
+        loading = i == len(clips)
         if action == "Recording":
-            record(item["palace"], item["title"], voice)
+            lang = item["palace"]
+            loading = MODELS[lang] not in voice
+            record(lang, item["title"], voice, indexes)
+            if (i + 1) % 10 == 0 or i + 1 == len(clips) or clips[i + 1][0] != lang:
+                checkpoint(lang, indexes[lang])
         else:
             voice.clear()
             paint.paint(item, item["prompt"], "local", False, make_prompts.STYLE, make_prompts.NEGATIVE)
-        times[action].append(time.monotonic() - start)
+        if not loading:
+            times[action].append(time.monotonic() - start)
     total = len(words) * len(AUDIO)
-    line = f"Complete · {total} recordings and {len(pictures)} paintings ready. Choose a word to hear its voice."
+    line = (f"Complete · {total} walk words, {total + len(AUDIO)} dialogue lines, {len(pictures)} paintings "
+            f"and {len(comparisons())} dictionary comparisons ready.")
     page = paint_all.live_page(pictures, None, line, output=LIVE)
     if not jobs and "--no-browser" not in sys.argv:
         webbrowser.open_new(page.as_uri())

@@ -116,7 +116,96 @@
       h += '<div class="wing" data-station="' + esc(s.id) + '"><h3>' + (lit[s.id] ? "🏮 " : "") + esc(s.title) + "</h3><p>" +
         s.words.length + " words</p></div>";
     });
-    return h + "</div>" + (w.id === "nature" ? "" : viewPook(p, w));
+    return h + "</div>" + (w.illustrated ? "" : viewPook(p, w));
+  }
+
+  function englishAnswer(en) {
+    var mass = ["bark", "moss", "rain", "wind", "milk", "honey", "paper", "paint", "chalk"];
+    return "This is " + (mass.includes(en) ? "" : /^[aeiou]/.test(en) ? "an " : "a ") + en + ".";
+  }
+  function walkLine(p, text, label) {
+    var clip = D.clips[p.id][text];
+    return '<button class="pill walk-line" ' + (clip ? 'data-clip="' + esc(clip) + '"' : 'disabled') +
+      ' lang="' + L(p).code + '">▶ ' + esc(label || text) + '</button>';
+  }
+  function shortExchange(p, en) {
+    var lines = D.practiceLines[p.id][en];
+    return '<div class="walk-exchange">' + walkLine(p, lines[0]) +
+      '<small>What is this?</small>' + walkLine(p, lines[1]) + '<small>' + esc(englishAnswer(en)) + '</small></div>';
+  }
+  function walkPractice(p, s) {
+    var quiz = state.walkQuiz;
+    var intro = '<section class="panel walk-practice" aria-label="Perch practice">';
+    var close = '<button class="pill" data-walk="close">Back to cards</button>';
+    if (!quiz || quiz.id !== s.id) {
+      var example = s.words[0], lines = D.practiceLines[p.id][example.en];
+      var start = lines[1].slice(0, -example.w.length - 1).trim();
+      return intro + '<h4>Try a short conversation</h4><div class="walk-model">' +
+        shortExchange(p, example.en) + '<p>Ask the question, then answer aloud. Start with <b>' +
+        esc(start) + '</b> and put the name of the object after it. Try replacing <b>' + esc(example.w) +
+        '</b> with <b>' + esc(s.words[1].w) + '</b>.</p></div>' +
+        '<div class="row"><button class="btn" data-walk="listen">Listen &amp; choose</button>' +
+        '<button class="btn" data-walk="speak">Say it first</button></div></section>';
+    }
+    if (quiz.index === quiz.order.length) {
+      return intro + '<h3 tabindex="-1">Round complete · ' + (quiz.order.length - quiz.missed.length) + ' / ' +
+        quiz.order.length + ' correct</h3><p>' + (quiz.missed.length ? 'Try again: ' +
+          quiz.missed.map(function (i) { return esc(s.words[i].w); }).join(" · ") : "You recalled every word in this round.") +
+        '</p><div class="row">' + (quiz.missed.length ? '<button class="btn" data-walk="retry">Retry missed words</button>' : "") +
+        '<button class="btn" data-walk="' + quiz.mode + '">All ' + s.words.length + ' again</button>' + close + '</div></section>';
+    }
+    var target = quiz.order[quiz.index], card = s.words[target], dialogue = D.practiceLines[p.id][card.en];
+    var listening = quiz.mode === "listen", answered = quiz.choice !== null;
+    var cue = listening ? '<p>Listen to the answer. Which word did you hear?</p>' + walkLine(p, dialogue[1], "Play the answer") :
+      '<p>Say the answer aloud before choosing. No microphone needed.</p>' + walkLine(p, dialogue[0]) +
+      '<h3>' + esc(englishAnswer(card.en)) + '</h3>';
+    return intro + '<h4 tabindex="-1">Practice · ' + (quiz.index + 1) + ' of ' + quiz.order.length + '</h4>' + cue +
+      '<div class="walk-options">' + quiz.options.map(function (i) {
+        var result = !answered ? "" : i === target ? "✓ " : i === quiz.choice ? "✗ " : "";
+        return '<button class="btn" data-walk="pick" data-index="' + i + '"' + (answered ? ' disabled' : '') + '>' +
+          result + esc(listening ? s.words[i].en : s.words[i].w) + '</button>';
+      }).join("") + '</div>' + (answered ? '<div role="status"><b>' +
+        (quiz.choice === target ? "Correct" : "Listen again · saved for retry") + '</b>' + shortExchange(p, card.en) +
+        '</div><button class="btn" data-walk="next">' + (quiz.index + 1 === quiz.order.length ? "Results" : "Next word →") +
+        '</button> ' : '') + close + '</section>';
+  }
+
+  function mixWalk(items) {
+    var copy = items.slice();
+    for (var i = copy.length - 1; i > 0; i--) {
+      var k = rnd(i + 1), swap = copy[k]; copy[k] = copy[i]; copy[i] = swap;
+    }
+    return copy;
+  }
+  function walkAction(button) {
+    var p = palace(), s = findStation(findWing(p, state.wing), state.station);
+    var action = button.dataset.walk, quiz = state.walkQuiz;
+    var all = s.words.map(function (_, i) { return i; });
+    if (action === "close") {
+      state.walkQuiz = null;
+    } else if (action === "pick") {
+      if (quiz.choice !== null) return;
+      quiz.choice = Number(button.dataset.index);
+      if (quiz.choice !== quiz.order[quiz.index]) quiz.missed.push(quiz.order[quiz.index]);
+    } else {
+      if (action === "next") {
+        quiz.index++;
+      } else {
+        var retry = action === "retry";
+        state.walkQuiz = quiz = {id:s.id, mode:retry ? quiz.mode : action, index:0,
+          order:mixWalk(retry ? quiz.missed : all), missed:[]};
+      }
+      quiz.choice = null;
+      if (quiz.index < quiz.order.length) {
+        var target = quiz.order[quiz.index];
+        var others = mixWalk(all.filter(function (i) { return i !== target; })).slice(0, 3);
+        quiz.options = mixWalk([target].concat(others));
+      }
+    }
+    render();
+    var panel = document.querySelector(".walk-practice");
+    panel.scrollIntoView({block:"nearest"});
+    panel.querySelector(action === "pick" ? '[data-walk="next"]' : '[tabindex],button').focus({preventScroll:true});
   }
 
   // Each Perch has a single painting per zoom. The same scene anchors all four voices.
@@ -134,7 +223,8 @@
         return '<div class="word"><div class="w" lang="' + L(p).code + '">' + esc(word) + '</div>' +
           '<div class="en">' + esc(en) + '</div><button class="btn play" ' +
           (D.clips[p.id][word] ? 'data-clip="' + D.clips[p.id][word] + '">▶ Listen' : 'disabled>Not recorded') +
-          '</button><details><summary>Compare voices</summary>' + peers +
+          '</button><details><summary>Ask &amp; answer</summary>' + shortExchange(p, en) +
+          '</details><details><summary>Compare voices</summary>' + peers +
           '<small>Rus–Bash · I · p. ' + esc(row.page) + '</small></details></div>';
       }).join("");
       return '<section class="nature-room"><div><h4>' + (i + 1) + ' · ' + labels[room.zoom] + '</h4>' +
@@ -145,7 +235,7 @@
   // 🏡 Pook: small real places inside this locus, each with three rooms (entrance, centre, view)
   function viewPook(p, w) {
     if (!w.pook || !w.pook.length) return "";
-    if (w.id === "nature") return "<h3>🌲 Nature walk · four voices</h3>" + w.pook.map(function (place) {
+    if (w.illustrated) return "<h3>" + esc(w.symbol + " " + w.name) + " · four voices</h3>" + w.pook.map(function (place) {
       return '<details class="panel nature-place"><summary>' + esc(place.name) + ' · 12 words</summary>' +
         natureRooms(p, place) + "</details>";
     }).join("");
@@ -180,6 +270,8 @@
         return '<button class="pill" data-station="' + esc(other.id) + '"' +
           (other.id === s.id ? ' aria-current="step" disabled' : '') + '>' + esc(other.title) + '</button>';
       }).join("") + '</div><p class="meta">Switch Minds to stay in this scene, or compare the four recordings below.</p>';
+      h += walkPractice(p, s);
+      if (state.walkQuiz && state.walkQuiz.id === s.id) return h;
     } else h += picture(p, s.id);
     if (s.intro) h += '<div class="panel">' + esc(s.intro) + "</div>";
     if (s.seal && s.seal.root) {
@@ -696,6 +788,52 @@
   // ---- TV: this palace's channel plus World TV. Links open in VLC or the browser. ----
   // 📖 Dictionary: the palace's own words first, then open entries (SMOL, Wiktionary) and
   // example sentences (Tatoeba), each with its source; credits at the foot.
+  // Parallel sentences stay in a local-only pack, never in the public download.
+  var usage = {}, compareFilter = "examples", compareQuery = "";
+  function useCases() {
+    var rows = D.comparisons.concat(Object.values(D.nature));
+    var count = Object.keys(usage).length;
+    var lower = function (s) { return String(s).toLowerCase().replace(/i\u0307/g, "i").replace(/ё/g, "е"); };
+    var q = lower(compareQuery.trim());
+    var matched = rows.filter(function (row) {
+      if (q) return Object.values(row).some(function (v) { return lower(v).includes(q); }) ||
+        (usage[row.english] && lower(usage[row.english].cue).includes(q));
+      if (compareFilter === "new") return D.comparisons.includes(row);
+      return compareFilter !== "examples" || !count || usage[row.english];
+    });
+    function filter(key, label) {
+      return '<button class="pill" data-compare="' + key + '" aria-pressed="' + (!q && compareFilter === key) + '">' + label + '</button>';
+    }
+    var h = '<p>Compare the same meaning in four Minds. Press a headword to hear it. Highlighted forms show how the word appears in context.</p>' +
+      '<input class="search" id="compare-query" aria-label="Search all four languages or English" placeholder="Search all four languages or English" value="' + esc(compareQuery) + '">' +
+      '<div class="row">' + (count ? filter("examples", "In context · " + count) : "") +
+      filter("new", "Dictionary finds · " + D.comparisons.length) + filter("all", "All · " + rows.length) + '</div>';
+    if (!count) h += '<p class="meta">Full FLORES+ examples are available with the local usage pack. The vocabulary comparisons work offline without it.</p>';
+    if (!matched.length) return h + '<p>No matching words. Try the dictionary spelling.</p>';
+    matched.forEach(function (row) {
+      var example = usage[row.english];
+      h += '<section class="panel usage-case"><h3>' + esc(row.english) + ' <small>Rus–Bash I · p. ' + esc(row.page) + '</small></h3>';
+      if (example) h += '<p class="usage-cue">' + esc(example.cue) + '</p>';
+      h += '<div class="usage-grid">' + D.palaces.map(function (p) {
+        var term = row[p.id], clip = D.clips[p.id][term];
+        var body = '<div class="usage-language"><small>' + esc(lname(p)) + '</small><button lang="' + L(p).code + '" ' +
+          (clip ? 'data-pgclip="' + p.id + '|' + clip + '"' : 'disabled') + '>' + esc(term) + ' ▶</button>';
+        if (example) {
+          var sentence = example.texts[p.id], form = example.forms[p.id];
+          body += '<p lang="' + L(p).code + '">' + sentence.split(form).map(esc).join("<mark>" + esc(form) + "</mark>") + '</p>';
+        }
+        return body + '</div>';
+      }).join("") + '</div>';
+      if (example) {
+        h += '<p>' + esc(example.english) + '</p><small><a href="https://huggingface.co/datasets/openlanguagedata/flores_plus" target="_blank" rel="noopener">FLORES+</a> · ' +
+          esc(example.id) + ' · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · highlighting added' +
+          (/^https:\/\//.test(example.url) ? ' · <a href="' + esc(example.url) + '" target="_blank" rel="noopener">Original context</a>' : '') + '</small>';
+      }
+      h += '</section>';
+    });
+    return h;
+  }
+
   function viewDict(p) {
     var o = (D.open || {})[p.id] || { entries: [], sentences: [], sources: {} };
     var q = (state.dq || "").trim().toLowerCase();
@@ -773,7 +911,7 @@
     var h = "", n = 0;
     p.wings.forEach(function (w) { if (w.pook && w.pook.length) {
       n += w.pook.length;
-      h = w.id === "nature" ? viewPook(p, w) + h : h + viewPook(p, w);
+      h = w.illustrated ? viewPook(p, w) + h : h + viewPook(p, w);
     } });
     return '<p class="meta">' + n + " Perches within the loci, six rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
       (h || '<div class="panel">No pook places in this palace yet.</div>');
@@ -787,7 +925,7 @@
   function inboxSave(a) { try { localStorage.setItem(IKEY, JSON.stringify(a)); } catch (e) { /* private mode */ } }
   function onServer() { return /^https?:$/.test(location.protocol) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname); }
   function viewAddWord(p) {
-    var perches = []; p.wings.forEach(function (w) { if (w.id !== "nature") (w.pook || []).forEach(function (x) { perches.push(x); }); });
+    var perches = []; p.wings.forEach(function (w) { if (!w.illustrated) (w.pook || []).forEach(function (x) { perches.push(x); }); });
     var waiting = inboxLoad(), mine = ((D.open || {})[p.id] || {}).mine || [];
     function f(id, label, ph) { return '<label class="awf">' + label + '<input id="' + id + '" placeholder="' + esc(ph) + '"></label>'; }
     var h = '<p class="meta">Collect words anywhere, even offline: from a sign, a song, a book, a talk with a friend. ' +
@@ -1175,7 +1313,7 @@
     return '<div class="panel"><h4>One file</h4><p><a class="pill" href="' + esc(one) + '" download>⬇️ bashtat.html</a> runs in any browser with no install: ' +
       "every palace, the walk, word cards, Review, the dictionaries and sentences. Clips play from next to it or online.</p></div>" +
       '<div class="panel"><h4>Everything offline, Anki and print</h4><p>These are made on the PC from the repo folder:</p><ul>' +
-      "<li><b>Zip with every clip and the nature paintings</b> (Bashkir, Tatar, Turkish, Russian): <code>python -c \"import sys; sys.path.insert(0,'tools'); import build_explorer as b; open('BashTat.zip','wb').write(b.study_zip())\"</code></li>" +
+      "<li><b>Zip with every clip and the walk paintings</b> (Bashkir, Tatar, Turkish, Russian): <code>python -c \"import sys; sys.path.insert(0,'tools'); import build_explorer as b; open('BashTat.zip','wb').write(b.study_zip())\"</code></li>" +
       "<li><b>Anki deck</b> (four sub-decks): <code>python tools/build_anki.py</code></li>" +
       "<li><b>Study PDF</b> with a ▶ link and QR code per word: <code>python tools/build_pdf.py</code></li></ul>" +
       '<p class="meta">The old Streamlit app still has one-click buttons for these until this room gets them.</p></div>';
@@ -1496,7 +1634,7 @@
       quote(["“The journey made within yourself leads to yourself.” — Ibn Arabi, Secrets of Voyaging"]);
   }
 
-  var ROOMS = [["palace", "🗺️ Palace"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
+  var ROOMS = [["palace", "🗺️ Palace"], ["contexts", "🗣️ Words in context"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
@@ -1509,7 +1647,7 @@
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + (ICON[x.id] || "") + " " + esc(L(x).mind) + "</button>";
     }).join("");
     var tabs = ROOMS.filter(function (t) {
-      if (p.id === "russian") return ["palace","dict","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","review","pook","net","journey","study","peace","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -1521,7 +1659,7 @@
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
       state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
-      s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
+      state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
     p.wings.forEach(function (x) { x.stations.forEach(function (st) { all.push(st.id); }); });
@@ -1536,6 +1674,11 @@
   }
 
   document.addEventListener("click", function (e) {
+    var compare = e.target.closest("[data-compare]");
+    if (compare) { compareFilter = compare.dataset.compare; compareQuery = ""; render(); return; }
+    var drill = e.target.closest("[data-walk]");
+    if (drill) { walkAction(drill); return; }
+    if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
     var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
@@ -1593,10 +1736,11 @@
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     stopTimer(); state.jmsg = ""; state.sresetArm = false; state.smsg = "";
     if (t.dataset.palace) {
-      var nature = state.tab === "palace" && state.wing === "nature";
-      var place = nature && state.station && findStation(findWing(palace(), "nature"), state.station);
-      state = { palace: t.dataset.palace, tab: state.tab, wing: nature ? "nature" : null,
-        station: place ? t.dataset.palace + "_nature_" + place.nature : null, q: "", flip: false, rev: state.rev };
+      var current = state.tab === "palace" && state.wing && findWing(palace(), state.wing);
+      var shared = current && current.illustrated;
+      var place = shared && state.station && findStation(current, state.station);
+      state = { palace: t.dataset.palace, tab: state.tab, wing: shared ? current.id : null,
+        station: place ? t.dataset.palace + "_" + current.id + "_" + place.nature : null, q: "", flip: false, rev: state.rev };
     }
     else if (t.dataset.tab) { state.tab = t.dataset.tab; state.q = ""; state.flip = false; }
     else if (t.id === "flip") { state.flip = true; render(); return; }
@@ -1611,6 +1755,13 @@
     window.scrollTo(0, 0);
   });
   document.addEventListener("input", function (e) {
+    if (e.target.id === "compare-query") {
+      compareQuery = e.target.value;
+      var at = e.target.selectionStart;
+      render();
+      var search = document.getElementById("compare-query");
+      search.focus(); search.setSelectionRange(at, at); return;
+    }
     if (e.target.id === "q") { state.q = e.target.value; render(); }
     if (e.target.id === "dq") { state.dq = e.target.value; state.dpage = 0; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
     if (e.target.id === "tvq") { state.tvq = e.target.value; render(); var tq = document.getElementById("tvq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
@@ -1666,12 +1817,27 @@
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   // A bookmark opens a specific scene without writing to the learner's progress.
-  var route = location.hash.match(/^#nature\/([a-z]+)\/([a-z]+)$/);
+  var route = location.hash.match(/^#(nature|everyday)\/([a-z]+)\/([a-z]+)$/);
   if (route) {
-    var start = D.palaces.find(function (x) { return x.id === route[1]; });
-    var walk = start && findWing(start, "nature");
-    var first = walk && walk.stations.find(function (x) { return x.nature === route[2]; });
+    var start = D.palaces.find(function (x) { return x.id === route[2]; });
+    var walk = start && findWing(start, route[1]);
+    var first = walk && walk.stations.find(function (x) { return x.nature === route[3]; });
     if (first) { state.palace = start.id; state.wing = walk.id; state.station = first.id; }
+  }
+  if (location.hash === "#contexts") state.tab = "contexts";
+  function loadedUsage(pack) {
+    usage = pack || {};
+    if (state.tab === "contexts") render();
+  }
+  if (!HOSTED && onServer()) {
+    fetch("/usage-local", {headers:{"X-BashTat-Usage":"1"}}).then(function (r) {
+      if (r.ok) return r.json();
+    }).then(loadedUsage).catch(function () { /* local pack is optional */ });
+  } else if (location.protocol === "file:" && document.currentScript && document.currentScript.src) {
+    var localPack = document.createElement("script");
+    localPack.src = new URL("usage.local.js", document.currentScript.src).href;
+    localPack.onload = function () { loadedUsage(window.BASHTAT_USAGE); };
+    document.head.appendChild(localPack);
   }
   render();
 })();

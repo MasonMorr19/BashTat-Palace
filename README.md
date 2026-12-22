@@ -3,25 +3,43 @@
 **BashTat** (БашТат) is one offline study app for **Bashkir**, **Tatar**,
 **Turkish** and **Russian**. Each Mind keeps its own progress and recordings.
 
-## Nature walk · four voices
+## Four Minds side by side
 
-Open [Explorer](explorer/index.html#nature/russian/grove) and choose **Palace →
-Nature walk**, or open **Perches**. Start in the birch grove, cross the island
-and follow the meadow trail. Each place has six painted scenes with two words
+Open [Words in context](explorer/index.html#contexts) for four aligned columns:
+Bashkir, Tatar, Turkish and Russian. Search in any of those languages or English.
+**Dictionary finds** has 24 selected comparisons; **All** adds the 72 painted
+walk concepts. The 24 comparisons do not add duplicate Review cards.
+
+**In context** adds 12 real examples when the optional local FLORES+ pack
+is present. Highlighting shows the word form in each sentence. Press a
+headword to hear it. Full aligned examples are **not** part of the new
+comparison data shipped in the single-file export. See the
+[source and rebuild notes](palaces/russian/README.md).
+
+## Everyday life and Nature walk
+
+Open [Everyday life](explorer/index.html#everyday/russian/home) for a house,
+covered market and schoolroom, or [Nature walk](explorer/index.html#nature/russian/grove)
+for the birch grove, island crossing and meadow trail. Each place has six painted scenes with two words
 apiece. Press **Listen** for the active Mind, expand **Compare voices** to
 hear the other three, or switch Minds while keeping your place in the scene.
 The paintings are memory cues, not identification guides.
 
-| Mind | New unique words | Returning words | Unique review cards in total |
-|---|---:|---:|---:|
-| Bashkort | 27 | 9 | 309 |
-| Tatar | 33 | 3 | 538 |
-| Turkish | 24 | 12 | 634 |
-| Russian | 36 | 0 | 36 |
+Use **Ask & answer** for a short model exchange. **Listen & choose** hides
+the transcript until you answer; **Say it first** prompts you to answer aloud
+before selecting a word. Neither listens to your microphone. Retry only the
+words you missed, without changing the regular Review schedule.
 
-The three new Perches are shared, not twelve different locations. The
-[Russian source notes](palaces/russian/README.md) explain the 36 selected
-dictionary entries and page numbers. The four-language route supplements
+| Mind | New in Everyday life | Returning words | Unique review cards in total |
+|---|---:|---:|---:|
+| Bashkort | 33 | 3 | 342 |
+| Tatar | 21 | 15 | 559 |
+| Turkish | 25 | 11 | 659 |
+| Russian | 36 | 0 | 72 |
+
+The six Perches are shared across languages. The
+[Russian source notes](palaces/russian/README.md) explain the selected
+dictionary entries and page numbers. The four-language material supplements
 the original walks without changing the existing Vault station IDs. The
 Russian Mind starts with these scenes, its own review queue and dictionary;
 language-specific courses like the Tatar Verb Lab remain in their own Minds.
@@ -131,7 +149,7 @@ Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar conten
 (all four palaces: Bashkort, Tatar, Turkish and Russian Mind; the walk, word cards with beats and Listen, a gentle Leitner
 review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
 list). The app's "📥 Study files" room downloads it, or a zip with every clip
-(Bashkir, Tatar, Turkish and Russian) and the 18 Nature walk pictures. The Anki deck and study PDF include all four Minds. **This browser app is
+(Bashkir, Tatar, Turkish and Russian) and the 36 walk pictures. The Anki deck and study PDF include all four Minds. **This browser app is
 the one BashTat app** (user's choice, 2026-12-20): every Streamlit room has moved into
 it (PRs 66-77), with the Streamlit look. The Streamlit app still runs and stays until
 you decide to retire it.

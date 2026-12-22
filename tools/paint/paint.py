@@ -54,7 +54,7 @@ def write_index(palace: str, idx: dict):
 def load_local():
     import torch
     from diffusers import AutoPipelineForText2Image
-    torch.set_num_threads(max(1, os.cpu_count() or 1))
+    torch.set_num_threads(max(1, min(int(os.environ.get("BASHTAT_PAINT_THREADS", os.cpu_count() or 1)), os.cpu_count() or 1)))
     pipe = AutoPipelineForText2Image.from_pretrained(LOCAL, torch_dtype=torch.float32).to("cpu")
     pipe.set_progress_bar_config(disable=True)
 

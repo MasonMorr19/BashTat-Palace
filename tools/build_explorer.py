@@ -458,11 +458,15 @@ def add_nature(palaces, clips):
                     "clipBase": CLIP_INDEX["russian"], "wings": []})
     for palace in palaces:
         lang = palace["id"]
-        wing = {"id": "nature", "name": "Nature walk", "symbol": "🌲",
-                "about": "Three imagined Perches. Follow the same pictures in four languages.",
-                "stations": [], "pook": []}
+        wings = {}
+        for route, (name, symbol) in nature_walk.ROUTES.items():
+            wings[route] = {"id": route, "name": name, "symbol": symbol, "illustrated": True,
+                            "about": "Three imagined Perches. Follow the same pictures in four languages.",
+                            "stations": [], "pook": []}
+            palace["wings"].append(wings[route])
         for place in places:
-            sid = lang + "_nature_" + place["id"]
+            wing = wings[place["walk"]]
+            sid = f'{lang}_{place["walk"]}_{place["id"]}'
             cards = []
             for room in place["rooms"]:
                 for concept in room["words"]:
@@ -475,7 +479,6 @@ def add_nature(palaces, clips):
                                      "nature": place["id"], "more": []})
             wing["pook"].append({"id": place["id"], "name": place["name"], "station": sid,
                                  "rooms": place["rooms"]})
-        palace["wings"].append(wing)
     return words
 
 
@@ -485,11 +488,14 @@ def build():
     nature = add_nature(palaces, clips)
     data = {"app": "BashTat", "raw": RAW, "palaces": palaces, "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),
             "places": places(), "clips": clips, "nature": nature,
+            "comparisons": nature_walk.comparisons(),
+            "practiceLines": {lang: {en: nature_walk.dialogue(lang, row[lang]) for en, row in nature.items()}
+                              for lang in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX},
             "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json")}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
-    return "// Made by tools/build_explorer.py from both palaces. Do not edit by hand.\n" \
+    return "// Made by tools/build_explorer.py from the palaces. Do not edit by hand.\n" \
            f"window.BASHTAT = {body};\n"
 
 
@@ -558,7 +564,7 @@ def study_zip() -> bytes:
         for base in CLIP_INDEX.values():
             for f in sorted((ROOT / base).glob("*.mp3")):
                 z.write(f, "BashTat/" + base + f.name)
-        for f in sorted((nature_walk.SOURCE / "pictures").glob("russian-nature-*.jpg")):
+        for f in sorted((nature_walk.SOURCE / "pictures").glob("russian-*.jpg")):
             if ".v" not in f.name:
                 z.write(f, "BashTat/palaces/russian/pictures/" + f.name)
     return buf.getvalue()

@@ -226,7 +226,7 @@ def build(root=ROOT):
     if (root / "palaces/russian/words.tsv").is_file():
         concepts, scenes = nature_walk.load()
         for scene in scenes:
-            perch = node("perch:nature:" + scene["id"], kind="perch", text=scene["name"])
+            perch = node(f"perch:{scene['walk']}:{scene['id']}", kind="perch", text=scene["name"])
             for room in scene["rooms"]:
                 for en in room["words"]:
                     entry = concepts[en]
@@ -235,7 +235,7 @@ def build(root=ROOT):
                     for palace, lang in PALACES:
                         wid = word(lang, entry[palace], en, palace=True)
                         edge(wid, perch, "perch", room=room["zoom"])
-                        edge(ru, wid, "translation", via=en, source="Nature walk · " + en)
+                        edge(ru, wid, "translation", via=en, source=nature_walk.ROUTES[scene["walk"]][0] + " · " + en)
 
     nodes_out = sorted(nodes.values(), key=lambda n: n["id"])
     edges_out = sorted(edges, key=lambda e: (e["kind"], e["a"], e["b"], e.get("rel", "")))

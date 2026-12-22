@@ -112,6 +112,14 @@ class OtherSitesTest(unittest.TestCase):
             req = urllib.request.Request(f"http://127.0.0.1:{port}/texts-private", headers={"Host": "evil.example"})
             with self.assertRaises(urllib.error.HTTPError):
                 urllib.request.urlopen(req, timeout=10)
+            base = f"http://127.0.0.1:{port}"
+            for path in ("/explorer/usage.local.js", "/usage-local"):
+                with self.assertRaises(urllib.error.HTTPError):
+                    urllib.request.urlopen(base + path, timeout=10)
+            local = urllib.request.Request(base + "/usage-local", headers={"X-BashTat-Usage": "1"})
+            with urllib.request.urlopen(local, timeout=10) as response:
+                self.assertEqual(response.status, 200)
+                self.assertEqual(response.headers["Cache-Control"], "no-store")
             for path in ("corpus/open/README.md", "explorer/index.html"):  # any file, with another site's Host
                 req = urllib.request.Request(f"http://127.0.0.1:{port}/{path}", headers={"Host": "evil.test"})
                 with self.assertRaises(urllib.error.HTTPError):

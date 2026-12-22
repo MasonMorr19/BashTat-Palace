@@ -1,7 +1,8 @@
 @echo off
-title BashTat - Nature walk - local audio and painting monitor
+title BashTat - Illustrated walks - local audio and painting monitor
 cd /d "%~dp0"
 set PYTHONUTF8=1
+set BASHTAT_PAINT_THREADS=4
 set HF_HUB_OFFLINE=1
 set TRANSFORMERS_OFFLINE=1
 python -u tools\nature_media.py

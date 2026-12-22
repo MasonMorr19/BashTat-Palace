@@ -10,18 +10,42 @@ import build_explorer as bx
 
 
 class NatureWalk(unittest.TestCase):
+    def test_comparison_voices_and_local_only_examples(self):
+        import build_usage
+        data = json.loads((ROOT / "explorer/data.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip(";\n"))
+        self.assertEqual(data["comparisons"], walk.comparisons())
+        self.assertEqual(len({r["english"] for r in data["comparisons"]}), 24)
+        for row in data["comparisons"]:
+            for lang in walk.AUDIO:
+                self.assertEqual(data["clips"][lang][row[lang]], bx.clip_key(row[lang]))
+        self.assertNotIn("usage", data)
+        concepts = set(data["nature"]) | {r["english"] for r in data["comparisons"]}
+        for concept, _, _, *forms in build_usage.CASES:
+            self.assertIn(concept, concepts)
+            self.assertEqual(len(forms), 4)
+
+    def test_lexical_scan_skips_phrases_and_normalizes_legacy_font(self):
+        import scan_rus_bash as scout
+        self.assertEqual(list(scout.extract("КНИ†ГА ж китап;\nЛЕС м 1. урман;")), [("книга", "китап"), ("лес", "урман")])
+        self.assertEqual(list(scout.extract("ЛИСТ м япраљ;")), [("лист", "япраҡ")])
+        self.assertEqual(list(scout.extract("БЕЛЬЧОНОК м тейен балаһы")), [])
+
     def test_rooms_are_parallel_and_progress_is_independent(self):
         data = json.loads((ROOT / "explorer/data.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip(";\n"))
         concepts, places = walk.load()
         self.assertEqual(set(walk.AUDIO), {p["id"] for p in data["palaces"]})
         self.assertEqual(data["nature"], concepts)
-        self.assertEqual(len(concepts), 36)
+        self.assertEqual(len(concepts), 72)
         ids = set()
         for p in data["palaces"]:
-            wing, = [w for w in p["wings"] if w["id"] == "nature"]
-            self.assertEqual(len(wing["stations"]), len(places))
-            self.assertEqual(len(wing["pook"]), len(places))
-            for place, perch, station in zip(places, wing["pook"], wing["stations"]):
+            wings = [w for w in p["wings"] if w.get("illustrated")]
+            self.assertEqual([w["id"] for w in wings], list(walk.ROUTES))
+            stations = [s for w in wings for s in w["stations"]]
+            perches = [x for w in wings for x in w["pook"]]
+            self.assertEqual(len(stations), len(places))
+            self.assertEqual(len(perches), len(places))
+            for place, perch, station in zip(places, perches, stations):
+                self.assertEqual(station["id"], f"{p['id']}_{place['walk']}_{place['id']}")
                 self.assertNotIn(station["id"], ids)
                 ids.add(station["id"])
                 self.assertEqual(station["id"], perch["station"])
@@ -30,6 +54,10 @@ class NatureWalk(unittest.TestCase):
                 self.assertEqual(len(station["words"]), 12)
                 for card in station["words"]:
                     self.assertEqual(card["w"], concepts[card["en"]][p["id"]])
+                    lines = data["practiceLines"][p["id"]][card["en"]]
+                    self.assertEqual(tuple(lines), walk.dialogue(p["id"], card["w"]))
+                    for line in lines:
+                        self.assertEqual(data["clips"][p["id"]][line], bx.clip_key(line))
                     self.assertEqual(card["clip"], bx.clip_key(card["w"]))
                     self.assertTrue((ROOT / p["clipBase"] / (card["clip"] + ".mp3")).is_file())
 

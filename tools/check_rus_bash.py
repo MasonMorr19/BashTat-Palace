@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 import re
 
-from nature_walk import load
+from nature_walk import load, comparisons
 
 # The 2005 PDF uses Cyrillic codepoints from a legacy font, plus two stress marks.
 FONT = str.maketrans("ѓєїљњћќўџЃЄЇЉЊЋЌЎЏ", "ғәөҡңһҫүҙҒӘӨҠҢҺҪҮҘ", "†јЈ")
@@ -15,14 +15,14 @@ def normalize(text):
 
 def check(directory):
     import pymupdf
-    words, _ = load()
+    words = list(load()[0].values()) + comparisons()
     missing = []
     for start, end in [(1, 200), (201, 400), (401, 600), (601, 808)]:
         filename = directory / f"Rus-Bash Dictionary pg {start}-{end}.pdf"
         with pymupdf.open(filename) as book:
             if len(book) != end - start + 1:
                 raise ValueError(f"Check the page range of {filename.name}")
-            for entry in words.values():
+            for entry in words:
                 page = int(entry["page"])
                 if not start <= page <= end:
                     continue

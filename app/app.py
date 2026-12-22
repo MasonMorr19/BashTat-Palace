@@ -250,7 +250,7 @@ PALACES = {
     },
     "russian": {
         "name": "Russian Mind", "lang": "Russian", "native": "Русский", "icon": "🌲",
-        "title": "🌲 Russian Mind · Nature walk", "tts": "ru",
+        "title": "🌲 Russian Mind · Illustrated walks", "tts": "ru",
     },
 }
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
@@ -323,16 +323,19 @@ def load_words():
     words = _load_json(lang, "words.json", [])
     known = {w["bashkir"] for w in words}
     entries, places = nature_walk.load()
-    for i, place in enumerate(places, 1):
+    numbers = dict.fromkeys(nature_walk.ROUTES, 0)
+    for place in places:
+        route = place["walk"]
+        numbers[route] += 1
         for room in place["rooms"]:
             for en in room["words"]:
                 row = entries[en]
                 if row[lang] not in known:
                     words.append({"id": "nature_" + en, "bashkir": row[lang], "english": en,
                                   "russian": row["russian"], "ipa": "", "pos": "noun",
-                                  "memory_palace": {"locus": "nature", "bird": "", "station": i,
+                                  "memory_palace": {"locus": route, "bird": "", "station": numbers[route],
                                                     "mnemonic": place["name"]},
-                                  "cultural_context": {"ocm_codes": [], "significance": "Nature"}})
+                                  "cultural_context": {"ocm_codes": [], "significance": nature_walk.ROUTES[route][0]}})
     return words
 
 def load_loci():
@@ -340,11 +343,13 @@ def load_loci():
     lang = current_palace()
     loci = _load_json(lang, "loci.json", {})
     entries, places = nature_walk.load()
-    loci["nature"] = {"display_name": "Nature walk", "symbol": "🌲", "bird": "",
-                      "description": {"short": "Three imagined scenes shared by four Minds."},
-                      "stations": [{"id": lang + "_nature_" + p["id"], "number": n, "name": p["name"],
-                                    "words": [entries[en][lang] for r in p["rooms"] for en in r["words"]]}
-                                   for n, p in enumerate(places, 1)]}
+    for route, (name, icon) in nature_walk.ROUTES.items():
+        group = [p for p in places if p["walk"] == route]
+        loci[route] = {"display_name": name, "symbol": icon, "bird": "",
+                       "description": {"short": "Three imagined scenes shared by four Minds."},
+                       "stations": [{"id": f'{lang}_{route}_{p["id"]}', "number": n, "name": p["name"],
+                                     "words": [entries[en][lang] for r in p["rooms"] for en in r["words"]]}
+                                    for n, p in enumerate(group, 1)]}
     return loci
 
 def load_patterns():
@@ -1191,8 +1196,8 @@ if "Palace" in selected_page:
             station_words = station.get('words', [])
 
             with st.expander(f"📍 Station {station.get('number', '?')}: {station_name}", expanded=True):
-                if selected_locus == "nature":
-                    place = nature_walk.load()[1][station["number"] - 1]
+                if selected_locus in nature_walk.ROUTES:
+                    place = next(p for p in nature_walk.load()[1] if p["name"] == station["name"])
                     image = nature_walk.SOURCE / "pictures" / ("russian-" + place["rooms"][0]["id"] + ".jpg")
                     if image.exists():
                         st.image(str(image), width=420)
@@ -4160,7 +4165,7 @@ elif "Şiir ve Şarkı" in selected_page:
 elif "Perches" in selected_page:
     st.title("🦅 Perches · zoom in room by room")
     entries, places = nature_walk.load()
-    st.subheader("🌲 Nature walk · three imagined places")
+    st.subheader("🌲 Nature walk · 🏠 Everyday life")
     chosen = st.selectbox("Perch", [place["name"] for place in places])
     place = next(x for x in places if x["name"] == chosen)
     for room in place["rooms"]:
@@ -4173,6 +4178,11 @@ elif "Perches" in selected_page:
                 st.markdown(f"**{row[current_palace()]}** · {en} · Rus–Bash I p. {row['page']}")
                 if st.button("▶ " + row[current_palace()], key="nature_" + en):
                     play_audio(row[current_palace()])
+                question, answer = nature_walk.dialogue(current_palace(), row[current_palace()])
+                st.caption("What is this? Say your answer, then listen.")
+                for i, line in enumerate((question, answer)):
+                    if st.button("▶ " + line, key=f"dialogue_{en}_{i}"):
+                        play_audio(line)
     if current_palace() == "russian":
         st.stop()
     st.subheader("Real places")
