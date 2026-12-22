@@ -311,3 +311,56 @@ blockquote { border-left:4px solid #d6d9e0; margin:10px 0; padding:4px 14px; col
 .awform p { grid-column: 1 / -1; margin: 4px 0 0; }
 .awf { display: flex; flex-direction: column; font-size: 14px; gap: 3px; }
 .awf input, .awf select { font-size: 17px; padding: 6px 8px; border-radius: 8px; border: 1px solid #bbb; }
+
+/* The same two cards sit beside each painting in all four languages. */
+.nature-room { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:18px 0; align-items:stretch; }
+.nature-room h4 { color:var(--soft); margin:0 0 8px; }
+.nature-room .pic { display:block; width:100%; max-width:100%; aspect-ratio:1; object-fit:cover; margin:0; border-radius:12px; }
+.nature-room .word { min-width:0; overflow-wrap:anywhere; }
+.nature-room .word .play { margin:14px 0; }
+.nature-room summary, .nature-place > summary { cursor:pointer; color:var(--accent); font-weight:600; }
+.nature-room details { margin-top:auto; }
+.nature-peer { display:flex; align-items:center; flex-wrap:wrap; gap:6px; width:100%; padding:8px 0;
+    background:none; color:var(--ink); border:none; border-top:1px solid var(--line); font:inherit; cursor:pointer; }
+.nature-peer small { color:var(--soft); margin-right:auto; }
+.nature-peer:hover { color:var(--accent); }
+.nature-room details + details { margin-top:10px; }
+.walk-model { display:grid; grid-template-columns:minmax(180px,1fr) minmax(0,2fr); align-items:center; gap:20px; }
+.walk-exchange { display:grid; justify-items:start; margin:8px 0; gap:3px; }
+.walk-exchange small { color:var(--soft); margin:0 0 7px 8px; }
+.walk-line { white-space:normal; overflow-wrap:anywhere; text-align:left; font-size:1.1rem; }
+.walk-practice { border-left:5px solid var(--accent); }
+.walk-practice .row { flex-wrap:wrap; gap:8px; }
+.walk-practice h3, .walk-practice h4 { overflow-wrap:anywhere; }
+.walk-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:18px 0; }
+.walk-options button { font-size:1.2rem; white-space:normal; overflow-wrap:anywhere; min-height:50px; }
+.walk-options button:disabled { opacity:1; cursor:default; }
+.walk-practice [role=status] { border-top:1px solid var(--line); padding-top:12px; }
+.usage-case h3 { margin:0; font-size:1.45rem; }
+.usage-case small { color:var(--soft); font-size:.88rem; font-weight:500; }
+.usage-case h3 small { display:inline-block; margin-left:.5rem; }
+.usage-cue { margin:0 0 1em; color:var(--accent); font-weight:600; }
+.usage-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:10px; }
+.usage-language { border-top:2px solid var(--gold); padding:8px 2px; min-width:0; overflow-wrap:anywhere; }
+.usage-language button { display:block; font:inherit; font-weight:bold; font-size:1.22rem; color:var(--accent);
+    border:0; background:none; cursor:pointer; padding:5px 0; max-width:100%; text-align:left; }
+.usage-language button:hover { text-decoration:underline; }
+.usage-language p { margin:.45rem 0 0; }
+.usage-language mark { background:#ffedaf; color:#332a0e; }
+.pill[data-compare][aria-pressed="true"] { background:var(--accent); color:white; }
+@media (max-width:1120px) { .usage-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:540px) { .usage-grid { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:700px) {
+  .walk-model, .walk-options { grid-template-columns:minmax(0,1fr); gap:6px; }
+  .walk-options button { min-height:42px; }
+  .walk-practice button { max-width:100%; white-space:normal; }
+}
+@media(max-width:960px) {
+  .nature-room { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .nature-room > :first-child { grid-column:1 / -1; text-align:center; }
+  .nature-room .picbox { max-width:320px; }
+}
+@media(max-width:600px) {
+  .nature-room { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .nature-room .word .w { font-size:1.8rem; }
+}

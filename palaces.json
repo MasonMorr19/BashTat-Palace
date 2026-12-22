@@ -47,6 +47,14 @@
         }
       ],
       "imported": false
+    },
+    {
+      "id": "russian",
+      "name": "Russian Mind",
+      "lang": "ru",
+      "folder": "palaces/russian",
+      "sources": [{"repo": "MasonMorr19/BashTat-Palace", "path": "palaces/russian/words.tsv, perches.json"}],
+      "imported": false
     }
   ]
 }

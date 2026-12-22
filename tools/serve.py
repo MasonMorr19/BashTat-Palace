@@ -144,7 +144,7 @@ def private_texts() -> dict:
 
 
 PRIVATE_DIRS = ("corpus/private", "hunt", "inbox/done", ".git")
-PRIVATE_NAMES = ("texts_private.json", "repaint.json")
+PRIVATE_NAMES = ("texts_private.json", "repaint.json", "usage.local.js")
 
 
 def private_file(local: str, raw: str, root: pathlib.Path = ROOT) -> bool:
@@ -196,6 +196,24 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         if self.refused():
+            return
+        if self.path == "/usage-local":
+            if self.headers.get("X-BashTat-Usage") != "1":
+                return self.send_error(403)
+            source = ROOT / "explorer/usage.local.js"
+            pack = {}
+            if source.is_file():
+                from build_usage import PREFIX
+                text = source.read_text(encoding="utf-8").strip()
+                if text.startswith(PREFIX) and text.endswith(";"):
+                    pack = json.loads(text[len(PREFIX):-1])
+            body = json.dumps(pack, ensure_ascii=False).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
             return
         if self.path == "/texts-private":  # private texts are read here, never baked into the page
             body = json.dumps(private_texts(), ensure_ascii=False).encode("utf-8")

@@ -52,6 +52,12 @@ class EveryRoom(unittest.TestCase):
         self.assertTrue(any("Şiir ve Şarkı" in r for r in rooms) and any("Perches" in r for r in rooms))
         self.assertTrue(any("Verb Sheet" in r for r in rooms))
 
+    def test_russian_mind(self):
+        rooms = self.walk("russian")
+        for name in ("Perches", "Audio Dictionary", "Review"):
+            self.assertTrue(any(name in room for room in rooms))
+        self.assertFalse(any("Verb Lab" in room for room in rooms))
+
     def test_selam_course_room(self):
         at = self.open()
         at.radio(key="palace_choice").set_value("tatar").run()

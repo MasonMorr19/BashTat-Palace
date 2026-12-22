@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A printable study PDF of both palaces, where every word can be heard.
+"""A printable study PDF of four palaces, where every word can be heard.
 
     python tools/build_pdf.py              # writes BashTat-study.pdf here (git-ignored)
     python tools/build_pdf.py out.pdf
@@ -26,8 +26,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / "tools" / "fonts"
-NAMES = {"bashkir": "Bashkort Mind · Башҡорт", "tatar": "Tatar Mind · Татар", "turkish": "Turkish Mind · Gül"}
-ACCENT = {"bashkir": "#1f6f5c", "tatar": "#8a3b12", "turkish": "#a3203a"}
+NAMES = {"bashkir": "Bashkort Mind · Башҡорт", "tatar": "Tatar Mind · Татар", "turkish": "Turkish Mind · Gül", "russian": "Russian Mind · Русский"}
+ACCENT = {"bashkir": "#1f6f5c", "tatar": "#8a3b12", "turkish": "#a3203a", "russian": "#28568a"}
 
 
 def data() -> dict:
@@ -101,7 +101,7 @@ def build(out) -> dict:
     c.setFont("DVB", 34)
     c.drawString(M, H - 60 * mm, "БашТат · BashTat")
     c.setFont("DV", 16)
-    c.drawString(M, H - 72 * mm, "Study book: the three palaces, word by word, in walk order")
+    c.drawString(M, H - 72 * mm, "Study book: the four palaces, word by word, in walk order")
     c.setFont("DV", 12)
     for i, line in enumerate([
         "How to hear a word: tap ▶ listen on a screen, or point a phone camera at its QR code",

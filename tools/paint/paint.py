@@ -54,7 +54,7 @@ def write_index(palace: str, idx: dict):
 def load_local():
     import torch
     from diffusers import AutoPipelineForText2Image
-    torch.set_num_threads(max(1, os.cpu_count() or 1))
+    torch.set_num_threads(max(1, min(int(os.environ.get("BASHTAT_PAINT_THREADS", os.cpu_count() or 1)), os.cpu_count() or 1)))
     pipe = AutoPipelineForText2Image.from_pretrained(LOCAL, torch_dtype=torch.float32).to("cpu")
     pipe.set_progress_bar_config(disable=True)
 
@@ -214,7 +214,7 @@ Hugging Face minutes). <b>Again</b> paints the same prompt with a new seed. Ever
 picture to show that version in the palace (the walk can rotate through all of them). Style added to every prompt:
 <i>{html.escape(data['style'])}</i></p>
 <div class="bar">Show: <button data-f="all" class="on">All</button> <button data-f="bashkir">Bashkir</button>
-<button data-f="tatar">Tatar</button> <button data-f="turkish">Turkish</button> · <button data-f="station">Stations</button>
+<button data-f="tatar">Tatar</button> <button data-f="turkish">Turkish</button> <button data-f="russian">Nature walk</button> · <button data-f="station">Stations</button>
 <button data-f="pook">Pook rooms</button> <button data-f="empty">Not painted</button> ·
 Steps on this PC: <select id="steps"><option value="1">1 (fast)</option><option value="2">2</option>
 <option value="4" selected>4 (watch it improve)</option></select></div><br>
@@ -275,7 +275,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/progress.jpg" and _progress.get(pid, {}).get("jpg"):
             return self.send(200, _progress[pid]["jpg"], "image/jpeg")
         parts = path.strip("/").split("/")
-        if len(parts) == 3 and parts[0] == "pic" and parts[1] in {"bashkir", "tatar", "turkish"}:
+        if len(parts) == 3 and parts[0] == "pic" and parts[1] in {"bashkir", "tatar", "turkish", "russian"}:
             f = pic_dir(parts[1]) / Path(parts[2]).name
             if f.is_file():
                 return self.send(200, f.read_bytes(), "image/jpeg")

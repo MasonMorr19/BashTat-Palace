@@ -1,5 +1,5 @@
 {
- "about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py from loci.json, pook.json, words.json and station_scenes.json. Edit in the app; this file is regenerated.",
+ "about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py from loci.json, pook.json, words.json and station_scenes.json plus the shared nature walk. Edit in the app; this file is regenerated.",
  "style": "soft watercolour storybook illustration, warm peaceful light, no text, no letters",
  "negative": "text, letters, watermark, weapons, blood, violence, distorted faces, extra fingers",
  "items": [
@@ -4079,6 +4079,330 @@
    "title": "Keçe otağ · Manzara",
    "prompt": "The felt yurt, Türkiye, the evening steppe, guests from Bashkortostan, Tatarstan and Türkiye, they share one fire: peace",
    "seed": 1831752325
+  },
+  {
+   "id": "russian-nature-grove-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · forest / tree",
+   "prompt": "A lone sunlit tree in a clearing, surrounded by a dense forest on a rolling hillside",
+   "seed": 358471136
+  },
+  {
+   "id": "russian-nature-grove-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · birch / oak",
+   "prompt": "A slender white birch and a broad old oak framing the entrance to a woodland path",
+   "seed": 124372845
+  },
+  {
+   "id": "russian-nature-grove-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · spruce / branch",
+   "prompt": "A low evergreen spruce branch covered in short green needles beside a narrow trail",
+   "seed": 127829169
+  },
+  {
+   "id": "russian-nature-grove-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · root / bark",
+   "prompt": "Exposed twisting tree roots gripping the earth beneath deeply ridged bark",
+   "seed": 1082809257
+  },
+  {
+   "id": "russian-nature-grove-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · mushroom / moss",
+   "prompt": "A chestnut brown mushroom rising from velvety emerald moss, macro view",
+   "seed": 34204632
+  },
+  {
+   "id": "russian-nature-grove-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "grove",
+   "title": "The birch grove · leaf / nut",
+   "prompt": "A single golden oak leaf beside a brown hazelnut on a flat rock at sunset",
+   "seed": 401307962
+  },
+  {
+   "id": "russian-nature-island-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · lake / island",
+   "prompt": "An aerial view of a small pine island in a blue mountain lake at dawn",
+   "seed": 951832570
+  },
+  {
+   "id": "russian-nature-island-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · bridge / shore",
+   "prompt": "A wooden footbridge leading to a pebbly shore through reeds",
+   "seed": 1067436951
+  },
+  {
+   "id": "russian-nature-island-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · boat / oar",
+   "prompt": "A wooden rowing boat with one long wooden oar resting across it",
+   "seed": 1277468247
+  },
+  {
+   "id": "russian-nature-island-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · wave / stone",
+   "prompt": "A small wave breaking over a smooth grey stone in clear lake water",
+   "seed": 201461300
+  },
+  {
+   "id": "russian-nature-island-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · drop / rain",
+   "prompt": "One sparkling raindrop on a reed, soft rain rippling the lake behind it",
+   "seed": 451734666
+  },
+  {
+   "id": "russian-nature-island-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "island",
+   "title": "The island crossing · cloud / wind",
+   "prompt": "Wind bending tall shoreline grasses below a long white cloud over the lake",
+   "seed": 1033625217
+  },
+  {
+   "id": "russian-nature-tracks-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · deer / hare",
+   "prompt": "A graceful deer grazing with a small brown hare in a meadow seen from a hill",
+   "seed": 1629747540
+  },
+  {
+   "id": "russian-nature-tracks-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · bear / fox",
+   "prompt": "A distant brown bear on the far side of a stream and a red fox on the near bank",
+   "seed": 1577700328
+  },
+  {
+   "id": "russian-nature-tracks-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · squirrel / hedgehog",
+   "prompt": "A red squirrel on a log looking down at a little hedgehog on the path",
+   "seed": 1390675403
+  },
+  {
+   "id": "russian-nature-tracks-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · nest / wing",
+   "prompt": "A small bird opening its wing at a woven nest among leafy branches",
+   "seed": 1254609374
+  },
+  {
+   "id": "russian-nature-tracks-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · ant / butterfly",
+   "prompt": "A bright blue butterfly and a tiny black ant on a wildflower, macro nature study",
+   "seed": 1461321389
+  },
+  {
+   "id": "russian-nature-tracks-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "tracks",
+   "title": "The meadow trail · frog / snake",
+   "prompt": "Green frog on a lily pad, slender grass snake on a distant sunlit bank, tranquil pond",
+   "seed": 408486641
+  },
+  {
+   "id": "russian-everyday-home-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · house / roof",
+   "prompt": "A small white cottage with a steep red tile roof in a quiet orchard, seen from a low hill",
+   "seed": 754789197
+  },
+  {
+   "id": "russian-everyday-home-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · door / key",
+   "prompt": "Oversized brass key hanging from the lock of an oak front door, close perspective, warm shadows",
+   "seed": 1213494739
+  },
+  {
+   "id": "russian-everyday-home-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · window / curtain",
+   "prompt": "White framed open window and a long blue curtain billowing in a sunlit hallway",
+   "seed": 884178402
+  },
+  {
+   "id": "russian-everyday-home-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · lamp / vase",
+   "prompt": "Glowing amber table lamp beside a tall cobalt ceramic vase on a wooden cabinet",
+   "seed": 1677563340
+  },
+  {
+   "id": "russian-everyday-home-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · sofa / carpet",
+   "prompt": "A velvet green sofa on a patterned red wool carpet in a welcoming sitting room",
+   "seed": 142662780
+  },
+  {
+   "id": "russian-everyday-home-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "home",
+   "title": "A house at sunset · bed / blanket",
+   "prompt": "An inviting wooden bed with a folded patchwork blanket beneath a skylight at dusk",
+   "seed": 1200181656
+  },
+  {
+   "id": "russian-everyday-market-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · watermelon / melon",
+   "prompt": "A cut red watermelon beside a whole yellow melon on a sunlit wooden market stall",
+   "seed": 1852329916
+  },
+  {
+   "id": "russian-everyday-market-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · carrot / onion",
+   "prompt": "A bright orange carrot and a golden onion with curling papery skin on a market scale",
+   "seed": 1699758396
+  },
+  {
+   "id": "russian-everyday-market-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · cucumber / cabbage",
+   "prompt": "A long green cucumber in front of a round leafy cabbage, rustic market crate",
+   "seed": 1089841398
+  },
+  {
+   "id": "russian-everyday-market-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · banana / lemon",
+   "prompt": "Two ripe bananas beside a large whole lemon on a striped market awning table",
+   "seed": 242008420
+  },
+  {
+   "id": "russian-everyday-market-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · milk / honey",
+   "prompt": "Clear glass bottle filled with white milk beside a small jar of golden honey and a wooden dipper",
+   "seed": 377229699
+  },
+  {
+   "id": "russian-everyday-market-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "market",
+   "title": "The covered market · cherry / pear",
+   "prompt": "A ripe pear and glossy red cherries lying together on a sunny market counter",
+   "seed": 986571020
+  },
+  {
+   "id": "russian-everyday-classroom-eagle",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · book / newspaper",
+   "prompt": "Open book on a classroom desk beside a stack of folded newspapers, indistinct print",
+   "seed": 465432802
+  },
+  {
+   "id": "russian-everyday-classroom-gate",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · map / calendar",
+   "prompt": "Colourful vintage world map beside a square wall calendar with a simple grid of blank squares",
+   "seed": 881261715
+  },
+  {
+   "id": "russian-everyday-classroom-path",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · pencil / ruler",
+   "prompt": "A single sharpened yellow pencil beside a straight wooden ruler on a desk, overhead view",
+   "seed": 1794388351
+  },
+  {
+   "id": "russian-everyday-classroom-heart",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · paper / envelope",
+   "prompt": "A loose sheet of white paper tucked into a blue envelope, close view of a writing desk",
+   "seed": 1542574392
+  },
+  {
+   "id": "russian-everyday-classroom-close",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · paint / album",
+   "prompt": "Bright dabs of wet watercolour paint and an open art album of small landscape sketches",
+   "seed": 825548648
+  },
+  {
+   "id": "russian-everyday-classroom-lookout",
+   "palace": "russian",
+   "kind": "pook",
+   "locus": "classroom",
+   "title": "The schoolroom · ball / chalk",
+   "prompt": "A red ball on a school playground next to a thick piece of white chalk and a chalk circle",
+   "seed": 316889465
   }
  ]
 }

@@ -192,9 +192,9 @@ class Explorer(unittest.TestCase):
         build_pdf.build(buf2)
         self.assertEqual(pdf, buf2.getvalue())  # same input, same bytes
 
-    def test_three_palaces_present(self):
+    def test_four_palaces_present(self):
         ids = [p["id"] for p in data()["palaces"]]
-        self.assertEqual(ids, ["bashkir", "tatar", "turkish"])
+        self.assertEqual(ids, ["bashkir", "tatar", "turkish", "russian"])
 
     def test_peace_gate_four_doors(self):
         """Four peace words, two sources each, one counterexample, and the BashTat words have clips."""
@@ -248,7 +248,7 @@ class Explorer(unittest.TestCase):
     def test_turkish_stations_keep_their_own_words(self):
         """Each Turkish station shows the words it lists, not the whole locus (530 words, not 2,710)."""
         tr = data()["palaces"][2]
-        n = sum(len(s["words"]) for w in tr["wings"] for s in w["stations"])
+        n = sum(len(s["words"]) for w in tr["wings"] if not w.get("illustrated") for s in w["stations"])
         self.assertEqual(n, len(json.loads((ROOT / "app/data/turkish/words.json").read_text(encoding="utf-8"))))
         self.assertTrue(all(x["clip"] for w in tr["wings"] for s in w["stations"] for x in s["words"]))
         self.assertEqual(data()["open"]["turkish"]["sentences"][0][0], "Bu kitap.")
@@ -264,7 +264,10 @@ class ClipMapTest(unittest.TestCase):
     def test_clip_map_points_at_files(self):
         for pal, base in bx.CLIP_INDEX.items():
             m = bx.clip_map(pal)
-            self.assertGreater(len(m), 500, pal)
+            if pal == "russian":
+                self.assertGreaterEqual(len(m), 36)
+            else:
+                self.assertGreater(len(m), 500, pal)
             for text, k in list(m.items())[:2000]:
                 self.assertTrue((ROOT / base / f"{k}.mp3").is_file(), (pal, text))
 
