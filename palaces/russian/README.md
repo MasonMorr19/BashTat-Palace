@@ -11,7 +11,7 @@ and their source: `book` with a page number (the local volume), or `bank` for a 
 from the open, twice-checked word bank [bank.tsv](../../app/data/russian/bank.tsv)
 (`tools/ru_ba_bank.py`, Russian + English Wiktionary and Apertium; see the main README). [perches.json](perches.json) orders the scenes and
 holds the Nature art prompts. [everyday.json](everyday.json) adds a home,
-market, schoolroom, kitchen table and town library. Edits here do not require renumbering any older walk.
+market, schoolroom, kitchen table, town library, street fair and holiday table. Edits here do not require renumbering any older walk.
 
 ## From Russian–Bashkir to all four Minds
 

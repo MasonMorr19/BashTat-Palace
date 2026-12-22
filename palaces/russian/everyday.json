@@ -278,5 +278,117 @@
         "prompt": "Shelves of old history books and framed photographs of the town, soft afternoon light, a place of memory"
       }
     ]
+  },
+  {
+    "id": "fair",
+    "name": "The street fair",
+    "walk": "everyday",
+    "rooms": [
+      {
+        "words": [
+          "cart",
+          "horse"
+        ],
+        "prompt": "Bird's-eye view of a lively open-air street fair with rows of wooden stalls and a horse-drawn cart arriving with goods"
+      },
+      {
+        "words": [
+          "price",
+          "salt"
+        ],
+        "prompt": "A fair stall at the entrance with a handwritten price board and sacks of coarse white salt"
+      },
+      {
+        "words": [
+          "goose",
+          "turkey"
+        ],
+        "prompt": "A path between stalls where a farmer shows a white goose and a proud turkey in wicker baskets"
+      },
+      {
+        "words": [
+          "wheat",
+          "rye"
+        ],
+        "prompt": "The heart of the fair: open sacks of golden wheat and dark rye grain with a wooden scoop"
+      },
+      {
+        "words": [
+          "cotton",
+          "silk"
+        ],
+        "prompt": "Close-up of a cloth stall with soft white cotton and shining coloured silk scarves folded side by side"
+      },
+      {
+        "words": [
+          "sheep",
+          "cow"
+        ],
+        "prompt": "At the edge of the fair a woolly sheep bleats and a brown cow lows beside a wooden fence"
+      },
+      {
+        "words": [
+          "beet",
+          "garlic"
+        ],
+        "prompt": "Looking back over the fair at sunset, a last basket of red beets and braided garlic on a stall"
+      }
+    ]
+  },
+  {
+    "id": "feast",
+    "name": "The holiday table",
+    "walk": "everyday",
+    "rooms": [
+      {
+        "words": [
+          "family",
+          "holiday"
+        ],
+        "prompt": "View from above of a family gathered round a long holiday table in a bright wooden house"
+      },
+      {
+        "words": [
+          "mare",
+          "koumiss"
+        ],
+        "prompt": "At the door a white mare in the yard and a jug of frothy koumiss offered to arriving guests"
+      },
+      {
+        "words": [
+          "barley",
+          "lentil"
+        ],
+        "prompt": "A bowl of barley and a bowl of lentils set out along the table for the soup"
+      },
+      {
+        "words": [
+          "meat",
+          "potato"
+        ],
+        "prompt": "The centre of the table: a big dish of boiled meat with potatoes and fresh herbs"
+      },
+      {
+        "words": [
+          "vegetable",
+          "vinegar"
+        ],
+        "prompt": "Close-up of a plate of sliced fresh vegetables and a small glass bottle of vinegar"
+      },
+      {
+        "words": [
+          "friend",
+          "friendship"
+        ],
+        "prompt": "Two friends raise their cups in a toast to friendship while everyone listens"
+      },
+      {
+        "words": [
+          "gratitude",
+          "health"
+        ],
+        "prompt": "After the meal the grandmother raises her hands in thanks and wishes everyone health, warm evening light"
+      }
+    ]
   }
 ]

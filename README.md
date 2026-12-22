@@ -7,7 +7,7 @@
 
 Open [Words in context](explorer/index.html#contexts) for four aligned columns:
 Bashkir, Tatar, Turkish and Russian. Search in any of those languages or English.
-**Dictionary finds** has 24 selected comparisons; **All** adds the 154 painted
+**Dictionary finds** has 24 selected comparisons; **All** adds the 182 painted
 walk concepts. The 24 comparisons do not add duplicate Review cards.
 
 **In context** adds 12 real examples when the optional local FLORES+ pack
@@ -19,10 +19,10 @@ comparison data shipped in the single-file export. See the
 ## Everyday life and Nature walk
 
 Open [Everyday life](explorer/index.html#everyday/russian/home) for a house,
-covered market, schoolroom, kitchen table and town library, or [Nature walk](explorer/index.html#nature/russian/grove)
+covered market, schoolroom, kitchen table, town library, street fair and holiday table, or [Nature walk](explorer/index.html#nature/russian/grove)
 for the birch grove, island crossing, meadow trail, mountain spring, winter field and village orchard.
 Each place has **seven** painted scenes (🦅 Eagle's eye, 🚪 Gate, 🛤️ Path, ❤️ Heart, ✋ Close-up,
-👂 Listen, 🔭 Lookout) with two words apiece: 14 words a place, 154 in all. Press **Listen** for the active Mind, expand **Compare voices** to
+👂 Listen, 🔭 Lookout) with two words apiece: 14 words a place, 182 in all. Press **Listen** for the active Mind, expand **Compare voices** to
 hear the other three, or switch Minds while keeping your place in the scene.
 The paintings are memory cues, not identification guides.
 
@@ -36,9 +36,11 @@ words you missed, without changing the regular Review schedule.
 | Bashkort | 33 | 3 | 342 |
 | Tatar | 21 | 15 | 559 |
 | Turkish | 25 | 11 | 659 |
-| Russian | 36 | 0 | 154 (with the 2026-12-22 places) |
+| Russian | 36 | 0 | 182 (with the 2026-12-22 places) |
 
-The eleven Perches are shared across languages.
+The thirteen Perches are shared across languages. The street fair and the holiday table
+(2026-12-22) were inspired by Ufa vlog episodes about a street fair and Bashkir and Tatar food; they are
+imagined scenes, and their words come from the open word bank below.
 
 ### Where new Russian–Bashkir pairs come from: the open word bank
 
