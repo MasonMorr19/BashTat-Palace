@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""Build the public web copy of BashTat (a claude.ai artifact, published with publish_files).
+
+  python3 tools/build_artifact.py            # next version: V_1 -> V_1.1 -> V_1.2 ...
+  python3 tools/build_artifact.py --same     # rebuild with the current version
+  python3 tools/build_artifact.py --out DIR  # default /home/user/bashtat-artifact
+
+The folder holds the same browser app as explorer/index.html (same app.js, data.js, styles), with:
+- index.html: explorer/index.html + version under the title + tools/artifact/packs.js
+- every clip of the four palaces, re-encoded to 16 kbps mono (needs ffmpeg; cached in
+  ~/.cache/bashtat-artifact), packed into audio/<palace>-NN.mp3 bundles of about 1.5 MB
+  (an artifact page cannot load raw.githubusercontent, 39,000 single files is too many, and one
+  artifact version may hold at most 256 MiB);
+  audio/index.json says where each clip sits; a bundle is fetched the first time a ▶ needs it
+- every painted picture (not the .vN alternates), re-saved at JPEG quality 72 (needs Pillow) and packed
+  as base64 into pictures/pics-NN.json (one artifact version may hold at most 512 files); packs.js
+  shows them where app.js asks for palaces/<palace>/pictures/<id>.jpg
+- net.html (the BashTat Net graph)
+
+It only copies files that are already public in this repo, then fails loudly if any text file
+holds a word on the blocked list (ask before adding any real person's or institution's name).
+Same repo state -> same folder (clips are packed in sorted order).
+"""
+import argparse, base64, hashlib, io, json, re, shutil, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EX = ROOT / "explorer"
+ART = ROOT / "tools" / "artifact"
+PACK_BYTES = 1_500_000
+LIMIT = 256 * 2**20          # the most one artifact version may hold (server said so on 2026-12-22)
+KBPS = 16                    # clips are 24 kbps in the repo; 16 kbps mono keeps all 39,000 under LIMIT
+JPEG_Q = 72                  # pictures re-saved at this quality (about half the size, same 512 px)
+PIC_PACK = 3_000_000         # about 3 MB of base64 pictures a file
+CACHE = Path.home() / ".cache" / "bashtat-artifact"
+PALACES = {"bashkir": "palaces/bashkir/app/audio_bak", "tatar": "palaces/tatar/audio_tat", "turkish": "palaces/turkish/audio_tr",
+           "russian": "palaces/russian/audio_rus"}
+COPY = ["app.js", "data.js", "verbs.js", "cases.js", "map.js", "style.css", "map/volga-map.js",
+        "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css", "vendor/leaflet/LICENSE"]
+# Words and word pairs that must never reach the web copy (names and places the owner asked to keep out,
+# and the private parts' names), kept as md5 prefixes so this public file does not spell them.
+BLOCKED = {"06b81f6a583a", "102a6ed6587b", "2341302cc997", "26db2dd63032", "44b150f70065", "5923f54bacb9", "654f3272e3ef", "7c5668a9f029", "cb2d63b2b5b9"}
+SEARCH = ("BashTat is a memory palace for learning Bashkir, Tatar, Turkish and Russian: walk through places, "
+          "hear each word in a recorded voice, review with spaced repetition and drill verbs and cases. "
+          "It looks like a study app with a sidebar of rooms, word cards, painted pictures and a map of the Volga region.")
+
+
+def bump(v):
+    parts = v.strip().removeprefix("V_").split(".")
+    return f"V_{parts[0]}.1" if len(parts) == 1 else f"V_{parts[0]}.{int(parts[1]) + 1}"
+
+
+def small_clip(f):
+    """The clip at KBPS kbps, from the cache (key = md5 of the original) or made with ffmpeg."""
+    b = f.read_bytes()
+    c = CACHE / f"{KBPS}k" / (hashlib.md5(b).hexdigest() + ".mp3")
+    if not c.is_file():
+        c.parent.mkdir(parents=True, exist_ok=True)
+        tmp = c.with_suffix(".tmp.mp3")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-ac", "1", "-ar", "16000", "-b:a", f"{KBPS}k",
+                        "-map_metadata", "-1", str(tmp)], check=True)
+        tmp.replace(c)
+    return c.read_bytes()
+
+
+def pack_audio(out):
+    """Concatenate every clip into <palace>-NN.mp3 bundles (MP3 frames join cleanly)."""
+    if not shutil.which("ffmpeg"):
+        sys.exit("ffmpeg is needed to make the small clips")
+    (out / "audio").mkdir(parents=True)
+    packs, m = [], {}
+    for pid, folder in PALACES.items():
+        cur, n = bytearray(), 0
+
+        def flush():
+            nonlocal cur, n
+            if cur:
+                name = f"{pid}-{n:02d}.mp3"
+                (out / "audio" / name).write_bytes(bytes(cur))
+                packs.append(name)
+                cur, n = bytearray(), n + 1
+        files = sorted((ROOT / folder).glob("*.mp3"))
+        with ThreadPoolExecutor() as ex:
+            small = list(ex.map(small_clip, files))
+        for f, b in zip(files, small):
+            if cur and len(cur) + len(b) > PACK_BYTES:
+                flush()
+            m[f"{folder}/{f.name}"] = [len(packs), len(cur), len(b)]
+            cur += b
+        flush()
+    assert m and all(v[0] < len(packs) for v in m.values()), "no clips packed"
+    (out / "audio" / "index.json").write_text(json.dumps({"packs": packs, "map": m}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return len(m), len(packs)
+
+
+def pictures(out):
+    """Pack every painted picture (not the .vN alternates) into pictures/pics-NN.json files of
+    {repo path: base64 JPEG}: one artifact version may hold at most 512 files."""
+    from PIL import Image
+    (out / "pictures").mkdir()
+    packs, m, cur, size = [], {}, {}, 0
+
+    def flush():
+        nonlocal cur, size
+        if cur:
+            name = f"pics-{len(packs):02d}.json"
+            (out / "pictures" / name).write_text(json.dumps(cur, separators=(",", ":")), encoding="utf-8")
+            packs.append(name)
+            cur, size = {}, 0
+    for pid in PALACES:
+        for f in sorted((ROOT / "palaces" / pid / "pictures").glob("*.jpg")):
+            if re.search(r"\.v\d+\.jpg$", f.name):
+                continue
+            o = io.BytesIO()
+            Image.open(f).convert("RGB").save(o, "JPEG", quality=JPEG_Q, optimize=True, progressive=True)
+            b = o.getvalue() if o.tell() < f.stat().st_size else f.read_bytes()
+            s64 = base64.b64encode(b).decode()
+            if cur and size + len(s64) > PIC_PACK:
+                flush()
+            key = f.relative_to(ROOT).as_posix()
+            cur[key], m[key], size = s64, len(packs), size + len(s64)
+    flush()
+    (out / "pictures" / "index.json").write_text(json.dumps({"packs": packs, "map": m}, separators=(",", ":")), encoding="utf-8")
+    return len(m)
+
+
+def index_html(version):
+    s = (EX / "index.html").read_text(encoding="utf-8")
+    for tag in ("<title>БашТат · BashTat</title>", '<h1 class="brand">🏰 БашТат · BashTat</h1>', '<script src="data.js"></script>'):
+        if tag not in s:
+            sys.exit(f"explorer/index.html no longer has {tag!r}; update tools/build_artifact.py")
+    s = s.replace("<title>БашТат · BashTat</title>", f'<title>БашТат · BashTat</title>\n<meta name="claude:search" content="{SEARCH}">')
+    s = s.replace('<h1 class="brand">🏰 БашТат · BashTat</h1>',
+                  f'<h1 class="brand">🏰 БашТат · BashTat</h1>\n  <p class="small" id="version">Web copy {version}</p>')
+    s = s.replace('<script src="data.js"></script>',
+                  '<script>window.BASHTAT_CLIPROOT = "";</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
+    return s
+
+
+def check(out):
+    bad = []
+    for f in out.rglob("*"):
+        if f.suffix in (".html", ".js", ".json", ".css") and f.parent.name != "pictures":
+            w = re.findall(r"\w+", f.read_text(encoding="utf-8", errors="ignore").lower())
+            for t in set(w) | {a + " " + b for a, b in zip(w, w[1:])}:
+                if hashlib.md5(t.encode()).hexdigest()[:12] in BLOCKED:
+                    bad.append(f"{f.relative_to(out)}: blocked word ({hashlib.md5(t.encode()).hexdigest()[:12]})")
+    if bad:
+        sys.exit("Blocked names in the web copy:\n" + "\n".join(bad[:20]))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--same", action="store_true", help="keep the current version")
+    ap.add_argument("--out", default="/home/user/bashtat-artifact")
+    a = ap.parse_args()
+    vf = ART / "VERSION"
+    version = vf.read_text().strip() if a.same else bump(vf.read_text())
+    if version != vf.read_text().strip():
+        vf.write_text(version + "\n")
+    out = Path(a.out)
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    for rel in COPY:
+        (out / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(EX / rel, out / rel)
+    shutil.copyfile(ART / "packs.js", out / "packs.js")
+    shutil.copyfile(ROOT / "web" / "net.html", out / "net.html")
+    (out / "index.html").write_text(index_html(version), encoding="utf-8")
+    clips, packs = pack_audio(out)
+    pics = pictures(out)
+    check(out)
+    files = sorted(p for p in out.rglob("*") if p.is_file())
+    size = sum(p.stat().st_size for p in files)
+    if len(files) > 500:
+        sys.exit(f"{len(files)} files: one artifact version may hold at most 512")
+    big = [p for p in files if p.stat().st_size > 16 * 2**20]
+    if big:
+        sys.exit(f"Over 16 MiB: {big}")
+    if size > LIMIT - 8 * 2**20:
+        sys.exit(f"{size / 2**20:.1f} MiB is too close to the {LIMIT / 2**20:.0f} MiB an artifact may hold: lower KBPS or JPEG_Q")
+    digest = hashlib.md5(b"".join(p.relative_to(out).as_posix().encode() + p.read_bytes() for p in files)).hexdigest()
+    print(f"{version}: {len(files)} files, {size / 2**20:.1f} MiB, {clips} clips in {packs} bundles, {pics} pictures, md5 {digest}")
+
+
+if __name__ == "__main__":
+    main()
