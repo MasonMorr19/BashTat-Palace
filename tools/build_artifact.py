@@ -64,12 +64,34 @@ def small_clip(f):
     return c.read_bytes()
 
 
+def news_only():
+    """Clips left out of the web copy: FLORES+ example sentences (long news lines, about 60 MB at
+    16 kbps), unless a Perch room quotes the same line. They still show as text, and ▶ falls back
+    to the browser's voice. Tatoeba sentences and every word, line and verb form keep their clip."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_explorer import clip_key
+    skip, keep = set(), set()
+    for pid, folder in PALACES.items():
+        ex = ROOT / "app/data" / pid / "examples.json"
+        if ex.is_file():
+            for s in json.loads(ex.read_text(encoding="utf-8")).get("sentences", []):
+                if s.get("src") == "flores":
+                    skip.add(f"{folder}/{clip_key(s['t'])}.mp3")
+        pook = ROOT / "app/data" / pid / "pook.json"
+        if pook.is_file():
+            for place in json.loads(pook.read_text(encoding="utf-8")).get("pook", []):
+                for r in place["rooms"]:
+                    keep.update(f"{folder}/{clip_key(x['t'])}.mp3" for x in r.get("sentences", []))
+    return skip - keep
+
+
 def pack_audio(out):
     """Concatenate every clip into <palace>-NN.mp3 bundles (MP3 frames join cleanly)."""
     if not shutil.which("ffmpeg"):
         sys.exit("ffmpeg is needed to make the small clips")
     (out / "audio").mkdir(parents=True)
     packs, m = [], {}
+    skip = news_only()
     for pid, folder in PALACES.items():
         cur, n = bytearray(), 0
 
@@ -80,7 +102,7 @@ def pack_audio(out):
                 (out / "audio" / name).write_bytes(bytes(cur))
                 packs.append(name)
                 cur, n = bytearray(), n + 1
-        files = sorted((ROOT / folder).glob("*.mp3"))
+        files = [f for f in sorted((ROOT / folder).glob("*.mp3")) if f"{folder}/{f.name}" not in skip]
         with ThreadPoolExecutor() as ex:
             small = list(ex.map(small_clip, files))
         for f, b in zip(files, small):

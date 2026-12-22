@@ -179,7 +179,9 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
   and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
   and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`
   (`tools/artifact/packs.js` serves both). The 🔁 alternate pictures (`.v1.jpg`) are left out.
-  The build stops within 8 MiB of the size limit or past 500 files (V_1: 168 files, 242 MiB).
+  FLORES+ example-sentence clips (long news lines, ~60 MB) are left out since V_1.1, unless a Perch room quotes the line;
+  they still show as text and ▶ uses the browser's voice. Tatoeba sentences, words, lines and verb forms keep their clips.
+  The build stops within 8 MiB of the size limit or past 500 files (V_1: 168 files, 242 MiB; V_1.1: 130 files, 191 MiB).
 - Only files already in this public repo go in, and the build stops if a blocked name appears.
 - PC-only parts (saving words to the inbox folder, ▶ jobs, private texts, downloads) do not work there;
   your progress stays in your own browser.
