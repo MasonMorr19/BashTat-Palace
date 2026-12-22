@@ -10,7 +10,8 @@ city. Inside a Perch you zoom in, room by room, the way the eye moves from far t
 | 🚪 | **Gate** (Инеү / Керү / Giriş) | II · To Live | how you get in: doors, tickets, the queue |
 | 🛤️ | **Path** (Юл / Yol) | III · To Think | what you pass on the way in |
 | ❤️ | **Heart** (Үҙәк / Үзәк / Merkez) | IV · To Imagine | why people come here |
-| ✋ | **Close-up** (Яҡындан / Якыннан / Yakından) | V–VI · To Reason, to Understand | one small thing you can touch |
+| ✋ | **Close-up** (Яҡындан / Якыннан / Yakından) | V · To Reason | one small thing you can touch |
+| 👂 | **Listen** (Тыңла / Тыңла / Dinle) | VI · To Understand | stop and listen: the sounds of the place |
 | 🔭 | **Lookout** (Күренеш / Manzara) | VII · To Intend | step back, see it whole, end on a peace word |
 
 **Each room = one scene + 3–4 words + 2 sentences.**
