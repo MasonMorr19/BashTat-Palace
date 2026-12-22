@@ -4186,7 +4186,7 @@ elif "Perches" in selected_page:
     if current_palace() == "russian":
         st.stop()
     st.subheader("Real places")
-    st.markdown("*🦅 Eagle's eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout (ends on a peace word). "
+    st.markdown("*🦅 Eagle's eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 👂 Listen → 🔭 Lookout (ends on a peace word). "
                 "Each room: one scene, 3–4 words, a pattern sentence and a real one.*")
     st.markdown({"turkish": "*Walk in: Giriş (entrance), Merkez (centre), Manzara (view). "
                             "\"Burada … var.\" = \"There is … here.\"*",

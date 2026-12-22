@@ -239,7 +239,7 @@
       return '<details class="panel nature-place"><summary>' + esc(place.name) + ' · ' + place.rooms.length + ' pictures · ' + place.rooms.reduce(function (n, r) { return n + r.words.length; }, 0) + ' words</summary>' +
         natureRooms(p, place) + "</details>";
     }).join("");
-    var h = "<h3>🦅 Perches in " + esc(w.name.split(" – ")[0]) + '</h3><p class="meta">Zoom in like an eagle: 🦅 Eagle\'s eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 🔭 Lookout.</p>';
+    var h = "<h3>🦅 Perches in " + esc(w.name.split(" – ")[0]) + '</h3><p class="meta">Zoom in like an eagle: 🦅 Eagle\'s eye → 🚪 Gate → 🛤️ Path → ❤️ Heart → ✋ Close-up → 👂 Listen → 🔭 Lookout.</p>';
     w.pook.forEach(function (x) {
       h += '<div class="pook"><h4><button class="cell" data-say="' + esc(x.name) + '">' + esc(x.name) + "</button> " + esc(x.en) +
         ' <span class="meta">' + esc(x.kind) + "</span></h4>" +
@@ -913,7 +913,7 @@
       n += w.pook.length;
       h = w.illustrated ? viewPook(p, w) + h : h + viewPook(p, w);
     } });
-    return '<p class="meta">' + n + " Perches within the loci, six rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
+    return '<p class="meta">' + n + " Perches within the loci, seven rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
       (h || '<div class="panel">No pook places in this palace yet.</div>');
   }
 

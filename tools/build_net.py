@@ -128,7 +128,7 @@ def build(root=ROOT):
                         tid = word("ba", m.group(1), m.group(2) or "")
                         edge(wid, tid, "rel", rel=rel)
 
-    # 1b. Perches: each small place, its six zoom rooms' words, and the words you added (my_words.json)
+    # 1b. Perches: each small place, its seven zoom rooms' words, and the words you added (my_words.json)
     for palace, lang in PALACES:
         loci = load(data / palace / "loci.json")
         pf = data / palace / "pook.json"

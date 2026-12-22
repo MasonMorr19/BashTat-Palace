@@ -13,7 +13,7 @@ How words reach the inbox, with or without internet:
 
 Columns: word, english, place, room, sentence, sentence_english, source.  Only `word` and
 `english` are needed.  `place` is a Perch id or name, `room` one of eagle gate path heart
-close lookout.  `source` says where the word came from (a book page, a sign, a video title, a friend).
+close listen lookout.  `source` says where the word came from (a book page, a sign, a video title, a friend).
 
 For each row this script:
   1. skips it if the palace already knows the word (open lexicon, palace words, your words);
@@ -39,7 +39,7 @@ DATA = ROOT / "app" / "data"
 INBOX = ROOT / "inbox"
 PALACES = ("bashkir", "tatar", "turkish")
 COLS = ["word", "english", "place", "room", "sentence", "sentence_english", "source"]
-ROOMS = ("eagle", "gate", "path", "heart", "close", "lookout")
+ROOMS = ("eagle", "gate", "path", "heart", "close", "listen", "lookout")
 LIMIT = 300  # characters per cell
 
 
