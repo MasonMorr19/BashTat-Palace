@@ -18,7 +18,7 @@ class Pook(unittest.TestCase):
         for x in d["pook"]:
             self.assertIn(x["locus"], loci, x["id"])
             rooms = [r["room"] for r in x["rooms"]]  # three old rooms, or all six zoom rooms (Perches)
-            self.assertIn(rooms, (["Инеү", "Үҙәк", "Күренеш"], ["Бөркөт күҙе", "Инеү", "Юл", "Үҙәк", "Яҡындан", "Күренеш"]), x["id"])
+            self.assertIn(rooms, (["Инеү", "Үҙәк", "Күренеш"], ["Бөркөт күҙе", "Инеү", "Юл", "Үҙәк", "Яҡындан", "Тыңла", "Күренеш"]), x["id"])
             self.assertTrue(x["sources"] and x["facts"], x["id"])
             if len(x["sources"]) < 2 or x.get("lat") is None:
                 pass  # one source or no coordinates: allowed, but then the page says so
@@ -32,7 +32,7 @@ class Pook(unittest.TestCase):
         for x in d["pook"]:
             self.assertIn(x["locus"], zones, x["id"])
             rooms = [r["room"] for r in x["rooms"]]
-            self.assertIn(rooms, (["Керү", "Үзәк", "Күренеш"], ["Бөркет күзе", "Керү", "Юл", "Үзәк", "Якыннан", "Күренеш"]), x["id"])
+            self.assertIn(rooms, (["Керү", "Үзәк", "Күренеш"], ["Бөркет күзе", "Керү", "Юл", "Үзәк", "Якыннан", "Тыңла", "Күренеш"]), x["id"])
             self.assertTrue(x["sources"] and x["facts"], x["id"])
             if len(x["sources"]) < 2:
                 self.assertIn("unsure", x, x["id"])   # one source: the page must say so

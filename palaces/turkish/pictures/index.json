@@ -59,6 +59,27 @@
   "seed": 619732581,
   "title": "Ağrı Dağı · Giriş"
  },
+ "turkish-pk-agri_dagi-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mount Ararat, Türkiye, the wind on the snowfields, an eagle crying, a climber at the tent, she listens to the wind before dawn",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1892527067,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ağrı Dağı · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mount Ararat, Türkiye, the wind on the snowfields, an eagle crying, a climber at the tent, she listens to the wind before dawn",
+    "seed": 1892527067,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-agri_dagi-path": {
   "made": "2026-12-20 18:51",
   "painter": "stabilityai/sd-turbo",
@@ -148,6 +169,27 @@
   "seconds": 29,
   "seed": 8028427,
   "title": "İshak Paşa Sarayı · Giriş"
+ },
+ "turkish-pk-agri_ishak_pasa-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İshak Paşa Palace, Türkiye, wind on the hills and music for guests in the old hall, a musician, he plays for the guests",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1846770397,
+  "shown": 1,
+  "steps": 1,
+  "title": "İshak Paşa Sarayı · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İshak Paşa Palace, Türkiye, wind on the hills and music for guests in the old hall, a musician, he plays for the guests",
+    "seed": 1846770397,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-agri_ishak_pasa-path": {
   "made": "2026-12-20 19:04",
@@ -263,6 +305,27 @@
    }
   ]
  },
+ "turkish-pk-aksehir_nasreddin-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Nasreddin Hodja's Akşehir, Türkiye, laughter in the square at a Hodja story, a donkey braying, a storyteller, he tells the joke and everyone laughs",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1212460778,
+  "shown": 1,
+  "steps": 1,
+  "title": "Nasreddin Hoca, Akşehir · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Nasreddin Hodja's Akşehir, Türkiye, laughter in the square at a Hodja story, a donkey braying, a storyteller, he tells the joke and everyone laughs",
+    "seed": 1212460778,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-aksehir_nasreddin-path": {
   "made": "2026-12-20 19:22",
   "painter": "stabilityai/sd-turbo",
@@ -365,6 +428,27 @@
   "seed": 902401046,
   "title": "Anıtkabir · Giriş"
  },
+ "turkish-pk-ankara_anitkabir-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Anıtkabir, Türkiye, wind over the wide square, slow footsteps, then silence, a guard, he stands without a sound",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1498878757,
+  "shown": 1,
+  "steps": 1,
+  "title": "Anıtkabir · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Anıtkabir, Türkiye, wind over the wide square, slow footsteps, then silence, a guard, he stands without a sound",
+    "seed": 1498878757,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-ankara_anitkabir-path": {
   "made": "2026-12-20 18:26",
   "painter": "stabilityai/sd-turbo",
@@ -454,6 +538,27 @@
   "seconds": 29,
   "seed": 190159519,
   "title": "Hacı Bayram Camii ve Augustus Tapınağı · Giriş"
+ },
+ "turkish-pk-ankara_haci_bayram-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, the call to prayer beside the old temple, pigeons, voices, a teacher with pupils, she reads the old letters aloud",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 51493983,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hacı Bayram Camii ve Augustus Tapınağı · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hacı Bayram Mosque and the Temple of Augustus, Türkiye, the call to prayer beside the old temple, pigeons, voices, a teacher with pupils, she reads the old letters aloud",
+    "seed": 51493983,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-ankara_haci_bayram-path": {
   "made": "2026-12-20 19:02",
@@ -545,6 +650,27 @@
   "seed": 1147744300,
   "title": "Hasankeyf · Giriş"
  },
+ "turkish-pk-batman_hasankeyf-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hasankeyf on the Tigris, Türkiye, the Tigris flowing, wind in the cliffs, swallows, a boatman, he tells the story of the old bridge",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1023671550,
+  "shown": 1,
+  "steps": 1,
+  "title": "Hasankeyf · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hasankeyf on the Tigris, Türkiye, the Tigris flowing, wind in the cliffs, swallows, a boatman, he tells the story of the old bridge",
+    "seed": 1023671550,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-batman_hasankeyf-path": {
   "made": "2026-12-20 18:46",
   "painter": "stabilityai/sd-turbo",
@@ -634,6 +760,27 @@
   "seconds": 29,
   "seed": 661328345,
   "title": "Bursa ve Cumalıkızık · Giriş"
+ },
+ "turkish-pk-bursa_cumalikizik-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Bursa and Cumalıkızık, Türkiye, a rooster, children playing, water running from the village fountain, a woman selling jam, she greets every visitor",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 383765881,
+  "shown": 1,
+  "steps": 1,
+  "title": "Bursa ve Cumalıkızık · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Bursa and Cumalıkızık, Türkiye, a rooster, children playing, water running from the village fountain, a woman selling jam, she greets every visitor",
+    "seed": 383765881,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-bursa_cumalikizik-path": {
   "made": "2026-12-20 18:29",
@@ -744,6 +891,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "An İznik tile kiln, entrance view, There is a clay here",
     "seed": 1307951782,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-bursa_iznik-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An İznik tile kiln, Türkiye, the kiln roaring, the potter's wheel turning, a potter, he hums with the wheel",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1166457780,
+  "shown": 1,
+  "steps": 1,
+  "title": "İznik çini fırını · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An İznik tile kiln, Türkiye, the kiln roaring, the potter's wheel turning, a potter, he hums with the wheel",
+    "seed": 1166457780,
     "steps": 1,
     "v": 1
    }
@@ -875,6 +1043,27 @@
    }
   ]
  },
+ "turkish-pk-bursa_karagoz-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The Karagöz shadow theatre, Türkiye, laughter behind the screen, puppet voices, the puppeteer, he changes his voice for each puppet",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 226230557,
+  "shown": 1,
+  "steps": 1,
+  "title": "Karagöz perdesi · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The Karagöz shadow theatre, Türkiye, laughter behind the screen, puppet voices, the puppeteer, he changes his voice for each puppet",
+    "seed": 226230557,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_karagoz-path": {
   "made": "2026-12-20 19:17",
   "painter": "stabilityai/sd-turbo",
@@ -977,6 +1166,27 @@
   "seed": 908546330,
   "title": "Ulu Cami · Giriş"
  },
+ "turkish-pk-bursa_ulu_cami-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Grand Mosque of Bursa, Türkiye, water splashing in the fountain inside the mosque, a child at the fountain, she puts her hand in the cool water",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 190168584,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ulu Cami · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Grand Mosque of Bursa, Türkiye, water splashing in the fountain inside the mosque, a child at the fountain, she puts her hand in the cool water",
+    "seed": 190168584,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-bursa_ulu_cami-path": {
   "made": "2026-12-20 18:57",
   "painter": "stabilityai/sd-turbo",
@@ -1067,6 +1277,27 @@
   "seed": 1275912188,
   "title": "Konuralp (Prusias ad Hypium) · Giriş"
  },
+ "turkish-pk-duzce_konuralp-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Konuralp, the Roman city of Düzce, Türkiye, imagined audience clapping in the old Roman theatre, a guide on the stage, she claps once and the stones answer",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1725515924,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konuralp (Prusias ad Hypium) · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Konuralp, the Roman city of Düzce, Türkiye, imagined audience clapping in the old Roman theatre, a guide on the stage, she claps once and the stones answer",
+    "seed": 1725515924,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-duzce_konuralp-path": {
   "made": "2026-12-20 18:50",
   "painter": "stabilityai/sd-turbo",
@@ -1156,6 +1387,27 @@
   "seconds": 29,
   "seed": 1512100689,
   "title": "Ayasofya · Giriş"
+ },
+ "turkish-pk-istanbul_ayasofya-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia, Türkiye, soft footsteps and whispers rising into the huge dome, visitors looking up, they lower their voices",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 778574524,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ayasofya · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia, Türkiye, soft footsteps and whispers rising into the huge dome, visitors looking up, they lower their voices",
+    "seed": 778574524,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-istanbul_ayasofya-path": {
   "made": "2026-12-20 18:53",
@@ -1271,6 +1523,27 @@
    }
   ]
  },
+ "turkish-pk-istanbul_ebru-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "An ebru studio, Türkiye, drops of paint falling softly on water, the ebru artist, she flicks the brush and the colours spread",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1107790388,
+  "shown": 1,
+  "steps": 1,
+  "title": "Ebru atölyesi · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "An ebru studio, Türkiye, drops of paint falling softly on water, the ebru artist, she flicks the brush and the colours spread",
+    "seed": 1107790388,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_ebru-path": {
   "made": "2026-12-20 19:11",
   "painter": "stabilityai/sd-turbo",
@@ -1372,6 +1645,27 @@
   "seconds": 29,
   "seed": 78849321,
   "title": "İstanbul'un Tarihi Alanları · Giriş"
+ },
+ "turkish-pk-istanbul_historic-listen": {
+  "made": "2026-12-22 14:54",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Historic Areas of Istanbul, Türkiye, gulls crying, a ferry's horn, the call to prayer over the water, a simit seller, he calls out over the noise",
+  "reroll": 0,
+  "seconds": 14,
+  "seed": 296071640,
+  "shown": 1,
+  "steps": 1,
+  "title": "İstanbul'un Tarihi Alanları · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:54",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Historic Areas of Istanbul, Türkiye, gulls crying, a ferry's horn, the call to prayer over the water, a simit seller, he calls out over the noise",
+    "seed": 296071640,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-istanbul_historic-path": {
   "made": "2026-12-20 18:24",
@@ -1487,6 +1781,27 @@
    }
   ]
  },
+ "turkish-pk-istanbul_kahvehane-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A coffeehouse, Türkiye, backgammon dice rattling, talk and laughter, two old friends, they laugh at the same joke again",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 128380195,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kahvehane · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A coffeehouse, Türkiye, backgammon dice rattling, talk and laughter, two old friends, they laugh at the same joke again",
+    "seed": 128380195,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_kahvehane-path": {
   "made": "2026-12-20 19:13",
   "painter": "stabilityai/sd-turbo",
@@ -1589,6 +1904,27 @@
   "seed": 528968337,
   "title": "Süleymaniye Camii · Giriş"
  },
+ "turkish-pk-istanbul_suleymaniye-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Süleymaniye Mosque, Türkiye, the call to prayer, pigeons in the courtyard, the fountain, an old man at the fountain, he washes his hands and listens",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 110249940,
+  "shown": 1,
+  "steps": 1,
+  "title": "Süleymaniye Camii · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Süleymaniye Mosque, Türkiye, the call to prayer, pigeons in the courtyard, the fountain, an old man at the fountain, he washes his hands and listens",
+    "seed": 110249940,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-istanbul_suleymaniye-path": {
   "made": "2026-12-20 18:55",
   "painter": "stabilityai/sd-turbo",
@@ -1678,6 +2014,27 @@
   "seconds": 30,
   "seed": 295398932,
   "title": "Konak Saat Kulesi · Giriş"
+ },
+ "turkish-pk-izmir_clock_tower-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmir Clock Tower, Türkiye, the clock striking the hour, pigeons rising, the sea nearby, a man feeding pigeons, he scatters seed when the clock strikes",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 890342694,
+  "shown": 1,
+  "steps": 1,
+  "title": "Konak Saat Kulesi · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmir Clock Tower, Türkiye, the clock striking the hour, pigeons rising, the sea nearby, a man feeding pigeons, he scatters seed when the clock strikes",
+    "seed": 890342694,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-izmir_clock_tower-path": {
   "made": "2026-12-20 18:42",
@@ -1769,6 +2126,27 @@
   "seed": 1887649174,
   "title": "Sen Polikarp Kilisesi · Giriş"
  },
+ "turkish-pk-izmir_st_polycarp-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Church of St. Polycarp, Türkiye, a hymn and a single bell, then quiet, a choir, they sing softly",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 298354616,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sen Polikarp Kilisesi · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Church of St. Polycarp, Türkiye, a hymn and a single bell, then quiet, a choir, they sing softly",
+    "seed": 298354616,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-izmir_st_polycarp-path": {
   "made": "2026-12-20 18:59",
   "painter": "stabilityai/sd-turbo",
@@ -1859,6 +2237,27 @@
   "seed": 1612478934,
   "title": "Kazan Kremlini · Giriş"
  },
+ "turkish-pk-kazan_bridge-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kazan Kremlin, Türkiye, Tatar and Turkish voices answering each other, a song between friends, two students, they find the same word in both languages",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 556710543,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kazan Kremlini · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kazan Kremlin, Türkiye, Tatar and Turkish voices answering each other, a song between friends, two students, they find the same word in both languages",
+    "seed": 556710543,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kazan_bridge-path": {
   "made": "2026-12-20 18:35",
   "painter": "stabilityai/sd-turbo",
@@ -1948,6 +2347,27 @@
   "seconds": 29,
   "seed": 1709299523,
   "title": "Kul Şerif Camii ve Müjde Katedrali · Giriş"
+ },
+ "turkish-pk-kazan_kul_sharif-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, the call to prayer and a church bell side by side, two neighbours, they wave across the square",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 251180711,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kul Şerif Camii ve Müjde Katedrali · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Kul Sharif Mosque and the Annunciation Cathedral, Türkiye, the call to prayer and a church bell side by side, two neighbours, they wave across the square",
+    "seed": 251180711,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-kazan_kul_sharif-path": {
   "made": "2026-12-20 19:08",
@@ -2063,6 +2483,27 @@
    }
   ]
  },
+ "turkish-pk-kazan_otag-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "The felt yurt, Türkiye, the fire in the felt tent, tea, a story, a grandmother, she tells a tale from both peoples",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1411355956,
+  "shown": 1,
+  "steps": 1,
+  "title": "Keçe otağ · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "The felt yurt, Türkiye, the fire in the felt tent, tea, a story, a grandmother, she tells a tale from both peoples",
+    "seed": 1411355956,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kazan_otag-path": {
   "made": "2026-12-20 19:24",
   "painter": "stabilityai/sd-turbo",
@@ -2165,6 +2606,27 @@
   "seed": 1592901697,
   "title": "İzmit, 17 Ağustos 1999 · Giriş"
  },
+ "turkish-pk-kocaeli_1999-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, voices calling, neighbours answering, help on the way, a rescuer with a helmet, he asks for quiet to hear a voice",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 680391703,
+  "shown": 1,
+  "steps": 1,
+  "title": "İzmit, 17 Ağustos 1999 · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "İzmit: the 1999 earthquake and the help that came, Türkiye, voices calling, neighbours answering, help on the way, a rescuer with a helmet, he asks for quiet to hear a voice",
+    "seed": 680391703,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-kocaeli_1999-path": {
   "made": "2026-12-20 18:38",
   "painter": "stabilityai/sd-turbo",
@@ -2254,6 +2716,27 @@
   "seconds": 29,
   "seed": 771469900,
   "title": "Alaeddin Camii · Giriş"
+ },
+ "turkish-pk-konya_alaeddin-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Alaeddin Mosque, Türkiye, a ney on the hill, wind in the trees, birds, a student under a tree, he closes his eyes to listen",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 817349196,
+  "shown": 1,
+  "steps": 1,
+  "title": "Alaeddin Camii · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Alaeddin Mosque, Türkiye, a ney on the hill, wind in the trees, birds, a student under a tree, he closes his eyes to listen",
+    "seed": 817349196,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-konya_alaeddin-path": {
   "made": "2026-12-20 19:00",
@@ -2364,6 +2847,27 @@
     "painter": "stabilityai/sd-turbo",
     "prompt": "Çatalhöyük Neolithic town, entrance view, There is a roof here",
     "seed": 1997616149,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
+ "turkish-pk-konya_catalhoyuk-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Çatalhöyük Neolithic town, Türkiye, wind over the mound, a hearth fire, imagined voices on the roofs, an archaeologist, she brushes the earth and listens",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1787428524,
+  "shown": 1,
+  "steps": 1,
+  "title": "Çatalhöyük · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Çatalhöyük Neolithic town, Türkiye, wind over the mound, a hearth fire, imagined voices on the roofs, an archaeologist, she brushes the earth and listens",
+    "seed": 1787428524,
     "steps": 1,
     "v": 1
    }
@@ -2495,6 +2999,27 @@
    }
   ]
  },
+ "turkish-pk-konya_kilim-listen": {
+  "made": "2026-12-22 14:58",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "A village kilim loom, Türkiye, the loom thumping, wool pulled tight, a work song, a weaver, she sings as she weaves",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 63581505,
+  "shown": 1,
+  "steps": 1,
+  "title": "Kilim tezgâhı · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:58",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A village kilim loom, Türkiye, the loom thumping, wool pulled tight, a work song, a weaver, she sings as she weaves",
+    "seed": 63581505,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-konya_kilim-path": {
   "made": "2026-12-20 19:19",
   "painter": "stabilityai/sd-turbo",
@@ -2597,6 +3122,27 @@
   "seed": 1605169880,
   "title": "Mevlânâ Müzesi · Giriş"
  },
+ "turkish-pk-konya_mevlana-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Mevlana Museum, Türkiye, the reed flute's long breath, then a deep silence, a ney player, he breathes the music out slowly",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1459453651,
+  "shown": 1,
+  "steps": 1,
+  "title": "Mevlânâ Müzesi · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Mevlana Museum, Türkiye, the reed flute's long breath, then a deep silence, a ney player, he breathes the music out slowly",
+    "seed": 1459453651,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-konya_mevlana-path": {
   "made": "2026-12-20 18:32",
   "painter": "stabilityai/sd-turbo",
@@ -2686,6 +3232,27 @@
   "seconds": 29,
   "seed": 212963305,
   "title": "Sinop Kalesi Cezaevi · Giriş"
+ },
+ "turkish-pk-sinop_fortress_prison-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop Fortress Prison, Türkiye, waves on the old walls, the wind, gulls, a visitor at the window, she hears the sea through the stones",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 955892188,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop Kalesi Cezaevi · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop Fortress Prison, Türkiye, waves on the old walls, the wind, gulls, a visitor at the window, she hears the sea through the stones",
+    "seed": 955892188,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-sinop_fortress_prison-path": {
   "made": "2026-12-20 19:10",
@@ -2777,6 +3344,27 @@
   "seed": 1033043451,
   "title": "Sinop · Giriş"
  },
+ "turkish-pk-sinop_harbour-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sinop, the harbour of peace, Türkiye, waves on the harbour wall, gulls, a ship's bell, a fisherman mending nets, he hums while he works",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 288015051,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sinop · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sinop, the harbour of peace, Türkiye, waves on the harbour wall, gulls, a ship's bell, a fisherman mending nets, he hums while he works",
+    "seed": 288015051,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-sinop_harbour-path": {
   "made": "2026-12-20 18:48",
   "painter": "stabilityai/sd-turbo",
@@ -2866,6 +3454,27 @@
   "seconds": 29,
   "seed": 991713251,
   "title": "Trabzon Ayasofyası · Giriş"
+ },
+ "turkish-pk-trabzon_ayasofya-listen": {
+  "made": "2026-12-22 14:57",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Hagia Sophia of Trabzon, Türkiye, a bell, the Black Sea below, the wind on the hill, a painter of frescoes, she stops brushing to listen",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 1284925566,
+  "shown": 1,
+  "steps": 1,
+  "title": "Trabzon Ayasofyası · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:57",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Hagia Sophia of Trabzon, Türkiye, a bell, the Black Sea below, the wind on the hill, a painter of frescoes, she stops brushing to listen",
+    "seed": 1284925566,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-trabzon_ayasofya-path": {
   "made": "2026-12-20 19:06",
@@ -2957,6 +3566,27 @@
   "seed": 27940132,
   "title": "Sümela Manastırı · Giriş"
  },
+ "turkish-pk-trabzon_sumela-listen": {
+  "made": "2026-12-22 14:56",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Sümela Monastery, Türkiye, a waterfall in the valley below the cliff, wind and birds, a walker on the path, she stops to hear the falling water",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 485463703,
+  "shown": 1,
+  "steps": 1,
+  "title": "Sümela Manastırı · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:56",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Sümela Monastery, Türkiye, a waterfall in the valley below the cliff, wind and birds, a walker on the path, she stops to hear the falling water",
+    "seed": 485463703,
+    "steps": 1,
+    "v": 1
+   }
+  ]
+ },
  "turkish-pk-trabzon_sumela-path": {
   "made": "2026-12-20 18:44",
   "painter": "stabilityai/sd-turbo",
@@ -3046,6 +3676,27 @@
   "seconds": 29,
   "seed": 942895798,
   "title": "Truva Ören Yeri · Giriş"
+ },
+ "turkish-pk-troy-listen": {
+  "made": "2026-12-22 14:55",
+  "painter": "stabilityai/sd-turbo",
+  "prompt": "Archaeological Site of Troy, Türkiye, the wind over the old stones, birds above the plain, a child at the wooden horse, she listens for the stories in the stones",
+  "reroll": 0,
+  "seconds": 8,
+  "seed": 338253320,
+  "shown": 1,
+  "steps": 1,
+  "title": "Truva Ören Yeri · Dinle",
+  "versions": [
+   {
+    "made": "2026-12-22 14:55",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Archaeological Site of Troy, Türkiye, the wind over the old stones, birds above the plain, a child at the wooden horse, she listens for the stories in the stones",
+    "seed": 338253320,
+    "steps": 1,
+    "v": 1
+   }
+  ]
  },
  "turkish-pk-troy-path": {
   "made": "2026-12-20 18:40",
