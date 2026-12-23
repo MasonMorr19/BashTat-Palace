@@ -256,7 +256,11 @@ PALACES = {
 # Rooms that need Bashkir-only content. Tatar Mind gets them once their Tatar content exists.
 BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geography", "Alphabet",
                 "Sentence Builder", "Truth Unveiled", "Eleven Pillars", "Media", "Cultural Context")
-TATAR_ONLY = ("Verb Lab", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
+TATAR_ONLY = ("Verb Lab", "Tatar Grammar", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
+# Rooms written once, in the browser app (explorer/app.js): Streamlit shows that same room, so the
+# PC app and Streamlit keep the same content. Name -> browser room key.
+BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace",
+                 "➕ Add word": "addword", "📚 Text hunt": "hunt"}
 TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı")
 NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
@@ -267,6 +271,14 @@ def offline_map(palace: str):
     outlines). Replaces st.map, whose web tiles fail behind a VPN."""
     import streamlit.components.v1 as components
     components.html(map_page(palace), height=640, scrolling=False)
+
+
+def browser_room(tab: str, palace: str):
+    """One room of the browser app inside Streamlit: the same page as BashTat.bat, opened at `tab`."""
+    import streamlit.components.v1 as components
+    start = "<script>window.BASHTAT_START = " + json.dumps({"tab": tab, "palace": palace}) + ";</script>"
+    html = explorer_page(hosted=True).replace('<script>\nwindow.BASHTAT_HOSTED', start + '<script>\nwindow.BASHTAT_HOSTED', 1)
+    components.html(html, height=900, scrolling=True)
 
 
 def current_palace() -> str:
@@ -1004,6 +1016,7 @@ pages = [
     "📺 Bashkort Mind Media",
     "🔤 Alphabet",
     "✍️ Sentence Builder",
+    "🗣️ Words in context",
     "🔊 Audio Dictionary",
     "💬 Example Sentences",
     "🔄 Review",
@@ -1014,6 +1027,7 @@ pages = [
     "📈 Your Journey",
     "📚 The Eleven Pillars",
     "🧩 Verb Lab",
+    "📚 Tatar Grammar",
     "📗 Сәлам course",
     "🗺️ Tatarstan map",
     "🎓 Lectures & Books",
@@ -1024,12 +1038,15 @@ pages = [
     "🌍 World TV",
     "📻 Radio & podcasts",
     "📥 Study files",
+    "🕊️ Peace Gate",
+    "➕ Add word",
+    "📚 Text hunt",
     "⚙️ Settings"
 ]
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Audio Dictionary", "Review", "Perches", "Your Journey", "Study files"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Review", "Perches", "Your Journey", "Study files", "Peace Gate"))]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
     pages = [p for p in pages if not any(t in p for t in hidden)]
@@ -4312,6 +4329,13 @@ elif "Radio & podcasts" in selected_page:
                         st.markdown(f"[All episodes]({p_['page']})")
 
 # === PAGE: STUDY FILES (take BashTat with you) ===
+elif selected_page in BROWSER_ROOMS:
+    st.title(selected_page)
+    if BROWSER_ROOMS[selected_page] in ("addword", "hunt"):
+        st.caption("On Streamlit your words and texts stay in this browser until you download them. "
+                   "BashTat.bat on the PC saves them straight into the repo.")
+    browser_room(BROWSER_ROOMS[selected_page], current_palace())
+
 elif "Study files" in selected_page:
     st.title("📥 Study files")
     st.markdown("*BashTat as one file that runs in any browser, with no Streamlit and no install: both palaces, "
