@@ -135,6 +135,40 @@ def run_job(req: dict, root: pathlib.Path = ROOT, launch=None) -> dict:
     return {"started": bat, "window": title}
 
 
+SONGS = ROOT / "songs" / "private"
+SONG_TYPES = {".mp3": "audio/mpeg", ".wav": "audio/wav", ".m4a": "audio/mp4", ".ogg": "audio/ogg", ".flac": "audio/flac"}
+PALACES = ("bashkir", "tatar", "turkish", "russian")
+
+
+def private_songs(root: pathlib.Path = SONGS) -> dict:
+    """🎶 Zır: songs (textbook tracks and the like) kept in songs/private/<palace>/ on this PC only.
+    Each audio file may have a .txt beside it with the same name: its words and notes, shown in the room."""
+    out = {}
+    for pal in PALACES:
+        folder = root / pal
+        songs = []
+        if folder.is_dir():
+            for f in sorted(folder.iterdir()):
+                if f.suffix.lower() in SONG_TYPES and f.is_file():
+                    note = f.with_suffix(".txt")
+                    songs.append({"file": f.name, "title": f.stem.replace("_", " "),
+                                  "notes": note.read_text(encoding="utf-8", errors="replace") if note.is_file() else ""})
+        out[pal] = songs
+    return out
+
+
+def song_path(path: str, root: pathlib.Path = SONGS):
+    """/zir/<palace>/<file> -> the file, only a direct child of a palace folder with an audio extension."""
+    parts = urllib.parse.unquote(path.split("?")[0]).split("/")
+    if len(parts) != 4 or parts[1] != "zir" or parts[2] not in PALACES:
+        return None
+    name = parts[3]
+    if not name or "/" in name or "\\" in name or ":" in name or name.startswith(".") or pathlib.Path(name).suffix.lower() not in SONG_TYPES:
+        return None
+    f = root / parts[2] / name
+    return f if f.is_file() and f.resolve().parent == (root / parts[2]).resolve() else None
+
+
 def private_texts() -> dict:
     out = {}
     for pal in ("bashkir", "tatar", "turkish"):
@@ -143,7 +177,7 @@ def private_texts() -> dict:
     return out
 
 
-PRIVATE_DIRS = ("corpus/private", "hunt", "inbox/done", ".git")
+PRIVATE_DIRS = ("corpus/private", "songs/private", "hunt", "inbox/done", ".git")
 PRIVATE_NAMES = ("texts_private.json", "repaint.json", "usage.local.js")
 
 
@@ -211,6 +245,26 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        if self.path == "/zir-list":  # private songs are listed here, never baked into the page
+            body = json.dumps(private_songs(), ensure_ascii=False).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        if self.path.startswith("/zir/"):
+            f = song_path(self.path)
+            if f is None:
+                return self.send_error(404)
+            body = f.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", SONG_TYPES[f.suffix.lower()])
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)

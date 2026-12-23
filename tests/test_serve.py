@@ -141,3 +141,28 @@ class OtherSitesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ZirTest(unittest.TestCase):
+    """🎶 Zır: private songs are listed and played only from songs/private/<palace>/."""
+
+    def test_list_and_path(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            (root / "tatar").mkdir()
+            (root / "tatar" / "Song_1.mp3").write_bytes(b"ID3")
+            (root / "tatar" / "Song_1.txt").write_text("җыр, кояш", encoding="utf-8")
+            (root / "tatar" / "notes.txt").write_text("not a song", encoding="utf-8")
+            (root / "secret.mp3").write_bytes(b"ID3")
+            songs = serve.private_songs(root)
+            self.assertEqual(songs["tatar"], [{"file": "Song_1.mp3", "title": "Song 1", "notes": "җыр, кояш"}])
+            self.assertEqual(songs["bashkir"], [])
+            self.assertEqual(serve.song_path("/zir/tatar/Song_1.mp3", root), root / "tatar" / "Song_1.mp3")
+            for bad in ("/zir/tatar/Song_1.txt", "/zir/tatar/../secret.mp3", "/zir/tatar/%2e%2e%2fsecret.mp3",
+                        "/zir/chinese/Song_1.mp3", "/zir/tatar/missing.mp3", "/zir/tatar/a/b.mp3", "/zir/tatar/.mp3"):
+                self.assertIsNone(serve.song_path(bad, root), bad)
+
+    def test_folder_is_private(self):
+        self.assertTrue(serve.private_file(str(serve.ROOT / "songs" / "private" / "tatar" / "a.mp3"), "/songs/private/tatar/a.mp3"))
+        self.assertIn("songs/private/", (serve.ROOT / ".gitignore").read_text(encoding="utf-8"))
