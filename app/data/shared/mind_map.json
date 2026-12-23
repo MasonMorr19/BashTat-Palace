@@ -1,0 +1,1156 @@
+{
+ "_about": "Plans for new places, drawn by tools/mind_map.py next to everything already built. kind: yours = the owner's list (2026-12-23), idea = brainstorm. Facts are unchecked until a place is built (two sources).",
+ "palaces": {
+  "bashkir": {
+   "intro": "Your new stations (★) come first, grouped by region, then the brainstorm ideas that aren't on your list yet.",
+   "peace": "тыныслыҡ",
+   "regions": [
+    {
+     "region": "Along the Ağiҙel and the Kama",
+     "colour": "#1f6f5c",
+     "places": [
+      {
+       "name": "Бөрө Birsk",
+       "note": "fort town of 1663 on the Ağiҙel",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Blagoveshchensk",
+       "note": "on the Ağiҙel below Ufa",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Dyurtyuli",
+       "note": "on the Ağiҙel, near where it meets the Kama",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Нефтекама Neftekamsk",
+       "note": "oil city near the Kama",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Yanaul",
+       "note": "north-west, near Udmurtia",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Chishmy",
+       "note": "Hüsäyen-bäk mausoleum nearby (14th c.)",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "The West",
+     "colour": "#2f6aa1",
+     "places": [
+      {
+       "name": "Октябрьский Oktyabrsky",
+       "note": "oil city of the Tuymazy field",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Бәләбәй Belebey",
+       "note": "near the Aksakov estate",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Дәүләкән Davlekanovo",
+       "note": "by Lake Asylykül",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Lake Asylykül",
+       "note": "largest lake of Bashkortostan",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Tuksanbayevo",
+       "note": "Akmulla's birthplace",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Karamaly-Gubeyevo",
+       "note": "Rishat Tukhvatullin's village (to check)",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The South",
+     "colour": "#b35c1e",
+     "places": [
+      {
+       "name": "Стәрлетамаҡ Sterlitamak",
+       "note": "beside the shikhans",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Салауат Salavat",
+       "note": "city named for the batyr",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Ишембай Ishimbay",
+       "note": "first Bashkir oil, 1932",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Ҡумертау Kumertau",
+       "note": "coal town",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Meleuz",
+       "note": "on the Ağiҙel, south",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Nugush",
+       "note": "reservoir and river in the forest",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Muraptalovo",
+       "note": "a singer's village (to check)",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Urals and the north-east",
+     "colour": "#5a4a9c",
+     "places": [
+      {
+       "name": "Starosubkhangulovo",
+       "note": "Burzyan wild-hive honey",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Sermenevo",
+       "note": "composer Zagir Ismagilov's village (to check)",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Yangan-Tau",
+       "note": "the 'burning mountain' spa",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Trans-Ural",
+     "colour": "#a12f4b",
+     "places": [
+      {
+       "name": "Һибай Sibay",
+       "note": "deep copper quarry, drama theatre",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Баймаҡ Baymak",
+       "note": "steppe town, gold mines",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Учалы Uchaly",
+       "note": "mining town by the Ural ridge",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Temyasovo",
+       "note": "seat of the Bashkir government in 1919 (to check)",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: Ufa and the North",
+     "colour": "#1f6f5c",
+     "places": [
+      {
+       "name": "Ҡариҙел Karaidel",
+       "note": "Pavlovka reservoir on the Ufa river",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Malaya Yaz",
+       "note": "Salawat Yulaev museum",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Tekeyevo",
+       "note": "Salawat's birthplace",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The South",
+     "colour": "#b35c1e",
+     "places": [
+      {
+       "name": "Krasnousolsky",
+       "note": "salt and mineral springs",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Zilim-Karanovo",
+       "note": "Majit Gafuri's birthplace",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Bashkir Urals",
+     "colour": "#5a4a9c",
+     "places": [
+      {
+       "name": "Atysh",
+       "note": "waterfall out of a cave",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Инйәр Inzer",
+       "note": "river valley, rafting",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Asylguzhino",
+       "note": "Shaikhzada Babich's birthplace",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Trans-Ural",
+     "colour": "#a12f4b",
+     "places": [
+      {
+       "name": "Асҡар Askarovo",
+       "note": "Abzelil centre, Yakty-Kul lake",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Abzakovo",
+       "note": "ski slopes",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Akhunovo",
+       "note": "standing stones",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The West and North-West",
+     "colour": "#2f6aa1",
+     "places": [
+      {
+       "name": "Туймазы Tuymazy",
+       "note": "Kandrykul lake",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Klyashevo",
+       "note": "Mustai Karim's birthplace",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    }
+   ]
+  },
+  "tatar": {
+   "intro": "Your picks (★) come first, by region, then ideas not on your list yet.",
+   "peace": "тынычлык",
+   "regions": [
+    {
+     "region": "Kazan",
+     "colour": "#2b6c8f",
+     "places": [
+      {
+       "name": "Lake Kaban",
+       "note": "lake of legends in the city",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Kamal Theatre",
+       "note": "Tatar Academic Theatre",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Tukay Square",
+       "note": "the city's central square",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Kazan University",
+       "note": "old university of the Volga",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Blue Lakes",
+       "note": "clear spring lakes near Kazan",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Raifa",
+       "note": "monastery in the forest reserve",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Idel (Volga)",
+     "colour": "#6b4fa0",
+     "places": [
+      {
+       "name": "Яшел Үзән Zelenodolsk",
+       "note": "shipyard town on the Volga",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Тәтеш Tetyushi",
+       "note": "high Volga bank",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Лаеш Laishevo",
+       "note": "where the Kama meets the Volga reservoir",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Old Kazan (Kamayevo)",
+       "note": "the first Kazan, a museum reserve",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Bilyarsk",
+       "note": "old Volga Bulgar city",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Kama",
+     "colour": "#a5512a",
+     "places": [
+      {
+       "name": "The Kama river",
+       "note": "the river road east",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Яр Чаллы Naberezhnye Chelny",
+       "note": "KAMAZ trucks, wide avenues",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Түбән Кама Nizhnekamsk",
+       "note": "city on the Kama",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Чистай Chistopol",
+       "note": "writers' town on the Kama",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Минзәлә Menzelinsk",
+       "note": "old town, west Bashkir and Tatar speech",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Mamadysh",
+       "note": "on the Vyatka",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "The south-east",
+     "colour": "#8a6d1e",
+     "places": [
+      {
+       "name": "Әлмәт Almetyevsk",
+       "note": "oil capital of Tatarstan",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Бөгелмә Bugulma",
+       "note": "on the Bugulma heights",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Chatyr-Tau",
+       "note": "the tent mountain",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "Tukay's land",
+     "colour": "#a12f4b",
+     "places": [
+      {
+       "name": "Арча Arsk",
+       "note": "Tukay literary museum",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Кушлавыч Koshlauch",
+       "note": "Tukay's birthplace",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Яңа Кырлай Novy Kyrlay",
+       "note": "Tukay's boyhood, the Shurale forest",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: Kazan",
+     "colour": "#2b6c8f",
+     "places": [
+      {
+       "name": "Tukay museum",
+       "note": "the poet's literary museum",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The oil south-east",
+     "colour": "#8a6d1e",
+     "places": [
+      {
+       "name": "Leninogorsk",
+       "note": "first oil wells",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The north: Tukay's land",
+     "colour": "#a12f4b",
+     "places": [
+      {
+       "name": "Кукмара Kukmor",
+       "note": "felt boots and valenki",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Tatar world",
+     "colour": "#2f7a4a",
+     "places": [
+      {
+       "name": "Kasimov",
+       "note": "Tatar khanate town, old minaret",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Orenburg",
+       "note": "Karavan-Saray, Seitovsky posad",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Astrakhan",
+       "note": "Tatars of the Volga delta",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Mustafino",
+       "note": "Musa Jalil's birthplace",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    }
+   ]
+  },
+  "turkish": {
+   "intro": "Your picks (★) come first, by region, then ideas not on your list yet.",
+   "peace": "barış",
+   "regions": [
+    {
+     "region": "Marmara and Thrace",
+     "colour": "#b0263c",
+     "places": [
+      {
+       "name": "Edirne",
+       "note": "Selimiye Mosque, oil wrestling",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Kaz Dağları",
+       "note": "Mount Ida forests",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Aegean",
+     "colour": "#2f6aa1",
+     "places": [
+      {
+       "name": "Efes Ephesus",
+       "note": "marble street, the library",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Pamukkale",
+       "note": "white travertine terraces",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Bodrum",
+       "note": "castle and blue boats",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "The Mediterranean",
+     "colour": "#1f7f7a",
+     "places": [
+      {
+       "name": "Antalya",
+       "note": "old harbour, Kaleiçi",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Adana",
+       "note": "Stone Bridge, kebab",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Hatay (Antakya)",
+       "note": "mosaics, many faiths, rebuilding after 2023",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "Central Anatolia",
+     "colour": "#8a6d1e",
+     "places": [
+      {
+       "name": "Kapadokya",
+       "note": "fairy chimneys, balloons",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Eskişehir",
+       "note": "Odunpazarı houses",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Beypazarı",
+       "note": "old houses, silver work",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Tuz Gölü",
+       "note": "the salt lake",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Black Sea",
+     "colour": "#2f7a4a",
+     "places": [
+      {
+       "name": "Safranbolu",
+       "note": "Ottoman wooden houses",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Amasya",
+       "note": "rock tombs over the Yeşilırmak",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Rize",
+       "note": "tea gardens",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "The East",
+     "colour": "#5a4a9c",
+     "places": [
+      {
+       "name": "Ani (Kars)",
+       "note": "ruined city on the border",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Van Gölü",
+       "note": "the lake, Akdamar church",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Nemrut Dağı",
+       "note": "stone heads on the summit",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Southeast",
+     "colour": "#a5512a",
+     "places": [
+      {
+       "name": "Göbekli Tepe",
+       "note": "stone circles, 11,000+ years old",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Şanlıurfa",
+       "note": "the fish pools",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Gaziantep",
+       "note": "baklava, Zeugma mosaics",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Mardin",
+       "note": "stone city above the plain",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Diyarbakır",
+       "note": "black basalt walls, the Tigris",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Aegean",
+     "colour": "#2f6aa1",
+     "places": [
+      {
+       "name": "Şirince",
+       "note": "hill village of wine and olives",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Mediterranean",
+     "colour": "#1f7f7a",
+     "places": [
+      {
+       "name": "Kaş",
+       "note": "fishing town, sunken city",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Mersin",
+       "note": "Kızkalesi, the maiden's castle",
+       "kind": "idea",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: Central Anatolia",
+     "colour": "#8a6d1e",
+     "places": [
+      {
+       "name": "Uçhisar",
+       "note": "castle of rock",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Kayseri",
+       "note": "Erciyes mountain, pastırma",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Ağırnas",
+       "note": "Mimar Sinan's birthplace",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The East",
+     "colour": "#5a4a9c",
+     "places": [
+      {
+       "name": "Erzurum",
+       "note": "Twin Minaret madrasa",
+       "kind": "idea",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Southeast",
+     "colour": "#a5512a",
+     "places": [
+      {
+       "name": "Halfeti",
+       "note": "village half under the water",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    }
+   ]
+  },
+  "russian": {
+   "intro": "Your picks (★) come first, by region, then ideas not on your list yet.",
+   "peace": "мир",
+   "regions": [
+    {
+     "region": "Folk crafts",
+     "colour": "#b35c1e",
+     "places": [
+      {
+       "name": "Семёнов Semyonov",
+       "note": "Khokhloma painting",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Гжель Gzhel",
+       "note": "blue and white pottery",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Палех Palekh",
+       "note": "lacquer miniatures",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Дымково Dymkovo",
+       "note": "clay toys (Kirov)",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Киров Kirov",
+       "note": "on the Vyatka",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Городец Gorodets",
+       "note": "painted boards, Volga town",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "Moscow and the Golden Ring",
+     "colour": "#b0263c",
+     "places": [
+      {
+       "name": "Москва Moscow",
+       "note": "galleries, metro",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Суздаль Suzdal",
+       "note": "white churches",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Углич Uglich",
+       "note": "Volga kremlin",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Ярославль Yaroslavl",
+       "note": "Volga embankment",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Ясная Поляна Yasnaya Polyana",
+       "note": "Tolstoy's estate",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The North-West",
+     "colour": "#2f6aa1",
+     "places": [
+      {
+       "name": "Санкт-Петербург St Petersburg",
+       "note": "bridges at night",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Эрмитаж The Hermitage",
+       "note": "the Winter Palace museum",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Псков Pskov",
+       "note": "the kremlin on the river",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Михайловское Mikhailovskoye",
+       "note": "Pushkin's estate",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Кижи Kizhi",
+       "note": "wooden churches",
+       "kind": "yours",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "The Volga",
+     "colour": "#1f6f5c",
+     "places": [
+      {
+       "name": "Плёс Plyos",
+       "note": "Levitan's Volga town",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Нижний Новгород Nizhny Novgorod",
+       "note": "Oka meets Volga",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Самара Samara",
+       "note": "long embankment",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Астрахань Astrakhan",
+       "note": "the delta",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "Urals, Siberia and the Far East",
+     "colour": "#5a4a9c",
+     "places": [
+      {
+       "name": "Екатеринбург Yekaterinburg",
+       "note": "between Europe and Asia",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Иркутск Irkutsk",
+       "note": "wooden lace houses",
+       "kind": "yours",
+       "type": "town"
+      },
+      {
+       "name": "Байкал Lake Baikal",
+       "note": "deepest lake",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Алтай Altai",
+       "note": "mountains, Katun river",
+       "kind": "yours",
+       "type": "village"
+      },
+      {
+       "name": "Владивосток Vladivostok",
+       "note": "the bay and bridges",
+       "kind": "yours",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: Moscow and the Golden Ring",
+     "colour": "#b0263c",
+     "places": [
+      {
+       "name": "Константиново Konstantinovo",
+       "note": "Yesenin's village",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Volga",
+     "colour": "#1f6f5c",
+     "places": [
+      {
+       "name": "Тарханы Tarkhany",
+       "note": "Lermontov's estate",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Urals",
+     "colour": "#8a6d1e",
+     "places": [
+      {
+       "name": "Пермь Perm",
+       "note": "the opera, wooden gods",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Аркаим Arkaim",
+       "note": "ancient ring town on the steppe",
+       "kind": "idea",
+       "type": "village"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: Siberia",
+     "colour": "#5a4a9c",
+     "places": [
+      {
+       "name": "Новосибирск Novosibirsk",
+       "note": "Akademgorodok, science town",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Листвянка Listvyanka",
+       "note": "the shore of Baikal",
+       "kind": "idea",
+       "type": "village"
+      },
+      {
+       "name": "Красноярск Krasnoyarsk",
+       "note": "the Stolby rocks",
+       "kind": "idea",
+       "type": "town"
+      }
+     ]
+    },
+    {
+     "region": "More ideas: The Far East and North",
+     "colour": "#a12f4b",
+     "places": [
+      {
+       "name": "Камчатка Kamchatka",
+       "note": "volcanoes and geysers",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Мурманск Murmansk",
+       "note": "northern lights",
+       "kind": "idea",
+       "type": "town"
+      },
+      {
+       "name": "Якутск Yakutsk",
+       "note": "the coldest city, mammoth museum",
+       "kind": "idea",
+       "type": "town"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "river_road": {
+  "title": "The river road: Ağiҙel → Kama → Idel",
+  "note": "Down the Ağiҙel (Belaya) from Ufa, into the Kama, and on to the Idel (Volga) at Bolgar and Kazan. It joins the Bashkort and Tatar maps. Built places are grey.",
+  "stops": [
+   [
+    "Өфө Ufa",
+    "bashkir",
+    "have"
+   ],
+   [
+    "Blagoveshchensk",
+    "bashkir",
+    "yours"
+   ],
+   [
+    "Бөрө Birsk",
+    "bashkir",
+    "yours"
+   ],
+   [
+    "Dyurtyuli",
+    "bashkir",
+    "yours"
+   ],
+   [
+    "Агиҙел Agidel",
+    "bashkir",
+    "idea"
+   ],
+   [
+    "Нефтекама Neftekamsk",
+    "bashkir",
+    "yours"
+   ],
+   [
+    "Яр Чаллы Naberezhnye Chelny",
+    "tatar",
+    "yours"
+   ],
+   [
+    "Алабуга Yelabuga",
+    "tatar",
+    "have"
+   ],
+   [
+    "Түбән Кама Nizhnekamsk",
+    "tatar",
+    "yours"
+   ],
+   [
+    "Чистай Chistopol",
+    "tatar",
+    "yours"
+   ],
+   [
+    "Болгар Bolgar",
+    "tatar",
+    "have"
+   ],
+   [
+    "Зөя Sviyazhsk",
+    "tatar",
+    "have"
+   ],
+   [
+    "Казан Kazan",
+    "tatar",
+    "have"
+   ]
+  ]
+ }
+}
