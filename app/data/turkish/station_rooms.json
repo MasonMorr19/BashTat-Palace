@@ -1,0 +1,3543 @@
+{
+ "about": "Seven pictures at every station (user 2026-12-22/23: seven pictures a place, two words a picture). One entry per station id in loci.json: seven rooms in the Perch order eagle, gate, path, heart, close, listen, lookout; each room names two of the station's own words and a short scene for the painter (one place, one subject, one action). Pictures: palaces/<palace>/pictures/<palace>-<station id>-<room>.jpg. Checked by tools/station_rooms.py.",
+ "rooms": {
+  "st_tr_01": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "merhaba",
+     "günaydın"
+    ],
+    "scene": "a long bridge over a blue strait at sunrise, fishermen along the rail, mosques on the hill behind"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "hoş geldiniz",
+     "hoş bulduk"
+    ],
+    "scene": "a host welcoming a guest at the end of the bridge, both smiling with hands on hearts"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "gezgin",
+     "selam"
+    ],
+    "scene": "a traveller with a backpack waving hi to fishermen on the bridge"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "dostça",
+     "samimiyet"
+    ],
+    "scene": "two old friends embracing warmly in the middle of the bridge"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "davet",
+     "lütfen"
+    ],
+    "scene": "a hand offering a small invitation card with a tulip on it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "teşekkür ederim",
+     "iyi akşamlar"
+    ],
+    "scene": "a tea seller thanking a customer in the warm evening light on the bridge"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "iyi geceler",
+     "güle güle"
+    ],
+    "scene": "a person waving goodbye as night falls over the strait and city lights shimmer"
+   }
+  ],
+  "st_tr_02": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "baharat",
+     "adet"
+    ],
+    "scene": "a spice bazaar from above, colourful mounds of spice in rows under arched ceilings"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "bir",
+     "iki"
+    ],
+    "scene": "one big sack and two small sacks of red pepper at the bazaar door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "üç",
+     "dört"
+    ],
+    "scene": "a boy carrying three jars and four paper bags of spice down the aisle"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "biber",
+     "beş"
+    ],
+    "scene": "five strings of dried red peppers hanging above a smiling spice seller"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "altı",
+     "yedi"
+    ],
+    "scene": "six cinnamon sticks and seven star anise on a brass scale"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "sekiz",
+     "dokuz"
+    ],
+    "scene": "a seller counting eight and nine coins aloud into a customer's palm"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "on",
+     "sayı"
+    ],
+    "scene": "ten golden lanterns glowing over the spice stalls at closing time"
+   }
+  ],
+  "st_tr_03": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "çarşı",
+     "esnaf"
+    ],
+    "scene": "a vast covered bazaar from above, painted arched ceilings and endless lanes of shops"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "dükkâncı",
+     "fiyat"
+    ],
+    "scene": "a shopkeeper at his lamp shop door holding up a price tag"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "almak",
+     "satmak"
+    ],
+    "scene": "a buyer and a seller exchanging a carpet in a busy lane"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ne kadar",
+     "kaç"
+    ],
+    "scene": "a tourist pointing at colourful glass lamps asking how much"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "para",
+     "alış"
+    ],
+    "scene": "coins and paper money changing hands over a copper tray"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "iskonto",
+     "indirim"
+    ],
+    "scene": "two people bargaining with laughing faces, the seller finally nodding a discount"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ucuz",
+     "pahalı"
+    ],
+    "scene": "a cheap clay bowl beside an expensive silver teapot in a shop window at dusk"
+   }
+  ],
+  "st_tr_04": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "boğaz",
+     "deniz"
+    ],
+    "scene": "a wide blue strait between two continents seen from above, ferries crossing"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "liman",
+     "vapur"
+    ],
+    "scene": "a white ferry at a harbour pier with passengers boarding"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "feribot",
+     "gemi"
+    ],
+    "scene": "a car ferry passing a large ship on the water"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "denizci",
+     "dalga"
+    ],
+    "scene": "a sailor at the rail of a ferry smiling into the waves"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "olta",
+     "balık"
+    ],
+    "scene": "a fishing rod with a silver fish on the line"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "martı",
+     "balıkçı"
+    ],
+    "scene": "seagulls crying around a fisherman throwing bread from the ferry"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "köprü",
+     "kıyı"
+    ],
+    "scene": "a bridge lit at dusk over the strait, the shore lights glowing"
+   }
+  ],
+  "st_tr_05": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "mavi",
+     "beyaz"
+    ],
+    "scene": "a great mosque with six minarets and blue domes in a white square, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kırmızı",
+     "yeşil"
+    ],
+    "scene": "a red door with green tiles around it in a courtyard"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "sarı",
+     "turuncu"
+    ],
+    "scene": "a path lined with yellow and orange tulips leading to the mosque"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "gökkuşağı",
+     "cam"
+    ],
+    "scene": "a rainbow of coloured glass windows glowing inside a mosque"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "kiremit",
+     "kahverengi"
+    ],
+    "scene": "a brown roof tile with a small bird sitting on it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "mor",
+     "pembe"
+    ],
+    "scene": "purple and pink flowers in a fountain garden, children laughing"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "siyah",
+     "gri"
+    ],
+    "scene": "a grey evening sky with the black silhouette of domes and minarets"
+   }
+  ],
+  "st_tr_06": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "çayhane",
+     "çay"
+    ],
+    "scene": "a tea garden under plane trees seen from above, small tables and red tulip glasses"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "çaycı",
+     "ne"
+    ],
+    "scene": "a tea vendor with a round tray of glasses at the garden gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "nereye",
+     "nereden"
+    ],
+    "scene": "a waiter walking between tables carrying tea, asking where to go"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "neşeli",
+     "kim"
+    ],
+    "scene": "cheerful friends at a table laughing, one pointing at a newcomer"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ocakçı",
+     "hangi"
+    ],
+    "scene": "a tea maker at a samovar choosing which glass to fill"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "nasıl",
+     "neden"
+    ],
+    "scene": "an old man asking how and why, the young man explaining with his hands"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "nerede",
+     "ne zaman"
+    ],
+    "scene": "a tea garden at sunset, a person looking at a clock tower in the distance"
+   }
+  ],
+  "st_tr_07": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "cami",
+     "minare"
+    ],
+    "scene": "a great domed mosque with tall minarets seen from above over a city"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "avlu",
+     "şadırvan"
+    ],
+    "scene": "a mosque courtyard with an ablution fountain, a man washing his hands"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "kubbe",
+     "kümbet"
+    ],
+    "scene": "a person looking up at huge domes, sunlight pouring in"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "mihrap",
+     "seccade"
+    ],
+    "scene": "a prayer niche of carved stone with a rug laid before it"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "çini",
+     "lamba"
+    ],
+    "scene": "a blue tile with tulips beside a glass lamp"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ezan",
+     "mescit"
+    ],
+    "scene": "a muezzin calling from a small prayer room door at dusk"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kilise",
+     "kandil"
+    ],
+    "scene": "a church and a mosque side by side at evening, oil lamps glowing in windows"
+   }
+  ],
+  "st_tr_08": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ebru",
+     "tekne"
+    ],
+    "scene": "a marbling artist's studio seen from above, a trough of water with swirling colours"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "sanat",
+     "ressam"
+    ],
+    "scene": "a painter opening the studio door with paint on her hands"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "fırça",
+     "damla"
+    ],
+    "scene": "a brush letting a drop of red paint fall on water"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "desen",
+     "lale"
+    ],
+    "scene": "a tulip pattern blooming on the water's surface"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "tarak",
+     "kağıt"
+    ],
+    "scene": "a comb drawing lines in paint and a paper lifting the pattern"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "renk",
+     "zemin"
+    ],
+    "scene": "colours spreading slowly on a blue background, the artist humming"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "resim",
+     "tablo"
+    ],
+    "scene": "framed marbled paintings drying on a line at sunset"
+   }
+  ],
+  "st_tr_09": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "kahvehane",
+     "sohbet"
+    ],
+    "scene": "an old coffeehouse seen from above, men talking at small tables"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ikram",
+     "kakao"
+    ],
+    "scene": "a host offering a tray of coffee and cocoa at the door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "cezve",
+     "köpük"
+    ],
+    "scene": "a copper coffee pot pouring foamy coffee"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "tavla",
+     "satranç"
+    ],
+    "scene": "two old men playing backgammon and chess, laughing"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "fincan",
+     "lokum"
+    ],
+    "scene": "a small coffee cup with a piece of Turkish delight"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "fal",
+     "şeker"
+    ],
+    "scene": "a woman reading coffee grounds while another stirs sugar into tea"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "bardak",
+     "kadeh"
+    ],
+    "scene": "glasses of water and tea on the table at the end of the day"
+   }
+  ],
+  "st_tr_10": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "fabrika",
+     "demir"
+    ],
+    "scene": "a factory town on a bay seen from above, iron cranes on the docks"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "işçi",
+     "maaş"
+    ],
+    "scene": "a worker receiving an envelope of wages at the factory gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "tren",
+     "şimendifer"
+    ],
+    "scene": "a train on a railroad curving along the bay"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "istasyon",
+     "yolcu"
+    ],
+    "scene": "passengers waiting on a station platform with suitcases"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "bilet",
+     "durak"
+    ],
+    "scene": "a train ticket held up in front of a bus stop sign"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "şoför",
+     "otobüs"
+    ],
+    "scene": "a bus driver greeting passengers at the door"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "araba",
+     "işsizlik"
+    ],
+    "scene": "cars on the coast road at sunset, a man looking out to sea hoping for work"
+   }
+  ],
+  "st_tr_11": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "deprem",
+     "zelzele"
+    ],
+    "scene": "a town after an earthquake seen from above, tents and helpers among the houses"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "çadır",
+     "komşu"
+    ],
+    "scene": "neighbours setting up a tent together"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "gönüllü",
+     "yardımcı"
+    ],
+    "scene": "volunteers passing boxes of food in a line"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "kurtarmak",
+     "yardım"
+    ],
+    "scene": "rescuers lifting a child to safety into a mother's arms"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "imdat",
+     "güvenli"
+    ],
+    "scene": "a small hand-drawn sign saying help taped to a safe doorway"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "geçmiş olsun",
+     "dayanışma"
+    ],
+    "scene": "neighbours comforting each other with tea and kind words"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "yeniden",
+     "inşa etmek"
+    ],
+    "scene": "builders raising new houses at sunrise, children playing nearby"
+   }
+  ],
+  "st_tr_12": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "antik",
+     "şehir"
+    ],
+    "scene": "an ancient Roman town of white stone ruins on a green hillside, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "anıt",
+     "sütun"
+    ],
+    "scene": "a monument gate of tall marble columns at the entrance of the ruins"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "arkeolog",
+     "arkeoloji"
+    ],
+    "scene": "an archaeologist with a soft brush kneeling at a dig among stones"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "tiyatro",
+     "Romalı"
+    ],
+    "scene": "a half-round ancient theatre with stone seats, a lone actor on the stage"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "sikke",
+     "mozaik"
+    ],
+    "scene": "an ancient coin lying on a colourful floor mosaic"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "heykel",
+     "antika"
+    ],
+    "scene": "a marble statue in a small museum, a guide speaking to children"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "harabe",
+     "virane"
+    ],
+    "scene": "ruined walls in golden sunset light, wild flowers growing through the stones"
+   }
+  ],
+  "st_tr_13": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "il",
+     "ilçe"
+    ],
+    "scene": "a small new provincial town seen from above, rooftops and a central square"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "belediye",
+     "bina"
+    ],
+    "scene": "a modern town hall building with flags at its doors"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "cadde",
+     "sokak"
+    ],
+    "scene": "a wide avenue turning into a narrow street of shops"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "meydan",
+     "mahalle"
+    ],
+    "scene": "neighbours chatting around a fountain in the town square"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "eczane",
+     "hastane"
+    ],
+    "scene": "a pharmacy sign with a red letter and a hospital ambulance beside it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kütüphane",
+     "kitabevi"
+    ],
+    "scene": "children reading in a library next to a bookstore window"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "postane",
+     "otel"
+    ],
+    "scene": "a post office and a hotel lit at evening on the main square"
+   }
+  ],
+  "st_tr_14": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "baş",
+     "kalp"
+    ],
+    "scene": "a domed bathhouse seen from above, star shaped windows in the dome letting light in"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "havlu",
+     "sabun"
+    ],
+    "scene": "a stack of striped towels and a bar of olive soap at the bathhouse door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ayak",
+     "el"
+    ],
+    "scene": "bare feet walking on warm marble, a hand on the wall"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "saç",
+     "tıraş"
+    ],
+    "scene": "a barber giving a careful shave in the steam"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "parmak",
+     "diş"
+    ],
+    "scene": "a finger testing hot water beside a toothbrush"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kulak",
+     "ağız"
+    ],
+    "scene": "water splashing, a man with his ear to the echoing dome singing"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kol",
+     "burun"
+    ],
+    "scene": "a person resting with arms open on a warm marble stone, breathing the steam"
+   }
+  ],
+  "st_tr_15": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ipek",
+     "kadife"
+    ],
+    "scene": "an old silk inn courtyard seen from above, colourful fabrics hanging on balconies"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "elbise",
+     "eşarp"
+    ],
+    "scene": "a woman at a shop door holding up a dress and a silk scarf"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ceket",
+     "pantolon"
+    ],
+    "scene": "a tailor walking with a jacket and trousers on hangers"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "giymek",
+     "şapka"
+    ],
+    "scene": "a girl trying on a hat in front of a mirror, smiling"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "düğme",
+     "keten"
+    ],
+    "scene": "a button sewn onto a linen cloth"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "gömlek",
+     "etek"
+    ],
+    "scene": "shopkeepers chatting while folding shirts and skirts"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ayakkabı",
+     "çorap"
+    ],
+    "scene": "new shoes and socks on a bench in the courtyard at sunset"
+   }
+  ],
+  "st_tr_16": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "dağ",
+     "gökyüzü"
+    ],
+    "scene": "a snowy mountain under a wide blue sky, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "orman",
+     "ağaç"
+    ],
+    "scene": "a forest trail entrance between tall trees"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "dağcı",
+     "taş"
+    ],
+    "scene": "a mountaineer climbing over stones on a mountain path"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "göl",
+     "nehir"
+    ],
+    "scene": "a clear mountain lake with a river flowing out of it"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "çiçek",
+     "toprak"
+    ],
+    "scene": "a small flower growing out of dark soil"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "huş",
+     "gürgen"
+    ],
+    "scene": "wind whispering through birch and hornbeam leaves"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "güneş",
+     "sedir"
+    ],
+    "scene": "the sun setting behind a great cedar tree on the mountainside"
+   }
+  ],
+  "st_tr_17": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "hava",
+     "bulut"
+    ],
+    "scene": "an old village of wooden houses under clouds, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kar",
+     "soğuk"
+    ],
+    "scene": "a snowy cobbled lane, a door with cold frost on it"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "yağmur",
+     "yağmurlu"
+    ],
+    "scene": "a person with an umbrella walking down a rainy lane"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "rüzgâr",
+     "yel"
+    ],
+    "scene": "wind blowing laundry on a line between old houses"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "şimşek",
+     "fırtına"
+    ],
+    "scene": "lightning flashing over a stormy village sky"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "boran",
+     "serin"
+    ],
+    "scene": "the sound of a storm and then a cool calm after"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "güneşli",
+     "sıcak"
+    ],
+    "scene": "a sunny hot afternoon, a cat sleeping on a warm wall"
+   }
+  ],
+  "st_tr_18": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "inek",
+     "koyun"
+    ],
+    "scene": "a village yard seen from above, cows and sheep in a wooden pen"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "köpek",
+     "kedi"
+    ],
+    "scene": "a dog and a cat at the yard gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "tavuk",
+     "civciv"
+    ],
+    "scene": "a hen walking with little chicks"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "eşek",
+     "keçi"
+    ],
+    "scene": "a donkey and a goat eating hay side by side"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "kelebek",
+     "böcek"
+    ],
+    "scene": "a butterfly and a beetle on a sunflower"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "arı",
+     "hindi"
+    ],
+    "scene": "bees buzzing and a turkey gobbling by the fence"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kurt",
+     "kirpi"
+    ],
+    "scene": "a hedgehog in the evening grass, a distant wolf on the hill under the moon"
+   }
+  ],
+  "st_tr_19": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ekmek",
+     "besin"
+    ],
+    "scene": "a farmhouse kitchen table seen from above, bread and food laid out"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "su",
+     "süt"
+    ],
+    "scene": "a jug of water and a jug of milk on the kitchen windowsill"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "hamur",
+     "yumurta"
+    ],
+    "scene": "a woman kneading dough with eggs beside her"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "pilav",
+     "et"
+    ],
+    "scene": "a steaming pot of rice pilaf with meat"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "peynir",
+     "domates"
+    ],
+    "scene": "white cheese and red tomato slices on a plate"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "çorba",
+     "yoğurt"
+    ],
+    "scene": "soup bubbling in a pot, yogurt in a bowl beside it"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "elma",
+     "kahve"
+    ],
+    "scene": "a red apple and a cup of coffee by the window at sunset"
+   }
+  ],
+  "st_tr_20": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "cemaat",
+     "ibadet"
+    ],
+    "scene": "a great mosque with many domes seen from above, worshippers arriving"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "çeşme",
+     "imam"
+    ],
+    "scene": "an imam walking past the fountain at the courtyard gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "halı",
+     "secde"
+    ],
+    "scene": "rows of red carpets with a worshipper bowing in prayer"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "hat",
+     "hattat"
+    ],
+    "scene": "a calligrapher writing large flowing letters on a wall"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "tespih",
+     "hürmet"
+    ],
+    "scene": "prayer beads in a respectful hand"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "vaaz",
+     "ilahiyat"
+    ],
+    "scene": "a teacher of theology speaking to listeners sitting on carpets"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "namaz",
+     "molla"
+    ],
+    "scene": "evening prayer, a mullah standing in the doorway in golden light"
+   }
+  ],
+  "st_tr_21": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "fırın",
+     "kil"
+    ],
+    "scene": "a pottery kiln yard seen from above, clay pots drying in the sun"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "usta",
+     "çömlekçi"
+    ],
+    "scene": "a master potter at the workshop door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "kalıp",
+     "karo"
+    ],
+    "scene": "a craftsman pressing clay into a mould for square tiles"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "sır",
+     "pişirmek"
+    ],
+    "scene": "tiles glowing in the kiln as they bake"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "tabak",
+     "porselen"
+    ],
+    "scene": "a painted plate and a porcelain cup"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kuvars",
+     "taşçı"
+    ],
+    "scene": "a stonecutter grinding quartz with a steady rhythm"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "marangozluk",
+     "sap"
+    ],
+    "scene": "a wooden tool handle on a workbench at sunset"
+   }
+  ],
+  "st_tr_22": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "gölge oyunu",
+     "perde"
+    ],
+    "scene": "a small shadow theatre with a lit cloth screen seen from above, children sitting before it"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "seyirci",
+     "figüran"
+    ],
+    "scene": "an audience at the door of a tiny theatre, an extra welcoming them"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "kukla",
+     "deri"
+    ],
+    "scene": "colourful leather puppets on sticks against a white screen"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "komedi",
+     "güldürü"
+    ],
+    "scene": "two puppets in a funny scene, children laughing"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "tef",
+     "şakacı"
+    ],
+    "scene": "a tambourine in the hands of a joker"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kahkaha",
+     "şaka"
+    ],
+    "scene": "an audience bursting into loud laughter at a joke"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "hayal",
+     "oyun"
+    ],
+    "scene": "children going home dreaming of the play under a starry sky"
+   }
+  ],
+  "st_tr_23": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "efsane",
+     "kral"
+    ],
+    "scene": "a giant wooden horse in front of ancient city walls seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "tahta",
+     "kahraman"
+    ],
+    "scene": "a hero standing beside a wooden horse"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ozan",
+     "hikâye"
+    ],
+    "scene": "a bard telling a story to a crowd by a fire"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "kraliçe",
+     "tanrı"
+    ],
+    "scene": "a queen in a temple looking up at the stars"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ejderha",
+     "bahadır"
+    ],
+    "scene": "a small carved dragon figurine held by a brave child"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "şair",
+     "kahramanca"
+    ],
+    "scene": "a poet reciting a heroic poem on the steps of a temple"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "savaş",
+     "ateşkes"
+    ],
+    "scene": "soldiers laying down their shields at sunset, a white dove above"
+   }
+  ],
+  "st_tr_24": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "kalıntı",
+     "kazı"
+    ],
+    "scene": "an excavation of ancient ruins seen from above, workers with buckets"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "müze",
+     "tarih"
+    ],
+    "scene": "a museum door with a sign of dates"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "duvar",
+     "eski"
+    ],
+    "scene": "a long old stone wall with ivy"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "tarihçi",
+     "arşiv"
+    ],
+    "scene": "a historian reading old papers in an archive"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "yüzyıl",
+     "devir"
+    ],
+    "scene": "a stone carving showing many centuries"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "dönem",
+     "geçmiş"
+    ],
+    "scene": "a guide telling visitors about the past in a quiet hall"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "yeni",
+     "gelecek"
+    ],
+    "scene": "a new museum building at sunrise, children running toward the future"
+   }
+  ],
+  "st_tr_25": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "saat",
+     "zaman"
+    ],
+    "scene": "a white clock tower in a seaside square seen from above, pigeons around"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "saatçi",
+     "randevu"
+    ],
+    "scene": "a watchmaker at his shop door checking his appointment book"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "yelkovan",
+     "akrep"
+    ],
+    "scene": "the minute hand and the hour hand of a big clock face"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "öğle",
+     "buçuk"
+    ],
+    "scene": "the clock tower at half past noon, people meeting"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "kronometre",
+     "dakika"
+    ],
+    "scene": "a stopwatch counting minutes in a hand"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "çeyrek",
+     "erken"
+    ],
+    "scene": "bells ringing at a quarter past in the early morning"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "geç",
+     "gece"
+    ],
+    "scene": "the clock tower lit late at night over a calm sea"
+   }
+  ],
+  "st_tr_26": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "deniz kenarı",
+     "yürüyüş"
+    ],
+    "scene": "a long seaside promenade seen from above, people strolling by palm trees"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "park",
+     "arkadaş"
+    ],
+    "scene": "two friends meeting at the park entrance on the waterfront"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "bisiklet",
+     "bisikletçi"
+    ],
+    "scene": "a cyclist riding a bicycle along the seaside path"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "dans",
+     "müzik"
+    ],
+    "scene": "couples dancing to street music by the sea"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "dondurma",
+     "plaj"
+    ],
+    "scene": "an ice cream cone on a sandy beach"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "gitar",
+     "festival"
+    ],
+    "scene": "a guitarist playing at a seaside festival, people listening"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "gün batımı",
+     "tatil"
+    ],
+    "scene": "a family on holiday watching the sunset over the sea"
+   }
+  ],
+  "st_tr_27": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "hal",
+     "dükkân"
+    ],
+    "scene": "a busy old market quarter seen from above, a covered market hall and small shops"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "satıcı",
+     "müşteri"
+    ],
+    "scene": "a seller welcoming a customer at his shop door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "torba",
+     "kilo"
+    ],
+    "scene": "a woman carrying a bag of fruit, a scale showing a kilo"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "taze",
+     "meyve"
+    ],
+    "scene": "baskets of fresh fruit glowing in the light"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "incir",
+     "üzüm"
+    ],
+    "scene": "figs and grapes on a plate"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "pazarlık",
+     "zeytin"
+    ],
+    "scene": "two people bargaining cheerfully over a barrel of olives"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "şeftali",
+     "portakal"
+    ],
+    "scene": "peaches and oranges on a stall at sunset"
+   }
+  ],
+  "st_tr_28": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "sinagog",
+     "havra"
+    ],
+    "scene": "three houses of worship in an old market quarter seen from above, close together"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "haham",
+     "rahip"
+    ],
+    "scene": "a rabbi and a priest greeting each other at a doorway"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "Müslüman",
+     "Yahudi"
+    ],
+    "scene": "a Muslim and a Jewish neighbour walking together down a narrow lane"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "Hristiyan",
+     "piskopos"
+    ],
+    "scene": "a bishop blessing children in a small church"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "şamdan",
+     "fitil"
+    ],
+    "scene": "a brass candlestick with a burning wick"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ilahi",
+     "ezgi"
+    ],
+    "scene": "a choir singing a hymn, a gentle melody in the air"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ayin",
+     "istavroz"
+    ],
+    "scene": "an evening service, a cross and candles glowing in a window"
+   }
+  ],
+  "st_tr_29": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "barış",
+     "huzur"
+    ],
+    "scene": "a rose garden seen from above, paths forming a heart shape, people resting"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "dost",
+     "dostluk"
+    ],
+    "scene": "two friends opening a garden gate together"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "gonca",
+     "umut"
+    ],
+    "scene": "a path lined with rose buds just opening"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "sevgi",
+     "gönül"
+    ],
+    "scene": "a couple sitting under a rose arch, hearts full"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "şefkat",
+     "samimi"
+    ],
+    "scene": "a mother gently tending a small rose bush"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kardeşlik",
+     "güven"
+    ],
+    "scene": "brothers and sisters laughing on a bench among roses"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "sabır",
+     "şükür"
+    ],
+    "scene": "an old man watering roses at sunset, hands raised in gratitude"
+   }
+  ],
+  "st_tr_30": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "sakin",
+     "heyecan"
+    ],
+    "scene": "a round hall with whirling dancers in white seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "merak",
+     "duygu"
+    ],
+    "scene": "a curious child peeking through the hall door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "yorgun",
+     "üzgün"
+    ],
+    "scene": "a tired traveller sitting on a step, then smiled at"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "sevinç",
+     "mutlu"
+    ],
+    "scene": "dancers spinning with joy, white skirts flying"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "gözyaşı",
+     "gülüş"
+    ],
+    "scene": "a tear and a smile on the same face"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "his",
+     "özlem"
+    ],
+    "scene": "a lonely flute player full of longing in the corner"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kızgın",
+     "korkmak"
+    ],
+    "scene": "a stormy face calming down as the music softens at night"
+   }
+  ],
+  "st_tr_31": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "yolculuk",
+     "han"
+    ],
+    "scene": "a caravan of camels crossing a plain toward a stone caravanserai seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "girmek",
+     "deve"
+    ],
+    "scene": "camels entering the great stone gate of the inn"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "yürümek",
+     "koşmak"
+    ],
+    "scene": "a boy walking then running beside the caravan"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "yoldaş",
+     "oturmak"
+    ],
+    "scene": "fellow travellers sitting around a fire in the courtyard"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "durmak",
+     "kalkmak"
+    ],
+    "scene": "a camel kneeling to stop and another rising up"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "gelmek",
+     "gitmek"
+    ],
+    "scene": "bells as one caravan comes and another goes"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "dönmek",
+     "çıkmak"
+    ],
+    "scene": "a traveller leaving the inn at sunset and turning to wave"
+   }
+  ],
+  "st_tr_32": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "yiyecek",
+     "gıda"
+    ],
+    "scene": "a market of food seen from above, baskets of bread and vegetables"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "uyanmak",
+     "yapmak"
+    ],
+    "scene": "a woman waking up and making the bed at dawn"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "çalışmak",
+     "okumak"
+    ],
+    "scene": "a man working at a desk and reading a letter"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "yemek",
+     "içmek"
+    ],
+    "scene": "a family eating and drinking together at a table"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ürün",
+     "vermek"
+    ],
+    "scene": "a farmer giving a jar of milk produce to a neighbour"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "yazmak",
+     "beklemek"
+    ],
+    "scene": "a girl writing a letter and waiting by the window"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "uyumak",
+     "uyku"
+    ],
+    "scene": "a child falling asleep, moonlight on the bed"
+   }
+  ],
+  "st_tr_33": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "bilgi",
+     "okuyucu"
+    ],
+    "scene": "a reading room with long tables seen from above, readers bent over books"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "öğrenmek",
+     "bilmek"
+    ],
+    "scene": "a student entering with a stack of books"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "sormak",
+     "konuşmak"
+    ],
+    "scene": "two students asking and talking quietly between shelves"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "düşünür",
+     "düşünce"
+    ],
+    "scene": "a thinker with chin on hand, ideas glowing above his head"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "görmek",
+     "düşünmek"
+    ],
+    "scene": "a magnifying glass over an open page, eyes seeing and thinking"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "dinlemek",
+     "söylemek"
+    ],
+    "scene": "a teacher saying a word and students listening"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "sevmek",
+     "anlamak"
+    ],
+    "scene": "a reader smiling with understanding at a book at sunset"
+   }
+  ],
+  "st_tr_34": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ve",
+     "bağlam"
+    ],
+    "scene": "two roads joined by a bridge seen from above, travellers crossing"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "başlangıç",
+     "önce"
+    ],
+    "scene": "a child at the start line of a path before the race"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "şimdi",
+     "sonra"
+    ],
+    "scene": "a clock showing now and a road leading on to later"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "çünkü",
+     "ama"
+    ],
+    "scene": "a girl giving her umbrella because it rains, but smiling in the wet"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "kelime",
+     "zamir"
+    ],
+    "scene": "wooden letter blocks forming a word on a table"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "bazen",
+     "belki"
+    ],
+    "scene": "a boy asking maybe, an old man answering sometimes with a smile"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "her zaman",
+     "hiç"
+    ],
+    "scene": "a lighthouse always shining, never off, over the evening sea"
+   }
+  ],
+  "st_tr_35": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "tekke",
+     "derviş"
+    ],
+    "scene": "a dervish lodge on a green hill seen from above, a turquoise dome"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "hırka",
+     "külah"
+    ],
+    "scene": "a felt hat and a cloak hanging at the lodge door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "semazen",
+     "sema"
+    ],
+    "scene": "whirling dancers in white skirts turning in a hall"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "aşk",
+     "hoşgörü"
+    ],
+    "scene": "a dervish opening his arms to a crowd of all kinds of people"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ney",
+     "çalgı"
+    ],
+    "scene": "a reed flute and a small stringed instrument on a carpet"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "zikir",
+     "mistik"
+    ],
+    "scene": "dervishes chanting softly in a candle lit room"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "felsefe",
+     "şiirsel"
+    ],
+    "scene": "a poet philosopher watching the sunset from the hill, a book in hand"
+   }
+  ],
+  "st_tr_36": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "tezgâh",
+     "kumaş"
+    ],
+    "scene": "a weaving loom with a half finished kilim seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "dokumacı",
+     "dokumak"
+    ],
+    "scene": "a weaver sitting at the loom starting to weave"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "yün",
+     "iplik"
+    ],
+    "scene": "balls of coloured wool and thread in a basket"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "motif",
+     "elibelinde"
+    ],
+    "scene": "a red kilim pattern of a woman with hands on hips"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "düğüm",
+     "iğne"
+    ],
+    "scene": "a needle tying a small knot in the threads"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "nakış",
+     "tel"
+    ],
+    "scene": "a grandmother embroidering and humming, a string of beads beside her"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "bereket",
+     "bez"
+    ],
+    "scene": "a finished kilim with a wheat motif hanging in the evening light"
+   }
+  ],
+  "st_tr_37": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "höyük",
+     "yerleşim"
+    ],
+    "scene": "an ancient mound settlement of mud brick houses seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "çatı",
+     "kazık"
+    ],
+    "scene": "people climbing ladders onto flat roofs held by wooden posts"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "avcı",
+     "mamut"
+    ],
+    "scene": "a hunter painting a mammoth on a wall"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "boğa",
+     "duvar resmi"
+    ],
+    "scene": "a red bull painting on a white plaster wall"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "el izi",
+     "sıva"
+    ],
+    "scene": "a handprint pressed into fresh plaster"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "tahıl",
+     "kök"
+    ],
+    "scene": "grain being ground, a basket of roots beside it"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kemik",
+     "ilkel"
+    ],
+    "scene": "a primitive bone tool lying in the dust at sunset"
+   }
+  ],
+  "st_tr_38": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "hoca",
+     "kavuk"
+    ],
+    "scene": "a wise old man in a big round turban riding a donkey backwards, seen from above in a village square"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "fıkra",
+     "nükte"
+    ],
+    "scene": "an old storyteller at a door telling a joke to children"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ters",
+     "gülünç"
+    ],
+    "scene": "a man riding a donkey backwards, people laughing"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "bilge",
+     "akıllı"
+    ],
+    "scene": "a wise man answering a clever question with a smile"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "tencere",
+     "maya"
+    ],
+    "scene": "a cooking pot and a jar of yeast on a table"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "gülmece",
+     "cevap"
+    ],
+    "scene": "villagers laughing at a witty answer"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "bilmece",
+     "hazır"
+    ],
+    "scene": "children ready to solve a riddle at sunset under a tree"
+   }
+  ],
+  "st_tr_39": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "aile",
+     "akraba"
+    ],
+    "scene": "a big family around a long table in a garden seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "anne",
+     "baba"
+    ],
+    "scene": "a mother and father welcoming relatives at the door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "abla",
+     "ağabey"
+    ],
+    "scene": "an older sister and an older brother carrying plates"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "dede",
+     "nine"
+    ],
+    "scene": "grandpa and grandma holding hands at the table"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "çocuk",
+     "kardeş"
+    ],
+    "scene": "two small siblings sharing a piece of cake"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "büyükanne",
+     "büyükbaba"
+    ],
+    "scene": "grandparents telling a story to the family"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "amca",
+     "kaynana"
+    ],
+    "scene": "an uncle and a mother-in-law laughing together at dusk"
+   }
+  ],
+  "st_tr_40": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ev",
+     "oda"
+    ],
+    "scene": "an apartment seen from above with the roof off, rooms with furniture"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kapı",
+     "anahtar"
+    ],
+    "scene": "a key in a front door with a doormat below"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "paspas",
+     "banyo"
+    ],
+    "scene": "a mop leaning by a bathroom door"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "mutfak",
+     "masa"
+    ],
+    "scene": "a family in a kitchen around a table"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "iskemle",
+     "sandalye"
+    ],
+    "scene": "a stool and a chair side by side"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kitaplık",
+     "yatak"
+    ],
+    "scene": "a child reading from a bookcase in bed"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "pencere",
+     "jaluzi"
+    ],
+    "scene": "a window with blinds half open at sunset"
+   }
+  ],
+  "st_tr_41": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "hafta",
+     "gün"
+    ],
+    "scene": "a city square with a big clock seen from above, people passing through the days"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "pazartesi",
+     "salı"
+    ],
+    "scene": "people hurrying to work on Monday and Tuesday mornings"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "çarşamba",
+     "perşembe"
+    ],
+    "scene": "a market stall open on Wednesday and Thursday"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "cuma",
+     "cumartesi"
+    ],
+    "scene": "friends meeting at the clock on Friday and Saturday evening"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "günorta",
+     "lahza"
+    ],
+    "scene": "the clock hands meeting at noon in a single moment"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "pazar",
+     "bugün"
+    ],
+    "scene": "church bells and children playing on a sunny Sunday today"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "gündüz",
+     "güncel"
+    ],
+    "scene": "a newspaper stand in the bright daytime with the latest news"
+   }
+  ],
+  "st_tr_42": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "yıl",
+     "ay"
+    ],
+    "scene": "a steppe landscape through the four seasons seen from above, a moon in the sky"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ilkbahar",
+     "bahar"
+    ],
+    "scene": "a gate opening onto a field of spring flowers"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "yaz",
+     "sabah"
+    ],
+    "scene": "a summer morning path through golden wheat"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "sonbahar",
+     "güz"
+    ],
+    "scene": "autumn trees in red and gold on the steppe"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "kış",
+     "kartopu"
+    ],
+    "scene": "a snowball in a mittened hand in winter"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "yağmurluk",
+     "akşam"
+    ],
+    "scene": "a farmer in a raincoat walking home in the evening"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "dün",
+     "yarın"
+    ],
+    "scene": "a sunset over the steppe joining yesterday and tomorrow"
+   }
+  ],
+  "st_tr_43": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "okul",
+     "ilkokul"
+    ],
+    "scene": "a big school and a small primary school seen from above, children in the yard"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "müdür",
+     "öğretmen"
+    ],
+    "scene": "a principal and a teacher greeting students at the gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "öğrenci",
+     "kitap"
+    ],
+    "scene": "a student walking with an armful of books"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ders",
+     "öğretim"
+    ],
+    "scene": "a teacher teaching a lively lesson"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "kalem",
+     "defter"
+    ],
+    "scene": "a pencil on an open notebook"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "sınav",
+     "burs"
+    ],
+    "scene": "a student hearing she won a scholarship after an exam, cheering"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "doktor",
+     "iş"
+    ],
+    "scene": "a young doctor starting work at sunset, a hospital behind"
+   }
+  ],
+  "st_tr_44": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "biz",
+     "onlar"
+    ],
+    "scene": "two groups of people waving to each other across a square"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ben",
+     "sen"
+    ],
+    "scene": "a child pointing at himself and then at a friend"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "o",
+     "siz"
+    ],
+    "scene": "a woman pointing at a man, a family waving back"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "yakın",
+     "adaş"
+    ],
+    "scene": "two namesakes hugging, close friends"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "bu",
+     "şu"
+    ],
+    "scene": "a hand pointing at this apple and that pear"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "evet",
+     "hayır"
+    ],
+    "scene": "two children nodding yes and shaking heads no"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "başka",
+     "iye"
+    ],
+    "scene": "an owner looking at another house across the street at dusk"
+   }
+  ],
+  "st_tr_45": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "tapınak",
+     "türbe"
+    ],
+    "scene": "an ancient temple and a domed tomb side by side seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ziyaretçi",
+     "ziyaret"
+    ],
+    "scene": "visitors walking through the temple gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "mermer",
+     "kolonat"
+    ],
+    "scene": "a colonnade of marble columns"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "imparator",
+     "imparatorluk"
+    ],
+    "scene": "a statue of an emperor overlooking an empire map"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "yazıt",
+     "harf"
+    ],
+    "scene": "carved letters on a stone inscription"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "Latince",
+     "Yunanca"
+    ],
+    "scene": "a guide reading Latin and Greek letters aloud"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "akçe",
+     "mozole"
+    ],
+    "scene": "a silver coin on the steps of a mausoleum at sunset"
+   }
+  ],
+  "st_tr_46": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ırmak",
+     "baraj"
+    ],
+    "scene": "a river valley with an old town and a new dam seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "mağara",
+     "mecra"
+    ],
+    "scene": "cave openings in cliffs above a riverbed"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "taşımak",
+     "göç"
+    ],
+    "scene": "families carrying belongings along a path, moving"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "hatıra",
+     "anı"
+    ],
+    "scene": "an old woman holding a photo of her old home"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "gölet",
+     "sağanak"
+    ],
+    "scene": "a small pond splashing under a sudden downpour"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "sel",
+     "yükselmek"
+    ],
+    "scene": "water rising slowly around old stone arches"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "korumak",
+     "kaybetmek"
+    ],
+    "scene": "people protecting an ancient minaret as water rises at sunset"
+   }
+  ],
+  "st_tr_47": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "misafirperverlik",
+     "bahçe"
+    ],
+    "scene": "a house with a garden of fruit trees seen from above, guests arriving"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "misafir",
+     "konuksever"
+    ],
+    "scene": "a hospitable host opening the door to a guest"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "nar",
+     "dut"
+    ],
+    "scene": "a path under pomegranate and mulberry trees"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "kilim",
+     "sandık"
+    ],
+    "scene": "a woven rug and a painted chest in the guest room"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "hediye",
+     "armağan"
+    ],
+    "scene": "two wrapped gifts on a tray"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "Türkçe",
+     "Kürtçe"
+    ],
+    "scene": "neighbours chatting in two languages over tea"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "Arapça",
+     "petrol"
+    ],
+    "scene": "an old oil lamp and an Arabic book on the windowsill at sunset"
+   }
+  ],
+  "st_tr_48": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "zirve",
+     "buzul"
+    ],
+    "scene": "a snowy summit and a glacier seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kamp",
+     "dağcılık"
+    ],
+    "scene": "a mountaineering camp of tents at the foot of the mountain"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "tırmanmak",
+     "sarp"
+    ],
+    "scene": "a climber going up a steep slope"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "yükseklik",
+     "yüksek"
+    ],
+    "scene": "a climber on a high ridge looking down"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "taşlı",
+     "tümsek"
+    ],
+    "scene": "a rocky mound with a small flag"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ova",
+     "alçak"
+    ],
+    "scene": "wind across the low plain below the mountain"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "sınır",
+     "komşuluk"
+    ],
+    "scene": "two villages on either side of a border waving at sunset"
+   }
+  ],
+  "st_tr_49": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "sahne",
+     "sanatçı"
+    ],
+    "scene": "an outdoor stage seen from above, a crowd gathered"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "şarkıcı",
+     "müzisyen"
+    ],
+    "scene": "a singer and a musician arriving at the stage door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "enstrüman",
+     "kiriş"
+    ],
+    "scene": "a musician tuning the strings of an instrument"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "türkü",
+     "şarkı"
+    ],
+    "scene": "a folk singer singing a song with eyes closed"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "bağlama",
+     "güvercin"
+    ],
+    "scene": "a long necked lute with a dove perched on it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ses",
+     "ninni"
+    ],
+    "scene": "a mother's voice singing a lullaby"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kırık",
+     "ağlamak"
+    ],
+    "scene": "a crying listener comforted as a broken string is mended at sunset"
+   }
+  ],
+  "st_tr_50": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "saray",
+     "krallık"
+    ],
+    "scene": "a palace on a hill seen from above, mountains behind"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "bekçi",
+     "konuk"
+    ],
+    "scene": "a guard welcoming a guest at the palace gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "kervan",
+     "kemer"
+    ],
+    "scene": "a caravan passing under a stone arch"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "taht",
+     "hükümdar"
+    ],
+    "scene": "a ruler sitting on a throne in a grand hall"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "avize",
+     "mefruşat"
+    ],
+    "scene": "a chandelier above rich furnishings"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "divan",
+     "harem"
+    ],
+    "scene": "people talking in the council hall"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "hamam",
+     "görkem"
+    ],
+    "scene": "the palace bathhouse in splendid sunset light"
+   }
+  ],
+  "st_tr_51": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "yayla",
+     "yeşillik"
+    ],
+    "scene": "a green highland pasture with wooden huts seen from above, mist in the valleys"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "köy",
+     "kulübe"
+    ],
+    "scene": "a small village with a wooden hut at its edge"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "tepe",
+     "dere"
+    ],
+    "scene": "a path over a hill beside a stream"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "kemençe",
+     "horon"
+    ],
+    "scene": "a fiddler playing while dancers link arms in a line dance"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "fındık",
+     "hamsi"
+    ],
+    "scene": "hazelnuts and small silver fish on a plate"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "sis",
+     "ot"
+    ],
+    "scene": "mist rolling over the grass, cowbells in the distance"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "çiğdem",
+     "papatya"
+    ],
+    "scene": "crocuses and daisies in the meadow at sunset"
+   }
+  ],
+  "st_tr_52": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "manastır",
+     "uçurum"
+    ],
+    "scene": "a monastery built into a cliff above a forest valley seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "merdiven",
+     "kaya"
+    ],
+    "scene": "long stone stairs cut into the rock leading to the monastery"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "vadi",
+     "loş"
+    ],
+    "scene": "a dim misty valley path through the trees"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "dua",
+     "inanç"
+    ],
+    "scene": "a pilgrim praying quietly in a chapel"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "mum",
+     "meşale"
+    ],
+    "scene": "a candle and a torch flickering in a niche"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "sessizlik",
+     "keşişlik"
+    ],
+    "scene": "a monk in silence listening to dripping water"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "saygı",
+     "sarkıt"
+    ],
+    "scene": "a visitor bowing respectfully in a cave chapel with stalactites at dusk"
+   }
+  ],
+  "st_tr_53": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "haç",
+     "çan"
+    ],
+    "scene": "a stone church with a bell tower and cross seen from above near the sea"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "papaz",
+     "rahibe"
+    ],
+    "scene": "a priest and a nun at the church door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "fresk",
+     "melek"
+    ],
+    "scene": "a fresco of an angel on a curved wall"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "aziz",
+     "ikona"
+    ],
+    "scene": "a painted icon of a saint lit by candles"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "boya",
+     "palet"
+    ],
+    "scene": "a palette of paints and a brush for restoring frescoes"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "keşiş",
+     "portre"
+    ],
+    "scene": "a monk describing a portrait painted on the wall"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "çarmıh",
+     "haçvari"
+    ],
+    "scene": "a cross-shaped church at sunset over the sea"
+   }
+  ],
+  "st_tr_54": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "yol",
+     "at"
+    ],
+    "scene": "a road across the steppe with a horse rider seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kız",
+     "göz"
+    ],
+    "scene": "a girl with bright eyes at a gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "kısrak",
+     "tay"
+    ],
+    "scene": "a mare and her colt running along the road"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "yürek",
+     "altın"
+    ],
+    "scene": "a golden heart pendant in a hand"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "gümüş",
+     "dil"
+    ],
+    "scene": "a silver bowl and a tongue tasting from it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kuş",
+     "kırlangıç"
+    ],
+    "scene": "swallows singing on a wire"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "yıldız",
+     "serçe"
+    ],
+    "scene": "a sparrow on a branch under the first evening star"
+   }
+  ],
+  "st_tr_55": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "yüz",
+     "bin"
+    ],
+    "scene": "a field with a hundred sheep and a thousand flowers seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "yirmi",
+     "otuz"
+    ],
+    "scene": "twenty and thirty painted on two doors"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "kırk",
+     "elli"
+    ],
+    "scene": "a path with forty and fifty steps"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "altmış",
+     "yetmiş"
+    ],
+    "scene": "an old couple of sixty and seventy celebrating together"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "rakam",
+     "numaralama"
+    ],
+    "scene": "number cards being placed in order on a table"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "seksen",
+     "doksan"
+    ],
+    "scene": "a teacher counting eighty and ninety with children"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "onuncu",
+     "altıncı"
+    ],
+    "scene": "the sixth and the tenth candles lit on a cake at sunset"
+   }
+  ],
+  "st_tr_56": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "katedral",
+     "ibadethane"
+    ],
+    "scene": "a white mosque and a white cathedral side by side inside fortress walls seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "yan yana",
+     "birlik"
+    ],
+    "scene": "two families of different faiths walking side by side through the gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ortak",
+     "kolektif"
+    ],
+    "scene": "people working together planting flowers in a shared garden"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "barışçıl",
+     "anlayış"
+    ],
+    "scene": "two elders shaking hands warmly with understanding"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ekümenik",
+     "evrensel"
+    ],
+    "scene": "a small globe on a table with many kinds of candles around it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "inanmak",
+     "saygılı"
+    ],
+    "scene": "people listening respectfully to each other's prayers"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "bayram",
+     "insancıl"
+    ],
+    "scene": "a festival evening with sweets shared among all neighbours"
+   }
+  ],
+  "st_tr_57": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "otağ",
+     "göçebe"
+    ],
+    "scene": "a round felt tent on the steppe seen from above, nomads around it"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "keçe",
+     "kafes"
+    ],
+    "scene": "felt walls and a wooden lattice frame at the tent door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "çoban",
+     "sürü"
+    ],
+    "scene": "a shepherd leading a flock across the grass"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ocak",
+     "baca"
+    ],
+    "scene": "a hearth fire inside the tent, smoke rising through the roof hole"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "halat",
+     "direk"
+    ],
+    "scene": "a rope tied around a wooden pole"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "atlı",
+     "nal"
+    ],
+    "scene": "a horseman's horse with new horseshoes trotting by"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "kürk",
+     "gocuk"
+    ],
+    "scene": "a nomad in a fur coat watching the stars outside the tent"
+   }
+  ],
+  "st_tr_58": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "kale",
+     "sur"
+    ],
+    "scene": "a fortress with stone walls on a hill by the sea seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kule",
+     "kilit"
+    ],
+    "scene": "a big lock on a tower gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "hapishane",
+     "mahkum"
+    ],
+    "scene": "an old prison corridor now a museum, a visitor walking through"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "af",
+     "kurtuluş"
+    ],
+    "scene": "a man walking out of the prison gate into sunshine, forgiven"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ihtiyar",
+     "dönüşüm"
+    ],
+    "scene": "an old key turned into a flower vase"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "serbest",
+     "hür"
+    ],
+    "scene": "birds released from a cage flying free"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "özgürlük",
+     "istiklal"
+    ],
+    "scene": "a flag of freedom on the fortress tower at sunset"
+   }
+  ],
+  "st_tr_59": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "fıçı",
+     "insan"
+    ],
+    "scene": "a big wooden barrel in a sunny ancient square seen from above, a man sitting in it"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "fener",
+     "akıl"
+    ],
+    "scene": "a man holding a lantern in daylight searching for a wise person"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "sade",
+     "mütevazı"
+    ],
+    "scene": "a simple humble life, a bowl of bread and water"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "mutluluk",
+     "mesut"
+    ],
+    "scene": "a happy man smiling in the sun"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "dürüst",
+     "dürüstlük"
+    ],
+    "scene": "an honest hand returning a lost coin"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "hakikat",
+     "yeterli"
+    ],
+    "scene": "a philosopher saying enough is enough to listeners"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "gölge",
+     "özgür"
+    ],
+    "scene": "a free man in the shade of his barrel at sunset"
+   }
+  ],
+  "st_tr_60": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "deniz feneri",
+     "okyanus"
+    ],
+    "scene": "a lighthouse on a rocky point above the ocean seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "kuzey",
+     "güney"
+    ],
+    "scene": "a compass rose painted on the lighthouse door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "doğu",
+     "batı"
+    ],
+    "scene": "the lighthouse beam sweeping from east to west"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ışık",
+     "karanlık"
+    ],
+    "scene": "a bright beam cutting through the dark night"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "pusula",
+     "yön"
+    ],
+    "scene": "a brass compass pointing the way"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "kuzeybatı",
+     "güneydoğu"
+    ],
+    "scene": "wind from the northwest and southeast whistling around the tower"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ufuk",
+     "uydu"
+    ],
+    "scene": "the moon rising over the horizon behind the lighthouse"
+   }
+  ],
+  "st_tr_61": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "sulh",
+     "birlikte"
+    ],
+    "scene": "a peaceful harbour seen from above, boats of many colours together"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "uzlaşma",
+     "el ele"
+    ],
+    "scene": "two people walking hand in hand onto the pier after making peace"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "barışmak",
+     "affetmek"
+    ],
+    "scene": "two old friends forgiving each other on the quay"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "kucaklamak",
+     "kucak"
+    ],
+    "scene": "a long warm embrace by the water"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "gül",
+     "söz"
+    ],
+    "scene": "a red rose and a written promise on a bench"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "sevimli",
+     "candan"
+    ],
+    "scene": "children laughing sweetly, a heartfelt song from a boat"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "esenlik",
+     "sonsuz"
+    ],
+    "scene": "an endless peaceful sea at sunset, a white dove over the harbour"
+   }
+  ]
+ }
+}

@@ -520,7 +520,12 @@ carries **two of the station's own words**, so seven pictures teach 14 words. Th
 `app/data/<palace>/station_rooms.json` (two words + a short scene for the painter per room) and show under
 **Seven pictures** at the top of a station. `python tools/station_rooms.py` checks them (CI, `tests/test_station_rooms.py`)
 and `--gaps` lists stations still to do. Pictures: `palaces/<palace>/pictures/<palace>-<station id>-<room>.jpg`.
-Done: all 8 Bashkort stations (56 pictures). Next: Tatar and Turkish, whose stations first need about four more words each.
+Done: all 8 Bashkort stations (56 pictures) and all 54 Tatar stations (378 pictures). For Tatar, 255 open words were added first
+so every stop has at least 14: Wiktionary (kaikki) nouns and adjectives whose gloss matches the gloss of their Bashkir twin
+(Apertium tat-bak), written as Tatar Vault noun notes and placed in the station's `vocab` (or `tools/tatar_study_stations.json`).
+All of them were already recorded. For Turkish, 244 open words were added (all 61 stations now 14): Wiktionary (kaikki)
+nouns and adjectives whose gloss matches an English translation listed with them in ru.wiktionary's translation tables
+(two independent dictionaries), written as Türkiye Vault word notes and recorded with the offline Turkish voice; 427 pictures.
 
 ## 🦅 Perches: places within a locus (seven zoom rooms)
 

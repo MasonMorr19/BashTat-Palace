@@ -5,7 +5,7 @@ key: "Troy"
 display_name: "Truva – Troy, the story city"
 symbol: "🐴"
 short: "Story words and the past: legends, heroes, ruins, museum, and a ceasefire."
-stations: [{"name": "The wooden horse", "display_name": "Tahta at – The wooden horse", "opening": "Bu bir efsane. (This is a legend.)", "closing": "Savaş bitti, ateşkes var. (The war is over; there is a ceasefire.)", "words": ["efsane", "hikâye", "tahta", "kahraman", "şair", "kral", "kraliçe", "tanrı", "savaş", "ateşkes"]}, {"name": "The ruins", "display_name": "Kalıntılar – The ruins", "opening": "Burada eski bir duvar var. (There is an old wall here.)", "closing": "Geçmiş müzede, gelecek bizde. (The past is in the museum; the future is with us.)", "words": ["eski", "yeni", "tarih", "duvar", "kazı", "kalıntı", "müze", "yüzyıl", "geçmiş", "gelecek"]}]
+stations: [{"name": "The wooden horse", "display_name": "Tahta at – The wooden horse", "opening": "Bu bir efsane. (This is a legend.)", "closing": "Savaş bitti, ateşkes var. (The war is over; there is a ceasefire.)", "words": ["efsane", "hikâye", "tahta", "kahraman", "şair", "kral", "kraliçe", "tanrı", "savaş", "ateşkes", "ejderha", "bahadır", "kahramanca", "ozan"]}, {"name": "The ruins", "display_name": "Kalıntılar – The ruins", "opening": "Burada eski bir duvar var. (There is an old wall here.)", "closing": "Geçmiş müzede, gelecek bizde. (The past is in the museum; the future is with us.)", "words": ["eski", "yeni", "tarih", "duvar", "kazı", "kalıntı", "müze", "yüzyıl", "geçmiş", "gelecek", "devir", "dönem", "tarihçi", "arşiv"]}]
 tags: ["tr/locus"]
 ---
 
