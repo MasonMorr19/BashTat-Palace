@@ -199,6 +199,9 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
   stacked cards with full-width pictures, walk words sit two to a row, and buttons are at least 40 px tall on touch screens.
 - Hidden on the web copy only (owner's choice 2026-12-23): Eleven Pillars, Study files, Add word, Text hunt, Independence
   and Truth Unveiled (`HIDE` in `tools/build_artifact.py`). The PC app keeps every room.
+- For visitors (V_1.9): the web copy opens with a short 👋 welcome (what BashTat is, how to walk a place, live counts),
+  closed with one button and brought back from Settings. Settings there leaves out the PC picture and ▶ helper tools
+  (`window.BASHTAT_WEB`).
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,

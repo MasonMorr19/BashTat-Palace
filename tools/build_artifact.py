@@ -162,7 +162,7 @@ def index_html(version):
     s = s.replace('<h1 class="brand">🏰 БашТат · BashTat</h1>',
                   f'<h1 class="brand">🏰 БашТат · BashTat</h1>\n  <p class="small" id="version">Web copy {version}</p>')
     s = s.replace('<script src="data.js"></script>',
-                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
+                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_WEB = true; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
     return s
 
 
