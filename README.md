@@ -60,11 +60,11 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Different words in the walks | 616 | 906 | 1,038 | 308 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 0 |
 | Example sentences | 1,721 | 8,463 | 13,780 | 0 |
-| Voice clips | 9,411 | 25,648 | 5,953 | 633 |
+| Voice clips | 9,411 | 25,719 | 5,953 | 633 |
 | Pictures | 221 | 502 | 705 | 154 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 5,015 nodes, 10,885 links. **All together:** 41,645 voice clips and 1,582 pictures.
+**BashTat Net:** 5,015 nodes, 10,885 links. **All together:** 41,716 voice clips and 1,582 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind; the Russian Mind so far lives entirely in the shared walks.
@@ -556,7 +556,7 @@ Every 🔊 looks for a real recording of that exact text first. Only a text with
 
 **These are computer voices, not people.** They are good for rhythm and most sounds, and weaker on ң and ҙ (below).
 
-**Two house rules for every voice.** *Crisp endings:* a single word is spoken in beats (рәх-мәт), the line closes with a stop, and 0.3 s of silence follows, because these voices tend to swallow the last sound. *Russian voice:* single letters, Russian loanwords and texts with ц щ ё ъ are read by the Russian voice.
+**Three house rules for every voice.** *Crisp endings:* a single word is spoken in beats (рәх-мәт), the line closes with a stop, and 0.3 s of silence follows, because these voices tend to swallow the last sound. *Russian voice:* single letters, Russian loanwords and texts with ц щ ё ъ are read by the Russian voice. *Numbers in words:* these voices have no digits and skip them, so `tools/say_numbers.py` spells every number out first in the clip's own language: `1453 елда` becomes *мең дүрт йөз илле өченче елда* (a year is an ordinal), `10нан` becomes *уннан*, `8:30` becomes *сигез утыз*. Run a recorder with `--numbers` to redo clips made before this rule; `tests/test_say_numbers.py` fails if any clip still skips one.
 
 ### What is recorded (2026-12-23)
 
