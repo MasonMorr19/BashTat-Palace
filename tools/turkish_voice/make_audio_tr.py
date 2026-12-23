@@ -154,10 +154,11 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
     seen, texts = set(), []
     for t in out:
         t = tidy(t)
-        if t and len(t) <= 200 and not t.startswith("http") and key(t) not in seen:
+        if t and len(t) <= (400 if everything else 200) and not t.startswith("http") and key(t) not in seen:
             seen.add(key(t))
             texts.append(t)
-    return texts
+    # the user's order: sentences longer than 25 words are recorded last
+    return [x for x in texts if len(x.split()) <= 25] + [x for x in texts if len(x.split()) > 25]
 
 
 def save_index(index):
