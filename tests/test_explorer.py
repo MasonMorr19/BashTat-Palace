@@ -40,7 +40,8 @@ class Beats(unittest.TestCase):
             for w in p["wings"]:
                 for s in w["stations"]:
                     for x in s["words"]:
-                        self.assertEqual(x["beats"].replace("-", "").replace(" ", ""),
+                        # Russian cards show the stressed spelling (пусты́рь) in place of beats
+                        self.assertEqual(x["beats"].replace("\u0301", "").replace("-", "").replace(" ", ""),
                                          bx.norm(x["w"]).replace("-", "").replace(" ", ""), x["w"])
 
 

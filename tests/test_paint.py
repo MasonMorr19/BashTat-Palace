@@ -44,7 +44,9 @@ class TestPaint(unittest.TestCase):
         import paint_all
         from unittest import mock
         from PIL import Image
-        item = next(i for i in json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"] if i["palace"] == "russian")
+        items = json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"]
+        # --only matches part of an id, so take one that is not the start of another picture's id
+        item = next(i for i in items if i["palace"] == "russian" and sum(i["id"] in x["id"] for x in items) == 1)
         calls = []
 
         def redraw(img, prompt, seed, size):
