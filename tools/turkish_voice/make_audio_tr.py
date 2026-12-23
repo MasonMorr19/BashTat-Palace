@@ -116,7 +116,7 @@ def turkish_half(s: str) -> str:
     return norm(s).split(" – ")[0].strip()
 
 
-def collect(data: Path = DATA, everything: bool = False) -> list[str]:
+def collect(data: Path = DATA, everything: bool = False, sentences: bool = True) -> list[str]:
     out: list[str] = []
 
     def load(name):
@@ -150,7 +150,8 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
     if everything:
         out += [e["w"] for e in (load("lexicon.json") or {}).get("entries", [])]
         # the voice drops digits, so sentences with numbers stay with the browser voice
-        out += [x["t"] for x in (load("examples.json") or {}).get("sentences", []) if not re.search(r"\d", x["t"])]
+        if sentences:
+            out += [x["t"] for x in (load("examples.json") or {}).get("sentences", []) if not re.search(r"\d", x["t"])]
     seen, texts = set(), []
     for t in out:
         t = tidy(t)
@@ -204,9 +205,10 @@ def main(argv=None):
     ap.add_argument("--push", action="store_true", help="commit and push each chunk")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--all", action="store_true", help="also the open dictionary and example sentences")
+    ap.add_argument("--no-sentences", action="store_true", help="with --all: the dictionary only (sentences recorded elsewhere)")
     ap.add_argument("--no-crisp", action="store_true", help="turn off beats/stop/silence for endings")
     a = ap.parse_args(argv)
-    texts = collect(everything=a.all)
+    texts = collect(everything=a.all, sentences=not a.no_sentences)
     OUT.mkdir(parents=True, exist_ok=True)
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
