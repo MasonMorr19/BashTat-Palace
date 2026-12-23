@@ -22,6 +22,10 @@ Edges (a -> b, kind):
                              station's hand-kept theme (net/station_ocm.json), and say so in 'via'
   root    word -> root       hand-kept, sourced (net/roots.json)
   rel     ba word -> ba word BashkortNet relations (ISA, HAS_PART ...) from the Bashkir palace; 'rel' names the type
+  translation ru word -> ba/tt/tr word  the shared walks' four-language scenes
+  origin  word -> older word   Wiktionary etymologies (app/data/net/etymology.json, tools/etymology.py):
+                             Arabic (ar), Persian (fa), Ottoman (ota), Proto-Turkic (trk-pro) words behind
+                             our words, and loans between Russian and Bashkir/Tatar/Turkish; verified=False
 
 python3 tools/build_net.py           build
 python3 tools/build_net.py --check   fail if the files are not what the build would write
@@ -42,7 +46,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "data"
 PALACES = [("bashkir", "ba"), ("tatar", "tt"), ("turkish", "tr")]
-LANG_NAME = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "tl": "Tagalog"}
+LANG_NAME = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "tl": "Tagalog", "ru": "Russian"}
 OUT_JSON = ROOT / "net" / "bashtat_net.json"
 OUT_CYPHER = ROOT / "net" / "bashtat_net.cypher"
 OUT_HTML = ROOT / "web" / "net.html"
@@ -237,6 +241,32 @@ def build(root=ROOT):
                         edge(wid, perch, "perch", room=room["zoom"])
                         edge(ru, wid, "translation", via=en, source=nature_walk.ROUTES[scene["walk"]][0] + " · " + en)
 
+    # 5. word origins (Wiktionary etymologies, tools/etymology.py): Arabic, Persian, Ottoman and
+    # Proto-Turkic words behind our words, Russian loans into Bashkir and Tatar, Turkic loans into Russian.
+    # Kept when the word is in a palace, or when the origin joins words from two of our languages.
+    ety_file = data / "net" / "etymology.json"
+    if ety_file.exists():
+        ety = load(ety_file)
+        names = ety.get("names", {})
+        ours = {"ba", "tt", "tr", "ru"}
+        by_origin = defaultdict(set)
+        for r in ety["words"]:
+            for o in r["from"]:
+                by_origin[(o["lang"], key(o["w"]))].add(r["lang"])
+                if o["lang"] in ours:  # a loan from one of our languages joins that word too
+                    by_origin[(o["lang"], key(o["w"]))].add(o["lang"])
+        for r in ety["words"]:
+            wid = f"{r['lang']}:{key(r['w'])}"
+            in_palace = (nodes.get(wid) or {}).get("palace")
+            for o in r["from"]:
+                langs = by_origin[(o["lang"], key(o["w"]))]
+                if not in_palace and len(langs & ours) < 2:
+                    continue
+                word(r["lang"], r["w"])
+                oid = word(o["lang"], o["w"], o.get("gloss", ""))
+                nodes[oid].setdefault("lang_name", names.get(o["lang"], o["lang"]))
+                edge(wid, oid, "origin", how=o.get("how", ""), source="Wiktionary etymology", verified=False)
+
     nodes_out = sorted(nodes.values(), key=lambda n: n["id"])
     edges_out = sorted(edges, key=lambda e: (e["kind"], e["a"], e["b"], e.get("rel", "")))
     counts = defaultdict(int)
@@ -261,13 +291,14 @@ def cypher(g):
             return "true" if v else "false"
         return "'" + str(v).replace("\\", "\\\\").replace("'", "\\'") + "'"
 
-    label = {"word": "Word", "station": "Station", "locus": "Locus", "ocm": "Theme", "root": "Root"}
+    label = {"word": "Word", "station": "Station", "locus": "Locus", "ocm": "Theme", "root": "Root", "perch": "Perch"}
     out = ["// BashTat Net for Neo4j, made by tools/build_net.py. Paste into Neo4j Browser or run with cypher-shell.",
            "// The offline master is net/bashtat_net.json; this file is only a copy.",
            "CREATE CONSTRAINT node_id IF NOT EXISTS FOR (n:Node) REQUIRE n.id IS UNIQUE;"]
     for n in g["nodes"]:
         props = ", ".join(f"{k}: {lit(v)}" for k, v in n.items() if k != "id" and v not in ("", None))
-        out.append(f"MERGE (n:Node:{label.get(n['kind'], 'Node')} {{id: {lit(n['id'])}}})" + (f" SET n += {{{props}}};" if props else ";"))
+        lab = "Etymon" if n["kind"] == "word" and n.get("lang") not in ("ba", "tt", "tr", "ru", "tl") else label.get(n["kind"], "Node")
+        out.append(f"MERGE (n:Node:{lab} {{id: {lit(n['id'])}}})" + (f" SET n += {{{props}}};" if props else ";"))
     for e in g["edges"]:
         rel = (e.get("rel") or e["kind"]).upper().replace(" ", "_")
         props = ", ".join(f"{k}: {lit(v)}" for k, v in e.items() if k not in ("a", "b", "kind") and v not in ("", None))

@@ -41,7 +41,7 @@
 <script>
 const NET = /*NET_DATA*/null;
 const LANG = { ru: 'Russian', ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay' };
-const COLOR = { ru: '#89b5ff', ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', perch: '#e0c25f', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff' };
+const COLOR = { ru: '#89b5ff', ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', perch: '#e0c25f', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff', ar: '#4fd1e0', fa: '#c49bff', ota: '#f2a65a', 'trk-pro': '#c8c8c8', 'trk-oat': '#c8c8c8', chg: '#c8c8c8' };
 const EDGE = { translation: 'same scene meaning', twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', rel: 'BashkortNet relation' };
 const byId = new Map(NET.nodes.map((n) => [n.id, n]));
 const adj = new Map();
@@ -50,7 +50,7 @@ const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': 
 const colorOf = (n) => COLOR[n.kind === 'word' ? n.lang : n.kind] || '#ccc';
 const labelOf = (n) => n.kind === 'word' ? `${n.text}` : n.text;
 document.getElementById('stats').textContent = `${NET.counts.nodes} nodes · ${NET.counts.edges} links · OCM floor: ` + Object.entries(NET.counts.ocm_floor).map(([k, v]) => `${k} ${v}`).join(', ');
-document.getElementById('legend').innerHTML = Object.entries({ Bashkir: COLOR.ba, Tatar: COLOR.tt, Turkish: COLOR.tr, Russian: COLOR.ru, Tagalog: COLOR.tl, Station: COLOR.station, Perch: COLOR.perch, Locus: COLOR.locus, 'OCM theme': COLOR.ocm, Root: COLOR.root }).map(([k, c]) => `<span><i class="dot" style="background:${c}"></i>${k}</span>`).join('');
+document.getElementById('legend').innerHTML = Object.entries({ Bashkir: COLOR.ba, Tatar: COLOR.tt, Turkish: COLOR.tr, Russian: COLOR.ru, Tagalog: COLOR.tl, Arabic: COLOR.ar, Persian: COLOR.fa, Ottoman: COLOR.ota, 'Old Turkic': COLOR['trk-pro'], Station: COLOR.station, Perch: COLOR.perch, Locus: COLOR.locus, 'OCM theme': COLOR.ocm, Root: COLOR.root }).map(([k, c]) => `<span><i class="dot" style="background:${c}"></i>${k}</span>`).join('');
 
 function show(id) {
   const n = byId.get(id); if (!n) return;

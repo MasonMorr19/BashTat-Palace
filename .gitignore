@@ -22,5 +22,8 @@ corpus/private/
 app/data/*/texts_private.json
 hunt/
 
+# BashTat Net as an Obsidian vault (tools/net_obsidian.py) is made on the PC
+obsidian/
+
 # 🎶 Zır: private songs (textbook tracks) stay on this PC
 songs/private/

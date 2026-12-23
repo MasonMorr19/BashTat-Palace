@@ -64,7 +64,7 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Pictures | 221 | 502 | 705 | 154 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 5,015 nodes, 10,885 links. **All together:** 41,586 voice clips and 1,582 pictures.
+**BashTat Net:** 8,948 nodes, 14,921 links. **All together:** 41,586 voice clips and 1,582 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind; the Russian Mind so far lives entirely in the shared walks.
@@ -608,9 +608,34 @@ Working offline, the painter and useful models: [docs/offline-and-huggingface.md
 - Tatar–Bashkir and Turkish–Tatar **twins** from Apertium, always `verified: false`;
 - **OCM themes**, the shared floor. Of the palace words, 178 of 616 Bashkir, 748 of 905 Tatar and 858 of 1,038 Turkish have one. Bashkir themes come from the palace; Tatar and Turkish words inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which.
 - the BashkortNet relations (ISA, HAS_PART …);
+- the **Russian** words of the shared walks, each joined to its Bashkir, Tatar and Turkish word (edge `translation`);
+- **word origins** (edge `origin`, 4,036 links), from Wiktionary etymologies (kaikki.org, CC BY-SA 4.0), made by `python3 tools/etymology.py --src <folder with kaikki/>` into `app/data/net/etymology.json`. They are the **Arabic**, **Persian** and **Ottoman** words behind Bashkir, Tatar and Turkish words, the **Proto-Turkic** roots that make cousins of *баш*, *баш* and *baş* ("head"), Russian loans into Bashkir and Tatar (*автобус*), and Turkic loans into Russian. An origin is kept when its word is in a palace, or when it joins words from two of our languages, so each one is a bridge. It comes from one source, so it is always `verified: false` (shown as "unchecked");
 - **roots** shared across the Minds, hand-kept with sources in `net/roots.json`. The first is **S-L-M** (peace): *сәлам*, *сәләм*, *selam*, *selamet* and Tagalog *salamat*, with Malay *selam* ("dive") recorded as a false twin.
 
 In the app it sits at the top of **🕸️ BashkortNet / TatarNet / TürkNet Explorer**, with downloads for all three files. CI checks that the files match the palaces (`--check`), and `tests/test_net.py` checks the graph has no broken links, every twin is unverified and every inherited theme says where it came from. See `net/README.md`.
+
+### Neo4j, Obsidian or the viewer: which to use
+
+The same graph comes in three forms, because each is good at a different job.
+
+| | Good for | How |
+|---|---|---|
+| 🌐 `web/net.html` | a quick look: search a word, click through its neighbours | open the file, nothing to install |
+| 🔷 **Neo4j** (offline, Neo4j Desktop) | questions about the **whole** network: every word from one Arabic or Proto-Turkic root in four languages, the shortest path between two words, which stations hold the most borrowed words | paste `net/bashtat_net.cypher` into Neo4j Browser, then ask in Cypher (examples below) |
+| 🟣 **Obsidian** | **reading and writing**: one note per word, with backlinks, the local graph around a note, and your own notes beside the links | double-click `net_obsidian.bat` (or `python3 tools/net_obsidian.py`), then in Obsidian choose *Open folder as vault* on `obsidian/BashTat Net` |
+
+Neo4j is a database: it answers questions across thousands of links at once. Obsidian is a notebook whose links happen to form a graph: it is the best place to *think* about one word and write down what you notice, as in Diwa ng Tahanan's vault. The Obsidian copy is generated (git-ignored), with folders `Words/<Language>`, `Origins/<Language>`, `Places`, `Themes` and `Roots`, and tags such as `#lang/ar` and `#kind/origin`, so *Graph view › Groups* can colour Arabic, Persian or Proto-Turkic origins. Run it again after the Net grows: whatever you write under **## My notes** in a note is kept. `--only origins` makes a smaller vault of just the origin bridges, and `--only palace` just your palace words and what they touch.
+
+Some Neo4j questions to start with:
+
+```cypher
+// every word, in any Mind, that comes from one Arabic word (here صلوات, prayers)
+MATCH (w:Word)-[:ORIGIN]->(o:Etymon {id: 'ar:صلوات'}) RETURN w.lang, w.text;
+// the Proto-Turkic roots that join the most of our words
+MATCH (w:Word)-[:ORIGIN]->(o:Etymon {lang: 'trk-pro'}) RETURN o.text, o.gloss, count(w) AS n ORDER BY n DESC LIMIT 20;
+// how a Bashkir word reaches a Turkish one
+MATCH p = shortestPath((a:Node {id: 'ba:тыныслыҡ'})-[*..6]-(b:Node {id: 'tr:barış'})) RETURN p;
+```
 
 ### Tatar and Bashkir twins
 
