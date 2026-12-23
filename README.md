@@ -60,11 +60,11 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Different words in the walks | 616 | 906 | 1,038 | 539 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
 | Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
-| Voice clips | 9,441 | 25,619 | 60,296 | 882 |
+| Voice clips | 9,441 | 25,619 | 60,296 | 14,907 |
 | Pictures | 221 | 502 | 705 | 298 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,238 voice clips and 1,726 pictures.
+**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 110,263 voice clips and 1,726 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -556,7 +556,7 @@ Every 🔊 looks for a real recording of that exact text first. Only a text with
 | Bashkort | `facebook/mms-tts-bak` | `tools/bashkir_voice/rerecord_bak.py` |
 | Tatar | `facebook/mms-tts-tat` | `tools/tatar_voice/make_audio_tat.py` |
 | Turkish | `facebook/mms-tts-tur` | `tools/turkish_voice/make_audio_tr.py`; **everything is recorded (2026-12-23): the palace, all 46,317 open-dictionary words and all 13,780 example sentences**, 60,300 clips. Numbers are spelled out first, sentences longer than 25 words go last, and a number inside a word (H5N1) stays with the browser voice. Recording again: `record_turkish_batches.bat` (saves, commits and pushes every 600, goes on where it stopped); `--all --no-sentences` does the dictionary only, and `--all --from-end` the sentences from the back, so two machines can meet in the middle |
-| Russian | `facebook/mms-tts-rus` | `tools/nature_media.py` |
+| Russian | `facebook/mms-tts-rus` | `tools/nature_media.py` for the walk and book words; `tools/russian_voice/make_audio_rus.py` for the sentences. **All 14,027 example sentences are recorded (2026-12-23).** The voice picks the stress itself, so some words may be stressed wrongly; nobody has listened to them all. The dictionary words are not recorded yet |
 
 **These are computer voices, not people.** They are good for rhythm and most sounds, and weaker on ң and ҙ (below).
 
@@ -710,6 +710,7 @@ Turkish shows in a browser tab: double-click `turkish_captions.bat` (shortcut "B
 | `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
 | `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
 | `record_audio.bat` | Records every Bashkir and Tatar text that has no clip yet, offline, and carries on where it stopped (see Audio gaps below) |
+| `record_russian_batches.bat` | Records the Russian example sentences offline in a window with the time left, and commits and pushes to the current branch (never `main`) after every 600. Close it to pause, run it again to go on. `tools/russian_voice/spoken.tsv` holds the sentences with numbers, written out by hand; the voice chooses the stress itself and can be wrong |
 | `stop_recording.bat` | Pauses `record_audio.bat` at its next save point |
 | `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
 | `fix_letters.bat` | Fixes how the offline voices say ң (Tatar, Bashkir) and ҙ (Bashkir): a 10-minute listen test, your pick per letter, then an offline re-record of every clip with that letter (stop/resume safe). See "Fixing ң and ҙ" below |
