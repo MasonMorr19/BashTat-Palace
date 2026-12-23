@@ -5501,6 +5501,1070 @@
           "pic": "lookout"
         }
       ]
+    },
+    {
+      "id": "ufa_gostiny",
+      "locus": "locus_ufa",
+      "name": "Гостиный двор",
+      "en": "Gostiny Dvor, the old merchants' hall",
+      "kind": "market hall",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Built in stages from 1825 to the 1860s in the classical style, as arcaded trading rows around an inner courtyard.",
+        "Rebuilt as a shopping and cultural centre that opened in 1999; it stands on Verkhnetorgovaya Square in the old centre of Ufa."
+      ],
+      "sources": [
+        "https://znanierussia.ru/articles/Гостиный_двор_(Уфа)",
+        "https://ermakvagus.com/Europe/Russia/ufa-gostinu.html"
+      ],
+      "unsure": "the old merchants and the brick close-up are our picture, not a fact",
+      "rooms": [
+        {
+          "zoom": "eagle",
+          "words": [
+            "ҡала",
+            "майҙан",
+            "бина"
+          ],
+          "imago": "a long white two-storey building with arches all around, on a wide square in the centre of Ufa",
+          "statue": "a golden eagle above the square",
+          "action": "it glides once around the courtyard",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ҡала",
+          "words_en": [
+            {
+              "w": "ҡала",
+              "en": "city",
+              "src": "palace"
+            },
+            {
+              "w": "майҙан",
+              "en": "square, plaza",
+              "src": "palace"
+            },
+            {
+              "w": "бина",
+              "en": "building",
+              "src": "smol"
+            }
+          ],
+          "en": "city",
+          "sentence": "Был — Гостиный двор.",
+          "sentence_en": "This is Gostiny Dvor, the old merchants' hall.",
+          "sentences": [
+            {
+              "t": "Был — Гостиный двор.",
+              "en": "This is Gostiny Dvor, the old merchants' hall.",
+              "src": "pattern"
+            },
+            {
+              "t": "Беҙ матур ҡалала йәшәйбеҙ.",
+              "en": "We live in a beautiful city.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/8203741"
+            }
+          ],
+          "avoid": [
+            "Бинала хаж ҡылыр алдынан изге ҡалаға килгән бик күп хаж ҡылыусы урынлашҡан булған."
+          ]
+        },
+        {
+          "zoom": "gate",
+          "words": [
+            "ишек",
+            "бағана",
+            "кеше"
+          ],
+          "imago": "a tall arched doorway between white columns, people walking in",
+          "statue": "a family with shopping bags",
+          "action": "they step through the arch out of the snow",
+          "room": "Инеү",
+          "room_en": "Gate",
+          "stair": "II · To Live",
+          "pic": "gate",
+          "word": "ишек",
+          "words_en": [
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "wiktionary"
+            },
+            {
+              "w": "бағана",
+              "en": "column",
+              "src": "smol"
+            },
+            {
+              "w": "кеше",
+              "en": "man",
+              "src": "smol"
+            }
+          ],
+          "en": "door",
+          "sentence": "Бында ишек, бағана һәм кеше бар.",
+          "sentence_en": "Here you find: door, column and man.",
+          "sentences": [
+            {
+              "t": "Бында ишек, бағана һәм кеше бар.",
+              "en": "Here you find: door, column and man.",
+              "src": "pattern"
+            },
+            {
+              "t": "Миңә булышлыҡ итергә әҙер торған кешеләр булыуына мин шат.",
+              "en": "I am happy that there are people willing to support me.",
+              "src": "flores",
+              "url": ""
+            }
+          ],
+          "avoid": [
+            "Кешенең ҡулы табанынан ҡыҫҡараҡ, фалангалары турараҡ.",
+            "Старк кешеләре Колонистарҙың позицияһының төньяғында ҡойма буйлап урынлаша."
+          ]
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "магазин",
+            "тәҙрә",
+            "урам"
+          ],
+          "imago": "a long gallery of shop windows under round arches, lit warm yellow",
+          "statue": "a girl in a red coat",
+          "action": "she stops at a shop window",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "магазин",
+          "words_en": [
+            {
+              "w": "магазин",
+              "en": "shop",
+              "src": "palace"
+            },
+            {
+              "w": "тәҙрә",
+              "en": "window",
+              "src": "smol"
+            },
+            {
+              "w": "урам",
+              "en": "street",
+              "src": "palace"
+            }
+          ],
+          "en": "shop",
+          "sentence": "Бында магазин, тәҙрә һәм урам бар.",
+          "sentence_en": "Here you find: shop, window and street.",
+          "sentences": [
+            {
+              "t": "Бында магазин, тәҙрә һәм урам бар.",
+              "en": "Here you find: shop, window and street.",
+              "src": "pattern"
+            },
+            {
+              "t": "Магазин сәғәт нисәлә ябыла?",
+              "en": "What time does the store close?",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/14125470"
+            }
+          ]
+        },
+        {
+          "zoom": "heart",
+          "words": [
+            "аҡса",
+            "һатыусы",
+            "тауар"
+          ],
+          "imago": "an old merchant's stall with bolts of cloth, honey jars and copper pots",
+          "statue": "a merchant in a long coat",
+          "action": "he counts coins into a buyer's hand",
+          "room": "Үҙәк",
+          "room_en": "Heart",
+          "stair": "IV · To Imagine",
+          "pic": "heart",
+          "word": "аҡса",
+          "words_en": [
+            {
+              "w": "аҡса",
+              "en": "money",
+              "src": "smol"
+            },
+            {
+              "w": "һатыусы",
+              "en": "vendor",
+              "src": "smol"
+            },
+            {
+              "w": "тауар",
+              "en": "commodity",
+              "src": "smol"
+            }
+          ],
+          "en": "money",
+          "sentence": "Бында аҡса, һатыусы һәм тауар бар.",
+          "sentence_en": "Here you find: money, vendor and commodity.",
+          "sentences": [
+            {
+              "t": "Бында аҡса, һатыусы һәм тауар бар.",
+              "en": "Here you find: money, vendor and commodity.",
+              "src": "pattern"
+            },
+            {
+              "t": "Уның аҡсаһы юҡ, ти.",
+              "en": "She had no money.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3835532"
+            }
+          ]
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "кирбес",
+            "ҡул",
+            "тарих"
+          ],
+          "imago": "an old red brick in the wall, worn smooth by two hundred years",
+          "statue": "a hand",
+          "action": "it touches the warm brick",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V · To Reason",
+          "pic": "close",
+          "word": "кирбес",
+          "words_en": [
+            {
+              "w": "кирбес",
+              "en": "brick",
+              "src": "smol"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "тарих",
+              "en": "history",
+              "src": "palace"
+            }
+          ],
+          "en": "brick",
+          "sentence": "Бында кирбес, ҡул һәм тарих бар.",
+          "sentence_en": "Here you find: brick, hand and history.",
+          "sentences": [
+            {
+              "t": "Бында кирбес, ҡул һәм тарих бар.",
+              "en": "Here you find: brick, hand and history.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "тауыш",
+            "аҙым",
+            "һөйләшеү"
+          ],
+          "imago": "footsteps and voices echo under the stone arches",
+          "statue": "two friends",
+          "action": "they talk and laugh as they walk",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "тауыш",
+          "words_en": [
+            {
+              "w": "тауыш",
+              "en": "sound",
+              "src": "smol"
+            },
+            {
+              "w": "аҙым",
+              "en": "step",
+              "src": "smol"
+            },
+            {
+              "w": "һөйләшеү",
+              "en": "chat",
+              "src": "smol"
+            }
+          ],
+          "en": "sound",
+          "sentence": "Бында тауыш, аҙым һәм һөйләшеү бар.",
+          "sentence_en": "Here you find: sound, step and chat.",
+          "sentences": [
+            {
+              "t": "Бында тауыш, аҙым һәм һөйләшеү бар.",
+              "en": "Here you find: sound, step and chat.",
+              "src": "pattern"
+            },
+            {
+              "t": "Аккордеонда тауышты өҫтәү өсөн һеҙ ныҡ баҫып сильфон йә тиҙлек ҡулланаһығыҙ.",
+              "en": "On the accordion, to get extra volume, you use the bellows with more pressure or speed.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "zoom": "lookout",
+          "words": [
+            "кис",
+            "ут",
+            "тыныслыҡ"
+          ],
+          "imago": "evening on the square, the arches glowing with lamps, snow falling softly",
+          "statue": "an old man on a bench",
+          "action": "he looks at the lights in peace",
+          "room": "Күренеш",
+          "room_en": "Lookout",
+          "stair": "VII · To Intend",
+          "pic": "lookout",
+          "word": "кис",
+          "words_en": [
+            {
+              "w": "кис",
+              "en": "evening",
+              "src": "palace"
+            },
+            {
+              "w": "ут",
+              "en": "fire",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
+            }
+          ],
+          "en": "evening",
+          "sentence": "Бында кис, ут һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: evening, fire and peace.",
+          "sentences": [
+            {
+              "t": "Бында кис, ут һәм тыныслыҡ бар.",
+              "en": "Here you find: evening, fire and peace.",
+              "src": "pattern"
+            },
+            {
+              "t": "Хәйерле кис!",
+              "en": "Goodnight!",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/2839371"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bizhbulyak_habantuy",
+      "locus": "locus_bizhbulyak",
+      "name": "Һабантуй",
+      "en": "Bashkir Sabantuy, the plough feast",
+      "kind": "festival",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Bashkirs call the summer feast Һабантуй, 'the plough feast'; it is held in June, village by village.",
+        "Its main contest is көрәш, wrestling with towels, and the winner is named the batyr."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabantuy",
+        "https://eng.bashinform.ru/news/culture/2017-06-19/resort-sabantuy-in-bashkiria-featured-national-brands-kuresh-bishbarmak-and-kubair-1705783"
+      ],
+      "unsure": "the June dates and the egg-and-spoon race: one source (Wikipedia); placed at the hearth locus by us",
+      "rooms": [
+        {
+          "zoom": "eagle",
+          "words": [
+            "ялан",
+            "ауыл",
+            "халыҡ"
+          ],
+          "imago": "a green meadow beside a village, crowds, flags and a wooden pole in the middle",
+          "statue": "a golden eagle high in the summer sky",
+          "action": "it circles over the crowd",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ялан",
+          "words_en": [
+            {
+              "w": "ялан",
+              "en": "field",
+              "src": "smol"
+            },
+            {
+              "w": "ауыл",
+              "en": "village",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "халыҡ",
+              "en": "people/nation",
+              "src": "palace"
+            }
+          ],
+          "en": "field",
+          "sentence": "Был — Һабантуй.",
+          "sentence_en": "This is Bashkir Sabantuy, the plough feast.",
+          "sentences": [
+            {
+              "t": "Был — Һабантуй.",
+              "en": "This is Bashkir Sabantuy, the plough feast.",
+              "src": "pattern"
+            },
+            {
+              "t": "Минең өйөм ошо ауылда.",
+              "en": "My house is in this village.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12073319"
+            }
+          ]
+        },
+        {
+          "zoom": "gate",
+          "words": [
+            "байраҡ",
+            "ҡапҡа",
+            "байрам"
+          ],
+          "imago": "a gate of birch branches with bright holiday flags at the edge of the meadow",
+          "statue": "children in embroidered caps",
+          "action": "they run through the gate",
+          "room": "Инеү",
+          "room_en": "Gate",
+          "stair": "II · To Live",
+          "pic": "gate",
+          "word": "байраҡ",
+          "words_en": [
+            {
+              "w": "байраҡ",
+              "en": "flag, banner",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡапҡа",
+              "en": "gate",
+              "src": "smol"
+            },
+            {
+              "w": "байрам",
+              "en": "holiday, festival",
+              "src": "palace"
+            }
+          ],
+          "en": "flag, banner",
+          "sentence": "Бында байраҡ, ҡапҡа һәм байрам бар.",
+          "sentence_en": "Here you find: flag, gate and holiday.",
+          "sentences": [
+            {
+              "t": "Бында байраҡ, ҡапҡа һәм байрам бар.",
+              "en": "Here you find: flag, gate and holiday.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Кешеләр илаһтарға ҡорбандар килтергән, ә ҡаһиндар илаһтарҙың ихтыяждарын тантана һәм байрамдар менән ҡәнәғәтләндерергә тырышҡан."
+          ]
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "ат",
+            "ярыш",
+            "юл"
+          ],
+          "imago": "horses racing along a dirt track beside the meadow",
+          "statue": "a young rider",
+          "action": "he leans forward on his galloping horse",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "ат",
+          "words_en": [
+            {
+              "w": "ат",
+              "en": "horse",
+              "src": "palace"
+            },
+            {
+              "w": "ярыш",
+              "en": "competition",
+              "src": "smol"
+            },
+            {
+              "w": "юл",
+              "en": "road",
+              "src": "palace"
+            }
+          ],
+          "en": "horse",
+          "sentence": "Бында ат, ярыш һәм юл бар.",
+          "sentence_en": "Here you find: horse, competition and road.",
+          "sentences": [
+            {
+              "t": "Бында ат, ярыш һәм юл бар.",
+              "en": "Here you find: horse, competition and road.",
+              "src": "pattern"
+            },
+            {
+              "t": "Том ярышты еңде.",
+              "en": "Tom won the race.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/11490957"
+            }
+          ]
+        },
+        {
+          "zoom": "heart",
+          "words": [
+            "көрәш",
+            "батыр",
+            "таҫтамал"
+          ],
+          "imago": "two wrestlers in a ring of grass, towels wrapped around each other's waists",
+          "statue": "the strongest wrestler",
+          "action": "he lifts his rival off the ground",
+          "room": "Үҙәк",
+          "room_en": "Heart",
+          "stair": "IV · To Imagine",
+          "pic": "heart",
+          "word": "көрәш",
+          "words_en": [
+            {
+              "w": "көрәш",
+              "en": "wrestling (traditional Bashkir/Turkic)",
+              "src": "palace"
+            },
+            {
+              "w": "батыр",
+              "en": "hero/warrior",
+              "src": "palace"
+            },
+            {
+              "w": "таҫтамал",
+              "en": "towel",
+              "src": "smol"
+            }
+          ],
+          "en": "wrestling (traditional Bashkir/Turkic)",
+          "sentence": "Бында көрәш, батыр һәм таҫтамал бар.",
+          "sentence_en": "Here you find: wrestling, hero and towel.",
+          "sentences": [
+            {
+              "t": "Бында көрәш, батыр һәм таҫтамал бар.",
+              "en": "Here you find: wrestling, hero and towel.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Көрәшсе хезмәттәштәре лә Лунаға хөрмәт күрһәттеләр."
+          ]
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "ҡалаҡ",
+            "йомортҡа",
+            "ауыҙ"
+          ],
+          "imago": "a wooden spoon with an egg on it, held in a child's mouth",
+          "statue": "a girl",
+          "action": "she walks slowly so the egg does not fall",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V · To Reason",
+          "pic": "close",
+          "word": "ҡалаҡ",
+          "words_en": [
+            {
+              "w": "ҡалаҡ",
+              "en": "spoon",
+              "src": "smol"
+            },
+            {
+              "w": "йомортҡа",
+              "en": "egg",
+              "src": "smol"
+            },
+            {
+              "w": "ауыҙ",
+              "en": "mouth",
+              "src": "smol"
+            }
+          ],
+          "en": "spoon",
+          "sentence": "Бында ҡалаҡ, йомортҡа һәм ауыҙ бар.",
+          "sentence_en": "Here you find: spoon, egg and mouth.",
+          "sentences": [
+            {
+              "t": "Бында ҡалаҡ, йомортҡа һәм ауыҙ бар.",
+              "en": "Here you find: spoon, egg and mouth.",
+              "src": "pattern"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡурай",
+            "йыр",
+            "бейеү"
+          ],
+          "imago": "a kurai player and singers on a small wooden stage",
+          "statue": "dancers in Bashkir dress",
+          "action": "they dance to the song",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡурай",
+          "words_en": [
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "йыр",
+              "en": "song",
+              "src": "palace"
+            },
+            {
+              "w": "бейеү",
+              "en": "dance",
+              "src": "palace"
+            }
+          ],
+          "en": "kurai (Bashkir flute)",
+          "sentence": "Бында ҡурай, йыр һәм бейеү бар.",
+          "sentence_en": "Here you find: kurai, song and dance.",
+          "sentences": [
+            {
+              "t": "Бында ҡурай, йыр һәм бейеү бар.",
+              "en": "Here you find: kurai, song and dance.",
+              "src": "pattern"
+            }
+          ]
+        },
+        {
+          "zoom": "lookout",
+          "words": [
+            "ҡымыҙ",
+            "аш",
+            "тыныслыҡ"
+          ],
+          "imago": "long tables on the grass with bowls of kumis and plates of food at sunset",
+          "statue": "families",
+          "action": "they sit together and share food in peace",
+          "room": "Күренеш",
+          "room_en": "Lookout",
+          "stair": "VII · To Intend",
+          "pic": "lookout",
+          "word": "ҡымыҙ",
+          "words_en": [
+            {
+              "w": "ҡымыҙ",
+              "en": "kumys (fermented mare's milk)",
+              "src": "palace"
+            },
+            {
+              "w": "аш",
+              "en": "food, meal",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
+            }
+          ],
+          "en": "kumys (fermented mare's milk)",
+          "sentence": "Бында ҡымыҙ, аш һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: kumys, food and peace.",
+          "sentences": [
+            {
+              "t": "Бында ҡымыҙ, аш һәм тыныслыҡ бар.",
+              "en": "Here you find: kumys, food and peace.",
+              "src": "pattern"
+            },
+            {
+              "t": "Хангиҙы традицион ҡыҙҙырылған киске аш әҙерләү өсөн йыш ҡулланалар.",
+              "en": "The hangi is often used to cook a traditional roast style dinner.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bizhbulyak_umarta",
+      "locus": "locus_bizhbulyak",
+      "name": "Умарталыҡ",
+      "en": "A Bashkir apiary and honey house",
+      "kind": "apiary",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Bashkortostan is one of Russia's biggest honey makers: about 6,000 tonnes in 2023, around a tenth of the country's honey."
+      ],
+      "sources": [
+        "https://eng.bashinform.ru/news/economy/2024-01-15/bashkiria-leads-russia-in-honey-production-3603921"
+      ],
+      "unsure": "honey figures: one source (Bashinform 2024); an apiary in general, placed at the hearth locus by us",
+      "rooms": [
+        {
+          "zoom": "eagle",
+          "words": [
+            "урман",
+            "йүкә",
+            "ялан"
+          ],
+          "imago": "rows of small wooden beehives at the edge of a linden forest, a flowering meadow around them",
+          "statue": "a golden eagle over the treetops",
+          "action": "it hovers above the hives",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "урман",
+          "words_en": [
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            },
+            {
+              "w": "йүкә",
+              "en": "lime tree, linden (tree or flower).",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ялан",
+              "en": "field",
+              "src": "smol"
+            }
+          ],
+          "en": "forest",
+          "sentence": "Был — Умарталыҡ.",
+          "sentence_en": "This is a Bashkir apiary and honey house.",
+          "sentences": [
+            {
+              "t": "Был — Умарталыҡ.",
+              "en": "This is a Bashkir apiary and honey house.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Ҡәнғән ерендә ҙур урмандар булмаған, шуға күрә ағас үтә ҡиммәт булған.",
+            "Был резонанста магнит яланы һәм радиотулҡындар атомдарҙы кескәй генә радиосигнал ебәрергә мәжбүр итә.",
+            "Боҙло һәм ҡарлы юлдарҙа ышҡылыу аҙ, һәм һеҙ яланғас асфальтта йөрөгән һымаҡ бара алмайһығыҙ.",
+            "Әгәр ҙә һеҙ тропик урманда йөрөп килергә уйлаһағыҙ, айырыуса йәйгеһен, һеҙгә серәкәйҙәрҙән һаҡланырға кәрәк."
+          ]
+        },
+        {
+          "zoom": "gate",
+          "words": [
+            "ҡапҡа",
+            "умартасы",
+            "битлек"
+          ],
+          "imago": "a wooden gate to the apiary, a beekeeper in a hat with a net veil",
+          "statue": "the beekeeper",
+          "action": "he opens the gate and waves you in",
+          "room": "Инеү",
+          "room_en": "Gate",
+          "stair": "II · To Live",
+          "pic": "gate",
+          "word": "ҡапҡа",
+          "words_en": [
+            {
+              "w": "ҡапҡа",
+              "en": "gate",
+              "src": "smol"
+            },
+            {
+              "w": "умартасы",
+              "en": "beekeeper",
+              "src": "palace"
+            },
+            {
+              "w": "битлек",
+              "en": "mask",
+              "src": "smol"
+            }
+          ],
+          "en": "gate",
+          "sentence": "Бында ҡапҡа, умартасы һәм битлек бар.",
+          "sentence_en": "Here you find: gate, beekeeper and mask.",
+          "sentences": [
+            {
+              "t": "Бында ҡапҡа, умартасы һәм битлек бар.",
+              "en": "Here you find: gate, beekeeper and mask.",
+              "src": "pattern"
+            }
+          ]
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "умарта",
+            "сәскә",
+            "ҡорт"
+          ],
+          "imago": "a grass path between painted beehives and flowers",
+          "statue": "bees",
+          "action": "they fly from the flowers into the hive",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "умарта",
+          "words_en": [
+            {
+              "w": "умарта",
+              "en": "hive, beehive",
+              "src": "wiktionary"
+            },
+            {
+              "w": "сәскә",
+              "en": "flower",
+              "src": "palace"
+            },
+            {
+              "w": "ҡорт",
+              "en": "bee",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "hive, beehive",
+          "sentence": "Бында умарта, сәскә һәм ҡорт бар.",
+          "sentence_en": "Here you find: hive, flower and bee.",
+          "sentences": [
+            {
+              "t": "Бында умарта, сәскә һәм ҡорт бар.",
+              "en": "Here you find: hive, flower and bee.",
+              "src": "pattern"
+            },
+            {
+              "t": "Балалар — тормошобоҙҙоң сәскәләре.",
+              "en": "Children are the flowers of our lives.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3154226"
+            }
+          ]
+        },
+        {
+          "zoom": "heart",
+          "words": [
+            "бал",
+            "һауыт",
+            "ҡашыҡ"
+          ],
+          "imago": "a frame of golden honeycomb dripping honey into a clay bowl",
+          "statue": "the beekeeper",
+          "action": "he holds out a spoon of fresh honey",
+          "room": "Үҙәк",
+          "room_en": "Heart",
+          "stair": "IV · To Imagine",
+          "pic": "heart",
+          "word": "бал",
+          "words_en": [
+            {
+              "w": "бал",
+              "en": "honey",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "һауыт",
+              "en": "vessel, a container for liquid or gas",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡашыҡ",
+              "en": "spoon",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "honey",
+          "sentence": "Бында бал, һауыт һәм ҡашыҡ бар.",
+          "sentence_en": "Here you find: honey, vessel and spoon.",
+          "sentences": [
+            {
+              "t": "Бында бал, һауыт һәм ҡашыҡ бар.",
+              "en": "Here you find: honey, vessel and spoon.",
+              "src": "pattern"
+            }
+          ]
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "балауыҙ",
+            "бармаҡ",
+            "күҙәнәк"
+          ],
+          "imago": "a honeycomb close up, six-sided wax cells full of honey",
+          "statue": "a finger",
+          "action": "it presses the soft wax",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V · To Reason",
+          "pic": "close",
+          "word": "балауыҙ",
+          "words_en": [
+            {
+              "w": "балауыҙ",
+              "en": "wax",
+              "src": "wiktionary"
+            },
+            {
+              "w": "бармаҡ",
+              "en": "finger",
+              "src": "smol"
+            },
+            {
+              "w": "күҙәнәк",
+              "en": "cell",
+              "src": "smol"
+            }
+          ],
+          "en": "wax",
+          "sentence": "Бында балауыҙ, бармаҡ һәм күҙәнәк бар.",
+          "sentence_en": "Here you find: wax, finger and cell.",
+          "sentences": [
+            {
+              "t": "Бында балауыҙ, бармаҡ һәм күҙәнәк бар.",
+              "en": "Here you find: wax, finger and cell.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Күҙәнәк – ул тере (йәндең) организмдың иң кескәй структур һәм функциональ өлөшө."
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡорт",
+            "ҡанат",
+            "ел"
+          ],
+          "imago": "the hum of thousands of bee wings in the warm air",
+          "statue": "a child with closed eyes",
+          "action": "she listens to the buzzing",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡорт",
+          "words_en": [
+            {
+              "w": "ҡорт",
+              "en": "bee",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "ҡанат",
+              "en": "wing",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ел",
+              "en": "wind",
+              "src": "palace"
+            }
+          ],
+          "en": "bee",
+          "sentence": "Бында ҡорт, ҡанат һәм ел бар.",
+          "sentence_en": "Here you find: bee, wing and wind.",
+          "sentences": [
+            {
+              "t": "Бында ҡорт, ҡанат һәм ел бар.",
+              "en": "Here you find: bee, wing and wind.",
+              "src": "pattern"
+            },
+            {
+              "t": "Күпселек бөжәктәр ҡанаттарын арҡа буйлап йыйып һалыу һәләтенә эйә.",
+              "en": "Most insects have the advantage of being able to fold their wings back along the body.",
+              "src": "flores",
+              "url": ""
+            }
+          ],
+          "avoid": [
+            "Мэри - китап ҡорто."
+          ]
+        },
+        {
+          "zoom": "lookout",
+          "words": [
+            "сәй",
+            "бал",
+            "тыныслыҡ"
+          ],
+          "imago": "a table under a linden tree with tea, honey and bread, evening sun",
+          "statue": "the beekeeper's family",
+          "action": "they drink tea with honey in peace",
+          "room": "Күренеш",
+          "room_en": "Lookout",
+          "stair": "VII · To Intend",
+          "pic": "lookout",
+          "word": "сәй",
+          "words_en": [
+            {
+              "w": "сәй",
+              "en": "tea",
+              "src": "palace"
+            },
+            {
+              "w": "бал",
+              "en": "honey",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
+            }
+          ],
+          "en": "tea",
+          "sentence": "Бында сәй, бал һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: tea, honey and peace.",
+          "sentences": [
+            {
+              "t": "Бында сәй, бал һәм тыныслыҡ бар.",
+              "en": "Here you find: tea, honey and peace.",
+              "src": "pattern"
+            },
+            {
+              "t": "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.",
+              "en": "England had experienced a long period of peace after the reconquest of the Danelaw.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
