@@ -47,6 +47,8 @@ class RecordBatches(unittest.TestCase):
                 (out / "b.part").write_bytes(b"x")
                 R.save({"a": {"text": "a"}})
                 self.assertEqual(R.commit(1, 2, push=False), "committed")
+                subject = subprocess.run(["git", "log", "-1", "--format=%s"], cwd=d, capture_output=True, text=True).stdout
+                self.assertIn("[skip ci]", subject)
                 self.assertEqual(R.commit(1, 2, push=False), "nothing new to commit")
                 files = subprocess.run(["git", "ls-files"], cwd=d, capture_output=True, text=True).stdout.split()
             self.assertEqual(sorted(files), ["palaces/turkish/audio_tr/a.mp3", "palaces/turkish/audio_tr/index.json"])

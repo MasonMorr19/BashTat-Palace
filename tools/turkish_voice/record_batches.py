@@ -158,7 +158,9 @@ def commit(n: int, total: int, push: bool) -> str:
     git("add", "--", f"{folder}/*.mp3", f"{folder}/index.json")
     if git("diff", "--cached", "--quiet").returncode == 0:
         return "nothing new to commit"
-    c = git("commit", "-q", "-m", f"Turkish sentence clips: {n:,} of {total:,}\n\n"
+    # "[skip ci]": half-way through, the built app data cannot match the clips yet, so GitHub's tests would only
+    # fail. The last commit of the branch is made by hand after a rebuild, without this mark, and is tested in full.
+    c = git("commit", "-q", "-m", f"Turkish sentence clips: {n:,} of {total:,} [skip ci]\n\n"
             "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     if c.returncode:
         return "COMMIT FAILED: " + (c.stderr or c.stdout).strip()[-300:]
