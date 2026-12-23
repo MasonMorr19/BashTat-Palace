@@ -1,10 +1,11 @@
-"""Bring OPEN dictionary entries and example sentences into BashTat (Bashkir, Tatar and Turkish).
+"""Bring OPEN dictionary entries and example sentences into BashTat (Bashkir, Tatar, Turkish and Russian).
 
 Runs on the laptop (huggingface.co, tatoeba.org and kaikki.org are reachable there, not from
 the cloud). Download the sources into one folder OUTSIDE the repo, then:
 
     python tools/import_open.py --src ..\\open_data          # writes app/data/<palace>/lexicon.json, examples.json
     python tools/import_open.py --src ..\\open_data --check  # fails if the files would change
+    python tools/import_open.py --src ..\\open_data --only russian   # one palace; the others stay as they are
 
 Only sources whose licence allows a public repo are read; each entry keeps its source and
 licence so the app can credit it:
@@ -13,6 +14,9 @@ licence so the app can credit it:
   open_data/kaikki/bashkir.jsonl     Wiktionary via kaikki.org, Bashkir words  (CC BY-SA 4.0)
   open_data/kaikki/tatar.jsonl       Wiktionary via kaikki.org, Tatar words    (CC BY-SA 4.0)
   open_data/kaikki/turkish.jsonl     Wiktionary via kaikki.org, Turkish words  (CC BY-SA 4.0)
+  open_data/kaikki/russian.jsonl     Wiktionary via kaikki.org, Russian words  (CC BY-SA 4.0, ~950 MB): headwords
+                                     with stress, aspect partner, gender and genitive, and Wiktionary's own
+                                     usage examples with English (they become Russian example sentences)
   open_data/tatoeba/bak_sentences.tsv, tat_sentences.tsv, tur_sentences.tsv, eng_sentences.tsv, links.csv
                                      Tatoeba sentences + English translations  (CC BY 2.0 FR)
   open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,tur_Latn,eng_Latn}.jsonl
@@ -35,8 +39,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "app" / "data"
 PALACES = {"bashkir": ("bak", "ba", "bashkir.jsonl"), "tatar": ("tat", "tt", "tatar.jsonl"),
-           "turkish": ("tur", "tr", "turkish.jsonl")}
-LANG = {"bashkir": "Bashkir", "tatar": "Tatar", "turkish": "Turkish"}
+           "turkish": ("tur", "tr", "turkish.jsonl"), "russian": ("rus", "ru", "russian.jsonl")}
+LANG = {"bashkir": "Bashkir", "tatar": "Tatar", "turkish": "Turkish", "russian": "Russian"}
 TURKISH_CAP = 12000        # Tatoeba has ~700k Turkish lines: keep the short ones with palace words first
 CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһҘҙҪҫҠҡҒғ]")
 LATIN = re.compile(r"[A-Za-z]")
@@ -60,8 +64,8 @@ SOURCES = {
     "flores": {"name": "FLORES+ (Open Language Data Initiative)", "licence": "CC BY-SA 4.0",
                "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus"},
 }
-FLORES = {"bashkir": "bak_Cyrl", "tatar": "tat_Cyrl", "turkish": "tur_Latn"}
-TWIN_OF = {"bashkir": "tatar", "tatar": "bashkir", "turkish": "tatar"}
+FLORES = {"bashkir": "bak_Cyrl", "tatar": "tat_Cyrl", "turkish": "tur_Latn", "russian": "rus_Cyrl"}
+TWIN_OF = {"bashkir": "tatar", "tatar": "bashkir", "turkish": "tatar", "russian": "tatar"}
 MAX_FLORES = 220           # FLORES lines are longer (encyclopedia and news style)
 # Peace first: FLORES+ holds news lines about killings, bombs and war. The palace keeps
 # the calm ones; a line whose English matches this list is left out.
@@ -123,6 +127,75 @@ def kaikki_lexicon(src: Path, fname: str, lang: str, palace: str = "") -> list[d
                     gl.append(norm(g))
         if w and script_ok(w, palace) and gl:
             out.append({"w": w, "en": "; ".join(gl[:3]), "pos": row.get("pos", ""), "src": "wiktionary"})
+    return out
+
+
+RU_POS = {"noun", "verb", "adj", "adv", "num", "pron", "intj", "phrase", "prep", "conj", "particle", "det",
+          "prep_phrase", "proverb"}
+RU_WORD = re.compile(r"^[А-Яа-яЁё\u0301 -]+$")
+# senses a learner's dictionary leaves out (the other palaces' sources hardly have them)
+RU_SKIP_TAGS = {"vulgar", "offensive", "derogatory", "slur", "ethnic", "obsolete", "archaic", "rare", "nonstandard"}
+GENDER = {"masculine": "m", "feminine": "f", "neuter": "n"}
+
+
+def russian_lexicon(src: Path, examples: list | None = None) -> list[dict]:
+    """Russian Wiktionary (kaikki.org, English glosses): lemmas only, not their inflected forms.
+    pos carries what a learner needs at a glance: stress, gender and genitive (nouns), aspect
+    and its partner (verbs), e.g. "verb · зна́ть · impf ⇄ узна́ть". Usage examples with English
+    are added to `examples` (if given) as Russian example sentences."""
+    f = src / "kaikki" / "russian.jsonl"
+    if not f.is_file():
+        print(f"  (no {f}: Russian Wiktionary skipped)")
+        return []
+    out = []
+    for row in read_jsonl(f):
+        if row.get("lang") not in (None, "Russian") or row.get("pos") not in RU_POS:
+            continue
+        w = norm(row.get("word", ""))
+        if not RU_WORD.match(w):
+            continue
+        senses = [s for s in row.get("senses", []) if s.get("glosses") and not s.get("form_of")
+                  and not ({"form-of", "alt-of"} | RU_SKIP_TAGS) & set(s.get("tags", []))]
+        if not senses:
+            continue
+        gl = []
+        for s in senses:
+            g = norm(s["glosses"][-1])
+            if g not in gl:
+                gl.append(g)
+        forms = row.get("forms", [])
+        def form(*tags):
+            for x in forms:
+                if set(tags) <= set(x.get("tags", [])) and "romanization" not in x.get("tags", []):
+                    return norm(x["form"]).replace("^*", "")
+            return ""
+        stress = form("canonical") or (form("infinitive") if row["pos"] == "verb" else "") or w
+        bits = [row["pos"], stress if stress != w else ""]
+        tags = set(t for x in forms if "canonical" in x.get("tags", []) for t in x["tags"])
+        if row["pos"] == "verb" and not tags & {"imperfective", "perfective"}:
+            tags |= set(t for x in forms if "infinitive" in x.get("tags", []) for t in x["tags"])
+        head = " ".join(h.get("expansion", "") for h in row.get("head_templates", []))
+        if row["pos"] == "noun":
+            g = next((GENDER[g] for g in GENDER if g in tags), "") or \
+                (re.search(r"\)\s+(m|f|n)\b", head) or [None, ""])[1]
+            bits += [g, ("gen. " + form("genitive")) if form("genitive") else ""]
+        if row["pos"] == "verb":
+            if "imperfective" in tags and "perfective" in tags:
+                bits.append("impf/pf")
+            elif "imperfective" in tags and form("perfective") not in ("", stress):
+                bits.append("impf ⇄ " + form("perfective"))
+            elif "perfective" in tags and form("imperfective") not in ("", stress):
+                bits.append("pf ⇄ " + form("imperfective"))
+            elif tags & {"imperfective", "perfective"}:
+                bits.append("impf" if "imperfective" in tags else "pf")
+        out.append({"w": w, "en": "; ".join(gl[:3]), "pos": " · ".join(b for b in bits if b), "src": "wiktionary"})
+        if examples is not None:
+            for s in senses:
+                for e in s.get("examples", []):
+                    t, en = norm(e.get("text", "")), norm(e.get("english") or e.get("translation") or "")
+                    # made-up usage examples only: quotations from books stay on Wiktionary
+                    if e.get("type") == "example" and en and len(t.split()) >= 4 and len(t) <= MAX_EXAMPLE and calm(en) and not LATIN.search(t):
+                        examples.append({"t": t, "en": en, "src": "wiktionary", "id": f"wikt-{w}", "url": ""})
     return out
 
 
@@ -197,17 +270,25 @@ def dedupe(rows: list[dict], key) -> list[dict]:
     return out
 
 
-def build(src: Path) -> dict[Path, str]:
+def build(src: Path, only: str = "") -> dict[Path, str]:
     files = {}
     for palace, (code, _iso, kfile) in PALACES.items():
+        if only and palace != only:
+            continue
         lang = LANG[palace]
-        lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang, palace)
+        wikt_ex = []
+        if palace == "russian":
+            lex = russian_lexicon(src, wikt_ex)
+        else:
+            lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang, palace)
         lex = dedupe(lex, lambda r: (r["w"].lower(), r["en"].lower()))
         lex.sort(key=lambda r: (r["w"].lower(), r["src"], r["en"]))
         ex = dedupe(tatoeba_examples(src, code, palace), lambda r: r["t"])
         if palace == "turkish":
             ex = turkish_pick(ex)
         ex.sort(key=lambda r: r["id"])
+        ex += dedupe(wikt_ex, lambda r: r["t"]) if not ex else [r for r in dedupe(wikt_ex, lambda r: r["t"])
+                                                               if r["t"] not in {x["t"] for x in ex}]
         ex += dedupe(flores_examples(src, palace), lambda r: r["t"])
         used = sorted({r["src"] for r in lex} | {r["src"] for r in ex})
         meta = {"about": f"Open {lang} entries and example sentences, made by tools/import_open.py. "
@@ -227,11 +308,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True, help="folder with the downloaded open sources")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--only", choices=sorted(PALACES), help="build one palace; leave the others' files as they are")
     a = ap.parse_args(argv)
     src = Path(a.src)
     if not src.is_dir():
         sys.exit(f"no folder {src}")
-    files = build(src)
+    files = build(src, a.only or "")
     if a.check:
         bad = [p for p, s in files.items() if not p.is_file() or p.read_text(encoding="utf-8") != s]
         if bad:

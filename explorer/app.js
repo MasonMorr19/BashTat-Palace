@@ -875,7 +875,7 @@
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + (S ? o.sentences.length.toLocaleString() + " example sentences · " + PER + " a page · type to search, or flip with ← →" :
-      (p.id === "russian" ? allWords(p).length + " recorded palace words" : o.entries.length.toLocaleString() + " open dictionary entries") + (q ? "" : " · type to search") +
+      (p.id === "russian" ? allWords(p).length + " recorded palace words · " : "") + o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
       (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
@@ -1677,7 +1677,7 @@
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","review","pook","net","journey","study","peace","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";

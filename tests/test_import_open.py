@@ -32,6 +32,13 @@ class ImportOpen(unittest.TestCase):
         self.assertEqual([(e["w"], e["en"]) for e in lex["entries"]], [("алма", "apple"), ("бару", "to go; to walk")])
         self.assertIn("CC BY-SA", lex["sources"]["wiktionary"]["licence"])
 
+    def test_russian_headwords_with_stress_gender_and_aspect(self):
+        lex = load(self.files, "russian", "lexicon.json")["entries"]
+        self.assertEqual([(e["w"], e["pos"]) for e in lex],
+                         [("знать", "verb · зна́ть · impf ⇄ узна́ть"), ("рука", "noun · рука́ · f · gen. руки́")])
+        ex = load(self.files, "russian", "examples.json")["sentences"]
+        self.assertEqual([x["t"] for x in ex], ["Дай мне ру́ку, пожа́луйста."])   # book quotations left out
+
     def test_tatoeba_examples_need_english_and_no_latin(self):
         ex = load(self.files, "tatar", "examples.json")["sentences"]
         self.assertEqual([x["t"] for x in ex if x["src"] == "tatoeba"], ["Мин өйдә.", "Рәхмәт!"])
