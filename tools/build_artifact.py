@@ -147,6 +147,12 @@ def pictures(out):
     return len(m)
 
 
+# rooms left off the web copy's sidebar (user's card 2026-12-23: "Web copy only"); the PC app keeps them all.
+# Add word, Text hunt and Study files need the PC; Eleven Pillars only explains the app; Truth Unveiled repeats
+# Golden Light; Independence is political text.
+HIDE = ["pillars", "study", "addword", "hunt", "indep", "truth"]
+
+
 def index_html(version):
     s = (EX / "index.html").read_text(encoding="utf-8")
     for tag in ("<title>БашТат · BashTat</title>", '<h1 class="brand">🏰 БашТат · BashTat</h1>', '<script src="data.js"></script>'):
@@ -156,7 +162,7 @@ def index_html(version):
     s = s.replace('<h1 class="brand">🏰 БашТат · BashTat</h1>',
                   f'<h1 class="brand">🏰 БашТат · BashTat</h1>\n  <p class="small" id="version">Web copy {version}</p>')
     s = s.replace('<script src="data.js"></script>',
-                  '<script>window.BASHTAT_CLIPROOT = "";</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
+                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
     return s
 
 
