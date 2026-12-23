@@ -537,7 +537,7 @@ Every 🔊 looks for a real recording of that exact text first. Only a text with
 |---|---|---|
 | Bashkort | `facebook/mms-tts-bak` | `tools/bashkir_voice/rerecord_bak.py` |
 | Tatar | `facebook/mms-tts-tat` | `tools/tatar_voice/make_audio_tat.py` |
-| Turkish | `facebook/mms-tts-tur` | `tools/turkish_voice/make_audio_tr.py` |
+| Turkish | `facebook/mms-tts-tur` | `tools/turkish_voice/make_audio_tr.py`; all 13,780 dictionary sentences: double-click `record_turkish_batches.bat` (saves, commits and pushes every 600, and goes on where it stopped) |
 | Russian | `facebook/mms-tts-rus` | `tools/nature_media.py` |
 
 **These are computer voices, not people.** They are good for rhythm and most sounds, and weaker on ң and ҙ (below).
