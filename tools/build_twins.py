@@ -35,7 +35,7 @@ SOURCE_TUR = {"name": "Apertium Turkish–Tatar dictionary (apertium-tur-tat)", 
 
 
 def text(side: str) -> str:
-    return " ".join(TAG.sub("", side).replace("<b/>", " ").split())
+    return " ".join(re.sub(r'\s*n="\w*"|/>', "", TAG.sub("", side).replace("<b/>", " ")).split())
 
 
 def pairs(dix: str) -> list[list[str]]:

@@ -964,6 +964,10 @@
     var seen = {}, own = (q || p.id === "russian") && !S ? allWords(p).filter(function (w) {
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
     var ent = S ? [] : q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
+    if (q) {  // the word itself first, then words that start with it, then the rest
+      var rank = function (e) { var w = String(e[0]).toLowerCase(); return w === q ? 0 : w.indexOf(q) === 0 ? 1 : w.indexOf(q) >= 0 ? 2 : 3; };
+      ent = ent.map(function (e, i) { return [rank(e), i, e]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
+    }
     var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
     var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
@@ -1095,6 +1099,81 @@
     state.awmsg = "Downloaded. Once import_words.bat has run, tap Clear this list."; render();
   }
 
+  // ---- 🎶 Zır: songs kept in songs/private/<palace>/ on this PC (textbook tracks and the like).
+  // Listed by tools/serve.py (GET /zir-list) and played from /zir/<palace>/<file>; never in the page, GitHub or the web copy.
+  var ZIR = null, ZKEY = "bashtat-zir", zOuts = null, zLoop = {};
+  function zSet() { try { return JSON.parse(localStorage.getItem(ZKEY)) || {}; } catch (e) { return {}; } }
+  function zSave(k, v) { var o = zSet(); o[k] = v; try { localStorage.setItem(ZKEY, JSON.stringify(o)); } catch (e) { /* private mode */ } }
+  function zApply(a) { // speed (the pitch stays) and where the sound goes
+    var o = zSet(); a.preservesPitch = true; a.playbackRate = +o.rate || 1;
+    var d = (zOuts || []).filter(function (x) { return x.label === o.out; })[0];
+    if (a.setSinkId) a.setSinkId(o.out && d ? d.deviceId : "").catch(function () { /* that output was unplugged */ });
+  }
+  function zFindOuts() { // the browser names the outputs only after you allow the microphone once; nothing is recorded
+    return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (m) {
+      m.getTracks().forEach(function (t) { t.stop(); });
+      return navigator.mediaDevices.enumerateDevices();
+    }).then(function (all) { zOuts = all.filter(function (x) { return x.kind === "audiooutput" && x.label; }); });
+  }
+  function zBar() {
+    var o = zSet(), canOut = "setSinkId" in HTMLMediaElement.prototype;
+    return '<div class="panel" id="zbar"><label>Speed <select id="zrate">' + [0.5, 0.6, 0.7, 0.8, 0.9, 1].map(function (v) {
+      return '<option value="' + v + '"' + (v === (+o.rate || 1) ? " selected" : "") + ">" + Math.round(v * 100) + "%</option>"; }).join("") + "</select></label> " +
+      (!canOut ? "" : zOuts ? '<label>Play through <select id="zout"><option value="">This PC\'s usual speakers</option>' + zOuts.filter(function (x) { return !/^(default|communications)$/.test(x.deviceId); }).map(function (x) {
+        return '<option' + (x.label === o.out ? " selected" : "") + ">" + esc(x.label) + "</option>"; }).join("") + "</select></label> "
+        : '<button class="pill" data-zouts="1">🎚️ Choose where it plays' + (o.out ? " (last time: " + esc(o.out) + ")" : "") + "</button> ") +
+      '<p class="meta" id="zmsg">To play a song straight into Ableton, choose CABLE Input here and CABLE Output in Ableton. How to: songs/README.md</p></div>';
+  }
+  document.addEventListener("play", function (e) { if (e.target.matches && e.target.matches("audio[data-zir]")) zApply(e.target); }, true);
+  document.addEventListener("timeupdate", function (e) {
+    var a = e.target, l = a.dataset && zLoop[a.dataset.zir];
+    if (l && l.b && !a.paused && (a.currentTime >= l.b || a.currentTime < l.a - 0.5)) a.currentTime = l.a;
+  }, true);
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "zrate") zSave("rate", +e.target.value);
+    else if (e.target.id === "zout") zSave("out", e.target.value);
+    else return;
+    document.querySelectorAll("audio[data-zir]").forEach(zApply);
+  });
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest("[data-zouts],[data-zloop]"), msg = document.getElementById("zmsg");
+    if (!t) return;
+    if (t.dataset.zouts) zFindOuts().then(render, function () { msg.textContent = "The browser needs one yes to the microphone question before it can name the outputs. Nothing is recorded."; });
+    else {
+      var box = t.closest(".panel"), a = box.querySelector("audio"), id = a.dataset.zir, l = zLoop[id] || { a: 0 };
+      if (t.dataset.zloop === "a") l = { a: a.currentTime };
+      else if (t.dataset.zloop === "b") l.b = a.currentTime > l.a + 0.3 ? a.currentTime : 0;
+      else l = null;
+      if (l) zLoop[id] = l; else delete zLoop[id];
+      box.querySelector(".zl").textContent = !l ? "" : l.b ? "🔁 repeating " + l.a.toFixed(1) + " to " + l.b.toFixed(1) + " s" : "starts at " + l.a.toFixed(1) + " s; now press “to here” a little later";
+    }
+  });
+  function viewZir(p) {
+    var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
+      "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
+    if (!onServer()) return h + '<div class="panel">Your songs play here when you open <b>BashTat.bat</b> on your PC. This copy has none, on purpose: songs from books stay private.</div>';
+    h += '<p class="meta">They are plain audio files, so you can also drag them into Ableton or any audio program. ▶ below opens the folder and can start the captions tool on whatever your speakers play.</p>' + runButtons(["zir"]);
+    if (ZIR === null) {
+      ZIR = {};
+      fetch("/zir-list").then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ZIR = j || {}; render(); }).catch(function () { ZIR = {}; render(); });
+      return h + '<p class="meta">Looking for your songs…</p>';
+    }
+    var songs = ZIR[p.id] || [];
+    if (!songs.length) return h + '<div class="panel">No songs yet in songs/private/' + p.id + "/. Copy an .mp3 or .wav there, then press F5.</div>";
+    var known = {};
+    allWords(p).forEach(function (x) { known[String(x.w).toLowerCase()] = x.en; });
+    return h + zBar() + songs.map(function (s) {
+      var words = {}, hits = [];
+      String(s.notes || "").toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).forEach(function (w) {
+        if (w && known[w] !== undefined && !words[w]) { words[w] = 1; hits.push(w); }
+      });
+      return '<div class="panel"><h3>' + esc(s.title) + '</h3><audio controls preload="metadata" style="width:100%" data-zir="' + esc(p.id + "/" + s.file) + '" src="/zir/' + p.id + "/" + encodeURIComponent(s.file) + '"></audio>' +
+        '<p>🔁 Repeat a part: <button class="pill" data-zloop="a">from here</button> <button class="pill" data-zloop="b">to here</button> <button class="pill" data-zloop="off">stop</button> <span class="zl meta"></span></p>' +
+        (hits.length ? '<p class="meta">Palace words in it: ' + hits.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '">' + esc(w) + '</button> <span class="en">' + esc(known[w]) + "</span>"; }).join(" · ") + "</p>" : "") +
+        (s.notes ? '<pre style="white-space:pre-wrap;font:inherit">' + esc(s.notes) + "</pre>" : '<p class="meta">No words yet: keep them in ' + esc(s.file.replace(/\.[^.]+$/, "")) + ".txt beside the song.</p>") + "</div>";
+    }).join("");
+  }
+
   // ---- 📚 Text hunt: a book or text (.txt / .md, or pasted) becomes sentences to read, hear and record.
   // Open texts (free to share) go to corpus/open and GitHub; private ones (a book you own) stay in
   // corpus/private on this PC. Saving needs BashTat.bat; the word list works anywhere. tools/corpus.py ----
@@ -1159,7 +1238,7 @@
   // ▶ buttons: BashTat.bat starts a helper (.bat) in its own window; the page never runs anything else.
   function runButtons(jobs) {
     var L2 = { hunt: "▶ Process my texts (cut, record, push)", import_words: "▶ Import my words", record: "▶ Record missing audio",
-      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting" };
+      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting", zir: "▶ Open my songs folder (and captions)" };
     if (!onServer()) return '<p class="meta">Open BashTat.bat to get the ▶ buttons (they start the helpers on this PC).</p>';
     return '<p class="row">' + jobs.map(function (j) { return '<button class="btn" data-run="' + j + '">' + L2[j] + "</button>"; }).join(" ") + "</p>" +
       (state.runmsg ? '<p class="ok">' + esc(state.runmsg) + "</p>" : "") +
@@ -1208,7 +1287,7 @@
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
   function viewNet() {
     var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
-    return '<p class="meta">One graph for all four Minds: words, their twins, the S-L-M peace root and the OCM themes. ' +
+    return '<p class="meta">One graph for all four Minds: words, their twins and cousins, the older Arabic, Persian and Turkic words behind them, the S-L-M peace root and the OCM themes. ' +
       'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
       '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';
   }
@@ -1760,7 +1839,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1771,7 +1850,7 @@
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","zir","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -1782,7 +1861,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];

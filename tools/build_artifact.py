@@ -166,7 +166,10 @@ def pictures(out):
 # Add word, Text hunt and Study files need the PC; Eleven Pillars only explains the app; Truth Unveiled repeats
 # Golden Light; Independence is political text. Owner 2026-12-23: also leave Sacred Practice, Radio & podcasts and
 # TV & World TV to the PC and Streamlit apps, to keep room for more stations.
-HIDE = ["pillars", "study", "addword", "hunt", "indep", "truth", "sacred", "radio", "tv"]
+HIDE = ["pillars", "study", "addword", "hunt", "zir", "indep", "truth", "sacred", "radio", "tv"]
+
+
+OPEN_PALACES = ("bashkir", "tatar", "turkish", "russian")
 
 
 def slim_data(path):
@@ -175,7 +178,15 @@ def slim_data(path):
     head, body = s.split("window.BASHTAT = ", 1)
     d = json.loads(body.rstrip().rstrip(";"))
     d["tv"], d["media"] = {}, {"radio": [], "podcasts": []}
+    # one file may hold at most 16 MiB: each palace's open dictionary goes in its own open-<palace>.js,
+    # loaded right after data.js (index_html)
+    opens = d.pop("open", {})
+    d["open"] = {}
     path.write_text(head + "window.BASHTAT = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    for pid, o in opens.items():
+        (path.parent / f"open-{pid}.js").write_text(
+            f"window.BASHTAT.open[{json.dumps(pid)}] = " + json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n",
+            encoding="utf-8")
 
 
 def index_html(version):
@@ -187,7 +198,8 @@ def index_html(version):
     s = s.replace('<h1 class="brand">🏰 БашТат · BashTat</h1>',
                   f'<h1 class="brand">🏰 БашТат · BashTat</h1>\n  <p class="small" id="version">Web copy {version}</p>')
     s = s.replace('<script src="data.js"></script>',
-                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_WEB = true; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
+                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_WEB = true; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>\n' +
+                  "\n".join(f'<script src="open-{p}.js"></script>' for p in OPEN_PALACES))
     return s
 
 

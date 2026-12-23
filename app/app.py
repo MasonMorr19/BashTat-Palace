@@ -3021,10 +3021,11 @@ elif any(n in selected_page for n in NET_NAME.values()):
 
     # One Net for every Mind: the offline graph made by tools/build_net.py (net/bashtat_net.json is the master)
     net_page = ROOT_DIR / "web" / "net.html"
-    with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish)", expanded=True):
+    with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish, Russian)", expanded=True):
         st.markdown("Search any word to see its twins in the other languages, its palace station, its OCM themes "
                     "and roots shared across the Minds, such as **S-L-M** (*сәлам*, *сәләм*, *selam*, *salamat*). "
-                    "Dashed twin lines come from Apertium, a machine dictionary, so they are likely, not checked. "
+                    "Older words that ours came from (Arabic, Persian, Ottoman, old Turkic) have their own colours. "
+                    "Dashed lines rest on one source (Apertium twins, Wiktionary histories): likely, not checked twice. "
                     "Everything works offline; Neo4j is optional.")
         if net_page.is_file():
             import streamlit.components.v1 as components
@@ -3043,49 +3044,28 @@ elif any(n in selected_page for n in NET_NAME.values()):
     ocm_labels = ocm_data.get('ocm_labels', {})
     bashkir_to_ocm = ocm_data.get('bashkir_to_ocm', {})
 
-    # Neo4j integration info
+    # The same graph for Neo4j and for Obsidian
     st.markdown("---")
-    st.markdown("### 🗄️ Neo4j Graph Database Integration")
-    st.info("""
-    **Future Development:** BashkortNet is designed to integrate with Neo4j graph database for advanced semantic queries.
-
-    **Planned Features:**
-    - Cypher query support for complex relationship traversal
-    - Visual graph exploration of word connections
-    - Export semantic network to Neo4j format
-    - Real-time knowledge graph updates
-
-    **Current Data Format:** The BashkortNet relationships in this app use JSON-LD compatible structures
-    that can be directly imported into Neo4j using APOC procedures.
-    """)
-
-    # Export to Neo4j format button
-    if st.button("📤 Export to Neo4j Format (Cypher)"):
-        # Generate Cypher statements
-        cypher_statements = []
-        cypher_statements.append("// Neo4j Cypher statements for BashkortNet")
-        cypher_statements.append("// Run these in Neo4j Browser or neo4j-admin")
-        cypher_statements.append("")
-
-        for word in words_data[:20]:  # Limit for display
-            bashkir = word['bashkir'].replace("'", "\\'")
-            english = word.get('english', '').replace("'", "\\'")
-            cypher_statements.append(f"CREATE (w:Word {{bashkir: '{bashkir}', english: '{english}', pos: '{word.get('pos', 'noun')}'}})")
-
-            # Add relations
-            bashkortnet_data = word.get('bashkortnet', {})
-            relations = bashkortnet_data.get('relations', {})
-            for rel_type, targets in relations.items():
-                for target in targets:
-                    if isinstance(target, dict):
-                        target_word = target.get('target', '').replace("'", "\\'")
-                    else:
-                        target_word = str(target).replace("'", "\\'")
-                    if target_word:
-                        cypher_statements.append(f"// {bashkir} -{rel_type}-> {target_word}")
-
-        st.code("\n".join(cypher_statements[:30]), language="cypher")
-        st.caption("*Showing first 30 statements. Full export available for download.*")
+    st.markdown("### 🗄️ Neo4j and 💎 Obsidian")
+    st.markdown("**Neo4j** answers questions, such as *which Arabic words live in three of our languages?* Load "
+                "`bashtat_net.cypher`, then paste a question from the file below. **Obsidian** is for wandering: every word "
+                "is a note you can walk from, with five graphs already drawn. Both work with no internet.")
+    q_file = ROOT_DIR / "net" / "queries.cypher"
+    c1, c2 = st.columns(2)
+    if q_file.is_file():
+        c1.download_button("⬇️ Questions for Neo4j (queries.cypher)", q_file.read_bytes(), "bashtat_queries.cypher", "text/plain")
+        with st.expander("See the questions"):
+            st.code(q_file.read_text(encoding="utf-8"), language="cypher")
+    if c2.button("💎 Make the Obsidian vault"):
+        import io
+        import zipfile
+        import net_obsidian
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+            for rel, text in net_obsidian.notes(json.loads((ROOT_DIR / "net" / "bashtat_net.json").read_text(encoding="utf-8"))).items():
+                z.writestr("BashTat Net/" + rel, text)
+        c2.download_button("⬇️ BashTat Net vault (.zip)", buf.getvalue(), "BashTat_Net_Obsidian.zip", "application/zip")
+        c2.caption("Unzip it, then in Obsidian choose Open folder as vault.")
 
     st.markdown("---")
 
