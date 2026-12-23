@@ -1102,6 +1102,7 @@
     var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
       "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
     if (!onServer()) return h + '<div class="panel">Your songs play here when you open <b>BashTat.bat</b> on your PC. This copy has none, on purpose: songs from books stay private.</div>';
+    h += '<p class="meta">They are plain audio files, so you can also drag them into Ableton or any audio program. ▶ below opens the folder and can start the captions tool on whatever your speakers play.</p>' + runButtons(["zir"]);
     if (ZIR === null) {
       ZIR = {};
       fetch("/zir-list").then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ZIR = j || {}; render(); }).catch(function () { ZIR = {}; render(); });
@@ -1186,7 +1187,7 @@
   // ▶ buttons: BashTat.bat starts a helper (.bat) in its own window; the page never runs anything else.
   function runButtons(jobs) {
     var L2 = { hunt: "▶ Process my texts (cut, record, push)", import_words: "▶ Import my words", record: "▶ Record missing audio",
-      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting" };
+      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting", zir: "▶ Open my songs folder (and captions)" };
     if (!onServer()) return '<p class="meta">Open BashTat.bat to get the ▶ buttons (they start the helpers on this PC).</p>';
     return '<p class="row">' + jobs.map(function (j) { return '<button class="btn" data-run="' + j + '">' + L2[j] + "</button>"; }).join(" ") + "</p>" +
       (state.runmsg ? '<p class="ok">' + esc(state.runmsg) + "</p>" : "") +

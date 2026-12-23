@@ -54,7 +54,7 @@ class EveryRoom(unittest.TestCase):
 
     def test_rooms_shared_with_the_browser_app(self):
         """Streamlit has the same rooms as BashTat.bat: these five show the browser room itself."""
-        for palace, names in (("tatar", ("Words in context", "Tatar Grammar", "Peace Gate", "Add word", "Text hunt", "Zır")),
+        for palace, names in (("tatar", ("Words in context", "Tatar Grammar", "Peace Gate", "Add word", "Text hunt")),
                               ("bashkir", ("Words in context", "Peace Gate", "Add word", "Text hunt")),
                               ("russian", ("Words in context", "Peace Gate", "Russian Grammar", "Example Sentences"))):
             at = self.open()

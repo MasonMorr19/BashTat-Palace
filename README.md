@@ -323,7 +323,7 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 | 🧘 **Sacred Practice** \* | Breathing and silence timers, a log of thoughts, and progress you set yourself |
 | 📥 **Study files** | Downloads: the one-file app, a zip with every clip, an Anki deck and a printable PDF whose QR codes play each word |
 | ➕ **Add word**, 📚 **Text hunt** \* | Bring in your own words and texts (see [Windows helpers](#windows-helpers-double-click)) |
-| 🎶 **Zır · songs** \* | Songs you learn by ear, such as textbook tracks. Keep them in `songs/private/<palace>/` (git-ignored, see [songs/README.md](songs/README.md)) with a `.txt` of the same name for the words; the room plays them on BashTat.bat and marks the palace words in each. They never go to GitHub, Streamlit Cloud or the web copy |
+| 🎶 **Zır · songs** \* | Songs you learn by ear, such as textbook tracks. Keep them in `songs/private/<palace>/` (git-ignored, see [songs/README.md](songs/README.md)) with a `.txt` of the same name for the words; the room plays them on BashTat.bat (PC only, not in Streamlit or the web copy) and marks the palace words in each. ▶ Open my songs folder (`zir.bat`) opens the folder, so you can drag songs into Ableton or any audio program, and can start the captions tool on whatever the speakers play (`live_subs.py --loopback --prior tt`). The songs never go to GitHub |
 | ⚙️ **Settings** | Voice speed, save, load or reset progress, choose or repaint pictures |
 
 \* Not in the Russian Mind yet.
@@ -438,11 +438,11 @@ Everything is written once and built into three versions. New places, words, voi
 | Words in context, Peace Gate | ✓ | ✓ | ✓ |
 | Tatar Grammar room, Russian Grammar room | ✓ | ✓ | ✓ |
 | Add word, Text hunt | ✓ | ✓ (kept in the browser until you download) | left out |
-| Zır · songs | ✓ (songs on this PC) | room shown, songs only on your PC | left out |
+| Zır · songs | ✓ (songs on this PC) | left out | left out |
 | ▶ helper buttons that start jobs on the PC | ✓ | – | – |
 
 - **PC:** the full app, offline. This is the version to study with.
-- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word, Text hunt and Zır show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
+- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
 - **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
 
 ### The web version
