@@ -6,6 +6,7 @@ One offline graph over every Mind (Bashkort, Tatar, Turkish, and the Russian of 
 |---|---|
 | `bashtat_net.json` | **the master**: nodes and edges, made from the palace data |
 | `bashtat_net.cypher` | the same graph as Cypher `MERGE` statements, for Neo4j if you ever want it |
+| `queries.cypher` | nine questions ready to paste into Neo4j |
 | `../web/net.html` | a one-file offline viewer: search a word, click to walk its neighbours |
 | `roots.json` | hand-kept roots shared across languages, each word with its source (first: **S-L-M**, peace) |
 | `station_ocm.json` | hand-kept OCM themes for each Tatar and Turkish station |
@@ -21,6 +22,7 @@ One offline graph over every Mind (Bashkort, Tatar, Turkish, and the Russian of 
 - `root`: a hand-kept root shared across languages.
 - `translation`: a Russian word of the shared walks and its Bashkir, Tatar and Turkish word.
 - `origin`: the older word a word comes from, from Wiktionary etymologies (`app/data/net/etymology.json`, made by `tools/etymology.py`). One source, so always `verified: false`.
+- `cognate`: the same old word alive in two Minds (Wiktionary, `verified: false`). `aspect`: a Russian verb and its perfective partner.
 - `rel`: the BashkortNet relations (ISA, HAS_PART …) from the Bashkir palace.
 
 **Run:** `python3 tools/build_net.py` (and `--check` in CI).
