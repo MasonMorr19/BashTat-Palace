@@ -149,7 +149,8 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
                 out += [f for f in row[1:3] if f and "…" not in f]
     if everything:
         out += [e["w"] for e in (load("lexicon.json") or {}).get("entries", [])]
-        out += [x["t"] for x in (load("examples.json") or {}).get("sentences", [])]
+        # the voice drops digits, so sentences with numbers stay with the browser voice
+        out += [x["t"] for x in (load("examples.json") or {}).get("sentences", []) if not re.search(r"\d", x["t"])]
     seen, texts = set(), []
     for t in out:
         t = tidy(t)
@@ -197,7 +198,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=MODEL)
     ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--chunk", type=int, default=500)
+    ap.add_argument("--chunk", type=int, default=600)
     ap.add_argument("--hours", type=float, default=3.0)
     ap.add_argument("--push", action="store_true", help="commit and push each chunk")
     ap.add_argument("--list", action="store_true")
