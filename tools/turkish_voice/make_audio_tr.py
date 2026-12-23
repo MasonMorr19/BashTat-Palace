@@ -187,7 +187,7 @@ def push_chunk(n_done: int, total: int):
     if branch in ("main", "master"):
         sys.exit("refusing to push clips to main: switch to the project branch first")
     subprocess.run(["git", "add", str(OUT)], cwd=ROOT, check=True)
-    subprocess.run(["git", "commit", "-q", "-m", f"Turkish MMS clips: {n_done} of {total}"], cwd=ROOT, check=False)
+    subprocess.run(["git", "commit", "-q", "-m", f"Turkish MMS clips: {n_done} of {total} [skip ci]"], cwd=ROOT, check=False)
     for attempt in range(4):
         if subprocess.run(["git", "push", "-q", "-u", "origin", branch], cwd=ROOT).returncode == 0:
             print(f"  pushed {n_done}/{total} to {branch}")
@@ -206,6 +206,8 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--all", action="store_true", help="also the open dictionary and example sentences")
     ap.add_argument("--no-sentences", action="store_true", help="with --all: the dictionary only (sentences recorded elsewhere)")
+    ap.add_argument("--from-end", action="store_true",
+                    help="with --all: example sentences only, last first (long ones still last), to meet another machine in the middle")
     ap.add_argument("--no-crisp", action="store_true", help="turn off beats/stop/silence for endings")
     a = ap.parse_args(argv)
     texts = collect(everything=a.all, sentences=not a.no_sentences)
@@ -213,6 +215,10 @@ def main(argv=None):
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
     todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index)]
+    if a.from_end:
+        sents = {tidy(x["t"]) for x in (json.loads((DATA / "examples.json").read_text(encoding="utf-8")).get("sentences", []))}
+        todo = [t for t in todo if t in sents]
+        todo = [t for t in reversed(todo) if len(t.split()) <= 25] + [t for t in todo if len(t.split()) > 25]
     print(f"{len(texts)} Turkish texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
     if a.list:
         for t in texts[:40]:
