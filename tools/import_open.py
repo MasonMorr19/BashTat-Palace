@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -82,6 +83,24 @@ GRIM = re.compile(r"\b(kill\w*|murder\w*|blood|bloody|bloodshed|blood-stained|bo
 
 def calm(en: str) -> bool:
     return not GRIM.search(en)
+
+
+RULES = {k: set(v) for k, v in json.loads((Path(__file__).resolve().parent / "example_rules.json").read_text(encoding="utf-8")).items()
+         if k != "about"}
+
+
+def md5(t: str) -> str:
+    return hashlib.md5(t.encode("utf-8")).hexdigest()
+
+
+def keep_line(text: str, en: str) -> bool:
+    """False for a Tatoeba or Wiktionary line that example_rules.json skips."""
+    plain = unicodedata.normalize("NFC", unicodedata.normalize("NFD", f"{text} {en}").replace("\u0301", "")).lower()
+    return md5(norm(text)) not in RULES["lines"] and not any(md5(w) in RULES["words"] for w in re.findall(r"[^\W\d_]+", plain))
+
+
+def keep_entry(r: dict) -> bool:
+    return md5(r["w"] + "|" + r["en"]) not in RULES["entries"]
 
 
 def norm(t: str) -> str:
@@ -336,9 +355,10 @@ def build(src: Path, only: str = "") -> dict[Path, str]:
             lex = russian_lexicon(src, wikt_ex, forms_of)
         else:
             lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang, palace)
-        lex = dedupe(lex, lambda r: (r["w"].lower(), r["en"].lower()))
+        lex = [r for r in dedupe(lex, lambda r: (r["w"].lower(), r["en"].lower())) if keep_entry(r)]
         lex.sort(key=lambda r: (r["w"].lower(), r["src"], r["en"]))
-        ex = dedupe(tatoeba_examples(src, code, palace), lambda r: r["t"])
+        ex = [r for r in dedupe(tatoeba_examples(src, code, palace), lambda r: r["t"]) if keep_line(r["t"], r["en"])]
+        wikt_ex = [r for r in wikt_ex if keep_line(r["t"], r["en"])]
         if palace == "turkish":
             ex = turkish_pick(ex)
         if palace == "russian":
