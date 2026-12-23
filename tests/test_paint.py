@@ -40,9 +40,21 @@ class TestPaint(unittest.TestCase):
                 paint._painters.clear()
                 paint._painters.update(old_p)
 
-
-if __name__ == "__main__":
-    unittest.main()
+    def test_painter_uses_the_graphics_card_only_when_there_is_one(self):
+        import os
+        from types import SimpleNamespace as NS
+        from unittest import mock
+        card, none = (NS(cuda=NS(is_available=lambda ok=ok: ok)) for ok in (True, False))
+        with mock.patch.dict(os.environ):
+            os.environ.pop("BASHTAT_PAINT_DEVICE", None)
+            self.assertEqual(paint.local_device(card), "cuda")
+            self.assertEqual(paint.local_device(none), "cpu")
+            os.environ["BASHTAT_PAINT_DEVICE"] = "cpu"
+            self.assertEqual(paint.local_device(card), "cpu")
+            os.environ["BASHTAT_PAINT_DEVICE"] = "cuda"
+            self.assertRaises(RuntimeError, paint.local_device, none)
+            os.environ["BASHTAT_PAINT_DEVICE"] = "gpu"
+            self.assertRaises(ValueError, paint.local_device, card)
 
 
 class TestPaintAll(unittest.TestCase):
@@ -121,3 +133,21 @@ class TestVersions(unittest.TestCase):
     def test_walk_rotates_versions(self):
         self.assertIn("Other version", (ROOT / "app" / "app.py").read_text(encoding="utf-8"))
         self.assertIn("function rotate(btn)", (ROOT / "explorer" / "app.js").read_text(encoding="utf-8"))
+
+    def test_only_paints_ids_with_that_start(self):
+        import paint_all
+        from unittest import mock
+        items = json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"]
+        first = next(i for i in items if i["palace"] == "russian")["id"]
+        painted = []
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(paint, "ROOT", Path(tmp)), \
+                mock.patch.object(paint_all, "STOP", Path(tmp) / "palaces" / "STOP_PAINT"), \
+                mock.patch.object(paint, "paint", lambda it, *a, **k: painted.append(it["id"])):
+            (Path(tmp) / "palaces").mkdir()
+            paint_all.main(["--only", first, "--limit", "3"])
+        self.assertTrue(painted)
+        self.assertTrue(all(p.startswith(first) for p in painted))
+
+
+if __name__ == "__main__":
+    unittest.main()

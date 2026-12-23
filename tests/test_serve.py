@@ -168,17 +168,6 @@ class ZirTest(unittest.TestCase):
                              (None, None), ("bytes=-", None), ("bytes=200-", None), ("bytes=1-2,5-6", None)):
             self.assertEqual(serve.byte_range(header, 100), want, header)
 
-    def test_open_folder_only_for_the_four_minds(self):
-        import tempfile
-        with tempfile.TemporaryDirectory() as t:
-            opened = []
-            serve.open_songs({"palace": "tatar"}, pathlib.Path(t), opened.append)
-            self.assertEqual(opened, [str(pathlib.Path(t) / "tatar")])
-            for bad in ({"palace": "../.."}, {"palace": "chinese"}, {}):
-                with self.assertRaises(ValueError):
-                    serve.open_songs(bad, pathlib.Path(t), opened.append)
-            self.assertEqual(len(opened), 1)
-
     def test_folder_is_private(self):
         self.assertTrue(serve.private_file(str(serve.ROOT / "songs" / "private" / "tatar" / "a.mp3"), "/songs/private/tatar/a.mp3"))
         self.assertIn("songs/private/", (serve.ROOT / ".gitignore").read_text(encoding="utf-8"))

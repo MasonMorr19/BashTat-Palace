@@ -2437,15 +2437,14 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
       return navigator.mediaDevices.enumerateDevices();
     }).then(function (all) { zOuts = all.filter(function (x) { return x.kind === "audiooutput" && x.label; }); });
   }
-  function zBar(p) {
+  function zBar() {
     var o = zSet(), canOut = "setSinkId" in HTMLMediaElement.prototype;
     return '<div class="panel" id="zbar"><label>Speed <select id="zrate">' + [0.5, 0.6, 0.7, 0.8, 0.9, 1].map(function (v) {
       return '<option value="' + v + '"' + (v === (+o.rate || 1) ? " selected" : "") + ">" + Math.round(v * 100) + "%</option>"; }).join("") + "</select></label> " +
       (!canOut ? "" : zOuts ? '<label>Play through <select id="zout"><option value="">This PC\'s usual speakers</option>' + zOuts.filter(function (x) { return !/^(default|communications)$/.test(x.deviceId); }).map(function (x) {
         return '<option' + (x.label === o.out ? " selected" : "") + ">" + esc(x.label) + "</option>"; }).join("") + "</select></label> "
         : '<button class="pill" data-zouts="1">🎚️ Choose where it plays' + (o.out ? " (last time: " + esc(o.out) + ")" : "") + "</button> ") +
-      '<button class="pill" data-zopen="' + p.id + '">📂 Open the song folder</button>' +
-      '<p class="meta" id="zmsg">For Ableton: open the folder and drag a song onto a track, or play it through CABLE Input and record from CABLE Output. How to: songs/README.md</p></div>';
+      '<p class="meta" id="zmsg">To play a song straight into Ableton, choose CABLE Input here and CABLE Output in Ableton. How to: songs/README.md</p></div>';
   }
   document.addEventListener("play", function (e) { if (e.target.matches && e.target.matches("audio[data-zir]")) zApply(e.target); }, true);
   document.addEventListener("timeupdate", function (e) {
@@ -2459,11 +2458,9 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     document.querySelectorAll("audio[data-zir]").forEach(zApply);
   });
   document.addEventListener("click", function (e) {
-    var t = e.target.closest && e.target.closest("[data-zouts],[data-zopen],[data-zloop]"), msg = document.getElementById("zmsg");
+    var t = e.target.closest && e.target.closest("[data-zouts],[data-zloop]"), msg = document.getElementById("zmsg");
     if (!t) return;
     if (t.dataset.zouts) zFindOuts().then(render, function () { msg.textContent = "The browser needs one yes to the microphone question before it can name the outputs. Nothing is recorded."; });
-    else if (t.dataset.zopen) fetch("/zir-open", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ palace: t.dataset.zopen }) })
-      .then(function (r) { return r.json(); }).then(function (j) { msg.textContent = j.error || "Opened: " + j.folder; });
     else {
       var box = t.closest(".panel"), a = box.querySelector("audio"), id = a.dataset.zir, l = zLoop[id] || { a: 0 };
       if (t.dataset.zloop === "a") l = { a: a.currentTime };
@@ -2477,6 +2474,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
       "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
     if (!onServer()) return h + '<div class="panel">Your songs play here when you open <b>BashTat.bat</b> on your PC. This copy has none, on purpose: songs from books stay private.</div>';
+    h += '<p class="meta">They are plain audio files, so you can also drag them into Ableton or any audio program. ▶ below opens the folder and can start the captions tool on whatever your speakers play.</p>' + runButtons(["zir"]);
     if (ZIR === null) {
       ZIR = {};
       fetch("/zir-list").then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ZIR = j || {}; render(); }).catch(function () { ZIR = {}; render(); });
@@ -2486,7 +2484,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     if (!songs.length) return h + '<div class="panel">No songs yet in songs/private/' + p.id + "/. Copy an .mp3 or .wav there, then press F5.</div>";
     var known = {};
     allWords(p).forEach(function (x) { known[String(x.w).toLowerCase()] = x.en; });
-    return h + zBar(p) + songs.map(function (s) {
+    return h + zBar() + songs.map(function (s) {
       var words = {}, hits = [];
       String(s.notes || "").toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).forEach(function (w) {
         if (w && known[w] !== undefined && !words[w]) { words[w] = 1; hits.push(w); }
@@ -2562,7 +2560,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
   // ▶ buttons: BashTat.bat starts a helper (.bat) in its own window; the page never runs anything else.
   function runButtons(jobs) {
     var L2 = { hunt: "▶ Process my texts (cut, record, push)", import_words: "▶ Import my words", record: "▶ Record missing audio",
-      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting" };
+      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting", zir: "▶ Open my songs folder (and captions)" };
     if (!onServer()) return '<p class="meta">Open BashTat.bat to get the ▶ buttons (they start the helpers on this PC).</p>';
     return '<p class="row">' + jobs.map(function (j) { return '<button class="btn" data-run="' + j + '">' + L2[j] + "</button>"; }).join(" ") + "</p>" +
       (state.runmsg ? '<p class="ok">' + esc(state.runmsg) + "</p>" : "") +

@@ -115,7 +115,7 @@ def save_text(req: dict) -> dict:
 JOBS = {"hunt": ("BashTat text hunt", "hunt.bat"), "import_words": ("BashTat word inbox", "import_words.bat"),
         "record": ("BashTat recording", "record_audio.bat"), "paint_all": ("BashTat painting pictures", "paint_all.bat"),
         "push": ("BashTat push to GitHub", "push_recordings.bat"), "stop_recording": ("stop", "stop_recording.bat"),
-        "stop_painting": ("stop", "stop_painting.bat")}
+        "stop_painting": ("stop", "stop_painting.bat"), "zir": ("BashTat Zir songs", "zir.bat")}
 
 
 def run_job(req: dict, root: pathlib.Path = ROOT, launch=None) -> dict:
@@ -177,19 +177,6 @@ def byte_range(header, size: int):
     first = int(m[1]) if m[1] else max(0, size - int(m[2]))
     last = min(int(m[2]), size - 1) if m[1] and m[2] else size - 1
     return (first, last) if first <= last else None
-
-
-def open_songs(req: dict, root: pathlib.Path = SONGS, show=None) -> dict:
-    """Open one Mind's song folder in File Explorer, ready to drag a song into Ableton or another program."""
-    if req.get("palace") not in PALACES:
-        raise ValueError("unknown palace")
-    folder = root / req["palace"]
-    folder.mkdir(parents=True, exist_ok=True)
-    show = show or getattr(os, "startfile", None)
-    if show is None:
-        raise ValueError(f"Open this folder yourself: {folder}")
-    show(str(folder))
-    return {"folder": str(folder)}
 
 
 def private_texts() -> dict:
@@ -308,7 +295,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def do_POST(self):
-        if self.path not in ("/pictures", "/inbox", "/corpus", "/run", "/zir-open"):
+        if self.path not in ("/pictures", "/inbox", "/corpus", "/run"):
             return self.send_error(404)
         if not same_site(self.headers, self.server.server_address[1]) or \
                 self.headers.get("Content-Type", "").split(";")[0].strip() != "application/json":
@@ -318,7 +305,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
             if n > (40_000_000 if self.path == "/corpus" else 200_000):  # a whole book is fine
                 raise ValueError("too big")
             req = json.loads(self.rfile.read(n) or b"{}")
-            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text, "/run": run_job, "/zir-open": open_songs}[self.path](req)), 200
+            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text, "/run": run_job}[self.path](req)), 200
         except (ValueError, json.JSONDecodeError) as e:
             out, code = {"error": str(e)}, 400
         body = json.dumps(out).encode("utf-8")

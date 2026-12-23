@@ -16,11 +16,11 @@ It is not in Streamlit or the web copy.
 - **Repeat a part:** press *from here*, let it play, then press *to here*. It repeats until you press *stop*.
 - **Choose where it plays:** headphones, SteelSeries Sonar, VB-Cable and so on. The browser asks to use
   the microphone once, because it shows the names of outputs only after that. Nothing is recorded.
-- **Open the song folder:** shows the files in File Explorer.
+- **▶ Open my songs folder** (`zir.bat`): shows the files in File Explorer, and can start the live captions.
 
 ## With Ableton Live
 
-**The easy way:** press *Open the song folder* and drag the song onto an audio track. Turn on *Warp* to slow
+**The easy way:** press *▶ Open my songs folder* and drag the song onto an audio track. Turn on *Warp* to slow
 it down, and set a loop around the line you are learning.
 
 **Straight from the browser, through VB-Cable:**
@@ -33,5 +33,5 @@ With the sound going through the cable you hear nothing until Ableton (or anothe
 
 ## With the live captions
 
-Send the song to **CABLE Input** as above, then double-click `run_captions.bat` and choose **2, VB-Cable**.
-The captions listen to the same cable. Singing over music is hard for them, so treat the words as a guess.
+Press *▶ Open my songs folder* and answer **Y**: the captions then listen to whatever your speakers play, so no
+cable is needed. If you send the song through the cable instead, use `run_captions.bat` and choose **2, VB-Cable**. Singing over music is hard for them, so treat the words as a guess.
