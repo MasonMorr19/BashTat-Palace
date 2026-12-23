@@ -201,9 +201,17 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
   and Truth Unveiled (`HIDE` in `tools/build_artifact.py`). Since V_1.10 also Sacred Practice, Radio & podcasts and
   TV & World TV, whose lists are emptied in the web `data.js` (owner's choice, to leave room for more stations).
   The PC app and Streamlit keep every room.
+- Since V_1.11 the web copy also leaves out the recordings of the dictionary's example sentences (Tatoeba as well as
+  FLORES+; Tatar alone was about 41 MB), unless a walk, station or Perch also says the line. The sentences still show and
+  ▶ uses the browser's voice; the PC app and Streamlit keep every recording (owner's choice, 2026-12-23).
 - For visitors (V_1.9): the web copy opens with a short 👋 welcome (what BashTat is, how to walk a place, live counts),
   closed with one button and brought back from Settings. Settings there leaves out the PC picture and ▶ helper tools
   (`window.BASHTAT_WEB`).
+
+**Mind maps (`docs/mind-maps.html`, 2026-12-23):** `python3 tools/mind_map.py` draws one map per palace of everything built
+(every locus with its stations and Perches and their word counts, read from `explorer/data.js`) and one of the places planned
+next (`app/data/shared/mind_map.json`: ★ the owner's own picks, then brainstorm ideas; facts unchecked until built), plus the
+shared walks and the river road Ağiҙel → Kama → Idel. Take a place out of `mind_map.json` once it is built.
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,

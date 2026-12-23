@@ -65,18 +65,33 @@ def small_clip(f):
 
 
 def news_only():
-    """Clips left out of the web copy: FLORES+ example sentences (long news lines, about 60 MB at
-    16 kbps), unless a Perch room quotes the same line. They still show as text, and ▶ falls back
-    to the browser's voice. Tatoeba sentences and every word, line and verb form keep their clip."""
+    """Clips left out of the web copy: the example sentences (FLORES+ news lines since V_1.1; since V_1.11
+    the Tatoeba lines too, by the owner's choice 2026-12-23: Tatar alone was about 41 MB). They still show
+    as text, ▶ falls back to the browser's voice, and the PC and Streamlit apps keep every recording.
+    A line that a palace walk, station or Perch room also says keeps its clip."""
     sys.path.insert(0, str(ROOT / "tools"))
     from build_explorer import clip_key
+    s = (EX / "data.js").read_text(encoding="utf-8")
+    walk = json.loads(s[s.index("{"):s.rindex("}") + 1])["palaces"]
+    said = set()
+
+    def strings(x):
+        if isinstance(x, str):
+            said.add(clip_key(x))
+        elif isinstance(x, dict):
+            for v in x.values():
+                strings(v)
+        elif isinstance(x, list):
+            for v in x:
+                strings(v)
+    strings(walk)
     skip, keep = set(), set()
     for pid, folder in PALACES.items():
         ex = ROOT / "app/data" / pid / "examples.json"
         if ex.is_file():
-            for s in json.loads(ex.read_text(encoding="utf-8")).get("sentences", []):
-                if s.get("src") == "flores":
-                    skip.add(f"{folder}/{clip_key(s['t'])}.mp3")
+            for x in json.loads(ex.read_text(encoding="utf-8")).get("sentences", []):
+                k = clip_key(x["t"])
+                (keep if k in said else skip).add(f"{folder}/{k}.mp3")
         pook = ROOT / "app/data" / pid / "pook.json"
         if pook.is_file():
             for place in json.loads(pook.read_text(encoding="utf-8")).get("pook", []):
