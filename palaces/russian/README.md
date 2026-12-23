@@ -1,4 +1,4 @@
-# Russian Mind · two illustrated walks and dictionary comparisons
+# Russian Mind · three illustrated walks and dictionary comparisons
 
 Choose **Russian Mind → Palace → Nature walk**. The birch grove, island crossing,
 meadow trail, mountain spring, winter field and village orchard are imagined memory
@@ -12,6 +12,26 @@ from the open, twice-checked word bank [bank.tsv](../../app/data/russian/bank.ts
 (`tools/ru_ba_bank.py`, Russian + English Wiktionary and Apertium; see the main README). [perches.json](perches.json) orders the scenes and
 holds the Nature art prompts. [everyday.json](everyday.json) adds a home,
 market, schoolroom, kitchen table, town library, street fair and holiday table. Edits here do not require renumbering any older walk.
+
+## 🚂 Journey across Russia (2026-12-23): real places
+
+[russia.json](russia.json) is the third walk: nine real places, seven pictures each, 126 words from the
+open word bank (all four languages). The scenes are pictures to remember words by; the facts behind them:
+
+| Place | What the rooms show | Sources |
+|---|---|---|
+| BRICS summit hall, Kazan | Kazan hosted the 16th BRICS summit, 22–24 October 2024: flags, documents, an agreement, an interpreter | [The Moscow Times](https://www.themoscowtimes.com/2024/10/24/how-russia-courted-the-global-south-at-brics-summit-a86798), [European Parliament Think Tank](https://epthinktank.eu/2024/11/08/outcome-of-the-16th-brics-summit-in-kazan-russia/) |
+| Veliky Novgorod | the kremlin, birch-bark letters dug from the town's soil, and the bylina of Sadko, the Novgorod merchant and harp player under the sea | [Wikipedia: Birch bark manuscript](https://en.wikipedia.org/wiki/Birch_bark_manuscript), [History of Information](https://historyofinformation.com/detail.php?entryid=4685), [Wikipedia: Sadko](https://en.wikipedia.org/wiki/Sadko) |
+| Omsk | the regional fine arts museum named after Mikhail Vrubel, who was born in Omsk (1856) | [Wikipedia: Mikhail Vrubel](https://en.wikipedia.org/wiki/Mikhail_Vrubel), [Tretyakov Gallery Magazine](https://www.tretyakovgallerymagazine.com/node/8265) |
+| Tomsk | Tomsk State University, the oldest university in Siberia (founded 1878), and the city's carved wooden houses | [TSU history](https://en.tsu.ru/about/history.php), [Wikipedia: Tomsk State University](https://en.wikipedia.org/wiki/Tomsk_State_University) |
+| The Volga | the Volga as "mother" in folk song, the Song of the Volga Boatmen and Repin's painting *Barge Haulers on the Volga* (1870–73) | [Wikipedia: Song of the Volga Boatmen](https://en.wikipedia.org/wiki/The_Song_of_the_Volga_Boatmen), [Wikipedia: Barge Haulers on the Volga](https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga) |
+| A youth forum on the future | a generic youth forum (volunteers, professions, a race, a model rocket); not one named event | ours |
+| Rishat Tukhvatullin on tour | the tenor from Bashkortostan who sings in Tatar, Bashkir and Russian; his tour "15 лет с вами" (15 years with you) plays across Russia | [Stuki-druki biography](https://stuki-druki.com/authors/tuhvatullin-rishat.php), [Yandex Afisha tour page](https://afisha.yandex.ru/togliatti/concert/rishat-tukhvatullin-tour), [culture.ru](https://www.culture.ru/events/5454870/koncert-rishata-tukhvatullina-15-let-s-vami) |
+| Stars of the Urals and the Volga | **AY YOLA**, the Ufa ethno-pop trio (formed 2024) whose "Homay" (2025, from the album *Ural-Batyr*; Homay is the bird maiden of the epic) topped charts across the region; **Andrey Gubin**, the pop singer born in Ufa (1974), whose first hit was "Мальчик-бродяга" (Nomad Boy); **Rinat Rakhmatullin**, the Tatar singer-songwriter (born 1970), known for "Тукта, яңгыр" (Stop, rain); **USAL** (Усал), a Tatar-language rapper of the Kazan scene, listed among the new stars of Tatar culture (one source so far; his name is also a Tatar word, усал "fierce") | [Znanie: AY YOLA](https://znanierussia.ru/articles/AY_YOLA_(трио)), [Profile](https://profile.ru/news/culture/bashkirskaya-etno-gruppa-ay-yola-poboretsya-za-premiju-gremmi-1913380/); [Wikipedia: Andrey Gubin](https://en.wikipedia.org/wiki/Andrey_Gubin), [RBC](https://www.rbc.ru/person/6acf9456c2c051d439ceded4); [24SMI: Rinat Rakhmatullin](https://24smi.org/celebrity/464052-rinat-rakhmatullin.html), [AB News](https://abnews.ru/volga/news/bashkortostan/2026/6/1/rinat-rahmatullin-priznalsya-chto-ne-vse-pesni-gotov-slushat); [Business Online: USAL](https://www.business-gazeta.ru/article/644966) |
+| Classics of Tatar and Bashkir music | **Salih Saydashev** (1900–1954), Kazan composer, the first to bring orchestra and choir into Tatar music; **Zagir Ismagilov** (1917–2003), Bashkir composer of the opera *Salawat Yulayev*; **Ilham Shakirov**, "the nightingale of the Tatar people", whose songs include "Китмә, сандугач" (Don't go, nightingale). Old and new side by side: yesterday's radio, today's phone | [Tatarstan National Library: Saydashev](https://kitaphane.tatarstan.ru/eng/saidashev/bio.htm), [Realnoe Vremya](https://m.realnoevremya.com/articles/5947-how-to-listen-to-salikh-saydashev-on-streaming-services); [Wikipedia: Zagir Ismagilov](https://en.wikipedia.org/wiki/Zagir_Ismagilov), [Wikipedia: Salawat Yulayev (opera)](https://en.wikipedia.org/wiki/Salawat_Yulayev_(opera)); [World Tatar Congress: Ilham Shakirov](https://tatar-congress.org/en/news/the-nightingale-of-the-tatar-people-6-facts-about-the-life-and-work-of-ilham-shakirov/), [Tatarstan Ministry of Culture](https://mincult.tatarstan.ru/eng/index.htm/news/1580573.htm) |
+
+The musicians are named at the owner's request (2026-12-23); the pictures show no one's likeness. "The Volga as mother" (Волга-матушка) is from the
+songs, and the mother picture is a folk image, not a fact.
 
 ## From Russian–Bashkir to all four Minds
 

@@ -42,6 +42,13 @@ The thirteen Perches are shared across languages. The street fair and the holida
 (2026-12-22) were inspired by Ufa vlog episodes about a street fair and Bashkir and Tatar food; they are
 imagined scenes, and their words come from the open word bank below.
 
+**🚂 Journey across Russia** (2026-12-23) is a third shared walk of seven *real* places: the BRICS summit
+hall in Kazan (2024), Veliky Novgorod (birch-bark letters, Sadko), Omsk's Vrubel art museum, Tomsk's
+university, the Volga in song and painting, a youth forum on the future, Rishat Tukhvatullin's concert tour, modern stars (AY YOLA, Andrey Gubin,
+Rinat Rakhmatullin, USAL) and classics (Salih Saydashev, Zagir Ismagilov, Ilham Shakirov); musicians named at the
+owner's request. 63 pictures, 126 new words in all four languages (Russian 308 in all),
+each recorded in four voices. Facts and sources: [palaces/russian/README.md](palaces/russian/README.md).
+
 ### Where new Russian–Bashkir pairs come from: the open word bank
 
 The learner's Russian–Bashkir volume is copyrighted, so it is only a local check (`tools/check_rus_bash.py`,
@@ -192,6 +199,9 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
   stacked cards with full-width pictures, walk words sit two to a row, and buttons are at least 40 px tall on touch screens.
 - Hidden on the web copy only (owner's choice 2026-12-23): Eleven Pillars, Study files, Add word, Text hunt, Independence
   and Truth Unveiled (`HIDE` in `tools/build_artifact.py`). The PC app keeps every room.
+- For visitors (V_1.9): the web copy opens with a short 👋 welcome (what BashTat is, how to walk a place, live counts),
+  closed with one button and brought back from Settings. Settings there leaves out the PC picture and ▶ helper tools
+  (`window.BASHTAT_WEB`).
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,

@@ -398,3 +398,4 @@ main code, main a, main td { overflow-wrap:anywhere; }
 .stroom img.pic { width:100%; height:auto; border-radius:10px; }
 .stroom .stw { margin:4px 0; font-size:1.1rem; overflow-wrap:anywhere; }
 @media (max-width:700px) { .strooms { grid-template-columns:minmax(0,1fr); } }
+.welcome { border-left:6px solid var(--accent); margin:0 0 16px; max-width:none; width:auto; text-align:left; } .welcome ol { margin:8px 0 10px 1.2em; padding:0; } .welcome li { margin:4px 0; }

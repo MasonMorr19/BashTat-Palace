@@ -84,9 +84,22 @@
       (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + btn + "</div>";
   }
 
+  var WEB = !!window.BASHTAT_WEB; // the public web copy: no PC helpers, a welcome for visitors
+  var WKEY = "bashtat-welcome-hidden";
+  function welcome() {
+    if (!WEB || localStorage.getItem(WKEY)) return "";
+    var st = 0, wd = 0;
+    D.palaces.forEach(function (x) { x.wings.forEach(function (w) { st += w.stations.length; w.stations.forEach(function (s) { wd += s.words.length; }); }); });
+    return '<div class="card welcome"><h3>👋 Welcome to BashTat</h3>' +
+      "<p>A memory palace for four languages: <b>Bashkort</b> 🦅, <b>Tatar</b> 🕌, <b>Turkish</b> 🌹 and <b>Russian</b> 🌲. Each word lives in a real place: Ufa, Kazan, Istanbul, the Volga. You learn it by walking there in your mind.</p>" +
+      "<ol><li>Pick a language at the top of the sidebar (☰ on a phone).</li><li>Open a place, then a station, and walk its seven pictures. Each picture holds two words.</li><li>Tap 🔊 to hear a word. Tap a station to light its lantern 🏮.</li><li>Try 🦅 Perches for small real places and 🔄 Review to keep what you learned.</li></ol>" +
+      '<p class="meta">' + D.palaces.length + " languages · " + st + " stations · " + wd + " station words, plus walks, sentences and recordings. Your progress stays in this browser. Every walk ends on a word for peace 🕊️.</p>" +
+      '<button class="btn" id="wclose">Got it, start walking</button></div>';
+  }
   function viewWings(p) {
     var lit = store();
     var h = p.route ? '<p class="crumbs">' + esc(p.route) + "</p>" : "";
+    h += welcome();
     h += '<input class="search" id="q" placeholder="Search ' + esc(p.name) + ' words (' + esc(p.native) + ' or English)" value="' + esc(state.q) + '">';
     if (state.q) return h + viewSearch(p);
     h += '<div class="grid">';
@@ -1633,7 +1646,7 @@
     var s = settings(), j = jstore(), m = mastered(p), lang = lname(p);
     var stage = m >= 500 && j.truth ? ["🟣 Religious (Identity Seeker)", "You're making " + lang + " part of who you are."] :
       m >= 100 || j.reviews >= 200 ? ["🟡 Ethical (Committed Learner)", "You've chosen to commit. Daily practice is your path."] : ["🔵 Aesthetic (Curious Explorer)", "Exploration and curiosity drive you. Beautiful!"];
-    return viewPictures() + "<hr><h3>▶ Helpers on this PC</h3>" + runButtons(["hunt", "import_words", "record", "paint_all", "push", "stop_recording", "stop_painting"]) + "<hr><h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
+    return (WEB ? '<p><button class="btn" id="wshow">👋 Show the welcome again</button></p>' : viewPictures() + "<hr><h3>▶ Helpers on this PC</h3>" + runButtons(["hunt", "import_words", "record", "paint_all", "push", "stop_recording", "stop_painting"])) + "<hr><h3>🔊 Audio</h3><p>Recorded clips always play first. When a text has no recording, the browser voice reads it at this speed:</p>" +
       '<label>Browser voice speed <input type="range" id="srate" min="0.5" max="1.5" step="0.05" value="' + s.rate + '"> <b>' + s.rate.toFixed(2) + "</b></label>" +
       '<p><button class="btn" data-say="' + esc({ bashkir: "Сәләм", tatar: "Сәлам", turkish: "Merhaba", russian: "лес" }[p.id]) + '">🔊 Try it</button></p>' +
       "<h3>🔄 Your progress</h3><p>Everything you do here (lanterns, review boxes, Verb Lab scores, journey, phrasebook) is kept in this browser on this computer. Save a copy to move it to another computer or keep it safe.</p>" +
@@ -1691,6 +1704,8 @@
   }
 
   document.addEventListener("click", function (e) {
+    if (e.target.id === "wclose") { localStorage.setItem(WKEY, "1"); render(); return; }
+    if (e.target.id === "wshow") { localStorage.removeItem(WKEY); state.tab = "palace"; state.wing = state.station = null; render(); return; }
     var compare = e.target.closest("[data-compare]");
     if (compare) { compareFilter = compare.dataset.compare; compareQuery = ""; render(); return; }
     var drill = e.target.closest("[data-walk]");
@@ -1834,7 +1849,7 @@
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   // A bookmark opens a specific scene without writing to the learner's progress.
-  var route = location.hash.match(/^#(nature|everyday)\/([a-z]+)\/([a-z]+)$/);
+  var route = location.hash.match(/^#(nature|everyday|russia)\/([a-z]+)\/([a-z]+)$/);
   if (route) {
     var start = D.palaces.find(function (x) { return x.id === route[2]; });
     var walk = start && findWing(start, route[1]);
@@ -1846,7 +1861,7 @@
     usage = pack || {};
     if (state.tab === "contexts") render();
   }
-  if (!HOSTED && onServer()) {
+  if (!HOSTED && !WEB && onServer()) {
     fetch("/usage-local", {headers:{"X-BashTat-Usage":"1"}}).then(function (r) {
       if (r.ok) return r.json();
     }).then(loadedUsage).catch(function () { /* local pack is optional */ });
