@@ -72,6 +72,8 @@ class Explorer(unittest.TestCase):
             self.assertEqual(by_word[study]["english"], meaning)
             self.assertEqual(len(set(refs)), 2)
             self.assertEqual(by_word[study]["cultural_context"]["sources"], refs)
+        new = bx.read("tools/bashkir_new_stations.json")["loci"].values()  # written here, not imported
+        listed.update({s["id"]: s["words"] for x in new for s in x["locus"]["stations"]})
         for wing in bx.bashkir()["wings"]:
             for s in wing["stations"]:
                 self.assertFalse(s["more"])
