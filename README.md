@@ -550,6 +550,12 @@ runs the same Perch builder, and `Türkiye Vault/_data/gloss.md` picks the right
 (ateş 'fire', not the name). The browser room and the
 Streamlit page are both called **🦅 Perches**.
 
+Three Bashkir Perches from the Ufa vlog scan (2026-12-23): **Gostiny Dvor**, Ufa's old arcaded merchants' hall
+(built 1825 to the 1860s, reopened 1999); **Һабантуй**, the Bashkir plough feast with көрәш wrestling, horse
+races and the egg-and-spoon race; and **Умарталыҡ**, a Bashkir apiary and honey house (hives at a linden forest,
+honeycomb, tea with honey). 21 rooms, 63 words that the open dictionaries already have, 23 new lines recorded
+with the offline Bashkir voice, 21 pictures. Facts with only one source are marked `unsure`.
+
 ### Older notes: pook
 
 Like the barangay and nayon of Diwa ng Tahanan, a **pook** is a small real place inside a locus, with three rooms: **Инеү** (entrance), **Үҙәк** (centre) and **Күренеш** (view). Each room holds one palace word and a short line, "Бында … бар." (There is … here), with 🔊. The Bashkir palace starts with 8 pook: the Salawat Yulayev Monument (Ufa), Toratau and Yuraktau (Three Shikhans), the Shulgan-Tash cave and the wild-hive forest of the Burzyan bee, the Yamantau summit and the South Ural reserve, and Iremel (Beloretsk). They are hand-kept in `app/data/bashkir/pook.json`. Facts are short, in our own words, with sources linked. Coordinates are added only where a source gives them, and those places appear as gold dots on the Map. `unsure` marks what a speaker should check. The Tatar palace has 5 pook (rooms **Керү**, **Үзәк**, **Күренеш**; line "Монда … бар."): the Kazan Kremlin and the Old Tatar Quarter under Landmarks, and Bolgar, Sviyazhsk (Зөя) and the Yelabuga hillfort under Cities & water (`app/data/tatar/pook.json`). Where a place has a history of conquest, its last room ends on a peace word. Open a wing in the browser app to see its pook.

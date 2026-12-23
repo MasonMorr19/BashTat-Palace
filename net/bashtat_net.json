@@ -1,20 +1,20 @@
 {
  "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
  "counts": {
-  "nodes": 4642,
-  "edges": 9793,
+  "nodes": 4664,
+  "edges": 9869,
   "by_kind": {
    "at": 1898,
-   "in": 178,
-   "perch": 1675,
+   "in": 181,
+   "perch": 1736,
    "rel": 906,
    "root": 5,
    "theme": 2459,
    "translation": 546,
-   "twin": 2126
+   "twin": 2138
   },
   "ocm_floor": {
-   "Bashkir": "178/468",
+   "Bashkir": "178/485",
    "Tatar": "748/849",
    "Turkish": "858/971"
   }
@@ -513,8 +513,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ауыҙ",
-   "gloss": "",
-   "palace": false
+   "gloss": "mouth",
+   "palace": true
   },
   {
    "id": "ba:ахырғы",
@@ -713,8 +713,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "аҙым",
-   "gloss": "",
-   "palace": false
+   "gloss": "step",
+   "palace": true
   },
   {
    "id": "ba:аҙыҡ",
@@ -915,6 +915,14 @@
    "text": "бала әйбере",
    "gloss": "child's item",
    "palace": false
+  },
+  {
+   "id": "ba:балауыҙ",
+   "kind": "word",
+   "lang": "ba",
+   "text": "балауыҙ",
+   "gloss": "wax",
+   "palace": true
   },
   {
    "id": "ba:балаҫ",
@@ -1153,8 +1161,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "бағана",
-   "gloss": "",
-   "palace": false
+   "gloss": "column",
+   "palace": true
   },
   {
    "id": "ba:баҙар",
@@ -1403,6 +1411,14 @@
    "text": "бит",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:битлек",
+   "kind": "word",
+   "lang": "ba",
+   "text": "битлек",
+   "gloss": "mask",
+   "palace": true
   },
   {
    "id": "ba:бишек",
@@ -3165,6 +3181,14 @@
    "palace": true
   },
   {
+   "id": "ba:йүкә",
+   "kind": "word",
+   "lang": "ba",
+   "text": "йүкә",
+   "gloss": "lime tree, linden (tree or flower).",
+   "palace": true
+  },
+  {
    "id": "ba:йүтәл",
    "kind": "word",
    "lang": "ba",
@@ -3578,7 +3602,7 @@
    "lang": "ba",
    "text": "кеше",
    "gloss": "person",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:кеше хоҡуҡтары",
@@ -3697,8 +3721,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "кирбес",
-   "gloss": "",
-   "palace": false
+   "gloss": "brick",
+   "palace": true
   },
   {
    "id": "ba:киртләс",
@@ -4067,6 +4091,14 @@
    "text": "күҙ",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:күҙәнәк",
+   "kind": "word",
+   "lang": "ba",
+   "text": "күҙәнәк",
+   "gloss": "cell",
+   "palace": true
   },
   {
    "id": "ba:кәбеҫтә",
@@ -6517,6 +6549,14 @@
    "palace": true
   },
   {
+   "id": "ba:тауар",
+   "kind": "word",
+   "lang": "ba",
+   "text": "тауар",
+   "gloss": "commodity",
+   "palace": true
+  },
+  {
    "id": "ba:тауыш",
    "kind": "word",
    "lang": "ba",
@@ -6587,6 +6627,14 @@
    "text": "таң",
    "gloss": "dawn",
    "palace": false
+  },
+  {
+   "id": "ba:таҫтамал",
+   "kind": "word",
+   "lang": "ba",
+   "text": "таҫтамал",
+   "gloss": "towel",
+   "palace": true
   },
   {
    "id": "ba:театр",
@@ -7674,6 +7722,14 @@
    "lang": "ba",
    "text": "ултырғыс",
    "gloss": "chair",
+   "palace": true
+  },
+  {
+   "id": "ba:умарта",
+   "kind": "word",
+   "lang": "ba",
+   "text": "умарта",
+   "gloss": "hive, beehive",
    "palace": true
   },
   {
@@ -9609,8 +9665,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡапҡа",
-   "gloss": "",
-   "palace": false
+   "gloss": "gate",
+   "palace": true
   },
   {
    "id": "ba:ҡар",
@@ -9849,8 +9905,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "ҡашыҡ",
-   "gloss": "",
-   "palace": false
+   "gloss": "spoon",
+   "palace": true
   },
   {
    "id": "ba:ҡая",
@@ -10717,6 +10773,14 @@
    "palace": false
   },
   {
+   "id": "ba:һатыусы",
+   "kind": "word",
+   "lang": "ba",
+   "text": "һатыусы",
+   "gloss": "vendor",
+   "palace": true
+  },
+  {
    "id": "ba:һау",
    "kind": "word",
    "lang": "ba",
@@ -10770,7 +10834,7 @@
    "lang": "ba",
    "text": "һауыт",
    "gloss": "vessels",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:һағыш",
@@ -11193,8 +11257,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "һөйләшеү",
-   "gloss": "",
-   "palace": false
+   "gloss": "chat",
+   "palace": true
   },
   {
    "id": "ba:һөйләү",
@@ -12596,10 +12660,22 @@
    "text": "Ирәмәл · Iremel mountain"
   },
   {
+   "id": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Һабантуй · Bashkir Sabantuy, the plough feast"
+  },
+  {
    "id": "perch:bashkir:bizhbulyak_tirma",
    "kind": "perch",
    "palace_id": "bashkir",
    "text": "Тирмә · A felt yurt"
+  },
+  {
+   "id": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Умарталыҡ · A Bashkir apiary and honey house"
   },
   {
    "id": "perch:bashkir:shihan_toratau",
@@ -12636,6 +12712,12 @@
    "kind": "perch",
    "palace_id": "bashkir",
    "text": "Башҡорт дәүләт университеты · Bashkir State University"
+  },
+  {
+   "id": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "palace_id": "bashkir",
+   "text": "Гостиный двор · Gostiny Dvor, the old merchants' hall"
   },
   {
    "id": "perch:bashkir:ufa_kurai",
@@ -25577,6 +25659,14 @@
    "palace": true
   },
   {
+   "id": "tt:акса",
+   "kind": "word",
+   "lang": "tt",
+   "text": "акса",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:акча",
    "kind": "word",
    "lang": "tt",
@@ -26751,6 +26841,14 @@
    "text": "бит",
    "gloss": "face",
    "palace": true
+  },
+  {
+   "id": "tt:битлек",
+   "kind": "word",
+   "lang": "tt",
+   "text": "битлек",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:биш",
@@ -28057,6 +28155,14 @@
    "palace": true
   },
   {
+   "id": "tt:емкость",
+   "kind": "word",
+   "lang": "tt",
+   "text": "емкость",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:ер",
    "kind": "word",
    "lang": "tt",
@@ -28469,6 +28575,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "искер",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:искече",
+   "kind": "word",
+   "lang": "tt",
+   "text": "искече",
    "gloss": "",
    "palace": false
   },
@@ -30391,6 +30505,14 @@
    "text": "күз",
    "gloss": "eye",
    "palace": true
+  },
+  {
+   "id": "tt:күзәнәк",
+   "kind": "word",
+   "lang": "tt",
+   "text": "күзәнәк",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:күк",
@@ -32625,6 +32747,14 @@
    "palace": true
   },
   {
+   "id": "tt:сөлге",
+   "kind": "word",
+   "lang": "tt",
+   "text": "сөлге",
+   "gloss": "",
+   "palace": false
+  },
+  {
    "id": "tt:сөт",
    "kind": "word",
    "lang": "tt",
@@ -32693,6 +32823,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "табышмак",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:тавар",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тавар",
    "gloss": "",
    "palace": false
   },
@@ -32823,6 +32961,14 @@
    "text": "тау",
    "gloss": "mountain, hill",
    "palace": true
+  },
+  {
+   "id": "tt:тауар",
+   "kind": "word",
+   "lang": "tt",
+   "text": "тауар",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:таш",
@@ -33047,6 +33193,14 @@
    "text": "тиң",
    "gloss": "equal",
    "palace": true
+  },
+  {
+   "id": "tt:товар",
+   "kind": "word",
+   "lang": "tt",
+   "text": "товар",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:тоз",
@@ -33695,6 +33849,14 @@
    "text": "ул",
    "gloss": "son",
    "palace": true
+  },
+  {
+   "id": "tt:умарта",
+   "kind": "word",
+   "lang": "tt",
+   "text": "умарта",
+   "gloss": "",
+   "palace": false
   },
   {
    "id": "tt:умартачы",
@@ -34989,6 +35151,14 @@
    "kind": "word",
    "lang": "tt",
    "text": "юклык",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "tt:юкә",
+   "kind": "word",
+   "lang": "tt",
+   "text": "юкә",
    "gloss": "",
    "palace": false
   },
@@ -45714,7 +45884,17 @@
    "kind": "in"
   },
   {
+   "a": "perch:bashkir:bizhbulyak_habantuy",
+   "b": "locus:bashkir:locus_bizhbulyak",
+   "kind": "in"
+  },
+  {
    "a": "perch:bashkir:bizhbulyak_tirma",
+   "b": "locus:bashkir:locus_bizhbulyak",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:bizhbulyak_umarta",
    "b": "locus:bashkir:locus_bizhbulyak",
    "kind": "in"
   },
@@ -45745,6 +45925,11 @@
   },
   {
    "a": "perch:bashkir:ufa_bsu",
+   "b": "locus:bashkir:locus_ufa",
+   "kind": "in"
+  },
+  {
+   "a": "perch:bashkir:ufa_gostiny",
    "b": "locus:bashkir:locus_ufa",
    "kind": "in"
   },
@@ -46654,6 +46839,12 @@
   },
   {
    "a": "ba:ат",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:ат",
    "b": "perch:bashkir:shulgan_cave",
    "kind": "perch",
    "room": "heart"
@@ -46678,6 +46869,12 @@
   },
   {
    "a": "ba:ауыл",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ауыл",
    "b": "perch:bashkir:bizhbulyak_tirma",
    "kind": "perch",
    "room": "eagle"
@@ -46693,6 +46890,18 @@
    "b": "perch:nature:orchard",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "ba:ауыҙ",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:аш",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ba:аш",
@@ -46731,6 +46940,12 @@
    "room": "eagle"
   },
   {
+   "a": "ba:аҙым",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
    "a": "ba:аҡ",
    "b": "perch:bashkir:shihan_toratau",
    "kind": "perch",
@@ -46750,6 +46965,12 @@
   },
   {
    "a": "ba:аҡса",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:аҡса",
    "b": "perch:everyday:market",
    "kind": "perch",
    "room": "listen"
@@ -46762,15 +46983,33 @@
   },
   {
    "a": "ba:байрам",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:байрам",
    "b": "perch:everyday:feast",
    "kind": "perch",
    "room": "eagle"
   },
   {
    "a": "ba:байраҡ",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:байраҡ",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:бал",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:бал",
@@ -46781,6 +47020,12 @@
   {
    "a": "ba:бал",
    "b": "perch:everyday:market",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:балауыҙ",
+   "b": "perch:bashkir:bizhbulyak_umarta",
    "kind": "perch",
    "room": "close"
   },
@@ -46810,9 +47055,21 @@
   },
   {
    "a": "ba:бармаҡ",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:бармаҡ",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "ba:батыр",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:батыр",
@@ -46829,6 +47086,12 @@
   {
    "a": "ba:бау",
    "b": "perch:nature:orchard",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:бағана",
+   "b": "perch:bashkir:ufa_gostiny",
    "kind": "perch",
    "room": "gate"
   },
@@ -46899,6 +47162,12 @@
    "room": "heart"
   },
   {
+   "a": "ba:бейеү",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
    "a": "ba:бейә",
    "b": "perch:everyday:feast",
    "kind": "perch",
@@ -46948,6 +47217,12 @@
   },
   {
    "a": "ba:бина",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:бина",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
    "room": "eagle"
@@ -46963,6 +47238,12 @@
    "b": "perch:everyday:library",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "ba:битлек",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "ba:бишек",
@@ -47152,6 +47433,12 @@
   },
   {
    "a": "ba:ел",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
+   "a": "ba:ел",
    "b": "perch:bashkir:shihan_toratau",
    "kind": "perch",
    "room": "listen"
@@ -47260,6 +47547,12 @@
   },
   {
    "a": "ba:ишек",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ишек",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
    "room": "gate"
@@ -47287,6 +47580,12 @@
    "b": "perch:everyday:library",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "ba:йомортҡа",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "ba:йомортҡа",
@@ -47380,6 +47679,12 @@
   },
   {
    "a": "ba:йыр",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
+   "a": "ba:йыр",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
    "room": "listen"
@@ -47413,6 +47718,12 @@
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "ba:йүкә",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "ba:йәй",
@@ -47475,8 +47786,26 @@
    "room": "close"
   },
   {
+   "a": "ba:кеше",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "ba:киләсәк",
    "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:кирбес",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:кис",
+   "b": "perch:bashkir:ufa_gostiny",
    "kind": "perch",
    "room": "lookout"
   },
@@ -47607,6 +47936,12 @@
    "room": "path"
   },
   {
+   "a": "ba:күҙәнәк",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ba:кәбеҫтә",
    "b": "perch:everyday:market",
    "kind": "perch",
@@ -47655,6 +47990,12 @@
    "room": "heart"
   },
   {
+   "a": "ba:көрәш",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:лампа",
    "b": "perch:everyday:home",
    "kind": "perch",
@@ -47673,8 +48014,20 @@
    "room": "gate"
   },
   {
+   "a": "ba:магазин",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "ba:майҙан",
    "b": "perch:bashkir:ufa_arena",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:майҙан",
+   "b": "perch:bashkir:ufa_gostiny",
    "kind": "perch",
    "room": "eagle"
   },
@@ -47788,9 +48141,21 @@
   },
   {
    "a": "ba:сәй",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:сәй",
    "b": "perch:everyday:kitchen",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:сәскә",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:сәскә",
@@ -47866,6 +48231,12 @@
   },
   {
    "a": "ba:тарих",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:тарих",
    "b": "perch:everyday:library",
    "kind": "perch",
    "room": "lookout"
@@ -47925,6 +48296,12 @@
    "room": "eagle"
   },
   {
+   "a": "ba:тауар",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:тауыш",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
@@ -47933,6 +48310,12 @@
   {
    "a": "ba:тауыш",
    "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
+   "a": "ba:тауыш",
+   "b": "perch:bashkir:ufa_gostiny",
    "kind": "perch",
    "room": "listen"
   },
@@ -48027,6 +48410,12 @@
    "room": "path"
   },
   {
+   "a": "ba:таҫтамал",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:тейен",
    "b": "perch:nature:tracks",
    "kind": "perch",
@@ -48106,7 +48495,19 @@
   },
   {
    "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
    "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:bizhbulyak_umarta",
    "kind": "perch",
    "room": "lookout"
   },
@@ -48143,6 +48544,12 @@
   {
    "a": "ba:тыныслыҡ",
    "b": "perch:bashkir:ufa_bsu",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:тыныслыҡ",
+   "b": "perch:bashkir:ufa_gostiny",
    "kind": "perch",
    "room": "lookout"
   },
@@ -48202,6 +48609,12 @@
   },
   {
    "a": "ba:тәҙрә",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:тәҙрә",
    "b": "perch:everyday:home",
    "kind": "perch",
    "room": "path"
@@ -48243,10 +48656,28 @@
    "room": "eagle"
   },
   {
+   "a": "ba:умарта",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "ba:умартасы",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "ba:урам",
    "b": "perch:bashkir:ufa_arena",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "ba:урам",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:урам",
@@ -48263,6 +48694,12 @@
   {
    "a": "ba:урман",
    "b": "perch:bashkir:belorets_iremel",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:урман",
+   "b": "perch:bashkir:bizhbulyak_umarta",
    "kind": "perch",
    "room": "eagle"
   },
@@ -48322,6 +48759,12 @@
   },
   {
    "a": "ba:ут",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "ba:ут",
    "b": "perch:bashkir:yamantau_uraltau",
    "kind": "perch",
    "room": "gate"
@@ -48355,6 +48798,12 @@
    "b": "perch:bashkir:ufa_bsu",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:халыҡ",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "ba:халыҡ",
@@ -48447,6 +48896,12 @@
    "room": "path"
   },
   {
+   "a": "ba:юл",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "ba:юрған",
    "b": "perch:everyday:home",
    "kind": "perch",
@@ -48460,7 +48915,19 @@
   },
   {
    "a": "ba:ялан",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ялан",
    "b": "perch:bashkir:bizhbulyak_tirma",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ялан",
+   "b": "perch:bashkir:bizhbulyak_umarta",
    "kind": "perch",
    "room": "eagle"
   },
@@ -48523,6 +48990,12 @@
    "b": "perch:nature:island",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ba:ярыш",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:ярыш",
@@ -48598,6 +49071,12 @@
   },
   {
    "a": "ba:ҡала",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
+   "a": "ba:ҡала",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
    "room": "eagle"
@@ -48616,15 +49095,39 @@
   },
   {
    "a": "ba:ҡалаҡ",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡалаҡ",
    "b": "perch:everyday:kitchen",
    "kind": "perch",
    "room": "close"
   },
   {
    "a": "ba:ҡанат",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
+   "a": "ba:ҡанат",
    "b": "perch:nature:tracks",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:ҡапҡа",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:ҡапҡа",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "ba:ҡар",
@@ -48693,6 +49196,12 @@
    "room": "eagle"
   },
   {
+   "a": "ba:ҡашыҡ",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:ҡая",
    "b": "perch:bashkir:shihan_toratau",
    "kind": "perch",
@@ -48751,6 +49260,12 @@
    "b": "perch:nature:orchard",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ba:ҡорт",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:ҡорт",
@@ -48868,6 +49383,12 @@
   },
   {
    "a": "ba:ҡул",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "ba:ҡул",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
    "room": "close"
@@ -48901,6 +49422,12 @@
    "b": "perch:everyday:kitchen",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "ba:ҡурай",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "listen"
   },
   {
    "a": "ba:ҡурай",
@@ -48949,6 +49476,12 @@
    "b": "perch:bashkir:yamantau_uraltau",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:ҡымыҙ",
+   "b": "perch:bashkir:bizhbulyak_habantuy",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ba:ҡымыҙ",
@@ -49095,6 +49628,12 @@
    "room": "listen"
   },
   {
+   "a": "ba:һатыусы",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:һауа",
    "b": "perch:bashkir:ufa_kurai",
    "kind": "perch",
@@ -49105,6 +49644,12 @@
    "b": "perch:everyday:feast",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "ba:һауыт",
+   "b": "perch:bashkir:bizhbulyak_umarta",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:һеркә",
@@ -49231,6 +49776,12 @@
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "ba:һөйләшеү",
+   "b": "perch:bashkir:ufa_gostiny",
+   "kind": "perch",
+   "room": "listen"
   },
   {
    "a": "ba:һөт",
@@ -88898,6 +89449,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:акса",
+   "b": "ba:аҡса",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "v"
+  },
+  {
    "a": "tt:акча",
    "b": "ba:аҡса",
    "kind": "twin",
@@ -89418,6 +89977,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:балавыз",
+   "b": "ba:балауыҙ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:балас",
    "b": "ba:балаҫ",
    "kind": "twin",
@@ -89712,6 +90279,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "mod_ass"
+  },
+  {
+   "a": "tt:битлек",
+   "b": "ba:битлек",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:бишек",
@@ -90602,6 +91177,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:емкость",
+   "b": "ba:һауыт",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:ер",
    "b": "ba:ер",
    "kind": "twin",
@@ -90944,6 +91527,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:искече",
+   "b": "ba:кеше",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:искәрмә",
@@ -92324,6 +92915,14 @@
   {
    "a": "tt:күз",
    "b": "ba:тоҡан",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:күзәнәк",
+   "b": "ba:күҙәнәк",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -94274,6 +94873,14 @@
    "pos": "n"
   },
   {
+   "a": "tt:сөлге",
+   "b": "ba:таҫтамал",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
    "a": "tt:сөт",
    "b": "ba:һөт",
    "kind": "twin",
@@ -94324,6 +94931,14 @@
   {
    "a": "tt:табышмак",
    "b": "ba:йомаҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:тавар",
+   "b": "ba:тауар",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -94460,6 +95075,14 @@
   {
    "a": "tt:тау",
    "b": "ba:тау",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:тауар",
+   "b": "ba:тауар",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
@@ -94720,6 +95343,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "adj"
+  },
+  {
+   "a": "tt:товар",
+   "b": "ba:тауар",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:тоз",
@@ -95328,6 +95959,14 @@
    "source": "Apertium",
    "verified": false,
    "pos": "det"
+  },
+  {
+   "a": "tt:умарта",
+   "b": "ba:умарта",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
   },
   {
    "a": "tt:умартачы",
@@ -96468,6 +97107,14 @@
   {
    "a": "tt:юклык",
    "b": "ba:юҡлыҡ",
+   "kind": "twin",
+   "source": "Apertium",
+   "verified": false,
+   "pos": "n"
+  },
+  {
+   "a": "tt:юкә",
+   "b": "ba:йүкә",
    "kind": "twin",
    "source": "Apertium",
    "verified": false,
