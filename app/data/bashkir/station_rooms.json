@@ -1,0 +1,469 @@
+{
+ "about": "Seven pictures at every station (user 2026-12-22/23: seven pictures a place, two words a picture). One entry per station id in loci.json: seven rooms in the Perch order eagle, gate, path, heart, close, listen, lookout; each room names two of the station's own words and a short scene for the painter (one place, one subject, one action). Pictures: palaces/<palace>/pictures/<palace>-<station id>-<room>.jpg. Checked by tools/station_rooms.py.",
+ "rooms": {
+  "station_ufa_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Өфө",
+     "ил"
+    ],
+    "scene": "the city of Ufa on its high green bank, a golden eagle gliding over the wide river at sunrise"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "парламент",
+     "флаг"
+    ],
+    "scene": "a white parliament building with tall columns, a blue green white flag lifting in the wind over the doors"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "граждан",
+     "сайлау"
+    ],
+    "scene": "a citizen walking up wide stone steps with a folded paper ballot, autumn leaves on the stairs"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "Салауат Юлаев",
+     "батыр"
+    ],
+    "scene": "a bronze horseman statue on a cliff edge, a child at its base looking up in wonder"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "конституция",
+     "закон"
+    ],
+    "scene": "a thick blue book lying open on a wooden lectern, a quill beside it, soft lamp light"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "гимн",
+     "тел"
+    ],
+    "scene": "a children's choir singing on the steps, mouths open in song, music notes drifting like birds"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ватан",
+     "халыҡ"
+    ],
+    "scene": "a crowd of families on a hill at dusk watching the lit city below, arms around each other"
+   }
+  ],
+  "station_two_fountains_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ике",
+     "осрашыу"
+    ],
+    "scene": "two great rivers meeting from above, one dark and one light, a bird flying over the joining waters"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "майҙан",
+     "сәғәт"
+    ],
+    "scene": "a city square with a tall clock on a pole, pigeons rising, morning light on the cobbles"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "урам",
+     "трамвай"
+    ],
+    "scene": "a red tram rolling down a leafy street, a traveller waving from the stop"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "мәсет",
+     "иртән"
+    ],
+    "scene": "a mosque with a green dome glowing in early morning light, a man walking toward its door"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "почта",
+     "магазин"
+    ],
+    "scene": "a small envelope on a shop counter, a postal stamp beside a jar of sweets"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "әңгәмә",
+     "рәхмәт"
+    ],
+    "scene": "two old friends talking on a park bench by a fountain, one hand on the other's shoulder in thanks"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "кисен",
+     "һау бул"
+    ],
+    "scene": "a traveller waving goodbye at a bus window at evening, the fountain lights shining behind"
+   }
+  ],
+  "station_three_shikhans_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "шихан",
+     "өс"
+    ],
+    "scene": "three lone rounded limestone hills rising from flat fields, seen from high above, morning mist"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "Торатау",
+     "ҡая"
+    ],
+    "scene": "a single grassy hill with pale rock cliffs on its side, a path winding up to the top"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ғалим",
+     "ҡорамал"
+    ],
+    "scene": "a geologist with a small hammer kneeling by white rock, a magnifying glass in hand"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "диңгеҙ",
+     "миллион"
+    ],
+    "scene": "an ancient warm sea full of coral and shells, where the hills will one day stand, sunlight through water"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "барлыҡ",
+     "тарихи"
+    ],
+    "scene": "a fossil shell pressed in white limestone, held in an open palm"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "йомаҡ",
+     "серле"
+    ],
+    "scene": "a grandmother telling a riddle by a campfire at the foot of a hill, children leaning in"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "тәбиғәт",
+     "ҡурсалау"
+    ],
+    "scene": "volunteers planting young trees on the slope of a green hill, a wide valley in evening light"
+   }
+  ],
+  "station_shulgan_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Шүлгәнташ",
+     "ҡояш"
+    ],
+    "scene": "a huge cave mouth in a forested limestone cliff, a clear blue river flowing out of it"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "таш",
+     "иҫке"
+    ],
+    "scene": "an old stone arch at the cave entrance, ferns and moss, cool shadow inside"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "йылға",
+     "балыҡ"
+    ],
+    "scene": "a turquoise mountain river running over pebbles, a silver fish leaping in the light"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "Аҡбуҙат",
+     "Хомай"
+    ],
+    "scene": "a white winged horse flying over a starry river, a swan woman with golden wings beside it"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ҡараңғылыҡ",
+     "рух"
+    ],
+    "scene": "red ochre drawings of a horse and a sun on a cave wall, lit by a small oil lamp"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "риүәйәт",
+     "баба"
+    ],
+    "scene": "a grandfather by a fire at the cave mouth telling a legend, two children listening with wide eyes"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "йондоҙ",
+     "ай"
+    ],
+    "scene": "a quiet river valley at night under a full moon and many stars, the cave a dark eye in the cliff"
+   }
+  ],
+  "station_yamantau_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Ямантау",
+     "тау"
+    ],
+    "scene": "a high rounded mountain above endless dark forest, snow on its top, clouds below"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "урман",
+     "ағас"
+    ],
+    "scene": "a tall pine forest at the foot of the mountain, a narrow trail going in, golden light"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "шишмә",
+     "күл"
+    ],
+    "scene": "a hiker kneeling at a cold spring by a small mountain lake, filling a cup"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "айыу",
+     "бүре"
+    ],
+    "scene": "a brown bear and a grey wolf in a forest clearing at a distance, both calm, morning fog"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "сәскә",
+     "үлән"
+    ],
+    "scene": "a purple mountain flower in tall grass, a dew drop on its petal"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ел",
+     "ҡош"
+    ],
+    "scene": "wind bending the grass on a high ridge, a small bird singing on a rock"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "биек",
+     "ҡеүәт"
+    ],
+    "scene": "a traveller standing on the summit rocks, arms open, wide blue sky and mountain ranges beyond"
+   }
+  ],
+  "station_beloretsk_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Белорет",
+     "завод"
+    ],
+    "scene": "an old ironworks town by a river in the Ural mountains, smoke curling from a brick chimney"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "тимер",
+     "болат"
+    ],
+    "scene": "great iron gates of a factory, glowing steel bars stacked inside the doorway"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "эшсе",
+     "эш"
+    ],
+    "scene": "a worker in a leather apron pushing a cart of steel wire along a factory yard"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "тимерсе",
+     "учаҡ"
+    ],
+    "scene": "a blacksmith at a glowing forge fire, sparks flying, hammer raised over the anvil"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "балта",
+     "бысаҡ"
+    ],
+    "scene": "a new axe head and a kitchen knife lying on an anvil, still faintly glowing"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "оҫта",
+     "һөнәр"
+    ],
+    "scene": "an old master showing a young apprentice how to hold the hammer, both smiling"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "алтын",
+     "көмөш"
+    ],
+    "scene": "gold and silver light of sunset on the factory pond, the town quiet after work"
+   }
+  ],
+  "station_seven_girls_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ете",
+     "йондоҙ"
+    ],
+    "scene": "seven bright stars of the Pleiades over a dark steppe, a small village with lit windows below"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ҡыҙ",
+     "һылыу"
+    ],
+    "scene": "seven young women in Bashkir dresses with coin necklaces standing in a row by a lake"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "бейеү",
+     "шатлыҡ"
+    ],
+    "scene": "girls dancing in a circle on a meadow, skirts swirling, ribbons in the air"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "мөхәббәт",
+     "йөрәк"
+    ],
+    "scene": "a young couple sitting on a hill under the stars, a red rose between them"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "хәтер",
+     "тормош"
+    ],
+    "scene": "an old photo album open on a table, a coin necklace lying across its pages"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "һағыш",
+     "өмөт"
+    ],
+    "scene": "a girl at a window at night looking up at the stars, a candle lit beside her"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "тыуған көн",
+     "ғүмер"
+    ],
+    "scene": "a family around a birthday table outdoors at dusk, a cake with candles, stars rising above"
+   }
+  ],
+  "station_bizhbulyak_1": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Бижбуляк",
+     "йорт"
+    ],
+    "scene": "a Bashkir village of wooden houses among birch trees and hills, smoke from chimneys, summer"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ҡунаҡ",
+     "түр"
+    ],
+    "scene": "a host welcoming a guest at the door of a wooden house, carpets and cushions inside"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "умартасы",
+     "бал ҡорто"
+    ],
+    "scene": "a beekeeper in a net hat walking between wooden hives in a flower meadow, bees in the air"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ғаилә",
+     "һый"
+    ],
+    "scene": "a big family at a low table full of food, grandmother pouring tea from a samovar"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "бал",
+     "икмәк"
+    ],
+    "scene": "a wooden bowl of golden honey beside a round loaf of bread on an embroidered cloth"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ҡурай",
+     "моң"
+    ],
+    "scene": "an old man playing a long reed flute on a hill, eyes closed, the wind in the grass"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "сабантуй",
+     "байрам"
+    ],
+    "scene": "a summer village festival on a green field, wrestlers, horse race and flags, families watching"
+   }
+  ]
+ }
+}

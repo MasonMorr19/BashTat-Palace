@@ -262,6 +262,20 @@
     return h;
   }
 
+  // Seven pictures at a station, two of its words in each (app/data/<palace>/station_rooms.json).
+  function stationRooms(p, s) {
+    var ZI = { eagle: "🦅", gate: "🚪", path: "🛤️", heart: "❤️", close: "✋", listen: "👂", lookout: "🔭" };
+    var ZN = { eagle: "Eagle's eye", gate: "Gate", path: "Path", heart: "Heart", close: "Close up", listen: "Listen", lookout: "Lookout" };
+    var byW = {}; (s.words || []).concat(s.more || []).forEach(function (x) { if (!byW[x.w]) byW[x.w] = x; });
+    return '<h3>Seven pictures</h3><div class="strooms">' + s.rooms.map(function (r) {
+      return '<div class="stroom">' + picture(p, s.id + "-" + r.zoom) + '<div class="meta">' + (ZI[r.zoom] || "") + " " + esc(ZN[r.zoom] || r.zoom) + "</div>" +
+        r.words.map(function (wd) {
+          var x = byW[wd] || { w: wd };
+          return '<div class="stw">' + (x.clip ? '<button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(wd) + '">▶</button> ' : "") +
+            '<b>' + esc(wd) + "</b>" + (x.en ? ' <span class="meta">' + esc(x.en) + "</span>" : "") + "</div>";
+        }).join("") + "</div>";
+    }).join("") + "</div>";
+  }
   function viewStation(p, w, s) {
     var lit = store();
     var h = '<p class="crumbs"><a data-home>' + esc(p.name) + "</a> › <a data-wing-back>" + esc(w.name) + "</a> › " + esc(s.title) + "</p>";
@@ -279,6 +293,7 @@
         "<div>Peg: " + esc(s.seal.peg) + "</div><div>Statue: " + esc(s.seal.statue) + "</div><div>Action: " + esc(s.seal.action) + "</div>" +
         '<div class="big">' + esc(s.seal.sentence_tt) + "</div><div>" + esc(s.seal.sentence_en) + "</div></div>";
     }
+    if (s.rooms && s.rooms.length) h += stationRooms(p, s);
     h += s.nature ? natureRooms(p, w.pook.find(function (place) { return place.id === s.nature; })) :
       '<div class="grid">' + s.words.map(function (x) { return wordCard(p, x); }).join("") + "</div>";
     var lines = (s.lines || []).filter(function (l) { return !s.words.some(function (x) { return x.w === l.tt && x.en === l.en; }); });
@@ -1646,7 +1661,9 @@
     document.getElementById("switch").innerHTML = D.palaces.map(function (x) {
       return '<button data-palace="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + (ICON[x.id] || "") + " " + esc(L(x).mind) + "</button>";
     }).join("");
+    var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
+      if (HIDE.indexOf(t[0]) >= 0) return false;
       if (p.id === "russian") return ["palace","contexts","dict","review","pook","net","journey","study","peace","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });

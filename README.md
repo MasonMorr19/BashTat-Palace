@@ -190,6 +190,8 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
 - The page starts private; the owner makes it public with Share on its page.
 - Phones (V_1.3): every room fits the screen width (checked at Pixel 7 size, no sideways scrolling), Perch tables become
   stacked cards with full-width pictures, walk words sit two to a row, and buttons are at least 40 px tall on touch screens.
+- Hidden on the web copy only (owner's choice 2026-12-23): Eleven Pillars, Study files, Add word, Text hunt, Independence
+  and Truth Unveiled (`HIDE` in `tools/build_artifact.py`). The PC app keeps every room.
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
@@ -510,6 +512,15 @@ In the app it sits at the top of **🕸️ BashkortNet / TatarNet / TürkNet Exp
 ## BashTat Net: Tatar and Bashkir twins
 
 `app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
+
+## 🖼️ Seven pictures at every station
+
+Stations get the same seven zoom rooms as Perches (🦅 eagle … 🔭 lookout), one picture each, and each picture
+carries **two of the station's own words**, so seven pictures teach 14 words. They live in
+`app/data/<palace>/station_rooms.json` (two words + a short scene for the painter per room) and show under
+**Seven pictures** at the top of a station. `python tools/station_rooms.py` checks them (CI, `tests/test_station_rooms.py`)
+and `--gaps` lists stations still to do. Pictures: `palaces/<palace>/pictures/<palace>-<station id>-<room>.jpg`.
+Done: all 8 Bashkort stations (56 pictures). Next: Tatar and Turkish, whose stations first need about four more words each.
 
 ## 🦅 Perches: places within a locus (seven zoom rooms)
 
