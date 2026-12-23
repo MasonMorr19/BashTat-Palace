@@ -40,9 +40,9 @@
 </main>
 <script>
 const NET = /*NET_DATA*/null;
-const LANG = { ru: 'Russian', ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay' };
+const LANG = { ru: 'Russian', ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay', ar: 'Arabic', fa: 'Persian', ota: 'Ottoman Turkish', 'trk-pro': 'Proto-Turkic' };
 const COLOR = { ru: '#89b5ff', ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', perch: '#e0c25f', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff', ar: '#4fd1e0', fa: '#c49bff', ota: '#f2a65a', 'trk-pro': '#c8c8c8', 'trk-oat': '#c8c8c8', chg: '#c8c8c8' };
-const EDGE = { translation: 'same scene meaning', twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', rel: 'BashkortNet relation' };
+const EDGE = { translation: 'same scene meaning', twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', origin: 'comes from', 'origin of': 'words that came from it', cognate: 'cousin word', aspect: 'aspect partner', perch: 'at Perch', rel: 'BashkortNet relation' };
 const byId = new Map(NET.nodes.map((n) => [n.id, n]));
 const adj = new Map();
 NET.edges.forEach((e) => { [[e.a, e.b], [e.b, e.a]].forEach(([x, y]) => { if (!adj.has(x)) adj.set(x, []); adj.get(x).push({ to: y, e }); }); });
@@ -60,18 +60,18 @@ function show(id) {
   let s = '';
   nb.forEach((x, i) => {
     const a = (i / Math.max(1, nb.length)) * Math.PI * 2 - Math.PI / 2, px = cx + R * Math.cos(a), py = cy + R * Math.sin(a);
-    const m = byId.get(x.to), dash = x.e.kind === 'twin' && x.e.verified === false ? ' stroke-dasharray="6 5"' : '';
+    const m = byId.get(x.to), dash = x.e.verified === false ? ' stroke-dasharray="6 5"' : '';
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" stroke="#3a4766" stroke-width="2"${dash}/>`;
     s += `<g style="cursor:pointer" data-id="${esc(x.to)}"><circle cx="${px}" cy="${py}" r="9" fill="${colorOf(m)}"/>`
       + `<text x="${px}" y="${py + (py < cy ? -16 : 26)}" text-anchor="middle" fill="#eef0f5" font-size="17">${esc(labelOf(m)).slice(0, 26)}</text>`
-      + `<text x="${px}" y="${py + (py < cy ? -34 : 44)}" text-anchor="middle" fill="#9aa3b5" font-size="12">${esc(x.e.rel || x.e.kind)}</text></g>`;
+      + `<text x="${px}" y="${py + (py < cy ? -34 : 44)}" text-anchor="middle" fill="#9aa3b5" font-size="12">${esc(x.e.rel || ({ bor: 'borrowed', inh: 'inherited', der: 'derived' })[x.e.how] || x.e.kind)}</text></g>`;
   });
   s += `<circle cx="${cx}" cy="${cy}" r="16" fill="${colorOf(n)}"/><text x="${cx}" y="${cy - 26}" text-anchor="middle" fill="#d9b15f" font-size="24" font-weight="600">${esc(labelOf(n))}</text>`;
   if (n.gloss) s += `<text x="${cx}" y="${cy + 40}" text-anchor="middle" fill="#9aa3b5" font-size="15">${esc(n.gloss).slice(0, 40)}</text>`;
   const svg = document.getElementById('g'); svg.innerHTML = s;
   svg.querySelectorAll('[data-id]').forEach((g) => { g.onclick = () => show(g.dataset.id); });
   const groups = {};
-  (adj.get(id) || []).forEach((x) => { const k = x.e.rel ? 'rel · ' + x.e.rel : x.e.kind; (groups[k] = groups[k] || []).push(x); });
+  (adj.get(id) || []).forEach((x) => { const k = x.e.rel ? 'rel · ' + x.e.rel : x.e.kind === 'origin' && x.e.b === id ? 'origin of' : x.e.kind; (groups[k] = groups[k] || []).push(x); });
   document.getElementById('info').innerHTML = `<p class="k">${esc(n.kind === 'word' ? LANG[n.lang] || n.lang : n.kind)}${n.palace ? ' · in a palace' : ''}</p>
     <h2 style="margin:4px 0">${esc(labelOf(n))}</h2><p class="muted">${esc(n.gloss || '')}</p>`
     + Object.entries(groups).map(([k, xs]) => `<p class="k">${esc(EDGE[k] || k)} (${xs.length})</p>` + xs.map((x) => {
@@ -79,7 +79,7 @@ function show(id) {
       const note = x.e.via ? ` · via ${x.e.via}` : (x.e.source ? ` · ${x.e.source}` : '');
       return `<span class="chip" data-id="${esc(x.to)}" title="${esc(note)}">${esc(labelOf(m))}${m.kind === 'word' && m.lang !== n.lang ? ' <small class="muted">' + esc(LANG[m.lang] || m.lang) + '</small>' : ''}</span>`;
     }).join('')).join('')
-    + '<p class="muted" style="margin-top:14px">Dashed lines are twins from Apertium, a machine dictionary: likely, not checked. A theme marked “via” was inherited from a twin or the same English gloss.</p>';
+    + '<p class="muted" style="margin-top:14px">Dashed lines rest on one source: twins from Apertium, a machine dictionary, and word histories from Wiktionary. Likely, not checked twice. A theme marked “via” was inherited from a twin or the same English gloss.</p>';
   document.querySelectorAll('#info [data-id]').forEach((c) => { c.onclick = () => show(c.dataset.id); });
 }
 const words = NET.nodes.filter((n) => n.kind !== 'station');
