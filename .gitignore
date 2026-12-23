@@ -22,6 +22,10 @@ corpus/private/
 app/data/*/texts_private.json
 hunt/
 
+# live page of the Turkish batch recorder, and half-written clips
+/recording_now.html
+*.part
+
 # BashTat Net as an Obsidian vault (tools/net_obsidian.py) is made on the PC
 obsidian/
 

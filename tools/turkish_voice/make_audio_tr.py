@@ -42,6 +42,9 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+from say_numbers import misread, say_numbers  # noqa: E402
+
 DATA = ROOT / "app" / "data" / "turkish"
 OUT = ROOT / "palaces" / "turkish" / "audio_tr"
 MODEL = "facebook/mms-tts-tur"
@@ -76,7 +79,7 @@ def tr_lower(text: str) -> str:
 
 
 def speakable(text: str, vocab: set[str] | None) -> str:
-    t = tr_lower(text)
+    t = tr_lower(say_numbers(text, "tur"))
     if vocab:
         t = "".join(c if c in vocab else " " for c in t)
     return " ".join(t.split())
@@ -105,7 +108,7 @@ def beats(text: str) -> str:
 
 
 def crisp(text: str) -> str:
-    t = norm(text)
+    t = say_numbers(norm(text), "tur")      # the voice has no digits: "15 dakika" -> "on beş dakika"
     if " " not in t:
         t = beats(t)
     return t.rstrip(".!?,") + "."
@@ -116,7 +119,7 @@ def turkish_half(s: str) -> str:
     return norm(s).split(" – ")[0].strip()
 
 
-def collect(data: Path = DATA, everything: bool = False) -> list[str]:
+def collect(data: Path = DATA, everything: bool = False, sentences: bool = True) -> list[str]:
     out: list[str] = []
 
     def load(name):
@@ -137,8 +140,7 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
         out.append(p.get("name", ""))
         for r in p.get("rooms", []):
             out += [r.get("room", ""), r.get("word", ""), r.get("sentence", "")]
-            # quoted example sentences; the voice drops digits, so lines with numbers stay with the browser voice
-            out += [x["t"] for x in r.get("sentences", []) if not re.search(r"\d", x["t"])]
+            out += [x["t"] for x in r.get("sentences", [])]
     for s in (load("songs.json") or {}).get("songs", []):
         out.append(s.get("title", ""))
         out += s.get("words", [])
@@ -149,14 +151,16 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
                 out += [f for f in row[1:3] if f and "…" not in f]
     if everything:
         out += [e["w"] for e in (load("lexicon.json") or {}).get("entries", [])]
-        out += [x["t"] for x in (load("examples.json") or {}).get("sentences", [])]
+        if sentences:  # numbers are spelled out first (say_numbers), so sentences with digits are recorded too
+            out += [x["t"] for x in (load("examples.json") or {}).get("sentences", [])]
     seen, texts = set(), []
     for t in out:
         t = tidy(t)
-        if t and len(t) <= 200 and not t.startswith("http") and key(t) not in seen:
+        if t and len(t) <= (400 if everything else 200) and not t.startswith("http") and key(t) not in seen:
             seen.add(key(t))
             texts.append(t)
-    return texts
+    # the user's order: sentences longer than 25 words are recorded last
+    return [x for x in texts if len(x.split()) <= 25] + [x for x in texts if len(x.split()) > 25]
 
 
 def save_index(index):
@@ -184,7 +188,7 @@ def push_chunk(n_done: int, total: int):
     if branch in ("main", "master"):
         sys.exit("refusing to push clips to main: switch to the project branch first")
     subprocess.run(["git", "add", str(OUT)], cwd=ROOT, check=True)
-    subprocess.run(["git", "commit", "-q", "-m", f"Turkish MMS clips: {n_done} of {total}"], cwd=ROOT, check=False)
+    subprocess.run(["git", "commit", "-q", "-m", f"Turkish MMS clips: {n_done} of {total} [skip ci]"], cwd=ROOT, check=False)
     for attempt in range(4):
         if subprocess.run(["git", "push", "-q", "-u", "origin", branch], cwd=ROOT).returncode == 0:
             print(f"  pushed {n_done}/{total} to {branch}")
@@ -197,18 +201,29 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=MODEL)
     ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--chunk", type=int, default=500)
+    ap.add_argument("--chunk", type=int, default=600)
     ap.add_argument("--hours", type=float, default=3.0)
     ap.add_argument("--push", action="store_true", help="commit and push each chunk")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--all", action="store_true", help="also the open dictionary and example sentences")
+    ap.add_argument("--no-sentences", action="store_true", help="with --all: the dictionary only (sentences recorded elsewhere)")
+    ap.add_argument("--from-end", action="store_true",
+                    help="with --all: example sentences only, last first (long ones still last), to meet another machine in the middle")
     ap.add_argument("--no-crisp", action="store_true", help="turn off beats/stop/silence for endings")
+    ap.add_argument("--numbers", action="store_true",
+                    help="only re-record clips whose text has digits and was read before numbers were spelled out")
     a = ap.parse_args(argv)
-    texts = collect(everything=a.all)
+    texts = collect(everything=a.all, sentences=not a.no_sentences)
     OUT.mkdir(parents=True, exist_ok=True)
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
-    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index)]
+    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index) or misread(index[key(t)])]
+    if a.numbers:
+        todo = [e["text"] for e in index.values() if misread(e)]
+    if a.from_end:
+        sents = {tidy(x["t"]) for x in (json.loads((DATA / "examples.json").read_text(encoding="utf-8")).get("sentences", []))}
+        todo = [t for t in todo if t in sents]
+        todo = [t for t in reversed(todo) if len(t.split()) <= 25] + [t for t in todo if len(t.split()) > 25]
     print(f"{len(texts)} Turkish texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
     if a.list:
         for t in texts[:40]:
@@ -235,7 +250,11 @@ def main(argv=None):
         if time.time() - start > a.hours * 3600:
             print(f"time cap of {a.hours} h reached; run again to go on")
             break
-        say = speakable(t if a.no_crisp else crisp(t), vocab)
+        try:
+            say = speakable(t if a.no_crisp else crisp(t), vocab)
+        except ValueError as e:  # e.g. "H5N1": a number inside a word stays with the browser voice
+            print(f"  skipped: {e}", flush=True)
+            continue
         if say:
             torch.manual_seed(0)  # same text, same clip
             with torch.no_grad():
@@ -253,6 +272,8 @@ def main(argv=None):
                 for p in s.encode(None):
                     c.mux(p)
             index[key(t)] = {"text": t, "said": say, "voice": a.model, "crisp": not a.no_crisp}
+            if re.search(r"[\d½¼¾]", t):
+                index[key(t)]["numbers"] = True
             made += 1
         if n % 10 == 0 or n == len(todo):
             el = time.time() - start
