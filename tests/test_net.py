@@ -154,9 +154,9 @@ class ObsidianWholeVault(unittest.TestCase):
             for link in re.findall(r"\[\[([^\]|]+)", text) if f.endswith(".md") else []:
                 self.assertTrue(link in drawn or names[link.casefold()] == 1, f"{f}: {link}")
 
-    def test_five_drawn_graphs_point_at_notes(self):
+    def test_seven_drawn_graphs_point_at_notes(self):
         drawn = [f for f in self.files if f.endswith(".canvas")]
-        self.assertEqual(len(drawn), 5)
+        self.assertEqual(len(drawn), 7)
         for f in drawn:
             c = json.loads(self.files[f])
             self.assertGreater(len(c["edges"]), 3, f)
