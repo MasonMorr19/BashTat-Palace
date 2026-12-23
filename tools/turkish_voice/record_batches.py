@@ -1,4 +1,4 @@
-"""Record every Turkish dictionary sentence, and commit and push after each batch of 600.
+"""Record every Turkish dictionary sentence (or Russian, with --lang russian), and commit and push after each batch of 600.
 
     python tools/turkish_voice/record_batches.py                  # go on until all are done
     python tools/turkish_voice/record_batches.py --bench 40       # time it, keep nothing
@@ -30,7 +30,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
-import make_audio_tr as M  # noqa: E402
+LANG = os.environ.get("BASHTAT_RECORD_LANG", "turkish")      # set by --lang; the worker processes inherit it
+if LANG == "russian":
+    from russian_voice import make_audio_rus as M  # noqa: E402
+else:
+    import make_audio_tr as M  # noqa: E402
+NAME = LANG.capitalize()
 
 PAGE = M.ROOT / "recording_now.html"
 STOP = M.OUT / "STOP"
@@ -39,6 +44,8 @@ LONG = 25      # words
 
 def sentences() -> list[dict]:
     """Every example sentence once: palace words first, more than LONG words at the very end."""
+    if hasattr(M, "sentences"):
+        return M.sentences()
     rows = json.loads((M.DATA / "examples.json").read_text(encoding="utf-8"))["sentences"]
     words = {M.tr_lower(w["bashkir"]) for w in json.loads((M.DATA / "words.json").read_text(encoding="utf-8"))}
     seen, out = set(), []
@@ -64,7 +71,7 @@ def fast_decoder(model) -> Path:
     import torch
     from torch.nn.utils import parametrize
     from torch.onnx._internal.torchscript_exporter import onnx_proto_utils
-    f = Path(tempfile.gettempdir()) / "bashtat_tur_decoder.onnx"
+    f = Path(tempfile.gettempdir()) / ("bashtat_tur_decoder.onnx" if LANG == "turkish" else f"bashtat_{LANG}_decoder.onnx")
     if not f.is_file():
         for mod in model.modules():
             if parametrize.is_parametrized(mod, "weight"):
@@ -99,6 +106,7 @@ def worker(jobs, done, keep: bool, onnx: str, threads: int):
     torch.set_num_threads(threads)
     tok, model = AutoTokenizer.from_pretrained(M.MODEL), VitsModel.from_pretrained(M.MODEL).eval()
     vocab, rate = set(tok.get_vocab()), model.config.sampling_rate
+    model.speaking_rate = getattr(M, "PACE", model.speaking_rate)
     if onnx:
         import onnxruntime as ort
         so = ort.SessionOptions()
@@ -109,12 +117,16 @@ def worker(jobs, done, keep: bool, onnx: str, threads: int):
     done.put(("ready", "", ""))
     while (text := jobs.get()) is not None:
         try:
-            said = M.speakable(M.crisp(text), vocab)
-            if not said:
+            parts = [M.speakable(x, vocab) for x in (M.pieces(text) if hasattr(M, "pieces") else [M.crisp(text)])]
+            parts = [x for x in parts if x]
+            if not parts:
                 raise ValueError("nothing to say")
+            said, waves = ", ".join(parts), []
             torch.manual_seed(0)  # same text, same clip
             with torch.inference_mode():
-                wav = model(**tok(said, return_tensors="pt")).waveform[0].numpy()
+                for x in parts:
+                    waves += [model(**tok(x, return_tensors="pt")).waveform[0].numpy(), np.zeros(int(rate * 0.35), dtype=np.float32)]
+            wav = np.concatenate(waves[:-1])
             if not np.isfinite(wav).all() or np.abs(wav).max() < 0.001:
                 raise ValueError("silent clip")
             wav = np.concatenate([wav, np.zeros(int(rate * 0.3), dtype=wav.dtype)])
@@ -160,7 +172,7 @@ def commit(n: int, total: int, push: bool) -> str:
         return "nothing new to commit"
     # "[skip ci]": half-way through, the built app data cannot match the clips yet, so GitHub's tests would only
     # fail. The last commit of the branch is made by hand after a rebuild, without this mark, and is tested in full.
-    c = git("commit", "-q", "-m", f"Turkish sentence clips: {n:,} of {total:,} [skip ci]\n\n"
+    c = git("commit", "-q", "-m", f"{NAME} sentence clips: {n:,} of {total:,} [skip ci]\n\n"
             "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     if c.returncode:
         return "COMMIT FAILED: " + (c.stderr or c.stdout).strip()[-300:]
@@ -176,19 +188,20 @@ def commit(n: int, total: int, push: bool) -> str:
 
 def draw(line: str, note: str, recent: list, n: int, total: int):
     rows = "".join(f'<div class="c"><b>{html.escape(r["t"])}</b><i>{html.escape(r["en"])}</i><audio controls preload="none" '
-                   f'src="palaces/turkish/audio_tr/{M.key(r["t"])}.mp3"></audio></div>' for r in reversed(recent[-16:]))
+                   f'src="{M.OUT.relative_to(M.ROOT).as_posix()}/{M.key(r["t"])}.mp3"></audio></div>' for r in reversed(recent[-16:]))
     PAGE.write_text(
-        '<!doctype html><meta charset="utf-8"><title>Turkish recordings</title><style>body{font:18px system-ui;background:#14211c;'
+        f'<!doctype html><meta charset="utf-8"><title>{NAME} recordings</title>' '<style>body{font:18px system-ui;background:#14211c;'
         'color:#f3efe2;max-width:1000px;margin:1.5em auto;padding:0 1em}progress{width:100%;height:24px;accent-color:#ffd76a}'
         '.l{font-size:22px;color:#ffd76a}.c{border-bottom:1px solid #34483f;padding:10px 0}i{display:block;color:#b9c9bf}'
         'audio{height:34px;margin-top:6px}</style><script>setInterval(function(){for(var a of document.querySelectorAll("audio"))'
         'if(!a.paused)return;location.reload()},15000)</script>'
-        f'<h1>🎙 Turkish sentences</h1><progress max="{total}" value="{n}"></progress><p class="l">{html.escape(line)}</p>'
+        f'<h1>🎙 {NAME} sentences</h1><progress max="{total}" value="{n}"></progress><p class="l">{html.escape(line)}</p>'
         f'<p>{html.escape(note)}</p><p>Newest first. The page waits while you listen.</p>{rows}', encoding="utf-8")
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
+    ap.add_argument("--lang", choices=("turkish", "russian"), default=LANG)
     ap.add_argument("--batch", type=int, default=600)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--threads", type=int, default=1, help="processor threads for each voice")
@@ -196,6 +209,9 @@ def main(argv=None):
     ap.add_argument("--bench", type=int, default=0, help="time this many sentences and keep nothing")
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args(argv)
+    if a.lang != LANG:       # start again with the other voice, so that every worker process loads it too
+        raise SystemExit(subprocess.call([sys.executable, __file__, *(sys.argv[1:] if argv is None else argv)],
+                                         env={**os.environ, "BASHTAT_RECORD_LANG": a.lang}))
     rows = sentences()
     by_text = {r["t"]: r for r in rows}
     f = M.OUT / "index.json"
