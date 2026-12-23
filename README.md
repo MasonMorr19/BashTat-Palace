@@ -54,17 +54,17 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 <!-- counts:start -->
 | | 🦅 Bashkort | 🕌 Tatar | 🌹 Turkish | 🌲 Russian |
 |---|---:|---:|---:|---:|
-| Own loci | 11 | 14 | 13 | 0 |
-| Own stations | 11 | 54 | 61 | 0 |
+| Own loci | 11 | 14 | 13 | 2 |
+| Own stations | 11 | 54 | 61 | 18 |
 | Own Perches | 19 | 10 | 31 | 0 |
-| Different words in the walks | 616 | 906 | 1,038 | 308 |
+| Different words in the walks | 616 | 906 | 1,038 | 539 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,380 |
-| Example sentences | 1,721 | 8,463 | 13,780 | 5,050 |
-| Voice clips | 9,411 | 25,589 | 60,300 | 633 |
-| Pictures | 221 | 502 | 705 | 154 |
+| Example sentences | 1,721 | 8,463 | 13,780 | 14,050 |
+| Voice clips | 9,411 | 25,589 | 60,300 | 882 |
+| Pictures | 221 | 502 | 705 | 298 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 10,098 nodes, 16,476 links. **All together:** 95,933 voice clips and 1,582 pictures.
+**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,182 voice clips and 1,726 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -235,7 +235,7 @@ The newest Mind. It has two loci of its own, the three shared walks, its own dic
 
 Each station has a short story in Russian and English, seven Perches and fourteen upper-level words with their stress marks. **One example:** at *Пикник на обочине*, the Path room shows a hand throwing a metal nut with a white ribbon over tall grass, to see if the way is safe. Two words live in it: **га́йка** (nut) and **осторо́жность** (caution). The last room always ends on something hopeful. The stories, scenes and word lists are our own, with no text from the books and no endings given away. Edit the master file `palaces/russian/books.json`, then run `python tools/build_russian_loci.py`.
 
- Because each of its words comes with its Bashkir, Tatar and Turkish partner, it is also the easiest place to compare all four.
+All 144 scenes are painted and every word and story is recorded. In the three shared walks each word comes with its Bashkir, Tatar and Turkish partner, so they are the easiest place to compare all four.
 
 ---
 
@@ -622,7 +622,7 @@ A **graph** is just that: dots (words, places, themes) and lines (how two of the
 - the BashkortNet relations (ISA, HAS_PART …);
 - the **Russian** words of the shared walks, each joined to its Bashkir, Tatar and Turkish word (edge `translation`);
 - **word origins** (edge `origin`, 4,990 links), from Wiktionary etymologies (kaikki.org, CC BY-SA 4.0), made by `python3 tools/etymology.py --src <folder with kaikki/>` into `app/data/net/etymology.json`. They are the **Arabic**, **Persian** and **Ottoman** words behind Bashkir, Tatar and Turkish words, the **Proto-Turkic** roots that make cousins of *баш*, *баш* and *baş* ("head"), Russian loans into Bashkir and Tatar (*автобус*), and the Turkic, Arabic and Persian words behind Russian ones (*карман*, *стакан*, *магазин*, *чемодан*). An origin is kept when its word is in a palace, or when it joins words from two of our languages, so each one is a bridge. It comes from one source, so it is always `verified: false` (shown as "unchecked");
-- **cousins** (edge `cognate`, 598 links): the same old word alive in two Minds, such as Bashkir *дуҫ* and Tatar *дус* ("friend"), also from Wiktionary and unchecked;
+- **cousins** (edge `cognate`, 599 links): the same old word alive in two Minds, such as Bashkir *дуҫ* and Tatar *дус* ("friend"), also from Wiktionary and unchecked;
 - **aspect partners** (edge `aspect`): a Russian imperfective verb and its perfective, *писать* → *написать*;
 - **roots** shared across the Minds, hand-kept with sources in `net/roots.json`. The first is **S-L-M** (peace): *сәлам*, *сәләм*, *selam*, *selamet* and Tagalog *salamat*, with Malay *selam* ("dive") recorded as a false twin.
 
