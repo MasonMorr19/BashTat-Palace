@@ -40,6 +40,32 @@ class TestPaint(unittest.TestCase):
                 paint._painters.clear()
                 paint._painters.update(old_p)
 
+    def test_three_passes_keep_every_version_and_run_once(self):
+        import paint_all
+        from unittest import mock
+        from PIL import Image
+        item = next(i for i in json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"] if i["palace"] == "russian")
+        calls = []
+
+        def redraw(img, prompt, seed, size):
+            calls.append((seed - item["seed"], size))
+            return Image.new("RGB", (size, size))
+        fakes = {"local": lambda p, n, s: Image.new("RGB", (512, 512)), "refine": redraw}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(paint, "ROOT", Path(tmp)), \
+                mock.patch.object(paint_all, "STOP", Path(tmp) / "palaces" / "STOP_PAINT"), \
+                mock.patch.dict(paint._painters, fakes):
+            (Path(tmp) / "palaces").mkdir()
+            args = ["--only", item["id"], "--limit", "1"]
+            paint_all.main(args)                       # pass 1 only
+            paint_all.main(args + ["--passes", "3"])   # a made picture gets passes 2 and 3
+            self.assertEqual(calls, [(1, 512), (2, 768)])
+            d = paint.pic_dir("russian")
+            self.assertEqual([f.name for f in paint.versions("russian", item["id"])],
+                             [f"{item['id']}.v{n}.jpg" for n in (1, 2, 3)])
+            self.assertEqual((d / f"{item['id']}.jpg").read_bytes(), (d / f"{item['id']}.v3.jpg").read_bytes())
+            rec = paint.read_index("russian")[item["id"]]
+            self.assertEqual((rec["shown"], rec["passes"], [x["v"] for x in rec["versions"]]), (3, 3, [1, 2, 3]))
+
     def test_painter_uses_the_graphics_card_only_when_there_is_one(self):
         import os
         from types import SimpleNamespace as NS
