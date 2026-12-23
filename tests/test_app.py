@@ -62,6 +62,7 @@ class EveryRoom(unittest.TestCase):
             _, rooms = self.rooms(at)
             for name in names:
                 self.assertTrue(any(name in r for r in rooms), f"{palace}: {name}")
+            self.assertFalse(any("Zır" in r for r in rooms), "Zır lives only in BashTat.bat on the PC")
 
     def test_russian_mind(self):
         rooms = self.walk("russian")

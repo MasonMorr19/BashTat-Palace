@@ -323,7 +323,7 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 | 🧘 **Sacred Practice** \* | Breathing and silence timers, a log of thoughts, and progress you set yourself |
 | 📥 **Study files** | Downloads: the one-file app, a zip with every clip, an Anki deck and a printable PDF whose QR codes play each word |
 | ➕ **Add word**, 📚 **Text hunt** \* | Bring in your own words and texts (see [Windows helpers](#windows-helpers-double-click)) |
-| 🎶 **Zır · songs** \* | Songs you learn by ear, such as textbook tracks. Keep them in `songs/private/<palace>/` (git-ignored, see [songs/README.md](songs/README.md)) with a `.txt` of the same name for the words; the room plays them on BashTat.bat (PC only, not in Streamlit or the web copy) and marks the palace words in each. ▶ Open my songs folder (`zir.bat`) opens the folder, so you can drag songs into Ableton or any audio program, and can start the captions tool on whatever the speakers play (`live_subs.py --loopback --prior tt`). The songs never go to GitHub |
+| 🎶 **Zır · songs** | Songs you learn by ear, such as textbook tracks. Keep them in `songs/private/<palace>/` (git-ignored, see [songs/README.md](songs/README.md)) with a `.txt` of the same name for the words. The room marks the palace words in each, slows a song down without changing its pitch, repeats the part you choose, and sends the sound to any output such as VB-Cable. ▶ Open my songs folder (`zir.bat`) opens the folder, so you can drag songs into Ableton, and can start the captions tool on whatever your speakers play. PC only: not in Streamlit, on GitHub or in the web copy |
 | ⚙️ **Settings** | Voice speed, save, load or reset progress, choose or repaint pictures |
 
 \* Not in the Russian Mind yet.
