@@ -149,8 +149,18 @@ def pictures(out):
 
 # rooms left off the web copy's sidebar (user's card 2026-12-23: "Web copy only"); the PC app keeps them all.
 # Add word, Text hunt and Study files need the PC; Eleven Pillars only explains the app; Truth Unveiled repeats
-# Golden Light; Independence is political text.
-HIDE = ["pillars", "study", "addword", "hunt", "indep", "truth"]
+# Golden Light; Independence is political text. Owner 2026-12-23: also leave Sacred Practice, Radio & podcasts and
+# TV & World TV to the PC and Streamlit apps, to keep room for more stations.
+HIDE = ["pillars", "study", "addword", "hunt", "indep", "truth", "sacred", "radio", "tv"]
+
+
+def slim_data(path):
+    """Empty the TV and radio lists in the web copy's data.js: their rooms are hidden there."""
+    s = path.read_text(encoding="utf-8")
+    head, body = s.split("window.BASHTAT = ", 1)
+    d = json.loads(body.rstrip().rstrip(";"))
+    d["tv"], d["media"] = {}, {"radio": [], "podcasts": []}
+    path.write_text(head + "window.BASHTAT = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 
 
 def index_html(version):
@@ -194,6 +204,7 @@ def main():
     for rel in COPY:
         (out / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(EX / rel, out / rel)
+    slim_data(out / "data.js")
     shutil.copyfile(ART / "packs.js", out / "packs.js")
     shutil.copyfile(ROOT / "web" / "net.html", out / "net.html")
     (out / "index.html").write_text(index_html(version), encoding="utf-8")
