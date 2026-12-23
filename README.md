@@ -58,13 +58,13 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Own stations | 11 | 54 | 61 | 18 |
 | Own Perches | 19 | 10 | 31 | 0 |
 | Different words in the walks | 616 | 906 | 1,038 | 539 |
-| Dictionary entries | 7,559 | 1,362 | 46,032 | 52,380 |
-| Example sentences | 1,721 | 8,463 | 13,780 | 14,050 |
-| Voice clips | 9,411 | 25,589 | 60,300 | 882 |
+| Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
+| Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
+| Voice clips | 9,411 | 25,576 | 60,280 | 882 |
 | Pictures | 221 | 502 | 705 | 298 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,182 voice clips and 1,726 pictures.
+**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,149 voice clips and 1,726 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
