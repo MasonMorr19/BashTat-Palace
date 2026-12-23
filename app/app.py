@@ -4044,7 +4044,11 @@ elif "Сәлам course" in selected_page:
         lessons = mod["lessons"]
         les = lessons[st.selectbox("Lesson", range(len(lessons)), key=f"selam_lesson_{mod['id']}",
                                    format_func=lambda i: f"{lessons[i]['n']} {lessons[i]['tt']} · {lessons[i]['en']}")]
-        tab_w, tab_s, tab_q, tab_k = st.tabs(["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "👤 Кем or Нәрсә?"])
+        kk = [dict(w, ans="Кем? (who)" if w["kem"] else "Нәрсә? (what)")
+              for l in lessons for w in l["words"] if "kem" in w]
+        names = ["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "🗣️ Sentence quiz"]
+        tabs = st.tabs(names + (["👤 Кем or Нәрсә?"] if kk else []))
+        tab_w, tab_s, tab_q, tab_f = tabs[:4]
         with tab_w:
             if les.get("rule"):
                 st.info(les["rule"])
@@ -4074,11 +4078,13 @@ elif "Сәлам course" in selected_page:
         with tab_q:
             selam_quiz(f"selam_q_{mod['id']}_{les['n']}", les["words"], lambda w: w["tt"], lambda w: w["en"],
                        "What does it mean? Tap the English.")
-        with tab_k:
-            kk = [dict(w, ans="Кем? (who)" if w["kem"] else "Нәрсә? (what)")
-                  for l in lessons for w in l["words"] if "kem" in w]
-            selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
-                       "Do you ask **кем?** or **нәрсә?** about it? (Animals get кем? too.)")
+        with tab_f:
+            selam_quiz(f"selam_sent_{mod['id']}", [f for l in lessons for f in l.get("frames", [])],
+                       lambda f: f["tt"], lambda f: f["en"], "Read the whole sentence, then pick what it says.")
+        if kk:
+            with tabs[4]:
+                selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
+                           "Do you ask **кем?** or **нәрсә?** about it? (Animals get кем? too.)")
 
 elif "Lectures & Books" in selected_page:
     st.title("🎓 Lectures & Books — Лекцияләр һәм китаплар")

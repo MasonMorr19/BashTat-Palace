@@ -60,11 +60,11 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Different words in the walks | 616 | 906 | 1,038 | 308 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 0 |
 | Example sentences | 1,721 | 8,463 | 13,780 | 0 |
-| Voice clips | 9,411 | 25,589 | 5,953 | 633 |
+| Voice clips | 9,411 | 25,648 | 5,953 | 633 |
 | Pictures | 221 | 502 | 705 | 154 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 5,015 nodes, 10,885 links. **All together:** 41,586 voice clips and 1,582 pictures.
+**BashTat Net:** 5,015 nodes, 10,885 links. **All together:** 41,645 voice clips and 1,582 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind; the Russian Mind so far lives entirely in the shared walks.
@@ -345,7 +345,7 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 |---|---|
 | 🧩 **Verb Lab** | 157 verbs, 7 tenses, 6 persons, yes and no, every form in coloured pieces |
 | 📚 **Grammar** | Cases, pronouns, days, numbers, comparing, linking words and sentence building |
-| 📗 **Сәлам course** | Two modules so far (17 lessons), following the order of the Сәлам school course in our own words |
+| 📗 **Сәлам course** | All ten workbook modules (118 lessons), following the order of the Сәлам school course in our own words |
 | 🎓 **Lectures & Books** | Media notes from the Tatar Vault |
 
 **The Verb Lab in detail.**  📊 a chart of any verb, 7 tenses ×
@@ -385,13 +385,30 @@ your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
 **Сәлам course in detail.** The room follows the order of the Сәлам school course
 (Tatarstan's Institute for Educational Development, [selam.tatar](https://selam.tatar/)),
 one module at a time: word cards with beats and the Tatar voice, "Say it in a
-sentence" lines, a short grammar note per lesson, and three quizzes (What do
-you say? for a moment in the day, a meaning quiz, and Кем or Нәрсә?). The data
+sentence" lines, a short grammar note per lesson, and the quizzes: What do
+you say? for a moment in the day, a meaning quiz, a sentence quiz (read the
+whole sentence, pick what it says), and Кем or Нәрсә? in Modules 1 and 2. The data
 is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
 It holds **our own** word lists, sentences and situations only: the book's
 text, pictures and audio stay out of this public repo, and its own audio is on
 its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
-speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
+speaker's check. Modules 3 to 10 were compared with the Tatar dictionaries,
+the vault and the example sentences where those have the word, but no native
+speaker has read them yet.
+
+| Module | Lessons | What it covers |
+|---|---|---|
+| 1 | 10 | first words, school, home, kin, food |
+| 2 | 7 | greetings, the body, clothes, animals, weather, the day, the house |
+| 3 | 13 | where things are, shops, getting around, trades, sport, lessons, games |
+| 4 | 12 | countries, letters, relatives, the garden, cooking, looks, weather, habits |
+| 5 | 12 | meeting people, heroes, hiking, nature, Tatarstan, guests, festivals |
+| 6 | 12 | character, sport, books, music, museums, peoples, national dress, plans |
+| 7 | 12 | the living world, money, shopping, the city, having fun, films, books |
+| 8 | 12 | native land, the internet, inventions, fashion, health, the future |
+| 9 | 12 | dreams, Tatars in the world, discoveries, ecology, travel, home, friends |
+| 10.1 | 8 | the school year, character, the senses, trends, hobbies, celebrations |
+| 10.2 | 8 | family, feelings, research, art, professions, small towns, holidays |
 
 ### Turkish rooms
 

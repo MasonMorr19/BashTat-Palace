@@ -1526,7 +1526,9 @@
     var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
     if (!mods.length) return "<p>No Сәлам modules yet.</p>";
     var mi = Math.min(state.selm || 0, mods.length - 1), mod = mods[mi], les = mod.lessons, li = Math.min(state.sell || 0, les.length - 1), l = les[li], tab = state.seltab || "words";
-    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["kem", "👤 Кем or Нәрсә?"]];
+    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["sent", "🗣️ Sentence quiz"]];
+    if (les.some(function (x) { return x.words.some(function (w) { return "kem" in w; }); })) TABS.push(["kem", "👤 Кем or Нәрсә?"]);
+    else if (tab === "kem") tab = "words";
     var body;
     if (tab === "words") {
       body = (l.rule ? '<p class="callout">' + esc(l.rule) + "</p>" : "") + '<div class="three">' + l.words.map(function (w) {
@@ -1539,6 +1541,9 @@
       body = mcq("sit" + mi, sits, function (x) { return x.en; }, function (x) { return x.tt; }, "Read the moment, then pick what you would say.");
     } else if (tab === "quiz") {
       body = mcq("q" + mi + "_" + li, l.words, function (w) { return w.tt; }, function (w) { return w.en; }, "What does it mean? Tap the English.");
+    } else if (tab === "sent") {
+      var fr = []; les.forEach(function (x) { (x.frames || []).forEach(function (f) { fr.push(f); }); });
+      body = mcq("sent" + mi, fr, function (f) { return f.tt; }, function (f) { return f.en; }, "Read the whole sentence, then pick what it says.");
     } else {
       var kk = []; les.forEach(function (x) { x.words.forEach(function (w) { if ("kem" in w) kk.push({ tt: w.tt, en: w.en, ans: w.kem ? "Кем? (who)" : "Нәрсә? (what)" }); }); });
       body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it? (Animals get кем? too.)");

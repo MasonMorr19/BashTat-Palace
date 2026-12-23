@@ -31,6 +31,13 @@ class SelamData(unittest.TestCase):
             sits = [s["tt"] for l in m["lessons"] for s in l.get("situations", [])]
             self.assertEqual(len(sits), len(set(sits)), m["id"])
 
+    def test_sentence_quiz_has_one_right_answer(self):
+        for m in DATA["modules"]:
+            frames = [f for l in m["lessons"] for f in l.get("frames", [])]
+            self.assertGreaterEqual(len(frames), 4, m["id"])
+            self.assertEqual(len(frames), len({f["tt"] for f in frames}), m["id"])
+            self.assertEqual(len(frames), len({f["en"] for f in frames}), m["id"])
+
     def test_kem_and_narse_both_present(self):
         for m in DATA["modules"]:
             kem = {w["kem"] for l in m["lessons"] for w in l["words"] if "kem" in w}
