@@ -390,3 +390,11 @@ main code, main a, main td { overflow-wrap:anywhere; }
   main button.cell { padding:4px 6px; min-height:32px; }
   .radios button { padding:10px 8px; }
 }
+
+/* ---- Seven pictures at a station (2026-12-23) ---- */
+.strooms { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; margin:8px 0 16px; }
+.stroom { border:1px solid #e3e5ea; border-radius:12px; padding:8px; background:#fff; }
+.stroom .picbox { width:100%; max-width:none; }
+.stroom img.pic { width:100%; height:auto; border-radius:10px; }
+.stroom .stw { margin:4px 0; font-size:1.1rem; overflow-wrap:anywhere; }
+@media (max-width:700px) { .strooms { grid-template-columns:minmax(0,1fr); } }

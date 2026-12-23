@@ -20,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import nature_walk  # noqa: E402
+import station_rooms  # noqa: E402
 DATA = ROOT / "app" / "data"
 OUT = DATA / "paint" / "prompts.json"
 PALACES = ["bashkir", "tatar", "turkish"]
@@ -98,6 +99,15 @@ def build() -> dict:
                               "title": f"{pk['name']} · {r['room']}",
                               "prompt": fit(f"{clean(pk['en'])}, {REGION[palace]}, " + (scene if scene else f"{r.get('room_en', '').lower()} view" + (f", {sent}" if sent else ""))),
                               "seed": seed(pid)})
+        # seven pictures at a station (app/data/<palace>/station_rooms.json, tools/station_rooms.py)
+        names = {st["id"]: clean(st.get("name", "")) for lc in loci.values() for st in lc.get("stations", [])}
+        lk_of = {st["id"]: lk for lk, lc in loci.items() for st in lc.get("stations", [])}
+        for sid, rooms in station_rooms.load(palace).items():
+            for r in rooms:
+                pid = f"{palace}-{sid}-{r['zoom']}"
+                items.append({"id": pid, "palace": palace, "kind": "station room", "locus": lk_of.get(sid, ""),
+                              "title": f"{names.get(sid, sid)} · {r['zoom']}",
+                              "prompt": fit(f"{REGION[palace]}, {clean(r['scene'])}"), "seed": seed(pid)})
     items.extend(nature_walk.prompts(seed))
     return {"about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py "
                      "from loci.json, pook.json, words.json and station_scenes.json plus the shared nature walk. Edit in the app; this file is regenerated.",

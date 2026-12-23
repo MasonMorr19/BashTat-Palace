@@ -19,9 +19,10 @@ import sys
 import unicodedata
 
 if __package__:
-    from . import nature_walk
+    from . import nature_walk, station_rooms
 else:
     import nature_walk
+    import station_rooms
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "explorer" / "data.js"
@@ -485,6 +486,12 @@ def add_nature(palaces, clips):
 
 def build():
     palaces = [bashkir(), tatar(), turkish()]
+    for p in palaces:  # seven pictures at a station, two of its words each (tools/station_rooms.py)
+        seven = station_rooms.load(p["id"])
+        for w in p["wings"]:
+            for s in w["stations"]:
+                if s["id"] in seven:
+                    s["rooms"] = [{"zoom": r["zoom"], "words": r["words"]} for r in seven[s["id"]]]
     clips = {p: clip_map(p) for p in CLIP_INDEX}
     nature = add_nature(palaces, clips)
     data = {"app": "BashTat", "raw": RAW, "palaces": palaces, "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),

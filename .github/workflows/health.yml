@@ -40,6 +40,12 @@ jobs:
           python3 tools/build_perches.py --check | tee perches.txt
           { echo ""; echo "### Perches"; echo '```'; cat perches.txt; echo '```'; } >> health.md
 
+      - name: Seven pictures at a station (two station words each)
+        run: |
+          python3 tools/station_rooms.py | tee strooms.txt
+          python3 tools/station_rooms.py --gaps | tee -a strooms.txt
+          { echo ""; echo "### Station rooms"; echo '```'; cat strooms.txt; echo '```'; } >> health.md
+
       - name: Word inbox files are well formed
         run: |
           python3 tools/import_words.py --check | tee inbox.txt

@@ -958,6 +958,510 @@
    "seed": 1176369763
   },
   {
+   "id": "bashkir-station_ufa_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, the city of Ufa on its high green bank, a golden eagle gliding over the wide river at sunrise",
+   "seed": 1939755024
+  },
+  {
+   "id": "bashkir-station_ufa_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, a white parliament building with tall columns, a blue green white flag lifting in the wind over the doors",
+   "seed": 45176799
+  },
+  {
+   "id": "bashkir-station_ufa_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a citizen walking up wide stone steps with a folded paper ballot, autumn leaves on the stairs",
+   "seed": 512139814
+  },
+  {
+   "id": "bashkir-station_ufa_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a bronze horseman statue on a cliff edge, a child at its base looking up in wonder",
+   "seed": 1811286518
+  },
+  {
+   "id": "bashkir-station_ufa_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · close",
+   "prompt": "Bashkortostan, southern Ural mountains, a thick blue book lying open on a wooden lectern, a quill beside it, soft lamp light",
+   "seed": 414620514
+  },
+  {
+   "id": "bashkir-station_ufa_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, a children's choir singing on the steps, mouths open in song, music notes drifting like birds",
+   "seed": 1487019800
+  },
+  {
+   "id": "bashkir-station_ufa_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Ufa",
+   "title": "The Parliament Steps · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, a crowd of families on a hill at dusk watching the lit city below, arms around each other",
+   "seed": 1382457847
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, two great rivers meeting from above, one dark and one light, a bird flying over the joining waters",
+   "seed": 82563380
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, a city square with a tall clock on a pole, pigeons rising, morning light on the cobbles",
+   "seed": 168844006
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a red tram rolling down a leafy street, a traveller waving from the stop",
+   "seed": 157884555
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a mosque with a green dome glowing in early morning light, a man walking toward its door",
+   "seed": 1450165990
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · close",
+   "prompt": "Bashkortostan, southern Ural mountains, a small envelope on a shop counter, a postal stamp beside a jar of sweets",
+   "seed": 888517964
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, two old friends talking on a park bench by a fountain, one hand on the other's shoulder in thanks",
+   "seed": 692880391
+  },
+  {
+   "id": "bashkir-station_two_fountains_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "TwoFountains",
+   "title": "The Meeting Point · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, a traveller waving goodbye at a bus window at evening, the fountain lights shining behind",
+   "seed": 863883039
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, three lone rounded limestone hills rising from flat fields, seen from high above, morning mist",
+   "seed": 990283882
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, a single grassy hill with pale rock cliffs on its side, a path winding up to the top",
+   "seed": 322289027
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a geologist with a small hammer kneeling by white rock, a magnifying glass in hand",
+   "seed": 1033416735
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, an ancient warm sea full of coral and shells, where the hills will one day stand, sunlight through water",
+   "seed": 328411871
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · close",
+   "prompt": "Bashkortostan, southern Ural mountains, a fossil shell pressed in white limestone, held in an open palm",
+   "seed": 143011993
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, a grandmother telling a riddle by a campfire at the foot of a hill, children leaning in",
+   "seed": 17791219
+  },
+  {
+   "id": "bashkir-station_three_shikhans_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "ThreeShihans",
+   "title": "The Ancient Reef · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, volunteers planting young trees on the slope of a green hill, a wide valley in evening light",
+   "seed": 1716492530
+  },
+  {
+   "id": "bashkir-station_shulgan_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, a huge cave mouth in a forested limestone cliff, a clear blue river flowing out of it",
+   "seed": 236534785
+  },
+  {
+   "id": "bashkir-station_shulgan_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, an old stone arch at the cave entrance, ferns and moss, cool shadow inside",
+   "seed": 752994897
+  },
+  {
+   "id": "bashkir-station_shulgan_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a turquoise mountain river running over pebbles, a silver fish leaping in the light",
+   "seed": 249453529
+  },
+  {
+   "id": "bashkir-station_shulgan_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a white winged horse flying over a starry river, a swan woman with golden wings beside it",
+   "seed": 1607555213
+  },
+  {
+   "id": "bashkir-station_shulgan_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · close",
+   "prompt": "Bashkortostan, southern Ural mountains, red ochre drawings of a horse and a sun on a cave wall, lit by a small oil lamp",
+   "seed": 47143793
+  },
+  {
+   "id": "bashkir-station_shulgan_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, a grandfather by a fire at the cave mouth telling a legend, two children listening with wide eyes",
+   "seed": 431401749
+  },
+  {
+   "id": "bashkir-station_shulgan_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Shulgan-Tash",
+   "title": "The Cave Mouth · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, a quiet river valley at night under a full moon and many stars, the cave a dark eye in the cliff",
+   "seed": 1793324793
+  },
+  {
+   "id": "bashkir-station_yamantau_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, a high rounded mountain above endless dark forest, snow on its top, clouds below",
+   "seed": 650066887
+  },
+  {
+   "id": "bashkir-station_yamantau_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, a tall pine forest at the foot of the mountain, a narrow trail going in, golden light",
+   "seed": 599053944
+  },
+  {
+   "id": "bashkir-station_yamantau_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a hiker kneeling at a cold spring by a small mountain lake, filling a cup",
+   "seed": 1786792436
+  },
+  {
+   "id": "bashkir-station_yamantau_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a brown bear and a grey wolf in a forest clearing at a distance, both calm, morning fog",
+   "seed": 1301431517
+  },
+  {
+   "id": "bashkir-station_yamantau_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · close",
+   "prompt": "Bashkortostan, southern Ural mountains, a purple mountain flower in tall grass, a dew drop on its petal",
+   "seed": 1369302477
+  },
+  {
+   "id": "bashkir-station_yamantau_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, wind bending the grass on a high ridge, a small bird singing on a rock",
+   "seed": 849180724
+  },
+  {
+   "id": "bashkir-station_yamantau_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Yamantau",
+   "title": "The Summit Path · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, a traveller standing on the summit rocks, arms open, wide blue sky and mountain ranges beyond",
+   "seed": 1769714637
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, an old ironworks town by a river in the Ural mountains, smoke curling from a brick chimney",
+   "seed": 357050600
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, great iron gates of a factory, glowing steel bars stacked inside the doorway",
+   "seed": 1376138928
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a worker in a leather apron pushing a cart of steel wire along a factory yard",
+   "seed": 198870213
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a blacksmith at a glowing forge fire, sparks flying, hammer raised over the anvil",
+   "seed": 1945367018
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · close",
+   "prompt": "Bashkortostan, southern Ural mountains, a new axe head and a kitchen knife lying on an anvil, still faintly glowing",
+   "seed": 626138350
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, an old master showing a young apprentice how to hold the hammer, both smiling",
+   "seed": 1057824836
+  },
+  {
+   "id": "bashkir-station_beloretsk_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Beloretsk",
+   "title": "The Iron Works · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, gold and silver light of sunset on the factory pond, the town quiet after work",
+   "seed": 25784644
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, seven bright stars of the Pleiades over a dark steppe, a small village with lit windows below",
+   "seed": 510640520
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, seven young women in Bashkir dresses with coin necklaces standing in a row by a lake",
+   "seed": 333462207
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · path",
+   "prompt": "Bashkortostan, southern Ural mountains, girls dancing in a circle on a meadow, skirts swirling, ribbons in the air",
+   "seed": 15904384
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a young couple sitting on a hill under the stars, a red rose between them",
+   "seed": 346546875
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · close",
+   "prompt": "Bashkortostan, southern Ural mountains, an old photo album open on a table, a coin necklace lying across its pages",
+   "seed": 1600780966
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, a girl at a window at night looking up at the stars, a candle lit beside her",
+   "seed": 1551862219
+  },
+  {
+   "id": "bashkir-station_seven_girls_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "SevenGirls",
+   "title": "The Dancing Waters · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, a family around a birthday table outdoors at dusk, a cake with candles, stars rising above",
+   "seed": 1598160296
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-eagle",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · eagle",
+   "prompt": "Bashkortostan, southern Ural mountains, a Bashkir village of wooden houses among birch trees and hills, smoke from chimneys, summer",
+   "seed": 169650124
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-gate",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · gate",
+   "prompt": "Bashkortostan, southern Ural mountains, a host welcoming a guest at the door of a wooden house, carpets and cushions inside",
+   "seed": 112707538
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-path",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · path",
+   "prompt": "Bashkortostan, southern Ural mountains, a beekeeper in a net hat walking between wooden hives in a flower meadow, bees in the air",
+   "seed": 233371653
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-heart",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · heart",
+   "prompt": "Bashkortostan, southern Ural mountains, a big family at a low table full of food, grandmother pouring tea from a samovar",
+   "seed": 1561249854
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-close",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · close",
+   "prompt": "Bashkortostan, southern Ural mountains, a wooden bowl of golden honey beside a round loaf of bread on an embroidered cloth",
+   "seed": 226882595
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-listen",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · listen",
+   "prompt": "Bashkortostan, southern Ural mountains, an old man playing a long reed flute on a hill, eyes closed, the wind in the grass",
+   "seed": 516372951
+  },
+  {
+   "id": "bashkir-station_bizhbulyak_1-lookout",
+   "palace": "bashkir",
+   "kind": "station room",
+   "locus": "Bizhbulyak",
+   "title": "The Village Hearth · lookout",
+   "prompt": "Bashkortostan, southern Ural mountains, a summer village festival on a green field, wrestlers, horse race and flags, families watching",
+   "seed": 40833422
+  },
+  {
    "id": "tatar-st_kul_sharif",
    "palace": "tatar",
    "kind": "station",
