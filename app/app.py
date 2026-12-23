@@ -4114,7 +4114,7 @@ elif "Сәлам course" in selected_page:
         if kk:
             with tabs[6]:
                 selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
-                           "Do you ask **кем?** or **нәрсә?** about it? (Animals get кем? too.)")
+                           "Do you ask **кем?** or **нәрсә?** about it?")
 
 elif "Lectures & Books" in selected_page:
     st.title("🎓 Lectures & Books — Лекцияләр һәм китаплар")

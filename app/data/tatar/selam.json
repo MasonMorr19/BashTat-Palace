@@ -379,13 +379,11 @@
       },
       {
        "tt": "песи",
-       "en": "cat",
-       "kem": true
+       "en": "cat"
       },
       {
        "tt": "эт",
-       "en": "dog",
-       "kem": true
+       "en": "dog"
       },
       {
        "tt": "Кем?",
@@ -406,7 +404,7 @@
        "en": "What is this? — This is an exercise book."
       }
      ],
-     "rule": "Tatar asks кем? (who?) for people and also for animals, and нәрсә? (what?) for things."
+     "rule": "Tatar asks кем? (who?) for people and нәрсә? (what?) for things. For animals our sources do not settle it, so the quiz leaves them out: ask a native speaker."
     },
     {
      "n": 6,
@@ -984,83 +982,67 @@
      "words": [
       {
        "tt": "хайван",
-       "en": "animal",
-       "kem": true
+       "en": "animal"
       },
       {
        "tt": "йорт хайваны",
-       "en": "pet, farm animal",
-       "kem": true
+       "en": "pet, farm animal"
       },
       {
        "tt": "ат",
-       "en": "horse",
-       "kem": true
+       "en": "horse"
       },
       {
        "tt": "сыер",
-       "en": "cow",
-       "kem": true
+       "en": "cow"
       },
       {
        "tt": "сарык",
-       "en": "sheep",
-       "kem": true
+       "en": "sheep"
       },
       {
        "tt": "кәҗә",
-       "en": "goat",
-       "kem": true
+       "en": "goat"
       },
       {
        "tt": "этәч",
-       "en": "rooster",
-       "kem": true
+       "en": "rooster"
       },
       {
        "tt": "эт",
-       "en": "dog",
-       "kem": true
+       "en": "dog"
       },
       {
        "tt": "песи",
-       "en": "cat",
-       "kem": true
+       "en": "cat"
       },
       {
        "tt": "урман",
-       "en": "forest",
-       "kem": false
+       "en": "forest"
       },
       {
        "tt": "төлке",
-       "en": "fox",
-       "kem": true
+       "en": "fox"
       },
       {
        "tt": "бүре",
-       "en": "wolf",
-       "kem": true
+       "en": "wolf"
       },
       {
        "tt": "аю",
-       "en": "bear",
-       "kem": true
+       "en": "bear"
       },
       {
        "tt": "куян",
-       "en": "hare",
-       "kem": true
+       "en": "hare"
       },
       {
        "tt": "тиен",
-       "en": "squirrel",
-       "kem": true
+       "en": "squirrel"
       },
       {
        "tt": "керпе",
-       "en": "hedgehog",
-       "kem": true
+       "en": "hedgehog"
       },
       {
        "tt": "хәйләкәр",

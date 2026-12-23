@@ -388,7 +388,7 @@ one module at a time: word cards with beats and the Tatar voice, "Say it in a
 sentence" lines, a short grammar note per lesson, and the quizzes: What do
 you say? for a moment in the day, a meaning quiz, a sentence quiz (read the
 whole sentence, pick what it says), 🎧 Listen (the same sentences by ear),
-✏️ Fill the gap (one word is missing), and Кем or Нәрсә? in Modules 1 and 2.
+✏️ Fill the gap (one word is missing), and Кем or Нәрсә? (who or what?) in Module 1.
 The data is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
 It holds **our own** word lists, sentences and situations only: the book's
 text, pictures and audio stay out of this public repo, and its own audio is on

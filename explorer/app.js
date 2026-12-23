@@ -1547,7 +1547,7 @@
         mcq(tab + mi, fr, function (f) { return f.tt; }, function (f) { return f.en; }, tab === "hear" ? "Listen without reading, then pick what you heard." : "Read the whole sentence, then pick what it says.", tab === "hear");
     } else {
       var kk = []; les.forEach(function (x) { x.words.forEach(function (w) { if ("kem" in w) kk.push({ tt: w.tt, en: w.en, ans: w.kem ? "Кем? (who)" : "Нәрсә? (what)" }); }); });
-      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it? (Animals get кем? too.)");
+      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it?");
     }
     return '<p class="meta"><i>Our own words and drills that follow the order of the <b>Сәлам</b> school course. The book\'s pages and its own audio are at <a href="https://selam.tatar/" target="_blank" rel="noopener">selam.tatar</a>.</i></p>' +
       '<label>Module <select id="selm">' + mods.map(function (m, i) { return '<option value="' + i + '"' + (i === mi ? " selected" : "") + ">" + esc(m.title) + "</option>"; }).join("") + "</select></label> " +
