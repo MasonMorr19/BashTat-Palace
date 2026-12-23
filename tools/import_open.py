@@ -19,6 +19,8 @@ licence so the app can credit it:
                                      usage examples with English (they become Russian example sentences)
   open_data/tatoeba/bak_sentences.tsv, tat_sentences.tsv, tur_sentences.tsv, eng_sentences.tsv, links.csv
                                      Tatoeba sentences + English translations  (CC BY 2.0 FR)
+  open_data/tatoeba/rus_sentences.tsv, rus-eng_links.tsv
+                                     the same for Russian, with its own (smaller) links file
   open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,tur_Latn,eng_Latn}.jsonl
                                      FLORES+ (gated: accept its terms on Hugging Face first):
                                      the same sentence in Bashkir, Tatar, Turkish and English (CC BY-SA 4.0)
@@ -30,6 +32,7 @@ the laptop, and at most give word counts (tools are separate).
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -41,6 +44,7 @@ DATA = ROOT / "app" / "data"
 PALACES = {"bashkir": ("bak", "ba", "bashkir.jsonl"), "tatar": ("tat", "tt", "tatar.jsonl"),
            "turkish": ("tur", "tr", "turkish.jsonl"), "russian": ("rus", "ru", "russian.jsonl")}
 LANG = {"bashkir": "Bashkir", "tatar": "Tatar", "turkish": "Turkish", "russian": "Russian"}
+RUSSIAN_CAP = 9000         # and ~1M Russian lines: palace words first
 TURKISH_CAP = 12000        # Tatoeba has ~700k Turkish lines: keep the short ones with palace words first
 CYR = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһҘҙҪҫҠҡҒғ]")
 LATIN = re.compile(r"[A-Za-z]")
@@ -84,11 +88,12 @@ def norm(t: str) -> str:
     return " ".join(unicodedata.normalize("NFC", str(t)).split())
 
 
-def read_jsonl(path: Path):
+def read_jsonl(path: Path, skip=None):
+    """Rows of a .jsonl file; skip(line) may drop a line before the slower JSON reading."""
     with path.open(encoding="utf-8") as f:
         for line in f:
             line = line.strip()
-            if line:
+            if line and not (skip and skip(line)):
                 yield json.loads(line)
 
 
@@ -138,17 +143,23 @@ RU_SKIP_TAGS = {"vulgar", "offensive", "derogatory", "slur", "ethnic", "obsolete
 GENDER = {"masculine": "m", "feminine": "f", "neuter": "n"}
 
 
-def russian_lexicon(src: Path, examples: list | None = None) -> list[dict]:
+def only_forms(line: str) -> bool:
+    """A Wiktionary line whose every sense is "form of another word": seven lines in eight for Russian."""
+    return '"form_of"' in line and line.count('"glosses"') == line.count('"form_of"')
+
+
+def russian_lexicon(src: Path, examples: list | None = None, forms_of: dict | None = None) -> list[dict]:
     """Russian Wiktionary (kaikki.org, English glosses): lemmas only, not their inflected forms.
     pos carries what a learner needs at a glance: stress, gender and genitive (nouns), aspect
     and its partner (verbs), e.g. "verb · зна́ть · impf ⇄ узна́ть". Usage examples with English
-    are added to `examples` (if given) as Russian example sentences."""
+    are added to `examples` (if given) as Russian example sentences; `forms_of` (if given)
+    collects every palace word's inflected forms, so книгу can be found for книга."""
     f = src / "kaikki" / "russian.jsonl"
     if not f.is_file():
         print(f"  (no {f}: Russian Wiktionary skipped)")
         return []
     out = []
-    for row in read_jsonl(f):
+    for row in read_jsonl(f, only_forms):
         if row.get("lang") not in (None, "Russian") or row.get("pos") not in RU_POS:
             continue
         w = norm(row.get("word", ""))
@@ -164,6 +175,10 @@ def russian_lexicon(src: Path, examples: list | None = None) -> list[dict]:
             if g not in gl:
                 gl.append(g)
         forms = row.get("forms", [])
+        if forms_of is not None and w.lower() in forms_of:
+            forms_of[w.lower()] |= {bare(x["form"]) for x in forms
+                                    if CYR.search(x.get("form", "")) and " " not in x["form"]
+                                    and (x.get("source") or {"genitive", "plural"} & set(x.get("tags", [])))}
         def form(*tags):
             for x in forms:
                 if set(tags) <= set(x.get("tags", [])) and "romanization" not in x.get("tags", []):
@@ -199,12 +214,51 @@ def russian_lexicon(src: Path, examples: list | None = None) -> list[dict]:
     return out
 
 
+def bare(t: str) -> str:
+    """Lower case, no stress marks (й and ё stay whole)."""
+    return norm(t.replace("\u0301", "")).lower()
+
+
+def palace_russian() -> set[str]:
+    """Every word taught in the Russian Mind: the shared walks and its own loci."""
+    base = ROOT / "palaces" / "russian"
+    with (base / "words.tsv").open(encoding="utf-8") as h:
+        words = {bare(r["russian"]) for r in csv.DictReader(h, delimiter="\t")}
+    for locus in json.loads((base / "books.json").read_text(encoding="utf-8"))["loci"]:
+        words |= {bare(w["ru"]) for s in locus["stations"] for room in s["rooms"] for w in room["words"]}
+    return words
+
+
+# Tatoeba has more kinds of grim or rude line than FLORES+; the Russian pick leaves these out too.
+RU_GRIM = re.compile(r"\b(bullets?|pistols?|rifles?|knife|knives|prison\w*|jail\w*|arrest\w*|police|alive|hell|damn\w*|"
+                     r"stupid|idiots?|hate\w*|drunk\w*|sex\w*|naked|drugs?|drown\w*|hang(?:ed|ing)|funeral\w*|cancer|enem(?:y|ies)|"
+                     r"threat\w*|revenge|die|dying|army|battle\w*|fight\w*|fought|burn(?:ed|t)|hurt\w*|steal\w*|stole\w*)\b", re.I)
+
+
+def russian_pick(rows: list[dict], forms_of: dict[str, set], cap: int = RUSSIAN_CAP) -> list[dict]:
+    """Calm lines only: up to six for each palace word, in any of its forms, then others of a learner's length."""
+    where = {}
+    for w, forms in forms_of.items():
+        for x in forms | {w}:
+            where.setdefault(x, set()).add(w)
+    count, first, rest = {}, [], []
+    for r in sorted((r for r in rows if calm(r["en"]) and not RU_GRIM.search(r["en"])), key=lambda r: (abs(len(r["t"]) - 32), r["id"])):
+        hit = {w for t in re.findall(r"[а-яё-]+", bare(r["t"])) for w in where.get(t, ())}
+        if any(count.get(w, 0) < 6 for w in hit):
+            first.append(r)
+            for w in hit:
+                count[w] = count.get(w, 0) + 1
+        else:
+            rest.append(r)
+    return (first + rest)[:cap]
+
+
 def tatoeba_examples(src: Path, code: str, palace: str = "") -> list[dict]:
     """Sentences in `code` that have an English translation (links.csv: id <tab> id)."""
     d = src / "tatoeba"
-    own, eng, links = d / f"{code}_sentences.tsv", d / "eng_sentences.tsv", d / "links.csv"
+    own, eng, links = d / f"{code}_sentences.tsv", d / "eng_sentences.tsv", d / ("rus-eng_links.tsv" if code == "rus" else "links.csv")
     if not (own.is_file() and eng.is_file() and links.is_file()):
-        print(f"  (Tatoeba {code}: needs {own.name}, eng_sentences.tsv and links.csv; skipped)")
+        print(f"  (Tatoeba {code}: needs {own.name}, eng_sentences.tsv and {links.name}; skipped)")
         return []
     mine = {}
     for line in own.open(encoding="utf-8"):
@@ -278,7 +332,8 @@ def build(src: Path, only: str = "") -> dict[Path, str]:
         lang = LANG[palace]
         wikt_ex = []
         if palace == "russian":
-            lex = russian_lexicon(src, wikt_ex)
+            forms_of = {w: {w} for w in palace_russian()}
+            lex = russian_lexicon(src, wikt_ex, forms_of)
         else:
             lex = (smol_lexicon(src) if palace == "bashkir" else []) + kaikki_lexicon(src, kfile, lang, palace)
         lex = dedupe(lex, lambda r: (r["w"].lower(), r["en"].lower()))
@@ -286,6 +341,8 @@ def build(src: Path, only: str = "") -> dict[Path, str]:
         ex = dedupe(tatoeba_examples(src, code, palace), lambda r: r["t"])
         if palace == "turkish":
             ex = turkish_pick(ex)
+        if palace == "russian":
+            ex = russian_pick(ex, forms_of)
         ex.sort(key=lambda r: r["id"])
         ex += dedupe(wikt_ex, lambda r: r["t"]) if not ex else [r for r in dedupe(wikt_ex, lambda r: r["t"])
                                                                if r["t"] not in {x["t"] for x in ex}]

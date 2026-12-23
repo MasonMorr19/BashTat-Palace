@@ -243,6 +243,17 @@ def build(root=ROOT, origins=True):
                         edge(wid, perch, "perch", room=room["zoom"])
                         edge(ru, wid, "translation", via=en, source=nature_walk.ROUTES[scene["walk"]][0] + " · " + en)
 
+    # The Russian Mind's own loci (palaces/russian/books.json): words at stations, stations in loci
+    ru_loci = load(data / "russian" / "loci.json")
+    for w in load(data / "russian" / "words.json") or []:
+        mp = w["memory_palace"]
+        locus, n = mp["locus"], mp["station"]
+        lid = node(f"locus:russian:{locus}", kind="locus", palace_id="russian", text=ru_loci[locus]["display_name"])
+        sid = node(f"st:russian:{locus}:{n}", kind="station", palace_id="russian",
+                   text=ru_loci[locus]["stations"][n - 1]["display_name"])
+        edge(word("ru", w["bashkir"], w["english"], palace=True), sid, "at")
+        edge(sid, lid, "in")
+
     # 5. word origins (Wiktionary etymologies, tools/etymology.py): Arabic, Persian, Ottoman and
     # Proto-Turkic words behind our words, Russian loans into Bashkir and Tatar, Turkic loans into Russian.
     # Kept when the word is in a palace, or when the origin joins words from two of our languages.

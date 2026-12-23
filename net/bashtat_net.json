@@ -1,13 +1,13 @@
 {
  "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
  "counts": {
-  "nodes": 10098,
-  "edges": 16476,
+  "nodes": 10348,
+  "edges": 16749,
   "by_kind": {
-   "aspect": 3,
-   "at": 1940,
-   "cognate": 598,
-   "in": 186,
+   "aspect": 5,
+   "at": 2192,
+   "cognate": 599,
+   "in": 204,
    "origin": 4990,
    "perch": 2281,
    "rel": 906,
@@ -25132,6 +25132,18 @@
    "text": "locus_yamantau"
   },
   {
+   "id": "locus:russian:bookshelf",
+   "kind": "locus",
+   "palace_id": "russian",
+   "text": "Книжная полка · The Bookshelf"
+  },
+  {
+   "id": "locus:russian:chekhov",
+   "kind": "locus",
+   "palace_id": "russian",
+   "text": "Чеховский сад · Chekhov's Garden"
+  },
+  {
    "id": "locus:tatar:Body",
    "kind": "locus",
    "palace_id": "tatar",
@@ -34619,6 +34631,14 @@
    "palace": false
   },
   {
+   "id": "ru:аплодисменты",
+   "kind": "word",
+   "lang": "ru",
+   "text": "аплодисменты",
+   "gloss": "applause",
+   "palace": true
+  },
+  {
    "id": "ru:арак",
    "kind": "word",
    "lang": "ru",
@@ -34723,6 +34743,14 @@
    "lang": "ru",
    "text": "бабочка",
    "gloss": "butterfly",
+   "palace": true
+  },
+  {
+   "id": "ru:багаж",
+   "kind": "word",
+   "lang": "ru",
+   "text": "багаж",
+   "gloss": "luggage",
    "palace": true
   },
   {
@@ -34939,6 +34967,14 @@
    "palace": true
   },
   {
+   "id": "ru:беседа",
+   "kind": "word",
+   "lang": "ru",
+   "text": "беседа",
+   "gloss": "conversation",
+   "palace": true
+  },
+  {
    "id": "ru:бесик",
    "kind": "word",
    "lang": "ru",
@@ -34987,12 +35023,44 @@
    "palace": true
   },
   {
+   "id": "ru:благополучие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "благополучие",
+   "gloss": "well-being",
+   "palace": true
+  },
+  {
    "id": "ru:богатырь",
    "kind": "word",
    "lang": "ru",
    "text": "богатырь",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:болото",
+   "kind": "word",
+   "lang": "ru",
+   "text": "болото",
+   "gloss": "swamp",
+   "palace": true
+  },
+  {
+   "id": "ru:боль",
+   "kind": "word",
+   "lang": "ru",
+   "text": "боль",
+   "gloss": "pain",
+   "palace": true
+  },
+  {
+   "id": "ru:больница",
+   "kind": "word",
+   "lang": "ru",
+   "text": "больница",
+   "gloss": "hospital",
+   "palace": true
   },
   {
    "id": "ru:большой",
@@ -35027,6 +35095,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:бубенец",
+   "kind": "word",
+   "lang": "ru",
+   "text": "бубенец",
+   "gloss": "small bell",
+   "palace": true
   },
   {
    "id": "ru:бугай",
@@ -35119,6 +35195,14 @@
    "palace": false
   },
   {
+   "id": "ru:вдова",
+   "kind": "word",
+   "lang": "ru",
+   "text": "вдова",
+   "gloss": "widow",
+   "palace": true
+  },
+  {
    "id": "ru:ведь",
    "kind": "word",
    "lang": "ru",
@@ -35126,6 +35210,14 @@
    "gloss": "indeed, truly",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:веер",
+   "kind": "word",
+   "lang": "ru",
+   "text": "веер",
+   "gloss": "fan",
+   "palace": true
   },
   {
    "id": "ru:век",
@@ -35143,6 +35235,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:вера",
+   "kind": "word",
+   "lang": "ru",
+   "text": "вера",
+   "gloss": "faith",
+   "palace": true
   },
   {
    "id": "ru:верёвка",
@@ -35201,6 +35301,22 @@
    "palace": true
   },
   {
+   "id": "ru:взаимность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "взаимность",
+   "gloss": "mutual feeling",
+   "palace": true
+  },
+  {
+   "id": "ru:взросление",
+   "kind": "word",
+   "lang": "ru",
+   "text": "взросление",
+   "gloss": "growing up",
+   "palace": true
+  },
+  {
    "id": "ru:визирь",
    "kind": "word",
    "lang": "ru",
@@ -35234,11 +35350,27 @@
    "palace": true
   },
   {
+   "id": "ru:вихрь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "вихрь",
+   "gloss": "whirlwind",
+   "palace": true
+  },
+  {
    "id": "ru:вишня",
    "kind": "word",
    "lang": "ru",
    "text": "вишня",
    "gloss": "cherry",
+   "palace": true
+  },
+  {
+   "id": "ru:влюблённость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "влюблённость",
+   "gloss": "being in love",
    "palace": true
   },
   {
@@ -35257,6 +35389,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:возвращение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "возвращение",
+   "gloss": "return",
+   "palace": true
   },
   {
    "id": "ru:войлок",
@@ -35280,6 +35420,14 @@
    "lang": "ru",
    "text": "волна",
    "gloss": "wave",
+   "palace": true
+  },
+  {
+   "id": "ru:вопрос",
+   "kind": "word",
+   "lang": "ru",
+   "text": "вопрос",
+   "gloss": "question",
    "palace": true
   },
   {
@@ -35317,6 +35465,30 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:ворота",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ворота",
+   "gloss": "gates",
+   "palace": true
+  },
+  {
+   "id": "ru:воспитание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "воспитание",
+   "gloss": "upbringing",
+   "palace": true
+  },
+  {
+   "id": "ru:воспоминание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "воспоминание",
+   "gloss": "memory, recollection",
+   "palace": true
+  },
+  {
    "id": "ru:восток",
    "kind": "word",
    "lang": "ru",
@@ -35349,6 +35521,22 @@
    "palace": true
   },
   {
+   "id": "ru:вывеска",
+   "kind": "word",
+   "lang": "ru",
+   "text": "вывеска",
+   "gloss": "signboard",
+   "palace": true
+  },
+  {
+   "id": "ru:выключатель",
+   "kind": "word",
+   "lang": "ru",
+   "text": "выключатель",
+   "gloss": "light switch",
+   "palace": true
+  },
+  {
    "id": "ru:вьетнам",
    "kind": "word",
    "lang": "ru",
@@ -35373,6 +35561,14 @@
    "gloss": "newspaper",
    "palace": true,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:гайка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "гайка",
+   "gloss": "nut (for a bolt)",
+   "palace": true
   },
   {
    "id": "ru:гармонь",
@@ -35459,6 +35655,14 @@
    "palace": true
   },
   {
+   "id": "ru:гостиная",
+   "kind": "word",
+   "lang": "ru",
+   "text": "гостиная",
+   "gloss": "drawing room",
+   "palace": true
+  },
+  {
    "id": "ru:гостинец",
    "kind": "word",
    "lang": "ru",
@@ -35485,6 +35689,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:граница",
+   "kind": "word",
+   "lang": "ru",
+   "text": "граница",
+   "gloss": "border",
+   "palace": true
+  },
+  {
    "id": "ru:гренландия",
    "kind": "word",
    "lang": "ru",
@@ -35508,6 +35720,14 @@
    "lang": "ru",
    "text": "гриб",
    "gloss": "mushroom",
+   "palace": true
+  },
+  {
+   "id": "ru:грузовик",
+   "kind": "word",
+   "lang": "ru",
+   "text": "грузовик",
+   "gloss": "lorry",
    "palace": true
   },
   {
@@ -35559,6 +35779,14 @@
    "gloss": "engine",
    "palace": true,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:двор",
+   "kind": "word",
+   "lang": "ru",
+   "text": "двор",
+   "gloss": "courtyard",
+   "palace": true
   },
   {
    "id": "ru:день",
@@ -35674,6 +35902,22 @@
    "palace": false
   },
   {
+   "id": "ru:доверие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "доверие",
+   "gloss": "trust",
+   "palace": true
+  },
+  {
+   "id": "ru:доверчивость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "доверчивость",
+   "gloss": "trustfulness",
+   "palace": true
+  },
+  {
    "id": "ru:договорённость",
    "kind": "word",
    "lang": "ru",
@@ -35698,6 +35942,14 @@
    "palace": true
   },
   {
+   "id": "ru:должность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "должность",
+   "gloss": "post, position",
+   "palace": true
+  },
+  {
    "id": "ru:дом",
    "kind": "word",
    "lang": "ru",
@@ -35711,6 +35963,22 @@
    "lang": "ru",
    "text": "дорога",
    "gloss": "road",
+   "palace": true
+  },
+  {
+   "id": "ru:достоинство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "достоинство",
+   "gloss": "dignity",
+   "palace": true
+  },
+  {
+   "id": "ru:древность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "древность",
+   "gloss": "antiquity",
    "palace": true
   },
   {
@@ -35801,7 +36069,7 @@
    "lang": "ru",
    "text": "жалоба",
    "gloss": "complaint",
-   "palace": false,
+   "palace": true,
    "lang_name": "Russian"
   },
   {
@@ -35814,11 +36082,27 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:желание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "желание",
+   "gloss": "wish",
+   "palace": true
+  },
+  {
    "id": "ru:жемчуг",
    "kind": "word",
    "lang": "ru",
    "text": "жемчуг",
    "gloss": "pearl",
+   "palace": true
+  },
+  {
+   "id": "ru:жених",
+   "kind": "word",
+   "lang": "ru",
+   "text": "жених",
+   "gloss": "bridegroom",
    "palace": true
   },
   {
@@ -35847,11 +36131,51 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:забвение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "забвение",
+   "gloss": "oblivion, forgetting",
+   "palace": true
+  },
+  {
    "id": "ru:забор",
    "kind": "word",
    "lang": "ru",
    "text": "забор",
    "gloss": "fence",
+   "palace": true
+  },
+  {
+   "id": "ru:забота",
+   "kind": "word",
+   "lang": "ru",
+   "text": "забота",
+   "gloss": "care",
+   "palace": true
+  },
+  {
+   "id": "ru:заброшенный",
+   "kind": "word",
+   "lang": "ru",
+   "text": "заброшенный",
+   "gloss": "abandoned",
+   "palace": true
+  },
+  {
+   "id": "ru:завод",
+   "kind": "word",
+   "lang": "ru",
+   "text": "завод",
+   "gloss": "factory, works",
+   "palace": true
+  },
+  {
+   "id": "ru:загадка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "загадка",
+   "gloss": "riddle, mystery",
    "palace": true
   },
   {
@@ -35861,6 +36185,14 @@
    "text": "Загир",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:заклинание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "заклинание",
+   "gloss": "spell",
+   "palace": true
   },
   {
    "id": "ru:закят",
@@ -35903,12 +36235,28 @@
    "palace": false
   },
   {
+   "id": "ru:заседание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "заседание",
+   "gloss": "meeting, session",
+   "palace": true
+  },
+  {
    "id": "ru:захра",
    "kind": "word",
    "lang": "ru",
    "text": "Захра",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:заявление",
+   "kind": "word",
+   "lang": "ru",
+   "text": "заявление",
+   "gloss": "application",
+   "palace": true
   },
   {
    "id": "ru:заяц",
@@ -35924,6 +36272,22 @@
    "lang": "ru",
    "text": "звезда",
    "gloss": "star",
+   "palace": true
+  },
+  {
+   "id": "ru:звено",
+   "kind": "word",
+   "lang": "ru",
+   "text": "звено",
+   "gloss": "link",
+   "palace": true
+  },
+  {
+   "id": "ru:звонок",
+   "kind": "word",
+   "lang": "ru",
+   "text": "звонок",
+   "gloss": "ring, phone call",
    "palace": true
   },
   {
@@ -36007,11 +36371,35 @@
    "palace": true
   },
   {
+   "id": "ru:знаменитость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "знаменитость",
+   "gloss": "celebrity",
+   "palace": true
+  },
+  {
+   "id": "ru:зной",
+   "kind": "word",
+   "lang": "ru",
+   "text": "зной",
+   "gloss": "scorching heat",
+   "palace": true
+  },
+  {
    "id": "ru:золото",
    "kind": "word",
    "lang": "ru",
    "text": "золото",
    "gloss": "gold",
+   "palace": true
+  },
+  {
+   "id": "ru:зонтик",
+   "kind": "word",
+   "lang": "ru",
+   "text": "зонтик",
+   "gloss": "parasol",
    "palace": true
   },
   {
@@ -36053,6 +36441,14 @@
    "text": "изафет",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:изобретение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "изобретение",
+   "gloss": "invention",
+   "palace": true
   },
   {
    "id": "ru:изумруд",
@@ -36102,6 +36498,14 @@
    "lang": "ru",
    "text": "индейка",
    "gloss": "turkey",
+   "palace": true
+  },
+  {
+   "id": "ru:иней",
+   "kind": "word",
+   "lang": "ru",
+   "text": "иней",
+   "gloss": "hoarfrost",
    "palace": true
   },
   {
@@ -36170,6 +36574,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:искренность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "искренность",
+   "gloss": "sincerity",
+   "palace": true
   },
   {
    "id": "ru:искусство",
@@ -36293,6 +36705,14 @@
    "palace": true
   },
   {
+   "id": "ru:калитка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "калитка",
+   "gloss": "garden gate",
+   "palace": true
+  },
+  {
    "id": "ru:калым",
    "kind": "word",
    "lang": "ru",
@@ -36314,6 +36734,14 @@
    "lang": "ru",
    "text": "камень",
    "gloss": "stone",
+   "palace": true
+  },
+  {
+   "id": "ru:камин",
+   "kind": "word",
+   "lang": "ru",
+   "text": "камин",
+   "gloss": "fireplace",
    "palace": true
   },
   {
@@ -36551,6 +36979,14 @@
    "palace": false
   },
   {
+   "id": "ru:кисть",
+   "kind": "word",
+   "lang": "ru",
+   "text": "кисть",
+   "gloss": "brush",
+   "palace": true
+  },
+  {
    "id": "ru:ключ",
    "kind": "word",
    "lang": "ru",
@@ -36688,6 +37124,14 @@
    "palace": true
   },
   {
+   "id": "ru:коридор",
+   "kind": "word",
+   "lang": "ru",
+   "text": "коридор",
+   "gloss": "corridor",
+   "palace": true
+  },
+  {
    "id": "ru:корова",
    "kind": "word",
    "lang": "ru",
@@ -36722,6 +37166,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:костёр",
+   "kind": "word",
+   "lang": "ru",
+   "text": "костёр",
+   "gloss": "bonfire",
+   "palace": true
+  },
+  {
    "id": "ru:кофе",
    "kind": "word",
    "lang": "ru",
@@ -36736,6 +37188,14 @@
    "text": "кочевать",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:кошелёк",
+   "kind": "word",
+   "lang": "ru",
+   "text": "кошелёк",
+   "gloss": "purse",
+   "palace": true
   },
   {
    "id": "ru:кошка",
@@ -36753,6 +37213,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:крапива",
+   "kind": "word",
+   "lang": "ru",
+   "text": "крапива",
+   "gloss": "nettle",
+   "palace": true
   },
   {
    "id": "ru:красивый",
@@ -36779,6 +37247,14 @@
    "palace": true
   },
   {
+   "id": "ru:крепость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "крепость",
+   "gloss": "fortress",
+   "palace": true
+  },
+  {
    "id": "ru:крест",
    "kind": "word",
    "lang": "ru",
@@ -36792,6 +37268,14 @@
    "lang": "ru",
    "text": "кровать",
    "gloss": "bed",
+   "palace": true
+  },
+  {
+   "id": "ru:кружево",
+   "kind": "word",
+   "lang": "ru",
+   "text": "кружево",
+   "gloss": "lace",
    "palace": true
   },
   {
@@ -36869,6 +37353,14 @@
    "palace": false
   },
   {
+   "id": "ru:купец",
+   "kind": "word",
+   "lang": "ru",
+   "text": "купец",
+   "gloss": "merchant",
+   "palace": true
+  },
+  {
    "id": "ru:купол",
    "kind": "word",
    "lang": "ru",
@@ -36885,12 +37377,28 @@
    "palace": false
   },
   {
+   "id": "ru:курьер",
+   "kind": "word",
+   "lang": "ru",
+   "text": "курьер",
+   "gloss": "courier",
+   "palace": true
+  },
+  {
    "id": "ru:кускус",
    "kind": "word",
    "lang": "ru",
    "text": "кускус",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:кухня",
+   "kind": "word",
+   "lang": "ru",
+   "text": "кухня",
+   "gloss": "kitchen",
+   "palace": true
   },
   {
    "id": "ru:кыпчак",
@@ -36909,11 +37417,35 @@
    "palace": false
   },
   {
+   "id": "ru:лавина",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лавина",
+   "gloss": "avalanche",
+   "palace": true
+  },
+  {
+   "id": "ru:ладонь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ладонь",
+   "gloss": "palm of the hand",
+   "palace": true
+  },
+  {
    "id": "ru:лампа",
    "kind": "word",
    "lang": "ru",
    "text": "лампа",
    "gloss": "lamp",
+   "palace": true
+  },
+  {
+   "id": "ru:лампада",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лампада",
+   "gloss": "icon lamp",
    "palace": true
   },
   {
@@ -36958,6 +37490,22 @@
    "palace": false
   },
   {
+   "id": "ru:лекарь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лекарь",
+   "gloss": "healer (old word)",
+   "palace": true
+  },
+  {
+   "id": "ru:лепесток",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лепесток",
+   "gloss": "petal",
+   "palace": true
+  },
+  {
    "id": "ru:лес",
    "kind": "word",
    "lang": "ru",
@@ -36982,6 +37530,14 @@
    "palace": true
   },
   {
+   "id": "ru:лечебница",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лечебница",
+   "gloss": "clinic, sanatorium",
+   "palace": true
+  },
+  {
    "id": "ru:ливан",
    "kind": "word",
    "lang": "ru",
@@ -36989,6 +37545,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:ливень",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ливень",
+   "gloss": "downpour",
+   "palace": true
   },
   {
    "id": "ru:лимон",
@@ -37079,6 +37643,14 @@
    "palace": true
   },
   {
+   "id": "ru:лужа",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лужа",
+   "gloss": "puddle",
+   "palace": true
+  },
+  {
    "id": "ru:лук",
    "kind": "word",
    "lang": "ru",
@@ -37100,6 +37672,22 @@
    "lang": "ru",
    "text": "луч",
    "gloss": "ray",
+   "palace": true
+  },
+  {
+   "id": "ru:лыжня",
+   "kind": "word",
+   "lang": "ru",
+   "text": "лыжня",
+   "gloss": "ski track",
+   "palace": true
+  },
+  {
+   "id": "ru:любопытство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "любопытство",
+   "gloss": "curiosity",
    "palace": true
   },
   {
@@ -37279,6 +37867,14 @@
    "palace": true
   },
   {
+   "id": "ru:метель",
+   "kind": "word",
+   "lang": "ru",
+   "text": "метель",
+   "gloss": "snowstorm",
+   "palace": true
+  },
+  {
    "id": "ru:метр",
    "kind": "word",
    "lang": "ru",
@@ -37314,6 +37910,30 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:милосердие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "милосердие",
+   "gloss": "mercy",
+   "palace": true
+  },
+  {
+   "id": "ru:милостыня",
+   "kind": "word",
+   "lang": "ru",
+   "text": "милостыня",
+   "gloss": "alms",
+   "palace": true
+  },
+  {
+   "id": "ru:милость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "милость",
+   "gloss": "grace, favour",
+   "palace": true
+  },
+  {
    "id": "ru:минарет",
    "kind": "word",
    "lang": "ru",
@@ -37338,6 +37958,14 @@
    "gloss": "minute",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:мираж",
+   "kind": "word",
+   "lang": "ru",
+   "text": "мираж",
+   "gloss": "mirage",
+   "palace": true
   },
   {
    "id": "ru:мисюрка",
@@ -37378,6 +38006,30 @@
    "lang": "ru",
    "text": "молоко",
    "gloss": "milk",
+   "palace": true
+  },
+  {
+   "id": "ru:молчание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "молчание",
+   "gloss": "silence, keeping silent",
+   "palace": true
+  },
+  {
+   "id": "ru:мольберт",
+   "kind": "word",
+   "lang": "ru",
+   "text": "мольберт",
+   "gloss": "easel",
+   "palace": true
+  },
+  {
+   "id": "ru:монастырь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "монастырь",
+   "gloss": "monastery, convent",
    "palace": true
   },
   {
@@ -37460,6 +38112,14 @@
    "lang": "ru",
    "text": "муравей",
    "gloss": "ant",
+   "palace": true
+  },
+  {
+   "id": "ru:мусор",
+   "kind": "word",
+   "lang": "ru",
+   "text": "мусор",
+   "gloss": "rubbish",
    "palace": true
   },
   {
@@ -37552,6 +38212,14 @@
    "palace": false
   },
   {
+   "id": "ru:набережная",
+   "kind": "word",
+   "lang": "ru",
+   "text": "набережная",
+   "gloss": "embankment, seafront",
+   "palace": true
+  },
+  {
    "id": "ru:надежда",
    "kind": "word",
    "lang": "ru",
@@ -37592,6 +38260,22 @@
    "palace": true
   },
   {
+   "id": "ru:наследство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "наследство",
+   "gloss": "inheritance",
+   "palace": true
+  },
+  {
+   "id": "ru:наставник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "наставник",
+   "gloss": "mentor",
+   "palace": true
+  },
+  {
    "id": "ru:натюрморт",
    "kind": "word",
    "lang": "ru",
@@ -37609,6 +38293,14 @@
    "palace": true
   },
   {
+   "id": "ru:находка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "находка",
+   "gloss": "find, discovery",
+   "palace": true
+  },
+  {
    "id": "ru:нашатырь",
    "kind": "word",
    "lang": "ru",
@@ -37622,6 +38314,14 @@
    "lang": "ru",
    "text": "небо",
    "gloss": "sky",
+   "palace": true
+  },
+  {
+   "id": "ru:невежество",
+   "kind": "word",
+   "lang": "ru",
+   "text": "невежество",
+   "gloss": "ignorance",
    "palace": true
   },
   {
@@ -37733,6 +38433,14 @@
    "palace": true
   },
   {
+   "id": "ru:обязанность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "обязанность",
+   "gloss": "duty",
+   "palace": true
+  },
+  {
    "id": "ru:овощ",
    "kind": "word",
    "lang": "ru",
@@ -37757,6 +38465,22 @@
    "palace": true
   },
   {
+   "id": "ru:огород",
+   "kind": "word",
+   "lang": "ru",
+   "text": "огород",
+   "gloss": "vegetable garden",
+   "palace": true
+  },
+  {
+   "id": "ru:ограда",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ограда",
+   "gloss": "fence, railing",
+   "palace": true
+  },
+  {
    "id": "ru:огурец",
    "kind": "word",
    "lang": "ru",
@@ -37770,6 +38494,14 @@
    "lang": "ru",
    "text": "одеяло",
    "gloss": "blanket",
+   "palace": true
+  },
+  {
+   "id": "ru:одиночество",
+   "kind": "word",
+   "lang": "ru",
+   "text": "одиночество",
+   "gloss": "loneliness",
    "palace": true
   },
   {
@@ -37814,6 +38546,22 @@
    "palace": true
   },
   {
+   "id": "ru:опасность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "опасность",
+   "gloss": "danger",
+   "palace": true
+  },
+  {
+   "id": "ru:оранжерея",
+   "kind": "word",
+   "lang": "ru",
+   "text": "оранжерея",
+   "gloss": "hothouse",
+   "palace": true
+  },
+  {
    "id": "ru:орда",
    "kind": "word",
    "lang": "ru",
@@ -37839,6 +38587,14 @@
    "palace": true
   },
   {
+   "id": "ru:освобождение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "освобождение",
+   "gloss": "liberation",
+   "palace": true
+  },
+  {
    "id": "ru:осень",
    "kind": "word",
    "lang": "ru",
@@ -37855,11 +38611,27 @@
    "palace": false
   },
   {
+   "id": "ru:осторожность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "осторожность",
+   "gloss": "caution",
+   "palace": true
+  },
+  {
    "id": "ru:остров",
    "kind": "word",
    "lang": "ru",
    "text": "остров",
    "gloss": "island",
+   "palace": true
+  },
+  {
+   "id": "ru:отец",
+   "kind": "word",
+   "lang": "ru",
+   "text": "отец",
+   "gloss": "father",
    "palace": true
   },
   {
@@ -37877,6 +38649,14 @@
    "text": "очаг",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:очередь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "очередь",
+   "gloss": "queue",
+   "palace": true
   },
   {
    "id": "ru:падишах",
@@ -37904,11 +38684,35 @@
    "palace": true
   },
   {
+   "id": "ru:палуба",
+   "kind": "word",
+   "lang": "ru",
+   "text": "палуба",
+   "gloss": "deck",
+   "palace": true
+  },
+  {
+   "id": "ru:пальма",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пальма",
+   "gloss": "palm tree",
+   "palace": true
+  },
+  {
    "id": "ru:память",
    "kind": "word",
    "lang": "ru",
    "text": "память",
    "gloss": "memory",
+   "palace": true
+  },
+  {
+   "id": "ru:папка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "папка",
+   "gloss": "folder",
    "palace": true
   },
   {
@@ -37918,6 +38722,14 @@
    "text": "паранджа",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:пароход",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пароход",
+   "gloss": "steamer",
+   "palace": true
   },
   {
    "id": "ru:парус",
@@ -37934,6 +38746,22 @@
    "text": "парча",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:пастух",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пастух",
+   "gloss": "shepherd",
+   "palace": true
+  },
+  {
+   "id": "ru:паутина",
+   "kind": "word",
+   "lang": "ru",
+   "text": "паутина",
+   "gloss": "cobweb",
+   "palace": true
   },
   {
    "id": "ru:паша",
@@ -37970,6 +38798,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:пейзаж",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пейзаж",
+   "gloss": "landscape",
+   "palace": true
+  },
+  {
    "id": "ru:пена",
    "kind": "word",
    "lang": "ru",
@@ -37984,6 +38820,46 @@
    "text": "Пенджаб",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:пение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пение",
+   "gloss": "singing",
+   "palace": true
+  },
+  {
+   "id": "ru:перемена",
+   "kind": "word",
+   "lang": "ru",
+   "text": "перемена",
+   "gloss": "change",
+   "palace": true
+  },
+  {
+   "id": "ru:перемирие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "перемирие",
+   "gloss": "truce",
+   "palace": true
+  },
+  {
+   "id": "ru:переполох",
+   "kind": "word",
+   "lang": "ru",
+   "text": "переполох",
+   "gloss": "commotion",
+   "palace": true
+  },
+  {
+   "id": "ru:переулок",
+   "kind": "word",
+   "lang": "ru",
+   "text": "переулок",
+   "gloss": "lane",
+   "palace": true
   },
   {
    "id": "ru:перечень",
@@ -38015,6 +38891,22 @@
    "lang": "ru",
    "text": "петух",
    "gloss": "rooster",
+   "palace": true
+  },
+  {
+   "id": "ru:печатная машинка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "печатная машинка",
+   "gloss": "typewriter",
+   "palace": true
+  },
+  {
+   "id": "ru:печать",
+   "kind": "word",
+   "lang": "ru",
+   "text": "печать",
+   "gloss": "stamp, seal",
    "palace": true
   },
   {
@@ -38100,6 +38992,14 @@
    "palace": true
   },
   {
+   "id": "ru:плащ",
+   "kind": "word",
+   "lang": "ru",
+   "text": "плащ",
+   "gloss": "cloak",
+   "palace": true
+  },
+  {
    "id": "ru:плечо",
    "kind": "word",
    "lang": "ru",
@@ -38124,11 +39024,43 @@
    "palace": true
   },
   {
+   "id": "ru:плёс",
+   "kind": "word",
+   "lang": "ru",
+   "text": "плёс",
+   "gloss": "river reach",
+   "palace": true
+  },
+  {
    "id": "ru:победитель",
    "kind": "word",
    "lang": "ru",
    "text": "победитель",
    "gloss": "winner",
+   "palace": true
+  },
+  {
+   "id": "ru:побережье",
+   "kind": "word",
+   "lang": "ru",
+   "text": "побережье",
+   "gloss": "coast",
+   "palace": true
+  },
+  {
+   "id": "ru:повторить",
+   "kind": "word",
+   "lang": "ru",
+   "text": "повторить",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ru:повторять",
+   "kind": "word",
+   "lang": "ru",
+   "text": "повторять",
+   "gloss": "to repeat",
    "palace": true
   },
   {
@@ -38149,11 +39081,27 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:подоконник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "подоконник",
+   "gloss": "window sill",
+   "palace": true
+  },
+  {
    "id": "ru:подпись",
    "kind": "word",
    "lang": "ru",
    "text": "подпись",
    "gloss": "signature",
+   "palace": true
+  },
+  {
+   "id": "ru:подруга",
+   "kind": "word",
+   "lang": "ru",
+   "text": "подруга",
+   "gloss": "(woman) friend",
    "palace": true
   },
   {
@@ -38174,6 +39122,38 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:поздравление",
+   "kind": "word",
+   "lang": "ru",
+   "text": "поздравление",
+   "gloss": "congratulation, greeting",
+   "palace": true
+  },
+  {
+   "id": "ru:покаяние",
+   "kind": "word",
+   "lang": "ru",
+   "text": "покаяние",
+   "gloss": "repentance",
+   "palace": true
+  },
+  {
+   "id": "ru:покой",
+   "kind": "word",
+   "lang": "ru",
+   "text": "покой",
+   "gloss": "calm, rest",
+   "palace": true
+  },
+  {
+   "id": "ru:поколение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "поколение",
+   "gloss": "generation",
+   "palace": true
+  },
+  {
    "id": "ru:поле",
    "kind": "word",
    "lang": "ru",
@@ -38189,6 +39169,22 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:полночь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "полночь",
+   "gloss": "midnight",
+   "palace": true
+  },
+  {
+   "id": "ru:полозья",
+   "kind": "word",
+   "lang": "ru",
+   "text": "полозья",
+   "gloss": "sleigh runners",
+   "palace": true
   },
   {
    "id": "ru:полтина",
@@ -38208,6 +39204,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:помеха",
+   "kind": "word",
+   "lang": "ru",
+   "text": "помеха",
+   "gloss": "hindrance",
+   "palace": true
+  },
+  {
    "id": "ru:помидор",
    "kind": "word",
    "lang": "ru",
@@ -38225,12 +39229,28 @@
    "palace": true
   },
   {
+   "id": "ru:понимание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "понимание",
+   "gloss": "understanding",
+   "palace": true
+  },
+  {
    "id": "ru:пописать",
    "kind": "word",
    "lang": "ru",
    "text": "пописать",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:попугай",
+   "kind": "word",
+   "lang": "ru",
+   "text": "попугай",
+   "gloss": "parrot",
+   "palace": true
   },
   {
    "id": "ru:порт",
@@ -38251,6 +39271,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:посетитель",
+   "kind": "word",
+   "lang": "ru",
+   "text": "посетитель",
+   "gloss": "visitor",
+   "palace": true
+  },
+  {
    "id": "ru:постав",
    "kind": "word",
    "lang": "ru",
@@ -38258,6 +39286,22 @@
    "gloss": "cloth generated on a loom",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:постоялец",
+   "kind": "word",
+   "lang": "ru",
+   "text": "постоялец",
+   "gloss": "hotel guest",
+   "palace": true
+  },
+  {
+   "id": "ru:посылка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "посылка",
+   "gloss": "parcel",
+   "palace": true
   },
   {
    "id": "ru:почтальон",
@@ -38277,11 +39321,35 @@
    "palace": true
   },
   {
+   "id": "ru:правда",
+   "kind": "word",
+   "lang": "ru",
+   "text": "правда",
+   "gloss": "truth",
+   "palace": true
+  },
+  {
    "id": "ru:праздник",
    "kind": "word",
    "lang": "ru",
    "text": "праздник",
    "gloss": "holiday",
+   "palace": true
+  },
+  {
+   "id": "ru:предание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "предание",
+   "gloss": "legend, tradition",
+   "palace": true
+  },
+  {
+   "id": "ru:преданность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "преданность",
+   "gloss": "devotion",
    "palace": true
   },
   {
@@ -38294,11 +39362,51 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:привязанность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "привязанность",
+   "gloss": "attachment",
+   "palace": true
+  },
+  {
+   "id": "ru:признание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "признание",
+   "gloss": "confession",
+   "palace": true
+  },
+  {
+   "id": "ru:приказчик",
+   "kind": "word",
+   "lang": "ru",
+   "text": "приказчик",
+   "gloss": "shop assistant (old word)",
+   "palace": true
+  },
+  {
    "id": "ru:природа",
    "kind": "word",
    "lang": "ru",
    "text": "природа",
    "gloss": "nature",
+   "palace": true
+  },
+  {
+   "id": "ru:пристань",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пристань",
+   "gloss": "pier",
+   "palace": true
+  },
+  {
+   "id": "ru:приёмный",
+   "kind": "word",
+   "lang": "ru",
+   "text": "приёмный",
+   "gloss": "adopted, foster",
    "palace": true
   },
   {
@@ -38309,6 +39417,54 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:пролив",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пролив",
+   "gloss": "strait",
+   "palace": true
+  },
+  {
+   "id": "ru:пропадать",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пропадать",
+   "gloss": "",
+   "palace": false
+  },
+  {
+   "id": "ru:пропасть",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пропасть",
+   "gloss": "abyss",
+   "palace": true
+  },
+  {
+   "id": "ru:пропуск",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пропуск",
+   "gloss": "pass, permit",
+   "palace": true
+  },
+  {
+   "id": "ru:просека",
+   "kind": "word",
+   "lang": "ru",
+   "text": "просека",
+   "gloss": "forest clearing",
+   "palace": true
+  },
+  {
+   "id": "ru:просьба",
+   "kind": "word",
+   "lang": "ru",
+   "text": "просьба",
+   "gloss": "request",
+   "palace": true
   },
   {
    "id": "ru:профессия",
@@ -38328,6 +39484,22 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:прощение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "прощение",
+   "gloss": "forgiveness",
+   "palace": true
+  },
+  {
+   "id": "ru:прояснение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "прояснение",
+   "gloss": "clearing up (weather)",
+   "palace": true
+  },
+  {
    "id": "ru:птица",
    "kind": "word",
    "lang": "ru",
@@ -38345,11 +39517,35 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:пустыня",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пустыня",
+   "gloss": "desert",
+   "palace": true
+  },
+  {
+   "id": "ru:пустырь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "пустырь",
+   "gloss": "wasteland",
+   "palace": true
+  },
+  {
    "id": "ru:путешествие",
    "kind": "word",
    "lang": "ru",
    "text": "путешествие",
    "gloss": "journey",
+   "palace": true
+  },
+  {
+   "id": "ru:путник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "путник",
+   "gloss": "traveller",
    "palace": true
   },
   {
@@ -38366,6 +39562,46 @@
    "lang": "ru",
    "text": "пшеница",
    "gloss": "wheat",
+   "palace": true
+  },
+  {
+   "id": "ru:рабочий",
+   "kind": "word",
+   "lang": "ru",
+   "text": "рабочий",
+   "gloss": "worker",
+   "palace": true
+  },
+  {
+   "id": "ru:равенство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "равенство",
+   "gloss": "equality",
+   "palace": true
+  },
+  {
+   "id": "ru:равнина",
+   "kind": "word",
+   "lang": "ru",
+   "text": "равнина",
+   "gloss": "plain",
+   "palace": true
+  },
+  {
+   "id": "ru:равнодушие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "равнодушие",
+   "gloss": "indifference",
+   "palace": true
+  },
+  {
+   "id": "ru:радость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "радость",
+   "gloss": "joy",
    "palace": true
   },
   {
@@ -38399,6 +39635,30 @@
    "text": "рамазан",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:раскаяние",
+   "kind": "word",
+   "lang": "ru",
+   "text": "раскаяние",
+   "gloss": "remorse",
+   "palace": true
+  },
+  {
+   "id": "ru:рассвет",
+   "kind": "word",
+   "lang": "ru",
+   "text": "рассвет",
+   "gloss": "dawn",
+   "palace": true
+  },
+  {
+   "id": "ru:рассказ",
+   "kind": "word",
+   "lang": "ru",
+   "text": "рассказ",
+   "gloss": "story, tale",
+   "palace": true
   },
   {
    "id": "ru:расчёска",
@@ -38459,6 +39719,14 @@
    "palace": true
   },
   {
+   "id": "ru:рельсы",
+   "kind": "word",
+   "lang": "ru",
+   "text": "рельсы",
+   "gloss": "rails",
+   "palace": true
+  },
+  {
    "id": "ru:республика",
    "kind": "word",
    "lang": "ru",
@@ -38466,6 +39734,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:решётка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "решётка",
+   "gloss": "bars, grating",
+   "palace": true
   },
   {
    "id": "ru:ритм",
@@ -38485,6 +39761,22 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:романс",
+   "kind": "word",
+   "lang": "ru",
+   "text": "романс",
+   "gloss": "art song",
+   "palace": true
+  },
+  {
+   "id": "ru:роса",
+   "kind": "word",
+   "lang": "ru",
+   "text": "роса",
+   "gloss": "dew",
+   "palace": true
+  },
+  {
    "id": "ru:россия",
    "kind": "word",
    "lang": "ru",
@@ -38494,11 +39786,27 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:роща",
+   "kind": "word",
+   "lang": "ru",
+   "text": "роща",
+   "gloss": "grove",
+   "palace": true
+  },
+  {
    "id": "ru:рукав",
    "kind": "word",
    "lang": "ru",
    "text": "рукав",
    "gloss": "sleeve",
+   "palace": true
+  },
+  {
+   "id": "ru:рукопись",
+   "kind": "word",
+   "lang": "ru",
+   "text": "рукопись",
+   "gloss": "manuscript",
    "palace": true
   },
   {
@@ -38526,6 +39834,14 @@
    "palace": true
   },
   {
+   "id": "ru:рычаг",
+   "kind": "word",
+   "lang": "ru",
+   "text": "рычаг",
+   "gloss": "lever",
+   "palace": true
+  },
+  {
    "id": "ru:ряд",
    "kind": "word",
    "lang": "ru",
@@ -38548,6 +39864,14 @@
    "lang": "ru",
    "text": "сад",
    "gloss": "garden",
+   "palace": true
+  },
+  {
+   "id": "ru:садовник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "садовник",
+   "gloss": "gardener",
    "palace": true
   },
   {
@@ -38610,6 +39934,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:сапог",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сапог",
+   "gloss": "boot",
+   "palace": true
+  },
+  {
    "id": "ru:сарай",
    "kind": "word",
    "lang": "ru",
@@ -38642,6 +39974,22 @@
    "palace": false
   },
   {
+   "id": "ru:свадьба",
+   "kind": "word",
+   "lang": "ru",
+   "text": "свадьба",
+   "gloss": "wedding",
+   "palace": true
+  },
+  {
+   "id": "ru:сватовство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сватовство",
+   "gloss": "matchmaking",
+   "palace": true
+  },
+  {
    "id": "ru:светофор",
    "kind": "word",
    "lang": "ru",
@@ -38664,6 +40012,14 @@
    "lang": "ru",
    "text": "свобода",
    "gloss": "freedom",
+   "palace": true
+  },
+  {
+   "id": "ru:связка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "связка",
+   "gloss": "bunch (of keys)",
    "palace": true
   },
   {
@@ -38801,11 +40157,59 @@
    "palace": true
   },
   {
+   "id": "ru:сквозняк",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сквозняк",
+   "gloss": "draught",
+   "palace": true
+  },
+  {
+   "id": "ru:склад",
+   "kind": "word",
+   "lang": "ru",
+   "text": "склад",
+   "gloss": "warehouse",
+   "palace": true
+  },
+  {
+   "id": "ru:склон",
+   "kind": "word",
+   "lang": "ru",
+   "text": "склон",
+   "gloss": "slope",
+   "palace": true
+  },
+  {
    "id": "ru:сковорода",
    "kind": "word",
    "lang": "ru",
    "text": "сковорода",
    "gloss": "pan",
+   "palace": true
+  },
+  {
+   "id": "ru:скрипка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "скрипка",
+   "gloss": "violin",
+   "palace": true
+  },
+  {
+   "id": "ru:скромность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "скромность",
+   "gloss": "modesty",
+   "palace": true
+  },
+  {
+   "id": "ru:слеза",
+   "kind": "word",
+   "lang": "ru",
+   "text": "слеза",
+   "gloss": "tear",
    "palace": true
   },
   {
@@ -38843,6 +40247,14 @@
    "palace": true
   },
   {
+   "id": "ru:смущение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "смущение",
+   "gloss": "embarrassment",
+   "palace": true
+  },
+  {
    "id": "ru:смысл",
    "kind": "word",
    "lang": "ru",
@@ -38868,11 +40280,27 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:собеседник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "собеседник",
+   "gloss": "person one talks with",
+   "palace": true
+  },
+  {
    "id": "ru:сова",
    "kind": "word",
    "lang": "ru",
    "text": "сова",
    "gloss": "owl",
+   "palace": true
+  },
+  {
+   "id": "ru:совесть",
+   "kind": "word",
+   "lang": "ru",
+   "text": "совесть",
+   "gloss": "conscience",
    "palace": true
   },
   {
@@ -38935,6 +40363,14 @@
    "palace": true
   },
   {
+   "id": "ru:сомнение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сомнение",
+   "gloss": "doubt",
+   "palace": true
+  },
+  {
    "id": "ru:сорока",
    "kind": "word",
    "lang": "ru",
@@ -38956,6 +40392,22 @@
    "lang": "ru",
    "text": "сосна",
    "gloss": "pine",
+   "palace": true
+  },
+  {
+   "id": "ru:сострадание",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сострадание",
+   "gloss": "compassion",
+   "palace": true
+  },
+  {
+   "id": "ru:сотрудник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сотрудник",
+   "gloss": "colleague, staff member",
    "palace": true
   },
   {
@@ -38994,11 +40446,27 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:сочувствие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сочувствие",
+   "gloss": "sympathy",
+   "palace": true
+  },
+  {
    "id": "ru:специалист",
    "kind": "word",
    "lang": "ru",
    "text": "специалист",
    "gloss": "specialist",
+   "palace": true
+  },
+  {
+   "id": "ru:спор",
+   "kind": "word",
+   "lang": "ru",
+   "text": "спор",
+   "gloss": "argument",
    "palace": true
   },
   {
@@ -39010,12 +40478,44 @@
    "palace": true
   },
   {
+   "id": "ru:справедливость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "справедливость",
+   "gloss": "justice, fairness",
+   "palace": true
+  },
+  {
+   "id": "ru:справка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "справка",
+   "gloss": "certificate",
+   "palace": true
+  },
+  {
    "id": "ru:стакан",
    "kind": "word",
    "lang": "ru",
    "text": "стакан",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:станция",
+   "kind": "word",
+   "lang": "ru",
+   "text": "станция",
+   "gloss": "station",
+   "palace": true
+  },
+  {
+   "id": "ru:стая",
+   "kind": "word",
+   "lang": "ru",
+   "text": "стая",
+   "gloss": "pack, flock",
+   "palace": true
   },
   {
    "id": "ru:стебель",
@@ -39026,11 +40526,43 @@
    "palace": true
   },
   {
+   "id": "ru:стена",
+   "kind": "word",
+   "lang": "ru",
+   "text": "стена",
+   "gloss": "wall",
+   "palace": true
+  },
+  {
    "id": "ru:стихотворение",
    "kind": "word",
    "lang": "ru",
    "text": "стихотворение",
    "gloss": "poem",
+   "palace": true
+  },
+  {
+   "id": "ru:сторож",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сторож",
+   "gloss": "watchman",
+   "palace": true
+  },
+  {
+   "id": "ru:стража",
+   "kind": "word",
+   "lang": "ru",
+   "text": "стража",
+   "gloss": "guard, watch",
+   "palace": true
+  },
+  {
+   "id": "ru:струна",
+   "kind": "word",
+   "lang": "ru",
+   "text": "струна",
+   "gloss": "string",
    "palace": true
   },
   {
@@ -39050,6 +40582,14 @@
    "palace": true
   },
   {
+   "id": "ru:сугроб",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сугроб",
+   "gloss": "snowdrift",
+   "palace": true
+  },
+  {
    "id": "ru:сук",
    "kind": "word",
    "lang": "ru",
@@ -39064,6 +40604,14 @@
    "text": "султан",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:сумерки",
+   "kind": "word",
+   "lang": "ru",
+   "text": "сумерки",
+   "gloss": "dusk",
+   "palace": true
   },
   {
    "id": "ru:сундук",
@@ -39090,6 +40638,14 @@
    "palace": true
   },
   {
+   "id": "ru:супруги",
+   "kind": "word",
+   "lang": "ru",
+   "text": "супруги",
+   "gloss": "married couple",
+   "palace": true
+  },
+  {
    "id": "ru:сура",
    "kind": "word",
    "lang": "ru",
@@ -39111,7 +40667,7 @@
    "lang": "ru",
    "text": "сыр",
    "gloss": "cheese",
-   "palace": false,
+   "palace": true,
    "lang_name": "Russian"
   },
   {
@@ -39247,12 +40803,28 @@
    "palace": true
   },
   {
+   "id": "ru:телеграмма",
+   "kind": "word",
+   "lang": "ru",
+   "text": "телеграмма",
+   "gloss": "telegram",
+   "palace": true
+  },
+  {
    "id": "ru:тенгри",
    "kind": "word",
    "lang": "ru",
    "text": "Тенгри",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:терпение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "терпение",
+   "gloss": "patience",
+   "palace": true
   },
   {
    "id": "ru:тесьма",
@@ -39304,6 +40876,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:тишина",
+   "kind": "word",
+   "lang": "ru",
+   "text": "тишина",
+   "gloss": "quiet",
+   "palace": true
+  },
+  {
    "id": "ru:толерантность",
    "kind": "word",
    "lang": "ru",
@@ -39344,6 +40924,30 @@
    "palace": true
   },
   {
+   "id": "ru:трактир",
+   "kind": "word",
+   "lang": "ru",
+   "text": "трактир",
+   "gloss": "inn (old word)",
+   "palace": true
+  },
+  {
+   "id": "ru:тропинка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "тропинка",
+   "gloss": "footpath",
+   "palace": true
+  },
+  {
+   "id": "ru:труба",
+   "kind": "word",
+   "lang": "ru",
+   "text": "труба",
+   "gloss": "chimney, pipe",
+   "palace": true
+  },
+  {
    "id": "ru:туман",
    "kind": "word",
    "lang": "ru",
@@ -39366,6 +40970,14 @@
    "text": "тушканчик",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:тщеславие",
+   "kind": "word",
+   "lang": "ru",
+   "text": "тщеславие",
+   "gloss": "vanity",
+   "palace": true
   },
   {
    "id": "ru:тьма",
@@ -39450,11 +41062,35 @@
    "palace": true
   },
   {
+   "id": "ru:увлечение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "увлечение",
+   "gloss": "passion, enthusiasm",
+   "palace": true
+  },
+  {
    "id": "ru:угол",
    "kind": "word",
    "lang": "ru",
    "text": "угол",
    "gloss": "corner",
+   "palace": true
+  },
+  {
+   "id": "ru:ужин",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ужин",
+   "gloss": "supper",
+   "palace": true
+  },
+  {
+   "id": "ru:узда",
+   "kind": "word",
+   "lang": "ru",
+   "text": "узда",
+   "gloss": "bridle",
    "palace": true
   },
   {
@@ -39472,6 +41108,14 @@
    "lang": "ru",
    "text": "уксус",
    "gloss": "vinegar",
+   "palace": true
+  },
+  {
+   "id": "ru:улика",
+   "kind": "word",
+   "lang": "ru",
+   "text": "улика",
+   "gloss": "clue, evidence",
    "palace": true
   },
   {
@@ -39515,6 +41159,46 @@
    "palace": true
   },
   {
+   "id": "ru:упорство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "упорство",
+   "gloss": "persistence",
+   "palace": true
+  },
+  {
+   "id": "ru:упряжка",
+   "kind": "word",
+   "lang": "ru",
+   "text": "упряжка",
+   "gloss": "team of horses",
+   "palace": true
+  },
+  {
+   "id": "ru:уравнение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "уравнение",
+   "gloss": "equation",
+   "palace": true
+  },
+  {
+   "id": "ru:усадьба",
+   "kind": "word",
+   "lang": "ru",
+   "text": "усадьба",
+   "gloss": "country estate",
+   "palace": true
+  },
+  {
+   "id": "ru:утешение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "утешение",
+   "gloss": "comfort",
+   "palace": true
+  },
+  {
    "id": "ru:утка",
    "kind": "word",
    "lang": "ru",
@@ -39548,12 +41232,44 @@
    "palace": true
   },
   {
+   "id": "ru:учреждение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "учреждение",
+   "gloss": "institution",
+   "palace": true
+  },
+  {
    "id": "ru:учуг",
    "kind": "word",
    "lang": "ru",
    "text": "учуг",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:ущелье",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ущелье",
+   "gloss": "gorge",
+   "palace": true
+  },
+  {
+   "id": "ru:уют",
+   "kind": "word",
+   "lang": "ru",
+   "text": "уют",
+   "gloss": "cosiness",
+   "palace": true
+  },
+  {
+   "id": "ru:факел",
+   "kind": "word",
+   "lang": "ru",
+   "text": "факел",
+   "gloss": "torch",
+   "palace": true
   },
   {
    "id": "ru:фарида",
@@ -39749,6 +41465,30 @@
    "palace": false
   },
   {
+   "id": "ru:хозяин",
+   "kind": "word",
+   "lang": "ru",
+   "text": "хозяин",
+   "gloss": "host, owner",
+   "palace": true
+  },
+  {
+   "id": "ru:холм",
+   "kind": "word",
+   "lang": "ru",
+   "text": "холм",
+   "gloss": "hill",
+   "palace": true
+  },
+  {
+   "id": "ru:холод",
+   "kind": "word",
+   "lang": "ru",
+   "text": "холод",
+   "gloss": "cold",
+   "palace": true
+  },
+  {
    "id": "ru:холодильник",
    "kind": "word",
    "lang": "ru",
@@ -39762,6 +41502,14 @@
    "lang": "ru",
    "text": "холодный",
    "gloss": "cold",
+   "palace": true
+  },
+  {
+   "id": "ru:хор",
+   "kind": "word",
+   "lang": "ru",
+   "text": "хор",
+   "gloss": "choir",
    "palace": true
   },
   {
@@ -39813,11 +41561,35 @@
    "palace": true
   },
   {
+   "id": "ru:ценность",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ценность",
+   "gloss": "value",
+   "palace": true
+  },
+  {
    "id": "ru:центр",
    "kind": "word",
    "lang": "ru",
    "text": "центр",
    "gloss": "center",
+   "palace": true
+  },
+  {
+   "id": "ru:цепь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "цепь",
+   "gloss": "chain",
+   "palace": true
+  },
+  {
+   "id": "ru:цех",
+   "kind": "word",
+   "lang": "ru",
+   "text": "цех",
+   "gloss": "workshop, shop floor",
    "palace": true
   },
   {
@@ -39923,9 +41695,17 @@
    "kind": "word",
    "lang": "ru",
    "text": "чемодан",
-   "gloss": "",
-   "palace": false,
+   "gloss": "suitcase",
+   "palace": true,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:черепица",
+   "kind": "word",
+   "lang": "ru",
+   "text": "черепица",
+   "gloss": "roof tiles",
+   "palace": true
   },
   {
    "id": "ru:черкес",
@@ -39934,6 +41714,22 @@
    "text": "черкес",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:чернила",
+   "kind": "word",
+   "lang": "ru",
+   "text": "чернила",
+   "gloss": "ink",
+   "palace": true
+  },
+  {
+   "id": "ru:черновик",
+   "kind": "word",
+   "lang": "ru",
+   "text": "черновик",
+   "gloss": "rough draft",
+   "palace": true
   },
   {
    "id": "ru:черногория",
@@ -39986,6 +41782,14 @@
    "palace": false
   },
   {
+   "id": "ru:чиновник",
+   "kind": "word",
+   "lang": "ru",
+   "text": "чиновник",
+   "gloss": "official",
+   "palace": true
+  },
+  {
    "id": "ru:читатель",
    "kind": "word",
    "lang": "ru",
@@ -39994,11 +41798,27 @@
    "palace": true
   },
   {
+   "id": "ru:чудо",
+   "kind": "word",
+   "lang": "ru",
+   "text": "чудо",
+   "gloss": "miracle",
+   "palace": true
+  },
+  {
    "id": "ru:чёрный",
    "kind": "word",
    "lang": "ru",
    "text": "чёрный",
    "gloss": "black",
+   "palace": true
+  },
+  {
+   "id": "ru:шаги",
+   "kind": "word",
+   "lang": "ru",
+   "text": "шаги",
+   "gloss": "footsteps",
    "palace": true
   },
   {
@@ -40140,6 +41960,22 @@
    "palace": true
   },
   {
+   "id": "ru:шёпот",
+   "kind": "word",
+   "lang": "ru",
+   "text": "шёпот",
+   "gloss": "whisper",
+   "palace": true
+  },
+  {
+   "id": "ru:щедрость",
+   "kind": "word",
+   "lang": "ru",
+   "text": "щедрость",
+   "gloss": "generosity",
+   "palace": true
+  },
+  {
    "id": "ru:щука",
    "kind": "word",
    "lang": "ru",
@@ -40162,6 +41998,22 @@
    "text": "Эрдоган",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ru:этаж",
+   "kind": "word",
+   "lang": "ru",
+   "text": "этаж",
+   "gloss": "floor, storey",
+   "palace": true
+  },
+  {
+   "id": "ru:этюд",
+   "kind": "word",
+   "lang": "ru",
+   "text": "этюд",
+   "gloss": "study, sketch",
+   "palace": true
   },
   {
    "id": "ru:эчпочмак",
@@ -40334,6 +42186,114 @@
    "kind": "station",
    "palace_id": "bashkir",
    "text": "Yamantau 3"
+  },
+  {
+   "id": "st:russian:bookshelf:1",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Пикник на обочине · Roadside Picnic"
+  },
+  {
+   "id": "st:russian:bookshelf:2",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Трудно быть богом · Hard to Be a God"
+  },
+  {
+   "id": "st:russian:bookshelf:3",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  {
+   "id": "st:russian:bookshelf:4",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Град обреченный · The Doomed City"
+  },
+  {
+   "id": "st:russian:bookshelf:5",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  {
+   "id": "st:russian:bookshelf:6",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  {
+   "id": "st:russian:bookshelf:7",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  {
+   "id": "st:russian:bookshelf:8",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Сказка о Тройке · Tale of the Troika"
+  },
+  {
+   "id": "st:russian:bookshelf:9",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Тайна Гомера · The Secret of Homer"
+  },
+  {
+   "id": "st:russian:chekhov:1",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Студент · The Student"
+  },
+  {
+   "id": "st:russian:chekhov:2",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Чёрный монах · The Black Monk"
+  },
+  {
+   "id": "st:russian:chekhov:3",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Палата № 6 · Ward No. 6"
+  },
+  {
+   "id": "st:russian:chekhov:4",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Попрыгунья · The Grasshopper"
+  },
+  {
+   "id": "st:russian:chekhov:5",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Ариадна · Ariadne"
+  },
+  {
+   "id": "st:russian:chekhov:6",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Убийство · The Murder"
+  },
+  {
+   "id": "st:russian:chekhov:7",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Бабье царство · A Woman's Kingdom"
+  },
+  {
+   "id": "st:russian:chekhov:8",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  {
+   "id": "st:russian:chekhov:9",
+   "kind": "station",
+   "palace_id": "russian",
+   "text": "Три года · Three Years"
   },
   {
    "id": "st:tatar:Body:1",
@@ -82581,6 +84541,18 @@
    "source": "Wiktionary"
   },
   {
+   "a": "ru:повторять",
+   "b": "ru:повторить",
+   "kind": "aspect",
+   "source": "Wiktionary"
+  },
+  {
+   "a": "ru:пропадать",
+   "b": "ru:пропасть",
+   "kind": "aspect",
+   "source": "Wiktionary"
+  },
+  {
    "a": "ba:август",
    "b": "st:bashkir:Nugush:11",
    "kind": "at"
@@ -84198,6 +86170,1266 @@
   {
    "a": "ba:өфө",
    "b": "st:bashkir:Ufa:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:аплодисменты",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:багаж",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:беседа",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:благополучие",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:болото",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:боль",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:больница",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:бубенец",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:будущее",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:вдова",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:веер",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:вера",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:взаимность",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:взросление",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:вихрь",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:влюблённость",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:возвращение",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:волна",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:вопрос",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ворота",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:воспитание",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:воспоминание",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:вселенная",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:вывеска",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:выключатель",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:гайка",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:гостиная",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:граница",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:грузовик",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:двор",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:доверие",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:доверчивость",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:должность",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:достоинство",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:древность",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:жалоба",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:желание",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:жених",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:забвение",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:забота",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:заброшенный",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:завод",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:загадка",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:заклинание",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:заседание",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:заявление",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:звено",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:звонок",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:знаменитость",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:зной",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:зонтик",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:изобретение",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:иней",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:искренность",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:калитка",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:камин",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:кисть",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:колодец",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:колокол",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:коридор",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:костёр",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:кофе",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:кошелёк",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:крапива",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:краска",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:крепость",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:кружево",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:купец",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:курьер",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:кухня",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лавина",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ладонь",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лампада",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лекарь",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лепесток",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лестница",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лечебница",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ливень",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лифт",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лужа",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:лыжня",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:любопытство",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:метель",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:милосердие",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:милостыня",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:милость",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:мираж",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:молчание",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:мольберт",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:монастырь",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:мусор",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:набережная",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:наследство",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:наставник",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:находка",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:невежество",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:обязанность",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:огород",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ограда",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:одиночество",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:опасность",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:оранжерея",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:освобождение",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:осторожность",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:отец",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:очередь",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:палуба",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пальма",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:память",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:папка",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пароход",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пастух",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:паутина",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пейзаж",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пение",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:перемена",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:перемирие",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:переполох",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:переулок",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:печатная машинка",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:печать",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:плащ",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:плёс",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:побережье",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:повторять",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:подоконник",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:подруга",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:поздравление",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:покаяние",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:покой",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:поколение",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:полночь",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:полозья",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:помеха",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:понимание",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:попугай",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:посетитель",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:постоялец",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:посылка",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:правда",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:праздник",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:предание",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:преданность",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:привязанность",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:признание",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:приказчик",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пристань",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:приёмный",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пролив",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пропасть",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пропуск",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:просека",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:просьба",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:прощение",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:прояснение",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пустыня",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:пустырь",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:путник",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рабочий",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:равенство",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:равнина",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:равнодушие",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:радость",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:раскаяние",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рассвет",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рассказ",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рельсы",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:решётка",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рожь",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:романс",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:роса",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:роща",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рукопись",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:рычаг",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:садовник",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сапог",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:свадьба",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сватовство",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:свеча",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:свобода",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:связка",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:седло",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:скала",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сквозняк",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:склад",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:склон",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:скрипка",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:скромность",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:слеза",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:смущение",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:смысл",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:собеседник",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:совесть",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сомнение",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сосед",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сострадание",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сотрудник",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сочувствие",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:спор",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:справедливость",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:справка",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:станция",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:стая",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:стена",
+   "b": "st:russian:bookshelf:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сторож",
+   "b": "st:russian:chekhov:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:стража",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:струна",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сугроб",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сумерки",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:супруги",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:сыр",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:телеграмма",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:терпение",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:тишина",
+   "b": "st:russian:chekhov:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:трактир",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:тропинка",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:труба",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:туман",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:тщеславие",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:уважение",
+   "b": "st:russian:chekhov:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:увлечение",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ужин",
+   "b": "st:russian:bookshelf:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:узда",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:улика",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:упорство",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:упряжка",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:уравнение",
+   "b": "st:russian:bookshelf:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:усадьба",
+   "b": "st:russian:chekhov:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:утешение",
+   "b": "st:russian:chekhov:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:учреждение",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ущелье",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:уют",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:факел",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:хозяин",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:холм",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:холод",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:хор",
+   "b": "st:russian:chekhov:6",
+   "kind": "at"
+  },
+  {
+   "a": "ru:ценность",
+   "b": "st:russian:chekhov:4",
+   "kind": "at"
+  },
+  {
+   "a": "ru:цепь",
+   "b": "st:russian:chekhov:1",
+   "kind": "at"
+  },
+  {
+   "a": "ru:цех",
+   "b": "st:russian:chekhov:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:чемодан",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:черепица",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:чернила",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:черновик",
+   "b": "st:russian:bookshelf:5",
+   "kind": "at"
+  },
+  {
+   "a": "ru:чиновник",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:чудо",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:шаги",
+   "b": "st:russian:bookshelf:7",
+   "kind": "at"
+  },
+  {
+   "a": "ru:шёпот",
+   "b": "st:russian:bookshelf:2",
+   "kind": "at"
+  },
+  {
+   "a": "ru:щедрость",
+   "b": "st:russian:bookshelf:9",
+   "kind": "at"
+  },
+  {
+   "a": "ru:щука",
+   "b": "st:russian:bookshelf:3",
+   "kind": "at"
+  },
+  {
+   "a": "ru:этаж",
+   "b": "st:russian:bookshelf:8",
+   "kind": "at"
+  },
+  {
+   "a": "ru:этюд",
+   "b": "st:russian:chekhov:4",
    "kind": "at"
   },
   {
@@ -94521,6 +97753,13 @@
    "verified": false
   },
   {
+   "a": "ru:хозяин",
+   "b": "tr:hoca",
+   "kind": "cognate",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
    "a": "tr:adaş",
    "b": "ba:аҙаш",
    "kind": "cognate",
@@ -96819,6 +100058,96 @@
   {
    "a": "st:bashkir:Yamantau:3",
    "b": "locus:bashkir:Yamantau",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:1",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:2",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:3",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:4",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:5",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:6",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:7",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:8",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:bookshelf:9",
+   "b": "locus:russian:bookshelf",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:1",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:2",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:3",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:4",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:5",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:6",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:7",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:8",
+   "b": "locus:russian:chekhov",
+   "kind": "in"
+  },
+  {
+   "a": "st:russian:chekhov:9",
+   "b": "locus:russian:chekhov",
    "kind": "in"
   },
   {

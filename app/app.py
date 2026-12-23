@@ -31,6 +31,7 @@ from utils.retry import RetryConfig
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from build_explorer import beats, inline_page as explorer_page, map_page, study_zip  # noqa: E402
 import nature_walk  # noqa: E402
+import station_rooms  # noqa: E402
 
 # --- Audio Setup with Retry Logic ---
 try:
@@ -289,6 +290,10 @@ def current_palace() -> str:
 
 def P() -> dict:
     return PALACES[current_palace()]
+
+
+PERCH_NAMES = {"eagle": "🦅 Eagle's Perch", "gate": "🚪 Gate", "path": "🛤️ Path", "heart": "❤️ Heart",
+               "close": "✋ Close up", "listen": "👂 Listen", "lookout": "🔭 Lookout"}
 
 
 def show_picture(pid: str, caption: str = "", width: int | None = None):
@@ -1233,6 +1238,22 @@ if "Palace" in selected_page:
                     </div>
                     """, unsafe_allow_html=True)
 
+                # A book station: its story, then the seven Perches with two words each
+                if station.get("story"):
+                    st.markdown(f"**📖 {station['story']['tt']}**")
+                    st.caption(station["story"]["en"])
+                    if st.button("🔊 Hear the story", key=f"story_{station['id']}"):
+                        play_audio(station["story"]["tt"])
+                    st.markdown("#### Seven Perches")
+                    english = {w["bashkir"]: w["english"] for w in words_data}
+                    perches = station_rooms.load(current_palace()).get(station["id"], [])
+                    for start in range(0, len(perches), 4):
+                        for col, room in zip(st.columns(4), perches[start:start + 4]):
+                            with col:
+                                show_picture(f"{station['id']}-{room['zoom']}")
+                                st.markdown(f"**{PERCH_NAMES[room['zoom']]}**  \n" + "  \n".join(
+                                    f"{w} · {english.get(w, '')}" for w in room["words"]))
+
                 # Words in this station
                 st.markdown("#### Words at this Station:")
 
@@ -1249,7 +1270,7 @@ if "Palace" in selected_page:
                             card_html = f'''
                             <div class="word-card">
                                 <span class="bashkir-text">{word['bashkir']} {"✅" if is_learned else ""}</span>
-                                <span class="ipa-text">{beats(word['bashkir'])} {word.get('ipa', '')}</span>
+                                <span class="ipa-text">{"" if current_palace() == "russian" and word.get("ipa") else beats(word['bashkir'])} {word.get('ipa', '')}</span>
                                 <div class="english-text">{word['english']}</div>
                                 <span class="russian-text">🇷🇺 {word.get('russian', '')}</span>
                             </div>

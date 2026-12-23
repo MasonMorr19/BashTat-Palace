@@ -1,6 +1,11 @@
 {
  "about": "Open Russian entries and example sentences, made by tools/import_open.py. Each row names its source; see 'sources' for licences and credits.",
  "sources": {
+  "tatoeba": {
+   "name": "Tatoeba",
+   "licence": "CC BY 2.0 FR",
+   "url": "https://tatoeba.org/"
+  },
   "wiktionary": {
    "name": "Wiktionary (via kaikki.org)",
    "licence": "CC BY-SA 4.0",

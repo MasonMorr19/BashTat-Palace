@@ -1,6 +1,7 @@
 """Offline, resumable painting and recording for the shared nature walk only."""
 import json
 import os
+import re
 import sys
 import time
 import traceback
@@ -34,6 +35,14 @@ def index(folder):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
+def book_texts():
+    """The Russian Mind's own loci: every word, and every station's short story."""
+    data = ROOT / "app" / "data" / "russian"
+    loci = json.loads((data / "loci.json").read_text(encoding="utf-8"))
+    return [w["bashkir"] for w in json.loads((data / "words.json").read_text(encoding="utf-8"))] + \
+           [s["story"]["tt"] for locus in loci.values() for s in locus["stations"]]
+
+
 def pending(words):
     extra = comparisons()
     for lang, base in AUDIO.items():
@@ -42,6 +51,8 @@ def pending(words):
         texts = [r[lang] for r in words.values()]
         texts.extend(r[lang] for r in extra)
         texts += [line for row in words.values() for line in dialogue(lang, row[lang])]
+        if lang == "russian":
+            texts += book_texts()
         for text in dict.fromkeys(texts):
             key = clip_key(text)
             if key not in idx or not (folder / (key + ".mp3")).is_file():
@@ -95,14 +106,19 @@ def record(lang, text, voice, indexes):
         said = text.lower().rstrip("?.")
         if "ё" not in vocab:
             said = said.replace("ё", "е")
-        if set(said) - vocab:
+        # stories have punctuation this voice does not know; an unknown LETTER still stops the run
+        said = " ".join("".join(c if c in vocab or c.isalnum() or c == "." else " " for c in said).split())
+        if set(said) - vocab - {"."}:
             raise ValueError(f"Unsupported letters in {text}")
     if not said.strip():
         raise ValueError(text)
     torch.manual_seed(0)
-    with torch.inference_mode():
-        samples = model(**tok(said, return_tensors="pt")).waveform[0].numpy()
     rate = model.config.sampling_rate
+    parts = [x.strip() for x in re.split(r"\.", said) if x.strip()] if lang == "russian" else [said]
+    with torch.inference_mode():
+        waves = [model(**tok(x, return_tensors="pt")).waveform[0].numpy() for x in parts]
+    gap = np.zeros(int(rate * .45), dtype=waves[0].dtype)      # a breath between a story's sentences
+    samples = np.concatenate([y for w in waves for y in (w, gap)][:-1])
     if not np.isfinite(samples).all() or np.max(np.abs(samples)) < 0.001:
         raise ValueError(f"Invalid recording for {text}")
     pcm = (np.clip(np.pad(samples, (0, int(rate * .3))), -1, 1) * 32767).astype(np.int16)

@@ -1,0 +1,4538 @@
+[
+ {
+  "id": "book_roadside_eagle_пустырь",
+  "bashkir": "пустырь",
+  "russian": "пустырь",
+  "english": "wasteland",
+  "ipa": "пусты́рь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_eagle_заброшенный",
+  "bashkir": "заброшенный",
+  "russian": "заброшенный",
+  "english": "abandoned",
+  "ipa": "забро́шенный",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_gate_граница",
+  "bashkir": "граница",
+  "russian": "граница",
+  "english": "border",
+  "ipa": "грани́ца",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_gate_пропуск",
+  "bashkir": "пропуск",
+  "russian": "пропуск",
+  "english": "pass, permit",
+  "ipa": "про́пуск",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_path_гайка",
+  "bashkir": "гайка",
+  "russian": "гайка",
+  "english": "nut (for a bolt)",
+  "ipa": "га́йка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_path_осторожность",
+  "bashkir": "осторожность",
+  "russian": "осторожность",
+  "english": "caution",
+  "ipa": "осторо́жность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_heart_ужин",
+  "bashkir": "ужин",
+  "russian": "ужин",
+  "english": "supper",
+  "ipa": "у́жин",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_heart_забота",
+  "bashkir": "забота",
+  "russian": "забота",
+  "english": "care",
+  "ipa": "забо́та",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_close_находка",
+  "bashkir": "находка",
+  "russian": "находка",
+  "english": "find, discovery",
+  "ipa": "нахо́дка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_close_загадка",
+  "bashkir": "загадка",
+  "russian": "загадка",
+  "english": "riddle, mystery",
+  "ipa": "зага́дка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_listen_паутина",
+  "bashkir": "паутина",
+  "russian": "паутина",
+  "english": "cobweb",
+  "ipa": "паути́на",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_listen_опасность",
+  "bashkir": "опасность",
+  "russian": "опасность",
+  "english": "danger",
+  "ipa": "опа́сность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_lookout_совесть",
+  "bashkir": "совесть",
+  "russian": "совесть",
+  "english": "conscience",
+  "ipa": "со́весть",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_roadside_lookout_желание",
+  "bashkir": "желание",
+  "russian": "желание",
+  "english": "wish",
+  "ipa": "жела́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Пикник на обочине · Roadside Picnic"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_eagle_крепость",
+  "bashkir": "крепость",
+  "russian": "крепость",
+  "english": "fortress",
+  "ipa": "кре́пость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_eagle_черепица",
+  "bashkir": "черепица",
+  "russian": "черепица",
+  "english": "roof tiles",
+  "ipa": "черепи́ца",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_gate_стража",
+  "bashkir": "стража",
+  "russian": "стража",
+  "english": "guard, watch",
+  "ipa": "стра́жа",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_gate_факел",
+  "bashkir": "факел",
+  "russian": "факел",
+  "english": "torch",
+  "ipa": "фа́кел",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_path_плащ",
+  "bashkir": "плащ",
+  "russian": "плащ",
+  "english": "cloak",
+  "ipa": "плащ",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_path_седло",
+  "bashkir": "седло",
+  "russian": "седло",
+  "english": "saddle",
+  "ipa": "седло́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_heart_милосердие",
+  "bashkir": "милосердие",
+  "russian": "милосердие",
+  "english": "mercy",
+  "ipa": "милосе́рдие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_heart_лекарь",
+  "bashkir": "лекарь",
+  "russian": "лекарь",
+  "english": "healer (old word)",
+  "ipa": "ле́карь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_close_рукопись",
+  "bashkir": "рукопись",
+  "russian": "рукопись",
+  "english": "manuscript",
+  "ipa": "ру́копись",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_close_чернила",
+  "bashkir": "чернила",
+  "russian": "чернила",
+  "english": "ink",
+  "ipa": "черни́ла",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_listen_невежество",
+  "bashkir": "невежество",
+  "russian": "невежество",
+  "english": "ignorance",
+  "ipa": "неве́жество",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_listen_шёпот",
+  "bashkir": "шёпот",
+  "russian": "шёпот",
+  "english": "whisper",
+  "ipa": "шёпот",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_lookout_терпение",
+  "bashkir": "терпение",
+  "russian": "терпение",
+  "english": "patience",
+  "ipa": "терпе́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_god_lookout_милость",
+  "bashkir": "милость",
+  "russian": "милость",
+  "english": "grace, favour",
+  "ipa": "ми́лость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Трудно быть богом · Hard to Be a God"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_eagle_учреждение",
+  "bashkir": "учреждение",
+  "russian": "учреждение",
+  "english": "institution",
+  "ipa": "учрежде́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_eagle_сугроб",
+  "bashkir": "сугроб",
+  "russian": "сугроб",
+  "english": "snowdrift",
+  "ipa": "сугро́б",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_gate_вывеска",
+  "bashkir": "вывеска",
+  "russian": "вывеска",
+  "english": "signboard",
+  "ipa": "вы́веска",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_gate_посетитель",
+  "bashkir": "посетитель",
+  "russian": "посетитель",
+  "english": "visitor",
+  "ipa": "посети́тель",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_path_коридор",
+  "bashkir": "коридор",
+  "russian": "коридор",
+  "english": "corridor",
+  "ipa": "коридо́р",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_path_заклинание",
+  "bashkir": "заклинание",
+  "russian": "заклинание",
+  "english": "spell",
+  "ipa": "заклина́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_heart_любопытство",
+  "bashkir": "любопытство",
+  "russian": "любопытство",
+  "english": "curiosity",
+  "ipa": "любопы́тство",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_heart_сотрудник",
+  "bashkir": "сотрудник",
+  "russian": "сотрудник",
+  "english": "colleague, staff member",
+  "ipa": "сотру́дник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_close_щука",
+  "bashkir": "щука",
+  "russian": "щука",
+  "english": "pike (fish)",
+  "ipa": "щу́ка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_close_колодец",
+  "bashkir": "колодец",
+  "russian": "колодец",
+  "english": "well",
+  "ipa": "коло́дец",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_listen_попугай",
+  "bashkir": "попугай",
+  "russian": "попугай",
+  "english": "parrot",
+  "ipa": "попуга́й",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_listen_повторять",
+  "bashkir": "повторять",
+  "russian": "повторять",
+  "english": "to repeat",
+  "ipa": "повторя́ть",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_lookout_праздник",
+  "bashkir": "праздник",
+  "russian": "праздник",
+  "english": "holiday",
+  "ipa": "пра́здник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_monday_lookout_увлечение",
+  "bashkir": "увлечение",
+  "russian": "увлечение",
+  "english": "passion, enthusiasm",
+  "ipa": "увлече́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Понедельник начинается в субботу · Monday Begins on Saturday"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_eagle_пропасть",
+  "bashkir": "пропасть",
+  "russian": "пропасть",
+  "english": "abyss",
+  "ipa": "про́пасть",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_eagle_стена",
+  "bashkir": "стена",
+  "russian": "стена",
+  "english": "wall",
+  "ipa": "стена́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_gate_выключатель",
+  "bashkir": "выключатель",
+  "russian": "выключатель",
+  "english": "light switch",
+  "ipa": "выключа́тель",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_gate_рассвет",
+  "bashkir": "рассвет",
+  "russian": "рассвет",
+  "english": "dawn",
+  "ipa": "рассве́т",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_path_мусор",
+  "bashkir": "мусор",
+  "russian": "мусор",
+  "english": "rubbish",
+  "ipa": "му́сор",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_path_грузовик",
+  "bashkir": "грузовик",
+  "russian": "грузовик",
+  "english": "lorry",
+  "ipa": "грузови́к",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_heart_наставник",
+  "bashkir": "наставник",
+  "russian": "наставник",
+  "english": "mentor",
+  "ipa": "наста́вник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_heart_сомнение",
+  "bashkir": "сомнение",
+  "russian": "сомнение",
+  "english": "doubt",
+  "ipa": "сомне́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_close_печатная машинка",
+  "bashkir": "печатная машинка",
+  "russian": "печатная машинка",
+  "english": "typewriter",
+  "ipa": "печа́тная маши́нка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_close_должность",
+  "bashkir": "должность",
+  "russian": "должность",
+  "english": "post, position",
+  "ipa": "до́лжность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_listen_стая",
+  "bashkir": "стая",
+  "russian": "стая",
+  "english": "pack, flock",
+  "ipa": "ста́я",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_listen_переполох",
+  "bashkir": "переполох",
+  "russian": "переполох",
+  "english": "commotion",
+  "ipa": "переполо́х",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_lookout_пустыня",
+  "bashkir": "пустыня",
+  "russian": "пустыня",
+  "english": "desert",
+  "ipa": "пусты́ня",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_doomed_lookout_смысл",
+  "bashkir": "смысл",
+  "russian": "смысл",
+  "english": "meaning, sense",
+  "ipa": "смысл",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Град обреченный · The Doomed City"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_eagle_ливень",
+  "bashkir": "ливень",
+  "russian": "ливень",
+  "english": "downpour",
+  "ipa": "ли́вень",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_eagle_туман",
+  "bashkir": "туман",
+  "russian": "туман",
+  "english": "fog",
+  "ipa": "тума́н",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_gate_лечебница",
+  "bashkir": "лечебница",
+  "russian": "лечебница",
+  "english": "clinic, sanatorium",
+  "ipa": "лече́бница",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_gate_ограда",
+  "bashkir": "ограда",
+  "russian": "ограда",
+  "english": "fence, railing",
+  "ipa": "огра́да",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_path_лужа",
+  "bashkir": "лужа",
+  "russian": "лужа",
+  "english": "puddle",
+  "ipa": "лу́жа",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_path_сапог",
+  "bashkir": "сапог",
+  "russian": "сапог",
+  "english": "boot",
+  "ipa": "сапо́г",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_heart_поколение",
+  "bashkir": "поколение",
+  "russian": "поколение",
+  "english": "generation",
+  "ipa": "поколе́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_heart_отец",
+  "bashkir": "отец",
+  "russian": "отец",
+  "english": "father",
+  "ipa": "оте́ц",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_close_папка",
+  "bashkir": "папка",
+  "russian": "папка",
+  "english": "folder",
+  "ipa": "па́пка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_close_черновик",
+  "bashkir": "черновик",
+  "russian": "черновик",
+  "english": "rough draft",
+  "ipa": "чернови́к",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_listen_вопрос",
+  "bashkir": "вопрос",
+  "russian": "вопрос",
+  "english": "question",
+  "ipa": "вопро́с",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_listen_молчание",
+  "bashkir": "молчание",
+  "russian": "молчание",
+  "english": "silence, keeping silent",
+  "ipa": "молча́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_lookout_будущее",
+  "bashkir": "будущее",
+  "russian": "будущее",
+  "english": "the future",
+  "ipa": "бу́дущее",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_swans_lookout_прояснение",
+  "bashkir": "прояснение",
+  "russian": "прояснение",
+  "english": "clearing up (weather)",
+  "ipa": "проясне́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_eagle_зной",
+  "bashkir": "зной",
+  "russian": "зной",
+  "english": "scorching heat",
+  "ipa": "зной",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_eagle_двор",
+  "bashkir": "двор",
+  "russian": "двор",
+  "english": "courtyard",
+  "ipa": "двор",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_gate_посылка",
+  "bashkir": "посылка",
+  "russian": "посылка",
+  "english": "parcel",
+  "ipa": "посы́лка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_gate_курьер",
+  "bashkir": "курьер",
+  "russian": "курьер",
+  "english": "courier",
+  "ipa": "курье́р",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_path_лестница",
+  "bashkir": "лестница",
+  "russian": "лестница",
+  "english": "stairs",
+  "ipa": "ле́стница",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_path_сосед",
+  "bashkir": "сосед",
+  "russian": "сосед",
+  "english": "neighbour",
+  "ipa": "сосе́д",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_heart_кофе",
+  "bashkir": "кофе",
+  "russian": "кофе",
+  "english": "coffee",
+  "ipa": "ко́фе",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_heart_беседа",
+  "bashkir": "беседа",
+  "russian": "беседа",
+  "english": "conversation",
+  "ipa": "бесе́да",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_close_телеграмма",
+  "bashkir": "телеграмма",
+  "russian": "телеграмма",
+  "english": "telegram",
+  "ipa": "телегра́мма",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_close_уравнение",
+  "bashkir": "уравнение",
+  "russian": "уравнение",
+  "english": "equation",
+  "ipa": "уравне́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_listen_звонок",
+  "bashkir": "звонок",
+  "russian": "звонок",
+  "english": "ring, phone call",
+  "ipa": "звоно́к",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_listen_помеха",
+  "bashkir": "помеха",
+  "russian": "помеха",
+  "english": "hindrance",
+  "ipa": "поме́ха",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_lookout_упорство",
+  "bashkir": "упорство",
+  "russian": "упорство",
+  "english": "persistence",
+  "ipa": "упо́рство",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_billion_lookout_вселенная",
+  "bashkir": "вселенная",
+  "russian": "вселенная",
+  "english": "universe",
+  "ipa": "вселе́нная",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "За миллиард лет до конца света · Definitely Maybe"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_eagle_лавина",
+  "bashkir": "лавина",
+  "russian": "лавина",
+  "english": "avalanche",
+  "ipa": "лави́на",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_eagle_ущелье",
+  "bashkir": "ущелье",
+  "russian": "ущелье",
+  "english": "gorge",
+  "ipa": "уще́лье",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_gate_хозяин",
+  "bashkir": "хозяин",
+  "russian": "хозяин",
+  "english": "host, owner",
+  "ipa": "хозя́ин",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_gate_постоялец",
+  "bashkir": "постоялец",
+  "russian": "постоялец",
+  "english": "hotel guest",
+  "ipa": "постоя́лец",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_path_лыжня",
+  "bashkir": "лыжня",
+  "russian": "лыжня",
+  "english": "ski track",
+  "ipa": "лыжня́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_path_склон",
+  "bashkir": "склон",
+  "russian": "склон",
+  "english": "slope",
+  "ipa": "склон",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_heart_камин",
+  "bashkir": "камин",
+  "russian": "камин",
+  "english": "fireplace",
+  "ipa": "ками́н",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_heart_уют",
+  "bashkir": "уют",
+  "russian": "уют",
+  "english": "cosiness",
+  "ipa": "ую́т",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_close_чемодан",
+  "bashkir": "чемодан",
+  "russian": "чемодан",
+  "english": "suitcase",
+  "ipa": "чемода́н",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_close_улика",
+  "bashkir": "улика",
+  "russian": "улика",
+  "english": "clue, evidence",
+  "ipa": "ули́ка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_listen_сквозняк",
+  "bashkir": "сквозняк",
+  "russian": "сквозняк",
+  "english": "draught",
+  "ipa": "сквозня́к",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_listen_шаги",
+  "bashkir": "шаги",
+  "russian": "шаги",
+  "english": "footsteps",
+  "ipa": "шаги́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_lookout_доверие",
+  "bashkir": "доверие",
+  "russian": "доверие",
+  "english": "trust",
+  "ipa": "дове́рие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_inn_lookout_перемирие",
+  "bashkir": "перемирие",
+  "russian": "перемирие",
+  "english": "truce",
+  "ipa": "переми́рие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_eagle_лифт",
+  "bashkir": "лифт",
+  "russian": "лифт",
+  "english": "lift",
+  "ipa": "лифт",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_eagle_этаж",
+  "bashkir": "этаж",
+  "russian": "этаж",
+  "english": "floor, storey",
+  "ipa": "эта́ж",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_gate_очередь",
+  "bashkir": "очередь",
+  "russian": "очередь",
+  "english": "queue",
+  "ipa": "о́чередь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_gate_справка",
+  "bashkir": "справка",
+  "russian": "справка",
+  "english": "certificate",
+  "ipa": "спра́вка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_path_холм",
+  "bashkir": "холм",
+  "russian": "холм",
+  "english": "hill",
+  "ipa": "холм",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_path_болото",
+  "bashkir": "болото",
+  "russian": "болото",
+  "english": "swamp",
+  "ipa": "боло́то",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_heart_чудо",
+  "bashkir": "чудо",
+  "russian": "чудо",
+  "english": "miracle",
+  "ipa": "чу́до",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_heart_понимание",
+  "bashkir": "понимание",
+  "russian": "понимание",
+  "english": "understanding",
+  "ipa": "понима́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_close_печать",
+  "bashkir": "печать",
+  "russian": "печать",
+  "english": "stamp, seal",
+  "ipa": "печа́ть",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_close_заявление",
+  "bashkir": "заявление",
+  "russian": "заявление",
+  "english": "application",
+  "ipa": "заявле́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_listen_заседание",
+  "bashkir": "заседание",
+  "russian": "заседание",
+  "english": "meeting, session",
+  "ipa": "заседа́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_listen_чиновник",
+  "bashkir": "чиновник",
+  "russian": "чиновник",
+  "english": "official",
+  "ipa": "чино́вник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_lookout_справедливость",
+  "bashkir": "справедливость",
+  "russian": "справедливость",
+  "english": "justice, fairness",
+  "ipa": "справедли́вость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_troika_lookout_свобода",
+  "bashkir": "свобода",
+  "russian": "свобода",
+  "english": "freedom",
+  "ipa": "свобо́да",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Сказка о Тройке · Tale of the Troika"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_eagle_побережье",
+  "bashkir": "побережье",
+  "russian": "побережье",
+  "english": "coast",
+  "ipa": "побере́жье",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_eagle_скала",
+  "bashkir": "скала",
+  "russian": "скала",
+  "english": "cliff, rock",
+  "ipa": "скала́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_gate_изобретение",
+  "bashkir": "изобретение",
+  "russian": "изобретение",
+  "english": "invention",
+  "ipa": "изобрете́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_gate_рычаг",
+  "bashkir": "рычаг",
+  "russian": "рычаг",
+  "english": "lever",
+  "ipa": "рыча́г",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_path_роща",
+  "bashkir": "роща",
+  "russian": "роща",
+  "english": "grove",
+  "ipa": "ро́ща",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_path_пастух",
+  "bashkir": "пастух",
+  "russian": "пастух",
+  "english": "shepherd",
+  "ipa": "пасту́х",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_heart_сыр",
+  "bashkir": "сыр",
+  "russian": "сыр",
+  "english": "cheese",
+  "ipa": "сыр",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_heart_щедрость",
+  "bashkir": "щедрость",
+  "russian": "щедрость",
+  "english": "generosity",
+  "ipa": "ще́дрость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_close_струна",
+  "bashkir": "струна",
+  "russian": "струна",
+  "english": "string",
+  "ipa": "струна́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_close_ладонь",
+  "bashkir": "ладонь",
+  "russian": "ладонь",
+  "english": "palm of the hand",
+  "ipa": "ладо́нь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_listen_древность",
+  "bashkir": "древность",
+  "russian": "древность",
+  "english": "antiquity",
+  "ipa": "дре́вность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_listen_предание",
+  "bashkir": "предание",
+  "russian": "предание",
+  "english": "legend, tradition",
+  "ipa": "преда́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_lookout_память",
+  "bashkir": "память",
+  "russian": "память",
+  "english": "memory",
+  "ipa": "па́мять",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_homer_lookout_возвращение",
+  "bashkir": "возвращение",
+  "russian": "возвращение",
+  "english": "return",
+  "ipa": "возвраще́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "bookshelf",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Тайна Гомера · The Secret of Homer"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "The Bookshelf"
+  }
+ },
+ {
+  "id": "book_student_eagle_сумерки",
+  "bashkir": "сумерки",
+  "russian": "сумерки",
+  "english": "dusk",
+  "ipa": "су́мерки",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_eagle_равнина",
+  "bashkir": "равнина",
+  "russian": "равнина",
+  "english": "plain",
+  "ipa": "равни́на",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_gate_огород",
+  "bashkir": "огород",
+  "russian": "огород",
+  "english": "vegetable garden",
+  "ipa": "огоро́д",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_gate_вдова",
+  "bashkir": "вдова",
+  "russian": "вдова",
+  "english": "widow",
+  "ipa": "вдова́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_path_холод",
+  "bashkir": "холод",
+  "russian": "холод",
+  "english": "cold",
+  "ipa": "хо́лод",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_path_тропинка",
+  "bashkir": "тропинка",
+  "russian": "тропинка",
+  "english": "footpath",
+  "ipa": "тропи́нка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_heart_костёр",
+  "bashkir": "костёр",
+  "russian": "костёр",
+  "english": "bonfire",
+  "ipa": "костёр",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_heart_сочувствие",
+  "bashkir": "сочувствие",
+  "russian": "сочувствие",
+  "english": "sympathy",
+  "ipa": "сочу́вствие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_close_цепь",
+  "bashkir": "цепь",
+  "russian": "цепь",
+  "english": "chain",
+  "ipa": "цепь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_close_звено",
+  "bashkir": "звено",
+  "russian": "звено",
+  "english": "link",
+  "ipa": "звено́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_listen_рассказ",
+  "bashkir": "рассказ",
+  "russian": "рассказ",
+  "english": "story, tale",
+  "ipa": "расска́з",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_listen_слеза",
+  "bashkir": "слеза",
+  "russian": "слеза",
+  "english": "tear",
+  "ipa": "слеза́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_lookout_радость",
+  "bashkir": "радость",
+  "russian": "радость",
+  "english": "joy",
+  "ipa": "ра́дость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_student_lookout_правда",
+  "bashkir": "правда",
+  "russian": "правда",
+  "english": "truth",
+  "ipa": "пра́вда",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 1,
+   "mnemonic": "Студент · The Student"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_eagle_усадьба",
+  "bashkir": "усадьба",
+  "russian": "усадьба",
+  "english": "country estate",
+  "ipa": "уса́дьба",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_eagle_оранжерея",
+  "bashkir": "оранжерея",
+  "russian": "оранжерея",
+  "english": "hothouse",
+  "ipa": "оранжере́я",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_gate_садовник",
+  "bashkir": "садовник",
+  "russian": "садовник",
+  "english": "gardener",
+  "ipa": "садо́вник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_gate_калитка",
+  "bashkir": "калитка",
+  "russian": "калитка",
+  "english": "garden gate",
+  "ipa": "кали́тка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_path_рожь",
+  "bashkir": "рожь",
+  "russian": "рожь",
+  "english": "rye",
+  "ipa": "рожь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_path_вихрь",
+  "bashkir": "вихрь",
+  "russian": "вихрь",
+  "english": "whirlwind",
+  "ipa": "вихрь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_heart_приёмный",
+  "bashkir": "приёмный",
+  "russian": "приёмный",
+  "english": "adopted, foster",
+  "ipa": "приёмный",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_heart_воспитание",
+  "bashkir": "воспитание",
+  "russian": "воспитание",
+  "english": "upbringing",
+  "ipa": "воспита́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_close_лепесток",
+  "bashkir": "лепесток",
+  "russian": "лепесток",
+  "english": "petal",
+  "ipa": "лепесто́к",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_close_роса",
+  "bashkir": "роса",
+  "russian": "роса",
+  "english": "dew",
+  "ipa": "роса́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_listen_скрипка",
+  "bashkir": "скрипка",
+  "russian": "скрипка",
+  "english": "violin",
+  "ipa": "скри́пка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_listen_романс",
+  "bashkir": "романс",
+  "russian": "романс",
+  "english": "art song",
+  "ipa": "рома́нс",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_lookout_покой",
+  "bashkir": "покой",
+  "russian": "покой",
+  "english": "calm, rest",
+  "ipa": "поко́й",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_monk_lookout_мираж",
+  "bashkir": "мираж",
+  "russian": "мираж",
+  "english": "mirage",
+  "ipa": "мира́ж",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 2,
+   "mnemonic": "Чёрный монах · The Black Monk"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_eagle_больница",
+  "bashkir": "больница",
+  "russian": "больница",
+  "english": "hospital",
+  "ipa": "больни́ца",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_eagle_крапива",
+  "bashkir": "крапива",
+  "russian": "крапива",
+  "english": "nettle",
+  "ipa": "крапи́ва",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_gate_сторож",
+  "bashkir": "сторож",
+  "russian": "сторож",
+  "english": "watchman",
+  "ipa": "сто́рож",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_gate_связка",
+  "bashkir": "связка",
+  "russian": "связка",
+  "english": "bunch (of keys)",
+  "ipa": "свя́зка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_path_обязанность",
+  "bashkir": "обязанность",
+  "russian": "обязанность",
+  "english": "duty",
+  "ipa": "обя́занность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_path_равнодушие",
+  "bashkir": "равнодушие",
+  "russian": "равнодушие",
+  "english": "indifference",
+  "ipa": "равноду́шие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_heart_собеседник",
+  "bashkir": "собеседник",
+  "russian": "собеседник",
+  "english": "person one talks with",
+  "ipa": "собесе́дник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_heart_сострадание",
+  "bashkir": "сострадание",
+  "russian": "сострадание",
+  "english": "compassion",
+  "ipa": "сострада́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_close_решётка",
+  "bashkir": "решётка",
+  "russian": "решётка",
+  "english": "bars, grating",
+  "ipa": "решётка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_close_подоконник",
+  "bashkir": "подоконник",
+  "russian": "подоконник",
+  "english": "window sill",
+  "ipa": "подоко́нник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_listen_боль",
+  "bashkir": "боль",
+  "russian": "боль",
+  "english": "pain",
+  "ipa": "боль",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_listen_жалоба",
+  "bashkir": "жалоба",
+  "russian": "жалоба",
+  "english": "complaint",
+  "ipa": "жа́лоба",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_lookout_достоинство",
+  "bashkir": "достоинство",
+  "russian": "достоинство",
+  "english": "dignity",
+  "ipa": "досто́инство",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ward_lookout_освобождение",
+  "bashkir": "освобождение",
+  "russian": "освобождение",
+  "english": "liberation",
+  "ipa": "освобожде́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 3,
+   "mnemonic": "Палата № 6 · Ward No. 6"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_eagle_пароход",
+  "bashkir": "пароход",
+  "russian": "пароход",
+  "english": "steamer",
+  "ipa": "парохо́д",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_eagle_плёс",
+  "bashkir": "плёс",
+  "russian": "плёс",
+  "english": "river reach",
+  "ipa": "плёс",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_gate_гостиная",
+  "bashkir": "гостиная",
+  "russian": "гостиная",
+  "english": "drawing room",
+  "ipa": "гости́ная",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_gate_знаменитость",
+  "bashkir": "знаменитость",
+  "russian": "знаменитость",
+  "english": "celebrity",
+  "ipa": "знамени́тость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_path_мольберт",
+  "bashkir": "мольберт",
+  "russian": "мольберт",
+  "english": "easel",
+  "ipa": "мольбе́рт",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_path_этюд",
+  "bashkir": "этюд",
+  "russian": "этюд",
+  "english": "study, sketch",
+  "ipa": "этю́д",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_heart_скромность",
+  "bashkir": "скромность",
+  "russian": "скромность",
+  "english": "modesty",
+  "ipa": "скро́мность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_heart_преданность",
+  "bashkir": "преданность",
+  "russian": "преданность",
+  "english": "devotion",
+  "ipa": "пре́данность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_close_кисть",
+  "bashkir": "кисть",
+  "russian": "кисть",
+  "english": "brush",
+  "ipa": "кисть",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_close_краска",
+  "bashkir": "краска",
+  "russian": "краска",
+  "english": "paint",
+  "ipa": "кра́ска",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_listen_аплодисменты",
+  "bashkir": "аплодисменты",
+  "russian": "аплодисменты",
+  "english": "applause",
+  "ipa": "аплодисме́нты",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_listen_тщеславие",
+  "bashkir": "тщеславие",
+  "russian": "тщеславие",
+  "english": "vanity",
+  "ipa": "тщесла́вие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_lookout_раскаяние",
+  "bashkir": "раскаяние",
+  "russian": "раскаяние",
+  "english": "remorse",
+  "ipa": "раска́яние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_grasshopper_lookout_ценность",
+  "bashkir": "ценность",
+  "russian": "ценность",
+  "english": "value",
+  "ipa": "це́нность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 4,
+   "mnemonic": "Попрыгунья · The Grasshopper"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_eagle_палуба",
+  "bashkir": "палуба",
+  "russian": "палуба",
+  "english": "deck",
+  "ipa": "па́луба",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_eagle_пролив",
+  "bashkir": "пролив",
+  "russian": "пролив",
+  "english": "strait",
+  "ipa": "проли́в",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_gate_пристань",
+  "bashkir": "пристань",
+  "russian": "пристань",
+  "english": "pier",
+  "ipa": "при́стань",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_gate_багаж",
+  "bashkir": "багаж",
+  "russian": "багаж",
+  "english": "luggage",
+  "ipa": "бага́ж",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_path_набережная",
+  "bashkir": "набережная",
+  "russian": "набережная",
+  "english": "embankment, seafront",
+  "ipa": "на́бережная",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_path_пальма",
+  "bashkir": "пальма",
+  "russian": "пальма",
+  "english": "palm tree",
+  "ipa": "па́льма",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_heart_доверчивость",
+  "bashkir": "доверчивость",
+  "russian": "доверчивость",
+  "english": "trustfulness",
+  "ipa": "дове́рчивость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_heart_влюблённость",
+  "bashkir": "влюблённость",
+  "russian": "влюблённость",
+  "english": "being in love",
+  "ipa": "влюблённость",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_close_кружево",
+  "bashkir": "кружево",
+  "russian": "кружево",
+  "english": "lace",
+  "ipa": "кру́жево",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_close_веер",
+  "bashkir": "веер",
+  "russian": "веер",
+  "english": "fan",
+  "ipa": "ве́ер",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_listen_признание",
+  "bashkir": "признание",
+  "russian": "признание",
+  "english": "confession",
+  "ipa": "призна́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_listen_волна",
+  "bashkir": "волна",
+  "russian": "волна",
+  "english": "wave",
+  "ipa": "волна́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_lookout_равенство",
+  "bashkir": "равенство",
+  "russian": "равенство",
+  "english": "equality",
+  "ipa": "ра́венство",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_ariadna_lookout_уважение",
+  "bashkir": "уважение",
+  "russian": "уважение",
+  "english": "respect",
+  "ipa": "уваже́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 5,
+   "mnemonic": "Ариадна · Ariadne"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_eagle_метель",
+  "bashkir": "метель",
+  "russian": "метель",
+  "english": "snowstorm",
+  "ipa": "мете́ль",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_eagle_станция",
+  "bashkir": "станция",
+  "russian": "станция",
+  "english": "station",
+  "ipa": "ста́нция",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_gate_трактир",
+  "bashkir": "трактир",
+  "russian": "трактир",
+  "english": "inn (old word)",
+  "ipa": "тракти́р",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_gate_путник",
+  "bashkir": "путник",
+  "russian": "путник",
+  "english": "traveller",
+  "ipa": "пу́тник",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_path_рельсы",
+  "bashkir": "рельсы",
+  "russian": "рельсы",
+  "english": "rails",
+  "ipa": "ре́льсы",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_path_одиночество",
+  "bashkir": "одиночество",
+  "russian": "одиночество",
+  "english": "loneliness",
+  "ipa": "одино́чество",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_heart_вера",
+  "bashkir": "вера",
+  "russian": "вера",
+  "english": "faith",
+  "ipa": "ве́ра",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_heart_спор",
+  "bashkir": "спор",
+  "russian": "спор",
+  "english": "argument",
+  "ipa": "спор",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_close_лампада",
+  "bashkir": "лампада",
+  "russian": "лампада",
+  "english": "icon lamp",
+  "ipa": "лампа́да",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_close_свеча",
+  "bashkir": "свеча",
+  "russian": "свеча",
+  "english": "candle",
+  "ipa": "свеча́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_listen_пение",
+  "bashkir": "пение",
+  "russian": "пение",
+  "english": "singing",
+  "ipa": "пе́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_listen_хор",
+  "bashkir": "хор",
+  "russian": "хор",
+  "english": "choir",
+  "ipa": "хор",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_lookout_покаяние",
+  "bashkir": "покаяние",
+  "russian": "покаяние",
+  "english": "repentance",
+  "ipa": "покая́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_murder_lookout_прощение",
+  "bashkir": "прощение",
+  "russian": "прощение",
+  "english": "forgiveness",
+  "ipa": "проще́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 6,
+   "mnemonic": "Убийство · The Murder"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_eagle_завод",
+  "bashkir": "завод",
+  "russian": "завод",
+  "english": "factory, works",
+  "ipa": "заво́д",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_eagle_труба",
+  "bashkir": "труба",
+  "russian": "труба",
+  "english": "chimney, pipe",
+  "ipa": "труба́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_gate_поздравление",
+  "bashkir": "поздравление",
+  "russian": "поздравление",
+  "english": "congratulation, greeting",
+  "ipa": "поздравле́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_gate_наследство",
+  "bashkir": "наследство",
+  "russian": "наследство",
+  "english": "inheritance",
+  "ipa": "насле́дство",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_path_цех",
+  "bashkir": "цех",
+  "russian": "цех",
+  "english": "workshop, shop floor",
+  "ipa": "цех",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_path_рабочий",
+  "bashkir": "рабочий",
+  "russian": "рабочий",
+  "english": "worker",
+  "ipa": "рабо́чий",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_heart_кухня",
+  "bashkir": "кухня",
+  "russian": "кухня",
+  "english": "kitchen",
+  "ipa": "ку́хня",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_heart_сватовство",
+  "bashkir": "сватовство",
+  "russian": "сватовство",
+  "english": "matchmaking",
+  "ipa": "сватовство́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_close_кошелёк",
+  "bashkir": "кошелёк",
+  "russian": "кошелёк",
+  "english": "purse",
+  "ipa": "кошелёк",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_close_милостыня",
+  "bashkir": "милостыня",
+  "russian": "милостыня",
+  "english": "alms",
+  "ipa": "ми́лостыня",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_listen_просьба",
+  "bashkir": "просьба",
+  "russian": "просьба",
+  "english": "request",
+  "ipa": "про́сьба",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_listen_смущение",
+  "bashkir": "смущение",
+  "russian": "смущение",
+  "english": "embarrassment",
+  "ipa": "смуще́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_lookout_благополучие",
+  "bashkir": "благополучие",
+  "russian": "благополучие",
+  "english": "well-being",
+  "ipa": "благополу́чие",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_kingdom_lookout_взаимность",
+  "bashkir": "взаимность",
+  "russian": "взаимность",
+  "english": "mutual feeling",
+  "ipa": "взаи́мность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 7,
+   "mnemonic": "Бабье царство · A Woman's Kingdom"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_eagle_упряжка",
+  "bashkir": "упряжка",
+  "russian": "упряжка",
+  "english": "team of horses",
+  "ipa": "упря́жка",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_eagle_просека",
+  "bashkir": "просека",
+  "russian": "просека",
+  "english": "forest clearing",
+  "ipa": "про́сека",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_gate_монастырь",
+  "bashkir": "монастырь",
+  "russian": "монастырь",
+  "english": "monastery, convent",
+  "ipa": "монасты́рь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_gate_ворота",
+  "bashkir": "ворота",
+  "russian": "ворота",
+  "english": "gates",
+  "ipa": "воро́та",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_path_полозья",
+  "bashkir": "полозья",
+  "russian": "полозья",
+  "english": "sleigh runners",
+  "ipa": "поло́зья",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_path_иней",
+  "bashkir": "иней",
+  "russian": "иней",
+  "english": "hoarfrost",
+  "ipa": "и́ней",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_heart_подруга",
+  "bashkir": "подруга",
+  "russian": "подруга",
+  "english": "(woman) friend",
+  "ipa": "подру́га",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_heart_утешение",
+  "bashkir": "утешение",
+  "russian": "утешение",
+  "english": "comfort",
+  "ipa": "утеше́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_close_бубенец",
+  "bashkir": "бубенец",
+  "russian": "бубенец",
+  "english": "small bell",
+  "ipa": "бубене́ц",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_close_узда",
+  "bashkir": "узда",
+  "russian": "узда",
+  "english": "bridle",
+  "ipa": "узда́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_listen_колокол",
+  "bashkir": "колокол",
+  "russian": "колокол",
+  "english": "bell",
+  "ipa": "ко́локол",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_listen_полночь",
+  "bashkir": "полночь",
+  "russian": "полночь",
+  "english": "midnight",
+  "ipa": "по́лночь",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_lookout_искренность",
+  "bashkir": "искренность",
+  "russian": "искренность",
+  "english": "sincerity",
+  "ipa": "и́скренность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_volodyas_lookout_перемена",
+  "bashkir": "перемена",
+  "russian": "перемена",
+  "english": "change",
+  "ipa": "переме́на",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 8,
+   "mnemonic": "Володя большой и Володя маленький · The Two Volodyas"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_eagle_переулок",
+  "bashkir": "переулок",
+  "russian": "переулок",
+  "english": "lane",
+  "ipa": "переу́лок",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_eagle_купец",
+  "bashkir": "купец",
+  "russian": "купец",
+  "english": "merchant",
+  "ipa": "купе́ц",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_gate_свадьба",
+  "bashkir": "свадьба",
+  "russian": "свадьба",
+  "english": "wedding",
+  "ipa": "сва́дьба",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_gate_жених",
+  "bashkir": "жених",
+  "russian": "жених",
+  "english": "bridegroom",
+  "ipa": "жени́х",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_path_склад",
+  "bashkir": "склад",
+  "russian": "склад",
+  "english": "warehouse",
+  "ipa": "склад",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_path_приказчик",
+  "bashkir": "приказчик",
+  "russian": "приказчик",
+  "english": "shop assistant (old word)",
+  "ipa": "прика́зчик",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_heart_супруги",
+  "bashkir": "супруги",
+  "russian": "супруги",
+  "english": "married couple",
+  "ipa": "супру́ги",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_heart_забвение",
+  "bashkir": "забвение",
+  "russian": "забвение",
+  "english": "oblivion, forgetting",
+  "ipa": "забве́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_close_зонтик",
+  "bashkir": "зонтик",
+  "russian": "зонтик",
+  "english": "parasol",
+  "ipa": "зо́нтик",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_close_воспоминание",
+  "bashkir": "воспоминание",
+  "russian": "воспоминание",
+  "english": "memory, recollection",
+  "ipa": "воспомина́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_listen_пейзаж",
+  "bashkir": "пейзаж",
+  "russian": "пейзаж",
+  "english": "landscape",
+  "ipa": "пейза́ж",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_listen_тишина",
+  "bashkir": "тишина",
+  "russian": "тишина",
+  "english": "quiet",
+  "ipa": "тишина́",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_lookout_привязанность",
+  "bashkir": "привязанность",
+  "russian": "привязанность",
+  "english": "attachment",
+  "ipa": "привя́занность",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ },
+ {
+  "id": "book_years_lookout_взросление",
+  "bashkir": "взросление",
+  "russian": "взросление",
+  "english": "growing up",
+  "ipa": "взросле́ние",
+  "pos": "",
+  "memory_palace": {
+   "locus": "chekhov",
+   "bird": "",
+   "station": 9,
+   "mnemonic": "Три года · Three Years"
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Chekhov's Garden"
+  }
+ }
+]

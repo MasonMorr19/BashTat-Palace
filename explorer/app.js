@@ -301,6 +301,10 @@
       if (state.walkQuiz && state.walkQuiz.id === s.id) return h;
     } else h += picture(p, s.id);
     if (s.intro) h += '<div class="panel">' + esc(s.intro) + "</div>";
+    if (s.story) {
+      h += '<div class="panel"><h4>📖 The story</h4><div class="big">' + esc(s.story.tt) + "</div><div>" + esc(s.story.en) + "</div>" +
+        (s.story.clip ? '<button class="btn play" data-clip="' + esc(s.story.clip) + '">▶ Listen</button>' : "") + "</div>";
+    }
     if (s.seal && s.seal.root) {
       h += '<div class="panel"><h4>Seal</h4><div class="big">' + esc(s.seal.root) + " · " + esc(s.seal.en) + "</div>" +
         "<div>Peg: " + esc(s.seal.peg) + "</div><div>Statue: " + esc(s.seal.statue) + "</div><div>Action: " + esc(s.seal.action) + "</div>" +

@@ -54,20 +54,20 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 <!-- counts:start -->
 | | 🦅 Bashkort | 🕌 Tatar | 🌹 Turkish | 🌲 Russian |
 |---|---:|---:|---:|---:|
-| Own loci | 11 | 14 | 13 | 0 |
-| Own stations | 11 | 54 | 61 | 0 |
+| Own loci | 11 | 14 | 13 | 2 |
+| Own stations | 11 | 54 | 61 | 18 |
 | Own Perches | 19 | 10 | 31 | 0 |
-| Different words in the walks | 616 | 906 | 1,038 | 308 |
+| Different words in the walks | 616 | 906 | 1,038 | 539 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,380 |
-| Example sentences | 1,721 | 8,463 | 13,780 | 5,050 |
-| Voice clips | 9,411 | 25,589 | 60,300 | 633 |
-| Pictures | 221 | 502 | 705 | 154 |
+| Example sentences | 1,721 | 8,463 | 13,780 | 14,050 |
+| Voice clips | 9,411 | 25,589 | 60,300 | 882 |
+| Pictures | 221 | 502 | 705 | 298 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 10,098 nodes, 16,476 links. **All together:** 95,933 voice clips and 1,582 pictures.
+**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,182 voice clips and 1,726 pictures.
 <!-- counts:end -->
 
-The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind; the Russian Mind so far lives entirely in the shared walks.
+The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
 
 ---
 
@@ -161,7 +161,7 @@ Progress stays in your own browser. **⚙️ Settings** saves it as one JSON fil
 | | 🦅 Bashkort Mind | 🕌 Tatar Mind | 🌹 Turkish Mind (Gül) | 🌲 Russian Mind |
 |---|---|---|---|---|
 | **Its walk** | Ufa to the upper Ağiҙel | Kazan and themed wings | İstanbul to Sinop | the shared walks |
-| **Master copy** | imported palace + `tools/bashkir_new_stations.json` | Obsidian Tatar Vault | Obsidian Türkiye Vault | `palaces/russian/words.tsv` |
+| **Master copy** | imported palace + `tools/bashkir_new_stations.json` | Obsidian Tatar Vault | Obsidian Türkiye Vault | `palaces/russian/words.tsv` (walks), `palaces/russian/books.json` (own loci) |
 | **Rooms of its own** | Golden Light, Ural-Batyr, Four Birds, Alphabet, Sentence Builder, Cultural Context and more | Verb Lab, Grammar, Сәлам course, Lectures & Books | Verb Sheet, Şiir ve Şarkı | none yet |
 | **Voice** | Meta MMS Bashkir | Meta MMS Tatar | Meta MMS Turkish | Meta MMS Russian |
 | **More detail** | [palaces/bashkir](palaces/bashkir/README.md) | [palaces/tatar](palaces/tatar/README.md) | [palaces/turkish](palaces/turkish/README.md) | [palaces/russian](palaces/russian/README.md) |
@@ -228,7 +228,14 @@ The master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Va
 
 ### 🌲 Russian Mind
 
-The newest Mind. It has the three shared walks, its own dictionary and its own review queue. Because each of its words comes with its Bashkir, Tatar and Turkish partner, it is also the easiest place to compare all four.
+The newest Mind. It has two loci of its own, the three shared walks, its own dictionary and its own review queue.
+
+- 📚 **Книжная полка (The Bookshelf):** nine stations for science-fiction books by Arkady and Boris Strugatsky and A. Poleshchuk, from *Пикник на обочине* to *Тайна Гомера*.
+- 🌸 **Чеховский сад (Chekhov's Garden):** nine stations for Chekhov's stories, from *Студент* to *Три года*.
+
+Each station has a short story in Russian and English, seven Perches and fourteen upper-level words with their stress marks. **One example:** at *Пикник на обочине*, the Path room shows a hand throwing a metal nut with a white ribbon over tall grass, to see if the way is safe. Two words live in it: **га́йка** (nut) and **осторо́жность** (caution). The last room always ends on something hopeful. The stories, scenes and word lists are our own, with no text from the books and no endings given away. Edit the master file `palaces/russian/books.json`, then run `python tools/build_russian_loci.py`.
+
+All 144 scenes are painted and every word and story is recorded. In the three shared walks each word comes with its Bashkir, Tatar and Turkish partner, so they are the easiest place to compare all four.
 
 ---
 
@@ -514,7 +521,7 @@ The 🔊 Audio Dictionary and 💬 Example Sentences rooms show these. **Example
 | Tatoeba | Bashkir, Tatar and Turkish sentences with English translations (each links back) | CC BY 2.0 FR |
 | FLORES+ (gated: accept its terms on Hugging Face once) | 1,635 Bashkir and 1,643 Tatar sentences (dev + devtest), the same line in Bashkir, Tatar and English; each shows its twin. Peace first: news lines about killing, bombs or war are left out (`calm()` in the import) | CC BY-SA 4.0 |
 
-**Russian** (23 December 2026): `open_data/kaikki/russian.jsonl` (Wiktionary's Russian dictionary with English meanings, about 950 MB from kaikki.org) gives about 52,000 headwords, not their inflected forms. Each one shows its stress, gender and genitive for nouns (*рука́ · f · gen. руки́*), and its aspect partner for verbs (*зна́ть · impf ⇄ узна́ть*, *сказа́ть · pf ⇄ говори́ть*). Coarse, archaic and rare senses are left out. Wiktionary's own made-up usage examples with English become Russian example sentences. Quotations from books are left out. Tatoeba (`rus_sentences.tsv`) and FLORES+ (`rus_Cyrl`, with its Tatar twin) are added when present. Build one palace without touching the others with `python tools/import_open.py --src ..\open_data --only russian`. Streamlit's Audio Dictionary now searches the open dictionary too, for every palace.
+**Russian** (23 December 2026): `open_data/kaikki/russian.jsonl` (Wiktionary's Russian dictionary with English meanings, about 950 MB from kaikki.org) gives about 52,000 headwords, not their inflected forms. Each one shows its stress, gender and genitive for nouns (*рука́ · f · gen. руки́*), and its aspect partner for verbs (*зна́ть · impf ⇄ узна́ть*, *сказа́ть · pf ⇄ говори́ть*). Coarse, archaic and rare senses are left out. Wiktionary's own made-up usage examples with English become Russian example sentences. Quotations from books are left out. Tatoeba (`rus_sentences.tsv` with its own `rus-eng_links.tsv`) adds 9,000 everyday sentences: up to six for each palace word, found in any of its forms (*книгу* for *книга*), and only calm ones. FLORES+ (`rus_Cyrl`, with its Tatar twin) is added when present. Build one palace without touching the others with `python tools/import_open.py --src ..\open_data --only russian`. Streamlit's Audio Dictionary now searches the open dictionary too, for every palace.
 
 Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`, `open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
 
@@ -620,7 +627,7 @@ A **graph** is just that: dots (words, places, themes) and lines (how two of the
 - the BashkortNet relations (ISA, HAS_PART …);
 - the **Russian** words of the shared walks, each joined to its Bashkir, Tatar and Turkish word (edge `translation`);
 - **word origins** (edge `origin`, 4,990 links), from Wiktionary etymologies (kaikki.org, CC BY-SA 4.0), made by `python3 tools/etymology.py --src <folder with kaikki/>` into `app/data/net/etymology.json`. They are the **Arabic**, **Persian** and **Ottoman** words behind Bashkir, Tatar and Turkish words, the **Proto-Turkic** roots that make cousins of *баш*, *баш* and *baş* ("head"), Russian loans into Bashkir and Tatar (*автобус*), and the Turkic, Arabic and Persian words behind Russian ones (*карман*, *стакан*, *магазин*, *чемодан*). An origin is kept when its word is in a palace, or when it joins words from two of our languages, so each one is a bridge. It comes from one source, so it is always `verified: false` (shown as "unchecked");
-- **cousins** (edge `cognate`, 598 links): the same old word alive in two Minds, such as Bashkir *дуҫ* and Tatar *дус* ("friend"), also from Wiktionary and unchecked;
+- **cousins** (edge `cognate`, 599 links): the same old word alive in two Minds, such as Bashkir *дуҫ* and Tatar *дус* ("friend"), also from Wiktionary and unchecked;
 - **aspect partners** (edge `aspect`): a Russian imperfective verb and its perfective, *писать* → *написать*;
 - **roots** shared across the Minds, hand-kept with sources in `net/roots.json`. The first is **S-L-M** (peace): *сәлам*, *сәләм*, *selam*, *selamet* and Tagalog *salamat*, with Malay *selam* ("dive") recorded as a false twin.
 
