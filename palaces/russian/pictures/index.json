@@ -2,11 +2,13 @@
  "russian-book_ariadna": {
   "made": "2026-12-23 09:05",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "two travellers talking on the deck of an old steamer at night, stars, dark sea",
+  "refine_seconds": 64,
   "reroll": 0,
   "seconds": 27,
   "seed": 1245833961,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ariadne",
   "versions": [
@@ -17,17 +19,35 @@
     "seed": 1245833961,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:03",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "two travellers talking on the deck of an old steamer at night, stars, dark sea",
+    "seed": 1245833962,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:04",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "two travellers talking on the deck of an old steamer at night, stars, dark sea",
+    "seed": 1245833963,
+    "v": 3
    }
   ]
  },
  "russian-book_ariadna-close": {
   "made": "2026-12-23 09:08",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of a lace fan and a pearl on a small table",
+  "refine_seconds": 66,
   "reroll": 0,
   "seconds": 28,
   "seed": 1997086872,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ariadne · close",
   "versions": [
@@ -38,17 +58,35 @@
     "seed": 1997086872,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:07",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of a lace fan and a pearl on a small table",
+    "seed": 1997086873,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:07",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of a lace fan and a pearl on a small table",
+    "seed": 1997086874,
+    "v": 3
    }
   ]
  },
  "russian-book_ariadna-eagle": {
   "made": "2026-12-23 09:06",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "an old steamship on a blue sea seen from above, white foam behind it",
+  "refine_seconds": 66,
   "reroll": 0,
   "seconds": 29,
   "seed": 1307724193,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ariadne · eagle",
   "versions": [
@@ -59,17 +97,35 @@
     "seed": 1307724193,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:04",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "an old steamship on a blue sea seen from above, white foam behind it",
+    "seed": 1307724194,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:05",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "an old steamship on a blue sea seen from above, white foam behind it",
+    "seed": 1307724195,
+    "v": 3
    }
   ]
  },
  "russian-book_ariadna-gate": {
   "made": "2026-12-23 09:06",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "travellers with trunks and hats on a sunny pier",
+  "refine_seconds": 66,
   "reroll": 0,
   "seconds": 29,
   "seed": 26534702,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ariadne · gate",
   "versions": [
@@ -80,6 +136,22 @@
     "seed": 26534702,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:05",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "travellers with trunks and hats on a sunny pier",
+    "seed": 26534703,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:06",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "travellers with trunks and hats on a sunny pier",
+    "seed": 26534704,
+    "v": 3
    }
   ]
  },
@@ -107,11 +179,13 @@
  "russian-book_ariadna-listen": {
   "made": "2026-12-23 09:08",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "two men by the ship's rail, waves, moonlight",
+  "refine_seconds": 65,
   "reroll": 0,
   "seconds": 30,
   "seed": 1915544589,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ariadne · listen",
   "versions": [
@@ -122,17 +196,35 @@
     "seed": 1915544589,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:08",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "two men by the ship's rail, waves, moonlight",
+    "seed": 1915544590,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:08",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "two men by the ship's rail, waves, moonlight",
+    "seed": 1915544591,
+    "v": 3
    }
   ]
  },
  "russian-book_ariadna-lookout": {
   "made": "2026-12-23 09:09",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a man and a woman reading together at one table, open window, sea",
+  "refine_seconds": 65,
   "reroll": 0,
   "seconds": 29,
   "seed": 1385695467,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ariadne · lookout",
   "versions": [
@@ -143,6 +235,22 @@
     "seed": 1385695467,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:09",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a man and a woman reading together at one table, open window, sea",
+    "seed": 1385695468,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:09",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a man and a woman reading together at one table, open window, sea",
+    "seed": 1385695469,
+    "v": 3
    }
   ]
  },
@@ -962,11 +1070,13 @@
  "russian-book_grasshopper": {
   "made": "2026-12-23 09:02",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a lively drawing room full of artists, a quiet doctor standing at the door with a tray",
+  "refine_seconds": 84,
   "reroll": 0,
   "seconds": 23,
   "seed": 463996647,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Grasshopper",
   "versions": [
@@ -977,17 +1087,35 @@
     "seed": 463996647,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:57",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a lively drawing room full of artists, a quiet doctor standing at the door with a tray",
+    "seed": 463996648,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:58",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a lively drawing room full of artists, a quiet doctor standing at the door with a tray",
+    "seed": 463996649,
+    "v": 3
    }
   ]
  },
  "russian-book_grasshopper-close": {
   "made": "2026-12-23 09:04",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of brushes, tubes of paint and a colourful palette",
+  "refine_seconds": 71,
   "reroll": 0,
   "seconds": 25,
   "seed": 582569527,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Grasshopper · close",
   "versions": [
@@ -998,17 +1126,35 @@
     "seed": 582569527,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:01",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of brushes, tubes of paint and a colourful palette",
+    "seed": 582569528,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:02",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of brushes, tubes of paint and a colourful palette",
+    "seed": 582569529,
+    "v": 3
    }
   ]
  },
  "russian-book_grasshopper-eagle": {
   "made": "2026-12-23 09:02",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a white steamer on the wide Volga on a moonlit night, seen from above",
+  "refine_seconds": 86,
   "reroll": 0,
   "seconds": 23,
   "seed": 1704368861,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Grasshopper · eagle",
   "versions": [
@@ -1019,17 +1165,35 @@
     "seed": 1704368861,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:58",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a white steamer on the wide Volga on a moonlit night, seen from above",
+    "seed": 1704368862,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:59",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a white steamer on the wide Volga on a moonlit night, seen from above",
+    "seed": 1704368863,
+    "v": 3
    }
   ]
  },
  "russian-book_grasshopper-gate": {
   "made": "2026-12-23 09:03",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "elegant guests at the door of a room full of paintings and umbrellas",
+  "refine_seconds": 76,
   "reroll": 0,
   "seconds": 23,
   "seed": 900943002,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Grasshopper · gate",
   "versions": [
@@ -1040,6 +1204,22 @@
     "seed": 900943002,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:00",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "elegant guests at the door of a room full of paintings and umbrellas",
+    "seed": 900943003,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:01",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "elegant guests at the door of a room full of paintings and umbrellas",
+    "seed": 900943004,
+    "v": 3
    }
   ]
  },
@@ -1088,11 +1268,13 @@
  "russian-book_grasshopper-lookout": {
   "made": "2026-12-23 09:05",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a woman alone at a window at dawn, a doctor's bag on a chair",
+  "refine_seconds": 65,
   "reroll": 0,
   "seconds": 25,
   "seed": 638076589,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Grasshopper · lookout",
   "versions": [
@@ -1103,6 +1285,22 @@
     "seed": 638076589,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:02",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a woman alone at a window at dawn, a doctor's bag on a chair",
+    "seed": 638076590,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:03",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a woman alone at a window at dawn, a doctor's bag on a chair",
+    "seed": 638076591,
+    "v": 3
    }
   ]
  },
@@ -1700,11 +1898,13 @@
  "russian-book_kingdom": {
   "made": "2026-12-23 09:13",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a young woman in a fine dress at the top of a staircase, a Christmas tree, many guests below",
+  "refine_seconds": 73,
   "reroll": 0,
   "seconds": 25,
   "seed": 1410491394,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "A Woman's Kingdom",
   "versions": [
@@ -1715,17 +1915,35 @@
     "seed": 1410491394,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:17",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a young woman in a fine dress at the top of a staircase, a Christmas tree, many guests below",
+    "seed": 1410491395,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:18",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a young woman in a fine dress at the top of a staircase, a Christmas tree, many guests below",
+    "seed": 1410491396,
+    "v": 3
    }
   ]
  },
  "russian-book_kingdom-close": {
   "made": "2026-12-23 09:15",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of an old purse, a few banknotes and a letter on a table",
+  "refine_seconds": 72,
   "reroll": 0,
   "seconds": 23,
   "seed": 192478688,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "A Woman's Kingdom · close",
   "versions": [
@@ -1736,17 +1954,35 @@
     "seed": 192478688,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:21",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of an old purse, a few banknotes and a letter on a table",
+    "seed": 192478689,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:22",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of an old purse, a few banknotes and a letter on a table",
+    "seed": 192478690,
+    "v": 3
    }
   ]
  },
  "russian-book_kingdom-eagle": {
   "made": "2026-12-23 09:13",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a big brick factory with smoking chimneys in the snow, seen from above",
+  "refine_seconds": 70,
   "reroll": 0,
   "seconds": 25,
   "seed": 369270082,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "A Woman's Kingdom · eagle",
   "versions": [
@@ -1757,17 +1993,35 @@
     "seed": 369270082,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:19",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a big brick factory with smoking chimneys in the snow, seen from above",
+    "seed": 369270083,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:19",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a big brick factory with smoking chimneys in the snow, seen from above",
+    "seed": 369270084,
+    "v": 3
    }
   ]
  },
  "russian-book_kingdom-gate": {
   "made": "2026-12-23 09:14",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "guests with gifts at the door of a rich house, snow",
+  "refine_seconds": 71,
   "reroll": 0,
   "seconds": 26,
   "seed": 168059165,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "A Woman's Kingdom · gate",
   "versions": [
@@ -1778,6 +2032,22 @@
     "seed": 168059165,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:20",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "guests with gifts at the door of a rich house, snow",
+    "seed": 168059166,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:21",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "guests with gifts at the door of a rich house, snow",
+    "seed": 168059167,
+    "v": 3
    }
   ]
  },
@@ -2147,11 +2417,13 @@
  "russian-book_monk-close": {
   "made": "2026-12-23 08:59",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of a white flower with drops of dew",
+  "refine_seconds": 85,
   "reroll": 0,
   "seconds": 18,
   "seed": 1568372978,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Black Monk · close",
   "versions": [
@@ -2162,17 +2434,35 @@
     "seed": 1568372978,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:46",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of a white flower with drops of dew",
+    "seed": 1568372979,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:47",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of a white flower with drops of dew",
+    "seed": 1568372980,
+    "v": 3
    }
   ]
  },
  "russian-book_monk-eagle": {
   "made": "2026-12-23 08:58",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a big country house with a huge flower garden and a glass hothouse, seen from above",
+  "refine_seconds": 84,
   "reroll": 0,
   "seconds": 16,
   "seed": 1992004158,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Black Monk · eagle",
   "versions": [
@@ -2183,17 +2473,35 @@
     "seed": 1992004158,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:43",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a big country house with a huge flower garden and a glass hothouse, seen from above",
+    "seed": 1992004159,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:44",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a big country house with a huge flower garden and a glass hothouse, seen from above",
+    "seed": 1992004160,
+    "v": 3
    }
   ]
  },
  "russian-book_monk-gate": {
   "made": "2026-12-23 08:58",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "an old gardener with a straw hat opening a small garden gate",
+  "refine_seconds": 79,
   "reroll": 0,
   "seconds": 15,
   "seed": 1578098930,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Black Monk · gate",
   "versions": [
@@ -2204,6 +2512,22 @@
     "seed": 1578098930,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:44",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "an old gardener with a straw hat opening a small garden gate",
+    "seed": 1578098931,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:45",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "an old gardener with a straw hat opening a small garden gate",
+    "seed": 1578098932,
+    "v": 3
    }
   ]
  },
@@ -2294,11 +2618,13 @@
  "russian-book_murder": {
   "made": "2026-12-23 09:09",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a lonely roadside inn by a railway in a snowstorm, one yellow window",
+  "refine_seconds": 65,
   "reroll": 0,
   "seconds": 31,
   "seed": 879859289,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder",
   "versions": [
@@ -2309,17 +2635,35 @@
     "seed": 879859289,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:10",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a lonely roadside inn by a railway in a snowstorm, one yellow window",
+    "seed": 879859290,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:11",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a lonely roadside inn by a railway in a snowstorm, one yellow window",
+    "seed": 879859291,
+    "v": 3
    }
   ]
  },
  "russian-book_murder-close": {
   "made": "2026-12-23 09:12",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of a small red glass lamp and a candle in a dark corner",
+  "refine_seconds": 64,
   "reroll": 0,
   "seconds": 27,
   "seed": 1909900014,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder · close",
   "versions": [
@@ -2330,17 +2674,35 @@
     "seed": 1909900014,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:14",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of a small red glass lamp and a candle in a dark corner",
+    "seed": 1909900015,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:15",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of a small red glass lamp and a candle in a dark corner",
+    "seed": 1909900016,
+    "v": 3
    }
   ]
  },
  "russian-book_murder-eagle": {
   "made": "2026-12-23 09:10",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a small railway station in a snowstorm seen from above",
+  "refine_seconds": 65,
   "reroll": 0,
   "seconds": 28,
   "seed": 248174455,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder · eagle",
   "versions": [
@@ -2351,17 +2713,35 @@
     "seed": 248174455,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:11",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a small railway station in a snowstorm seen from above",
+    "seed": 248174456,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:12",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a small railway station in a snowstorm seen from above",
+    "seed": 248174457,
+    "v": 3
    }
   ]
  },
  "russian-book_murder-gate": {
   "made": "2026-12-23 09:10",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a traveller covered in snow at the door of a wooden roadside inn",
+  "refine_seconds": 64,
   "reroll": 0,
   "seconds": 26,
   "seed": 1957474511,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder · gate",
   "versions": [
@@ -2372,6 +2752,22 @@
     "seed": 1957474511,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:12",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a traveller covered in snow at the door of a wooden roadside inn",
+    "seed": 1957474512,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:13",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a traveller covered in snow at the door of a wooden roadside inn",
+    "seed": 1957474513,
+    "v": 3
    }
   ]
  },
@@ -2399,11 +2795,13 @@
  "russian-book_murder-listen": {
   "made": "2026-12-23 09:12",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "villagers singing together in a small wooden church, candles",
+  "refine_seconds": 64,
   "reroll": 0,
   "seconds": 26,
   "seed": 1098349,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder · listen",
   "versions": [
@@ -2414,17 +2812,35 @@
     "seed": 1098349,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:15",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "villagers singing together in a small wooden church, candles",
+    "seed": 1098350,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:16",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "villagers singing together in a small wooden church, candles",
+    "seed": 1098351,
+    "v": 3
    }
   ]
  },
  "russian-book_murder-lookout": {
   "made": "2026-12-23 09:13",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a man on a sea shore looking home over the water, morning light",
+  "refine_seconds": 64,
   "reroll": 0,
   "seconds": 25,
   "seed": 1867545129,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder · lookout",
   "versions": [
@@ -2435,17 +2851,35 @@
     "seed": 1867545129,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:16",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a man on a sea shore looking home over the water, morning light",
+    "seed": 1867545130,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:17",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a man on a sea shore looking home over the water, morning light",
+    "seed": 1867545131,
+    "v": 3
    }
   ]
  },
  "russian-book_murder-path": {
   "made": "2026-12-23 09:11",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a man walking along snowy railway tracks at night with a lantern",
+  "refine_seconds": 65,
   "reroll": 0,
   "seconds": 27,
   "seed": 1678835657,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Murder · path",
   "versions": [
@@ -2456,6 +2890,22 @@
     "seed": 1678835657,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:13",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a man walking along snowy railway tracks at night with a lantern",
+    "seed": 1678835658,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:14",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a man walking along snowy railway tracks at night with a lantern",
+    "seed": 1678835659,
+    "v": 3
    }
   ]
  },
@@ -2933,11 +3383,13 @@
  "russian-book_student-listen": {
   "made": "2026-12-23 08:57",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "two women listening by the fire, warm light on their faces",
+  "refine_seconds": 91,
   "reroll": 0,
   "seconds": 18,
   "seed": 705072738,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Student · listen",
   "versions": [
@@ -2948,17 +3400,35 @@
     "seed": 705072738,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:40",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "two women listening by the fire, warm light on their faces",
+    "seed": 705072739,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:41",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "two women listening by the fire, warm light on their faces",
+    "seed": 705072740,
+    "v": 3
    }
   ]
  },
  "russian-book_student-lookout": {
   "made": "2026-12-23 08:57",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a young man on a hill looking at his village, a thin red sunset",
+  "refine_seconds": 80,
   "reroll": 0,
   "seconds": 17,
   "seed": 720379288,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Student · lookout",
   "versions": [
@@ -2969,6 +3439,22 @@
     "seed": 720379288,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:42",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a young man on a hill looking at his village, a thin red sunset",
+    "seed": 720379289,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:42",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a young man on a hill looking at his village, a thin red sunset",
+    "seed": 720379290,
+    "v": 3
    }
   ]
  },
@@ -3551,11 +4037,13 @@
  "russian-book_volodyas-close": {
   "made": "2026-12-23 09:18",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of a horse's bridle with small brass bells",
+  "refine_seconds": 71,
   "reroll": 0,
   "seconds": 23,
   "seed": 1975506416,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Two Volodyas · close",
   "versions": [
@@ -3566,6 +4054,22 @@
     "seed": 1975506416,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:26",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of a horse's bridle with small brass bells",
+    "seed": 1975506417,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:27",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of a horse's bridle with small brass bells",
+    "seed": 1975506418,
+    "v": 3
    }
   ]
  },
@@ -3593,11 +4097,13 @@
  "russian-book_volodyas-gate": {
   "made": "2026-12-23 09:17",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "white convent gates in the snow at night, a small lamp",
+  "refine_seconds": 70,
   "reroll": 0,
   "seconds": 21,
   "seed": 965924466,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Two Volodyas · gate",
   "versions": [
@@ -3608,17 +4114,35 @@
     "seed": 965924466,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:22",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "white convent gates in the snow at night, a small lamp",
+    "seed": 965924467,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:23",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "white convent gates in the snow at night, a small lamp",
+    "seed": 965924468,
+    "v": 3
    }
   ]
  },
  "russian-book_volodyas-heart": {
   "made": "2026-12-23 09:18",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a young nun holding the hands of a crying woman in a fur coat",
+  "refine_seconds": 71,
   "reroll": 0,
   "seconds": 23,
   "seed": 982710961,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Two Volodyas · heart",
   "versions": [
@@ -3629,6 +4153,22 @@
     "seed": 982710961,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:25",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a young nun holding the hands of a crying woman in a fur coat",
+    "seed": 982710962,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:25",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a young nun holding the hands of a crying woman in a fur coat",
+    "seed": 982710963,
+    "v": 3
    }
   ]
  },
@@ -3677,11 +4217,13 @@
  "russian-book_volodyas-path": {
   "made": "2026-12-23 09:17",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "sleigh tracks in deep snow, trees white with frost",
+  "refine_seconds": 70,
   "reroll": 0,
   "seconds": 21,
   "seed": 1794704157,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "The Two Volodyas · path",
   "versions": [
@@ -3692,17 +4234,35 @@
     "seed": 1794704157,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:23",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "sleigh tracks in deep snow, trees white with frost",
+    "seed": 1794704158,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:24",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "sleigh tracks in deep snow, trees white with frost",
+    "seed": 1794704159,
+    "v": 3
    }
   ]
  },
  "russian-book_ward": {
   "made": "2026-12-23 08:59",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "an old one-storey hospital in a yard full of tall grass, grey fence, evening",
+  "refine_seconds": 90,
   "reroll": 0,
   "seconds": 16,
   "seed": 667217431,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6",
   "versions": [
@@ -3713,17 +4273,35 @@
     "seed": 667217431,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:47",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "an old one-storey hospital in a yard full of tall grass, grey fence, evening",
+    "seed": 667217432,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:48",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "an old one-storey hospital in a yard full of tall grass, grey fence, evening",
+    "seed": 667217433,
+    "v": 3
    }
   ]
  },
  "russian-book_ward-close": {
   "made": "2026-12-23 09:01",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of a window with iron bars, a geranium on the sill",
+  "refine_seconds": 78,
   "reroll": 0,
   "seconds": 17,
   "seed": 1176016107,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6 · close",
   "versions": [
@@ -3734,17 +4312,35 @@
     "seed": 1176016107,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:53",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of a window with iron bars, a geranium on the sill",
+    "seed": 1176016108,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:54",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of a window with iron bars, a geranium on the sill",
+    "seed": 1176016109,
+    "v": 3
    }
   ]
  },
  "russian-book_ward-eagle": {
   "made": "2026-12-23 09:00",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a small old hospital with a rusty roof in tall nettles, seen from above",
+  "refine_seconds": 81,
   "reroll": 0,
   "seconds": 16,
   "seed": 1093029073,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6 · eagle",
   "versions": [
@@ -3755,17 +4351,35 @@
     "seed": 1093029073,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:49",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a small old hospital with a rusty roof in tall nettles, seen from above",
+    "seed": 1093029074,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:50",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a small old hospital with a rusty roof in tall nettles, seen from above",
+    "seed": 1093029075,
+    "v": 3
    }
   ]
  },
  "russian-book_ward-gate": {
   "made": "2026-12-23 09:00",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "an old watchman with a bunch of keys by a heavy door",
+  "refine_seconds": 84,
   "reroll": 0,
   "seconds": 17,
   "seed": 227447871,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6 · gate",
   "versions": [
@@ -3776,6 +4390,22 @@
     "seed": 227447871,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:50",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "an old watchman with a bunch of keys by a heavy door",
+    "seed": 227447872,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:51",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "an old watchman with a bunch of keys by a heavy door",
+    "seed": 227447873,
+    "v": 3
    }
   ]
  },
@@ -3803,11 +4433,13 @@
  "russian-book_ward-listen": {
   "made": "2026-12-23 09:01",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a worried man at a window listening, night, a lamp",
+  "refine_seconds": 82,
   "reroll": 0,
   "seconds": 21,
   "seed": 1473848711,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6 · listen",
   "versions": [
@@ -3818,17 +4450,35 @@
     "seed": 1473848711,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:54",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a worried man at a window listening, night, a lamp",
+    "seed": 1473848712,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:55",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a worried man at a window listening, night, a lamp",
+    "seed": 1473848713,
+    "v": 3
    }
   ]
  },
  "russian-book_ward-lookout": {
   "made": "2026-12-23 09:02",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "an open door full of morning light, people walking out into a green yard",
+  "refine_seconds": 88,
   "reroll": 0,
   "seconds": 27,
   "seed": 1999799685,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6 · lookout",
   "versions": [
@@ -3839,17 +4489,35 @@
     "seed": 1999799685,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:56",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "an open door full of morning light, people walking out into a green yard",
+    "seed": 1999799686,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:57",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "an open door full of morning light, people walking out into a green yard",
+    "seed": 1999799687,
+    "v": 3
    }
   ]
  },
  "russian-book_ward-path": {
   "made": "2026-12-23 09:00",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a tired doctor in a coat walking past a long row of waiting people",
+  "refine_seconds": 86,
   "reroll": 0,
   "seconds": 16,
   "seed": 334360210,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Ward No. 6 · path",
   "versions": [
@@ -3860,17 +4528,35 @@
     "seed": 334360210,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 10:51",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a tired doctor in a coat walking past a long row of waiting people",
+    "seed": 334360211,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 10:52",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a tired doctor in a coat walking past a long row of waiting people",
+    "seed": 334360212,
+    "v": 3
    }
   ]
  },
  "russian-book_years": {
   "made": "2026-12-23 09:19",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a man under an old parasol by moonlight, smiling, a small town street",
+  "refine_seconds": 70,
   "reroll": 0,
   "seconds": 21,
   "seed": 30827492,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Three Years",
   "versions": [
@@ -3881,17 +4567,35 @@
     "seed": 30827492,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:27",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a man under an old parasol by moonlight, smiling, a small town street",
+    "seed": 30827493,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:28",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a man under an old parasol by moonlight, smiling, a small town street",
+    "seed": 30827494,
+    "v": 3
    }
   ]
  },
  "russian-book_years-close": {
   "made": "2026-12-23 09:21",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "close view of an old lace parasol on a wooden chair",
+  "refine_seconds": 70,
   "reroll": 0,
   "seconds": 21,
   "seed": 1682613536,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Three Years · close",
   "versions": [
@@ -3902,17 +4606,35 @@
     "seed": 1682613536,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:30",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "close view of an old lace parasol on a wooden chair",
+    "seed": 1682613537,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:31",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "close view of an old lace parasol on a wooden chair",
+    "seed": 1682613538,
+    "v": 3
    }
   ]
  },
  "russian-book_years-eagle": {
   "made": "2026-12-23 09:20",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "an old Moscow merchant quarter with small lanes and churches, seen from above",
+  "refine_seconds": 71,
   "reroll": 0,
   "seconds": 21,
   "seed": 718536561,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Three Years · eagle",
   "versions": [
@@ -3923,6 +4645,22 @@
     "seed": 718536561,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:28",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "an old Moscow merchant quarter with small lanes and churches, seen from above",
+    "seed": 718536562,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:29",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "an old Moscow merchant quarter with small lanes and churches, seen from above",
+    "seed": 718536563,
+    "v": 3
    }
   ]
  },
@@ -3971,11 +4709,13 @@
  "russian-book_years-listen": {
   "made": "2026-12-23 09:21",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "a woman standing in front of a painting of an evening field in a gallery",
+  "refine_seconds": 70,
   "reroll": 0,
   "seconds": 20,
   "seed": 68597752,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Three Years · listen",
   "versions": [
@@ -3986,6 +4726,22 @@
     "seed": 68597752,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:32",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "a woman standing in front of a painting of an evening field in a gallery",
+    "seed": 68597753,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:32",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "a woman standing in front of a painting of an evening field in a gallery",
+    "seed": 68597754,
+    "v": 3
    }
   ]
  },
@@ -4013,11 +4769,13 @@
  "russian-book_years-path": {
   "made": "2026-12-23 09:20",
   "painter": "stabilityai/sd-turbo",
+  "passes": 3,
   "prompt": "clerks carrying boxes through a dark warehouse",
+  "refine_seconds": 71,
   "reroll": 0,
   "seconds": 21,
   "seed": 181243050,
-  "shown": 1,
+  "shown": 3,
   "steps": 1,
   "title": "Three Years · path",
   "versions": [
@@ -4028,6 +4786,22 @@
     "seed": 181243050,
     "steps": 1,
     "v": 1
+   },
+   {
+    "made": "2026-12-23 11:29",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "clerks carrying boxes through a dark warehouse",
+    "seed": 181243051,
+    "v": 2
+   },
+   {
+    "made": "2026-12-23 11:30",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "clerks carrying boxes through a dark warehouse",
+    "seed": 181243052,
+    "v": 3
    }
   ]
  },
