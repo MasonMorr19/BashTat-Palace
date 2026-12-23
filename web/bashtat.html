@@ -2423,7 +2423,53 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
 
   // ---- 🎶 Zır: songs kept in songs/private/<palace>/ on this PC (textbook tracks and the like).
   // Listed by tools/serve.py (GET /zir-list) and played from /zir/<palace>/<file>; never in the page, GitHub or the web copy.
-  var ZIR = null;
+  var ZIR = null, ZKEY = "bashtat-zir", zOuts = null, zLoop = {};
+  function zSet() { try { return JSON.parse(localStorage.getItem(ZKEY)) || {}; } catch (e) { return {}; } }
+  function zSave(k, v) { var o = zSet(); o[k] = v; try { localStorage.setItem(ZKEY, JSON.stringify(o)); } catch (e) { /* private mode */ } }
+  function zApply(a) { // speed (the pitch stays) and where the sound goes
+    var o = zSet(); a.preservesPitch = true; a.playbackRate = +o.rate || 1;
+    var d = (zOuts || []).filter(function (x) { return x.label === o.out; })[0];
+    if (a.setSinkId) a.setSinkId(o.out && d ? d.deviceId : "").catch(function () { /* that output was unplugged */ });
+  }
+  function zFindOuts() { // the browser names the outputs only after you allow the microphone once; nothing is recorded
+    return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (m) {
+      m.getTracks().forEach(function (t) { t.stop(); });
+      return navigator.mediaDevices.enumerateDevices();
+    }).then(function (all) { zOuts = all.filter(function (x) { return x.kind === "audiooutput" && x.label; }); });
+  }
+  function zBar() {
+    var o = zSet(), canOut = "setSinkId" in HTMLMediaElement.prototype;
+    return '<div class="panel" id="zbar"><label>Speed <select id="zrate">' + [0.5, 0.6, 0.7, 0.8, 0.9, 1].map(function (v) {
+      return '<option value="' + v + '"' + (v === (+o.rate || 1) ? " selected" : "") + ">" + Math.round(v * 100) + "%</option>"; }).join("") + "</select></label> " +
+      (!canOut ? "" : zOuts ? '<label>Play through <select id="zout"><option value="">This PC\'s usual speakers</option>' + zOuts.filter(function (x) { return !/^(default|communications)$/.test(x.deviceId); }).map(function (x) {
+        return '<option' + (x.label === o.out ? " selected" : "") + ">" + esc(x.label) + "</option>"; }).join("") + "</select></label> "
+        : '<button class="pill" data-zouts="1">🎚️ Choose where it plays' + (o.out ? " (last time: " + esc(o.out) + ")" : "") + "</button> ") +
+      '<p class="meta" id="zmsg">To play a song straight into Ableton, choose CABLE Input here and CABLE Output in Ableton. How to: songs/README.md</p></div>';
+  }
+  document.addEventListener("play", function (e) { if (e.target.matches && e.target.matches("audio[data-zir]")) zApply(e.target); }, true);
+  document.addEventListener("timeupdate", function (e) {
+    var a = e.target, l = a.dataset && zLoop[a.dataset.zir];
+    if (l && l.b && !a.paused && (a.currentTime >= l.b || a.currentTime < l.a - 0.5)) a.currentTime = l.a;
+  }, true);
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "zrate") zSave("rate", +e.target.value);
+    else if (e.target.id === "zout") zSave("out", e.target.value);
+    else return;
+    document.querySelectorAll("audio[data-zir]").forEach(zApply);
+  });
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest("[data-zouts],[data-zloop]"), msg = document.getElementById("zmsg");
+    if (!t) return;
+    if (t.dataset.zouts) zFindOuts().then(render, function () { msg.textContent = "The browser needs one yes to the microphone question before it can name the outputs. Nothing is recorded."; });
+    else {
+      var box = t.closest(".panel"), a = box.querySelector("audio"), id = a.dataset.zir, l = zLoop[id] || { a: 0 };
+      if (t.dataset.zloop === "a") l = { a: a.currentTime };
+      else if (t.dataset.zloop === "b") l.b = a.currentTime > l.a + 0.3 ? a.currentTime : 0;
+      else l = null;
+      if (l) zLoop[id] = l; else delete zLoop[id];
+      box.querySelector(".zl").textContent = !l ? "" : l.b ? "🔁 repeating " + l.a.toFixed(1) + " to " + l.b.toFixed(1) + " s" : "starts at " + l.a.toFixed(1) + " s; now press “to here” a little later";
+    }
+  });
   function viewZir(p) {
     var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
       "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
@@ -2438,12 +2484,13 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     if (!songs.length) return h + '<div class="panel">No songs yet in songs/private/' + p.id + "/. Copy an .mp3 or .wav there, then press F5.</div>";
     var known = {};
     allWords(p).forEach(function (x) { known[String(x.w).toLowerCase()] = x.en; });
-    return h + songs.map(function (s) {
+    return h + zBar() + songs.map(function (s) {
       var words = {}, hits = [];
       String(s.notes || "").toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).forEach(function (w) {
         if (w && known[w] !== undefined && !words[w]) { words[w] = 1; hits.push(w); }
       });
-      return '<div class="panel"><h3>' + esc(s.title) + '</h3><audio controls preload="none" style="width:100%" src="/zir/' + p.id + "/" + encodeURIComponent(s.file) + '"></audio>' +
+      return '<div class="panel"><h3>' + esc(s.title) + '</h3><audio controls preload="metadata" style="width:100%" data-zir="' + esc(p.id + "/" + s.file) + '" src="/zir/' + p.id + "/" + encodeURIComponent(s.file) + '"></audio>' +
+        '<p>🔁 Repeat a part: <button class="pill" data-zloop="a">from here</button> <button class="pill" data-zloop="b">to here</button> <button class="pill" data-zloop="off">stop</button> <span class="zl meta"></span></p>' +
         (hits.length ? '<p class="meta">Palace words in it: ' + hits.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '">' + esc(w) + '</button> <span class="en">' + esc(known[w]) + "</span>"; }).join(" · ") + "</p>" : "") +
         (s.notes ? '<pre style="white-space:pre-wrap;font:inherit">' + esc(s.notes) + "</pre>" : '<p class="meta">No words yet: keep them in ' + esc(s.file.replace(/\.[^.]+$/, "")) + ".txt beside the song.</p>") + "</div>";
     }).join("");
@@ -3125,7 +3172,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","zir","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";

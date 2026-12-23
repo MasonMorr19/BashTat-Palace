@@ -163,6 +163,11 @@ class ZirTest(unittest.TestCase):
                         "/zir/chinese/Song_1.mp3", "/zir/tatar/missing.mp3", "/zir/tatar/a/b.mp3", "/zir/tatar/.mp3"):
                 self.assertIsNone(serve.song_path(bad, root), bad)
 
+    def test_jump_inside_a_song(self):
+        for header, want in (("bytes=0-", (0, 99)), ("bytes=10-19", (10, 19)), ("bytes=90-500", (90, 99)), ("bytes=-5", (95, 99)),
+                             (None, None), ("bytes=-", None), ("bytes=200-", None), ("bytes=1-2,5-6", None)):
+            self.assertEqual(serve.byte_range(header, 100), want, header)
+
     def test_folder_is_private(self):
         self.assertTrue(serve.private_file(str(serve.ROOT / "songs" / "private" / "tatar" / "a.mp3"), "/songs/private/tatar/a.mp3"))
         self.assertIn("songs/private/", (serve.ROOT / ".gitignore").read_text(encoding="utf-8"))

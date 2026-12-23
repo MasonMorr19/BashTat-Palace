@@ -169,6 +169,16 @@ def song_path(path: str, root: pathlib.Path = SONGS):
     return f if f.is_file() and f.resolve().parent == (root / parts[2]).resolve() else None
 
 
+def byte_range(header, size: int):
+    """"bytes=100-199" -> (100, 199), cut to the file; None means send the whole file."""
+    m = re.fullmatch(r"bytes=(\d*)-(\d*)", (header or "").strip())
+    if not m or not (m[1] or m[2]) or not size:
+        return None
+    first = int(m[1]) if m[1] else max(0, size - int(m[2]))
+    last = min(int(m[2]), size - 1) if m[1] and m[2] else size - 1
+    return (first, last) if first <= last else None
+
+
 def private_texts() -> dict:
     out = {}
     for pal in ("bashkir", "tatar", "turkish"):
@@ -263,7 +273,12 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
             if f is None:
                 return self.send_error(404)
             body = f.read_bytes()
-            self.send_response(200)
+            part = byte_range(self.headers.get("Range"), len(body))
+            self.send_response(206 if part else 200)
+            if part:  # the browser asks for a part when you jump or loop inside a song
+                self.send_header("Content-Range", f"bytes {part[0]}-{part[1]}/{len(body)}")
+                body = body[part[0]:part[1] + 1]
+            self.send_header("Accept-Ranges", "bytes")
             self.send_header("Content-Type", SONG_TYPES[f.suffix.lower()])
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
