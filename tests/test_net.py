@@ -63,3 +63,50 @@ class Net(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Origins(unittest.TestCase):
+    """Word origins (Wiktionary etymologies): one source, so unverified; they join the Minds."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.g = build_net.build()
+
+    def test_origins_are_unverified_and_sourced(self):
+        o = [e for e in self.g["edges"] if e["kind"] == "origin"]
+        self.assertGreater(len(o), 1000)
+        self.assertTrue(all(e["verified"] is False and e["source"] == "Wiktionary etymology" for e in o))
+
+    def test_head_joins_bashkir_tatar_and_turkish(self):
+        words = {e["a"] for e in self.g["edges"] if e["kind"] == "origin" and e["b"] == "trk-pro:baĺč"}
+        self.assertTrue({"ba:баш", "tr:baş"} <= words, words)
+
+    def test_arabic_without_vowel_marks(self):
+        import etymology
+        self.assertEqual(etymology.tidy("ar", "صَلَوَات"), "صلوات")
+        self.assertEqual(etymology.tidy("ru", "кефи́р"), "кефир")
+        self.assertEqual(etymology.tidy("trk-pro", "*baĺč"), "baĺč")
+        e = {"etymology_templates": [{"name": "bor", "args": {"1": "tt", "2": "ar", "3": "صَلَوَات", "t": "prayers"}},
+                                     {"name": "der", "args": {"1": "tt", "2": "en", "3": "x"}}]}
+        self.assertEqual(etymology.origins(e, "tt"), [{"lang": "ar", "w": "صلوات", "how": "bor", "gloss": "prayers"}])
+
+
+class Obsidian(unittest.TestCase):
+    def test_vault_notes_link_both_ways_and_keep_my_notes(self):
+        import tempfile
+        import net_obsidian
+        g = {"nodes": [{"id": "ba:баш", "kind": "word", "lang": "ba", "text": "баш", "palace": True},
+                       {"id": "trk-pro:baĺč", "kind": "word", "lang": "trk-pro", "text": "baĺč", "gloss": "head"}],
+             "edges": [{"a": "ba:баш", "b": "trk-pro:baĺč", "kind": "origin", "how": "inh", "verified": False}]}
+        files = net_obsidian.notes(g)
+        word, root = files["Words/Bashkir/баш (ba).md"], files["Origins/Proto-Turkic/baĺč (trk-pro).md"]
+        self.assertIn("[[baĺč (trk-pro)]] (inh · unchecked)", word)
+        self.assertIn("[[баш (ba)]]", root)
+        self.assertIn("lang/trk-pro", root)
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t)
+            net_obsidian.write(files, out)
+            p = out / "Words/Bashkir/баш (ba).md"
+            p.write_text(p.read_text(encoding="utf-8") + "my own line\n", encoding="utf-8")
+            net_obsidian.write(files, out)
+            self.assertIn("my own line", p.read_text(encoding="utf-8"))
