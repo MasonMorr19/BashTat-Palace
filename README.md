@@ -433,13 +433,13 @@ Everything is written once and built into three versions. New places, words, voi
 | Dictionary example sentences | text and recordings | text and recordings | text; browser voice |
 | Sacred Practice, Radio & podcasts, TV & World TV | ✓ | ✓ | left out |
 | Eleven Pillars, Study files, Independence, Truth Unveiled | ✓ | ✓ | left out |
-| Words in context, Peace Gate | ✓ | – | ✓ |
-| Tatar Grammar room | ✓ | – | ✓ |
-| Add word, Text hunt | ✓ | – | left out |
+| Words in context, Peace Gate | ✓ | ✓ | ✓ |
+| Tatar Grammar room | ✓ | ✓ | ✓ |
+| Add word, Text hunt | ✓ | ✓ (kept in the browser until you download) | left out |
 | ▶ helper buttons that start jobs on the PC | ✓ | – | – |
 
 - **PC:** the full app, offline. This is the version to study with.
-- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and fewer rooms, shares the same words, clips and pictures, and stays until the owner decides to retire it.
+- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
 - **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
 
 ### The web version
