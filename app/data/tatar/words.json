@@ -64,6 +64,195 @@
  },
  {
   "id": "tt_004",
+  "bashkir": "азан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "adhan",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҙан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_005",
+  "bashkir": "имам",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "imam",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin имам (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_006",
+  "bashkir": "мәдрәсә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "madrasa",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәҙрәсә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_007",
+  "bashkir": "капка",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "gate",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡапҡа (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_008",
+  "bashkir": "мәйдан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "square",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin майҙан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_009",
+  "bashkir": "фирүзә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "turquoise",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin фирүзә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_010",
+  "bashkir": "күгәрчен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dove, pigeon",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin күгәрсен (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_011",
+  "bashkir": "мәдәният",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "culture",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәҙәниәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_012",
+  "bashkir": "дин",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "religion",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin дин (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_013",
   "bashkir": "манара",
   "ipa": "",
   "russian": "",
@@ -84,7 +273,7 @@
   }
  },
  {
-  "id": "tt_005",
+  "id": "tt_014",
   "bashkir": "калфак",
   "ipa": "",
   "russian": "",
@@ -105,7 +294,7 @@
   }
  },
  {
-  "id": "tt_006",
+  "id": "tt_015",
   "bashkir": "әби",
   "ipa": "",
   "russian": "",
@@ -126,7 +315,7 @@
   }
  },
  {
-  "id": "tt_007",
+  "id": "tt_016",
   "bashkir": "калу",
   "ipa": "",
   "russian": "",
@@ -147,7 +336,175 @@
   }
  },
  {
-  "id": "tt_008",
+  "id": "tt_017",
+  "bashkir": "кирпеч",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "brick",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кирбес (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_018",
+  "bashkir": "тәхет",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "throne",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тәхет (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_019",
+  "bashkir": "әмир",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "emir",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әмир (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_020",
+  "bashkir": "әкият",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "tale, story",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әкиәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_021",
+  "bashkir": "тылсым",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "magic",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тылсым (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_022",
+  "bashkir": "борынгы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ancient",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin боронғо (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_023",
+  "bashkir": "карга",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "crow",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡарға (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_024",
+  "bashkir": "ялгыз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "lonely",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яңғыҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_025",
   "bashkir": "урам",
   "ipa": "",
   "russian": "",
@@ -168,7 +525,7 @@
   }
  },
  {
-  "id": "tt_009",
+  "id": "tt_026",
   "bashkir": "кибет",
   "ipa": "",
   "russian": "",
@@ -189,7 +546,7 @@
   }
  },
  {
-  "id": "tt_010",
+  "id": "tt_027",
   "bashkir": "бару",
   "ipa": "",
   "russian": "",
@@ -210,7 +567,175 @@
   }
  },
  {
-  "id": "tt_011",
+  "id": "tt_028",
+  "bashkir": "почта",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mail, post",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin почта (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_029",
+  "bashkir": "журнал",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "magazine",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin журнал (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_030",
+  "bashkir": "юл",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "road, way",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin юл (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_031",
+  "bashkir": "мәче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cat",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бесәй (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_032",
+  "bashkir": "туп",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ball",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin туп (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_033",
+  "bashkir": "кала",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "city, town",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡала (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_034",
+  "bashkir": "тирәк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "poplar",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тирәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_035",
+  "bashkir": "яфрак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "leaf",
+  "memory_palace": {
+   "locus": "Landmarks",
+   "bird": "Landmarks",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin япраҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_036",
   "bashkir": "тел",
   "ipa": "",
   "russian": "",
@@ -231,7 +756,7 @@
   }
  },
  {
-  "id": "tt_012",
+  "id": "tt_037",
   "bashkir": "хәтер",
   "ipa": "",
   "russian": "",
@@ -252,7 +777,7 @@
   }
  },
  {
-  "id": "tt_013",
+  "id": "tt_038",
   "bashkir": "халык",
   "ipa": "",
   "russian": "",
@@ -273,7 +798,7 @@
   }
  },
  {
-  "id": "tt_014",
+  "id": "tt_039",
   "bashkir": "өйрәнү",
   "ipa": "",
   "russian": "",
@@ -294,7 +819,7 @@
   }
  },
  {
-  "id": "tt_015",
+  "id": "tt_040",
   "bashkir": "сөйләшү",
   "ipa": "",
   "russian": "",
@@ -315,7 +840,112 @@
   }
  },
  {
-  "id": "tt_016",
+  "id": "tt_041",
+  "bashkir": "мәгариф",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "education",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәғариф (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_042",
+  "bashkir": "фән",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "science",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin фән (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_043",
+  "bashkir": "кәгазь",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "paper",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡағыҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_044",
+  "bashkir": "игътибар",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "attention",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin иғтибар (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_045",
+  "bashkir": "кагыйдә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "rule",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡағиҙә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_046",
   "bashkir": "бабай",
   "ipa": "",
   "russian": "",
@@ -336,7 +966,7 @@
   }
  },
  {
-  "id": "tt_017",
+  "id": "tt_047",
   "bashkir": "әти",
   "ipa": "",
   "russian": "",
@@ -357,7 +987,7 @@
   }
  },
  {
-  "id": "tt_018",
+  "id": "tt_048",
   "bashkir": "әни",
   "ipa": "",
   "russian": "",
@@ -378,7 +1008,7 @@
   }
  },
  {
-  "id": "tt_019",
+  "id": "tt_049",
   "bashkir": "ул",
   "ipa": "",
   "russian": "",
@@ -399,7 +1029,7 @@
   }
  },
  {
-  "id": "tt_020",
+  "id": "tt_050",
   "bashkir": "кул",
   "ipa": "",
   "russian": "",
@@ -420,7 +1050,7 @@
   }
  },
  {
-  "id": "tt_021",
+  "id": "tt_051",
   "bashkir": "уң",
   "ipa": "",
   "russian": "",
@@ -441,7 +1071,7 @@
   }
  },
  {
-  "id": "tt_022",
+  "id": "tt_052",
   "bashkir": "гаилә",
   "ipa": "",
   "russian": "",
@@ -462,7 +1092,7 @@
   }
  },
  {
-  "id": "tt_023",
+  "id": "tt_053",
   "bashkir": "кыз",
   "ipa": "",
   "russian": "",
@@ -483,7 +1113,7 @@
   }
  },
  {
-  "id": "tt_024",
+  "id": "tt_054",
   "bashkir": "малай",
   "ipa": "",
   "russian": "",
@@ -504,7 +1134,7 @@
   }
  },
  {
-  "id": "tt_025",
+  "id": "tt_055",
   "bashkir": "апа",
   "ipa": "",
   "russian": "",
@@ -525,7 +1155,7 @@
   }
  },
  {
-  "id": "tt_026",
+  "id": "tt_056",
   "bashkir": "абый",
   "ipa": "",
   "russian": "",
@@ -546,7 +1176,7 @@
   }
  },
  {
-  "id": "tt_027",
+  "id": "tt_057",
   "bashkir": "эне",
   "ipa": "",
   "russian": "",
@@ -567,7 +1197,7 @@
   }
  },
  {
-  "id": "tt_028",
+  "id": "tt_058",
   "bashkir": "сеңел",
   "ipa": "",
   "russian": "",
@@ -588,7 +1218,7 @@
   }
  },
  {
-  "id": "tt_029",
+  "id": "tt_059",
   "bashkir": "туган",
   "ipa": "",
   "russian": "",
@@ -609,7 +1239,7 @@
   }
  },
  {
-  "id": "tt_030",
+  "id": "tt_060",
   "bashkir": "кеше",
   "ipa": "",
   "russian": "",
@@ -630,7 +1260,7 @@
   }
  },
  {
-  "id": "tt_031",
+  "id": "tt_061",
   "bashkir": "исем",
   "ipa": "",
   "russian": "",
@@ -651,7 +1281,7 @@
   }
  },
  {
-  "id": "tt_032",
+  "id": "tt_062",
   "bashkir": "йөрәк",
   "ipa": "",
   "russian": "",
@@ -672,7 +1302,7 @@
   }
  },
  {
-  "id": "tt_033",
+  "id": "tt_063",
   "bashkir": "мәхәббәт",
   "ipa": "",
   "russian": "",
@@ -693,7 +1323,7 @@
   }
  },
  {
-  "id": "tt_034",
+  "id": "tt_064",
   "bashkir": "сагыну",
   "ipa": "",
   "russian": "",
@@ -714,7 +1344,7 @@
   }
  },
  {
-  "id": "tt_035",
+  "id": "tt_065",
   "bashkir": "ярату",
   "ipa": "",
   "russian": "",
@@ -735,7 +1365,133 @@
   }
  },
  {
-  "id": "tt_036",
+  "id": "tt_066",
+  "bashkir": "кайгы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sorrow, sadness",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡайғы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Emotion",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_067",
+  "bashkir": "өмет",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hope",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin өмөт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Emotion",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_068",
+  "bashkir": "куен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bosom",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡуйын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Emotion",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_069",
+  "bashkir": "кот",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "spirit, soul",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡот (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Emotion",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_070",
+  "bashkir": "оят",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "embarrassment, shame",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin оят (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Emotion",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_071",
+  "bashkir": "жәл",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pity, be / feel sorry",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йәл (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Emotion",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_072",
   "bashkir": "баш",
   "ipa": "",
   "russian": "",
@@ -756,7 +1512,196 @@
   }
  },
  {
-  "id": "tt_037",
+  "id": "tt_073",
+  "bashkir": "фәлсәфә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "philosophy",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin философия (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_074",
+  "bashkir": "фәлсәфи",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "philosophical",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin фәлсәфәүи (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_075",
+  "bashkir": "ис",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "memory",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin еҫ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_076",
+  "bashkir": "төш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dream, seen while sleeping",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin төш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_077",
+  "bashkir": "киңәш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "advice, guidance",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кәңәш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_078",
+  "bashkir": "акыллы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "intelligent, clever",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҡыллы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_079",
+  "bashkir": "мәсьәлә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "problem",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәсьәлә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_080",
+  "bashkir": "нәтиҗә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "result",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һөҙөмтә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_081",
+  "bashkir": "мөмкинлек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "possibility",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мөмкинлек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_082",
   "bashkir": "китап",
   "ipa": "",
   "russian": "",
@@ -777,7 +1722,7 @@
   }
  },
  {
-  "id": "tt_038",
+  "id": "tt_083",
   "bashkir": "язучы",
   "ipa": "",
   "russian": "",
@@ -798,7 +1743,7 @@
   }
  },
  {
-  "id": "tt_039",
+  "id": "tt_084",
   "bashkir": "хикәя",
   "ipa": "",
   "russian": "",
@@ -819,7 +1764,7 @@
   }
  },
  {
-  "id": "tt_040",
+  "id": "tt_085",
   "bashkir": "шигырь",
   "ipa": "",
   "russian": "",
@@ -840,7 +1785,7 @@
   }
  },
  {
-  "id": "tt_041",
+  "id": "tt_086",
   "bashkir": "уку",
   "ipa": "",
   "russian": "",
@@ -861,7 +1806,7 @@
   }
  },
  {
-  "id": "tt_042",
+  "id": "tt_087",
   "bashkir": "китапханә",
   "ipa": "",
   "russian": "",
@@ -882,7 +1827,175 @@
   }
  },
  {
-  "id": "tt_043",
+  "id": "tt_088",
+  "bashkir": "әдәбият",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "literature",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әҙәбиәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_089",
+  "bashkir": "әдип",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "writer",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яҙыусы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_090",
+  "bashkir": "шагыйрь",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "poet",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin шағир (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_091",
+  "bashkir": "мөхәррир",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "writer",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мөхәррир (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_092",
+  "bashkir": "сүзлек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dictionary",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һүҙлек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_093",
+  "bashkir": "мәкалә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "article",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәҡәлә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_094",
+  "bashkir": "әсәр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "piece, work",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әҫәр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_095",
+  "bashkir": "әлифба",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "alphabet",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әлифба (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_096",
   "bashkir": "Уфа",
   "ipa": "",
   "russian": "",
@@ -903,7 +2016,7 @@
   }
  },
  {
-  "id": "tt_044",
+  "id": "tt_097",
   "bashkir": "өй",
   "ipa": "",
   "russian": "",
@@ -924,7 +2037,7 @@
   }
  },
  {
-  "id": "tt_045",
+  "id": "tt_098",
   "bashkir": "сату",
   "ipa": "",
   "russian": "",
@@ -945,7 +2058,7 @@
   }
  },
  {
-  "id": "tt_046",
+  "id": "tt_099",
   "bashkir": "алу",
   "ipa": "",
   "russian": "",
@@ -966,7 +2079,154 @@
   }
  },
  {
-  "id": "tt_047",
+  "id": "tt_100",
+  "bashkir": "башкорт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "Bashkir",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin башҡорт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_101",
+  "bashkir": "кымыз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "koumiss",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡымыҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_102",
+  "bashkir": "дала",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "steppe",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin дала (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_103",
+  "bashkir": "юрга",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ambler",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin юрға (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_104",
+  "bashkir": "айгыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "stallion",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin айғыр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_105",
+  "bashkir": "байтал",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mare",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin байтал (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_106",
+  "bashkir": "ватан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "homeland, home country",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ватан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_107",
   "bashkir": "ат",
   "ipa": "",
   "russian": "",
@@ -987,7 +2247,196 @@
   }
  },
  {
-  "id": "tt_048",
+  "id": "tt_108",
+  "bashkir": "тарихи",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "historical",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тарихи (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_109",
+  "bashkir": "дан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "glory",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin дан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_110",
+  "bashkir": "ватандаш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "compatriot, fellow-countryman",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ватандаш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_111",
+  "bashkir": "гасыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "century",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin быуат (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_112",
+  "bashkir": "таш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "stone",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin таш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_113",
+  "bashkir": "бакыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "copper",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin баҡыр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_114",
+  "bashkir": "көмеш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "silver",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin көмөш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_115",
+  "bashkir": "канат",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wing",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡанат (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_116",
+  "bashkir": "карчыга",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hawk",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡарсыға (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_117",
   "bashkir": "күз",
   "ipa": "",
   "russian": "",
@@ -1008,7 +2457,7 @@
   }
  },
  {
-  "id": "tt_049",
+  "id": "tt_118",
   "bashkir": "колак",
   "ipa": "",
   "russian": "",
@@ -1029,7 +2478,7 @@
   }
  },
  {
-  "id": "tt_050",
+  "id": "tt_119",
   "bashkir": "борын",
   "ipa": "",
   "russian": "",
@@ -1050,7 +2499,7 @@
   }
  },
  {
-  "id": "tt_051",
+  "id": "tt_120",
   "bashkir": "авыз",
   "ipa": "",
   "russian": "",
@@ -1071,7 +2520,7 @@
   }
  },
  {
-  "id": "tt_052",
+  "id": "tt_121",
   "bashkir": "теш",
   "ipa": "",
   "russian": "",
@@ -1092,7 +2541,7 @@
   }
  },
  {
-  "id": "tt_053",
+  "id": "tt_122",
   "bashkir": "аяк",
   "ipa": "",
   "russian": "",
@@ -1113,7 +2562,7 @@
   }
  },
  {
-  "id": "tt_054",
+  "id": "tt_123",
   "bashkir": "эч",
   "ipa": "",
   "russian": "",
@@ -1134,7 +2583,7 @@
   }
  },
  {
-  "id": "tt_055",
+  "id": "tt_124",
   "bashkir": "тамак",
   "ipa": "",
   "russian": "",
@@ -1155,7 +2604,7 @@
   }
  },
  {
-  "id": "tt_056",
+  "id": "tt_125",
   "bashkir": "маңгай",
   "ipa": "",
   "russian": "",
@@ -1176,7 +2625,7 @@
   }
  },
  {
-  "id": "tt_057",
+  "id": "tt_126",
   "bashkir": "каш",
   "ipa": "",
   "russian": "",
@@ -1197,7 +2646,7 @@
   }
  },
  {
-  "id": "tt_058",
+  "id": "tt_127",
   "bashkir": "керфек",
   "ipa": "",
   "russian": "",
@@ -1218,7 +2667,7 @@
   }
  },
  {
-  "id": "tt_059",
+  "id": "tt_128",
   "bashkir": "ирен",
   "ipa": "",
   "russian": "",
@@ -1239,7 +2688,7 @@
   }
  },
  {
-  "id": "tt_060",
+  "id": "tt_129",
   "bashkir": "яңак",
   "ipa": "",
   "russian": "",
@@ -1260,7 +2709,7 @@
   }
  },
  {
-  "id": "tt_061",
+  "id": "tt_130",
   "bashkir": "бил",
   "ipa": "",
   "russian": "",
@@ -1281,7 +2730,7 @@
   }
  },
  {
-  "id": "tt_062",
+  "id": "tt_131",
   "bashkir": "тырнак",
   "ipa": "",
   "russian": "",
@@ -1302,7 +2751,7 @@
   }
  },
  {
-  "id": "tt_063",
+  "id": "tt_132",
   "bashkir": "үпкә",
   "ipa": "",
   "russian": "",
@@ -1323,7 +2772,7 @@
   }
  },
  {
-  "id": "tt_064",
+  "id": "tt_133",
   "bashkir": "сул",
   "ipa": "",
   "russian": "",
@@ -1344,7 +2793,7 @@
   }
  },
  {
-  "id": "tt_065",
+  "id": "tt_134",
   "bashkir": "туры",
   "ipa": "",
   "russian": "",
@@ -1365,7 +2814,7 @@
   }
  },
  {
-  "id": "tt_066",
+  "id": "tt_135",
   "bashkir": "төньяк",
   "ipa": "",
   "russian": "",
@@ -1386,7 +2835,7 @@
   }
  },
  {
-  "id": "tt_067",
+  "id": "tt_136",
   "bashkir": "көньяк",
   "ipa": "",
   "russian": "",
@@ -1407,7 +2856,7 @@
   }
  },
  {
-  "id": "tt_068",
+  "id": "tt_137",
   "bashkir": "көнчыгыш",
   "ipa": "",
   "russian": "",
@@ -1428,7 +2877,7 @@
   }
  },
  {
-  "id": "tt_069",
+  "id": "tt_138",
   "bashkir": "көнбатыш",
   "ipa": "",
   "russian": "",
@@ -1449,7 +2898,7 @@
   }
  },
  {
-  "id": "tt_070",
+  "id": "tt_139",
   "bashkir": "машина",
   "ipa": "",
   "russian": "",
@@ -1470,7 +2919,7 @@
   }
  },
  {
-  "id": "tt_071",
+  "id": "tt_140",
   "bashkir": "автобус",
   "ipa": "",
   "russian": "",
@@ -1491,7 +2940,7 @@
   }
  },
  {
-  "id": "tt_072",
+  "id": "tt_141",
   "bashkir": "күпер",
   "ipa": "",
   "russian": "",
@@ -1512,7 +2961,70 @@
   }
  },
  {
-  "id": "tt_073",
+  "id": "tt_142",
+  "bashkir": "якын",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "near, close",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яҡын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Direction",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_143",
+  "bashkir": "киң",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wide",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin киң (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Direction",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_144",
+  "bashkir": "ерак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "far, faraway",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin алыҫ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Direction",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_145",
   "bashkir": "булу",
   "ipa": "",
   "russian": "",
@@ -1533,7 +3045,7 @@
   }
  },
  {
-  "id": "tt_074",
+  "id": "tt_146",
   "bashkir": "килү",
   "ipa": "",
   "russian": "",
@@ -1554,7 +3066,7 @@
   }
  },
  {
-  "id": "tt_075",
+  "id": "tt_147",
   "bashkir": "эшләү",
   "ipa": "",
   "russian": "",
@@ -1575,7 +3087,385 @@
   }
  },
  {
-  "id": "tt_076",
+  "id": "tt_148",
+  "bashkir": "йолдыз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "star",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йондоҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_149",
+  "bashkir": "яшьлек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "youth",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йәшлек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_150",
+  "bashkir": "тамыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "root",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тамыр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_151",
+  "bashkir": "оя",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "nest, hole",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin оя (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_152",
+  "bashkir": "тормыш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "life",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тормош (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_153",
+  "bashkir": "гомер",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "life",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тормошсан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_154",
+  "bashkir": "яңалык",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "news",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яңылыҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_155",
+  "bashkir": "файда",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "benefit, profit",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin файҙа (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_156",
+  "bashkir": "йолдызлык",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "constellation",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йондоҙлоҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_157",
+  "bashkir": "тәкъдим",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "offer, proposal",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тәҡдим (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_158",
+  "bashkir": "дөрес",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "correct",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin дөрөҫ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_159",
+  "bashkir": "дөреслек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "truth",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin хәҡиҡәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_160",
+  "bashkir": "хата",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mistake",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin хата (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_161",
+  "bashkir": "мәгънә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "meaning",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәғәнә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_162",
+  "bashkir": "башка",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "other",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin башҡа (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_163",
+  "bashkir": "охшаш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "similar",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin оҡшаш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_164",
+  "bashkir": "тиң",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "equal",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тиң (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_165",
+  "bashkir": "сирәк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "rare",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һирәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_166",
   "bashkir": "даруханә",
   "ipa": "",
   "russian": "",
@@ -1596,7 +3486,7 @@
   }
  },
  {
-  "id": "tt_077",
+  "id": "tt_167",
   "bashkir": "дару",
   "ipa": "",
   "russian": "",
@@ -1617,7 +3507,7 @@
   }
  },
  {
-  "id": "tt_078",
+  "id": "tt_168",
   "bashkir": "ашказаны",
   "ipa": "",
   "russian": "",
@@ -1638,7 +3528,7 @@
   }
  },
  {
-  "id": "tt_079",
+  "id": "tt_169",
   "bashkir": "хастаханә",
   "ipa": "",
   "russian": "",
@@ -1659,7 +3549,112 @@
   }
  },
  {
-  "id": "tt_080",
+  "id": "tt_170",
+  "bashkir": "савыт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "vessel, container",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һауыт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_171",
+  "bashkir": "тамчы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "drop",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тамсы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_172",
+  "bashkir": "яра",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wound",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яра (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_173",
+  "bashkir": "сау",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "healthy, sound",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һау (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_174",
+  "bashkir": "үсемлек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "plant",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin үҫемлек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_175",
   "bashkir": "ару",
   "ipa": "",
   "russian": "",
@@ -1680,7 +3675,7 @@
   }
  },
  {
-  "id": "tt_081",
+  "id": "tt_176",
   "bashkir": "сызлау",
   "ipa": "",
   "russian": "",
@@ -1701,7 +3696,7 @@
   }
  },
  {
-  "id": "tt_082",
+  "id": "tt_177",
   "bashkir": "болгану",
   "ipa": "",
   "russian": "",
@@ -1722,7 +3717,7 @@
   }
  },
  {
-  "id": "tt_083",
+  "id": "tt_178",
   "bashkir": "әйләнү",
   "ipa": "",
   "russian": "",
@@ -1743,7 +3738,7 @@
   }
  },
  {
-  "id": "tt_084",
+  "id": "tt_179",
   "bashkir": "тию",
   "ipa": "",
   "russian": "",
@@ -1764,7 +3759,70 @@
   }
  },
  {
-  "id": "tt_085",
+  "id": "tt_180",
+  "bashkir": "ютәл",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cough",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йүтәл (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_181",
+  "bashkir": "тир",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sweat",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тир (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_182",
+  "bashkir": "шеш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "tumour",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin шеш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_183",
   "bashkir": "тән",
   "ipa": "",
   "russian": "",
@@ -1785,7 +3843,7 @@
   }
  },
  {
-  "id": "tt_086",
+  "id": "tt_184",
   "bashkir": "гәүдә",
   "ipa": "",
   "russian": "",
@@ -1806,7 +3864,7 @@
   }
  },
  {
-  "id": "tt_087",
+  "id": "tt_185",
   "bashkir": "таза",
   "ipa": "",
   "russian": "",
@@ -1827,7 +3885,7 @@
   }
  },
  {
-  "id": "tt_088",
+  "id": "tt_186",
   "bashkir": "ябык",
   "ipa": "",
   "russian": "",
@@ -1848,7 +3906,7 @@
   }
  },
  {
-  "id": "tt_089",
+  "id": "tt_187",
   "bashkir": "бала",
   "ipa": "",
   "russian": "",
@@ -1869,7 +3927,7 @@
   }
  },
  {
-  "id": "tt_090",
+  "id": "tt_188",
   "bashkir": "бәби",
   "ipa": "",
   "russian": "",
@@ -1890,7 +3948,7 @@
   }
  },
  {
-  "id": "tt_091",
+  "id": "tt_189",
   "bashkir": "тазару",
   "ipa": "",
   "russian": "",
@@ -1911,7 +3969,7 @@
   }
  },
  {
-  "id": "tt_092",
+  "id": "tt_190",
   "bashkir": "ябыгу",
   "ipa": "",
   "russian": "",
@@ -1932,7 +3990,7 @@
   }
  },
  {
-  "id": "tt_093",
+  "id": "tt_191",
   "bashkir": "йоклау",
   "ipa": "",
   "russian": "",
@@ -1953,7 +4011,7 @@
   }
  },
  {
-  "id": "tt_094",
+  "id": "tt_192",
   "bashkir": "шөгыльләнү",
   "ipa": "",
   "russian": "",
@@ -1974,7 +4032,7 @@
   }
  },
  {
-  "id": "tt_095",
+  "id": "tt_193",
   "bashkir": "спорт",
   "ipa": "",
   "russian": "",
@@ -1995,7 +4053,70 @@
   }
  },
  {
-  "id": "tt_096",
+  "id": "tt_194",
+  "bashkir": "куәт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "strength",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡеүәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_195",
+  "bashkir": "куәтле",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "strong",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡеүәтле (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_196",
+  "bashkir": "көч",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "might, force",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin көс (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_197",
   "bashkir": "кар",
   "ipa": "",
   "russian": "",
@@ -2016,7 +4137,7 @@
   }
  },
  {
-  "id": "tt_097",
+  "id": "tt_198",
   "bashkir": "җылы",
   "ipa": "",
   "russian": "",
@@ -2037,7 +4158,7 @@
   }
  },
  {
-  "id": "tt_098",
+  "id": "tt_199",
   "bashkir": "август",
   "ipa": "",
   "russian": "",
@@ -2058,7 +4179,7 @@
   }
  },
  {
-  "id": "tt_099",
+  "id": "tt_200",
   "bashkir": "яву",
   "ipa": "",
   "russian": "",
@@ -2079,7 +4200,7 @@
   }
  },
  {
-  "id": "tt_100",
+  "id": "tt_201",
   "bashkir": "башлану",
   "ipa": "",
   "russian": "",
@@ -2100,7 +4221,7 @@
   }
  },
  {
-  "id": "tt_101",
+  "id": "tt_202",
   "bashkir": "киену",
   "ipa": "",
   "russian": "",
@@ -2121,7 +4242,7 @@
   }
  },
  {
-  "id": "tt_102",
+  "id": "tt_203",
   "bashkir": "салкын",
   "ipa": "",
   "russian": "",
@@ -2142,7 +4263,154 @@
   }
  },
  {
-  "id": "tt_103",
+  "id": "tt_204",
+  "bashkir": "яңгыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "rain",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ямғыр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_205",
+  "bashkir": "болыт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cloud",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin болот (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_206",
+  "bashkir": "болытлы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cloudy",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin болотло (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_207",
+  "bashkir": "җил",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wind, gale",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ел (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_208",
+  "bashkir": "яшен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "lightning",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йәшен (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_209",
+  "bashkir": "суык",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cold",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һыуыҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_210",
+  "bashkir": "эссе",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hot",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin эҫе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_211",
   "bashkir": "тырышу",
   "ipa": "",
   "russian": "",
@@ -2163,7 +4431,7 @@
   }
  },
  {
-  "id": "tt_104",
+  "id": "tt_212",
   "bashkir": "акаунт",
   "ipa": "",
   "russian": "",
@@ -2184,7 +4452,7 @@
   }
  },
  {
-  "id": "tt_105",
+  "id": "tt_213",
   "bashkir": "язылучы",
   "ipa": "",
   "russian": "",
@@ -2205,7 +4473,7 @@
   }
  },
  {
-  "id": "tt_106",
+  "id": "tt_214",
   "bashkir": "мең",
   "ipa": "",
   "russian": "",
@@ -2226,7 +4494,7 @@
   }
  },
  {
-  "id": "tt_107",
+  "id": "tt_215",
   "bashkir": "тест",
   "ipa": "",
   "russian": "",
@@ -2247,7 +4515,7 @@
   }
  },
  {
-  "id": "tt_108",
+  "id": "tt_216",
   "bashkir": "рус",
   "ipa": "",
   "russian": "",
@@ -2268,7 +4536,7 @@
   }
  },
  {
-  "id": "tt_109",
+  "id": "tt_217",
   "bashkir": "имтихан",
   "ipa": "",
   "russian": "",
@@ -2289,7 +4557,7 @@
   }
  },
  {
-  "id": "tt_110",
+  "id": "tt_218",
   "bashkir": "мәктәп",
   "ipa": "",
   "russian": "",
@@ -2310,7 +4578,7 @@
   }
  },
  {
-  "id": "tt_111",
+  "id": "tt_219",
   "bashkir": "университет",
   "ipa": "",
   "russian": "",
@@ -2331,7 +4599,7 @@
   }
  },
  {
-  "id": "tt_112",
+  "id": "tt_220",
   "bashkir": "укытучы",
   "ipa": "",
   "russian": "",
@@ -2352,7 +4620,7 @@
   }
  },
  {
-  "id": "tt_113",
+  "id": "tt_221",
   "bashkir": "студент",
   "ipa": "",
   "russian": "",
@@ -2373,7 +4641,49 @@
   }
  },
  {
-  "id": "tt_114",
+  "id": "tt_222",
+  "bashkir": "җитәкче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "leader",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin етәксе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_223",
+  "bashkir": "әгъза",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "member, component",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ағза (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_224",
   "bashkir": "рөхсәт",
   "ipa": "",
   "russian": "",
@@ -2394,7 +4704,7 @@
   }
  },
  {
-  "id": "tt_115",
+  "id": "tt_225",
   "bashkir": "итү",
   "ipa": "",
   "russian": "",
@@ -2415,7 +4725,7 @@
   }
  },
  {
-  "id": "tt_116",
+  "id": "tt_226",
   "bashkir": "тыңлау",
   "ipa": "",
   "russian": "",
@@ -2436,7 +4746,7 @@
   }
  },
  {
-  "id": "tt_117",
+  "id": "tt_227",
   "bashkir": "белү",
   "ipa": "",
   "russian": "",
@@ -2457,7 +4767,175 @@
   }
  },
  {
-  "id": "tt_118",
+  "id": "tt_228",
+  "bashkir": "закон",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "law",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin закон (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_229",
+  "bashkir": "хокук",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "law",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin хоҡуҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_230",
+  "bashkir": "фәрман",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "decree, edict",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin фарман (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_231",
+  "bashkir": "чик",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "border",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сик (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_232",
+  "bashkir": "вөҗдан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "conscience",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin выждан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_233",
+  "bashkir": "абруй",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "credit, esteem",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin абруй (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_234",
+  "bashkir": "хөрмәт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "honor shown to somebody, respect",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin хөрмәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_235",
+  "bashkir": "әһәмият",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "importance, significance",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әһәмиәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_236",
   "bashkir": "дус",
   "ipa": "",
   "russian": "",
@@ -2478,7 +4956,7 @@
   }
  },
  {
-  "id": "tt_119",
+  "id": "tt_237",
   "bashkir": "бүләк",
   "ipa": "",
   "russian": "",
@@ -2499,7 +4977,7 @@
   }
  },
  {
-  "id": "tt_120",
+  "id": "tt_238",
   "bashkir": "көн",
   "ipa": "",
   "russian": "",
@@ -2520,7 +4998,7 @@
   }
  },
  {
-  "id": "tt_121",
+  "id": "tt_239",
   "bashkir": "чакыру",
   "ipa": "",
   "russian": "",
@@ -2541,7 +5019,175 @@
   }
  },
  {
-  "id": "tt_122",
+  "id": "tt_240",
+  "bashkir": "дуслык",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "friendship",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin дуҫлыҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_241",
+  "bashkir": "туй",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wedding",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin туй (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_242",
+  "bashkir": "сырга",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "earring",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һырға (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_243",
+  "bashkir": "энҗе",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pearl",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ынйы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_244",
+  "bashkir": "шәл",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "woolen shawl, headscarf",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin шәл (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_245",
+  "bashkir": "ефәк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "silk",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ебәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_246",
+  "bashkir": "сылу",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "beautiful",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һылыу (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_247",
+  "bashkir": "чибәр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "beautiful",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сибәр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "People",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_248",
   "bashkir": "урман",
   "ipa": "",
   "russian": "",
@@ -2562,7 +5208,7 @@
   }
  },
  {
-  "id": "tt_123",
+  "id": "tt_249",
   "bashkir": "хайкинг",
   "ipa": "",
   "russian": "",
@@ -2583,7 +5229,7 @@
   }
  },
  {
-  "id": "tt_124",
+  "id": "tt_250",
   "bashkir": "сорау",
   "ipa": "",
   "russian": "",
@@ -2604,7 +5250,7 @@
   }
  },
  {
-  "id": "tt_125",
+  "id": "tt_251",
   "bashkir": "йөрү",
   "ipa": "",
   "russian": "",
@@ -2625,7 +5271,175 @@
   }
  },
  {
-  "id": "tt_126",
+  "id": "tt_252",
+  "bashkir": "агач",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "tree",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ағас (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_253",
+  "bashkir": "каен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "birch",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡайын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_254",
+  "bashkir": "нарат",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pine",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡарағай (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_255",
+  "bashkir": "чыршы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "spruce",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin шыршы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_256",
+  "bashkir": "имән",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "oak",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin имән (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_257",
+  "bashkir": "гөмбә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mushroom",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бәшмәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_258",
+  "bashkir": "аю",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bear",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin айыу (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_259",
+  "bashkir": "бүре",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wolf",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бүре (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_260",
   "bashkir": "чәй",
   "ipa": "",
   "russian": "",
@@ -2646,7 +5460,7 @@
   }
  },
  {
-  "id": "tt_127",
+  "id": "tt_261",
   "bashkir": "бал",
   "ipa": "",
   "russian": "",
@@ -2667,7 +5481,7 @@
   }
  },
  {
-  "id": "tt_128",
+  "id": "tt_262",
   "bashkir": "чәк-чәк",
   "ipa": "",
   "russian": "",
@@ -2688,7 +5502,7 @@
   }
  },
  {
-  "id": "tt_129",
+  "id": "tt_263",
   "bashkir": "кунак",
   "ipa": "",
   "russian": "",
@@ -2709,7 +5523,7 @@
   }
  },
  {
-  "id": "tt_130",
+  "id": "tt_264",
   "bashkir": "табын",
   "ipa": "",
   "russian": "",
@@ -2730,7 +5544,7 @@
   }
  },
  {
-  "id": "tt_131",
+  "id": "tt_265",
   "bashkir": "эчү",
   "ipa": "",
   "russian": "",
@@ -2751,7 +5565,7 @@
   }
  },
  {
-  "id": "tt_132",
+  "id": "tt_266",
   "bashkir": "ашау",
   "ipa": "",
   "russian": "",
@@ -2772,7 +5586,91 @@
   }
  },
  {
-  "id": "tt_133",
+  "id": "tt_267",
+  "bashkir": "калак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "spoon",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡалаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_268",
+  "bashkir": "каһвә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "coffee",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡәһүә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_269",
+  "bashkir": "коймак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pancake",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡоймаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_270",
+  "bashkir": "эремчек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cottage cheese",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 1,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin эремсек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_271",
   "bashkir": "акча",
   "ipa": "",
   "russian": "",
@@ -2793,7 +5691,7 @@
   }
  },
  {
-  "id": "tt_134",
+  "id": "tt_272",
   "bashkir": "сум",
   "ipa": "",
   "russian": "",
@@ -2814,7 +5712,7 @@
   }
  },
  {
-  "id": "tt_135",
+  "id": "tt_273",
   "bashkir": "бәя",
   "ipa": "",
   "russian": "",
@@ -2835,7 +5733,7 @@
   }
  },
  {
-  "id": "tt_136",
+  "id": "tt_274",
   "bashkir": "кыйммәт",
   "ipa": "",
   "russian": "",
@@ -2856,7 +5754,7 @@
   }
  },
  {
-  "id": "tt_137",
+  "id": "tt_275",
   "bashkir": "арзан",
   "ipa": "",
   "russian": "",
@@ -2877,7 +5775,7 @@
   }
  },
  {
-  "id": "tt_138",
+  "id": "tt_276",
   "bashkir": "түләү",
   "ipa": "",
   "russian": "",
@@ -2898,7 +5796,7 @@
   }
  },
  {
-  "id": "tt_139",
+  "id": "tt_277",
   "bashkir": "базар",
   "ipa": "",
   "russian": "",
@@ -2919,7 +5817,7 @@
   }
  },
  {
-  "id": "tt_140",
+  "id": "tt_278",
   "bashkir": "аш",
   "ipa": "",
   "russian": "",
@@ -2940,7 +5838,7 @@
   }
  },
  {
-  "id": "tt_141",
+  "id": "tt_279",
   "bashkir": "ит",
   "ipa": "",
   "russian": "",
@@ -2961,7 +5859,7 @@
   }
  },
  {
-  "id": "tt_142",
+  "id": "tt_280",
   "bashkir": "икмәк",
   "ipa": "",
   "russian": "",
@@ -2982,7 +5880,7 @@
   }
  },
  {
-  "id": "tt_143",
+  "id": "tt_281",
   "bashkir": "сөт",
   "ipa": "",
   "russian": "",
@@ -3003,7 +5901,7 @@
   }
  },
  {
-  "id": "tt_144",
+  "id": "tt_282",
   "bashkir": "тәмле",
   "ipa": "",
   "russian": "",
@@ -3024,7 +5922,7 @@
   }
  },
  {
-  "id": "tt_145",
+  "id": "tt_283",
   "bashkir": "бирү",
   "ipa": "",
   "russian": "",
@@ -3045,7 +5943,7 @@
   }
  },
  {
-  "id": "tt_146",
+  "id": "tt_284",
   "bashkir": "су",
   "ipa": "",
   "russian": "",
@@ -3066,7 +5964,7 @@
   }
  },
  {
-  "id": "tt_147",
+  "id": "tt_285",
   "bashkir": "алма",
   "ipa": "",
   "russian": "",
@@ -3087,7 +5985,7 @@
   }
  },
  {
-  "id": "tt_148",
+  "id": "tt_286",
   "bashkir": "бәрәңге",
   "ipa": "",
   "russian": "",
@@ -3108,7 +6006,7 @@
   }
  },
  {
-  "id": "tt_149",
+  "id": "tt_287",
   "bashkir": "йомырка",
   "ipa": "",
   "russian": "",
@@ -3129,7 +6027,7 @@
   }
  },
  {
-  "id": "tt_150",
+  "id": "tt_288",
   "bashkir": "тоз",
   "ipa": "",
   "russian": "",
@@ -3150,7 +6048,7 @@
   }
  },
  {
-  "id": "tt_151",
+  "id": "tt_289",
   "bashkir": "поезд",
   "ipa": "",
   "russian": "",
@@ -3171,7 +6069,7 @@
   }
  },
  {
-  "id": "tt_152",
+  "id": "tt_290",
   "bashkir": "вокзал",
   "ipa": "",
   "russian": "",
@@ -3192,7 +6090,7 @@
   }
  },
  {
-  "id": "tt_153",
+  "id": "tt_291",
   "bashkir": "билет",
   "ipa": "",
   "russian": "",
@@ -3213,7 +6111,7 @@
   }
  },
  {
-  "id": "tt_154",
+  "id": "tt_292",
   "bashkir": "сәгать",
   "ipa": "",
   "russian": "",
@@ -3234,7 +6132,7 @@
   }
  },
  {
-  "id": "tt_155",
+  "id": "tt_293",
   "bashkir": "китү",
   "ipa": "",
   "russian": "",
@@ -3255,7 +6153,91 @@
   }
  },
  {
-  "id": "tt_156",
+  "id": "tt_294",
+  "bashkir": "чакрым",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "kilometre",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin саҡрым (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_295",
+  "bashkir": "төтен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "smoke",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin төтөн (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_296",
+  "bashkir": "тузан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dust",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin туҙан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_297",
+  "bashkir": "һава",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "air, heaven",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һауа (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_298",
   "bashkir": "атна",
   "ipa": "",
   "russian": "",
@@ -3276,7 +6258,7 @@
   }
  },
  {
-  "id": "tt_157",
+  "id": "tt_299",
   "bashkir": "ай",
   "ipa": "",
   "russian": "",
@@ -3297,7 +6279,7 @@
   }
  },
  {
-  "id": "tt_158",
+  "id": "tt_300",
   "bashkir": "ел",
   "ipa": "",
   "russian": "",
@@ -3318,7 +6300,7 @@
   }
  },
  {
-  "id": "tt_159",
+  "id": "tt_301",
   "bashkir": "иртә",
   "ipa": "",
   "russian": "",
@@ -3339,7 +6321,7 @@
   }
  },
  {
-  "id": "tt_160",
+  "id": "tt_302",
   "bashkir": "кич",
   "ipa": "",
   "russian": "",
@@ -3360,7 +6342,7 @@
   }
  },
  {
-  "id": "tt_161",
+  "id": "tt_303",
   "bashkir": "төн",
   "ipa": "",
   "russian": "",
@@ -3381,7 +6363,7 @@
   }
  },
  {
-  "id": "tt_162",
+  "id": "tt_304",
   "bashkir": "эш",
   "ipa": "",
   "russian": "",
@@ -3402,7 +6384,7 @@
   }
  },
  {
-  "id": "tt_163",
+  "id": "tt_305",
   "bashkir": "вакыт",
   "ipa": "",
   "russian": "",
@@ -3423,7 +6405,7 @@
   }
  },
  {
-  "id": "tt_164",
+  "id": "tt_306",
   "bashkir": "минут",
   "ipa": "",
   "russian": "",
@@ -3444,7 +6426,133 @@
   }
  },
  {
-  "id": "tt_165",
+  "id": "tt_307",
+  "bashkir": "чак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "time",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin саҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_308",
+  "bashkir": "заман",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "time",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin заман (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_309",
+  "bashkir": "урта",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "middle",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin урта (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Time",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_310",
+  "bashkir": "ярым",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "half",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ярым (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_311",
+  "bashkir": "үз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "one's own",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin үҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_312",
+  "bashkir": "эз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "track, trail",
+  "memory_palace": {
+   "locus": "Grammar",
+   "bird": "Grammar",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin эҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Direction",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_313",
   "bashkir": "дүшәмбе",
   "ipa": "",
   "russian": "",
@@ -3465,7 +6573,7 @@
   }
  },
  {
-  "id": "tt_166",
+  "id": "tt_314",
   "bashkir": "сишәмбе",
   "ipa": "",
   "russian": "",
@@ -3486,7 +6594,7 @@
   }
  },
  {
-  "id": "tt_167",
+  "id": "tt_315",
   "bashkir": "чәршәмбе",
   "ipa": "",
   "russian": "",
@@ -3507,7 +6615,7 @@
   }
  },
  {
-  "id": "tt_168",
+  "id": "tt_316",
   "bashkir": "пәнҗешәмбе",
   "ipa": "",
   "russian": "",
@@ -3528,7 +6636,7 @@
   }
  },
  {
-  "id": "tt_169",
+  "id": "tt_317",
   "bashkir": "җомга",
   "ipa": "",
   "russian": "",
@@ -3549,7 +6657,7 @@
   }
  },
  {
-  "id": "tt_170",
+  "id": "tt_318",
   "bashkir": "шимбә",
   "ipa": "",
   "russian": "",
@@ -3570,7 +6678,7 @@
   }
  },
  {
-  "id": "tt_171",
+  "id": "tt_319",
   "bashkir": "якшәмбе",
   "ipa": "",
   "russian": "",
@@ -3591,7 +6699,7 @@
   }
  },
  {
-  "id": "tt_172",
+  "id": "tt_320",
   "bashkir": "яз",
   "ipa": "",
   "russian": "",
@@ -3612,7 +6720,7 @@
   }
  },
  {
-  "id": "tt_173",
+  "id": "tt_321",
   "bashkir": "җәй",
   "ipa": "",
   "russian": "",
@@ -3633,7 +6741,7 @@
   }
  },
  {
-  "id": "tt_174",
+  "id": "tt_322",
   "bashkir": "көз",
   "ipa": "",
   "russian": "",
@@ -3654,7 +6762,7 @@
   }
  },
  {
-  "id": "tt_175",
+  "id": "tt_323",
   "bashkir": "кыш",
   "ipa": "",
   "russian": "",
@@ -3675,7 +6783,7 @@
   }
  },
  {
-  "id": "tt_176",
+  "id": "tt_324",
   "bashkir": "гыйнвар",
   "ipa": "",
   "russian": "",
@@ -3696,7 +6804,7 @@
   }
  },
  {
-  "id": "tt_177",
+  "id": "tt_325",
   "bashkir": "февраль",
   "ipa": "",
   "russian": "",
@@ -3717,7 +6825,7 @@
   }
  },
  {
-  "id": "tt_178",
+  "id": "tt_326",
   "bashkir": "март",
   "ipa": "",
   "russian": "",
@@ -3738,7 +6846,7 @@
   }
  },
  {
-  "id": "tt_179",
+  "id": "tt_327",
   "bashkir": "апрель",
   "ipa": "",
   "russian": "",
@@ -3759,7 +6867,7 @@
   }
  },
  {
-  "id": "tt_180",
+  "id": "tt_328",
   "bashkir": "май",
   "ipa": "",
   "russian": "",
@@ -3780,7 +6888,7 @@
   }
  },
  {
-  "id": "tt_181",
+  "id": "tt_329",
   "bashkir": "июнь",
   "ipa": "",
   "russian": "",
@@ -3801,7 +6909,7 @@
   }
  },
  {
-  "id": "tt_182",
+  "id": "tt_330",
   "bashkir": "июль",
   "ipa": "",
   "russian": "",
@@ -3822,7 +6930,7 @@
   }
  },
  {
-  "id": "tt_183",
+  "id": "tt_331",
   "bashkir": "сентябрь",
   "ipa": "",
   "russian": "",
@@ -3843,7 +6951,7 @@
   }
  },
  {
-  "id": "tt_184",
+  "id": "tt_332",
   "bashkir": "октябрь",
   "ipa": "",
   "russian": "",
@@ -3864,7 +6972,7 @@
   }
  },
  {
-  "id": "tt_185",
+  "id": "tt_333",
   "bashkir": "ноябрь",
   "ipa": "",
   "russian": "",
@@ -3885,7 +6993,7 @@
   }
  },
  {
-  "id": "tt_186",
+  "id": "tt_334",
   "bashkir": "декабрь",
   "ipa": "",
   "russian": "",
@@ -3906,7 +7014,7 @@
   }
  },
  {
-  "id": "tt_187",
+  "id": "tt_335",
   "bashkir": "ак",
   "ipa": "",
   "russian": "",
@@ -3927,7 +7035,7 @@
   }
  },
  {
-  "id": "tt_188",
+  "id": "tt_336",
   "bashkir": "кара",
   "ipa": "",
   "russian": "",
@@ -3948,7 +7056,7 @@
   }
  },
  {
-  "id": "tt_189",
+  "id": "tt_337",
   "bashkir": "кызыл",
   "ipa": "",
   "russian": "",
@@ -3969,7 +7077,7 @@
   }
  },
  {
-  "id": "tt_190",
+  "id": "tt_338",
   "bashkir": "яшел",
   "ipa": "",
   "russian": "",
@@ -3990,7 +7098,7 @@
   }
  },
  {
-  "id": "tt_191",
+  "id": "tt_339",
   "bashkir": "зәңгәр",
   "ipa": "",
   "russian": "",
@@ -4011,7 +7119,7 @@
   }
  },
  {
-  "id": "tt_192",
+  "id": "tt_340",
   "bashkir": "сары",
   "ipa": "",
   "russian": "",
@@ -4032,7 +7140,7 @@
   }
  },
  {
-  "id": "tt_193",
+  "id": "tt_341",
   "bashkir": "зур",
   "ipa": "",
   "russian": "",
@@ -4053,7 +7161,7 @@
   }
  },
  {
-  "id": "tt_194",
+  "id": "tt_342",
   "bashkir": "кечкенә",
   "ipa": "",
   "russian": "",
@@ -4074,7 +7182,7 @@
   }
  },
  {
-  "id": "tt_195",
+  "id": "tt_343",
   "bashkir": "матур",
   "ipa": "",
   "russian": "",
@@ -4095,7 +7203,7 @@
   }
  },
  {
-  "id": "tt_196",
+  "id": "tt_344",
   "bashkir": "яңа",
   "ipa": "",
   "russian": "",
@@ -4116,7 +7224,7 @@
   }
  },
  {
-  "id": "tt_197",
+  "id": "tt_345",
   "bashkir": "иске",
   "ipa": "",
   "russian": "",
@@ -4137,7 +7245,7 @@
   }
  },
  {
-  "id": "tt_198",
+  "id": "tt_346",
   "bashkir": "озын",
   "ipa": "",
   "russian": "",
@@ -4158,7 +7266,7 @@
   }
  },
  {
-  "id": "tt_199",
+  "id": "tt_347",
   "bashkir": "кыска",
   "ipa": "",
   "russian": "",
@@ -4179,7 +7287,7 @@
   }
  },
  {
-  "id": "tt_200",
+  "id": "tt_348",
   "bashkir": "яхшы",
   "ipa": "",
   "russian": "",
@@ -4200,7 +7308,7 @@
   }
  },
  {
-  "id": "tt_201",
+  "id": "tt_349",
   "bashkir": "начар",
   "ipa": "",
   "russian": "",
@@ -4221,7 +7329,7 @@
   }
  },
  {
-  "id": "tt_202",
+  "id": "tt_350",
   "bashkir": "авыр",
   "ipa": "",
   "russian": "",
@@ -4242,7 +7350,7 @@
   }
  },
  {
-  "id": "tt_203",
+  "id": "tt_351",
   "bashkir": "җиңел",
   "ipa": "",
   "russian": "",
@@ -4263,7 +7371,7 @@
   }
  },
  {
-  "id": "tt_204",
+  "id": "tt_352",
   "bashkir": "яшь",
   "ipa": "",
   "russian": "",
@@ -4284,7 +7392,7 @@
   }
  },
  {
-  "id": "tt_205",
+  "id": "tt_353",
   "bashkir": "карт",
   "ipa": "",
   "russian": "",
@@ -4305,7 +7413,7 @@
   }
  },
  {
-  "id": "tt_206",
+  "id": "tt_354",
   "bashkir": "бүлмә",
   "ipa": "",
   "russian": "",
@@ -4326,7 +7434,7 @@
   }
  },
  {
-  "id": "tt_207",
+  "id": "tt_355",
   "bashkir": "өстәл",
   "ipa": "",
   "russian": "",
@@ -4347,7 +7455,7 @@
   }
  },
  {
-  "id": "tt_208",
+  "id": "tt_356",
   "bashkir": "урындык",
   "ipa": "",
   "russian": "",
@@ -4368,7 +7476,7 @@
   }
  },
  {
-  "id": "tt_209",
+  "id": "tt_357",
   "bashkir": "тәрәзә",
   "ipa": "",
   "russian": "",
@@ -4389,7 +7497,7 @@
   }
  },
  {
-  "id": "tt_210",
+  "id": "tt_358",
   "bashkir": "ишек",
   "ipa": "",
   "russian": "",
@@ -4410,7 +7518,7 @@
   }
  },
  {
-  "id": "tt_211",
+  "id": "tt_359",
   "bashkir": "каләм",
   "ipa": "",
   "russian": "",
@@ -4431,7 +7539,7 @@
   }
  },
  {
-  "id": "tt_212",
+  "id": "tt_360",
   "bashkir": "дәфтәр",
   "ipa": "",
   "russian": "",
@@ -4452,7 +7560,7 @@
   }
  },
  {
-  "id": "tt_213",
+  "id": "tt_361",
   "bashkir": "сумка",
   "ipa": "",
   "russian": "",
@@ -4473,7 +7581,7 @@
   }
  },
  {
-  "id": "tt_214",
+  "id": "tt_362",
   "bashkir": "телефон",
   "ipa": "",
   "russian": "",
@@ -4494,7 +7602,7 @@
   }
  },
  {
-  "id": "tt_215",
+  "id": "tt_363",
   "bashkir": "күлмәк",
   "ipa": "",
   "russian": "",
@@ -4515,7 +7623,70 @@
   }
  },
  {
-  "id": "tt_216",
+  "id": "tt_364",
+  "bashkir": "бишек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cradle",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бишек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_365",
+  "bashkir": "утын",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "firewood",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin утын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_366",
+  "bashkir": "учак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fireplace, hearth",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin усаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_367",
   "bashkir": "теннис",
   "ipa": "",
   "russian": "",
@@ -4536,7 +7707,7 @@
   }
  },
  {
-  "id": "tt_217",
+  "id": "tt_368",
   "bashkir": "музыка",
   "ipa": "",
   "russian": "",
@@ -4557,7 +7728,7 @@
   }
  },
  {
-  "id": "tt_218",
+  "id": "tt_369",
   "bashkir": "җыр",
   "ipa": "",
   "russian": "",
@@ -4578,7 +7749,7 @@
   }
  },
  {
-  "id": "tt_219",
+  "id": "tt_370",
   "bashkir": "дәрес",
   "ipa": "",
   "russian": "",
@@ -4599,7 +7770,7 @@
   }
  },
  {
-  "id": "tt_220",
+  "id": "tt_371",
   "bashkir": "җырлау",
   "ipa": "",
   "russian": "",
@@ -4620,7 +7791,7 @@
   }
  },
  {
-  "id": "tt_221",
+  "id": "tt_372",
   "bashkir": "бию",
   "ipa": "",
   "russian": "",
@@ -4641,7 +7812,112 @@
   }
  },
  {
-  "id": "tt_222",
+  "id": "tt_373",
+  "bashkir": "көй",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "melody, tune",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin моң (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_374",
+  "bashkir": "җырчы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "singer",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йырсы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_375",
+  "bashkir": "биюче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dancer",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бейеүсе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_376",
+  "bashkir": "халыкара",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "international",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin халыҡ-ара (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_377",
+  "bashkir": "сандугач",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "nightingale",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һандуғас (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_378",
   "bashkir": "табип",
   "ipa": "",
   "russian": "",
@@ -4662,7 +7938,7 @@
   }
  },
  {
-  "id": "tt_223",
+  "id": "tt_379",
   "bashkir": "сәламәтлек",
   "ipa": "",
   "russian": "",
@@ -4683,7 +7959,7 @@
   }
  },
  {
-  "id": "tt_224",
+  "id": "tt_380",
   "bashkir": "җавап",
   "ipa": "",
   "russian": "",
@@ -4704,7 +7980,7 @@
   }
  },
  {
-  "id": "tt_225",
+  "id": "tt_381",
   "bashkir": "чәч",
   "ipa": "",
   "russian": "",
@@ -4725,7 +8001,7 @@
   }
  },
  {
-  "id": "tt_226",
+  "id": "tt_382",
   "bashkir": "бит",
   "ipa": "",
   "russian": "",
@@ -4746,7 +8022,7 @@
   }
  },
  {
-  "id": "tt_227",
+  "id": "tt_383",
   "bashkir": "муен",
   "ipa": "",
   "russian": "",
@@ -4767,7 +8043,7 @@
   }
  },
  {
-  "id": "tt_228",
+  "id": "tt_384",
   "bashkir": "җилкә",
   "ipa": "",
   "russian": "",
@@ -4788,7 +8064,7 @@
   }
  },
  {
-  "id": "tt_229",
+  "id": "tt_385",
   "bashkir": "бармак",
   "ipa": "",
   "russian": "",
@@ -4809,7 +8085,7 @@
   }
  },
  {
-  "id": "tt_230",
+  "id": "tt_386",
   "bashkir": "тез",
   "ipa": "",
   "russian": "",
@@ -4830,7 +8106,7 @@
   }
  },
  {
-  "id": "tt_231",
+  "id": "tt_387",
   "bashkir": "арка",
   "ipa": "",
   "russian": "",
@@ -4851,7 +8127,7 @@
   }
  },
  {
-  "id": "tt_232",
+  "id": "tt_388",
   "bashkir": "җан",
   "ipa": "",
   "russian": "",
@@ -4872,7 +8148,7 @@
   }
  },
  {
-  "id": "tt_233",
+  "id": "tt_389",
   "bashkir": "кирәк",
   "ipa": "",
   "russian": "",
@@ -4893,7 +8169,7 @@
   }
  },
  {
-  "id": "tt_234",
+  "id": "tt_390",
   "bashkir": "түбәтәй",
   "ipa": "",
   "russian": "",
@@ -4914,7 +8190,7 @@
   }
  },
  {
-  "id": "tt_235",
+  "id": "tt_391",
   "bashkir": "курай",
   "ipa": "",
   "russian": "",
@@ -4935,7 +8211,7 @@
   }
  },
  {
-  "id": "tt_236",
+  "id": "tt_392",
   "bashkir": "шәһәр",
   "ipa": "",
   "russian": "",
@@ -4956,7 +8232,7 @@
   }
  },
  {
-  "id": "tt_237",
+  "id": "tt_393",
   "bashkir": "авыл",
   "ipa": "",
   "russian": "",
@@ -4977,7 +8253,7 @@
   }
  },
  {
-  "id": "tt_238",
+  "id": "tt_394",
   "bashkir": "башкала",
   "ipa": "",
   "russian": "",
@@ -4998,7 +8274,7 @@
   }
  },
  {
-  "id": "tt_239",
+  "id": "tt_395",
   "bashkir": "елга",
   "ipa": "",
   "russian": "",
@@ -5019,7 +8295,7 @@
   }
  },
  {
-  "id": "tt_240",
+  "id": "tt_396",
   "bashkir": "завод",
   "ipa": "",
   "russian": "",
@@ -5040,7 +8316,7 @@
   }
  },
  {
-  "id": "tt_241",
+  "id": "tt_397",
   "bashkir": "шикәр",
   "ipa": "",
   "russian": "",
@@ -5061,7 +8337,7 @@
   }
  },
  {
-  "id": "tt_242",
+  "id": "tt_398",
   "bashkir": "сәгать заводы",
   "ipa": "",
   "russian": "",
@@ -5082,7 +8358,7 @@
   }
  },
  {
-  "id": "tt_243",
+  "id": "tt_399",
   "bashkir": "тау",
   "ipa": "",
   "russian": "",
@@ -5103,7 +8379,7 @@
   }
  },
  {
-  "id": "tt_244",
+  "id": "tt_400",
   "bashkir": "Чистай",
   "ipa": "",
   "russian": "",
@@ -5124,7 +8400,7 @@
   }
  },
  {
-  "id": "tt_245",
+  "id": "tt_401",
   "bashkir": "Бөгелмә",
   "ipa": "",
   "russian": "",
@@ -5145,7 +8421,7 @@
   }
  },
  {
-  "id": "tt_246",
+  "id": "tt_402",
   "bashkir": "Нурлат",
   "ipa": "",
   "russian": "",
@@ -5166,7 +8442,7 @@
   }
  },
  {
-  "id": "tt_247",
+  "id": "tt_403",
   "bashkir": "Иннополис",
   "ipa": "",
   "russian": "",
@@ -5187,7 +8463,7 @@
   }
  },
  {
-  "id": "tt_248",
+  "id": "tt_404",
   "bashkir": "Стәрлетамак",
   "ipa": "",
   "russian": "",
@@ -5208,7 +8484,7 @@
   }
  },
  {
-  "id": "tt_249",
+  "id": "tt_405",
   "bashkir": "нур",
   "ipa": "",
   "russian": "",
@@ -5229,7 +8505,7 @@
   }
  },
  {
-  "id": "tt_250",
+  "id": "tt_406",
   "bashkir": "ял",
   "ipa": "",
   "russian": "",
@@ -5250,7 +8526,7 @@
   }
  },
  {
-  "id": "tt_251",
+  "id": "tt_407",
   "bashkir": "ярдәм",
   "ipa": "",
   "russian": "",
@@ -5271,7 +8547,7 @@
   }
  },
  {
-  "id": "tt_252",
+  "id": "tt_408",
   "bashkir": "сәяхәт",
   "ipa": "",
   "russian": "",
@@ -5292,7 +8568,7 @@
   }
  },
  {
-  "id": "tt_253",
+  "id": "tt_409",
   "bashkir": "тәрҗемә",
   "ipa": "",
   "russian": "",
@@ -5313,7 +8589,7 @@
   }
  },
  {
-  "id": "tt_254",
+  "id": "tt_410",
   "bashkir": "телевизор",
   "ipa": "",
   "russian": "",
@@ -5334,7 +8610,7 @@
   }
  },
  {
-  "id": "tt_255",
+  "id": "tt_411",
   "bashkir": "күрше",
   "ipa": "",
   "russian": "",
@@ -5355,7 +8631,7 @@
   }
  },
  {
-  "id": "tt_256",
+  "id": "tt_412",
   "bashkir": "ашханә",
   "ipa": "",
   "russian": "",
@@ -5376,7 +8652,7 @@
   }
  },
  {
-  "id": "tt_257",
+  "id": "tt_413",
   "bashkir": "ил",
   "ipa": "",
   "russian": "",
@@ -5397,7 +8673,7 @@
   }
  },
  {
-  "id": "tt_258",
+  "id": "tt_414",
   "bashkir": "дөнья",
   "ipa": "",
   "russian": "",
@@ -5418,7 +8694,7 @@
   }
  },
  {
-  "id": "tt_259",
+  "id": "tt_415",
   "bashkir": "диңгез",
   "ipa": "",
   "russian": "",
@@ -5439,7 +8715,7 @@
   }
  },
  {
-  "id": "tt_260",
+  "id": "tt_416",
   "bashkir": "күл",
   "ipa": "",
   "russian": "",
@@ -5460,7 +8736,7 @@
   }
  },
  {
-  "id": "tt_261",
+  "id": "tt_417",
   "bashkir": "хат",
   "ipa": "",
   "russian": "",
@@ -5481,7 +8757,7 @@
   }
  },
  {
-  "id": "tt_262",
+  "id": "tt_418",
   "bashkir": "ачкыч",
   "ipa": "",
   "russian": "",
@@ -5502,7 +8778,7 @@
   }
  },
  {
-  "id": "tt_263",
+  "id": "tt_419",
   "bashkir": "эт",
   "ipa": "",
   "russian": "",
@@ -5523,7 +8799,7 @@
   }
  },
  {
-  "id": "tt_264",
+  "id": "tt_420",
   "bashkir": "песи",
   "ipa": "",
   "russian": "",
@@ -5544,7 +8820,7 @@
   }
  },
  {
-  "id": "tt_265",
+  "id": "tt_421",
   "bashkir": "футбол",
   "ipa": "",
   "russian": "",
@@ -5565,7 +8841,7 @@
   }
  },
  {
-  "id": "tt_266",
+  "id": "tt_422",
   "bashkir": "шахмат",
   "ipa": "",
   "russian": "",
@@ -5586,7 +8862,7 @@
   }
  },
  {
-  "id": "tt_267",
+  "id": "tt_423",
   "bashkir": "парк",
   "ipa": "",
   "russian": "",
@@ -5607,7 +8883,7 @@
   }
  },
  {
-  "id": "tt_268",
+  "id": "tt_424",
   "bashkir": "бакча",
   "ipa": "",
   "russian": "",
@@ -5628,7 +8904,7 @@
   }
  },
  {
-  "id": "tt_269",
+  "id": "tt_425",
   "bashkir": "тарих",
   "ipa": "",
   "russian": "",
@@ -5649,7 +8925,7 @@
   }
  },
  {
-  "id": "tt_270",
+  "id": "tt_426",
   "bashkir": "дәреслек",
   "ipa": "",
   "russian": "",
@@ -5670,7 +8946,7 @@
   }
  },
  {
-  "id": "tt_271",
+  "id": "tt_427",
   "bashkir": "рәсем",
   "ipa": "",
   "russian": "",
@@ -5691,7 +8967,7 @@
   }
  },
  {
-  "id": "tt_272",
+  "id": "tt_428",
   "bashkir": "ручка",
   "ipa": "",
   "russian": "",
@@ -5712,7 +8988,7 @@
   }
  },
  {
-  "id": "tt_273",
+  "id": "tt_429",
   "bashkir": "такта",
   "ipa": "",
   "russian": "",
@@ -5733,7 +9009,7 @@
   }
  },
  {
-  "id": "tt_274",
+  "id": "tt_430",
   "bashkir": "кызык",
   "ipa": "",
   "russian": "",
@@ -5754,7 +9030,7 @@
   }
  },
  {
-  "id": "tt_275",
+  "id": "tt_431",
   "bashkir": "туган тел",
   "ipa": "",
   "russian": "",
@@ -5775,7 +9051,7 @@
   }
  },
  {
-  "id": "tt_276",
+  "id": "tt_432",
   "bashkir": "чит тел",
   "ipa": "",
   "russian": "",
@@ -5796,7 +9072,7 @@
   }
  },
  {
-  "id": "tt_277",
+  "id": "tt_433",
   "bashkir": "чит",
   "ipa": "",
   "russian": "",
@@ -5817,7 +9093,7 @@
   }
  },
  {
-  "id": "tt_278",
+  "id": "tt_434",
   "bashkir": "инглиз теле",
   "ipa": "",
   "russian": "",
@@ -5838,7 +9114,7 @@
   }
  },
  {
-  "id": "tt_279",
+  "id": "tt_435",
   "bashkir": "татар теле",
   "ipa": "",
   "russian": "",
@@ -5859,7 +9135,7 @@
   }
  },
  {
-  "id": "tt_280",
+  "id": "tt_436",
   "bashkir": "ризык",
   "ipa": "",
   "russian": "",
@@ -5880,7 +9156,7 @@
   }
  },
  {
-  "id": "tt_281",
+  "id": "tt_437",
   "bashkir": "ипи",
   "ipa": "",
   "russian": "",
@@ -5901,7 +9177,7 @@
   }
  },
  {
-  "id": "tt_282",
+  "id": "tt_438",
   "bashkir": "сыр",
   "ipa": "",
   "russian": "",
@@ -5922,7 +9198,7 @@
   }
  },
  {
-  "id": "tt_283",
+  "id": "tt_439",
   "bashkir": "тәмләткеч",
   "ipa": "",
   "russian": "",
@@ -5943,7 +9219,7 @@
   }
  },
  {
-  "id": "tt_284",
+  "id": "tt_440",
   "bashkir": "дөге",
   "ipa": "",
   "russian": "",
@@ -5964,7 +9240,7 @@
   }
  },
  {
-  "id": "tt_285",
+  "id": "tt_441",
   "bashkir": "макарон",
   "ipa": "",
   "russian": "",
@@ -5985,7 +9261,7 @@
   }
  },
  {
-  "id": "tt_286",
+  "id": "tt_442",
   "bashkir": "он",
   "ipa": "",
   "russian": "",
@@ -6006,7 +9282,7 @@
   }
  },
  {
-  "id": "tt_287",
+  "id": "tt_443",
   "bashkir": "каймак",
   "ipa": "",
   "russian": "",
@@ -6027,7 +9303,7 @@
   }
  },
  {
-  "id": "tt_288",
+  "id": "tt_444",
   "bashkir": "сыер",
   "ipa": "",
   "russian": "",
@@ -6048,7 +9324,7 @@
   }
  },
  {
-  "id": "tt_289",
+  "id": "tt_445",
   "bashkir": "сарык",
   "ipa": "",
   "russian": "",
@@ -6069,7 +9345,7 @@
   }
  },
  {
-  "id": "tt_290",
+  "id": "tt_446",
   "bashkir": "дуңгыз",
   "ipa": "",
   "russian": "",
@@ -6090,7 +9366,7 @@
   }
  },
  {
-  "id": "tt_291",
+  "id": "tt_447",
   "bashkir": "тавык",
   "ipa": "",
   "russian": "",
@@ -6111,7 +9387,7 @@
   }
  },
  {
-  "id": "tt_292",
+  "id": "tt_448",
   "bashkir": "күркә",
   "ipa": "",
   "russian": "",
@@ -6132,7 +9408,7 @@
   }
  },
  {
-  "id": "tt_293",
+  "id": "tt_449",
   "bashkir": "балык",
   "ipa": "",
   "russian": "",
@@ -6153,7 +9429,7 @@
   }
  },
  {
-  "id": "tt_294",
+  "id": "tt_450",
   "bashkir": "яшелчә",
   "ipa": "",
   "russian": "",
@@ -6174,7 +9450,7 @@
   }
  },
  {
-  "id": "tt_295",
+  "id": "tt_451",
   "bashkir": "суган",
   "ipa": "",
   "russian": "",
@@ -6195,7 +9471,7 @@
   }
  },
  {
-  "id": "tt_296",
+  "id": "tt_452",
   "bashkir": "кишер",
   "ipa": "",
   "russian": "",
@@ -6216,7 +9492,7 @@
   }
  },
  {
-  "id": "tt_297",
+  "id": "tt_453",
   "bashkir": "кәбестә",
   "ipa": "",
   "russian": "",
@@ -6237,7 +9513,7 @@
   }
  },
  {
-  "id": "tt_298",
+  "id": "tt_454",
   "bashkir": "кыяр",
   "ipa": "",
   "russian": "",
@@ -6258,7 +9534,7 @@
   }
  },
  {
-  "id": "tt_299",
+  "id": "tt_455",
   "bashkir": "помидор",
   "ipa": "",
   "russian": "",
@@ -6279,7 +9555,7 @@
   }
  },
  {
-  "id": "tt_300",
+  "id": "tt_456",
   "bashkir": "борыч",
   "ipa": "",
   "russian": "",
@@ -6300,7 +9576,7 @@
   }
  },
  {
-  "id": "tt_301",
+  "id": "tt_457",
   "bashkir": "сарымсак",
   "ipa": "",
   "russian": "",
@@ -6321,7 +9597,7 @@
   }
  },
  {
-  "id": "tt_302",
+  "id": "tt_458",
   "bashkir": "җиләк-җимеш",
   "ipa": "",
   "russian": "",
@@ -6342,7 +9618,7 @@
   }
  },
  {
-  "id": "tt_303",
+  "id": "tt_459",
   "bashkir": "җиләк",
   "ipa": "",
   "russian": "",
@@ -6363,7 +9639,7 @@
   }
  },
  {
-  "id": "tt_304",
+  "id": "tt_460",
   "bashkir": "әфлисун",
   "ipa": "",
   "russian": "",
@@ -6384,7 +9660,7 @@
   }
  },
  {
-  "id": "tt_305",
+  "id": "tt_461",
   "bashkir": "карбыз",
   "ipa": "",
   "russian": "",
@@ -6405,7 +9681,7 @@
   }
  },
  {
-  "id": "tt_306",
+  "id": "tt_462",
   "bashkir": "кавын",
   "ipa": "",
   "russian": "",
@@ -6426,7 +9702,7 @@
   }
  },
  {
-  "id": "tt_307",
+  "id": "tt_463",
   "bashkir": "йөзем",
   "ipa": "",
   "russian": "",
@@ -6447,7 +9723,7 @@
   }
  },
  {
-  "id": "tt_308",
+  "id": "tt_464",
   "bashkir": "банан",
   "ipa": "",
   "russian": "",
@@ -6468,7 +9744,7 @@
   }
  },
  {
-  "id": "tt_309",
+  "id": "tt_465",
   "bashkir": "лимон",
   "ipa": "",
   "russian": "",
@@ -6489,7 +9765,7 @@
   }
  },
  {
-  "id": "tt_310",
+  "id": "tt_466",
   "bashkir": "эчемлек",
   "ipa": "",
   "russian": "",
@@ -6510,7 +9786,7 @@
   }
  },
  {
-  "id": "tt_311",
+  "id": "tt_467",
   "bashkir": "кофе",
   "ipa": "",
   "russian": "",
@@ -6531,7 +9807,7 @@
   }
  },
  {
-  "id": "tt_312",
+  "id": "tt_468",
   "bashkir": "сок",
   "ipa": "",
   "russian": "",
@@ -6552,7 +9828,7 @@
   }
  },
  {
-  "id": "tt_313",
+  "id": "tt_469",
   "bashkir": "газлы су",
   "ipa": "",
   "russian": "",
@@ -6573,7 +9849,7 @@
   }
  },
  {
-  "id": "tt_314",
+  "id": "tt_470",
   "bashkir": "кашык",
   "ipa": "",
   "russian": "",
@@ -6594,7 +9870,7 @@
   }
  },
  {
-  "id": "tt_315",
+  "id": "tt_471",
   "bashkir": "пычак",
   "ipa": "",
   "russian": "",
@@ -6615,7 +9891,7 @@
   }
  },
  {
-  "id": "tt_316",
+  "id": "tt_472",
   "bashkir": "чәнечке",
   "ipa": "",
   "russian": "",
@@ -6636,7 +9912,7 @@
   }
  },
  {
-  "id": "tt_317",
+  "id": "tt_473",
   "bashkir": "тәлинкә",
   "ipa": "",
   "russian": "",
@@ -6657,7 +9933,7 @@
   }
  },
  {
-  "id": "tt_318",
+  "id": "tt_474",
   "bashkir": "чынаяк",
   "ipa": "",
   "russian": "",
@@ -6678,7 +9954,7 @@
   }
  },
  {
-  "id": "tt_319",
+  "id": "tt_475",
   "bashkir": "тозлы",
   "ipa": "",
   "russian": "",
@@ -6699,7 +9975,7 @@
   }
  },
  {
-  "id": "tt_320",
+  "id": "tt_476",
   "bashkir": "баллы",
   "ipa": "",
   "russian": "",
@@ -6720,7 +9996,7 @@
   }
  },
  {
-  "id": "tt_321",
+  "id": "tt_477",
   "bashkir": "ачы",
   "ipa": "",
   "russian": "",
@@ -6741,7 +10017,7 @@
   }
  },
  {
-  "id": "tt_322",
+  "id": "tt_478",
   "bashkir": "әче",
   "ipa": "",
   "russian": "",
@@ -6762,7 +10038,7 @@
   }
  },
  {
-  "id": "tt_323",
+  "id": "tt_479",
   "bashkir": "кием",
   "ipa": "",
   "russian": "",
@@ -6783,7 +10059,7 @@
   }
  },
  {
-  "id": "tt_324",
+  "id": "tt_480",
   "bashkir": "чалбар",
   "ipa": "",
   "russian": "",
@@ -6804,7 +10080,7 @@
   }
  },
  {
-  "id": "tt_325",
+  "id": "tt_481",
   "bashkir": "итәк",
   "ipa": "",
   "russian": "",
@@ -6825,7 +10101,7 @@
   }
  },
  {
-  "id": "tt_326",
+  "id": "tt_482",
   "bashkir": "кофта",
   "ipa": "",
   "russian": "",
@@ -6846,7 +10122,7 @@
   }
  },
  {
-  "id": "tt_327",
+  "id": "tt_483",
   "bashkir": "футболка",
   "ipa": "",
   "russian": "",
@@ -6867,7 +10143,7 @@
   }
  },
  {
-  "id": "tt_328",
+  "id": "tt_484",
   "bashkir": "шорты",
   "ipa": "",
   "russian": "",
@@ -6888,7 +10164,7 @@
   }
  },
  {
-  "id": "tt_329",
+  "id": "tt_485",
   "bashkir": "куртка",
   "ipa": "",
   "russian": "",
@@ -6909,7 +10185,7 @@
   }
  },
  {
-  "id": "tt_330",
+  "id": "tt_486",
   "bashkir": "пальто",
   "ipa": "",
   "russian": "",
@@ -6930,7 +10206,7 @@
   }
  },
  {
-  "id": "tt_331",
+  "id": "tt_487",
   "bashkir": "тун",
   "ipa": "",
   "russian": "",
@@ -6951,7 +10227,7 @@
   }
  },
  {
-  "id": "tt_332",
+  "id": "tt_488",
   "bashkir": "оек",
   "ipa": "",
   "russian": "",
@@ -6972,7 +10248,7 @@
   }
  },
  {
-  "id": "tt_333",
+  "id": "tt_489",
   "bashkir": "бияләй",
   "ipa": "",
   "russian": "",
@@ -6993,7 +10269,7 @@
   }
  },
  {
-  "id": "tt_334",
+  "id": "tt_490",
   "bashkir": "шарф",
   "ipa": "",
   "russian": "",
@@ -7014,7 +10290,7 @@
   }
  },
  {
-  "id": "tt_335",
+  "id": "tt_491",
   "bashkir": "бүрек",
   "ipa": "",
   "russian": "",
@@ -7035,7 +10311,7 @@
   }
  },
  {
-  "id": "tt_336",
+  "id": "tt_492",
   "bashkir": "шапка",
   "ipa": "",
   "russian": "",
@@ -7056,7 +10332,7 @@
   }
  },
  {
-  "id": "tt_337",
+  "id": "tt_493",
   "bashkir": "яулык",
   "ipa": "",
   "russian": "",
@@ -7077,7 +10353,7 @@
   }
  },
  {
-  "id": "tt_338",
+  "id": "tt_494",
   "bashkir": "туфли",
   "ipa": "",
   "russian": "",
@@ -7098,7 +10374,7 @@
   }
  },
  {
-  "id": "tt_339",
+  "id": "tt_495",
   "bashkir": "сандали",
   "ipa": "",
   "russian": "",
@@ -7119,7 +10395,7 @@
   }
  },
  {
-  "id": "tt_340",
+  "id": "tt_496",
   "bashkir": "итек",
   "ipa": "",
   "russian": "",
@@ -7140,7 +10416,7 @@
   }
  },
  {
-  "id": "tt_341",
+  "id": "tt_497",
   "bashkir": "уңайлы",
   "ipa": "",
   "russian": "",
@@ -7161,7 +10437,7 @@
   }
  },
  {
-  "id": "tt_342",
+  "id": "tt_498",
   "bashkir": "уңайсыз",
   "ipa": "",
   "russian": "",
@@ -7182,7 +10458,7 @@
   }
  },
  {
-  "id": "tt_343",
+  "id": "tt_499",
   "bashkir": "килешле",
   "ipa": "",
   "russian": "",
@@ -7203,7 +10479,7 @@
   }
  },
  {
-  "id": "tt_344",
+  "id": "tt_500",
   "bashkir": "килешсез",
   "ipa": "",
   "russian": "",
@@ -7224,7 +10500,7 @@
   }
  },
  {
-  "id": "tt_345",
+  "id": "tt_501",
   "bashkir": "зәвыклы",
   "ipa": "",
   "russian": "",
@@ -7245,7 +10521,7 @@
   }
  },
  {
-  "id": "tt_346",
+  "id": "tt_502",
   "bashkir": "зәвыксыз",
   "ipa": "",
   "russian": "",
@@ -7266,7 +10542,7 @@
   }
  },
  {
-  "id": "tt_347",
+  "id": "tt_503",
   "bashkir": "җәйге",
   "ipa": "",
   "russian": "",
@@ -7287,7 +10563,7 @@
   }
  },
  {
-  "id": "tt_348",
+  "id": "tt_504",
   "bashkir": "кышкы",
   "ipa": "",
   "russian": "",
@@ -7308,7 +10584,7 @@
   }
  },
  {
-  "id": "tt_349",
+  "id": "tt_505",
   "bashkir": "язгы",
   "ipa": "",
   "russian": "",
@@ -7329,7 +10605,7 @@
   }
  },
  {
-  "id": "tt_350",
+  "id": "tt_506",
   "bashkir": "көзге",
   "ipa": "",
   "russian": "",
@@ -7350,7 +10626,7 @@
   }
  },
  {
-  "id": "tt_351",
+  "id": "tt_507",
   "bashkir": "төс",
   "ipa": "",
   "russian": "",
@@ -7371,7 +10647,7 @@
   }
  },
  {
-  "id": "tt_352",
+  "id": "tt_508",
   "bashkir": "ачык",
   "ipa": "",
   "russian": "",
@@ -7392,7 +10668,7 @@
   }
  },
  {
-  "id": "tt_353",
+  "id": "tt_509",
   "bashkir": "караңгы",
   "ipa": "",
   "russian": "",
@@ -7413,7 +10689,7 @@
   }
  },
  {
-  "id": "tt_354",
+  "id": "tt_510",
   "bashkir": "зәңгәрсу",
   "ipa": "",
   "russian": "",
@@ -7434,7 +10710,7 @@
   }
  },
  {
-  "id": "tt_355",
+  "id": "tt_511",
   "bashkir": "көрән",
   "ipa": "",
   "russian": "",
@@ -7455,7 +10731,7 @@
   }
  },
  {
-  "id": "tt_356",
+  "id": "tt_512",
   "bashkir": "алсу",
   "ipa": "",
   "russian": "",
@@ -7476,7 +10752,7 @@
   }
  },
  {
-  "id": "tt_357",
+  "id": "tt_513",
   "bashkir": "соры",
   "ipa": "",
   "russian": "",
@@ -7497,7 +10773,7 @@
   }
  },
  {
-  "id": "tt_358",
+  "id": "tt_514",
   "bashkir": "шәмәхә",
   "ipa": "",
   "russian": "",
@@ -7518,7 +10794,7 @@
   }
  },
  {
-  "id": "tt_359",
+  "id": "tt_515",
   "bashkir": "кендек",
   "ipa": "",
   "russian": "",
@@ -7539,7 +10815,7 @@
   }
  },
  {
-  "id": "tt_360",
+  "id": "tt_516",
   "bashkir": "күкрәк",
   "ipa": "",
   "russian": "",
@@ -7560,7 +10836,7 @@
   }
  },
  {
-  "id": "tt_361",
+  "id": "tt_517",
   "bashkir": "сакал",
   "ipa": "",
   "russian": "",
@@ -7581,7 +10857,7 @@
   }
  },
  {
-  "id": "tt_362",
+  "id": "tt_518",
   "bashkir": "мыек",
   "ipa": "",
   "russian": "",
@@ -7602,7 +10878,7 @@
   }
  },
  {
-  "id": "tt_363",
+  "id": "tt_519",
   "bashkir": "буй",
   "ipa": "",
   "russian": "",
@@ -7623,7 +10899,7 @@
   }
  },
  {
-  "id": "tt_364",
+  "id": "tt_520",
   "bashkir": "уртача",
   "ipa": "",
   "russian": "",
@@ -7644,7 +10920,7 @@
   }
  },
  {
-  "id": "tt_365",
+  "id": "tt_521",
   "bashkir": "нечкә",
   "ipa": "",
   "russian": "",
@@ -7665,7 +10941,7 @@
   }
  },
  {
-  "id": "tt_366",
+  "id": "tt_522",
   "bashkir": "калын",
   "ipa": "",
   "russian": "",
@@ -7686,7 +10962,7 @@
   }
  },
  {
-  "id": "tt_367",
+  "id": "tt_523",
   "bashkir": "бөдрә",
   "ipa": "",
   "russian": "",
@@ -7707,7 +10983,7 @@
   }
  },
  {
-  "id": "tt_368",
+  "id": "tt_524",
   "bashkir": "дулкынлы",
   "ipa": "",
   "russian": "",
@@ -7728,7 +11004,7 @@
   }
  },
  {
-  "id": "tt_369",
+  "id": "tt_525",
   "bashkir": "җирән",
   "ipa": "",
   "russian": "",
@@ -7749,7 +11025,7 @@
   }
  },
  {
-  "id": "tt_370",
+  "id": "tt_526",
   "bashkir": "сакаллы",
   "ipa": "",
   "russian": "",
@@ -7770,7 +11046,7 @@
   }
  },
  {
-  "id": "tt_371",
+  "id": "tt_527",
   "bashkir": "мыеклы",
   "ipa": "",
   "russian": "",
@@ -7791,7 +11067,7 @@
   }
  },
  {
-  "id": "tt_372",
+  "id": "tt_528",
   "bashkir": "хәл",
   "ipa": "",
   "russian": "",
@@ -7812,7 +11088,7 @@
   }
  },
  {
-  "id": "tt_373",
+  "id": "tt_529",
   "bashkir": "риза",
   "ipa": "",
   "russian": "",
@@ -7833,7 +11109,7 @@
   }
  },
  {
-  "id": "tt_374",
+  "id": "tt_530",
   "bashkir": "каршы",
   "ipa": "",
   "russian": "",
@@ -7854,7 +11130,7 @@
   }
  },
  {
-  "id": "tt_375",
+  "id": "tt_531",
   "bashkir": "фикер",
   "ipa": "",
   "russian": "",
@@ -7875,7 +11151,7 @@
   }
  },
  {
-  "id": "tt_376",
+  "id": "tt_532",
   "bashkir": "әкрен",
   "ipa": "",
   "russian": "",
@@ -7896,7 +11172,7 @@
   }
  },
  {
-  "id": "tt_377",
+  "id": "tt_533",
   "bashkir": "мөмкин",
   "ipa": "",
   "russian": "",
@@ -7917,7 +11193,2128 @@
   }
  },
  {
-  "id": "tt_378",
+  "id": "tt_534",
+  "bashkir": "тәрҗемәче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "translator",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тәржемәсе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_535",
+  "bashkir": "сүз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "word",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һүҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_536",
+  "bashkir": "мәкаль",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "proverb",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәҡәл (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_537",
+  "bashkir": "аваз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "voice",
+  "memory_palace": {
+   "locus": "CivicPlaces",
+   "bird": "Civic places",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тауыш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Culture",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_538",
+  "bashkir": "уен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "game",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin уйын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_539",
+  "bashkir": "ярыш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "competition, contest",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ярыш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_540",
+  "bashkir": "җиңү",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "victory",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin еңеү (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_541",
+  "bashkir": "җиңүче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "winner",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin еңеүсе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_542",
+  "bashkir": "катнашучы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "participant",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡатнашыусы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_543",
+  "bashkir": "койма",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fence",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡойма (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_544",
+  "bashkir": "әфәнде",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mister, sir",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әфәнде (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_545",
+  "bashkir": "килен",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "man's daughter-in-law, woman's daughter-in-law",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin еңгә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_546",
+  "bashkir": "кияү",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "son-in-law, brother-in-law",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кейәү (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_547",
+  "bashkir": "баҗа",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "brother-in-law",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бажа (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_548",
+  "bashkir": "адрес",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "address",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin адрес (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_549",
+  "bashkir": "әңгәмә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "conversation, talk",
+  "memory_palace": {
+   "locus": "People",
+   "bird": "People",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әңгәмә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Family",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_550",
+  "bashkir": "шәп",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fast, quick",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin шәп (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_551",
+  "bashkir": "ялкау",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "lazy",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ялҡау (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_552",
+  "bashkir": "сак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "careful",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_553",
+  "bashkir": "тылсымчы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "magician",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тылсымсы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_554",
+  "bashkir": "ялгыш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "false, wrong",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яңылыш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_555",
+  "bashkir": "очраклы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "random",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin осраҡлы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_556",
+  "bashkir": "мәшгуль",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "busy",
+  "memory_palace": {
+   "locus": "Emotion",
+   "bird": "Emotion",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мәшғүл (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_557",
+  "bashkir": "сәнәгать",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "industry",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сәнәғәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_558",
+  "bashkir": "эшче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "worker",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin эшсе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_559",
+  "bashkir": "порт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "port, harbor",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin порт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_560",
+  "bashkir": "республика",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "republic",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin республика (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_561",
+  "bashkir": "тегермән",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "mill",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тирмән (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_562",
+  "bashkir": "күмер",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "coal",
+  "memory_palace": {
+   "locus": "CitiesWater",
+   "bird": "Cities & water",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin күмер (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Cities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_563",
+  "bashkir": "ияк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "chin",
+  "memory_palace": {
+   "locus": "Body",
+   "bird": "Body",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin эйәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Body",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_564",
+  "bashkir": "юлдаш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fellow traveler",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin юлдаш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_565",
+  "bashkir": "утыргыч",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "seat, chair",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ултырғыс (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_566",
+  "bashkir": "оч",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "end",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ос (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_567",
+  "bashkir": "урын",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "place",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin урын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_568",
+  "bashkir": "адым",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "step",
+  "memory_palace": {
+   "locus": "Direction",
+   "bird": "Direction",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҙым (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_569",
+  "bashkir": "тимерче",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "smith, blacksmith",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тимерсе (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_570",
+  "bashkir": "тимер",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "iron",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тимер (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_571",
+  "bashkir": "бау",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "rope, line",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бау (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_572",
+  "bashkir": "тишек",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hole",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тишек (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_573",
+  "bashkir": "уймак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "thimble",
+  "memory_palace": {
+   "locus": "Time",
+   "bird": "Time",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin уймаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_574",
+  "bashkir": "йокы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sleep, dream",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йоҡо (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_575",
+  "bashkir": "юрган",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "blanket",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin юрған (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_576",
+  "bashkir": "сабыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "patient",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сабыр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_577",
+  "bashkir": "бәбәй",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "baby",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бала (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_578",
+  "bashkir": "кан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "blood",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_579",
+  "bashkir": "бавыр",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "liver",
+  "memory_palace": {
+   "locus": "Health",
+   "bird": "Health",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin бауыр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Health",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_580",
+  "bashkir": "дулкын",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "wave",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тулҡын (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_581",
+  "bashkir": "аккош",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "swan, Cygnus spp",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҡҡош (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_582",
+  "bashkir": "акчарлак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "seagull",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҡсарлаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_583",
+  "bashkir": "көймә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "boat",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кәмә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_584",
+  "bashkir": "кармак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fishing rod",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡармаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_585",
+  "bashkir": "чуртан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pike",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin суртан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_586",
+  "bashkir": "каз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "goose",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡаҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_587",
+  "bashkir": "әтәч",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cock, rooster",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin әтәс (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_588",
+  "bashkir": "үгез",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bull",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin үгеҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_589",
+  "bashkir": "бозау",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "calf",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin быҙау (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_590",
+  "bashkir": "ишәк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "donkey, ass",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ишәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_591",
+  "bashkir": "кәҗә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "goat",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кәзә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_592",
+  "bashkir": "абзар",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "stable, barn",
+  "memory_palace": {
+   "locus": "Nature",
+   "bird": "Nature",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҙбар (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Nature",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_593",
+  "bashkir": "таң",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dawn, daybreak",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin таң (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_594",
+  "bashkir": "кояш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sun",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡояш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_595",
+  "bashkir": "чык",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "dew",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ысыҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_596",
+  "bashkir": "тустаган",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cup",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin туҫтаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_597",
+  "bashkir": "каеш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "belt",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 2,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡайыш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Daily life",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_598",
+  "bashkir": "фатир",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "apartment, flat",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin фатир (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_599",
+  "bashkir": "йорт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "house",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йорт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_600",
+  "bashkir": "чиләк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bucket",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin күнәк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_601",
+  "bashkir": "тотам",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bundle, bunch",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin шәлкем (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_602",
+  "bashkir": "почмак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "angle, a figure formed by two rays which start from a common point",
+  "memory_palace": {
+   "locus": "Family",
+   "bird": "Family",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin мөйөш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_603",
+  "bashkir": "серкә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "vinegar",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һеркә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_604",
+  "bashkir": "арпа",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "barley",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin арпа (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_605",
+  "bashkir": "җимеш",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "fruit",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin емеш (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_606",
+  "bashkir": "чия",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cherry, Prunus subg. Cerasus",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сейә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_607",
+  "bashkir": "алмагач",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "apple tree",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin алмағас (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_608",
+  "bashkir": "чөгендер",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "beetroot",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сөгөлдөр (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_609",
+  "bashkir": "азык",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "food",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin аҙыҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_610",
+  "bashkir": "күкәй",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "egg",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin күкәй (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_611",
+  "bashkir": "казан",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "cauldron",
+  "memory_palace": {
+   "locus": "UseCases",
+   "bird": "Use cases",
+   "station": 8,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡаҙан (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Food & home",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_612",
+  "bashkir": "ач",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "hungry",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ас (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_613",
+  "bashkir": "сасы",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "smelly, stinky",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һаҫыҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_614",
+  "bashkir": "әйрән",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "airan",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin айран (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_615",
+  "bashkir": "әйбәт",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "good, well",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin һәйбәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_616",
+  "bashkir": "яман",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "bad",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 3,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яман (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_617",
+  "bashkir": "яка",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "collar",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin яға (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_618",
+  "bashkir": "җиң",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sleeve",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ең (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_619",
+  "bashkir": "киез",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "felt",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 4,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кейеҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_620",
+  "bashkir": "чана",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "sledge",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сана (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_621",
+  "bashkir": "боз",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "ice",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 5,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin боҙ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_622",
+  "bashkir": "җеп",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "thread",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin еп (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_623",
+  "bashkir": "инә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "needle",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin энә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_624",
+  "bashkir": "билбау",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "belt, sash",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin билбау (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_625",
+  "bashkir": "кесә",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "pocket",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin кеҫә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_626",
+  "bashkir": "тар",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "narrow",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin тар (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_627",
+  "bashkir": "куе",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "thick, dense",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ҡуйы (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_628",
+  "bashkir": "күн",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "skin, leather",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin күн (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_629",
+  "bashkir": "йомшак",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "soft",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 6,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin йомшаҡ (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Clothing",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_630",
+  "bashkir": "буяу",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "color, paint",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin буяу (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_631",
+  "bashkir": "ал",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "scarlet",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin ал (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_632",
+  "bashkir": "сәнгать",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "art",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сәнғәт (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_633",
+  "bashkir": "чәчәк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "flower",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin сәскә (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_634",
+  "bashkir": "күбәләк",
+  "ipa": "",
+  "russian": "",
+  "pos": "noun",
+  "english": "butterfly",
+  "memory_palace": {
+   "locus": "Description",
+   "bird": "Description",
+   "station": 7,
+   "mnemonic": "Open word: Wiktionary (kaikki) gloss, checked against its Bashkir twin күбәләк (Apertium tat-bak)."
+  },
+  "cultural_context": {
+   "ocm_codes": [],
+   "significance": "Qualities",
+   "sources": [
+    "Tatar Vault"
+   ]
+  }
+ },
+ {
+  "id": "tt_635",
   "bashkir": "соңару",
   "ipa": "",
   "russian": "",
@@ -7938,7 +13335,7 @@
   }
  },
  {
-  "id": "tt_379",
+  "id": "tt_636",
   "bashkir": "калдыру",
   "ipa": "",
   "russian": "",
@@ -7959,7 +13356,7 @@
   }
  },
  {
-  "id": "tt_380",
+  "id": "tt_637",
   "bashkir": "үпкәләү",
   "ipa": "",
   "russian": "",
@@ -7980,7 +13377,7 @@
   }
  },
  {
-  "id": "tt_381",
+  "id": "tt_638",
   "bashkir": "каушау",
   "ipa": "",
   "russian": "",
@@ -8001,7 +13398,7 @@
   }
  },
  {
-  "id": "tt_382",
+  "id": "tt_639",
   "bashkir": "тору",
   "ipa": "",
   "russian": "",
@@ -8022,7 +13419,7 @@
   }
  },
  {
-  "id": "tt_383",
+  "id": "tt_640",
   "bashkir": "булдыру",
   "ipa": "",
   "russian": "",
@@ -8043,7 +13440,7 @@
   }
  },
  {
-  "id": "tt_384",
+  "id": "tt_641",
   "bashkir": "аңлау",
   "ipa": "",
   "russian": "",
@@ -8064,7 +13461,7 @@
   }
  },
  {
-  "id": "tt_385",
+  "id": "tt_642",
   "bashkir": "аңлату",
   "ipa": "",
   "russian": "",
@@ -8085,7 +13482,7 @@
   }
  },
  {
-  "id": "tt_386",
+  "id": "tt_643",
   "bashkir": "яту",
   "ipa": "",
   "russian": "",
@@ -8106,7 +13503,7 @@
   }
  },
  {
-  "id": "tt_387",
+  "id": "tt_644",
   "bashkir": "авыру",
   "ipa": "",
   "russian": "",
@@ -8127,7 +13524,7 @@
   }
  },
  {
-  "id": "tt_388",
+  "id": "tt_645",
   "bashkir": "авырту",
   "ipa": "",
   "russian": "",
@@ -8148,7 +13545,7 @@
   }
  },
  {
-  "id": "tt_389",
+  "id": "tt_646",
   "bashkir": "күрү",
   "ipa": "",
   "russian": "",
@@ -8169,7 +13566,7 @@
   }
  },
  {
-  "id": "tt_390",
+  "id": "tt_647",
   "bashkir": "күчену",
   "ipa": "",
   "russian": "",
@@ -8190,7 +13587,7 @@
   }
  },
  {
-  "id": "tt_391",
+  "id": "tt_648",
   "bashkir": "яшәү",
   "ipa": "",
   "russian": "",
@@ -8211,7 +13608,7 @@
   }
  },
  {
-  "id": "tt_392",
+  "id": "tt_649",
   "bashkir": "ярау",
   "ipa": "",
   "russian": "",
@@ -8232,7 +13629,7 @@
   }
  },
  {
-  "id": "tt_393",
+  "id": "tt_650",
   "bashkir": "теләү",
   "ipa": "",
   "russian": "",
@@ -8253,7 +13650,7 @@
   }
  },
  {
-  "id": "tt_394",
+  "id": "tt_651",
   "bashkir": "оныту",
   "ipa": "",
   "russian": "",
@@ -8274,7 +13671,7 @@
   }
  },
  {
-  "id": "tt_395",
+  "id": "tt_652",
   "bashkir": "утыру",
   "ipa": "",
   "russian": "",
@@ -8295,7 +13692,7 @@
   }
  },
  {
-  "id": "tt_396",
+  "id": "tt_653",
   "bashkir": "язу",
   "ipa": "",
   "russian": "",
@@ -8316,7 +13713,7 @@
   }
  },
  {
-  "id": "tt_397",
+  "id": "tt_654",
   "bashkir": "әйтү",
   "ipa": "",
   "russian": "",
@@ -8337,7 +13734,7 @@
   }
  },
  {
-  "id": "tt_398",
+  "id": "tt_655",
   "bashkir": "уйлау",
   "ipa": "",
   "russian": "",
@@ -8358,7 +13755,7 @@
   }
  },
  {
-  "id": "tt_399",
+  "id": "tt_656",
   "bashkir": "хәтерләү",
   "ipa": "",
   "russian": "",
@@ -8379,7 +13776,7 @@
   }
  },
  {
-  "id": "tt_400",
+  "id": "tt_657",
   "bashkir": "карау",
   "ipa": "",
   "russian": "",
@@ -8400,7 +13797,7 @@
   }
  },
  {
-  "id": "tt_401",
+  "id": "tt_658",
   "bashkir": "ишетү",
   "ipa": "",
   "russian": "",
@@ -8421,7 +13818,7 @@
   }
  },
  {
-  "id": "tt_402",
+  "id": "tt_659",
   "bashkir": "сизү",
   "ipa": "",
   "russian": "",
@@ -8442,7 +13839,7 @@
   }
  },
  {
-  "id": "tt_403",
+  "id": "tt_660",
   "bashkir": "табу",
   "ipa": "",
   "russian": "",
@@ -8463,7 +13860,7 @@
   }
  },
  {
-  "id": "tt_404",
+  "id": "tt_661",
   "bashkir": "эзләү",
   "ipa": "",
   "russian": "",
@@ -8484,7 +13881,7 @@
   }
  },
  {
-  "id": "tt_405",
+  "id": "tt_662",
   "bashkir": "уяну",
   "ipa": "",
   "russian": "",
@@ -8505,7 +13902,7 @@
   }
  },
  {
-  "id": "tt_406",
+  "id": "tt_663",
   "bashkir": "кию",
   "ipa": "",
   "russian": "",
@@ -8526,7 +13923,7 @@
   }
  },
  {
-  "id": "tt_407",
+  "id": "tt_664",
   "bashkir": "юу",
   "ipa": "",
   "russian": "",
@@ -8547,7 +13944,7 @@
   }
  },
  {
-  "id": "tt_408",
+  "id": "tt_665",
   "bashkir": "пешерү",
   "ipa": "",
   "russian": "",
@@ -8568,7 +13965,7 @@
   }
  },
  {
-  "id": "tt_409",
+  "id": "tt_666",
   "bashkir": "башлау",
   "ipa": "",
   "russian": "",
@@ -8589,7 +13986,7 @@
   }
  },
  {
-  "id": "tt_410",
+  "id": "tt_667",
   "bashkir": "бетерү",
   "ipa": "",
   "russian": "",
@@ -8610,7 +14007,7 @@
   }
  },
  {
-  "id": "tt_411",
+  "id": "tt_668",
   "bashkir": "бетү",
   "ipa": "",
   "russian": "",
@@ -8631,7 +14028,7 @@
   }
  },
  {
-  "id": "tt_412",
+  "id": "tt_669",
   "bashkir": "туктау",
   "ipa": "",
   "russian": "",
@@ -8652,7 +14049,7 @@
   }
  },
  {
-  "id": "tt_413",
+  "id": "tt_670",
   "bashkir": "туктату",
   "ipa": "",
   "russian": "",
@@ -8673,7 +14070,7 @@
   }
  },
  {
-  "id": "tt_414",
+  "id": "tt_671",
   "bashkir": "көтү",
   "ipa": "",
   "russian": "",
@@ -8694,7 +14091,7 @@
   }
  },
  {
-  "id": "tt_415",
+  "id": "tt_672",
   "bashkir": "көлү",
   "ipa": "",
   "russian": "",
@@ -8715,7 +14112,7 @@
   }
  },
  {
-  "id": "tt_416",
+  "id": "tt_673",
   "bashkir": "елау",
   "ipa": "",
   "russian": "",
@@ -8736,7 +14133,7 @@
   }
  },
  {
-  "id": "tt_417",
+  "id": "tt_674",
   "bashkir": "елмаю",
   "ipa": "",
   "russian": "",
@@ -8757,7 +14154,7 @@
   }
  },
  {
-  "id": "tt_418",
+  "id": "tt_675",
   "bashkir": "шатлану",
   "ipa": "",
   "russian": "",
@@ -8778,7 +14175,7 @@
   }
  },
  {
-  "id": "tt_419",
+  "id": "tt_676",
   "bashkir": "курку",
   "ipa": "",
   "russian": "",
@@ -8799,7 +14196,7 @@
   }
  },
  {
-  "id": "tt_420",
+  "id": "tt_677",
   "bashkir": "сөю",
   "ipa": "",
   "russian": "",
@@ -8820,7 +14217,7 @@
   }
  },
  {
-  "id": "tt_421",
+  "id": "tt_678",
   "bashkir": "сөйләү",
   "ipa": "",
   "russian": "",
@@ -8841,7 +14238,7 @@
   }
  },
  {
-  "id": "tt_422",
+  "id": "tt_679",
   "bashkir": "ясау",
   "ipa": "",
   "russian": "",
@@ -8862,7 +14259,7 @@
   }
  },
  {
-  "id": "tt_423",
+  "id": "tt_680",
   "bashkir": "кую",
   "ipa": "",
   "russian": "",
@@ -8883,7 +14280,7 @@
   }
  },
  {
-  "id": "tt_424",
+  "id": "tt_681",
   "bashkir": "йөгерү",
   "ipa": "",
   "russian": "",
@@ -8904,7 +14301,7 @@
   }
  },
  {
-  "id": "tt_425",
+  "id": "tt_682",
   "bashkir": "чабу",
   "ipa": "",
   "russian": "",
@@ -8925,7 +14322,7 @@
   }
  },
  {
-  "id": "tt_426",
+  "id": "tt_683",
   "bashkir": "очу",
   "ipa": "",
   "russian": "",
@@ -8946,7 +14343,7 @@
   }
  },
  {
-  "id": "tt_427",
+  "id": "tt_684",
   "bashkir": "йөзү",
   "ipa": "",
   "russian": "",
@@ -8967,7 +14364,7 @@
   }
  },
  {
-  "id": "tt_428",
+  "id": "tt_685",
   "bashkir": "сикерү",
   "ipa": "",
   "russian": "",
@@ -8988,7 +14385,7 @@
   }
  },
  {
-  "id": "tt_429",
+  "id": "tt_686",
   "bashkir": "чыгу",
   "ipa": "",
   "russian": "",
@@ -9009,7 +14406,7 @@
   }
  },
  {
-  "id": "tt_430",
+  "id": "tt_687",
   "bashkir": "менү",
   "ipa": "",
   "russian": "",
@@ -9030,7 +14427,7 @@
   }
  },
  {
-  "id": "tt_431",
+  "id": "tt_688",
   "bashkir": "төшү",
   "ipa": "",
   "russian": "",
@@ -9051,7 +14448,7 @@
   }
  },
  {
-  "id": "tt_432",
+  "id": "tt_689",
   "bashkir": "танышу",
   "ipa": "",
   "russian": "",
@@ -9072,7 +14469,7 @@
   }
  },
  {
-  "id": "tt_433",
+  "id": "tt_690",
   "bashkir": "исәнләшү",
   "ipa": "",
   "russian": "",
@@ -9093,7 +14490,7 @@
   }
  },
  {
-  "id": "tt_434",
+  "id": "tt_691",
   "bashkir": "саубуллашу",
   "ipa": "",
   "russian": "",
@@ -9114,7 +14511,7 @@
   }
  },
  {
-  "id": "tt_435",
+  "id": "tt_692",
   "bashkir": "уйнау",
   "ipa": "",
   "russian": "",
@@ -9135,7 +14532,7 @@
   }
  },
  {
-  "id": "tt_436",
+  "id": "tt_693",
   "bashkir": "җибәрү",
   "ipa": "",
   "russian": "",
@@ -9156,7 +14553,7 @@
   }
  },
  {
-  "id": "tt_437",
+  "id": "tt_694",
   "bashkir": "йоклап китү",
   "ipa": "",
   "russian": "",
@@ -9177,7 +14574,7 @@
   }
  },
  {
-  "id": "tt_438",
+  "id": "tt_695",
   "bashkir": "уянып китү",
   "ipa": "",
   "russian": "",
@@ -9198,7 +14595,7 @@
   }
  },
  {
-  "id": "tt_439",
+  "id": "tt_696",
   "bashkir": "чыгып китү",
   "ipa": "",
   "russian": "",
@@ -9219,7 +14616,7 @@
   }
  },
  {
-  "id": "tt_440",
+  "id": "tt_697",
   "bashkir": "кереп килү",
   "ipa": "",
   "russian": "",
@@ -9240,7 +14637,7 @@
   }
  },
  {
-  "id": "tt_441",
+  "id": "tt_698",
   "bashkir": "барып килү",
   "ipa": "",
   "russian": "",
@@ -9261,7 +14658,7 @@
   }
  },
  {
-  "id": "tt_442",
+  "id": "tt_699",
   "bashkir": "алып килү",
   "ipa": "",
   "russian": "",
@@ -9282,7 +14679,7 @@
   }
  },
  {
-  "id": "tt_443",
+  "id": "tt_700",
   "bashkir": "алып бару",
   "ipa": "",
   "russian": "",
@@ -9303,7 +14700,7 @@
   }
  },
  {
-  "id": "tt_444",
+  "id": "tt_701",
   "bashkir": "алып китү",
   "ipa": "",
   "russian": "",
@@ -9324,7 +14721,7 @@
   }
  },
  {
-  "id": "tt_445",
+  "id": "tt_702",
   "bashkir": "көлеп җибәрү",
   "ipa": "",
   "russian": "",
@@ -9345,7 +14742,7 @@
   }
  },
  {
-  "id": "tt_446",
+  "id": "tt_703",
   "bashkir": "елап җибәрү",
   "ipa": "",
   "russian": "",
@@ -9366,7 +14763,7 @@
   }
  },
  {
-  "id": "tt_447",
+  "id": "tt_704",
   "bashkir": "башлап җибәрү",
   "ipa": "",
   "russian": "",
@@ -9387,7 +14784,7 @@
   }
  },
  {
-  "id": "tt_448",
+  "id": "tt_705",
   "bashkir": "укып бетерү",
   "ipa": "",
   "russian": "",
@@ -9408,7 +14805,7 @@
   }
  },
  {
-  "id": "tt_449",
+  "id": "tt_706",
   "bashkir": "эшләп бетерү",
   "ipa": "",
   "russian": "",
@@ -9429,7 +14826,7 @@
   }
  },
  {
-  "id": "tt_450",
+  "id": "tt_707",
   "bashkir": "язып кую",
   "ipa": "",
   "russian": "",
@@ -9450,7 +14847,7 @@
   }
  },
  {
-  "id": "tt_451",
+  "id": "tt_708",
   "bashkir": "ашап алу",
   "ipa": "",
   "russian": "",
@@ -9471,7 +14868,7 @@
   }
  },
  {
-  "id": "tt_452",
+  "id": "tt_709",
   "bashkir": "укып утыру",
   "ipa": "",
   "russian": "",
@@ -9492,7 +14889,7 @@
   }
  },
  {
-  "id": "tt_453",
+  "id": "tt_710",
   "bashkir": "көтеп тору",
   "ipa": "",
   "russian": "",
@@ -9513,7 +14910,7 @@
   }
  },
  {
-  "id": "tt_454",
+  "id": "tt_711",
   "bashkir": "карап тору",
   "ipa": "",
   "russian": "",
@@ -9534,7 +14931,7 @@
   }
  },
  {
-  "id": "tt_455",
+  "id": "tt_712",
   "bashkir": "уйлап табу",
   "ipa": "",
   "russian": "",
@@ -9555,7 +14952,7 @@
   }
  },
  {
-  "id": "tt_456",
+  "id": "tt_713",
   "bashkir": "ял итү",
   "ipa": "",
   "russian": "",
@@ -9576,7 +14973,7 @@
   }
  },
  {
-  "id": "tt_457",
+  "id": "tt_714",
   "bashkir": "ярдәм итү",
   "ipa": "",
   "russian": "",
@@ -9597,7 +14994,7 @@
   }
  },
  {
-  "id": "tt_458",
+  "id": "tt_715",
   "bashkir": "сәяхәт итү",
   "ipa": "",
   "russian": "",
@@ -9618,7 +15015,7 @@
   }
  },
  {
-  "id": "tt_459",
+  "id": "tt_716",
   "bashkir": "тәрҗемә итү",
   "ipa": "",
   "russian": "",
@@ -9639,7 +15036,7 @@
   }
  },
  {
-  "id": "tt_460",
+  "id": "tt_717",
   "bashkir": "дәвам итү",
   "ipa": "",
   "russian": "",
@@ -9660,7 +15057,7 @@
   }
  },
  {
-  "id": "tt_461",
+  "id": "tt_718",
   "bashkir": "рәхмәт әйтү",
   "ipa": "",
   "russian": "",
@@ -9681,7 +15078,7 @@
   }
  },
  {
-  "id": "tt_462",
+  "id": "tt_719",
   "bashkir": "кул бирү",
   "ipa": "",
   "russian": "",
@@ -9702,7 +15099,7 @@
   }
  },
  {
-  "id": "tt_463",
+  "id": "tt_720",
   "bashkir": "сатып алу",
   "ipa": "",
   "russian": "",
@@ -9723,7 +15120,7 @@
   }
  },
  {
-  "id": "tt_464",
+  "id": "tt_721",
   "bashkir": "аш пешерү",
   "ipa": "",
   "russian": "",
@@ -9744,7 +15141,7 @@
   }
  },
  {
-  "id": "tt_465",
+  "id": "tt_722",
   "bashkir": "йокларга яту",
   "ipa": "",
   "russian": "",
@@ -9765,7 +15162,7 @@
   }
  },
  {
-  "id": "tt_466",
+  "id": "tt_723",
   "bashkir": "ашарга утыру",
   "ipa": "",
   "russian": "",
@@ -9786,7 +15183,7 @@
   }
  },
  {
-  "id": "tt_467",
+  "id": "tt_724",
   "bashkir": "кайту",
   "ipa": "",
   "russian": "",
@@ -9807,7 +15204,7 @@
   }
  },
  {
-  "id": "tt_468",
+  "id": "tt_725",
   "bashkir": "кыздыру",
   "ipa": "",
   "russian": "",
@@ -9828,7 +15225,7 @@
   }
  },
  {
-  "id": "tt_469",
+  "id": "tt_726",
   "bashkir": "кисү",
   "ipa": "",
   "russian": "",
@@ -9849,7 +15246,7 @@
   }
  },
  {
-  "id": "tt_470",
+  "id": "tt_727",
   "bashkir": "салу",
   "ipa": "",
   "russian": "",
@@ -9870,7 +15267,7 @@
   }
  },
  {
-  "id": "tt_471",
+  "id": "tt_728",
   "bashkir": "кушу",
   "ipa": "",
   "russian": "",
@@ -9891,7 +15288,7 @@
   }
  },
  {
-  "id": "tt_472",
+  "id": "tt_729",
   "bashkir": "болгату",
   "ipa": "",
   "russian": "",
@@ -9912,7 +15309,7 @@
   }
  },
  {
-  "id": "tt_473",
+  "id": "tt_730",
   "bashkir": "ашап карау",
   "ipa": "",
   "russian": "",
@@ -9933,7 +15330,7 @@
   }
  },
  {
-  "id": "tt_474",
+  "id": "tt_731",
   "bashkir": "дәвалау",
   "ipa": "",
   "russian": "",
@@ -9954,7 +15351,7 @@
   }
  },
  {
-  "id": "tt_475",
+  "id": "tt_732",
   "bashkir": "дәвалану",
   "ipa": "",
   "russian": "",
@@ -9975,7 +15372,7 @@
   }
  },
  {
-  "id": "tt_476",
+  "id": "tt_733",
   "bashkir": "борчылу",
   "ipa": "",
   "russian": "",
@@ -9996,7 +15393,7 @@
   }
  },
  {
-  "id": "tt_477",
+  "id": "tt_734",
   "bashkir": "килешү",
   "ipa": "",
   "russian": "",
@@ -10017,7 +15414,7 @@
   }
  },
  {
-  "id": "tt_478",
+  "id": "tt_735",
   "bashkir": "кабатлау",
   "ipa": "",
   "russian": "",
@@ -10038,7 +15435,7 @@
   }
  },
  {
-  "id": "tt_expr_479",
+  "id": "tt_expr_736",
   "bashkir": "мени",
   "ipa": "",
   "russian": "",
@@ -10059,7 +15456,7 @@
   }
  },
  {
-  "id": "tt_expr_480",
+  "id": "tt_expr_737",
   "bashkir": "түгел",
   "ipa": "",
   "russian": "",
@@ -10080,7 +15477,7 @@
   }
  },
  {
-  "id": "tt_expr_481",
+  "id": "tt_expr_738",
   "bashkir": "һәм",
   "ipa": "",
   "russian": "",
@@ -10101,7 +15498,7 @@
   }
  },
  {
-  "id": "tt_expr_482",
+  "id": "tt_expr_739",
   "bashkir": "ләкин",
   "ipa": "",
   "russian": "",
@@ -10122,7 +15519,7 @@
   }
  },
  {
-  "id": "tt_expr_483",
+  "id": "tt_expr_740",
   "bashkir": "әмма",
   "ipa": "",
   "russian": "",
@@ -10143,7 +15540,7 @@
   }
  },
  {
-  "id": "tt_expr_484",
+  "id": "tt_expr_741",
   "bashkir": "яки",
   "ipa": "",
   "russian": "",
@@ -10164,7 +15561,7 @@
   }
  },
  {
-  "id": "tt_expr_485",
+  "id": "tt_expr_742",
   "bashkir": "чөнки",
   "ipa": "",
   "russian": "",
@@ -10185,7 +15582,7 @@
   }
  },
  {
-  "id": "tt_expr_486",
+  "id": "tt_expr_743",
   "bashkir": "аннары",
   "ipa": "",
   "russian": "",
@@ -10206,7 +15603,7 @@
   }
  },
  {
-  "id": "tt_expr_487",
+  "id": "tt_expr_744",
   "bashkir": "шуңа күрә",
   "ipa": "",
   "russian": "",
@@ -10227,7 +15624,7 @@
   }
  },
  {
-  "id": "tt_expr_488",
+  "id": "tt_expr_745",
   "bashkir": "бергә",
   "ipa": "",
   "russian": "",
@@ -10248,7 +15645,7 @@
   }
  },
  {
-  "id": "tt_expr_489",
+  "id": "tt_expr_746",
   "bashkir": "тагын",
   "ipa": "",
   "russian": "",
@@ -10269,7 +15666,7 @@
   }
  },
  {
-  "id": "tt_expr_490",
+  "id": "tt_expr_747",
   "bashkir": "бик",
   "ipa": "",
   "russian": "",
@@ -10290,7 +15687,7 @@
   }
  },
  {
-  "id": "tt_expr_491",
+  "id": "tt_expr_748",
   "bashkir": "тиз",
   "ipa": "",
   "russian": "",
@@ -10311,7 +15708,7 @@
   }
  },
  {
-  "id": "tt_expr_492",
+  "id": "tt_expr_749",
   "bashkir": "гына / генә",
   "ipa": "",
   "russian": "",
@@ -10332,7 +15729,7 @@
   }
  },
  {
-  "id": "tt_expr_493",
+  "id": "tt_expr_750",
   "bashkir": "кем",
   "ipa": "",
   "russian": "",
@@ -10353,7 +15750,7 @@
   }
  },
  {
-  "id": "tt_expr_494",
+  "id": "tt_expr_751",
   "bashkir": "нәрсә",
   "ipa": "",
   "russian": "",
@@ -10374,7 +15771,7 @@
   }
  },
  {
-  "id": "tt_expr_495",
+  "id": "tt_expr_752",
   "bashkir": "нинди",
   "ipa": "",
   "russian": "",
@@ -10395,7 +15792,7 @@
   }
  },
  {
-  "id": "tt_expr_496",
+  "id": "tt_expr_753",
   "bashkir": "кайда",
   "ipa": "",
   "russian": "",
@@ -10416,7 +15813,7 @@
   }
  },
  {
-  "id": "tt_expr_497",
+  "id": "tt_expr_754",
   "bashkir": "кая",
   "ipa": "",
   "russian": "",
@@ -10437,7 +15834,7 @@
   }
  },
  {
-  "id": "tt_expr_498",
+  "id": "tt_expr_755",
   "bashkir": "кайдан",
   "ipa": "",
   "russian": "",
@@ -10458,7 +15855,7 @@
   }
  },
  {
-  "id": "tt_expr_499",
+  "id": "tt_expr_756",
   "bashkir": "Кайчан?",
   "ipa": "",
   "russian": "",
@@ -10479,7 +15876,7 @@
   }
  },
  {
-  "id": "tt_expr_500",
+  "id": "tt_expr_757",
   "bashkir": "ничек",
   "ipa": "",
   "russian": "",
@@ -10500,7 +15897,7 @@
   }
  },
  {
-  "id": "tt_expr_501",
+  "id": "tt_expr_758",
   "bashkir": "нигә",
   "ipa": "",
   "russian": "",
@@ -10521,7 +15918,7 @@
   }
  },
  {
-  "id": "tt_expr_502",
+  "id": "tt_expr_759",
   "bashkir": "ни өчен",
   "ipa": "",
   "russian": "",
@@ -10542,7 +15939,7 @@
   }
  },
  {
-  "id": "tt_expr_503",
+  "id": "tt_expr_760",
   "bashkir": "ничә",
   "ipa": "",
   "russian": "",
@@ -10563,7 +15960,7 @@
   }
  },
  {
-  "id": "tt_expr_504",
+  "id": "tt_expr_761",
   "bashkir": "күпме",
   "ipa": "",
   "russian": "",
@@ -10584,7 +15981,7 @@
   }
  },
  {
-  "id": "tt_expr_505",
+  "id": "tt_expr_762",
   "bashkir": "кайсы",
   "ipa": "",
   "russian": "",

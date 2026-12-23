@@ -1,0 +1,3137 @@
+{
+ "about": "Seven pictures at every station (user 2026-12-22/23: seven pictures a place, two words a picture). One entry per station id in loci.json: seven rooms in the Perch order eagle, gate, path, heart, close, listen, lookout; each room names two of the station's own words and a short scene for the painter (one place, one subject, one action). Pictures: palaces/<palace>/pictures/<palace>-<station id>-<room>.jpg. Checked by tools/station_rooms.py.",
+ "rooms": {
+  "st_kul_sharif": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Казан",
+     "башкала"
+    ],
+    "scene": "the Kazan Kremlin from high above, white walls and blue domes beside the wide Volga river at sunrise"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "капка",
+     "керү"
+    ],
+    "scene": "a white stone gate tower of the Kremlin, a family stepping through the arch into the courtyard"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "мәйдан",
+     "күгәрчен"
+    ],
+    "scene": "a wide stone square in front of a white mosque, a child scattering grain to grey pigeons"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "мәчет",
+     "фирүзә"
+    ],
+    "scene": "a white mosque with turquoise domes and four slender minarets glowing in golden evening light"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "мәдрәсә",
+     "дин"
+    ],
+    "scene": "an old wooden lectern holding an open book in a quiet madrasa classroom, a prayer rug beside it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "азан",
+     "имам"
+    ],
+    "scene": "an imam on a minaret balcony calling the adhan at dawn, sound drifting over the rooftops"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "шәһәр",
+     "мәдәният"
+    ],
+    "scene": "the city of Kazan at dusk seen from the Kremlin wall, bridges and lights along the river"
+   }
+  ],
+  "st_soyembika": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "манара",
+     "борынгы"
+    ],
+    "scene": "an ancient red brick leaning tower of seven tiers with a green spire, seen from above among white walls"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "кирпеч",
+     "тарих"
+    ],
+    "scene": "a close stone doorway of old red bricks worn smooth, ivy climbing around the arch"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "карга",
+     "ялгыз"
+    ],
+    "scene": "a lone black crow walking along an empty brick wall in morning mist"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "тәхет",
+     "әмир"
+    ],
+    "scene": "an empty carved wooden throne in a candle lit hall, a velvet emir's cap resting on the seat"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "калфак",
+     "түбәтәй"
+    ],
+    "scene": "a white pearl embroidered women's cap and a green velvet skullcap side by side on a cloth"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "әби",
+     "әкият"
+    ],
+    "scene": "a grandmother telling a fairy tale to a child at the foot of a tall red tower, evening light"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "тылсым",
+     "калу"
+    ],
+    "scene": "a red brick tower glowing under a sky full of magical golden stars, a lantern left on the step"
+   }
+  ],
+  "st_bauman": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "урам",
+     "кала"
+    ],
+    "scene": "a long pedestrian street of pastel old buildings in a city, seen from above, crowds and street lamps"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "кибет",
+     "почта"
+    ],
+    "scene": "a small shop window beside a blue post office door, a letter box on the wall"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "бару",
+     "юл"
+    ],
+    "scene": "a traveller walking down a cobbled road with a backpack, autumn leaves underfoot"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "күрше",
+     "мәче"
+    ],
+    "scene": "an old neighbour on a balcony stroking a ginger cat among flower pots"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "журнал",
+     "яфрак"
+    ],
+    "scene": "a colourful magazine lying on a park bench with a yellow poplar leaf on its cover"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "туп",
+     "бакча"
+    ],
+    "scene": "children kicking a red ball in a small green garden behind the street, laughter in the air"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "парк",
+     "тирәк"
+    ],
+    "scene": "a quiet city park at sunset, tall poplar trees and a fountain, families strolling"
+   }
+  ],
+  "st_lecture_hall": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "мәгариф",
+     "халык"
+    ],
+    "scene": "a grand university building with columns seen from above, students crossing the lawn"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "кагыйдә",
+     "игътибар"
+    ],
+    "scene": "a teacher at a lecture hall door pointing to a rule chalked on a board, students listening attentively"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "өйрәнү",
+     "дәреслек"
+    ],
+    "scene": "a student walking between rows of desks carrying a thick textbook to her seat"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "фән",
+     "хәтер"
+    ],
+    "scene": "a lecturer drawing a glowing diagram of stars on a blackboard, students amazed"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ручка",
+     "кәгазь"
+    ],
+    "scene": "a fountain pen resting on a sheet of handwritten paper on a wooden desk"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "сөйләшү",
+     "тел"
+    ],
+    "scene": "two students talking with lively hands in a sunny lecture hall window seat"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "такта",
+     "язу"
+    ],
+    "scene": "an empty lecture hall at evening, a chalkboard full of beautiful handwriting, last light through tall windows"
+   }
+  ],
+  "st_library": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "китапханә",
+     "әдәбият"
+    ],
+    "scene": "a great library hall with tall shelves seen from the balcony, warm lamps on long tables"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "китап",
+     "уку"
+    ],
+    "scene": "a girl opening a heavy old book at a library door, dust motes in the light"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "язучы",
+     "әдип"
+    ],
+    "scene": "a writer walking between shelves with a stack of books, a pencil behind his ear"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "шагыйрь",
+     "шигырь"
+    ],
+    "scene": "a poet reading a poem aloud by a window, a small audience listening on chairs"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "сүзлек",
+     "әлифба"
+    ],
+    "scene": "an open dictionary and an old alphabet primer side by side under a reading lamp"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "хикәя",
+     "мөхәррир"
+    ],
+    "scene": "an editor with spectacles reading a short story manuscript, marking it with a red pencil"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "мәкалә",
+     "әсәр"
+    ],
+    "scene": "a reader in a quiet library corner at dusk, a newspaper article and a great old book on the table"
+   }
+  ],
+  "st_language_desk": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "чит",
+     "сүз"
+    ],
+    "scene": "a desk covered with books in many languages seen from above, a globe in the middle"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "татар теле",
+     "инглиз теле"
+    ],
+    "scene": "two open books on a desk, one Tatar and one English, a bookmark between them"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "хат",
+     "җибәрү"
+    ],
+    "scene": "a hand dropping a letter into a red post box on a snowy street"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "тәрҗемәче",
+     "тәрҗемә итү"
+    ],
+    "scene": "a translator at a lamp lit desk writing between two open books, a cup of tea beside her"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "язып кую",
+     "аваз"
+    ],
+    "scene": "a small notebook with a pencil and a sound wave doodle on the page"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "кабатлау",
+     "мәкаль"
+    ],
+    "scene": "a grandfather and a child repeating a proverb together, the child counting on fingers"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "укып бетерү",
+     "укып утыру"
+    ],
+    "scene": "a reader closing a finished book on a window seat at sunset, satisfied smile"
+   }
+  ],
+  "st_family_hearth": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "гаилә",
+     "туган"
+    ],
+    "scene": "a wooden village house with smoke from the chimney, a big family gathered in the yard, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "исем",
+     "кеше"
+    ],
+    "scene": "a carved wooden door with a family name plate, a man knocking"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "малай",
+     "кыз"
+    ],
+    "scene": "a boy and a girl running hand in hand along a garden path to the house"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "әти",
+     "әни"
+    ],
+    "scene": "a father and mother sitting together by a warm stove, smiling at each other"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "кул",
+     "уң"
+    ],
+    "scene": "a grandfather's wrinkled right hand holding a child's small hand"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "бабай",
+     "ул"
+    ],
+    "scene": "a grandfather telling stories to his son by the fire, the son leaning forward to hear"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "апа",
+     "сеңел"
+    ],
+    "scene": "an older sister and a younger sister watching the sunset from the porch steps"
+   }
+  ],
+  "st_friends_gifts": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "дуслык",
+     "көн"
+    ],
+    "scene": "a sunny courtyard full of friends at a long table, balloons and ribbons, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "чакыру",
+     "дус"
+    ],
+    "scene": "a friend handing a decorated invitation card at an open door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "туй",
+     "сылу"
+    ],
+    "scene": "a wedding procession walking along a village road, a beautiful bride in a white dress"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "бүләк",
+     "чибәр"
+    ],
+    "scene": "a pretty girl opening a gift box tied with a red ribbon, delighted face"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "энҗе",
+     "сырга"
+    ],
+    "scene": "pearl earrings resting in a small velvet box"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "шәл",
+     "ефәк"
+    ],
+    "scene": "a woman wrapping a soft silk shawl around her friend's shoulders"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "сату",
+     "алу"
+    ],
+    "scene": "two friends buying flowers from a stall at evening, warm lantern light"
+   }
+  ],
+  "st_playground": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ярыш",
+     "катнашучы"
+    ],
+    "scene": "a sports field with many young runners at a race, seen from above, flags along the track"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "футбол",
+     "чабу"
+    ],
+    "scene": "a boy dashing to kick a football through a wooden gate into a goal"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "йөгерү",
+     "сикерү"
+    ],
+    "scene": "a girl running and jumping over a puddle on a park path"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "җиңү",
+     "җиңүче"
+    ],
+    "scene": "a smiling winner holding a gold cup high, friends cheering around"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "шахмат",
+     "уен"
+    ],
+    "scene": "a chessboard mid game on a garden table, a knight piece lifted by a hand"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "курай",
+     "ишетү"
+    ],
+    "scene": "a boy playing a long reed flute on the grass while children listen"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "уйнау",
+     "кызык"
+    ],
+    "scene": "children playing happily on a playground at golden sunset"
+   }
+  ],
+  "st_doorstep": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "адрес",
+     "койма"
+    ],
+    "scene": "a small house with a wooden fence and a house number plate on the gate, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "кереп килү",
+     "исәнләшү"
+    ],
+    "scene": "a guest dropping by, greeting a host at a painted doorstep"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "кул бирү",
+     "танышу"
+    ],
+    "scene": "two men shaking hands warmly as they meet on a garden path"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "әфәнде",
+     "әңгәмә"
+    ],
+    "scene": "an elderly gentleman in a hat having a friendly conversation on a porch bench"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "килен",
+     "кияү"
+    ],
+    "scene": "a young bride and groom's hands holding a tray of bread and salt"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "сөйләү",
+     "баҗа"
+    ],
+    "scene": "two brothers-in-law telling stories and laughing on the doorstep"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "рәхмәт әйтү",
+     "саубуллашу"
+    ],
+    "scene": "a guest waving goodbye and thanking the family at the gate at dusk"
+   }
+  ],
+  "st_heart_room": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "йөрәк",
+     "җан"
+    ],
+    "scene": "a giant glowing red heart shaped garden seen from above, people walking its paths"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "мәхәббәт",
+     "ярату"
+    ],
+    "scene": "a young couple holding hands under an arch of roses"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "сагыну",
+     "кайгы"
+    ],
+    "scene": "a woman walking alone along a rainy path looking at an old photograph"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "өмет",
+     "кот"
+    ],
+    "scene": "a small candle burning in a dark room, its light reaching every corner"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "куен",
+     "жәл"
+    ],
+    "scene": "a mother holding a crying child close to her bosom, comforting him"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "көлү",
+     "елмаю"
+    ],
+    "scene": "friends laughing and smiling around a kitchen table"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "елау",
+     "оят"
+    ],
+    "scene": "a shy girl wiping a tear and then smiling as the sun breaks through clouds"
+   }
+  ],
+  "st_head_room": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "баш",
+     "фәлсәфә"
+    ],
+    "scene": "a giant stone head in a garden of ideas, seen from above, little paths winding into it"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "уйлау",
+     "мәсьәлә"
+    ],
+    "scene": "a thinker sitting at a door with chin on hand, a puzzle box in front of him"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "хәтерләү",
+     "ис"
+    ],
+    "scene": "an old man walking through a corridor of framed memories, looking at each picture"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "төш",
+     "мөмкинлек"
+    ],
+    "scene": "a sleeping child dreaming of open doors floating among clouds"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "киңәш",
+     "акыллы"
+    ],
+    "scene": "a wise old owl perched on a stack of books beside a candle"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "аңлау",
+     "фәлсәфи"
+    ],
+    "scene": "a student listening to a philosopher under an oak tree, eyes lighting up"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "нәтиҗә",
+     "оныту"
+    ],
+    "scene": "a person releasing paper lanterns into the night sky over a calm lake"
+   }
+  ],
+  "st_reactions": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "тылсымчы",
+     "шатлану"
+    ],
+    "scene": "a magician on a small stage at a surprise party seen from above, guests cheering"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "каушау",
+     "сак"
+    ],
+    "scene": "a flustered guest tiptoeing carefully through a dark doorway before the lights come on"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "курку",
+     "очраклы"
+    ],
+    "scene": "a man jumping in fright as balloons burst randomly around him, then laughing"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "көлеп җибәрү",
+     "сөю"
+    ],
+    "scene": "a grandmother bursting out laughing while hugging her grandson at a party"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ялгыш",
+     "үпкәләү"
+    ],
+    "scene": "a cake with a wrongly spelled name on the icing, a child pouting at it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "елап җибәрү",
+     "мәшгуль"
+    ],
+    "scene": "a busy mother bursting into happy tears as the family sings to her"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "шәп",
+     "ялкау"
+    ],
+    "scene": "a lazy cat on a sofa watching quick children dash around with streamers at evening"
+   }
+  ],
+  "st_ufa_gate": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "Уфа",
+     "ил"
+    ],
+    "scene": "the city of Ufa on a high green bank above the wide Belaya river, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "авыл",
+     "өй"
+    ],
+    "scene": "a Bashkir village gate with wooden houses behind, smoke rising from chimneys"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "сәяхәт",
+     "ватан"
+    ],
+    "scene": "a traveller with a backpack walking a long road across green hills toward home"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "башкорт",
+     "кымыз"
+    ],
+    "scene": "a Bashkir host pouring koumiss from a leather jug into a wooden bowl for a guest"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "юрга",
+     "айгыр"
+    ],
+    "scene": "a strong stallion and a gentle ambler horse standing side by side, manes in the wind"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "дала",
+     "байтал"
+    ],
+    "scene": "a mare and her foal galloping across the open steppe, the wind in the grass"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "сату",
+     "алу"
+    ],
+    "scene": "a busy roadside market at sunset, people buying honey and bread"
+   }
+  ],
+  "st_ufa_monument": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "тау",
+     "елга"
+    ],
+    "scene": "a high cliff above a wide river with a bronze horseman statue at its edge, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "таш",
+     "бару"
+    ],
+    "scene": "a long stone staircase leading up to the monument, a traveller climbing"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ат",
+     "күрү"
+    ],
+    "scene": "a bronze horse rearing up, a child pointing at it from below"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "дан",
+     "ватандаш"
+    ],
+    "scene": "a bronze horseman statue against a golden sunset, people gathered admiring it"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "бакыр",
+     "көмеш"
+    ],
+    "scene": "old copper and silver coins lying on a stone pedestal"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "карчыга",
+     "канат"
+    ],
+    "scene": "a hawk spreading its wings above the monument, its call echoing over the river"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "тарихи",
+     "гасыр"
+    ],
+    "scene": "the historic monument at dusk watching over the river valley, centuries of peace"
+   }
+  ],
+  "st_city_board": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "республика",
+     "сәнәгать"
+    ],
+    "scene": "a map of a green republic with rivers and factory towns, seen like from an airplane"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "сәяхәт итү",
+     "Чистай"
+    ],
+    "scene": "a traveller with a suitcase reading a departure board in an old railway hall, a sign for Chistopol"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "Бөгелмә",
+     "Нурлат"
+    ],
+    "scene": "a long train winding through fields between two small towns, hills and birches"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "завод",
+     "эшче"
+    ],
+    "scene": "a worker in overalls at a factory gate at dawn, chimneys behind"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "сәгать заводы",
+     "Иннополис"
+    ],
+    "scene": "a delicate wristwatch on a workbench in front of a modern glass building"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "тегермән",
+     "күмер"
+    ],
+    "scene": "an old wooden water mill turning by a stream, a pile of coal by the door"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "порт",
+     "Стәрлетамак"
+    ],
+    "scene": "a river port at sunset with cranes and boats, a town on the far bank"
+   }
+  ],
+  "st_body": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "бит",
+     "чәч"
+    ],
+    "scene": "a friendly face with flowing hair painted like a landscape, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "авыз",
+     "теш"
+    ],
+    "scene": "a child smiling wide showing bright teeth at a dentist's mirror"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "аяк",
+     "тез"
+    ],
+    "scene": "a runner's legs and knees in motion on a park path"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "йөрәк",
+     "үпкә"
+    ],
+    "scene": "a runner breathing deeply in fresh morning air, hand on heart, a glowing heart and lungs drawn softly on the chest"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "бармак",
+     "тырнак"
+    ],
+    "scene": "a hand with fingers and painted fingernails resting on a table"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "колак",
+     "ирен"
+    ],
+    "scene": "a girl with her ear to a seashell, lips parted in wonder"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "күз",
+     "каш"
+    ],
+    "scene": "a close portrait of a calm eye and eyebrow reflecting a sunrise"
+   }
+  ],
+  "st_portrait": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "буй",
+     "уртача"
+    ],
+    "scene": "people of different heights standing in a row in front of a big mirror"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "сакал",
+     "сакаллы"
+    ],
+    "scene": "a bearded old man looking into an oval mirror in a carved frame"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "мыек",
+     "мыеклы"
+    ],
+    "scene": "a gentleman with a curled moustache walking past a barber's shop"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "бөдрә",
+     "дулкынлы"
+    ],
+    "scene": "a girl with curly hair and her sister with wavy hair laughing in front of a mirror"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ияк",
+     "кендек"
+    ],
+    "scene": "a baby's chin and round belly in a bath of bubbles"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "җирән",
+     "нечкә"
+    ],
+    "scene": "a slender red haired girl singing into a hairbrush at a mirror"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "калын",
+     "күкрәк"
+    ],
+    "scene": "a broad chested strongman in a thick wool coat smiling at the sunset"
+   }
+  ],
+  "st_crossroads": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "көнчыгыш",
+     "көнбатыш"
+    ],
+    "scene": "a crossroads of four roads in green fields seen from above, a compass rose in the middle"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "төньяк",
+     "көньяк"
+    ],
+    "scene": "a wooden signpost with arrows pointing north and south, snow on one side and sunflowers on the other"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "уң",
+     "сул"
+    ],
+    "scene": "a cyclist at a fork in the road deciding left or right"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "күпер",
+     "туры"
+    ],
+    "scene": "a straight stone bridge over a river, a traveller walking across"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "машина",
+     "автобус"
+    ],
+    "scene": "a small toy car and a toy bus on a road map"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "бару",
+     "якын"
+    ],
+    "scene": "a horse cart going along a near road, bells jingling"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ерак",
+     "киң"
+    ],
+    "scene": "a wide open plain stretching far to the horizon at sunset"
+   }
+  ],
+  "st_platform": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "урын",
+     "оч"
+    ],
+    "scene": "a long railway platform seen from above, a train waiting at the end"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "менү",
+     "төшү"
+    ],
+    "scene": "passengers climbing up and stepping down from a train carriage"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "юлдаш",
+     "адым"
+    ],
+    "scene": "two fellow travellers walking step by step along the platform with suitcases"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "утыргыч",
+     "әкрен"
+    ],
+    "scene": "an old woman sitting slowly down on a wooden platform bench"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "туктату",
+     "чыгу"
+    ],
+    "scene": "a conductor's hand raising a red stop sign by the exit door"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "алып килү",
+     "алып бару"
+    ],
+    "scene": "a porter bringing and carrying luggage on a cart, whistling"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "алып китү",
+     "барып килү"
+    ],
+    "scene": "a train taking travellers away into the evening, a family waving"
+   }
+  ],
+  "st_future_window": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "йолдызлык",
+     "йолдыз"
+    ],
+    "scene": "a window opening onto a night sky full of constellations, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "булу",
+     "килү"
+    ],
+    "scene": "a child stepping through a glowing window toward a bright morning"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "яшьлек",
+     "бару"
+    ],
+    "scene": "a young person walking on a road toward distant mountains"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "тормыш",
+     "гомер"
+    ],
+    "scene": "an old tree full of blossoms with a family picnicking beneath it"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "тамыр",
+     "оя"
+    ],
+    "scene": "tree roots holding a bird's nest with three small eggs"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "яңалык",
+     "өйрәнү"
+    ],
+    "scene": "a girl listening to the radio news by a window, notebook in hand"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "эшләү",
+     "файда"
+    ],
+    "scene": "a young farmer planting seedlings at sunrise, a green field ahead"
+   }
+  ],
+  "st_goals_university": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "университет",
+     "мәктәп"
+    ],
+    "scene": "a big university with a domed hall next to a small school, seen from above, students walking"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "имтихан",
+     "тест"
+    ],
+    "scene": "students lined up at an exam hall door holding pencils"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "студент",
+     "тырышу"
+    ],
+    "scene": "a student working hard at a desk late at night, piles of books"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "укытучы",
+     "җитәкче"
+    ],
+    "scene": "a teacher leading a group of students on a field trip, pointing at a map"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "акаунт",
+     "язылучы"
+    ],
+    "scene": "a phone screen glowing on a desk with a bell icon and a heart"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "рус",
+     "мең"
+    ],
+    "scene": "a student counting to a thousand in Russian out loud, a teacher nodding"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "эшләү",
+     "әгъза"
+    ],
+    "scene": "team members working together on a big poster at sunset in a classroom"
+   }
+  ],
+  "st_time_road": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "вакыт",
+     "заман"
+    ],
+    "scene": "a long road winding through four landscapes of the day, seen from above, a giant clock in the sky"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "сәгать",
+     "минут"
+    ],
+    "scene": "a tall old town clock with its hands near noon, pigeons on top"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "атна",
+     "көн"
+    ],
+    "scene": "a traveller walking past seven milestones along a country road"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "урта",
+     "чак"
+    ],
+    "scene": "a sundial in the middle of a garden with its shadow at midday"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ай",
+     "ел"
+    ],
+    "scene": "a calendar page with a crescent moon drawing and a year number on a desk"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "иртә",
+     "эш"
+    ],
+    "scene": "a rooster crowing at morning as a farmer goes out to work"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "кич",
+     "төн"
+    ],
+    "scene": "an evening sky turning into night over quiet village rooftops"
+   }
+  ],
+  "st_calendar": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "яз",
+     "җәй"
+    ],
+    "scene": "a field half in spring blossom and half in summer gold, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "көз",
+     "кыш"
+    ],
+    "scene": "a garden gate with autumn leaves on one side and snow on the other"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "дүшәмбе",
+     "сишәмбе"
+    ],
+    "scene": "a schoolboy walking to school on Monday morning with a new satchel"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "җомга",
+     "шимбә"
+    ],
+    "scene": "a family at a Friday dinner preparing for a Saturday picnic"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "гыйнвар",
+     "февраль"
+    ],
+    "scene": "a snowy calendar page with a snowflake and a sledge drawn on it"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "якшәмбе",
+     "май"
+    ],
+    "scene": "church and garden bells on a Sunday in May, flowers everywhere"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "декабрь",
+     "чәршәмбе"
+    ],
+    "scene": "a quiet December evening, snow falling on a decorated tree in a town square"
+   }
+  ],
+  "st_workbench": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "тимерче",
+     "тимер"
+    ],
+    "scene": "a blacksmith's workshop seen from above, an anvil and glowing iron"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "башлау",
+     "башлап җибәрү"
+    ],
+    "scene": "a craftsman rolling up his sleeves at a workbench, ready to start"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "бау",
+     "тишек"
+    ],
+    "scene": "a rope threaded through a hole in a wooden board"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "уйлап табу",
+     "булдыру"
+    ],
+    "scene": "an inventor holding up a little wooden machine she just built, proud smile"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "уймак",
+     "мөмкин"
+    ],
+    "scene": "a silver thimble on a fingertip next to a needle and thread"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "дәвам итү",
+     "бетерү"
+    ],
+    "scene": "the steady tap of a hammer as a carpenter continues and finishes a chair"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "эшләп бетерү",
+     "бетү"
+    ],
+    "scene": "a finished wooden cart standing in the workshop at sunset, tools put away"
+   }
+  ],
+  "st_question_corner": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "дөреслек",
+     "мәгънә"
+    ],
+    "scene": "a corner room full of question marks drawn on the walls, a lamp in the middle, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "тәкъдим",
+     "әйтү"
+    ],
+    "scene": "a man at a door presenting an idea on a big sheet of paper"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "хата",
+     "дөрес"
+    ],
+    "scene": "a student correcting a mistake on a chalkboard with a big tick"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "аңлату",
+     "җавап"
+    ],
+    "scene": "a teacher explaining with gestures, a child raising a hand with the answer"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "охшаш",
+     "тиң"
+    ],
+    "scene": "two identical apples on a balance scale, perfectly equal"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "мени",
+     "түгел"
+    ],
+    "scene": "two friends whispering in surprise, one shaking her head"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "башка",
+     "сирәк"
+    ],
+    "scene": "a rare blue flower growing alone among other flowers at sunset"
+   }
+  ],
+  "st_connector_corner": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "бергә",
+     "һәм"
+    ],
+    "scene": "two rivers joining together into one, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "яки",
+     "ләкин"
+    ],
+    "scene": "a traveller at two doors, one red and one blue, choosing"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "аннары",
+     "тиз"
+    ],
+    "scene": "a child running fast along a path, then stopping at a puddle"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "чөнки",
+     "шуңа күрә"
+    ],
+    "scene": "a girl giving her umbrella to a friend because it rains, both smiling"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ярым",
+     "гына / генә"
+    ],
+    "scene": "half an apple on a plate, just one slice left"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "тагын",
+     "бик"
+    ],
+    "scene": "children asking to hear a very good song again, clapping"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "үз",
+     "әмма"
+    ],
+    "scene": "a person sitting on their own porch at sunset, calm but thoughtful"
+   }
+  ],
+  "st_question_words": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "кайда",
+     "кая"
+    ],
+    "scene": "a giant maze garden seen from above, paths going in all directions, a traveller in the middle"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "кем",
+     "нәрсә"
+    ],
+    "scene": "a child peeking through a door at a mysterious wrapped box"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "эз",
+     "кайдан"
+    ],
+    "scene": "footprints in the snow leading from a forest to a cabin"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ничек",
+     "нигә"
+    ],
+    "scene": "a curious girl looking at a clock taken apart on a table, wondering how"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ничә",
+     "күпме"
+    ],
+    "scene": "a jar of colourful marbles and a hand counting them"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "Кайчан?",
+     "ни өчен"
+    ],
+    "scene": "a boy asking his grandmother questions on a bench, her pointing at the sky"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "кайсы",
+     "нинди"
+    ],
+    "scene": "a traveller choosing between three paths at sunset"
+   }
+  ],
+  "st_pharmacy": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "даруханә",
+     "хастаханә"
+    ],
+    "scene": "a small pharmacy with a green cross next to a white hospital, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "табип",
+     "ярдәм"
+    ],
+    "scene": "a kind doctor opening the door for an elderly man"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "үсемлек",
+     "дару"
+    ],
+    "scene": "shelves of herbs and medicine bottles, a pharmacist picking one"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "сәламәтлек",
+     "сау"
+    ],
+    "scene": "a healthy family walking out of the pharmacy smiling in the sun"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "тамчы",
+     "савыт"
+    ],
+    "scene": "a drop of medicine falling from a dropper into a small glass vessel"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "яра",
+     "ашказаны"
+    ],
+    "scene": "a nurse bandaging a child's scraped knee, the child listening to her soothing words"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "сату",
+     "алу"
+    ],
+    "scene": "a pharmacist selling a bag of herbs to a customer at evening"
+   }
+  ],
+  "st_symptoms": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "авыру",
+     "авырту"
+    ],
+    "scene": "a quiet waiting room of a clinic seen from above, patients on benches"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "баш",
+     "сызлау"
+    ],
+    "scene": "a man at a door holding his aching head"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ару",
+     "тир"
+    ],
+    "scene": "a tired runner wiping sweat from his forehead on a hot path"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ютәл",
+     "ашказаны"
+    ],
+    "scene": "a boy coughing in bed holding his stomach, a cup of warm honey tea on the table"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "теш",
+     "шеш"
+    ],
+    "scene": "a dentist's mirror showing a swollen cheek and a tooth"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "болгану",
+     "әйләнү"
+    ],
+    "scene": "a girl with a spinning head on a carousel, the world swirling"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "күз",
+     "тию"
+    ],
+    "scene": "a mother gently touching a sleeping child's forehead at evening"
+   }
+  ],
+  "st_body_goals": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "спорт",
+     "шөгыльләнү"
+    ],
+    "scene": "a sports park by a river seen from above, people jogging and doing yoga"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "тән",
+     "гәүдә"
+    ],
+    "scene": "a person stretching in a doorway, body in a graceful line"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "бала",
+     "бәби"
+    ],
+    "scene": "a mother pushing a baby stroller beside a running child"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "таза",
+     "тазару"
+    ],
+    "scene": "a healthy grandfather lifting a basket of apples with a smile"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "ябык",
+     "ябыгу"
+    ],
+    "scene": "a measuring tape and a green apple on a kitchen scale"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "куәт",
+     "көч"
+    ],
+    "scene": "a strong wrestler breathing calmly, a coach whispering advice"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "куәтле",
+     "йоклау"
+    ],
+    "scene": "a strong athlete sleeping peacefully after training, moonlight through the window"
+   }
+  ],
+  "st_clinic": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "хәл",
+     "дәвалау"
+    ],
+    "scene": "a bright clinic waiting room seen from above, plants and chairs"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ярдәм итү",
+     "утыру"
+    ],
+    "scene": "a nurse helping an old woman sit down in the waiting room"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "көтеп тору",
+     "сабыр"
+    ],
+    "scene": "a patient man waiting with a book, a clock on the wall"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "бәбәй",
+     "дәвалану"
+    ],
+    "scene": "a doctor gently examining a baby on its mother's lap"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "юрган",
+     "йокы"
+    ],
+    "scene": "a folded blanket and a pillow on a clinic bed"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "кан",
+     "бавыр"
+    ],
+    "scene": "a doctor listening with a stethoscope, a chart of blood and liver on the wall"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ял итү",
+     "борчылу"
+    ],
+    "scene": "a family resting calmly at evening, worry gone from their faces"
+   }
+  ],
+  "st_weather": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "болыт",
+     "болытлы"
+    ],
+    "scene": "a cloudy sky over a patchwork of fields seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "кар",
+     "салкын"
+    ],
+    "scene": "a child opening a door onto deep cold snow"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "яңгыр",
+     "яву"
+    ],
+    "scene": "rain falling on a cobbled street, a person with an umbrella walking"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "җил",
+     "киену"
+    ],
+    "scene": "a girl getting dressed in a scarf as wind blows leaves around her"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "яшен",
+     "тию"
+    ],
+    "scene": "a bolt of lightning striking a lone tree on a hill"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "суык",
+     "башлану"
+    ],
+    "scene": "the first snowflakes beginning to fall on a cold quiet morning"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "җылы",
+     "эссе"
+    ],
+    "scene": "a warm hot summer evening over a golden field, August light"
+   }
+  ],
+  "st_forest_hiking": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "урман",
+     "күл"
+    ],
+    "scene": "a deep green forest around a blue lake, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "нарат",
+     "чыршы"
+    ],
+    "scene": "a trail entrance between a tall pine and a dark spruce, sunlight streaming in"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "хайкинг",
+     "йөрү"
+    ],
+    "scene": "a hiker with a walking stick going along a forest trail"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "каен",
+     "имән"
+    ],
+    "scene": "a white birch and a mighty oak growing side by side in a clearing"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "гөмбә",
+     "агач"
+    ],
+    "scene": "a red mushroom at the foot of a mossy tree trunk"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "аю",
+     "бүре"
+    ],
+    "scene": "a bear and a wolf far apart in a misty clearing, both calm, listening"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ял",
+     "сорау"
+    ],
+    "scene": "a hiker resting on a rock by the lake at sunset, asking a passing friend the way"
+   }
+  ],
+  "st_waterfront": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "диңгез",
+     "дөнья"
+    ],
+    "scene": "a wide sea shore seen from above, the curve of the world on the horizon"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "көймә",
+     "кармак"
+    ],
+    "scene": "a wooden boat tied to a pier with a fishing rod leaning on it"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "йөзү",
+     "дулкын"
+    ],
+    "scene": "a swimmer gliding through gentle waves near the shore"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "аккош",
+     "балык"
+    ],
+    "scene": "a white swan on calm water with silver fish beneath"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "чуртан",
+     "сизү"
+    ],
+    "scene": "a pike in clear water sensing a dragonfly above"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "акчарлак",
+     "очу"
+    ],
+    "scene": "seagulls flying and crying over the water at dawn"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "нур",
+     "карап тору"
+    ],
+    "scene": "a person watching rays of sunset light on the water from the pier"
+   }
+  ],
+  "st_farmyard": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "абзар",
+     "сыер"
+    ],
+    "scene": "a farmyard with a wooden barn and cows, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "эт",
+     "песи"
+    ],
+    "scene": "a dog and a cat sitting together at a farmyard gate"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "тавык",
+     "әтәч"
+    ],
+    "scene": "hens and a proud rooster walking across a muddy yard"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "сарык",
+     "кәҗә"
+    ],
+    "scene": "a girl feeding a sheep and a goat from her hands"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "күркә",
+     "каз"
+    ],
+    "scene": "a turkey and a goose face to face by a water trough"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ишәк",
+     "үгез"
+    ],
+    "scene": "a donkey braying beside a big calm bull at the fence"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "бозау",
+     "дуңгыз"
+    ],
+    "scene": "a calf and a pink pig sleeping in the straw at sunset"
+   }
+  ],
+  "st_permission_room": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "закон",
+     "хокук"
+    ],
+    "scene": "a courthouse with tall columns and a garden seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "рөхсәт",
+     "ярау"
+    ],
+    "scene": "a guard at a door smiling and waving a visitor in"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "чик",
+     "кирәк"
+    ],
+    "scene": "a traveller showing papers at a striped border barrier in the countryside"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "вөҗдан",
+     "хөрмәт"
+    ],
+    "scene": "an old man bowing respectfully to a young teacher, hand on heart"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "фәрман",
+     "әһәмият"
+    ],
+    "scene": "an old scroll decree with a wax seal on a desk"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "тыңлау",
+     "белү"
+    ],
+    "scene": "students listening carefully to a judge explaining in a classroom"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "абруй",
+     "итү"
+    ],
+    "scene": "a respected elder planting a tree in a town square at evening"
+   }
+  ],
+  "st_morning": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "таң",
+     "кояш"
+    ],
+    "scene": "dawn breaking over a village, the sun rising behind hills, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "уяну",
+     "уянып китү"
+    ],
+    "scene": "a child waking up suddenly in bed as sunlight hits the pillow"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "тору",
+     "юу"
+    ],
+    "scene": "a man getting up and washing his face at a basin by the window"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "тустаган",
+     "чык"
+    ],
+    "scene": "a cup of tea on a porch railing, dew on the morning grass"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "каеш",
+     "чыгып китү"
+    ],
+    "scene": "a hand buckling a leather belt by the front door before heading out"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "кайту",
+     "яту"
+    ],
+    "scene": "a father coming back home at evening as his children lie down"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "йокларга яту",
+     "йоклап китү"
+    ],
+    "scene": "a child falling asleep in bed, the moon in the window"
+   }
+  ],
+  "st_moving": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "күчену",
+     "йорт"
+    ],
+    "scene": "a moving truck outside a new house, boxes on the lawn, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ачкыч",
+     "фатир"
+    ],
+    "scene": "a hand turning a key in the door of a new apartment"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "табу",
+     "эзләү"
+    ],
+    "scene": "a girl searching through boxes and finding her teddy bear"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "яшәү",
+     "ясау"
+    ],
+    "scene": "a couple making their first dinner in a half unpacked kitchen"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "чиләк",
+     "тотам"
+    ],
+    "scene": "a bucket with a bundle of flowers in it on the floor"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "телевизор",
+     "кую"
+    ],
+    "scene": "a man placing a television on a stand while a child watches"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "почмак",
+     "калдыру"
+    ],
+    "scene": "a cosy corner of the new home at evening, an old box left by the door"
+   }
+  ],
+  "st_chay_table": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "табын",
+     "кунак"
+    ],
+    "scene": "a long festive table with guests around a samovar, seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "чәй",
+     "эчү"
+    ],
+    "scene": "a host pouring tea from a samovar into a glass for a guest"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ипи",
+     "каймак"
+    ],
+    "scene": "a woman carrying bread and a bowl of sour cream to the table"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "чәк-чәк",
+     "бал"
+    ],
+    "scene": "a golden honey pastry mound on a plate, honey dripping"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "калак",
+     "шикәр"
+    ],
+    "scene": "a silver spoon lifting a sugar cube over a cup"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "коймак",
+     "ашау"
+    ],
+    "scene": "children eating pancakes and chatting happily"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "каһвә",
+     "эремчек"
+    ],
+    "scene": "a quiet evening table with coffee and a bowl of cottage cheese, lamp lit"
+   }
+  ],
+  "st_market": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "базар",
+     "яшелчә"
+    ],
+    "scene": "a busy open air market seen from above, stalls of vegetables under awnings"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "акча",
+     "түләү"
+    ],
+    "scene": "a hand paying with coins at a market stall"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "суган",
+     "кишер"
+    ],
+    "scene": "a seller arranging onions and carrots in neat rows"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "бәя",
+     "кыйммәт"
+    ],
+    "scene": "a merchant writing a price on a small board above a basket"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "кәбестә",
+     "кыяр"
+    ],
+    "scene": "a green cabbage and cucumbers in a wicker basket"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "помидор",
+     "сум"
+    ],
+    "scene": "a seller calling out tomato prices, a buyer counting rubles"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "арзан",
+     "калфак"
+    ],
+    "scene": "an old woman in a pearl cap buying cheap apples at evening"
+   }
+  ],
+  "st_ashkhana": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "ашханә",
+     "ризык"
+    ],
+    "scene": "a busy canteen hall seen from above, trays of food on long tables"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "аш",
+     "бирү"
+    ],
+    "scene": "a cook giving a bowl of hot soup to a hungry worker"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ит",
+     "бәрәңге"
+    ],
+    "scene": "a chef carrying a tray of meat and potatoes"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "пешерү",
+     "тәмле"
+    ],
+    "scene": "a cook stirring a big pot of delicious smelling stew"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "йомырка",
+     "тоз"
+    ],
+    "scene": "an egg and a salt shaker on a white plate"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "сөт",
+     "су"
+    ],
+    "scene": "a girl pouring milk and water into glasses with a gurgling sound"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "дөге",
+     "алма"
+    ],
+    "scene": "a plate of rice and an apple on a table by the window at sunset"
+   }
+  ],
+  "st_train_ufa": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "поезд",
+     "чакрым"
+    ],
+    "scene": "a long train crossing green fields, many kilometres of track seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "вокзал",
+     "билет"
+    ],
+    "scene": "a traveller holding a ticket at the grand doors of a railway station"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "китү",
+     "бару"
+    ],
+    "scene": "a train departing slowly from the platform"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "төтен",
+     "һава"
+    ],
+    "scene": "a steam engine puffing white smoke into the clear air"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "сәгать",
+     "түләү"
+    ],
+    "scene": "a station clock above a ticket window, a hand paying"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "көтү",
+     "соңару"
+    ],
+    "scene": "a man running late to the train while others wait and wave"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "туктау",
+     "тузан"
+    ],
+    "scene": "the train stopping at a quiet country station at sunset, dust settling"
+   }
+  ],
+  "st_conversation": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "халыкара",
+     "музыка"
+    ],
+    "scene": "an international music festival in a park seen from above, flags and a stage"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "дәрес",
+     "тәрҗемә"
+    ],
+    "scene": "a teacher at a classroom door translating a word on the board"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "теннис",
+     "бию"
+    ],
+    "scene": "two friends playing tennis, a child dancing beside the court"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "җыр",
+     "җырлау"
+    ],
+    "scene": "a singer on a small stage singing with her eyes closed"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "көй",
+     "сандугач"
+    ],
+    "scene": "a nightingale perched on a music sheet"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "җырчы",
+     "биюче"
+    ],
+    "scene": "a singer and a dancer performing together in a folk costume"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "туган тел",
+     "чит тел"
+    ],
+    "scene": "two friends from different lands talking happily at sunset on a bench"
+   }
+  ],
+  "st_pantry": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "аш пешерү",
+     "тәмләткеч"
+    ],
+    "scene": "a pantry full of jars and spices seen from above, warm kitchen light"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "он",
+     "салу"
+    ],
+    "scene": "a hand pouring flour into a bowl"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "макарон",
+     "кушу"
+    ],
+    "scene": "a cook adding pasta to boiling water"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "сыр",
+     "борыч"
+    ],
+    "scene": "a wedge of cheese and red peppers on a wooden board"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "сарымсак",
+     "кисү"
+    ],
+    "scene": "a knife slicing garlic on a board"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "кыздыру",
+     "болгату"
+    ],
+    "scene": "onions frying in a pan, a cook stirring with a wooden spoon"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "серкә",
+     "арпа"
+    ],
+    "scene": "a jar of vinegar and a sack of barley on the pantry shelf at evening"
+   }
+  ],
+  "st_fruit_stall": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "җиләк-җимеш",
+     "сатып алу"
+    ],
+    "scene": "a colourful fruit stall seen from above, crates of fruit in rows"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "карбыз",
+     "кавын"
+    ],
+    "scene": "a big watermelon and a yellow melon at the front of the stall"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "алмагач",
+     "җимеш"
+    ],
+    "scene": "a girl picking fruit from an apple tree behind the stall"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "чия",
+     "җиләк"
+    ],
+    "scene": "a bowl of red cherries and berries glistening"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "лимон",
+     "әфлисун"
+    ],
+    "scene": "a lemon and an orange cut in half on a board"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "ашап карау",
+     "йөзем"
+    ],
+    "scene": "a buyer tasting a grape, the seller laughing"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "банан",
+     "чөгендер"
+    ],
+    "scene": "a stall at sunset with bananas and beetroot in baskets"
+   }
+  ],
+  "st_table": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "азык",
+     "ашарга утыру"
+    ],
+    "scene": "a family sitting down to a set table seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "тәлинкә",
+     "кашык"
+    ],
+    "scene": "a plate with a spoon placed beside it on a white cloth"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "пычак",
+     "чәнечке"
+    ],
+    "scene": "a butter knife and fork laid in a neat row"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "казан",
+     "күкәй"
+    ],
+    "scene": "a steaming cauldron of soup and a bowl of boiled eggs in the middle of the table"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "чынаяк",
+     "кофе"
+    ],
+    "scene": "a porcelain teacup filled with coffee"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "газлы су",
+     "сок"
+    ],
+    "scene": "a child pouring fizzy water and juice, bubbles crackling"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "ашап алу",
+     "эчемлек"
+    ],
+    "scene": "a quick evening snack with drinks by the window, the table cleared"
+   }
+  ],
+  "st_paint_room": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "кызыл",
+     "яшел"
+    ],
+    "scene": "a painter's studio seen from above, red and green paint splashes on the floor"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ак",
+     "кара"
+    ],
+    "scene": "a black and white checkered door opening into a colourful room"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "зәңгәр",
+     "сары"
+    ],
+    "scene": "a girl walking with a blue bucket and a yellow brush"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "матур",
+     "яңа"
+    ],
+    "scene": "a beautiful new painting on an easel, glowing colours"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "кечкенә",
+     "зур"
+    ],
+    "scene": "a tiny brush next to a huge brush on a table"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "иске",
+     "карт"
+    ],
+    "scene": "an old painter humming while working on an old canvas"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "яшь",
+     "яхшы"
+    ],
+    "scene": "a young artist smiling at her good finished painting at sunset"
+   }
+  ],
+  "st_home_room": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "бүлмә",
+     "өстәл"
+    ],
+    "scene": "a cosy room seen from above, a wooden table in the middle"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ишек",
+     "тәрәзә"
+    ],
+    "scene": "an open door and a window letting sunlight in"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "урындык",
+     "сумка"
+    ],
+    "scene": "a bag hanging on a chair by the desk"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "учак",
+     "утын"
+    ],
+    "scene": "a warm fireplace crackling with firewood"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "каләм",
+     "дәфтәр"
+    ],
+    "scene": "a pencil lying on an open notebook"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "телефон",
+     "бишек"
+    ],
+    "scene": "a phone ringing softly next to a wooden cradle where a baby sleeps"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "китап",
+     "күлмәк"
+    ],
+    "scene": "a book on a chair and a dress hanging at the window at evening"
+   }
+  ],
+  "st_tasting": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "фикер",
+     "риза"
+    ],
+    "scene": "tasters around a long counter of small bowls seen from above, giving opinions"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "ач",
+     "теләү"
+    ],
+    "scene": "a hungry boy at the counter wishing for a taste"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "тозлы",
+     "баллы"
+    ],
+    "scene": "a salty pretzel and a sweet honey cake on two plates"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "ачы",
+     "әче"
+    ],
+    "scene": "a hot red pepper and a sour lemon making a girl pull a funny face"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "әйрән",
+     "сасы"
+    ],
+    "scene": "a glass of airan beside a strong smelling cheese"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "килешү",
+     "каршы"
+    ],
+    "scene": "two friends debating a flavour, one agreeing and one against"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "әйбәт",
+     "яман"
+    ],
+    "scene": "a smiling taster giving a thumbs up at the end of the evening"
+   }
+  ],
+  "st_wardrobe": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "кием",
+     "кию"
+    ],
+    "scene": "an open wardrobe full of clothes seen from above, a girl choosing"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "чалбар",
+     "итәк"
+    ],
+    "scene": "trousers and a skirt hanging on the wardrobe doors"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "футболка",
+     "шорты"
+    ],
+    "scene": "a boy in a t-shirt and shorts running out the door"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "кофта",
+     "яка"
+    ],
+    "scene": "a soft cardigan with an embroidered collar"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "җиң",
+     "киез"
+    ],
+    "scene": "a sleeve and a felt slipper on a shelf"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "туфли",
+     "сандали"
+    ],
+    "scene": "shoes and sandals tapping on a wooden floor"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "итек",
+     "оек"
+    ],
+    "scene": "leather boots and warm socks by the door at evening"
+   }
+  ],
+  "st_seasons": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "язгы",
+     "җәйге"
+    ],
+    "scene": "a coat rack seen from above with spring and summer coats"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "көзге",
+     "кышкы"
+    ],
+    "scene": "autumn and winter coats on hooks by a door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "куртка",
+     "шарф"
+    ],
+    "scene": "a boy putting on a jacket and scarf to go out"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "тун",
+     "бүрек"
+    ],
+    "scene": "a woman in a fur coat and fur hat in the snow"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "бияләй",
+     "шапка"
+    ],
+    "scene": "mittens and a cap on a bench"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "яулык",
+     "пальто"
+    ],
+    "scene": "a grandmother tying her headscarf and buttoning her coat"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "чана",
+     "боз"
+    ],
+    "scene": "children sledging on ice at sunset"
+   }
+  ],
+  "st_fitting": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "карау",
+     "уңайлы"
+    ],
+    "scene": "a fitting room with mirrors seen from above, a person turning to look"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "зәвыклы",
+     "килешле"
+    ],
+    "scene": "a stylish woman in an elegant becoming dress at the fitting room door"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "уңайсыз",
+     "тар"
+    ],
+    "scene": "a man struggling in a narrow uncomfortable jacket"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "килешсез",
+     "зәвыксыз"
+    ],
+    "scene": "a funny tasteless outfit on a mannequin, a friend laughing"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "җеп",
+     "инә"
+    ],
+    "scene": "a needle and thread on a pin cushion"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "кесә",
+     "билбау"
+    ],
+    "scene": "a tailor fixing a pocket and a sash with a soft hum"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "йомшак",
+     "күн"
+    ],
+    "scene": "a soft leather jacket hanging in the evening light"
+   }
+  ],
+  "st_swatches": [
+   {
+    "zoom": "eagle",
+    "words": [
+     "төс",
+     "буяу"
+    ],
+    "scene": "rows of colourful paint swatches seen from above"
+   },
+   {
+    "zoom": "gate",
+    "words": [
+     "рәсем",
+     "сәнгать"
+    ],
+    "scene": "an artist at a gallery door holding a picture"
+   },
+   {
+    "zoom": "path",
+    "words": [
+     "ачык",
+     "караңгы"
+    ],
+    "scene": "a path from light to dark shades of paint on the floor"
+   },
+   {
+    "zoom": "heart",
+    "words": [
+     "алсу",
+     "ал"
+    ],
+    "scene": "a pink rose and a scarlet tulip in a vase"
+   },
+   {
+    "zoom": "close",
+    "words": [
+     "көрән",
+     "соры"
+    ],
+    "scene": "a brown and grey swatch with a brush resting on them"
+   },
+   {
+    "zoom": "listen",
+    "words": [
+     "шәмәхә",
+     "зәңгәрсу"
+    ],
+    "scene": "a purple butterfly and a light blue one fluttering"
+   },
+   {
+    "zoom": "lookout",
+    "words": [
+     "чәчәк",
+     "күбәләк"
+    ],
+    "scene": "a field of flowers with butterflies at sunset"
+   }
+  ]
+ }
+}

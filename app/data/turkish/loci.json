@@ -26,7 +26,11 @@
      "hoş bulduk",
      "teşekkür ederim",
      "lütfen",
-     "güle güle"
+     "güle güle",
+     "dostça",
+     "davet",
+     "gezgin",
+     "samimiyet"
     ],
     "opening_meditation": "Merhaba! Hoş geldiniz. (Hello! Welcome.)",
     "closing_meditation": "Hoşça kal. Güle güle. (The one leaving and the one staying say goodbye.)"
@@ -46,7 +50,11 @@
      "yedi",
      "sekiz",
      "dokuz",
-     "on"
+     "on",
+     "baharat",
+     "biber",
+     "sayı",
+     "adet"
     ],
     "opening_meditation": "Count the sacks of spice: bir, iki, üç…",
     "closing_meditation": "On çuval baharat. (Ten sacks of spice.)"
@@ -66,7 +74,11 @@
      "ne kadar",
      "satmak",
      "almak",
-     "indirim"
+     "indirim",
+     "dükkâncı",
+     "esnaf",
+     "alış",
+     "iskonto"
     ],
     "opening_meditation": "Bu ne kadar? (How much is this?)",
     "closing_meditation": "Çok pahalı! İndirim var mı? (Very expensive! Is there a discount?)"
@@ -86,7 +98,11 @@
      "gemi",
      "dalga",
      "kıyı",
-     "boğaz"
+     "boğaz",
+     "feribot",
+     "denizci",
+     "balıkçı",
+     "olta"
     ],
     "opening_meditation": "Burada deniz var. (There is sea here.)",
     "closing_meditation": "Martılar vapurun peşinde. (The seagulls follow the ferry.)"
@@ -106,7 +122,11 @@
      "mor",
      "turuncu",
      "pembe",
-     "kahverengi"
+     "kahverengi",
+     "gri",
+     "gökkuşağı",
+     "kiremit",
+     "cam"
     ],
     "opening_meditation": "Mavi, kırmızı, sarı: the colours of the tiles.",
     "closing_meditation": "Gökyüzü mavi. (The sky is blue.)"
@@ -126,7 +146,11 @@
      "hangi",
      "nereye",
      "nereden",
-     "çay"
+     "çay",
+     "çaycı",
+     "çayhane",
+     "ocakçı",
+     "neşeli"
     ],
     "opening_meditation": "Nasılsınız? (How are you?)",
     "closing_meditation": "Bir çay, lütfen. (A tea, please.)"
@@ -146,7 +170,11 @@
      "mihrap",
      "çini",
      "ezan",
-     "kandil"
+     "kandil",
+     "kümbet",
+     "mescit",
+     "seccade",
+     "lamba"
     ],
     "opening_meditation": "Bakın, kubbe! (Look, a dome!)",
     "closing_meditation": "Avluda sessizlik var. (There is quiet in the courtyard.)"
@@ -166,7 +194,11 @@
      "desen",
      "lale",
      "renk",
-     "zemin"
+     "zemin",
+     "resim",
+     "ressam",
+     "tablo",
+     "sanat"
     ],
     "opening_meditation": "Suya bir damla boya! (A drop of paint on the water!)",
     "closing_meditation": "Kağıtta bir lale açtı. (A tulip opened on the paper.)"
@@ -186,7 +218,11 @@
      "lokum",
      "tavla",
      "şeker",
-     "ikram"
+     "ikram",
+     "kadeh",
+     "bardak",
+     "satranç",
+     "kakao"
     ],
     "opening_meditation": "Bir fincan kahve? (A cup of coffee?)",
     "closing_meditation": "Sohbet uzun, dostluk uzun. (The talk is long, the friendship is long.)"
@@ -220,7 +256,11 @@
      "istasyon",
      "bilet",
      "yolcu",
-     "şoför"
+     "şoför",
+     "işsizlik",
+     "şimendifer",
+     "durak",
+     "demir"
     ],
     "opening_meditation": "İşçiler fabrikaya gidiyor. (The workers are going to the factory.)",
     "closing_meditation": "İyi yolculuklar! (Have a good journey!)"
@@ -240,7 +280,11 @@
      "inşa etmek",
      "güvenli",
      "dayanışma",
-     "geçmiş olsun"
+     "geçmiş olsun",
+     "zelzele",
+     "yardımcı",
+     "gönüllü",
+     "imdat"
     ],
     "opening_meditation": "Komşular yardıma geldi. (The neighbours came to help.)",
     "closing_meditation": "Geçmiş olsun. Birlikte yeniden kuracağız. (May it be past. Together we will build again.)"
@@ -274,7 +318,11 @@
      "arkeoloji",
      "sikke",
      "Romalı",
-     "harabe"
+     "harabe",
+     "arkeolog",
+     "anıt",
+     "virane",
+     "antika"
     ],
     "opening_meditation": "Burada antik bir tiyatro var. (There is an ancient theatre here.)",
     "closing_meditation": "Taşlar eski, şehir yeni. (The stones are old, the city is new.)"
@@ -294,7 +342,11 @@
      "meydan",
      "hastane",
      "kütüphane",
-     "postane"
+     "postane",
+     "bina",
+     "eczane",
+     "kitabevi",
+     "otel"
     ],
     "opening_meditation": "Hastane nerede? (Where is the hospital?)",
     "closing_meditation": "Mahallemiz yeniden kuruldu. (Our neighbourhood was built again.)"
@@ -328,7 +380,11 @@
      "ayak",
      "kol",
      "kalp",
-     "diş"
+     "diş",
+     "havlu",
+     "sabun",
+     "saç",
+     "tıraş"
     ],
     "opening_meditation": "Başım ağrıyor. (My head hurts.)",
     "closing_meditation": "Ellerini yıka. (Wash your hands.)"
@@ -348,7 +404,11 @@
      "ceket",
      "etek",
      "çorap",
-     "giymek"
+     "giymek",
+     "kadife",
+     "keten",
+     "eşarp",
+     "düğme"
     ],
     "opening_meditation": "Burada ipek var. (There is silk here.)",
     "closing_meditation": "Ceketini giy. (Put on your jacket.)"
@@ -368,7 +428,11 @@
      "taş",
      "toprak",
      "gökyüzü",
-     "güneş"
+     "güneş",
+     "dağcı",
+     "huş",
+     "gürgen",
+     "sedir"
     ],
     "opening_meditation": "Burada dağ var. (There is a mountain here.)",
     "closing_meditation": "Güneş dağın üstünde. (The sun is above the mountain.)"
@@ -388,7 +452,11 @@
      "soğuk",
      "güneşli",
      "serin",
-     "fırtına"
+     "fırtına",
+     "boran",
+     "şimşek",
+     "yağmurlu",
+     "yel"
     ],
     "opening_meditation": "Hava nasıl? (How is the weather?)",
     "closing_meditation": "Bugün hava serin. (Today the weather is cool.)"
@@ -408,7 +476,11 @@
      "keçi",
      "kurt",
      "arı",
-     "kelebek"
+     "kelebek",
+     "civciv",
+     "hindi",
+     "böcek",
+     "kirpi"
     ],
     "opening_meditation": "Burada kedi var. (There is a cat here.)",
     "closing_meditation": "Arılar çiçekte. (The bees are on the flower.)"
@@ -428,7 +500,11 @@
      "süt",
      "pilav",
      "yoğurt",
-     "kahve"
+     "kahve",
+     "hamur",
+     "çorba",
+     "domates",
+     "besin"
     ],
     "opening_meditation": "Afiyet olsun! (Enjoy your meal!)",
     "closing_meditation": "Bir bardak su, lütfen. (A glass of water, please.)"
@@ -448,7 +524,11 @@
      "çeşme",
      "secde",
      "ibadet",
-     "tespih"
+     "tespih",
+     "hattat",
+     "hürmet",
+     "molla",
+     "ilahiyat"
     ],
     "opening_meditation": "Yirmi kubbe! (Twenty domes!)",
     "closing_meditation": "Halının üstünde huzur. (Calm on the carpet.)"
@@ -468,7 +548,11 @@
      "usta",
      "kuvars",
      "kalıp",
-     "pişirmek"
+     "pişirmek",
+     "taşçı",
+     "marangozluk",
+     "sap",
+     "porselen"
     ],
     "opening_meditation": "Fırın sıcak! (The kiln is hot!)",
     "closing_meditation": "Mavi lale hiç solmaz. (The blue tulip never fades.)"
@@ -488,7 +572,11 @@
      "kahkaha",
      "hayal",
      "tef",
-     "gölge oyunu"
+     "gölge oyunu",
+     "güldürü",
+     "komedi",
+     "şakacı",
+     "figüran"
     ],
     "opening_meditation": "Perde açılıyor! (The screen opens!)",
     "closing_meditation": "Seyirci gülüyor, kavga yok. (The audience laughs, no quarrel.)"
@@ -522,7 +610,11 @@
      "kraliçe",
      "tanrı",
      "savaş",
-     "ateşkes"
+     "ateşkes",
+     "ejderha",
+     "bahadır",
+     "kahramanca",
+     "ozan"
     ],
     "opening_meditation": "Bu bir efsane. (This is a legend.)",
     "closing_meditation": "Savaş bitti, ateşkes var. (The war is over; there is a ceasefire.)"
@@ -542,7 +634,11 @@
      "müze",
      "yüzyıl",
      "geçmiş",
-     "gelecek"
+     "gelecek",
+     "devir",
+     "dönem",
+     "tarihçi",
+     "arşiv"
     ],
     "opening_meditation": "Burada eski bir duvar var. (There is an old wall here.)",
     "closing_meditation": "Geçmiş müzede, gelecek bizde. (The past is in the museum; the future is with us.)"
@@ -576,7 +672,11 @@
      "öğle",
      "gece",
      "zaman",
-     "randevu"
+     "randevu",
+     "saatçi",
+     "yelkovan",
+     "akrep",
+     "kronometre"
     ],
     "opening_meditation": "Saat kaç? (What time is it?)",
     "closing_meditation": "Saat üç buçuk. (It is half past three.)"
@@ -596,7 +696,11 @@
      "dans",
      "arkadaş",
      "tatil",
-     "deniz kenarı"
+     "deniz kenarı",
+     "bisikletçi",
+     "gitar",
+     "festival",
+     "plaj"
     ],
     "opening_meditation": "Akşam yürüyüşe çıkalım. (Let's go out for a walk this evening.)",
     "closing_meditation": "Gün batımı çok güzel. (The sunset is very beautiful.)"
@@ -616,7 +720,11 @@
      "zeytin",
      "üzüm",
      "incir",
-     "pazarlık"
+     "pazarlık",
+     "meyve",
+     "şeftali",
+     "portakal",
+     "hal"
     ],
     "opening_meditation": "Bir kilo üzüm, lütfen. (A kilo of grapes, please.)",
     "closing_meditation": "Zeytinler çok taze. (The olives are very fresh.)"
@@ -636,7 +744,11 @@
      "Müslüman",
      "sinagog",
      "şamdan",
-     "ilahi"
+     "ilahi",
+     "piskopos",
+     "istavroz",
+     "fitil",
+     "ezgi"
     ],
     "opening_meditation": "Cuma cami, cumartesi sinagog, pazar kilise. (Friday the mosque, Saturday the synagogue, Sunday the church.)",
     "closing_meditation": "Komşular bayramda buluşur. (Neighbours meet at the festival.)"
@@ -670,7 +782,11 @@
      "umut",
      "sabır",
      "şükür",
-     "gönül"
+     "gönül",
+     "gonca",
+     "şefkat",
+     "güven",
+     "samimi"
     ],
     "opening_meditation": "Burada barış var. (There is peace here.)",
     "closing_meditation": "Barış ve sevgi. (Peace and love.)"
@@ -690,7 +806,11 @@
      "merak",
      "kızgın",
      "sakin",
-     "heyecan"
+     "heyecan",
+     "duygu",
+     "gözyaşı",
+     "his",
+     "gülüş"
     ],
     "opening_meditation": "Bugün mutluyum. (Today I am happy.)",
     "closing_meditation": "Sakin ol. (Be calm.)"
@@ -710,7 +830,11 @@
      "çıkmak",
      "oturmak",
      "kalkmak",
-     "durmak"
+     "durmak",
+     "yolculuk",
+     "han",
+     "deve",
+     "yoldaş"
     ],
     "opening_meditation": "Eve gidiyorum. (I am going home.)",
     "closing_meditation": "Dur, otur, dinlen. (Stop, sit, rest.)"
@@ -730,7 +854,11 @@
      "yazmak",
      "yapmak",
      "vermek",
-     "beklemek"
+     "beklemek",
+     "uyku",
+     "ürün",
+     "yiyecek",
+     "gıda"
     ],
     "opening_meditation": "Kahvaltı yapıyorum. (I am having breakfast.)",
     "closing_meditation": "Seni bekliyorum. (I am waiting for you.)"
@@ -750,7 +878,11 @@
      "sormak",
      "dinlemek",
      "görmek",
-     "sevmek"
+     "sevmek",
+     "okuyucu",
+     "bilgi",
+     "düşünür",
+     "düşünce"
     ],
     "opening_meditation": "Türkçe öğreniyorum. (I am learning Turkish.)",
     "closing_meditation": "Seni seviyorum. (I love you.)"
@@ -770,7 +902,11 @@
      "her zaman",
      "bazen",
      "hiç",
-     "belki"
+     "belki",
+     "zamir",
+     "başlangıç",
+     "bağlam",
+     "kelime"
     ],
     "opening_meditation": "Şimdi değil, sonra. (Not now, later.)",
     "closing_meditation": "Belki yarın. (Maybe tomorrow.)"
@@ -790,7 +926,11 @@
      "hırka",
      "külah",
      "aşk",
-     "hoşgörü"
+     "hoşgörü",
+     "felsefe",
+     "şiirsel",
+     "çalgı",
+     "mistik"
     ],
     "opening_meditation": "Ney çalıyor. (The reed flute is playing.)",
     "closing_meditation": "Derviş döner, gönül dinlenir. (The dervish turns, the heart rests.)"
@@ -810,7 +950,11 @@
      "dokumacı",
      "nakış",
      "elibelinde",
-     "bereket"
+     "bereket",
+     "tel",
+     "iğne",
+     "bez",
+     "kumaş"
     ],
     "opening_meditation": "Tezgâhta iplik var. (There is thread on the loom.)",
     "closing_meditation": "Her düğüm bir dua. (Every knot is a wish.)"
@@ -830,7 +974,11 @@
      "avcı",
      "sıva",
      "kemik",
-     "yerleşim"
+     "yerleşim",
+     "mamut",
+     "kazık",
+     "kök",
+     "ilkel"
     ],
     "opening_meditation": "Kapı yok, çatıdan gir! (No door: come in from the roof!)",
     "closing_meditation": "Dokuz bin yıl önce de komşuluk vardı. (Nine thousand years ago there were neighbours too.)"
@@ -850,7 +998,11 @@
      "hoca",
      "cevap",
      "ters",
-     "nükte"
+     "nükte",
+     "akıllı",
+     "hazır",
+     "gülünç",
+     "bilmece"
     ],
     "opening_meditation": "Hoca eşeğe ters binmiş. (The Hoca rode his donkey backwards.)",
     "closing_meditation": "Gülmek de bir bilgelik. (Laughing is wisdom too.)"
@@ -884,7 +1036,11 @@
      "nine",
      "çocuk",
      "aile",
-     "akraba"
+     "akraba",
+     "büyükanne",
+     "büyükbaba",
+     "amca",
+     "kaynana"
     ],
     "opening_meditation": "Bu benim annem. (This is my mother.)",
     "closing_meditation": "Aile bir arada. (The family is together.)"
@@ -904,7 +1060,11 @@
      "sandalye",
      "yatak",
      "banyo",
-     "anahtar"
+     "anahtar",
+     "iskemle",
+     "kitaplık",
+     "paspas",
+     "jaluzi"
     ],
     "opening_meditation": "Burada mutfak var. (There is a kitchen here.)",
     "closing_meditation": "Kapıyı aç, lütfen. (Open the door, please.)"
@@ -924,7 +1084,11 @@
      "pazar",
      "gün",
      "hafta",
-     "bugün"
+     "bugün",
+     "gündüz",
+     "günorta",
+     "lahza",
+     "güncel"
     ],
     "opening_meditation": "Bugün pazartesi. (Today is Monday.)",
     "closing_meditation": "Cuma günü görüşürüz. (See you on Friday.)"
@@ -944,7 +1108,11 @@
      "dün",
      "yarın",
      "sabah",
-     "akşam"
+     "akşam",
+     "güz",
+     "bahar",
+     "yağmurluk",
+     "kartopu"
     ],
     "opening_meditation": "Kışın kar yağar. (In winter it snows.)",
     "closing_meditation": "Yarın sabah görüşürüz. (See you tomorrow morning.)"
@@ -964,7 +1132,11 @@
      "ders",
      "iş",
      "doktor",
-     "sınav"
+     "sınav",
+     "burs",
+     "ilkokul",
+     "müdür",
+     "öğretim"
     ],
     "opening_meditation": "Ben öğrenciyim. (I am a student.)",
     "closing_meditation": "Kitabını aç. (Open your book.)"
@@ -984,7 +1156,11 @@
      "bu",
      "şu",
      "evet",
-     "hayır"
+     "hayır",
+     "adaş",
+     "yakın",
+     "başka",
+     "iye"
     ],
     "opening_meditation": "Ben, sen, o; biz, siz, onlar.",
     "closing_meditation": "Evet, bu benim. (Yes, this is mine.)"
@@ -1004,7 +1180,11 @@
      "harf",
      "türbe",
      "ziyaret",
-     "ziyaretçi"
+     "ziyaretçi",
+     "imparatorluk",
+     "akçe",
+     "mozole",
+     "kolonat"
     ],
     "opening_meditation": "Cami ile tapınak yan yana. (The mosque and the temple side by side.)",
     "closing_meditation": "Taşlar tarihi anlatır. (The stones tell history.)"
@@ -1038,7 +1218,11 @@
      "korumak",
      "sel",
      "yükselmek",
-     "anı"
+     "anı",
+     "mecra",
+     "gölet",
+     "ırmak",
+     "sağanak"
     ],
     "opening_meditation": "Su yükseldi. (The water rose.)",
     "closing_meditation": "Anılarımızı koruyoruz. (We keep our memories safe.)"
@@ -1058,7 +1242,11 @@
      "kilim",
      "bahçe",
      "nar",
-     "dut"
+     "dut",
+     "konuksever",
+     "armağan",
+     "hediye",
+     "sandık"
     ],
     "opening_meditation": "Hoş geldin, misafir! (Welcome, guest!)",
     "closing_meditation": "Burada çok dil var. (There are many languages here.)"
@@ -1092,7 +1280,11 @@
      "alçak",
      "ova",
      "sınır",
-     "komşuluk"
+     "komşuluk",
+     "dağcılık",
+     "tümsek",
+     "taşlı",
+     "sarp"
     ],
     "opening_meditation": "Dağın zirvesinde kar var. (There is snow on the summit.)",
     "closing_meditation": "Bir dağ, çok isim, bir barış. (One mountain, many names, one peace.)"
@@ -1112,7 +1304,11 @@
      "sahne",
      "güvercin",
      "kırık",
-     "ağlamak"
+     "ağlamak",
+     "müzisyen",
+     "enstrüman",
+     "kiriş",
+     "ninni"
     ],
     "opening_meditation": "Bir türkü dinleyelim. (Let's listen to a folk song.)",
     "closing_meditation": "Ses dağdan dağa gider. (The voice goes from mountain to mountain.)"
@@ -1132,7 +1328,11 @@
      "avize",
      "bekçi",
      "konuk",
-     "divan"
+     "divan",
+     "hükümdar",
+     "mefruşat",
+     "krallık",
+     "görkem"
     ],
     "opening_meditation": "Saray dağın eteğinde. (The palace is at the foot of the mountain.)",
     "closing_meditation": "Konuk odası sıcak. (The guest room is warm.)"
@@ -1166,7 +1366,11 @@
      "köy",
      "kemençe",
      "horon",
-     "yeşillik"
+     "yeşillik",
+     "çiğdem",
+     "kulübe",
+     "ot",
+     "papatya"
     ],
     "opening_meditation": "Burada sis var. (There is fog here.)",
     "closing_meditation": "Kemençe çalıyor, herkes horon oynuyor. (The kemenche plays, everyone dances the horon.)"
@@ -1186,7 +1390,11 @@
      "inanç",
      "saygı",
      "merdiven",
-     "vadi"
+     "vadi",
+     "keşişlik",
+     "loş",
+     "meşale",
+     "sarkıt"
     ],
     "opening_meditation": "Burada sessizlik var. (There is silence here.)",
     "closing_meditation": "Saygı ile bak. (Look with respect.)"
@@ -1206,7 +1414,11 @@
      "melek",
      "aziz",
      "boya",
-     "rahibe"
+     "rahibe",
+     "çarmıh",
+     "haçvari",
+     "portre",
+     "palet"
     ],
     "opening_meditation": "Duvarda melek var. (There is an angel on the wall.)",
     "closing_meditation": "Çan sesi denize gider. (The sound of the bell goes to the sea.)"
@@ -1240,7 +1452,11 @@
      "altın",
      "at",
      "kuş",
-     "göz"
+     "göz",
+     "kısrak",
+     "tay",
+     "kırlangıç",
+     "serçe"
     ],
     "opening_meditation": "yol / юл, kız / кыз, göz / күз: one family, two spellings.",
     "closing_meditation": "Barış / тынычлык. (Peace in both.)"
@@ -1260,7 +1476,11 @@
      "seksen",
      "doksan",
      "yüz",
-     "bin"
+     "bin",
+     "numaralama",
+     "onuncu",
+     "altıncı",
+     "rakam"
     ],
     "opening_meditation": "kırk / кырык, otuz / утыз, bin / мең.",
     "closing_meditation": "Yüz yıl barış. (A hundred years of peace.)"
@@ -1280,7 +1500,11 @@
      "inanmak",
      "saygılı",
      "anlayış",
-     "ibadethane"
+     "ibadethane",
+     "insancıl",
+     "evrensel",
+     "ekümenik",
+     "kolektif"
     ],
     "opening_meditation": "Mavi kubbe, altın kubbe. (A blue dome, a golden dome.)",
     "closing_meditation": "Yan yana, barış içinde. (Side by side, in peace.)"
@@ -1300,7 +1524,11 @@
      "halat",
      "ocak",
      "çoban",
-     "sürü"
+     "sürü",
+     "gocuk",
+     "atlı",
+     "nal",
+     "kürk"
     ],
     "opening_meditation": "Otağın kapısı güneşe bakar. (The tent door faces the sun.)",
     "closing_meditation": "Bir ocak, üç dil, bir aile. (One hearth, three languages, one family.)"
@@ -1334,7 +1562,11 @@
      "kilit",
      "af",
      "özgürlük",
-     "dönüşüm"
+     "dönüşüm",
+     "hür",
+     "istiklal",
+     "ihtiyar",
+     "kurtuluş"
     ],
     "opening_meditation": "Kalenin surları denize bakar. (The fortress walls look at the sea.)",
     "closing_meditation": "Kapılar açık: özgürlük. (The doors are open: freedom.)"
@@ -1354,7 +1586,11 @@
      "gölge",
      "dürüst",
      "insan",
-     "akıl"
+     "akıl",
+     "hakikat",
+     "dürüstlük",
+     "mesut",
+     "mütevazı"
     ],
     "opening_meditation": "Az ama yeterli. (Little, but enough.)",
     "closing_meditation": "Güneşimin önünden çekil. (Step out of my sunlight.) Diogenes' answer, as the story goes."
@@ -1374,7 +1610,11 @@
      "doğu",
      "batı",
      "yön",
-     "pusula"
+     "pusula",
+     "uydu",
+     "kuzeybatı",
+     "güneydoğu",
+     "okyanus"
     ],
     "opening_meditation": "Karanlıkta bir ışık. (A light in the dark.)",
     "closing_meditation": "Kuzey, güney, doğu, batı: her yönden barış. (North, south, east, west: peace from every direction.)"
@@ -1394,6 +1634,10 @@
      "sonsuz",
      "söz",
      "kucaklamak",
+     "esenlik",
+     "sevimli",
+     "candan",
+     "kucak",
      "gül"
     ],
     "opening_meditation": "Yurtta sulh, cihanda sulh. (Peace at home, peace in the world.)",

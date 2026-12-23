@@ -20,6 +20,15 @@
      "мәчет",
      "керү",
      "Казан",
+     "азан",
+     "имам",
+     "мәдрәсә",
+     "капка",
+     "мәйдан",
+     "фирүзә",
+     "күгәрчен",
+     "мәдәният",
+     "дин",
      "шәһәр",
      "башкала"
     ],
@@ -36,6 +45,14 @@
      "калфак",
      "әби",
      "калу",
+     "кирпеч",
+     "тәхет",
+     "әмир",
+     "әкият",
+     "тылсым",
+     "борынгы",
+     "карга",
+     "ялгыз",
      "тарих",
      "түбәтәй"
     ],
@@ -51,6 +68,14 @@
      "урам",
      "кибет",
      "бару",
+     "почта",
+     "журнал",
+     "юл",
+     "мәче",
+     "туп",
+     "кала",
+     "тирәк",
+     "яфрак",
      "парк",
      "бакча",
      "күрше"
@@ -85,6 +110,11 @@
      "халык",
      "өйрәнү",
      "сөйләшү",
+     "мәгариф",
+     "фән",
+     "кәгазь",
+     "игътибар",
+     "кагыйдә",
      "дәреслек",
      "ручка",
      "такта",
@@ -104,7 +134,15 @@
      "хикәя",
      "шигырь",
      "уку",
-     "китапханә"
+     "китапханә",
+     "әдәбият",
+     "әдип",
+     "шагыйрь",
+     "мөхәррир",
+     "сүзлек",
+     "мәкалә",
+     "әсәр",
+     "әлифба"
     ],
     "opening_meditation": "Ross and Kefeli live here — Kazan's Muslim history as palace context. Listen: Мин бу китапны укыйм. (I am reading this book.)",
     "closing_meditation": ""
@@ -124,7 +162,11 @@
      "укып утыру",
      "язып кую",
      "җибәрү",
-     "кабатлау"
+     "кабатлау",
+     "тәрҗемәче",
+     "сүз",
+     "мәкаль",
+     "аваз"
     ],
     "opening_meditation": "Put a letter between two dictionaries. Translate it, read it through and send it.",
     "closing_meditation": ""
@@ -183,7 +225,15 @@
      "көн",
      "чакыру",
      "сату",
-     "алу"
+     "алу",
+     "дуслык",
+     "туй",
+     "сырга",
+     "энҗе",
+     "шәл",
+     "ефәк",
+     "сылу",
+     "чибәр"
     ],
     "opening_meditation": "сатып алу = compound verb 'sell-and-take' = buy; only алу conjugates, сатып stays as a fixed converb. Listen: Дустым туган көненә чакырса, матур бүләк сатып алырга кирәк. (If my friend invites me to their birthday, I need to buy a nice gift.)",
     "closing_meditation": ""
@@ -202,7 +252,12 @@
      "чабу",
      "сикерү",
      "ишетү",
-     "кызык"
+     "кызык",
+     "уен",
+     "ярыш",
+     "җиңү",
+     "җиңүче",
+     "катнашучы"
     ],
     "opening_meditation": "Imagine a football rolling past a chessboard. Listen for a flute and follow the players.",
     "closing_meditation": ""
@@ -219,7 +274,14 @@
      "кул бирү",
      "сөйләү",
      "рәхмәт әйтү",
-     "саубуллашу"
+     "саубуллашу",
+     "койма",
+     "әфәнде",
+     "килен",
+     "кияү",
+     "баҗа",
+     "адрес",
+     "әңгәмә"
     ],
     "opening_meditation": "Arrive, exchange greetings, tell a story, thank your host and say goodbye.",
     "closing_meditation": ""
@@ -250,6 +312,12 @@
      "мәхәббәт",
      "сагыну",
      "ярату",
+     "кайгы",
+     "өмет",
+     "куен",
+     "кот",
+     "оят",
+     "жәл",
      "җан",
      "көлү",
      "елау",
@@ -265,6 +333,15 @@
     "display_name": "Баш бүлмәсе – The Head Room",
     "words": [
      "баш",
+     "фәлсәфә",
+     "фәлсәфи",
+     "ис",
+     "төш",
+     "киңәш",
+     "акыллы",
+     "мәсьәлә",
+     "нәтиҗә",
+     "мөмкинлек",
      "уйлау",
      "хәтерләү",
      "оныту",
@@ -285,7 +362,14 @@
      "курку",
      "сөю",
      "көлеп җибәрү",
-     "елап җибәрү"
+     "елап җибәрү",
+     "шәп",
+     "ялкау",
+     "сак",
+     "тылсымчы",
+     "ялгыш",
+     "очраклы",
+     "мәшгуль"
     ],
     "opening_meditation": "Imagine a friend opening the door. Describe the first feeling, then the reaction that follows.",
     "closing_meditation": ""
@@ -316,6 +400,13 @@
      "өй",
      "сату",
      "алу",
+     "башкорт",
+     "кымыз",
+     "дала",
+     "юрга",
+     "айгыр",
+     "байтал",
+     "ватан",
      "авыл",
      "ил",
      "сәяхәт"
@@ -331,6 +422,15 @@
     "words": [
      "бару",
      "ат",
+     "тарихи",
+     "дан",
+     "ватандаш",
+     "гасыр",
+     "таш",
+     "бакыр",
+     "көмеш",
+     "канат",
+     "карчыга",
      "елга",
      "тау",
      "күрү"
@@ -351,7 +451,13 @@
      "Стәрлетамак",
      "завод",
      "сәгать заводы",
-     "сәяхәт итү"
+     "сәяхәт итү",
+     "сәнәгать",
+     "эшче",
+     "порт",
+     "республика",
+     "тегермән",
+     "күмер"
     ],
     "opening_meditation": "Trace five city names on a route map. Find the watch factory, then plan the journey.",
     "closing_meditation": ""
@@ -427,7 +533,8 @@
      "сакаллы",
      "мыеклы",
      "кендек",
-     "күкрәк"
+     "күкрәк",
+     "ияк"
     ],
     "opening_meditation": "Start with a silhouette, add hair and facial details, then step back and describe the portrait.",
     "closing_meditation": ""
@@ -464,7 +571,10 @@
      "бару",
      "машина",
      "автобус",
-     "күпер"
+     "күпер",
+     "якын",
+     "киң",
+     "ерак"
     ],
     "opening_meditation": "Motion to a direction takes the dative (уңга, сулга, төньякка). Spatial postpositions (янында, эчендә) take possessive + locative. Listen: Уңга бор, аннары туры бар. (Turn right, then go straight.)",
     "closing_meditation": ""
@@ -483,7 +593,12 @@
      "алып килү",
      "алып бару",
      "алып китү",
-     "барып килү"
+     "барып килү",
+     "юлдаш",
+     "утыргыч",
+     "оч",
+     "урын",
+     "адым"
     ],
     "opening_meditation": "Follow a passenger boarding, getting off and carrying things in different directions.",
     "closing_meditation": ""
@@ -514,7 +629,16 @@
      "бару",
      "килү",
      "өйрәнү",
-     "эшләү"
+     "эшләү",
+     "йолдыз",
+     "яшьлек",
+     "тамыр",
+     "оя",
+     "тормыш",
+     "гомер",
+     "яңалык",
+     "файда",
+     "йолдызлык"
     ],
     "opening_meditation": "Future definite = vstem + -ачак/-әчәк (vowel-stems: -ячак/-ячәк) + endings. Soften certainty with doubt words (бәлки, ихтимал) or the presumptive -дыр. Listen: Бәлки, мин иртәгә Уфага барачакмын. (Perhaps I will go to Ufa tomorrow.)",
     "closing_meditation": ""
@@ -536,7 +660,9 @@
      "мәктәп",
      "университет",
      "укытучы",
-     "студент"
+     "студент",
+     "җитәкче",
+     "әгъза"
     ],
     "opening_meditation": "Stacks the conditional (тырышсам) with the future definite (өйрәнәчәкмен) and the desiderative (эшлисем килә) — three tenses/moods practicing the same ambition. Listen: Тырышсам, мин Америка университетында эшлим. (If I try, I work at an American university.)",
     "closing_meditation": ""
@@ -557,7 +683,10 @@
      "эш",
      "вакыт",
      "минут",
-     "сәгать"
+     "сәгать",
+     "чак",
+     "заман",
+     "урта"
     ],
     "opening_meditation": "This week's room. The timeline: кичә → бүген → иртәгә → берсекөнгә. 'Next' = киләсе (the coming one): киләсе атнада / айда / елда; 'last' = узган. Before/after = ablative + элек/соң: эштән соң. Listen: Берсекөнгә без Казанга барачакбыз. (The day after tomorrow we will go to Kazan.)",
     "closing_meditation": ""
@@ -609,7 +738,12 @@
      "дәвам итү",
      "бетерү",
      "эшләп бетерү",
-     "бетү"
+     "бетү",
+     "тимерче",
+     "тимер",
+     "бау",
+     "тишек",
+     "уймак"
     ],
     "opening_meditation": "Imagine a clock above a workbench. Start a task, keep going and finish it.",
     "closing_meditation": ""
@@ -636,6 +770,15 @@
     "name": "The Question Corner",
     "display_name": "Сорау почмагы – The Question Corner",
     "words": [
+     "тәкъдим",
+     "дөрес",
+     "дөреслек",
+     "хата",
+     "мәгънә",
+     "башка",
+     "охшаш",
+     "тиң",
+     "сирәк",
      "җавап",
      "әйтү",
      "аңлату",
@@ -651,6 +794,8 @@
     "name": "The Connector Corner",
     "display_name": "Бәйләгечләр почмагы – The Connector Corner",
     "words": [
+     "ярым",
+     "үз",
      "һәм",
      "ләкин",
      "әмма",
@@ -673,6 +818,7 @@
     "name": "The Question Words Room",
     "display_name": "Сорау сүзләре – The Question Words Room",
     "words": [
+     "эз",
      "кем",
      "нәрсә",
      "нинди",
@@ -718,6 +864,11 @@
      "сату",
      "алу",
      "хастаханә",
+     "савыт",
+     "тамчы",
+     "яра",
+     "сау",
+     "үсемлек",
      "табип",
      "сәламәтлек",
      "ярдәм"
@@ -740,6 +891,9 @@
      "болгану",
      "әйләнү",
      "тию",
+     "ютәл",
+     "тир",
+     "шеш",
      "авыру",
      "авырту"
     ],
@@ -762,7 +916,10 @@
      "ябыгу",
      "йоклау",
      "шөгыльләнү",
-     "спорт"
+     "спорт",
+     "куәт",
+     "куәтле",
+     "көч"
     ],
     "opening_meditation": "Тазарырга! / Ябыгырга! — the slide's two bare-infinitive imperatives, body-positive vs. body-critical framing side by side. Listen: Тәнем сәламәт булсын. (May my body be healthy.)",
     "closing_meditation": ""
@@ -780,7 +937,13 @@
      "ярдәм итү",
      "ял итү",
      "көтеп тору",
-     "утыру"
+     "утыру",
+     "йокы",
+     "юрган",
+     "сабыр",
+     "бәбәй",
+     "кан",
+     "бавыр"
     ],
     "opening_meditation": "Imagine waiting for help, describing your condition and taking a break after treatment.",
     "closing_meditation": ""
@@ -814,7 +977,14 @@
      "башлану",
      "киену",
      "салкын",
-     "тию"
+     "тию",
+     "яңгыр",
+     "болыт",
+     "болытлы",
+     "җил",
+     "яшен",
+     "суык",
+     "эссе"
     ],
     "opening_meditation": "Concessive drill: Августта гына башланса да — even a far-off, narrow condition (only in August) still takes the same -са да pattern. Listen: Салкын тисә, чәй белән бал эч. (If you catch a cold, drink tea with honey.)",
     "closing_meditation": ""
@@ -829,6 +999,14 @@
      "хайкинг",
      "сорау",
      "йөрү",
+     "агач",
+     "каен",
+     "нарат",
+     "чыршы",
+     "имән",
+     "гөмбә",
+     "аю",
+     "бүре",
      "күл",
      "ял"
     ],
@@ -848,7 +1026,13 @@
      "очу",
      "йөзү",
      "карап тору",
-     "сизү"
+     "сизү",
+     "дулкын",
+     "аккош",
+     "акчарлак",
+     "көймә",
+     "кармак",
+     "чуртан"
     ],
     "opening_meditation": "Follow a ray over the sea. Point to the fish below and trace a flight above the water.",
     "closing_meditation": ""
@@ -865,7 +1049,14 @@
      "сарык",
      "дуңгыз",
      "тавык",
-     "күркә"
+     "күркә",
+     "каз",
+     "әтәч",
+     "үгез",
+     "бозау",
+     "ишәк",
+     "кәҗә",
+     "абзар"
     ],
     "opening_meditation": "Walk past the animals one at a time. Close your eyes and name them on the way back.",
     "closing_meditation": ""
@@ -896,6 +1087,14 @@
      "итү",
      "тыңлау",
      "белү",
+     "закон",
+     "хокук",
+     "фәрман",
+     "чик",
+     "вөҗдан",
+     "абруй",
+     "хөрмәт",
+     "әһәмият",
      "ярау",
      "кирәк"
     ],
@@ -916,7 +1115,12 @@
      "кайту",
      "яту",
      "йокларга яту",
-     "йоклап китү"
+     "йоклап китү",
+     "таң",
+     "кояш",
+     "чык",
+     "тустаган",
+     "каеш"
     ],
     "opening_meditation": "Rehearse a morning routine, then retrace the steps to bedtime.",
     "closing_meditation": ""
@@ -935,7 +1139,12 @@
      "яшәү",
      "ясау",
      "кую",
-     "калдыру"
+     "калдыру",
+     "фатир",
+     "йорт",
+     "чиләк",
+     "тотам",
+     "почмак"
     ],
     "opening_meditation": "Pack the television, look for the key, move in and decide where everything goes.",
     "closing_meditation": ""
@@ -969,6 +1178,10 @@
      "табын",
      "эчү",
      "ашау",
+     "калак",
+     "каһвә",
+     "коймак",
+     "эремчек",
      "шикәр",
      "ипи",
      "каймак"
@@ -1042,6 +1255,10 @@
      "китү",
      "бару",
      "түләү",
+     "чакрым",
+     "төтен",
+     "тузан",
+     "һава",
      "көтү",
      "соңару",
      "туктау"
@@ -1061,6 +1278,11 @@
      "дәрес",
      "җырлау",
      "бию",
+     "көй",
+     "җырчы",
+     "биюче",
+     "халыкара",
+     "сандугач",
      "туган тел",
      "чит тел",
      "тәрҗемә"
@@ -1085,7 +1307,9 @@
      "кисү",
      "салу",
      "кушу",
-     "болгату"
+     "болгату",
+     "серкә",
+     "арпа"
     ],
     "opening_meditation": "Choose ingredients from the shelf, then cut, add, mix and stir them at the stove.",
     "closing_meditation": ""
@@ -1105,7 +1329,11 @@
      "банан",
      "лимон",
      "сатып алу",
-     "ашап карау"
+     "ашап карау",
+     "җимеш",
+     "чия",
+     "алмагач",
+     "чөгендер"
     ],
     "opening_meditation": "Choose fruit by shape and colour. Buy one piece, then taste it.",
     "closing_meditation": ""
@@ -1126,7 +1354,10 @@
      "сок",
      "газлы су",
      "ашарга утыру",
-     "ашап алу"
+     "ашап алу",
+     "азык",
+     "күкәй",
+     "казан"
     ],
     "opening_meditation": "Lay out five objects, pour a drink and sit down for a bite.",
     "closing_meditation": ""
@@ -1192,7 +1423,10 @@
      "китап",
      "сумка",
      "телефон",
-     "күлмәк"
+     "күлмәк",
+     "бишек",
+     "утын",
+     "учак"
     ],
     "opening_meditation": "The postposition drill-room: everything is somewhere relative to the furniture. Sentence recipe: [place phrase] + [thing] + бар/юк — Өстәл астында сумка юк. Listen: Китап өстәл өстендә ята. (The book lies on the table.)",
     "closing_meditation": ""
@@ -1211,7 +1445,12 @@
      "фикер",
      "риза",
      "каршы",
-     "килешү"
+     "килешү",
+     "ач",
+     "сасы",
+     "әйрән",
+     "әйбәт",
+     "яман"
     ],
     "opening_meditation": "Imagine four samples. Describe each taste, decide what you want, then give your opinion.",
     "closing_meditation": ""
@@ -1232,7 +1471,10 @@
      "туфли",
      "сандали",
      "итек",
-     "кию"
+     "кию",
+     "яка",
+     "җиң",
+     "киез"
     ],
     "opening_meditation": "Choose an outfit, put it on and find a pair of shoes to match.",
     "closing_meditation": ""
@@ -1254,7 +1496,9 @@
      "шарф",
      "бүрек",
      "шапка",
-     "яулык"
+     "яулык",
+     "чана",
+     "боз"
     ],
     "opening_meditation": "Move through the four seasons, choosing a coat, a hat and accessories for each.",
     "closing_meditation": ""
@@ -1271,7 +1515,15 @@
      "килешсез",
      "зәвыклы",
      "зәвыксыз",
-     "карау"
+     "карау",
+     "җеп",
+     "инә",
+     "билбау",
+     "кесә",
+     "тар",
+     "куе",
+     "күн",
+     "йомшак"
     ],
     "opening_meditation": "Try two outfits in the mirror. Compare comfort, fit and style in pairs.",
     "closing_meditation": ""
@@ -1290,7 +1542,12 @@
      "алсу",
      "соры",
      "шәмәхә",
-     "рәсем"
+     "рәсем",
+     "буяу",
+     "ал",
+     "сәнгать",
+     "чәчәк",
+     "күбәләк"
     ],
     "opening_meditation": "Lay the colour samples beside a drawing and sort them from light to dark.",
     "closing_meditation": ""
