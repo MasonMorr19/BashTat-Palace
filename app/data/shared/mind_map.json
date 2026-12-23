@@ -526,12 +526,6 @@
        "type": "town"
       },
       {
-       "name": "Astrakhan",
-       "note": "Tatars of the Volga delta",
-       "kind": "idea",
-       "type": "town"
-      },
-      {
        "name": "Mustafino",
        "note": "Musa Jalil's birthplace",
        "kind": "idea",
@@ -832,16 +826,10 @@
        "type": "village"
       },
       {
-       "name": "Дымково Dymkovo",
+       "name": "Дымково Dymkovo (Kirov)",
        "note": "clay toys (Kirov)",
        "kind": "yours",
        "type": "village"
-      },
-      {
-       "name": "Киров Kirov",
-       "note": "on the Vyatka",
-       "kind": "yours",
-       "type": "town"
       },
       {
        "name": "Городец Gorodets",
@@ -893,15 +881,9 @@
      "places": [
       {
        "name": "Санкт-Петербург St Petersburg",
-       "note": "bridges at night",
+       "note": "the Hermitage, bridges at night",
        "kind": "yours",
        "type": "town"
-      },
-      {
-       "name": "Эрмитаж The Hermitage",
-       "note": "the Winter Palace museum",
-       "kind": "yours",
-       "type": "village"
       },
       {
        "name": "Псков Pskov",
