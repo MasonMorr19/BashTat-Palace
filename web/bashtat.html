@@ -2286,6 +2286,10 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     var seen = {}, own = (q || p.id === "russian") && !S ? allWords(p).filter(function (w) {
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
     var ent = S ? [] : q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
+    if (q) {  // the word itself first, then words that start with it, then the rest
+      var rank = function (e) { var w = String(e[0]).toLowerCase(); return w === q ? 0 : w.indexOf(q) === 0 ? 1 : w.indexOf(q) >= 0 ? 2 : 3; };
+      ent = ent.map(function (e, i) { return [rank(e), i, e]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
+    }
     var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
     var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
