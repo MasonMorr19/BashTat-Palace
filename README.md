@@ -460,7 +460,9 @@ Everything is written once and built into three versions. New places, words, voi
 (`tools/artifact/VERSION`, V_1, V_1.1 ...) shows under the title. Build it with
 `python3 tools/build_artifact.py` (bumps the version; `--same` keeps it; needs ffmpeg and Pillow),
 then upload the folder with the artifact tool's `publish_files` (slug `d11d6b04-65ad-4720-8539-e897d5ec35fe`,
-at most 256 files and 64 MiB a call; the first call with mode `replace`). Differences from the PC app, on purpose:
+at most 256 files and 64 MiB a call, all in the default patch mode). Since V_1.15 every file but `index.html` sits in a
+folder named for the version (`v1-15/`, `window.BASHTAT_BASE`), because the server will not take back a path an earlier
+upload removed: upload `index.html` last, then remove the old version's folder with one more call. Differences from the PC app, on purpose:
 - One artifact version may hold at most 256 MiB and 512 files, so clips are re-encoded from 24 to 16 kbps mono
   and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
   and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`

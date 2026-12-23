@@ -1,3 +1,4 @@
+var BASE = window.BASHTAT_BASE || "";  // the version folder all files sit in (tools/build_artifact.py)
 // BashTat artifact copy: clips are packed into audio/<palace>-NN.mp3 bundles (one file per clip
 // would be 39,000 files). app.js still asks for "palaces/.../word.mp3"; this swaps in a stand-in
 // Audio that fetches the bundle the first time a ▶ needs it, cuts the clip out and plays it.
@@ -5,11 +6,11 @@
   "use strict";
   var RealAudio = window.Audio, index = null, packs = {};
   function loadIndex() {
-    if (!index) index = fetch("audio/index.json").then(function (r) { if (!r.ok) throw new Error("audio/index.json " + r.status); return r.json(); });
+    if (!index) index = fetch(BASE + "audio/index.json").then(function (r) { if (!r.ok) throw new Error("audio/index.json " + r.status); return r.json(); });
     return index;
   }
   function pack(name) {
-    if (!packs[name]) packs[name] = fetch("audio/" + name).then(function (r) { if (!r.ok) throw new Error(name + " " + r.status); return r.arrayBuffer(); });
+    if (!packs[name]) packs[name] = fetch(BASE + "audio/" + name).then(function (r) { if (!r.ok) throw new Error(name + " " + r.status); return r.arrayBuffer(); });
     return packs[name];
   }
   // "palaces/tatar/audio_tat/x.mp3" -> blob: URL, or null when the clip is not in any bundle.
@@ -49,11 +50,11 @@
   var BLANK = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
   function picUrl(key) {
     if (picUrls[key]) return picUrls[key];
-    if (!picIndex) picIndex = fetch("pictures/index.json").then(function (r) { if (!r.ok) throw new Error("pictures/index.json " + r.status); return r.json(); });
+    if (!picIndex) picIndex = fetch(BASE + "pictures/index.json").then(function (r) { if (!r.ok) throw new Error("pictures/index.json " + r.status); return r.json(); });
     picUrls[key] = picIndex.then(function (ix) {
       if (!(key in ix.map)) return null;
       var name = ix.packs[ix.map[key]];
-      if (!picPacks[name]) picPacks[name] = fetch("pictures/" + name).then(function (r) { if (!r.ok) throw new Error(name + " " + r.status); return r.json(); });
+      if (!picPacks[name]) picPacks[name] = fetch(BASE + "pictures/" + name).then(function (r) { if (!r.ok) throw new Error(name + " " + r.status); return r.json(); });
       return picPacks[name].then(function (pk) {
         var bin = atob(pk[key]), a = new Uint8Array(bin.length);
         for (var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
