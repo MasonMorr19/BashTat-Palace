@@ -500,7 +500,8 @@ def build():
             "practiceLines": {lang: {en: nature_walk.dialogue(lang, row[lang]) for en, row in nature.items()}
                               for lang in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX},
-            "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json")}
+            "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json"),
+            "rugrammar": read_opt(ROOT / "app" / "data" / "russian" / "grammar.json")}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from the palaces. Do not edit by hand.\n" \

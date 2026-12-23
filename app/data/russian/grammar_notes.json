@@ -1,0 +1,45 @@
+{
+ "about": "Hand-kept notes for the Russian Grammar room, written for a learner who already speaks Russian and wants the rules in one place. Our own wording and examples; the tables beside them come from Wiktionary (tools/russian_grammar.py).",
+ "cases": [
+  {"key": "nominative", "ru": "именительный", "q": "кто? что?", "use": "The subject, and the dictionary form. Also after это and in naming.", "preps": "", "ex": "Это мой брат.", "en": "This is my brother."},
+  {"key": "genitive", "ru": "родительный", "q": "кого? чего?", "use": "Of: owner and part. After нет, не было, не будет. After numbers 5 and up (and 2-4 in the singular). Quantity words: много, мало, сколько.", "preps": "без, для, до, из, из-за, от, около, после, с (from), у", "ex": "У сестры нет времени.", "en": "My sister has no time."},
+  {"key": "dative", "ru": "дательный", "q": "кому? чему?", "use": "To or for someone: the receiver. The person who feels or needs: мне холодно, ему нужно. Age: ей двадцать лет.", "preps": "к, по", "ex": "Я дал другу книгу.", "en": "I gave my friend a book."},
+  {"key": "accusative", "ru": "винительный", "q": "кого? что?", "use": "The direct object. Movement into or onto (в, на + accusative = where to). Time: в пятницу, всю ночь.", "preps": "в, на (where to), за (for, behind: where to), про, через", "ex": "Мы идём в театр.", "en": "We are going to the theatre."},
+  {"key": "instrumental", "ru": "творительный", "q": "кем? чем?", "use": "With what or by what. Together with someone (с). After быть, стать, работать when it means a role: стать врачом.", "preps": "с (with), за, над, под, перед, между", "ex": "Она пишет ручкой.", "en": "She writes with a pen."},
+  {"key": "prepositional", "ru": "предложный", "q": "о ком? о чём?", "use": "Only after a preposition. Where (в, на + prepositional = where at). About (о).", "preps": "в, на (where at), о / об, при", "ex": "Книга лежит на столе.", "en": "The book is on the table."}
+ ],
+ "aspect": [
+  {"rule": "Imperfective: the action as a process, a habit, or something repeated. Perfective: one whole action with a result.", "impf": "Я читал книгу весь вечер.", "pf": "Я прочитал книгу.", "en": "I was reading the book all evening. / I read the book (and finished it)."},
+  {"rule": "Habits and repetition take the imperfective.", "impf": "Каждое утро он пьёт кофе.", "pf": "Утром он выпил кофе и ушёл.", "en": "Every morning he drinks coffee. / In the morning he drank a coffee and left."},
+  {"rule": "Perfective verbs have no present tense: their present-looking form is the future.", "impf": "Я пишу письмо.", "pf": "Я напишу письмо.", "en": "I am writing a letter. / I will write a letter."},
+  {"rule": "After начинать, кончать, продолжать, and after нельзя meaning 'mustn't', use the imperfective infinitive.", "impf": "Он начал писать.", "pf": "Здесь нельзя курить.", "en": "He started writing. / You mustn't smoke here."},
+  {"rule": "A request: the perfective imperative asks for one action. The imperfective imperative invites, urges, or gives a standing rule.", "impf": "Садитесь, пожалуйста!", "pf": "Сядьте сюда.", "en": "Please, do sit down! / Sit here."}
+ ],
+ "motion": {
+  "rule": "Eight pairs of motion verbs. The first verb in each pair is one trip in one direction, happening now or as a single journey. The second is a round trip, a habit, or moving about with no single direction.",
+  "pairs": [
+   ["идти", "ходить", "go on foot"], ["ехать", "ездить", "go by vehicle"], ["бежать", "бегать", "run"], ["лететь", "летать", "fly"],
+   ["плыть", "плавать", "swim, sail"], ["нести", "носить", "carry (on foot)"], ["вести", "водить", "lead"], ["везти", "возить", "carry (by vehicle)"]
+  ],
+  "examples": [
+   {"ru": "Сейчас я иду в магазин.", "en": "I'm going to the shop now (one direction)."},
+   {"ru": "Я часто хожу в магазин.", "en": "I often go to the shop (habit)."},
+   {"ru": "Вчера я ходил в кино.", "en": "Yesterday I went to the cinema (and came back)."}
+  ],
+  "prefixes": [
+   ["при-", "arrive", "прийти, приехать"], ["у-", "leave", "уйти, уехать"], ["в- / во-", "go in", "войти, въехать"], ["вы-", "go out", "выйти, выехать"],
+   ["пере-", "cross, move", "перейти, переехать"], ["за-", "drop in", "зайти, заехать"], ["под- / подо-", "approach", "подойти, подъехать"], ["от- / ото-", "move away", "отойти, отъехать"],
+   ["до-", "reach", "дойти, доехать"], ["про-", "pass by, through", "пройти, проехать"], ["об- / обо-", "go round", "обойти, объехать"], ["с- / со-", "go down; go and come back", "сойти, съездить"]
+  ],
+  "prefix_rule": "With a prefix, the one-direction verb becomes a perfective (прийти), and the round-trip verb becomes its imperfective (приходить). ехать and плыть take a different stem: приезжать, приплывать."
+ },
+ "participles": [
+  {"name": "Present active", "ru": "-ущ- / -ющ- / -ащ- / -ящ-", "from": "imperfective present", "ex": "читающий", "en": "(who is) reading"},
+  {"name": "Past active", "ru": "-вш- / -ш-", "from": "past stem", "ex": "читавший, прочитавший", "en": "(who) read"},
+  {"name": "Present passive", "ru": "-ем- / -им-", "from": "imperfective transitive", "ex": "читаемый", "en": "being read"},
+  {"name": "Past passive", "ru": "-нн- / -енн- / -т-", "from": "mostly perfective transitive", "ex": "прочитанный, открытый", "en": "(which was) read, opened"},
+  {"name": "Adverbial (gerund), imperfective", "ru": "-я / -а", "from": "present stem", "ex": "читая", "en": "while reading"},
+  {"name": "Adverbial (gerund), perfective", "ru": "-в / -вши", "from": "perfective", "ex": "прочитав", "en": "having read"}
+ ],
+ "stress": "Russian stress can move. In a noun it may jump from the stem to the ending (рука́, ру́ку, ру́ки). In a verb it may move between the infinitive and the present (писа́ть, пишу́, пи́шешь), or between the past forms (бы́л, была́, бы́ло). The tables mark every stress. The stress drill picks words whose stress moves."
+}
