@@ -469,6 +469,11 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
 - Since V_1.11 the web copy also leaves out the recordings of the dictionary's example sentences (Tatoeba as well as
   the long FLORES+ news lines), unless a walk, station or Perch also says the line. The sentences still show and
   ▶ uses the browser's voice; the PC app and Streamlit keep every recording (owner's choice, 2026-12-23).
+- Since V_1.14 every clip a walk, station or Perch says always goes in, and the other recordings (mostly the open
+  dictionaries: Turkish alone has 46,000) share the space that is left equally between the four languages, most-used
+  words first (counted in each language's example sentences; `share_out()` in `tools/build_artifact.py`). The build
+  prints how many fit, e.g. Turkish 16,275 of 45,098 at V_1.14. A word left out plays with the browser's voice
+  (owner's choice 2026-12-23: "fit what you can and what is reasonable for each of the four languages").
 - For visitors (V_1.9): the web copy opens with a short 👋 welcome (what BashTat is, how to walk a place, live counts),
   closed with one button and brought back from Settings. Settings there leaves out the PC picture and ▶ helper tools
   (`window.BASHTAT_WEB`).
