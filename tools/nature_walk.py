@@ -30,6 +30,17 @@ def comparisons():
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def companions():
+    """Bashkir, Tatar and Turkish partners of the Russian book words, by Russian word."""
+    with (SOURCE / "book_companions.tsv").open(encoding="utf-8", newline="") as f:
+        return {r["russian"]: r for r in csv.DictReader(f, delimiter="\t")}
+
+
+def sure(row, lang):
+    """Two or more sources give this partner."""
+    return ";" in row[lang + "_src"]
+
+
 def load():
     with (SOURCE / "words.tsv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))

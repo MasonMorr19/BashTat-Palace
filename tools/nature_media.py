@@ -7,7 +7,7 @@ import time
 import traceback
 import webbrowser
 
-from nature_walk import AUDIO, ROOT, load, prompts, dialogue, comparisons
+from nature_walk import AUDIO, ROOT, load, prompts, dialogue, comparisons, companions
 
 sys.path.insert(0, str(ROOT / "tools/paint"))
 import make_prompts
@@ -50,6 +50,8 @@ def pending(words):
         idx = index(folder)
         texts = [r[lang] for r in words.values()]
         texts.extend(r[lang] for r in extra)
+        if lang != "russian":
+            texts += [r[lang] for r in companions().values() if r[lang]]
         texts += [line for row in words.values() for line in dialogue(lang, row[lang])]
         if lang == "russian":
             texts += book_texts()
