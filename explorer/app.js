@@ -1862,6 +1862,11 @@
     if (first) { state.palace = start.id; state.wing = walk.id; state.station = first.id; }
   }
   if (location.hash === "#contexts") state.tab = "contexts";
+  // Streamlit shows one browser room at a time (app/app.py browser_room).
+  if (window.BASHTAT_START) {
+    if (D.palaces.some(function (x) { return x.id === window.BASHTAT_START.palace; })) state.palace = window.BASHTAT_START.palace;
+    if (ROOMS.some(function (r) { return r[0] === window.BASHTAT_START.tab; })) state.tab = window.BASHTAT_START.tab;
+  }
   function loadedUsage(pack) {
     usage = pack || {};
     if (state.tab === "contexts") render();

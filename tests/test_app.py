@@ -52,6 +52,17 @@ class EveryRoom(unittest.TestCase):
         self.assertTrue(any("Şiir ve Şarkı" in r for r in rooms) and any("Perches" in r for r in rooms))
         self.assertTrue(any("Verb Sheet" in r for r in rooms))
 
+    def test_rooms_shared_with_the_browser_app(self):
+        """Streamlit has the same rooms as BashTat.bat: these five show the browser room itself."""
+        for palace, names in (("tatar", ("Words in context", "Tatar Grammar", "Peace Gate", "Add word", "Text hunt")),
+                              ("bashkir", ("Words in context", "Peace Gate", "Add word", "Text hunt")),
+                              ("russian", ("Words in context", "Peace Gate"))):
+            at = self.open()
+            at.radio(key="palace_choice").set_value(palace).run()
+            _, rooms = self.rooms(at)
+            for name in names:
+                self.assertTrue(any(name in r for r in rooms), f"{palace}: {name}")
+
     def test_russian_mind(self):
         rooms = self.walk("russian")
         for name in ("Perches", "Audio Dictionary", "Review"):
