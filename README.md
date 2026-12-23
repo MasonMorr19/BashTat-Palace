@@ -1,55 +1,482 @@
-# BashTat Palace
+# BashTat Palace · БашТат
 
-**BashTat** (БашТат) is one offline study app for **Bashkir**, **Tatar**,
-**Turkish** and **Russian**. Each Mind keeps its own progress and recordings.
+> *Тыныслыҡ · Тынычлык · Barış · Мир.* Peace, in the app's four languages. Walk a place, meet two words in a picture, hear them, and keep them.
 
-## Four Minds side by side
+**BashTat** is one offline study app for **Bashkir**, **Tatar**, **Turkish** and **Russian**, built as a set of memory palaces. Each language is a **Mind** with its own walk, words, voice, progress and colours:
 
-Open [Words in context](explorer/index.html#contexts) for four aligned columns:
-Bashkir, Tatar, Turkish and Russian. Search in any of those languages or English.
-**Dictionary finds** has 24 selected comparisons; **All** adds the 182 painted
-walk concepts. The 24 comparisons do not add duplicate Review cards.
+- **The Vaults and word files** are the master copies: two Obsidian vaults (Tatar and Turkish), the imported Bashkir palace, and cross-checked word lists.
+- **The app** reads them and turns them into practice: places to walk, painted scenes, recorded voices, gentle review, a verb lab, maps and a word graph. It works with no internet.
 
-**In context** adds 12 real examples when the optional local FLORES+ pack
-is present. Highlighting shows the word form in each sentence. Press a
-headword to hear it. Full aligned examples are **not** part of the new
-comparison data shipped in the single-file export. See the
-[source and rebuild notes](palaces/russian/README.md).
+Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tahanan), the Tagalog Mind.
 
-## Everyday life and Nature walk
+**The colour key.** Turkic verbs are built from pieces, and the Tatar Verb Lab colours every piece by its job. One raw word becomes a small sentence:
 
-Open [Everyday life](explorer/index.html#everyday/russian/home) for a house,
-covered market, schoolroom, kitchen table, town library, street fair and holiday table, or [Nature walk](explorer/index.html#nature/russian/grove)
-for the birch grove, island crossing, meadow trail, mountain spring, winter field and village orchard.
-Each place has **seven** painted scenes (🦅 Eagle's eye, 🚪 Gate, 🛤️ Path, ❤️ Heart, ✋ Close-up,
-👂 Listen, 🔭 Lookout) with two words apiece: 14 words a place, 182 in all. Press **Listen** for the active Mind, expand **Compare voices** to
-hear the other three, or switch Minds while keeping your place in the scene.
-The paintings are memory cues, not identification guides.
+| Raw | Coloured | Read it |
+|---|---|---|
+| **бармадым** | 🟦 бар · 🟥 ма · 🟨 ды · 🟩 м | go · not · did · I = *I did not go* |
 
-Use **Ask & answer** for a short model exchange. **Listen & choose** hides
-the transcript until you answer; **Say it first** prompts you to answer aloud
-before selecting a word. Neither listens to your microphone. Retry only the
-words you missed, without changing the regular Review schedule.
+🟦 stem · 🟥 not · 🟨 tense · 🟩 person. The app is not only flashcards: one tested engine builds each Tatar form from these pieces, so every form in the Verb Lab chart follows the same rules.
 
-| Mind | New in Everyday life | Returning words | Unique review cards in total |
-|---|---:|---:|---:|
-| Bashkort | 33 | 3 | 342 |
-| Tatar | 21 | 15 | 559 |
-| Turkish | 25 | 11 | 659 |
-| Russian | 36 | 0 | 182 (with the 2026-12-22 places) |
+---
 
-The thirteen Perches are shared across languages. The street fair and the holiday table
-(2026-12-22) were inspired by Ufa vlog episodes about a street fair and Bashkir and Tatar food; they are
-imagined scenes, and their words come from the open word bank below.
+## Contents
 
-**🚂 Journey across Russia** (2026-12-23) is a third shared walk of seven *real* places: the BRICS summit
-hall in Kazan (2024), Veliky Novgorod (birch-bark letters, Sadko), Omsk's Vrubel art museum, Tomsk's
-university, the Volga in song and painting, a youth forum on the future, Rishat Tukhvatullin's concert tour, modern stars (AY YOLA, Andrey Gubin,
-Rinat Rakhmatullin, USAL) and classics (Salih Saydashev, Zagir Ismagilov, Ilham Shakirov); musicians named at the
-owner's request. 63 pictures, 126 new words in all four languages (Russian 308 in all),
-each recorded in four voices. Facts and sources: [palaces/russian/README.md](palaces/russian/README.md).
+1. [At a glance](#at-a-glance)
+2. [The idea](#the-idea)
+3. [Repository layout](#repository-layout)
+4. [Quick start](#quick-start)
+5. [The four Minds](#the-four-minds)
+6. [The memory palace](#the-memory-palace)
+   - [Shared illustrated walks](#shared-illustrated-walks)
+   - [Seven pictures at every station](#seven-pictures-at-every-station)
+   - [Perches: places within a locus](#perches-places-within-a-locus)
+7. [The app, room by room](#the-app-room-by-room)
+8. [Three versions, one content](#three-versions-one-content)
+9. [Words and where they come from](#words-and-where-they-come-from)
+10. [Voices and recordings](#voices-and-recordings)
+11. [Pictures](#pictures)
+12. [BashTat Net: the word graph](#bashtat-net-the-word-graph)
+13. [TV, radio and live captions](#tv-radio-and-live-captions)
+14. [Windows helpers](#windows-helpers-double-click)
+15. [Editing and rebuilding](#editing-and-rebuilding)
+16. [Health checks, tests and CI](#health-checks-tests-and-ci)
+17. [How changes are made](#how-changes-are-made)
+18. [Conventions for anyone editing](#conventions-for-anyone-editing)
+19. [Privacy, sources and licences](#privacy-sources-and-licences)
+20. [What is not certain yet](#what-is-not-certain-yet)
+21. [Roadmap](#roadmap)
+22. [Glossary](#glossary)
 
-### Where new Russian–Bashkir pairs come from: the open word bank
+---
+
+## At a glance
+
+<!-- counts:start -->
+| | 🦅 Bashkort | 🕌 Tatar | 🌹 Turkish | 🌲 Russian |
+|---|---:|---:|---:|---:|
+| Own loci | 11 | 14 | 13 | 0 |
+| Own stations | 11 | 54 | 61 | 0 |
+| Own Perches | 19 | 10 | 31 | 0 |
+| Different words in the walks | 616 | 906 | 1,038 | 308 |
+| Dictionary entries | 7,559 | 1,362 | 46,032 | 0 |
+| Example sentences | 1,721 | 8,463 | 13,780 | 0 |
+| Voice clips | 9,411 | 25,589 | 5,953 | 633 |
+| Pictures | 221 | 502 | 705 | 154 |
+
+**Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
+**BashTat Net:** 5,015 nodes, 10,885 links. **All together:** 41,586 voice clips and 1,582 pictures.
+<!-- counts:end -->
+
+The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind; the Russian Mind so far lives entirely in the shared walks.
+
+---
+
+## The idea
+
+1. **Place first, word second.** A word sticks better when it has somewhere to live. You walk a real or imagined place, and each stop holds a few words, a picture and a short scene.
+2. **Two words, one picture.** A station has seven pictures with two words each: fourteen words you can see. The scene is chosen so that the picture *is* the reminder.
+3. **Cousins side by side.** Bashkir, Tatar and Turkish are related. "Water" is **һыу** in Bashkir, **су** in Tatar and **su** in Turkish. Learning one gives you a head start in the next, so the app keeps them next to each other, with Russian beside them as the language they share a country or a history with.
+4. **Gentle practice.** Review rests longer each time you remember (1, 2, 4, 8, then 16 days). A finished station lights a lantern, and lanterns never go out. There are no streaks to lose.
+5. **Peace is the last word.** Any thread about war or conquest ends on a peace word, and the last room of a Perch comes home to тыныслыҡ, тынычлык or barış.
+6. **Honest about certainty.** New walk words need two dictionaries that agree, and no teacher has checked them all. What is unchecked is marked. See [What is not certain yet](#what-is-not-certain-yet).
+7. **Offline first.** No CDN, no account, no cloud needed to study. It should work behind a VPN and on an old laptop.
+
+The reasons behind the technical choices are in [ARCHITECTURE.md](ARCHITECTURE.md).
+
+---
+
+## Repository layout
+
+```
+BashTat-Palace/
+├── README.md                  this file
+├── ARCHITECTURE.md            how it is built, and why it is built that way
+├── AGENTS.md                  short guide for coding agents (Codex, Claude Code): layout, checks, rules
+├── BashTat.bat                start here on Windows: the app at http://localhost:8600
+├── *.bat, make_shortcuts.ps1  Windows helpers: record, paint, hunt texts, import words, push, captions
+├── streamlit_app.py           starts app/app.py (the same file on a laptop and on Streamlit Cloud)
+├── palaces.json               the manifest: which palaces exist and where they came from
+├── palaces/                   each language's source material, clips and pictures
+│   ├── bashkir/               the imported Bashkir app (kept as it came), clips in app/audio_bak
+│   ├── tatar/                 the Obsidian Tatar Vault, tools/vault.py, clips in audio_tat
+│   ├── turkish/               the Obsidian Türkiye Vault, clips in audio_tr
+│   └── russian/               the shared walks: words.tsv, perches.json, source notes, clips in audio_rus
+├── app/                       the Streamlit app and the data every version reads
+│   ├── app.py, modules/       the Streamlit rooms
+│   └── data/
+│       ├── bashkir/ tatar/ turkish/ russian/   words, loci, Perches, dictionary, sentences (mostly generated)
+│       ├── shared/            Peace Gate, word endings, practice lists, the mind map plan
+│       ├── paint/             picture prompts and hand-written scenes
+│       └── net/, world/       Tatar–Bashkir twins; TV channels and media found
+├── explorer/                  the browser app: index.html, app.js, style.css, data.js (generated), offline map
+├── web/                       bashtat.html (the whole app in one file) and net.html (graph viewer), both generated
+├── net/                       BashTat Net: the graph as JSON and as Cypher for Neo4j
+├── corpus/                    texts you bring in: open/ is shared, private/ never leaves the PC
+├── inbox/                     the word inbox (one TSV per language)
+├── playlists/                 TV channel lists for VLC
+├── docs/                      plans, the Perch recipe, the verb engine notes, mind-maps.html
+├── tools/                     builders, checks, voices, painter, live captions (see Editing and rebuilding)
+├── tests/                     unit tests for the tools, the data, the engines and every Streamlit room
+└── .github/workflows/         health.yml and tests.yml, run on every push and pull request
+```
+
+---
+
+## Quick start
+
+### Windows
+
+1. Install **Python 3** from [python.org](https://www.python.org/downloads/) and tick *Add Python to PATH*.
+2. Download or clone this repository.
+3. Double-click **`BashTat.bat`**. It starts a small server on your computer only and opens http://localhost:8600/explorer/index.html. Keep its window open while you study.
+4. Optional: run **`make_shortcuts.ps1`** once for Desktop shortcuts, or **`run_app.bat`** for the Streamlit version (it installs what it needs the first time).
+
+### macOS or Linux
+
+```sh
+python3 tools/serve.py               # the browser app on this computer
+pip install -r requirements.txt      # only for the Streamlit version
+streamlit run streamlit_app.py
+```
+
+### No Python at all
+
+Open **`web/bashtat.html`** in any browser. It is the whole app in one file; next to the repository folder it also finds the recorded clips.
+
+### Your first ten minutes
+
+1. Pick a Mind at the top: 🦅 Bashkort, 🕌 Tatar, 🌹 Turkish or 🌲 Russian.
+2. Open **🗺️ Palace**, choose a place and look at its seven pictures. Press ▶ to hear each word.
+3. Say the words before you look, then press the button that lights the station's lantern.
+4. Open **🔄 Review** the next day. It brings back only what is ready.
+
+### Moving your progress
+
+Progress stays in your own browser. **⚙️ Settings** saves it as one JSON file and loads it on another computer.
+
+---
+
+## The four Minds
+
+| | 🦅 Bashkort Mind | 🕌 Tatar Mind | 🌹 Turkish Mind (Gül) | 🌲 Russian Mind |
+|---|---|---|---|---|
+| **Its walk** | Ufa to the upper Ağiҙel | Kazan and themed wings | İstanbul to Sinop | the shared walks |
+| **Master copy** | imported palace + `tools/bashkir_new_stations.json` | Obsidian Tatar Vault | Obsidian Türkiye Vault | `palaces/russian/words.tsv` |
+| **Rooms of its own** | Golden Light, Ural-Batyr, Four Birds, Alphabet, Sentence Builder, Cultural Context and more | Verb Lab, Grammar, Сәлам course, Lectures & Books | Verb Sheet, Şiir ve Şarkı | none yet |
+| **Voice** | Meta MMS Bashkir | Meta MMS Tatar | Meta MMS Turkish | Meta MMS Russian |
+| **More detail** | [palaces/bashkir](palaces/bashkir/README.md) | [palaces/tatar](palaces/tatar/README.md) | [palaces/turkish](palaces/turkish/README.md) | [palaces/russian](palaces/russian/README.md) |
+
+### 🦅 Bashkort Mind
+
+Eleven loci, each with one station. Six of them also have Perches, 19 in all:
+
+| # | Locus | What it is |
+|---:|---|---|
+| 1 | **Өфө** (Ufa) | Eagle's Perch, the capital |
+| 2 | **Ике Фонтан** | Meeting of Waters |
+| 3 | **Өс шихан** | the lone hills Toratau, Yuraktau and Kushtau |
+| 4 | **Шүлгәнташ** (Shulgan-Tash) | Crow's Archive, the painted cave |
+| 5 | **Ямантау** (Yamantau) | Anqa's Ascent, the high mountain |
+| 6 | **Белорет** (Beloretsk) | Ringdove's Forge |
+| 7 | **Ете Ҡыҙ** | Seven Sisters in the Sky |
+| 8 | **Бижбуляк** (Bizhbulyak) | Ringdove's Hearth |
+| 9 | **Сермән** (Sermenevo) | The Morning Meadow: a hollow stem learns to sing |
+| 10 | **Иҫке Собханғол** (Starosubkhangulovo) | The Honey Tree: a climb to a wild-bee hive |
+| 11 | **Нөгөш** (Nugush) | The August Shore: a day by the lake |
+
+Stations 9 to 11 (2026-12-23) are the first of the owner's 26 picks along the Ağiҙel. They live in `tools/bashkir_new_stations.json`, so the imported palace stays exactly as it came. The builder stops if a word is missing from the cross-checked bank, is already in the palace, or a place lists fewer than two sources. The walks are imagined; the place facts are kept to what the sources say.
+
+**Two kinds of Bashkir.** The app teaches the written standard. The Bashkir spoken in the west and north-west sounds closer to Tatar; those forms are not in the app yet.
+
+**About the word cards.** Search and Review count a word once per language even when
+the walk visits it twice. Two Fountains, Three Shikhans and Seven Girls now have
+40, 29 and 28 cards. Five words return from other stops; 18 senses were selected
+from both Google SMOL/GATITOS (CC BY 4.0) and Wiktionary via Kaikki (CC BY-SA 4.0).
+See [the lexicon](app/data/bashkir/lexicon.json) for entries, credits and URLs,
+and [the Bashkir builder](tools/build_bashkir_mind.py) for the selected meanings.
+The builder also disambiguates nine reused IDs so matching search results
+don't share audio button keys in Streamlit.
+The [74 additional cards](tools/bashkir_station_cards.tsv) give the original
+prompt, study spelling, selected English sense and two source references.
+60 prompts retain their spelling. For the other 14, the **study** column is
+what to learn, not a claim that both forms are valid. For example, the two
+mountain cards use Йөрәктау and Ҡуштау. Where the original was ambiguous,
+we chose a related, sourced word for the scene (ҡурсау → ҡурғау,
+эҫ → эҫе, сағыш → һағыш) rather than glossing the unclear form.
+Йөрәктау and нимә? have new locally synthesized clips. The archived import
+is unchanged. See the [source key](#bashkir-card-sources) below.
+
+### 🕌 Tatar Mind
+
+Fourteen wings: Landmarks, Civic places, People, Emotion, Cities & water, Body, Direction, Time, Grammar, Health, Nature, Family, Use cases and Description. The master copy is the Obsidian **Tatar Vault** (`palaces/tatar/Tatar Vault`, start at *00 Учак*).
+
+The [Tatar builder](tools/build_tatar_mind.py) places 63 previously unassigned
+Vault words and promotes 27 existing Grammar expressions to study cards.
+Question Corner, Connector Corner and Question Words now have 5, 12 and 13 cards.
+The two bound suffix pairs stay under “Say it here.” Another 194 previously
+unplaced words now have [21 short scenes](tools/tatar_study_stations.json)
+within the existing wings. Try **Use cases → The kitchen pantry**,
+**Description → Open wardrobe**, or **Direction → On the platform**.
+These are practice scenes, not new geographic claims. They reuse the Vault's
+meanings and audio and leave earlier station numbers and review keys intact.
+
+### 🌹 Turkish Mind (Gül)
+
+İstanbul → Kocaeli → Düzce → Bursa → Troy → İzmir → Konya → Ankara → Batman → Ağrı Dağı → Trabzon → Kazan → Sinop. **Kazan** is the bridge to Tatar Mind, and **Sinop**, the harbour of peace, is where the walk ends on *gül* (rose).
+
+The master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Vault/`, start at *00 Gül*). Edit it, then double-click `build_turkish.bat`, or run `python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py`. The plan for its next rooms is in [docs/turkish-plan.md](docs/turkish-plan.md).
+
+### 🌲 Russian Mind
+
+The newest Mind. It has the three shared walks, its own dictionary and its own review queue. Because each of its words comes with its Bashkir, Tatar and Turkish partner, it is also the easiest place to compare all four.
+
+---
+
+## The memory palace
+
+A **palace** is one language's whole walk. Inside it:
+
+```
+palace  →  locus (a place)  →  station (a stop)  →  seven rooms  →  two words in each picture
+                           ↘  Perch (a small real place)  →  seven rooms  →  three or four words each
+```
+
+**The seven rooms** are the same everywhere, so your feet learn the order:
+
+| Room | Look for |
+|---|---|
+| 🦅 Eagle's eye | the whole place from above |
+| 🚪 Gate | the way in |
+| 🛤️ Path | something met on the way |
+| ❤️ Heart | the main thing that happens here |
+| ✋ Close-up | one object, near enough to touch |
+| 👂 Listen | the sound of the place |
+| 🔭 Lookout | the view back; in a Perch, a peace word |
+
+They follow the seven stairs of Diwa ng Tahanan (I To Be … VII To Intend).
+
+**One example.** At **Нөгөш**, the Path room shows a beaver jumping from the river bank. Two words live in it: **һикереү** (to jump) and **ҡондоҙ** (beaver). See the splash, and both come back.
+
+### Shared illustrated walks
+
+Three walks belong to all four Minds. Every scene carries two words, and every word is recorded in all four languages: eight recordings a picture.
+
+| Walk | Places |
+|---|---|
+| 🌿 **Nature walk** | birch grove, island crossing, meadow trail, mountain spring, winter field, village orchard |
+| 🏠 **Everyday life** | house, covered market, schoolroom, kitchen table, town library, street fair, holiday table |
+| 🚂 **Journey across Russia** | the BRICS summit hall in Kazan (2024), Veliky Novgorod, Omsk's Vrubel art museum, Tomsk's university, the Volga in song and painting, a youth forum, Rishat Tukhvatullin's concert tour, modern stars (AY YOLA, Andrey Gubin, Rinat Rakhmatullin, USAL) and classics (Salih Saydashev, Zagir Ismagilov, Ilham Shakirov) |
+
+The first two walks are imagined scenes. The third is about real places, and its musicians are named at the owner's request; its facts and sources are in [palaces/russian/README.md](palaces/russian/README.md).
+
+- **Listen** plays the active Mind; **Compare voices** plays the other three.
+- **Ask & answer** is a short model exchange.
+- **Listen & choose** hides the text until you answer.
+- **Say it first** asks you to speak before you pick. It does not use your microphone.
+- You can retry only the words you missed, without changing your review schedule.
+
+The paintings are memory cues, not guides for identifying plants or animals.
+
+### Seven pictures at every station
+
+Stations get the same seven rooms, one picture each, and each picture carries **two of the station's own words**: seven pictures, fourteen words. They live in `app/data/<palace>/station_rooms.json` (two words and a short scene for the painter per room) and show at the top of a station. `python tools/station_rooms.py` checks them, and `--gaps` lists stations still to do. There are none left: all 11 Bashkort, 54 Tatar and 61 Turkish stations have their seven.
+
+To give every stop fourteen words, open words were added first: 255 Tatar (Wiktionary glosses that match the gloss of their Bashkir twin) and 244 Turkish (English and Russian Wiktionary agreeing). They are written as notes in the two vaults, and every one is recorded.
+
+### Perches: places within a locus
+
+A **Perch** is where the eagle lands: any real place inside a locus, and not only a town. An arena, a university, a restaurant or a market all count. You zoom in through the seven rooms. Each room has a scene to picture (👁️ what you see, 🗿 who is there, 🎬 what they do; the painter paints exactly this), three or four words with their sources, a pattern sentence ("Бында … бар.", "Монда … бар.", "Burada … var.": *There is … here*), and, where one fits, a real example sentence with its link.
+
+| Mind | Perches | A few of them |
+|---|---:|---|
+| 🦅 Bashkort | 19 | the Ufa Arena, Bashkir State University, Gostiny Dvor, Һабантуй, the apiary Умарталыҡ, the World Folkloriada, the Zilim river, the Shulgan-Tash cave |
+| 🕌 Tatar | 10 | the Kazan Kremlin, the Old Tatar Quarter, Tubatay, Bolgar, Sviyazhsk, the Yelabuga hillfort |
+| 🌹 Turkish | 31 | landmarks, mosques, churches, a monastery, a palace and a fortress |
+
+Facts are short, in our own words, with sources linked; `unsure` marks what a speaker should check. Coordinates are added only where a source gives them, and those places appear as gold dots on the map. Where a place has a history of conquest, its last room ends on a peace word. The recipe for writing one is in [docs/perch-recipe.md](docs/perch-recipe.md).
+
+### Mind maps
+
+[docs/mind-maps.html](docs/mind-maps.html) draws one map per palace of everything built (every locus with its stations and Perches and their word counts) and one of the places planned next (★ marks the owner's own picks), plus the shared walks and the river road Ağiҙel → Kama → Idel. `python tools/mind_map.py` makes it. A planned place's facts are unchecked until it is built, and then it leaves the plan.
+
+---
+
+## The app, room by room
+
+The browser app is the main one: a sidebar with the Minds, the rooms, your lanterns and today's review, and the open room on the right. On a phone the sidebar folds behind ☰.
+
+### Rooms in every Mind
+
+| Room | What it does |
+|---|---|
+| 🗺️ **Palace** | The walk: loci, stations with their seven pictures, Perches, word cards with beats and ▶, and the lantern for each station |
+| 🗣️ **Words in context** | Four columns, Bashkir, Tatar, Turkish and Russian. Search in any of them or in English. *Dictionary finds* has 24 chosen comparisons; *All* adds the shared walks. *In context* adds 12 real examples when the optional FLORES+ pack is on the PC |
+| 🔊 **Audio Dictionary** | Your palace words first, then open dictionary entries, each with its source. It also finds a word hidden inside its endings (*китапларны* → *китап* "book" + plural + object); that is a guess, and is marked as one |
+| 💬 **Example Sentences** \* | Real sentences with English, 75 a page, with a page box, 🎲 a random page and the ← → keys |
+| 🔄 **Review** | A gentle Leitner box: a card rests 1, 2, 4, 8, then 16 days. A word counts once even if the walk visits it twice |
+| 🦅 **Perches** | Every small place in the Mind, each with its seven rooms |
+| 🕸️ **Net Explorer** | The word graph: twins, themes, places and relations |
+| 🕊️ **Peace Gate** | The word for peace in Tatar, Bashkir and Turkish, with Tagalog *kapayapaan*: root, ending, a sentence, recordings and two sources |
+| 📈 **Your Journey** | Lanterns, days, milestones and a private reflection journal, all kept in your browser |
+| 📺 **TV & World TV**, 📻 **Radio & podcasts** \* | Channels and shows that were found playing when last checked |
+| 🧘 **Sacred Practice** \* | Breathing and silence timers, a log of thoughts, and progress you set yourself |
+| 📥 **Study files** | Downloads: the one-file app, a zip with every clip, an Anki deck and a printable PDF whose QR codes play each word |
+| ➕ **Add word**, 📚 **Text hunt** \* | Bring in your own words and texts (see [Windows helpers](#windows-helpers-double-click)) |
+| ⚙️ **Settings** | Voice speed, save, load or reset progress, choose or repaint pictures |
+
+\* Not in the Russian Mind yet.
+
+### Bashkort rooms
+
+| Room | What it does |
+|---|---|
+| ⚔️ **Ural-Batyr Epic** | The epic in ten chapters: story, memory palace, vocabulary and meaning |
+| ✨ **Golden Light** | A legacy proverb and the ten Ural-Batyr stations |
+| 📚 **Four Birds** | Four ways of knowing, with a quiz and readings of Kierkegaard and Wittgenstein |
+| 🔤 **Alphabet** | All 42 letters; the 9 special ones have a sound and an example |
+| ✍️ **Sentence Builder** | Patterns and a sorted word bank; hears the sentence word by word and saves it as an MP3 (with BashTat.bat open) |
+| 📖 **Cultural Context** | Words by culture theme, using OCM codes (the anthropologists' outline of cultural materials) |
+| ⚖️ **Independence**, 🌟 **Truth Unveiled**, 📚 **The Eleven Pillars** | Twelve reasons; proverbs, a timeline and cultural facts; the ideas behind the app |
+| 🗺️ **Geography** | The offline map, shared with Tatar Mind (below) |
+
+### Tatar rooms
+
+| Room | What it does |
+|---|---|
+| 🧩 **Verb Lab** | 157 verbs, 7 tenses, 6 persons, yes and no, every form in coloured pieces |
+| 📚 **Grammar** | Cases, pronouns, days, numbers, comparing, linking words and sentence building |
+| 📗 **Сәлам course** | Two modules so far (17 lessons), following the order of the Сәлам school course in our own words |
+| 🎓 **Lectures & Books** | Media notes from the Tatar Vault |
+
+**The Verb Lab in detail.**  📊 a chart of any verb, 7 tenses ×
+6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
+person) and spoken when tapped; 🧱 build a form from tiles (one tile is a wrong-harmony
+twin); ✍️ fill in all six persons; 🔍 spot the mistake (the wrong form breaks a real
+rule: one stem for every ending, or the wrong vowel harmony); 🎡 the verb wheel
+(spin verb, tense, person, say it, reveal); 📜 the verb list with pegs, chains and
+rules, and a 🌉 Bashkir bridge line from your notes. The 157 verbs come from `tools/build_verbs.py`, which merges the vault's
+principal parts, the Verb Lab pegs, both your worksheets (incl. 30 compound verbs
+with their glosses), the Present-Tense Studio and the Verb Volvelle into
+`app/data/tatar/verbs.json` (`--check` in health). Every form comes from ONE engine,
+`tools/tatar_verbs.py`, copied line for line to `explorer/verbs.js`;
+`tests/test_tatar_verbs.py` checks both against a hand-checked answer table
+(`tests/fixtures/tatar_verbs.json`) and against each other for every verb. See
+`docs/tatar-verb-engine.md` for where the older engines disagreed and why. The
+engine also matches your own Super Guide and Studio charts form for form (89 sets),
+your Verb Volvelle (224 of 224) and your worksheet engine (574 of 576), and its "will"
+and future rules follow Burbiel's *Tatar Grammar* (§968-971), used to check, not copied.
+
+**Verb Lab · 📇 Worksheet (the default view):** three equal columns of verb cards across a desktop screen (two on a narrow window, one on a phone; the browser app uses most of the screen width on desktop), laid out like your Master Conjugation Worksheet:
+one card per verb (back-vowel verbs green, front gold, compounds plum), tense tabs on each card,
+\+ affirmative / − negative columns, category chips, search, 👁 Practice (every form hidden until you
+tap it) and 🖨 Print (all tenses, controls hidden). Compound verbs show the frozen part grey and the
+changing verb in colour. The forms come from the one verb engine, not the worksheet's own rules.
+
+**Grammar in detail.**  🧭 cases (a case wheel for any noun you type, with a
+Russian-loanword switch; in / from / to tables and a quiz; engine `tools/tatar_cases.py` =
+`explorer/cases.js`), ✍️ the
+Studio's case sentences (fill the gap, with the reason), 👤 pronoun cases, 📅 days of
+the week with the Bashkir bridge, 🔢 numbers, 📈 more / most, 🔗 linking words, 🧱 sentences
+(the worksheet's two-chunk trainer: build-up ➜ verb, object highlighted; the quiz also asks
+for the same sentence with another person, answered by the verb engine; a test checks every
+verb chunk against the engine; names and places made generic for this public repo). All from
+your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
+
+**Сәлам course in detail.** The room follows the order of the Сәлам school course
+(Tatarstan's Institute for Educational Development, [selam.tatar](https://selam.tatar/)),
+one module at a time: word cards with beats and the Tatar voice, "Say it in a
+sentence" lines, a short grammar note per lesson, and three quizzes (What do
+you say? for a moment in the day, a meaning quiz, and Кем or Нәрсә?). The data
+is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
+It holds **our own** word lists, sentences and situations only: the book's
+text, pictures and audio stay out of this public repo, and its own audio is on
+its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
+speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
+
+### Turkish rooms
+
+| Room | What it does |
+|---|---|
+| 📇 **Verb Sheet** | A card for every verb in the vault, with a tab per tense, three columns on a desktop |
+| 🎶 **Şiir ve Şarkı** | Songs and poets: titles, words and notes, never the lyrics |
+
+### The offline map
+
+An offline map like Diwa ng Tahanan's Mapa:
+local Leaflet 1.9.4 (`explorer/vendor/leaflet/`) and Natural Earth outlines (public domain) of
+Bashkortostan, Tatarstan, their neighbours, the Volga, Kama, Agidel and other rivers and the
+reservoirs, in `explorer/map/volga-map.js` (made by `tools/build_map.py` from the downloaded
+Natural Earth files; see its header). No web tiles, so it works behind a VPN. Dots: the
+Geography room's Bashkir cities and landmarks, and Tatarstan towns in
+`app/data/tatar/places.json` (coordinates from Natural Earth populated places). The Streamlit
+Geography room (Bashkort Mind) and the 🗺️ Tatarstan map room (Tatar Mind) show the same map
+(`build_explorer.map_page`). `tests/test_map.py` checks every
+dot lies inside its own republic and that no page asks for web tiles.
+
+### How it looks
+
+Warm paper background, a header band in each palace's colours (Bashkir green → blue,
+Tatar red → green) with a gold stripe, pill buttons, big word cards, and a Verb Lab chart whose
+first column and top row stay put when you scroll. CSS only (`explorer/style.css`), no fonts or
+images to download.
+
+---
+
+## Three versions, one content
+
+Everything is written once and built into three versions. New places, words, voices and pictures go into all of them. The web version leaves out some parts to stay small enough to publish.
+
+| | 💻 PC (`BashTat.bat`) | ☁️ Streamlit | 🌐 Web (claude.ai artifact) |
+|---|---|---|---|
+| Stations, Perches, words, stories, pictures | ✓ | ✓ | ✓ |
+| Voice clips for words, lines and Tatar verb forms | ✓ | ✓ | ✓ (smaller files) |
+| Dictionary example sentences | text and recordings | text and recordings | text; browser voice |
+| Sacred Practice, Radio & podcasts, TV & World TV | ✓ | ✓ | left out |
+| Eleven Pillars, Study files, Independence, Truth Unveiled | ✓ | ✓ | left out |
+| Words in context, Peace Gate | ✓ | – | ✓ |
+| Tatar Grammar room | ✓ | – | ✓ |
+| Add word, Text hunt | ✓ | – | left out |
+| ▶ helper buttons that start jobs on the PC | ✓ | – | – |
+
+- **PC:** the full app, offline. This is the version to study with.
+- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and fewer rooms, shares the same words, clips and pictures, and stays until the owner decides to retire it.
+- **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
+
+### The web version
+
+**https://claude.ai/artifact/SphZKsrzVT8x41VDXPYuMo** is the browser app for any phone or computer. It opens for others only after the owner shares it. Its version
+(`tools/artifact/VERSION`, V_1, V_1.1 ...) shows under the title. Build it with
+`python3 tools/build_artifact.py` (bumps the version; `--same` keeps it; needs ffmpeg and Pillow),
+then upload the folder with the artifact tool's `publish_files` (slug `d11d6b04-65ad-4720-8539-e897d5ec35fe`,
+at most 256 files and 64 MiB a call; the first call with mode `replace`). Differences from the PC app, on purpose:
+- One artifact version may hold at most 256 MiB and 512 files, so clips are re-encoded from 24 to 16 kbps mono
+  and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
+  and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`
+  (`tools/artifact/packs.js` serves both). The 🔁 alternate pictures (`.v1.jpg`) are left out.
+  The build stops within 8 MiB of the size limit or past 500 files.
+- Only files already in this public repo go in, and the build stops if a blocked name appears.
+- PC-only parts (saving words to the inbox folder, ▶ jobs, private texts, downloads) do not work there;
+  your progress stays in your own browser.
+- The page starts private; the owner makes it public with Share on its page.
+- Phones (V_1.3): every room fits the screen width (checked at Pixel 7 size, no sideways scrolling), Perch tables become
+  stacked cards with full-width pictures, walk words sit two to a row, and buttons are at least 40 px tall on touch screens.
+- Hidden on the web copy only (owner's choice 2026-12-23): Eleven Pillars, Study files, Add word, Text hunt, Independence
+  and Truth Unveiled (`HIDE` in `tools/build_artifact.py`). Since V_1.10 also Sacred Practice, Radio & podcasts and
+  TV & World TV, whose lists are emptied in the web `data.js` (owner's choice, to leave room for more stations).
+- Since V_1.11 the web copy also leaves out the recordings of the dictionary's example sentences (Tatoeba as well as
+  the long FLORES+ news lines), unless a walk, station or Perch also says the line. The sentences still show and
+  ▶ uses the browser's voice; the PC app and Streamlit keep every recording (owner's choice, 2026-12-23).
+- For visitors (V_1.9): the web copy opens with a short 👋 welcome (what BashTat is, how to walk a place, live counts),
+  closed with one button and brought back from Settings. Settings there leaves out the PC picture and ▶ helper tools
+  (`window.BASHTAT_WEB`).
+
+---
+
+## Words and where they come from
+
+The rule for new walk words: **a word goes in only when two independent sources agree**. The big open dictionary is wider and less checked: each entry shows its one source.
+
+### The Russian–Bashkir word bank
 
 The learner's Russian–Bashkir volume is copyrighted, so it is only a local check (`tools/check_rus_bash.py`,
 words with a `page` in [words.tsv](palaces/russian/words.tsv)). New words come from
@@ -68,88 +495,18 @@ the original walks without changing the existing Vault station IDs. The
 Russian Mind starts with these scenes, its own review queue and dictionary;
 language-specific courses like the Tatar Verb Lab remain in their own Minds.
 
-Run [nature_media.bat](nature_media.bat) to fill missing clips and paintings
-offline with cached MMS voices and SD-Turbo. The launcher opens the live
-gallery, logs progress and refreshes the generated browser files. Pause with
-[stop_nature.bat](stop_nature.bat) and restart the same launcher to resume.
-Use `python tools/nature_media.py --list` to count gaps without running models.
-Run only one media job at a time. No PDFs, cloud inference or account login
-are needed to study.
+### The open dictionary and sentences
 
+The 🔊 Audio Dictionary and 💬 Example Sentences rooms show these. **Example sentences come 75 a page** (browser and Streamlit): ⏮ first, ‹ back, a page box to type any page, next ›, ⏭ last and 🎲 a random page; in the browser the ← → keys flip pages too, and "💬 Jump to the sentences" skips the dictionary list. A search shows your palace words first, then open dictionary entries and example sentences, each with its source, and a 🔊 that plays the recording when there is one. The entries come from `app/data/<palace>/lexicon.json` and `examples.json`, made on the laptop by `tools/import_open.py` from sources whose licences allow a public repo:
 
-Coding agents (Codex, Claude Code): start with [AGENTS.md](AGENTS.md) for the layout, the checks and the rules.
-
-## The four Minds
-
-**BashTat is the enhanced memory palace app** (the Bashkir one with the Four Birds, Golden Light, Ural-Batyr, Review, BashkortNet...), now holding four palaces. Pick **🦅 Bashkort Mind**, **🕌 Tatar Mind**, **🌹 Turkish Mind (Gül)** or **🌲 Russian Mind** at the top of the sidebar; each keeps its own progress.
-
-**🌹 Turkish Mind (Gül)** (new, December 2026) walks İstanbul → Kocaeli → Düzce → Bursa → Troy → İzmir → Konya → Ankara →
-Batman → Ağrı Dağı → Trabzon → Kazan → Sinop: 13 loci, 61 stations, 610 words, 329 of them with their Tatar equivalent,
-31 pook places (landmarks, mosques, churches, a monastery, a palace and a fortress among them) (room 📍 Pook places), a 🎶 Şiir ve Şarkı room of songs and poets, and a 📇 Verb Sheet (46 verbs × 7 tenses, filled in from the vault) ("Burada … var."). Kazan is the bridge to Tatar Mind; Sinop is the special last place, the
-harbour of peace, where the walk ends on *gül* (rose). It has the shared rooms for now (Palace, Audio Dictionary, Review, TürkNet, World TV…);
-its own Verb Lab, dictionary, StoryMap, recorded voice and browser tab come next. Its master copy is the Obsidian **Türkiye Vault** (`palaces/turkish/Türkiye Vault/`, start at *00 Gül*): edit it, then run
-`python tools/turkish_vault.py build` and `python tools/build_turkish_mind.py` (or double-click `build_turkish.bat`, which does both, checks, and starts the app). Details: [`palaces/turkish/README.md`](palaces/turkish/README.md). Plan for the next steps (Verb Lab, dictionary, StoryMap, voice, browser tab) with layouts: [`docs/turkish-plan.md`](docs/turkish-plan.md).
-Working offline (commit now, push later), the painter, and which Hugging Face models help: [`docs/offline-and-huggingface.md`](docs/offline-and-huggingface.md).
-
-```
-pip install -r requirements.txt
-streamlit run streamlit_app.py
-```
-
-The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **the same file**, so they always match. `tests/test_app.py` opens every room in both palaces and fails on any error.
-
-| | Bashkort Mind | Tatar Mind |
+| Source | What | Licence |
 |---|---|---|
-| Palace walk | 11 loci (Өфө, Шүлгәнташ, Ямантау... and the upper Ağiҙel) | 14 wings, 33 Vault stations + 21 study scenes |
-| Original walks, excluding Nature (unique / placements) | 282 / 287, all with audio | 505 / 536, all with audio |
-| TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
-| Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (149 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
-| Shared rooms | Palace, Audio Dictionary, Review, Net Explorer, Sacred Practice, Your Journey, World TV, Study files, Settings | same |
+| Google SMOL / GATITOS | about 4,000 English to Bashkir words and phrases | CC BY 4.0 |
+| Wiktionary via kaikki.org | Bashkir, Tatar and Turkish entries with part of speech | CC BY-SA 4.0 |
+| Tatoeba | Bashkir, Tatar and Turkish sentences with English translations (each links back) | CC BY 2.0 FR |
+| FLORES+ (gated: accept its terms on Hugging Face once) | 1,635 Bashkir and 1,643 Tatar sentences (dev + devtest), the same line in Bashkir, Tatar and English; each shows its twin. Peace first: news lines about killing, bombs or war are left out (`calm()` in the import) | CC BY-SA 4.0 |
 
-**Station vocabulary.** Search and Review count a word once per language even when
-the walk visits it twice. Two Fountains, Three Shikhans and Seven Girls now have
-40, 29 and 28 cards. Five words return from other stops; 18 senses were selected
-from both Google SMOL/GATITOS (CC BY 4.0) and Wiktionary via Kaikki (CC BY-SA 4.0).
-See [the lexicon](app/data/bashkir/lexicon.json) for entries, credits and URLs,
-and [the Bashkir builder](tools/build_bashkir_mind.py) for the selected meanings.
-The builder also disambiguates nine reused IDs so matching search results
-don't share audio button keys in Streamlit.
-The [74 additional cards](tools/bashkir_station_cards.tsv) give the original
-prompt, study spelling, selected English sense and two source references.
-60 prompts retain their spelling. For the other 14, the **study** column is
-what to learn, not a claim that both forms are valid. For example, the two
-mountain cards use Йөрәктау and Ҡуштау. Where the original was ambiguous,
-we chose a related, sourced word for the scene (ҡурсау → ҡурғау,
-эҫ → эҫе, сағыш → һағыш) rather than glossing the unclear form.
-Йөрәктау and нимә? have new locally synthesized clips. The archived import
-is unchanged. See the [source key](#bashkir-card-sources) below.
-
-The single-file player tries the ZIP's adjacent clips and then the checkout's
-parent folder before using an online fallback.
-
-The [Tatar builder](tools/build_tatar_mind.py) places 63 previously unassigned
-Vault words and promotes 27 existing Grammar expressions to study cards.
-Question Corner, Connector Corner and Question Words now have 5, 12 and 13 cards.
-The two bound suffix pairs stay under “Say it here.” Another 194 previously
-unplaced words now have [21 short scenes](tools/tatar_study_stations.json)
-within the existing wings. Try **Use cases → The kitchen pantry**,
-**Description → Open wardrobe**, or **Direction → On the platform**.
-These are practice scenes, not new geographic claims. They reuse the Vault's
-meanings and audio and leave earlier station numbers and review keys intact.
-
-After changing station vocabulary, run the relevant builder then refresh dependents:
-
-```sh
-python tools/build_bashkir_mind.py
-python tools/build_tatar_mind.py
-python tools/build_perches.py
-python tools/paint/make_prompts.py
-python tools/build_net.py
-python tools/build_explorer.py
-```
-
-Use `--check` on each to verify without writing. The imported Bashkir cards and
-the Tatar Vault remain the originals; don't hand-edit the generated app data.
+Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`, `open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
 
 ### Bashkir card sources
 
@@ -167,343 +524,48 @@ not the printed page. English glosses select a sense; they are not exhaustive.
 | last / minute | [Gloss for “final”](https://ru.glosbe.com/ru/ba/последний,%20конечный,%20завершающий,%20заключительный) and [usage in “at the last minute”](https://tarat.ru/ru/targema/word/ru/ba/19462) |
 | hills / school54 | [Geography article on the shikhans](https://sciencejournals.ru/view-article/?a=IzvRGO2303011Smirnov&j=izvrgo&n=3-4&v=155&y=2023) and [grade 5 Bashkir textbook, PDF p. 54](https://www.school39.ru/wp-content/uploads/2017/11/bash_yazik_for_5_klass_hajin.pdf#page=54) |
 
-Tatar Mind gets its own versions of the Bashkir-only rooms as their Tatar content is written (see `docs/PLAN.md`).
+---
 
-**BashTat in one file:** `web/bashtat.html` runs in any browser with no install
-(all four palaces: Bashkort, Tatar, Turkish and Russian Mind; the walk, word cards with beats and Listen, a gentle Leitner
-review with boxes resting 1, 2, 4, 8 and 16 days, the Tatar Verb Lab, and the TV
-list). The app's "📥 Study files" room downloads it, or a zip with every clip
-(Bashkir, Tatar, Turkish and Russian) and the 36 walk pictures. The Anki deck and study PDF include all four Minds. **This browser app is
-the one BashTat app** (user's choice, 2026-12-20): every Streamlit room has moved into
-it (PRs 66-77), with the Streamlit look. The Streamlit app still runs and stays until
-you decide to retire it.
+## Voices and recordings
 
-**BashTat on the web (claude.ai artifact):** https://claude.ai/artifact/SphZKsrzVT8x41VDXPYuMo
-is the same browser app (Bashkort, Tatar, Turkish and Russian Mind) with every clip and picture, for any phone or computer. Its version
-(`tools/artifact/VERSION`, V_1, V_1.1 ...) shows under the title. Build it with
-`python3 tools/build_artifact.py` (bumps the version; `--same` keeps it; needs ffmpeg and Pillow),
-then upload the folder with the artifact tool's `publish_files` (slug `d11d6b04-65ad-4720-8539-e897d5ec35fe`,
-at most 256 files and 64 MiB a call; the first call with mode `replace`). Differences from the PC app, on purpose:
-- One artifact version may hold at most 256 MiB and 512 files, so clips are re-encoded from 24 to 16 kbps mono
-  and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
-  and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`
-  (`tools/artifact/packs.js` serves both). The 🔁 alternate pictures (`.v1.jpg`) are left out.
-  FLORES+ example-sentence clips (long news lines, ~60 MB) are left out since V_1.1, unless a Perch room quotes the line;
-  they still show as text and ▶ uses the browser's voice. Tatoeba sentences, words, lines and verb forms keep their clips.
-  The build stops within 8 MiB of the size limit or past 500 files (V_1: 168 files, 242 MiB; V_1.1: 130 files, 191 MiB; V_1.2: street fair and holiday table).
-- Only files already in this public repo go in, and the build stops if a blocked name appears.
-- PC-only parts (saving words to the inbox folder, ▶ jobs, private texts, downloads) do not work there;
-  your progress stays in your own browser.
-- The page starts private; the owner makes it public with Share on its page.
-- Phones (V_1.3): every room fits the screen width (checked at Pixel 7 size, no sideways scrolling), Perch tables become
-  stacked cards with full-width pictures, walk words sit two to a row, and buttons are at least 40 px tall on touch screens.
-- Hidden on the web copy only (owner's choice 2026-12-23): Eleven Pillars, Study files, Add word, Text hunt, Independence
-  and Truth Unveiled (`HIDE` in `tools/build_artifact.py`). Since V_1.10 also Sacred Practice, Radio & podcasts and
-  TV & World TV, whose lists are emptied in the web `data.js` (owner's choice, to leave room for more stations).
-  The PC app and Streamlit keep every room.
-- Since V_1.11 the web copy also leaves out the recordings of the dictionary's example sentences (Tatoeba as well as
-  FLORES+; Tatar alone was about 41 MB), unless a walk, station or Perch also says the line. The sentences still show and
-  ▶ uses the browser's voice; the PC app and Streamlit keep every recording (owner's choice, 2026-12-23).
-- For visitors (V_1.9): the web copy opens with a short 👋 welcome (what BashTat is, how to walk a place, live counts),
-  closed with one button and brought back from Settings. Settings there leaves out the PC picture and ▶ helper tools
-  (`window.BASHTAT_WEB`).
+Every 🔊 looks for a real recording of that exact text first. Only a text with no recording falls back to the browser's own voice.
 
-**Mind maps (`docs/mind-maps.html`, 2026-12-23):** `python3 tools/mind_map.py` draws one map per palace of everything built
-(every locus with its stations and Perches and their word counts, read from `explorer/data.js`) and one of the places planned
-next (`app/data/shared/mind_map.json`: ★ the owner's own picks, then brainstorm ideas; facts unchecked until built), plus the
-shared walks and the river road Ağiҙel → Kama → Idel. Take a place out of `mind_map.json` once it is built.
+| Mind | Voice (offline, on the PC) | Recorder |
+|---|---|---|
+| Bashkort | `facebook/mms-tts-bak` | `tools/bashkir_voice/rerecord_bak.py` |
+| Tatar | `facebook/mms-tts-tat` | `tools/tatar_voice/make_audio_tat.py` |
+| Turkish | `facebook/mms-tts-tur` | `tools/turkish_voice/make_audio_tr.py` |
+| Russian | `facebook/mms-tts-rus` | `tools/nature_media.py` |
 
-**Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
-6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
-person) and spoken when tapped; 🧱 build a form from tiles (one tile is a wrong-harmony
-twin); ✍️ fill in all six persons; 🔍 spot the mistake (the wrong form breaks a real
-rule: one stem for every ending, or the wrong vowel harmony); 🎡 the verb wheel
-(spin verb, tense, person, say it, reveal); 📜 the verb list with pegs, chains and
-rules, and a 🌉 Bashkir bridge line from your notes. The 149 verbs come from `tools/build_verbs.py`, which merges the vault's
-principal parts, the Verb Lab pegs, both your worksheets (incl. 30 compound verbs
-with their glosses), the Present-Tense Studio and the Verb Volvelle into
-`app/data/tatar/verbs.json` (`--check` in health). Every form comes from ONE engine,
-`tools/tatar_verbs.py`, copied line for line to `explorer/verbs.js`;
-`tests/test_tatar_verbs.py` checks both against a hand-checked answer table
-(`tests/fixtures/tatar_verbs.json`) and against each other for every verb. See
-`docs/tatar-verb-engine.md` for where the older engines disagreed and why. The
-engine also matches your own Super Guide and Studio charts form for form (89 sets),
-your Verb Volvelle (224 of 224) and your worksheet engine (574 of 576), and its "will"
-and future rules follow Burbiel's *Tatar Grammar* (§968-971), used to check, not copied.
+**These are computer voices, not people.** They are good for rhythm and most sounds, and weaker on ң and ҙ (below).
 
-**Audio everywhere:** every 🔊 in the browser app (Verb Lab, Grammar, Sentences, Map popups)
-first looks for a real recording of that exact text (`clips` in `explorer/data.js`, built from
-each palace's `index.json`); only texts with no recording use the browser's Russian voice, and if
-the browser has no Russian voice a note says how to add one. The Tatar "Say it here" lines now
-have ▶ Listen buttons (106 of 112 already recorded).
+**Two house rules for every voice.** *Crisp endings:* a single word is spoken in beats (рәх-мәт), the line closes with a stop, and 0.3 s of silence follows, because these voices tend to swallow the last sound. *Russian voice:* single letters, Russian loanwords and texts with ц щ ё ъ are read by the Russian voice.
 
-**Look:** warm paper background, a header band in each palace's colours (Bashkir green → blue,
-Tatar red → green) with a gold stripe, pill buttons, big word cards, and a Verb Lab chart whose
-first column and top row stay put when you scroll. CSS only (`explorer/style.css`), no fonts or
-images to download.
+### What is recorded (2026-12-23)
 
-**Verb Lab · 📇 Worksheet (the default view):** three equal columns of verb cards across a desktop screen (two on a narrow window, one on a phone; the browser app uses most of the screen width on desktop), laid out like your Master Conjugation Worksheet:
-one card per verb (back-vowel verbs green, front gold, compounds plum), tense tabs on each card,
-\+ affirmative / − negative columns, category chips, search, 👁 Practice (every form hidden until you
-tap it) and 🖨 Print (all tenses, controls hidden). Compound verbs show the frozen part grey and the
-changing verb in colour. The forms come from the one verb engine, not the worksheet's own rules.
+| Mind | Walks and rooms | Verbs | Grammar | Dictionary | Example sentences |
+|---|---|---|---|---|---|
+| Bashkort | all | – | – | 6,150 of 6,153 | all 1,721 |
+| Tatar | all | all 12,080 forms | all 1,237 | 3,732 of 3,739 | all 8,463 |
+| Turkish | all | all sheets | – | mostly not yet | in progress on the PC |
+| Russian | all | – | – | – | – |
 
-**Grammar tab (Tatar):** 🧭 cases (a case wheel for any noun you type, with a
-Russian-loanword switch; in / from / to tables and a quiz; engine `tools/tatar_cases.py` =
-`explorer/cases.js`), ✍️ the
-Studio's case sentences (fill the gap, with the reason), 👤 pronoun cases, 📅 days of
-the week with the Bashkir bridge, 🔢 numbers, 📈 more / most, 🔗 linking words, 🧱 sentences
-(the worksheet's two-chunk trainer: build-up ➜ verb, object highlighted; the quiz also asks
-for the same sentence with another person, answered by the verb engine; a test checks every
-verb chunk against the engine; names and places made generic for this public repo). All from
-your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
+Check it yourself with `python tools/audio_gaps.py` (Bashkir and Tatar) and `python tools/turkish_voice/make_audio_tr.py --list` (add `--all` for the dictionary and sentences). `audio_gaps.py` does not know the Turkish clips, so ignore its Turkish rows.
 
-**Map tab (both palaces) and the Streamlit maps:** an offline map like Diwa ng Tahanan's Mapa:
-local Leaflet 1.9.4 (`explorer/vendor/leaflet/`) and Natural Earth outlines (public domain) of
-Bashkortostan, Tatarstan, their neighbours, the Volga, Kama, Agidel and other rivers and the
-reservoirs, in `explorer/map/volga-map.js` (made by `tools/build_map.py` from the downloaded
-Natural Earth files; see its header). No web tiles, so it works behind a VPN. Dots: the
-Geography room's Bashkir cities and landmarks, and Tatarstan towns in
-`app/data/tatar/places.json` (coordinates from Natural Earth populated places). The Streamlit
-Geography room (Bashkort Mind) and the new 🗺️ Tatarstan map room (Tatar Mind) show the same map
-(`build_explorer.map_page`); the old online `st.map` is gone. `tests/test_map.py` checks every
-dot lies inside its own republic and that no page asks for web tiles.
+### Record the gaps yourself
 
-It is built from `explorer/` by
-`tools/build_explorer.py` (`--check` in health); `explorer/index.html` is the
-same page split into files for editing. The same room offers an **Anki deck**
-(`tools/build_anki.py`: every word with its clip, both directions, stable ids
-so a newer deck updates your cards)) and a **printable PDF** (`tools/build_pdf.py`: every word with beats,
-meaning, a "▶ listen" link and a QR code that plays its clip from GitHub in the
-browser; embedded PDF audio would only play in Acrobat, so it links instead;
-font DejaVu Sans in `tools/fonts/` covers every Bashkir and Tatar letter).
+Double-click **`record_audio.bat`** (or the Desktop shortcut "BashTat record audio" after running `make_shortcuts.ps1` again). It shows what is missing, asks 1 (the gaps, about 4 hours) or 2 (the Dictionary and sentences too, overnight), and uses only the voices already on the PC (`HF_HUB_OFFLINE=1`). To stop at a good point, double-click **`stop_recording.bat`**: it pauses at the next save, every 100 clips (1-3 minutes). Closing the window is safe too: a clip is only counted once both the mp3 and its line in `index.json` exist, so anything half-done is made again next time. At the end it rebuilds the browser page so the new clips play there, and shows the table again. To put the clips on GitHub, double-click **`push_recordings.bat`** ("BashTat push recordings"): it fetches main, copies only the clips main does not have yet into a fresh copy (merging the two `index.json` files), rebuilds the browser page, runs the checks, pushes a new `recordings-<date>-<time>` branch and opens GitHub's "create pull request" page.
 
-## Сәлам course (Tatar Mind)
+For the shared walks, `nature_media.bat` fills missing clips *and* pictures, and `stop_nature.bat` pauses it (`python tools/nature_media.py --list` only counts). Run one media job at a time.
 
-The room "📗 Сәлам course" follows the order of the Сәлам school course
-(Tatarstan's Institute for Educational Development, [selam.tatar](https://selam.tatar/)),
-one module at a time: word cards with beats and the Tatar voice, "Say it in a
-sentence" lines, a short grammar note per lesson, and three quizzes (What do
-you say? for a moment in the day, a meaning quiz, and Кем or Нәрсә?). The data
-is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
-It holds **our own** word lists, sentences and situations only: the book's
-text, pictures and audio stay out of this public repo, and its own audio is on
-its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
-speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
-
-## Start it on Windows (double-click)
-
-**BashTat.bat is the one app now.** It starts a small server on this computer only
-(`tools/serve.py`, standard library) and opens http://localhost:8600/explorer/index.html.
-It is the browser app laid out like the Streamlit app: a sidebar with the palace
-(🦅 Bashkort, 🕌 Tatar, 🌹 Turkish Mind), the rooms under **Navigate**, 📊 Progress
-(stations lit) and 🎯 Today (words to review), and the room on the right under a big
-title. Because it is served from the repo folder, every clip and every picture you
-painted (`palaces/<palace>/pictures/`) shows, with no internet. On a phone-sized window
-the sidebar folds behind ☰. Rooms: Palace, Audio Dictionary, Example
-Sentences, Review, Verb Lab and Grammar (Tatar), Geography (Bashkir, Tatar), 🦅 Perches (small places, seven zoom rooms), 📍 Pook
-places (every small place, all wings), 🕊️ Peace Gate (all three Minds: тынычлык, тыныслыҡ, barış and
-Tagalog kapayapaan, each with its root, ending, a sentence, recordings and two sources;
-data in `app/data/shared/peace_gate.json`), 🕸️ Net Explorer (`web/net.html` inside the page;
-the offline zip carries it), 📺 TV & World TV and 📻 Radio & podcasts (what
-`find_media.py` found and checked on the PC, played right in the page), 🔤 Alphabet
-(Bashkir: 42 letters, the 9 special ones with sound and example), 📇 Verb Sheet and
-🎶 Şiir ve Şarkı (Turkish: 46 verb cards, a tab per tense, three columns on a desktop;
-songs without lyrics), 📥 Study files, and the Bashkort Mind's ✨ Golden Light (the
-legacy proverb and the 10 Ural-Batyr stations), ⚖️ Independence (the twelve reasons)
-and 📚 Four Birds (birds, quiz, Kierkegaard and Wittgenstein; its data now lives in
-`app/data/bashkir/four_birds.json`, read by both apps), ⚔️ Ural-Batyr Epic (10 chapters:
-story, memory palace, vocabulary, unveiling), 📖 Cultural Context (browse by word,
-by OCM code or by theme) and 🌟 Truth Unveiled (proverbs, timeline, cultural facts and the
-duality); in every Mind 🧘 Sacred Practice (breathing and silence timers, a logismoi log,
-self-acting progress) and 📈 Your Journey (Kierkegaard's three stages from your review cards,
-lanterns and days, a reflection journal and milestones, all kept in this browser), plus the
-Bashkort Mind's 📚 The Eleven Pillars (the seven layers and the works). Their lists live in
-`app/data/shared/practice.json`, read by both apps. The Tatar Mind also has 📗 Сәлам course
-(modules and lessons, word cards with beats, and the What do you say? / meaning / Кем or Нәрсә?
-quizzes) and 🎓 Lectures & Books (the Tatar Vault's media notes). The Bashkort Mind's
-✍️ Sentence Builder has the patterns, a word bank sorted like Streamlit's (part of speech,
-then OCM code, then keywords), tap-to-remove words, 🔊 the sentence in the recorded voice
-word by word, ⬇️ an MP3 made by joining the word clips (open with BashTat.bat), and a
-phrasebook. ⚙️ Settings (every Mind) sets the browser voice speed, saves or loads all your
-progress as one JSON file, resets it (tap twice), and shows your stage and the About text.
-Its 🖼️ **Pictures** part finds any painted picture (type "Blue Mosque"): tap a kept version
-to show it first everywhere (with BashTat.bat open it is copied to `<id>.jpg` and
-`index.json` "shown"), or tick 🎨 Repaint with a note ("six minarets, blue tiles inside").
-The list is saved to `palaces/repaint.json` (on this PC only), and `paint_all.bat` paints
-those first, adds your note to the prompt, keeps every old version, then drops them from the list.
-
-| File | What it does |
-|------|--------------|
-| `BashTat.bat` | **The one app** in your browser at http://localhost:8600 (all four palaces, clips and paintings, offline). Keep its window open while you study |
-| `run_app.bat` / `run_app.ps1` | Starts the app (both palaces) at http://localhost:8501; installs `requirements.txt` the first time |
-| `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
-| `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
-| `record_audio.bat` | Records every Bashkir and Tatar text that has no clip yet, offline, and carries on where it stopped (see Audio gaps below) |
-| `stop_recording.bat` | Pauses `record_audio.bat` at its next save point |
-| `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
-| `fix_letters.bat` | Fixes how the offline voices say ң (Tatar, Bashkir) and ҙ (Bashkir): a 10-minute listen test, your pick per letter, then an offline re-record of every clip with that letter (stop/resume safe). See "Fixing ң and ҙ" below |
-| `find_media.bat` | Searches open radio, podcast and TV directories (radio-browser.info, Apple Podcasts search, iptv-org) in Tatar, Bashkir and Turkish words, keeps only what plays from your PC, and writes `app/data/world/media_found.json` (room 📻 Radio & podcasts) and `playlists/found_<lang>.m3u` (World TV, VLC) |
-| `paint.bat` | The paint app (http://127.0.0.1:8766): a picture for every station and pook room of the three Minds (`app/data/paint/prompts.json`, 585 prompts: every station and every Perch room. Each prompt names the place and its land (Bashkortostan, Tatarstan, Türkiye) and the room's scene; landmark stations use a hand-written scene from `app/data/paint/station_scenes.json`, so the Blue Mosque is painted as a mosque with six minarets, not as its colour words; prompts are cut at about 55 words so the offline painter reads all of it). Paint on the PC (SD-Turbo, offline) or online (FLUX.1-schnell on your free Hugging Face minutes); edit the prompt, 🔁 for another try; choose 4 steps to watch the picture improve step by step. Every paint is kept (`<id>.v1.jpg`, `.v2.jpg`, …); click a small picture to choose which one the palace shows, and 🔁 in the walk rotates through them all (🎨 Repaint in the walk opens the paint app at that picture). Pictures go to `palaces/<palace>/pictures/` and show at each station and pook room when you walk a palace (Streamlit and the browser page) |
-| `paint_all.bat` | Paints every missing picture of all three Minds offline (SD-Turbo on the PC), in a window that shows "N of 432 done, about X left". Never overwrites a picture you made. A live gallery opens in your browser (`palaces/painting_now.html`, reloads every 5 s): the picture being painted with its prompt, then every finished one, newest first. `stop_painting.bat` pauses it after the current picture; run it again to carry on. Commit `palaces/*/pictures/` to put them on GitHub |
-| `import_words.bat` | **Word inbox.** Collect words anywhere, even offline, then bring them in. Type rows into `inbox/bashkir.tsv`, `inbox/tatar.tsv` or `inbox/turkish.tsv` (Excel or Notepad, TAB between columns: word, english, place, room, sentence, sentence_english, source; only word and english are needed), or use the app's **➕ Add word** room: on BashTat.bat it writes straight into the inbox; opened as a file it keeps the words and downloads `bashtat-inbox-<palace>-<date>.tsv`, which the import picks up from Downloads. `tools/import_words.py` skips words the palace already has, finds twins in the other Minds (Apertium twin list, or the same English meaning), adds the rest to `app/data/<palace>/my_words.json` (kept apart from `lexicon.json`, which `import_open.py` rebuilds), archives the rows in `inbox/done/`, and leaves rows that need fixing in the inbox. Your words then show in the Dictionary (✍️ yours), Example Sentences, the ➕ Add word room, and `audio_gaps.py` area "my words", so `record_audio.bat` records them next. `--dry-run` shows what would happen. This repo is public: whatever you write in the word, sentence and source columns goes public once committed, so keep private notes out |
-| `hunt.bat` | **📚 Text hunt.** Bring in books and texts you find. In the app's 📚 Text hunt room, choose a `.txt` or `.md` file (or paste text): it cuts it into sentences, says how many words your dictionary knows, finds inside their endings, or doesn't know yet, and lists the new words with ➕ inbox buttons. Choose whether it can be shared: **🌍 open** (public domain, CC, your own writing; give the source and licence) is kept in `corpus/open/<palace>/` and goes to GitHub; **🔒 private** (a book you own) is kept in `corpus/private/<palace>/`, which is git-ignored, and its sentences show only on BashTat.bat. Then double-click `hunt.bat`: it cuts every text into sentences (`tools/corpus.py build` → `app/data/<palace>/texts.json`, and `texts_private.json` on this PC), imports the word inbox, records the sentences offline (area "my texts" of `audio_gaps.py`; Bashkir and Tatar, Turkish has no text recorder yet), rebuilds the app, and runs `push_recordings.py`, which now also brings open texts, their sentences, your words and the inbox files, and never a private text or its clips. Offline, the commit waits on this PC as a branch; run it again when you're online. The words your texts use that the dictionary lacks are in `hunt/<palace>-unknown.tsv`, most frequent first: write their English in the inbox and run `import_words.bat`. Saving texts needs BashTat.bat (localhost); `record_audio.bat` option 1 skips "my texts", so it never records a whole book by surprise. **▶ buttons:** on BashTat.bat the Text hunt, ➕ Add word and ⚙️ Settings rooms have ▶ buttons (Process my texts, Import my words, Record missing audio, Paint missing pictures, Push to GitHub, Pause). Each starts that .bat in its own titled window (POST `/run` in `tools/serve.py`, which starts only the helpers listed in `JOBS`), so you never leave the page; when the window finishes, press F5 to see the result. **Safety:** `serve.py` answers saves, ▶ jobs and private texts only for its own page (Host must be localhost/127.0.0.1 on its port, any Origin must match, saves must be JSON), so another website open in the browser can't use it; every file read checks the Host too, and private files (`corpus/private`, `texts_private.json`, `hunt/`, `.git`) are never served as files; ▶ Process my texts and ▶ Push to GitHub ask before anything goes public |
-| `tools/forms.py` | **Find a word inside its endings.** Type *китапларны*, *укыйм*, *йылда* or *gidiyorum* in 🔊 Audio Dictionary: when the exact word isn't there, the app shows the dictionary word inside it with its endings (*китап* "book" + plural + object). The common endings and irregular forms (*миңа* = *мин* "to me") of all three languages are in `app/data/shared/endings.json`; the rule tries every reading up to three endings deep and keeps the one with the fewest endings, then the longest stem; verb stems are matched to their dictionary form (*укы-* → *уку*, *урынлаш-* → *урынлашыу*, *git* from *gid-*). It is a guess, marked as one. `python tools/forms.py --coverage` measures it on the example sentences: it finds about 4,800 Tatar, 3,000 Bashkir and 6,100 Turkish word forms that the dictionary misses as written. Names (*Том*) and words the dictionary lacks (*кирәк*) stay unfound: add those through the word inbox |
-| `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser", "BashTat captions", "BashTat record audio", "BashTat stop recording" and "BashTat push recordings" shortcuts on the Desktop (plus "Gul build (Turkish)") |
-
-## Layout
-
-| Folder | What it holds |
-|--------|---------------|
-| `palaces/bashkir/` | Bashkir palace: app from Bashkort_Dictionary, MMS-bak clips, voice tools from Basqort, later a Bashkir vault |
-| `palaces/tatar/` | Tatar palace: the Obsidian "Tatar Vault", `tools/vault.py`, the Nested Hearth page |
-| `net/` | BashTat Net: one offline graph over all four palaces (`bashtat_net.json`, Cypher copy, hand-kept `roots.json` and `station_ocm.json`); viewer in `web/net.html` |
-| `app/` | **The BashTat app** (grown from the Bashkir enhanced app): `app.py`, `modules/`, `data/bashkir/`, `data/tatar/` (generated) |
-| `streamlit_app.py` | Starts `app/app.py`; the same file locally and on Streamlit Cloud |
-| `explorer/` | The light offline page (`index.html`, `app.js`, `style.css`, generated `data.js`) |
-| `tools/` | Repo-wide scripts: `check.py` (health check), `import_palace.py` (copy a palace in and record its source), `build_explorer.py` (both palaces → `explorer/data.js`), `build_tatar_mind.py` (Tatar Vault data → `app/data/tatar/`) |
-| `tests/` | Tests for the repo-wide scripts |
-| `palaces.json` | The manifest: which palaces exist, where they come from, whether they are imported |
-
-## Public repo
-
-This repo is public so Streamlit Community Cloud can run the app from it. Personal notes, private people and copyrighted book text stay out.
-
-## Checks (required before merging)
-
-Every push and pull request runs two GitHub checks, the same pattern as Diwa ng Tahanan:
-
-- **health** (`.github/workflows/health.yml`): `tools/check.py` invariants, the Tatar app matches its vault, the Explorer and Tatar Mind data match their palaces, Python and JavaScript compile. It posts a short report on the pull request.
-- **tests** (`.github/workflows/tests.yml`): unit tests for the repo tools, beats, Tatar Mind data, every app room in both palaces, the Tatar vault round trip, and the Bashkir voice maker and clips.
-
-`main` should require both (Settings → Branches, see docs/PLAN.md). To run them on your own machine:
-
-```
-python tools/check.py
-python -m unittest discover -s tests -v
-```
-
-Both need only Python 3, no packages.
-
-## Tatar palace: how to use it
-
-Open `palaces/tatar/Tatar Vault` in Obsidian (start at **00 Учак**), and open `palaces/tatar/index.html` in a browser for the app. After editing notes:
-
-```
-cd palaces/tatar
-python tools/vault.py build    # vault -> tatar_db.json -> index.html
-python tools/vault.py check    # app matches the vault? (CI runs this)
-```
-
-Details are in [palaces/tatar/README.md](palaces/tatar/README.md).
-
-## Bashkir palace: how to use it
-
-```
-cd palaces/bashkir/app
-pip install streamlit gTTS deep-translator pandas requests
-streamlit run app.py
-```
-
-It plays the 1,475 MMS-bak clips where they exist. Details: [palaces/bashkir/README.md](palaces/bashkir/README.md).
-
-## Live subtitles (beside VLC)
-
-`tools/live_subs/` captions Bashkir, Tatar and Russian speech live while you
-watch a channel, labelling each stretch BA / TT / RU so code-switching shows,
-with the English in grey under each line (offline NLLB-200). Tagalog and
-Turkish have a one-language mode (`--lang tl` / `--lang tr`). Captions are
-saved per language in `Desktop/BashTat Captions/` (Bashkir, Tatar, Russian,
-Tagalog, Turkish).
-Offline on the laptop CPU (GigaAM Bashkir + Russian models, text language-ID,
-the Kazakh→Bashkir corrector from the Turkic transcription repo as fallback).
-Turkish shows in a browser tab: double-click `turkish_captions.bat` (shortcut "BashTat Turkish captions"), press Share a tab, pick the show. See [tools/live_subs/README.md](tools/live_subs/README.md).
-
-## World TV and playlists
-
-`playlists/*.m3u` hold the channel lists you sent (Russia and Turkic regions,
-Cyprus, Romania, Moldova, Czech Republic, Egypt), each with only the matching
-epgshare01 guide files. They open straight in VLC, and the live-subtitle tool
-reads them (`--playlist playlists/russia-turkic.m3u --pick 1`).
-`tools/build_channels.py` turns them into the cards of the **🌍 World TV**
-room (both palaces); `--check` runs in the health check. On the laptop,
-`python tools/check_streams.py` tries each stream for one second of sound and
-saves `playlists/stream_status.json`; rebuild the cards to show the result.
-A failure means "did not play from this laptop that day" (geo-blocks, VPN,
-headers), not "dead".
-
-## Tatar voice clips
+<details>
+<summary>How the Tatar and Bashkir recorders work</summary>
 
 `tools/tatar_voice/make_audio_tat.py` records every Tatar text in Tatar Mind (957 words, verbs, lines, drills) with Meta's MMS Tatar voice, swapping ө ң җ һ to the letters that voice knows (μ њ ђ ћ). It runs on the PC in chunks of 500, pushes each chunk to the project branch (never `main`) with `--push`, pauses at a `STOP` file in `palaces/tatar/audio_tat/`, and stops after 3 hours. Two rules from you are built in: **Russian voice** (facebook/mms-tts-rus, the received pronunciation) for single letters, Russian loanwords listed in `tools/tatar_voice/russian_voice.txt` (edit it by ear) and texts with ц щ ё ъ; and **crisp endings**: a single word is spoken in beats (рәх-мәт), each line closes with a stop, and every clip gets 0.3 s of silence after it, because MMS voices tend to swallow the last sound. `--no-crisp` and `--no-russian` turn them off for comparison. Clips land in `palaces/tatar/audio_tat/`; the app and the offline page play them as soon as they exist. Check the hard letters by ear on `palaces/tatar/audio_tat/letters.html`. Since 14 December 2026 it also records the **Grammar guide's Tatar strings** (Bashkir bridge notes, English and suffix patterns left out; the guide's Russian loans get the Russian voice) and the **Worksheet verb forms**: present, past and future, yes and no, all six persons, for the first 60 Worksheet verbs (`--verbs N`, `--verbs 0` for none). The clip text is made by the same verb engine as the Worksheet, so every 🔊 there finds its clip.
 
-```
-py tools/tatar_voice/make_audio_tat.py --limit 20          # a small batch to judge first
-py tools/tatar_voice/make_audio_tat.py --chunk 500 --push  # the full run
-```
-
-## Bringing a palace in again
-
-```
-python tools/import_palace.py tatar /path/to/tatar-memory-palace
-python tools/import_palace.py bashkir /path/to/Bashkort_Dictionary /path/to/Basqort
-```
-
-It copies the tracked files (never caches), writes `PROVENANCE.json` with the source commit and an md5 per file, and gives the same result when run twice. Careful: it overwrites files in the palace folder, so edit the vault here OR in the old repo, not both.
-
-## Where things come from
-
-- [Bashkort_Dictionary](https://github.com/MasonMorr19/Bashkort_Dictionary) (Bashkir app)
-- [Basqort](https://github.com/MasonMorr19/Basqort) (new Bashkir edits)
-- [tatar-memory-palace](https://github.com/MasonMorr19/tatar-memory-palace) (Tatar vault and app)
-
-The originals keep working. Each import records the source commit in `PROVENANCE.json`.
-
-## 📖 Dictionary and open sources
-
-The browser app has a **📖 Dictionary** tab in every palace. **Example sentences come 75 a page** (browser and Streamlit): ⏮ first, ‹ back, a page box to type any page, next ›, ⏭ last and 🎲 a random page; in the browser the ← → keys flip pages too, and "💬 Jump to the sentences" skips the dictionary list. A search shows your palace words first, then open dictionary entries and example sentences, each with its source, and a 🔊 that plays the recording when there is one. The entries come from `app/data/<palace>/lexicon.json` and `examples.json`, made on the laptop by `tools/import_open.py` from sources whose licences allow a public repo:
-
-| Source | What | Licence |
-|---|---|---|
-| Google SMOL / GATITOS | about 4,000 English to Bashkir words and phrases | CC BY 4.0 |
-| Wiktionary via kaikki.org | Bashkir and Tatar entries with part of speech | CC BY-SA 4.0 |
-| Tatoeba | Bashkir and Tatar sentences with English translations (each links back) | CC BY 2.0 FR |
-| FLORES+ (gated: accept its terms on Hugging Face once) | 1,635 Bashkir and 1,643 Tatar sentences (dev + devtest), the same line in Bashkir, Tatar and English; each shows its twin. Peace first: news lines about killing, bombs or war are left out (`calm()` in the import) | CC BY-SA 4.0 |
-
-Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`, `open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
-
-## Bashkir clips with your voice rules
-
 `tools/bashkir_voice/rerecord_bak.py` re-records the 1,475 Bashkir palace clips with the two rules the Tatar clips already follow: **crisp endings** (a single word in beats, ба-тыр, plus 0.3 s of silence so the last sound is heard) and the **Russian voice** for single letters, the loans in `tools/bashkir_voice/russian_voice.txt` and texts with ц щ ё ъ. Same texts and file names as before, so every page plays the new clips at once. It runs on the laptop in chunks of 250, skips clips already marked `"crisp": true`, and pauses at a `STOP` file in `palaces/bashkir/app/audio_bak/`.
 
-## 🔇 Audio gaps: what still has no clip
-
-`tools/audio_gaps.py` lists every Bashkir and Tatar text the apps can play (browser page and Streamlit) that has no recorded clip yet, area by area: the palace walk (station words, lines, pook places), the Streamlit rooms (words, Сәлам, expressions, Verb Lab), the Verb Lab chart (every infinitive and every form: 7 tenses, yes and no, all persons, 157 verbs), the Grammar guide, and, as optional areas, the open Dictionary and example sentences. It uses the same key as the apps (md5 of the tidied text), so a text it calls recorded really plays. Table on 14 December 2026, before the gap run:
-
-Turkish has its own recorder, `tools/turkish_voice/make_audio_tr.py --list`. Since 2026-12-23 it also reads the example sentences
-quoted in the Perch rooms (81 clips), except lines with digits: the offline voice skips numbers, so those keep the browser's voice.
-
-| Palace | Area | Texts | Recorded | Missing |
-|---|---|---|---|---|
-| bashkir | palace walk | 307 | 283 | 24 |
-| bashkir | streamlit rooms | 296 | 296 | 0 |
-| bashkir | dictionary (optional) | 6,152 | 424 | 5,728 |
-| bashkir | sentences (optional) | 1,721 | 1 | 1,720 |
-| tatar | palace walk | 401 | 320 | 81 |
-| tatar | streamlit rooms | 1,039 | 921 | 118 |
-| tatar | verbs | 12,080 | 2,691 | 9,389 |
-| tatar | grammar | 1,237 | 1,237 | 0 |
-| tatar | dictionary (optional) | 3,747 | 420 | 3,327 |
-| tatar | sentences (optional) | 8,463 | 20 | 8,443 |
-
-Both recorders fill the gaps with `--gaps` (the default areas; name areas to add the big ones):
-
-```
-python tools/tatar_voice/make_audio_tat.py --gaps --chunk 500
-python tools/bashkir_voice/rerecord_bak.py --gaps
-python tools/tatar_voice/make_audio_tat.py --gaps dictionary sentences   # later: about 11,800 more
-```
-
-**Record them yourself, offline:** double-click **`record_audio.bat`** (or the Desktop shortcut "BashTat record audio" after running `make_shortcuts.ps1` again). It shows what is missing, asks 1 (the gaps, about 4 hours) or 2 (the Dictionary and sentences too, overnight), and uses only the voices already on the PC (`HF_HUB_OFFLINE=1`). To stop at a good point, double-click **`stop_recording.bat`**: it pauses at the next save, every 100 clips (1-3 minutes). Closing the window is safe too: a clip is only counted once both the mp3 and its line in `index.json` exist, so anything half-done is made again next time. At the end it rebuilds the browser page so the new clips play there, and shows the table again. To put the clips on GitHub, double-click **`push_recordings.bat`** ("BashTat push recordings"): it fetches main, copies only the clips main does not have yet into a fresh copy (merging the two `index.json` files), rebuilds the browser page, runs the checks, pushes a new `recordings-<date>-<time>` branch and opens GitHub's "create pull request" page. Or type "push" in the BashTat thread.
+</details>
 
 ### Fixing ң and ҙ
 
@@ -517,81 +579,249 @@ The Meta MMS voices often blur **ң** (the "ng" of *sing*) and **ҙ** (the "th" 
 
 Choose 1: it makes about 80 test clips and opens `palaces/letter_test/index.html` (local only), one row per word and one column per fix; then you type your pick for each letter, and it re-records every clip with that letter (about 8,400 clips, 6-8 hours offline, single words first). Stop with `stop_recording.bat`; choose 2 later to carry on (a clip whose `index.json` entry already has the same `"fix"` is skipped). Then `push_recordings.bat` puts the changed clips on GitHub. Engine: `tools/letter_fix.py` (`count | download | test | choose | record`).
 
-Until a clip exists, 🔊 falls back to the browser's Russian voice.
+---
 
-## BashTat Net: one graph for every Mind
+## Pictures
 
-`python3 tools/build_net.py` turns the four palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). It is about 3,200 nodes and 5,900 links:
+Every room has a painted scene, made offline by **SD-Turbo** on the PC's processor (about a minute each) from a prompt in `app/data/paint/prompts.json`. A prompt names the land and the room's scene. Landmark stations use a hand-written scene from `station_scenes.json`, so the Blue Mosque is painted as a mosque with six minarets, not as its colour words.
+
+- **Paint what is missing:** `paint_all.bat`. A live gallery opens in your browser and shows each picture as it is finished.
+- **Repaint one:** `paint.bat`, or ⚙️ Settings → Pictures with a note such as "six minarets, blue tiles inside". Old versions are kept, and you choose which one shows.
+- **Look before you keep.** The painter makes mistakes: it has drawn church spires in Bashkort villages and left out the very thing a word needs. New pictures are looked over by eye, checked against their two words and against the culture, and repainted when they miss.
+- Prompts are cut at about 55 words, because the offline painter reads no further.
+
+Working offline, the painter and useful models: [docs/offline-and-huggingface.md](docs/offline-and-huggingface.md).
+
+---
+
+## BashTat Net: the word graph
+
+`python3 tools/build_net.py` turns the four palaces into one offline graph: `net/bashtat_net.json` (the master), `net/bashtat_net.cypher` (the same graph for Neo4j, optional) and `web/net.html` (a one-file viewer that needs no internet). Its size is in [At a glance](#at-a-glance). It holds:
 
 - every palace word, with its station and locus;
-- every **Perch** (🦅 small place) with its locus, and the words of its seven zoom rooms (edge `perch`, with the room), plus the words you added through the word inbox (`my_words.json`, marked `mine`, with their twins). This lifts the palace words to Bashkir 261, Tatar 511, Turkish 623;
+- every **Perch** (🦅 small place) with its locus, and the words of its seven zoom rooms (edge `perch`, with the room), plus the words you added through the word inbox (`my_words.json`, marked `mine`, with their twins);
 - Tatar–Bashkir and Turkish–Tatar **twins** from Apertium, always `verified: false`;
-- **OCM themes**, the shared floor. Bashkir 178/261 words have themes from the palace. Tatar 232/511 and Turkish 612/623 inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which. The 257 Tatar words that sit at no station wait for the LaBSE sorter;
+- **OCM themes**, the shared floor. Of the palace words, 178 of 616 Bashkir, 748 of 905 Tatar and 858 of 1,038 Turkish have one. Bashkir themes come from the palace; Tatar and Turkish words inherit them from a twin, the same English gloss or their station (`net/station_ocm.json`), and each link says which.
 - the BashkortNet relations (ISA, HAS_PART …);
 - **roots** shared across the Minds, hand-kept with sources in `net/roots.json`. The first is **S-L-M** (peace): *сәлам*, *сәләм*, *selam*, *selamet* and Tagalog *salamat*, with Malay *selam* ("dive") recorded as a false twin.
 
 In the app it sits at the top of **🕸️ BashkortNet / TatarNet / TürkNet Explorer**, with downloads for all three files. CI checks that the files match the palaces (`--check`), and `tests/test_net.py` checks the graph has no broken links, every twin is unverified and every inherited theme says where it came from. See `net/README.md`.
 
-## BashTat Net: Tatar and Bashkir twins
+### Tatar and Bashkir twins
 
 `app/data/net/twins.json` holds about 26,000 Tatar–Bashkir word pairs from the Apertium Tatar–Bashkir dictionary (GPL-3.0, [apertium-tat-bak](https://github.com/apertium/apertium-tat-bak)), made by `python tools/build_twins.py --dix apertium-tat-bak.tat-bak.dix`. Names and abbreviations are left out. The 📖 Dictionary uses them to even out the two palaces: a word that has no English meaning in its own palace borrows the meaning of its twin, shown with a dashed "via Bashkir twin …" chip and never over a real entry. That adds about 2,400 Tatar and 470 Bashkir entries. Twins come from machine-translation data, so they are likely equivalents, not checked ones.
 
-## 🖼️ Seven pictures at every station
+---
 
-Stations get the same seven zoom rooms as Perches (🦅 eagle … 🔭 lookout), one picture each, and each picture
-carries **two of the station's own words**, so seven pictures teach 14 words. They live in
-`app/data/<palace>/station_rooms.json` (two words + a short scene for the painter per room) and show under
-**Seven pictures** at the top of a station. `python tools/station_rooms.py` checks them (CI, `tests/test_station_rooms.py`)
-and `--gaps` lists stations still to do. Pictures: `palaces/<palace>/pictures/<palace>-<station id>-<room>.jpg`.
-Done: all 8 Bashkort stations (56 pictures) and all 54 Tatar stations (378 pictures). For Tatar, 255 open words were added first
-so every stop has at least 14: Wiktionary (kaikki) nouns and adjectives whose gloss matches the gloss of their Bashkir twin
-(Apertium tat-bak), written as Tatar Vault noun notes and placed in the station's `vocab` (or `tools/tatar_study_stations.json`).
-All of them were already recorded. For Turkish, 244 open words were added (all 61 stations now 14): Wiktionary (kaikki)
-nouns and adjectives whose gloss matches an English translation listed with them in ru.wiktionary's translation tables
-(two independent dictionaries), written as Türkiye Vault word notes and recorded with the offline Turkish voice; 427 pictures.
+## TV, radio and live captions
 
-## 🦅 Perches: places within a locus (seven zoom rooms)
+`playlists/*.m3u` hold channel lists (Russia and Turkic regions,
+Cyprus, Romania, Moldova, Czech Republic, Egypt), each with only the matching
+epgshare01 guide files. They open straight in VLC, and the live-subtitle tool
+reads them (`--playlist playlists/russia-turkic.m3u --pick 1`).
+`tools/build_channels.py` turns them into the cards of the **🌍 World TV**
+room; `--check` runs in the health check. On the laptop,
+`python tools/check_streams.py` tries each stream for one second of sound and
+saves `playlists/stream_status.json`; rebuild the cards to show the result.
+A failure means "did not play from this laptop that day" (geo-blocks, VPN,
+headers), not "dead".
 
-Small places are now **Perches**, where the eagle lands: any real place inside a locus, not only
-towns (an arena, a university, a restaurant). Inside, you zoom in: 🦅 **Eagle's eye** → 🚪 **Gate**
-→ 🛤️ **Path** → ❤️ **Heart** → ✋ **Close-up** → 👂 **Listen** → 🔭 **Lookout**, which ends on тыныслыҡ / тынычлык.
-👂 **Listen** (added 2026-12-22, VI · To Understand; Close-up is now V · To Reason) is the sounds of the place: the drip in
-Shulgan-Tash, the ney in Konya, backgammon dice in the coffeehouse. So every place has seven pictures and at least
-14 words (two a picture is the floor; Perches have three).
-Each room follows Diwa ng Tahanan's stairs (I To Be … VII To Intend) and has a scene to picture
-(👁️ what you see, 🗿 who is there, 🎬 what they do: the painter paints exactly this), 3–4 words
-with glosses and sources, a pattern sentence and the best real Tatoeba/FLORES+ sentence with
-its link. The recipe is in [docs/perch-recipe.md](docs/perch-recipe.md); `tools/build_perches.py`
-fills in glosses and sentences (CI `--check`, `tests/test_perches.py`). First full Perches: the
-**Ufa Arena** (Salavat Yulaev's ice) and **Bashkir State University** (Bashkort Mind) and
-**Tubatay**, Kazan's Tatar fast food with its prayer room (Tatar Mind). Since then every Bashkir
-(14) and Tatar (10) place is a full Perch: 144 rooms, each with a scene and 3–4 words. The old
-one-word line of each Gate / Heart / Lookout stays as its second sentence (it is recorded).
-The 31 Turkish places are full Perches too (186 rooms). Write their rooms in the Türkiye Vault's
-`pook/` notes (Properties: `zoom`, `words`, `imago`, `statue`, `action`); `tools/turkish_vault.py build`
-runs the same Perch builder, and `Türkiye Vault/_data/gloss.md` picks the right sense of a word
-(ateş 'fire', not the name). The browser room and the
-Streamlit page are both called **🦅 Perches**.
+`find_media.bat` searches open radio, podcast and TV directories in Tatar, Bashkir and Turkish words and keeps only what plays from your PC.
 
-Three Bashkir Perches from the Ufa vlog scan (2026-12-23): **Gostiny Dvor**, Ufa's old arcaded merchants' hall
-(built 1825 to the 1860s, reopened 1999); **Һабантуй**, the Bashkir plough feast with көрәш wrestling, horse
-races and the egg-and-spoon race; and **Умарталыҡ**, a Bashkir apiary and honey house (hives at a linden forest,
-honeycomb, tea with honey). 21 rooms, 63 words that the open dictionaries already have, 23 new lines recorded
-with the offline Bashkir voice, 21 pictures. Facts with only one source are marked `unsure`.
-Two more the same day: **the World Folkloriada** (Ufa hosted the 6th CIOFF World Folkloriada in July 2021:
-folk dancers of many lands, ending in one big circle of peace) and **the Zilim river** (boats from the
-Imendyashevo camp near Tash-Asty, the white cliff, a starry night by the fire), 14 rooms, 16 new lines.
+### Live subtitles beside VLC
 
-**New Bashkort stations: the upper Ağiҙel (2026-12-23).** The first three of the owner's 26 picks: **Сермән**
-(Sermenevo, a hollow stem learns to sing), **Иҫке Собханғол** (Starosubkhangulovo, a climb to a wild-bee tree) and
-**Нөгөш** (Nugush, an August day by the lake). Each has 14 words new to the palace, two in each of its seven pictures, and the
-walk ends on тыныслыҡ (peace). They live in `tools/bashkir_new_stations.json`, not in the imported palace;
-`tools/build_bashkir_mind.py` adds them and stops if a word is missing from the cross-checked word bank, is already in the
-palace, or a place has fewer than two sources. The walks are imagined; the place facts are kept to what the listed
-sources say. No native speaker has checked the words yet. To add the next station: edit that file, `station_rooms.json`
-and `station_scenes.json`, then run `build_bashkir_mind.py`, `paint/make_prompts.py`, `paint/paint_all.py` and `build_explorer.py`.
+`tools/live_subs/` captions Bashkir, Tatar and Russian speech live while you
+watch a channel, labelling each stretch BA / TT / RU so code-switching shows,
+with the English in grey under each line (offline NLLB-200). Tagalog and
+Turkish have a one-language mode (`--lang tl` / `--lang tr`). Captions are
+saved per language in `Desktop/BashTat Captions/` (Bashkir, Tatar, Russian,
+Tagalog, Turkish).
+Offline on the laptop CPU (GigaAM Bashkir + Russian models, text language-ID,
+the Kazakh→Bashkir corrector from the Turkic transcription repo as fallback).
+Turkish shows in a browser tab: double-click `turkish_captions.bat` (shortcut "BashTat Turkish captions"), press Share a tab, pick the show. See [tools/live_subs/README.md](tools/live_subs/README.md).
 
-### Older notes: pook
+---
 
-Like the barangay and nayon of Diwa ng Tahanan, a **pook** is a small real place inside a locus, with three rooms: **Инеү** (entrance), **Үҙәк** (centre) and **Күренеш** (view). Each room holds one palace word and a short line, "Бында … бар." (There is … here), with 🔊. The Bashkir palace starts with 8 pook: the Salawat Yulayev Monument (Ufa), Toratau and Yuraktau (Three Shikhans), the Shulgan-Tash cave and the wild-hive forest of the Burzyan bee, the Yamantau summit and the South Ural reserve, and Iremel (Beloretsk). They are hand-kept in `app/data/bashkir/pook.json`. Facts are short, in our own words, with sources linked. Coordinates are added only where a source gives them, and those places appear as gold dots on the Map. `unsure` marks what a speaker should check. The Tatar palace has 5 pook (rooms **Керү**, **Үзәк**, **Күренеш**; line "Монда … бар."): the Kazan Kremlin and the Old Tatar Quarter under Landmarks, and Bolgar, Sviyazhsk (Зөя) and the Yelabuga hillfort under Cities & water (`app/data/tatar/pook.json`). Where a place has a history of conquest, its last room ends on a peace word. Open a wing in the browser app to see its pook.
+## Windows helpers (double-click)
 
+| File | What it does |
+|------|--------------|
+| `BashTat.bat` | **The one app** in your browser at http://localhost:8600 (all four palaces, clips and paintings, offline). Keep its window open while you study |
+| `run_app.bat` / `run_app.ps1` | Starts the Streamlit app at http://localhost:8501; installs `requirements.txt` the first time |
+| `open_browser_app.bat` | Opens `web/bashtat.html`, the one-file browser app (no Python needed) |
+| `run_captions.bat` | Live captions: pick a browser tab, VB-Cable, the microphone or a YouTube link, then the language (ba, tt, ru, tl, tr) |
+| `record_audio.bat` | Records every Bashkir and Tatar text that has no clip yet, offline, and carries on where it stopped (see Audio gaps below) |
+| `stop_recording.bat` | Pauses `record_audio.bat` at its next save point |
+| `push_recordings.bat` | Puts the clips you recorded on GitHub: shows how many are new, asks, then pushes them as a new `recordings-<date>` branch (never `main`) and opens the pull-request page. Your folder is not changed |
+| `fix_letters.bat` | Fixes how the offline voices say ң (Tatar, Bashkir) and ҙ (Bashkir): a 10-minute listen test, your pick per letter, then an offline re-record of every clip with that letter (stop/resume safe). See "Fixing ң and ҙ" below |
+| `find_media.bat` | Searches open radio, podcast and TV directories (radio-browser.info, Apple Podcasts search, iptv-org) in Tatar, Bashkir and Turkish words, keeps only what plays from your PC, and writes `app/data/world/media_found.json` (room 📻 Radio & podcasts) and `playlists/found_<lang>.m3u` (World TV, VLC) |
+| `paint.bat` | The paint app (http://127.0.0.1:8766): a picture for every station, Perch room and walk scene of the four Minds (`app/data/paint/prompts.json`). Each prompt names the place and its land and the room's scene. Paint on the PC (SD-Turbo, offline) or online (FLUX.1-schnell on your free Hugging Face minutes); edit the prompt, 🔁 for another try; choose 4 steps to watch the picture improve step by step. Every paint is kept (`<id>.v1.jpg`, `.v2.jpg`, …); click a small picture to choose which one the palace shows, and 🔁 in the walk rotates through them all (🎨 Repaint in the walk opens the paint app at that picture). Pictures go to `palaces/<palace>/pictures/` and show at each station and pook room when you walk a palace (Streamlit and the browser page) |
+| `paint_all.bat` | Paints every missing picture of all four Minds offline (SD-Turbo on the PC), in a window that shows how many are done and how long is left. Never overwrites a picture you made. A live gallery opens in your browser (`palaces/painting_now.html`, reloads every 5 s): the picture being painted with its prompt, then every finished one, newest first. `stop_painting.bat` pauses it after the current picture; run it again to carry on. Commit `palaces/*/pictures/` to put them on GitHub |
+| `import_words.bat` | **Word inbox.** Collect words anywhere, even offline, then bring them in. Type rows into `inbox/bashkir.tsv`, `inbox/tatar.tsv` or `inbox/turkish.tsv` (Excel or Notepad, TAB between columns: word, english, place, room, sentence, sentence_english, source; only word and english are needed), or use the app's **➕ Add word** room: on BashTat.bat it writes straight into the inbox; opened as a file it keeps the words and downloads `bashtat-inbox-<palace>-<date>.tsv`, which the import picks up from Downloads. `tools/import_words.py` skips words the palace already has, finds twins in the other Minds (Apertium twin list, or the same English meaning), adds the rest to `app/data/<palace>/my_words.json` (kept apart from `lexicon.json`, which `import_open.py` rebuilds), archives the rows in `inbox/done/`, and leaves rows that need fixing in the inbox. Your words then show in the Dictionary (✍️ yours), Example Sentences, the ➕ Add word room, and `audio_gaps.py` area "my words", so `record_audio.bat` records them next. `--dry-run` shows what would happen. This repo is public: whatever you write in the word, sentence and source columns goes public once committed, so keep private notes out |
+| `hunt.bat` | **📚 Text hunt.** Bring in books and texts you find. In the app's 📚 Text hunt room, choose a `.txt` or `.md` file (or paste text): it cuts it into sentences, says how many words your dictionary knows, finds inside their endings, or doesn't know yet, and lists the new words with ➕ inbox buttons. Choose whether it can be shared: **🌍 open** (public domain, CC, your own writing; give the source and licence) is kept in `corpus/open/<palace>/` and goes to GitHub; **🔒 private** (a book you own) is kept in `corpus/private/<palace>/`, which is git-ignored, and its sentences show only on BashTat.bat. Then double-click `hunt.bat`: it cuts every text into sentences (`tools/corpus.py build` → `app/data/<palace>/texts.json`, and `texts_private.json` on this PC), imports the word inbox, records the sentences offline (area "my texts" of `audio_gaps.py`; Bashkir and Tatar, not Turkish yet), rebuilds the app, and runs `push_recordings.py`, which now also brings open texts, their sentences, your words and the inbox files, and never a private text or its clips. Offline, the commit waits on this PC as a branch; run it again when you're online. The words your texts use that the dictionary lacks are in `hunt/<palace>-unknown.tsv`, most frequent first: write their English in the inbox and run `import_words.bat`. Saving texts needs BashTat.bat (localhost); `record_audio.bat` option 1 skips "my texts", so it never records a whole book by surprise. **▶ buttons:** on BashTat.bat the Text hunt, ➕ Add word and ⚙️ Settings rooms have ▶ buttons (Process my texts, Import my words, Record missing audio, Paint missing pictures, Push to GitHub, Pause). Each starts that .bat in its own titled window (POST `/run` in `tools/serve.py`, which starts only the helpers listed in `JOBS`), so you never leave the page; when the window finishes, press F5 to see the result. **Safety:** `serve.py` answers saves, ▶ jobs and private texts only for its own page (Host must be localhost/127.0.0.1 on its port, any Origin must match, saves must be JSON), so another website open in the browser can't use it; every file read checks the Host too, and private files (`corpus/private`, `texts_private.json`, `hunt/`, `.git`) are never served as files; ▶ Process my texts and ▶ Push to GitHub ask before anything goes public |
+| `tools/forms.py` | **Find a word inside its endings.** Type *китапларны*, *укыйм*, *йылда* or *gidiyorum* in 🔊 Audio Dictionary: when the exact word isn't there, the app shows the dictionary word inside it with its endings (*китап* "book" + plural + object). The common endings and irregular forms (*миңа* = *мин* "to me") of all three languages are in `app/data/shared/endings.json`; the rule tries every reading up to three endings deep and keeps the one with the fewest endings, then the longest stem; verb stems are matched to their dictionary form (*укы-* → *уку*, *урынлаш-* → *урынлашыу*, *git* from *gid-*). It is a guess, marked as one. `python tools/forms.py --coverage` measures it on the example sentences: it finds about 4,800 Tatar, 3,000 Bashkir and 6,100 Turkish word forms that the dictionary misses as written. Names (*Том*) and words the dictionary lacks (*кирәк*) stay unfound: add those through the word inbox |
+| `make_shortcuts.ps1` | Run once: puts "BashTat app", "BashTat browser", "BashTat captions", "BashTat record audio", "BashTat stop recording" and "BashTat push recordings" shortcuts on the Desktop (plus "Gul build (Turkish)") |
+
+---
+
+## Editing and rebuilding
+
+**Edit the source, then rebuild. Never edit a generated file by hand.** Every builder gives the same result when run twice, and `--check` tells you whether its output is current.
+
+| To change | Edit | Then run |
+|---|---|---|
+| A Tatar word or station | the Tatar Vault in Obsidian | `python tools/vault.py build` in `palaces/tatar`, then `python tools/build_tatar_mind.py` |
+| A Turkish word or station | the Türkiye Vault in Obsidian | `python tools/turkish_vault.py build`, `python tools/build_turkish_mind.py` |
+| A new Bashkort station | `tools/bashkir_new_stations.json`, plus its rooms in `station_rooms.json` and its main scene in `station_scenes.json` | `python tools/build_bashkir_mind.py` |
+| A Perch | `pook.json` in `app/data/bashkir` or `tatar`, or the Türkiye Vault's `pook/` notes ([recipe](docs/perch-recipe.md)) | `python tools/build_perches.py` |
+| A shared walk | `palaces/russian/words.tsv` and `perches.json` | `nature_media.bat` for clips and pictures |
+| Planned places | `app/data/shared/mind_map.json` | `python tools/mind_map.py` |
+
+After any of these, refresh what depends on them:
+
+```sh
+python tools/paint/make_prompts.py    # picture prompts
+python tools/build_net.py             # the graph
+python tools/build_explorer.py        # explorer/data.js and web/bashtat.html
+python tools/mind_map.py              # docs/mind-maps.html
+python tools/readme_counts.py         # the numbers at the top of this file
+```
+
+### Bringing a palace in again
+
+```
+python tools/import_palace.py tatar /path/to/tatar-memory-palace
+python tools/import_palace.py bashkir /path/to/Bashkort_Dictionary /path/to/Basqort
+```
+
+It copies the tracked files (never caches), writes `PROVENANCE.json` with the source commit and an md5 per file, and gives the same result when run twice. Careful: it overwrites files in the palace folder, so edit the vault here OR in the old repo, not both.
+
+---
+
+## Health checks, tests and CI
+
+Every push and pull request runs two GitHub checks. `main` accepts a merge only when both are green.
+
+| Check | What it proves |
+|---|---|
+| **health** (`.github/workflows/health.yml`) | the folders and provenance are in order; the main generated files match their sources; Python and JavaScript compile. It posts a short report |
+| **tests** (`.github/workflows/tests.yml`) | the unit tests pass: tools, data, both verb engines, every Streamlit room, the Tatar vault round trip, and the Bashkir clips against their index |
+
+Some of what the tests hold on to:
+
+- The Tatar verb engine exists in Python and in JavaScript, and both must match a hand-checked answer table and each other, for every verb.
+- Every station has seven pictures' worth of rooms and fourteen different words.
+- The graph has no broken links, and every machine-made twin is marked unverified.
+- Every dot on the map lies inside its own republic, and no page asks the internet for map tiles.
+- The local server answers saves and private files only for its own page.
+
+Run them yourself:
+
+```sh
+python tools/check.py                              # quick health check, no packages needed
+pip install -r requirements.txt av numpy           # once, for the tests
+python -m unittest discover -s tests
+```
+
+The full list of `--check` commands is in [AGENTS.md](AGENTS.md).
+
+---
+
+## How changes are made
+
+1. One idea, one branch, one pull request. Nothing is pushed straight to `main`.
+2. Edit the source, run its builder, run the checks.
+3. Look at the result the way a person would: open the room, press ▶, look at the pictures.
+4. Update this README in the same pull request.
+5. Merge when **health** and **tests** are green.
+6. Long jobs (recording, painting) run on the PC in a window with a title, progress and time left.
+
+---
+
+## Conventions for anyone editing
+
+- **Terms stay stable.** Palace, locus, station, Perch and room mean what the [Glossary](#glossary) says.
+- **The field `bashkir` in the data means "the word in this palace's language"**, also for Tatar and Turkish. The name came with the first app.
+- **Clip names** are a hash of the tidied text, so the same text always finds the same recording.
+- **Station ids never change** once people have progress on them. Turkish ids (`st_tr_NN`) run along the whole walk, so inserting a station there means renaming pictures too.
+- **Culture in its own terms first,** then compared. Say where a claim comes from. No single source for a cultural fact.
+- **Ask first** before naming a real person or institution.
+- **No CDNs.** Everything the page needs is in the repository.
+
+---
+
+## Privacy, sources and licences
+
+**This repository is public.** Personal notes, private people, copyrighted book text, private texts and their recordings, and passwords stay out. Your progress and journal stay in your own browser. Private texts live in `corpus/private/`, which Git ignores and the local server never hands out as files.
+
+| Material | Source | Licence |
+|---|---|---|
+| Bashkir words and phrases | Google SMOL / GATITOS | CC BY 4.0 |
+| Dictionary entries | Wiktionary, through [kaikki.org](https://kaikki.org/) | CC BY-SA |
+| Example sentences | [Tatoeba](https://tatoeba.org/) | CC BY 2.0 FR |
+| News-style sentences | FLORES+ | CC BY-SA 4.0 |
+| Tatar–Bashkir and Turkish–Tatar twins | [Apertium](https://github.com/apertium/apertium-tat-bak) | GPL-3.0 |
+| Computer voices | Meta MMS | CC BY-NC 4.0: for study, not for sale |
+| Map outlines | Natural Earth | public domain |
+| Map code | Leaflet 1.9.4 | BSD-2-Clause |
+
+The repository has no overall licence file yet, so the code and original writing are not automatically free to reuse. Please ask.
+
+**Where the first palaces came from.** The originals keep working, and each import records its source commit in `PROVENANCE.json`:
+
+- [Bashkort_Dictionary](https://github.com/MasonMorr19/Bashkort_Dictionary) (the Bashkir app)
+- [Basqort](https://github.com/MasonMorr19/Basqort) (the Bashkir voice maker and palace plan)
+- [tatar-memory-palace](https://github.com/MasonMorr19/tatar-memory-palace) (the Tatar vault and app)
+
+---
+
+## What is not certain yet
+
+- **No native speaker or teacher has checked the whole word list.** Two dictionaries agreeing is good evidence, not proof.
+- **Twins are machine-made guesses** until someone confirms them.
+- **The voices are synthetic.** Learn rhythm from them, and check hard sounds with a real speaker.
+- **Some place facts have one source.** Those are marked `unsure`.
+- **The walks are partly imagined.** A boy with a reed flute in Сермән is a scene to remember words by, not a report.
+- **The pictures are generated** and do not show the real places.
+
+Corrections are welcome: open an issue with the word, what is wrong, and where you know it from.
+
+---
+
+## Roadmap
+
+- [x] Four Minds in one browser app, fully offline
+- [x] Seven pictures at every station, two words each
+- [x] Three shared walks in four languages
+- [x] First three stations of the upper Ağiҙel
+- [ ] The other 23 Bashkort stations, leg by leg: words and voices are ready, pictures and place facts are being checked
+- [ ] The owner's Tatar, Turkish and Russian picks (see [docs/mind-maps.html](docs/mind-maps.html))
+- [ ] Recordings of the Turkish example sentences (PC and Streamlit)
+- [ ] A Turkish Verb Lab and StoryMap ([plan](docs/turkish-plan.md))
+- [ ] Better pictures for scenes that miss their words
+- [ ] A look through the words by native speakers
+
+---
+
+## Glossary
+
+| Word | Meaning here |
+|---|---|
+| **Mind** | one language's side of the app: its palace, rooms, voice and progress |
+| **Palace** | the whole walk of one language |
+| **Locus** (plural *loci*) | a place in the walk, such as Ufa or Konya |
+| **Wing** | how the app shows a locus, or a Tatar theme such as *Family* |
+| **Station** | a stop in a locus that holds words |
+| **Perch** | a small real place inside a locus, where the eagle lands. Called *pook* in the older files, after the Tagalog word for place |
+| **Room** | in a place, one of the seven views (Eagle's eye … Lookout). In the app, a page in the sidebar |
+| **Lantern** | the light a station keeps once you have practised it |
+| **Beats** | a word cut into spoken pieces: ба-тыр, рәх-мәт |
+| **Twin** | the matching word in a sister language |
+| **Vault** | an Obsidian folder of notes that is a palace's master copy |
+| **OCM** | Outline of Cultural Materials: codes anthropologists use to sort themes |
+| **Leitner box** | a review method: remembered cards rest longer |
+| **Ағиҙел / Идел / Кама** | the rivers Belaya, Volga and Kama, which the walks follow |
+| **Шихан** | a lone hill standing on the plain near Sterlitamak |
+| **Һабантуй** | the plough feast, with wrestling, races and games |
+| **Ҡурай** (kurai) | the Bashkir reed flute |
+| **Тыныслыҡ / тынычлык / barış** | peace, in Bashkir, Tatar and Turkish |

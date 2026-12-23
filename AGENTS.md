@@ -1,9 +1,9 @@
-# AGENTS.md — BashTat Palace (Bashkort, Tatar and Turkish Minds)
+# AGENTS.md — BashTat Palace (Bashkort, Tatar, Turkish and Russian Minds)
 
-Guide for coding agents (Codex, Claude Code, …). The README is the full manual; this is the short version.
+Guide for coding agents (Codex, Claude Code, …). The README is the full manual, ARCHITECTURE.md explains the design decisions; this is the short version.
 
 ## What this is
-One memory-palace app for three Turkic languages: **Bashkort Mind** (Bashkir), **Tatar Mind** and **Turkish Mind** (codename Gül).
+One memory-palace app for three Turkic languages and Russian: **Bashkort Mind** (Bashkir), **Tatar Mind**, **Turkish Mind** (codename Gül) and **Russian Mind** (the shared walks, `palaces/russian`).
 **This repository is PUBLIC.** Sister project: **Diwa ng Tahanan** (Tagalog Mind), a separate repo.
 
 ## Layout
@@ -38,7 +38,7 @@ node --check explorer/app.js
 1. **Public repo.** No personal notes, private people, copyrighted book text, private texts or their clips, tokens or secrets. Ask the owner before adding any real person's or institution's name.
 2. **Edit the source, then rebuild.** Never hand-edit generated files (`explorer/data.js`, `web/bashtat.html`, `net/bashtat_net.*`, generated `app/data` files); each builder has `--check`, which CI runs. Builders are idempotent.
 3. **Small steps.** One idea per commit, a branch and PR per change; merge only when CI (`health`, `tests`) is green.
-4. **Update `README.md` in the same PR** as any change to what the app can do.
+4. **Update `README.md` in the same PR** as any change to what the app can do, and run `python3 tools/readme_counts.py` to refresh its numbers.
 5. **Sources.** Confirm a language or culture fact in two independent sources and say where it comes from. Apertium auto-twins can be wrong: check new twins.
 6. **Peace first.** Every war or conflict thread ends on a peace word (тыныслыҡ / тынычлык / barış).
 7. **Offline first.** No CDNs; it must work behind a VPN on an old laptop. Desktop layouts use most of the screen width.
