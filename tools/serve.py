@@ -169,6 +169,29 @@ def song_path(path: str, root: pathlib.Path = SONGS):
     return f if f.is_file() and f.resolve().parent == (root / parts[2]).resolve() else None
 
 
+def byte_range(header, size: int):
+    """"bytes=100-199" -> (100, 199), cut to the file; None means send the whole file."""
+    m = re.fullmatch(r"bytes=(\d*)-(\d*)", (header or "").strip())
+    if not m or not (m[1] or m[2]) or not size:
+        return None
+    first = int(m[1]) if m[1] else max(0, size - int(m[2]))
+    last = min(int(m[2]), size - 1) if m[1] and m[2] else size - 1
+    return (first, last) if first <= last else None
+
+
+def open_songs(req: dict, root: pathlib.Path = SONGS, show=None) -> dict:
+    """Open one Mind's song folder in File Explorer, ready to drag a song into Ableton or another program."""
+    if req.get("palace") not in PALACES:
+        raise ValueError("unknown palace")
+    folder = root / req["palace"]
+    folder.mkdir(parents=True, exist_ok=True)
+    show = show or getattr(os, "startfile", None)
+    if show is None:
+        raise ValueError(f"Open this folder yourself: {folder}")
+    show(str(folder))
+    return {"folder": str(folder)}
+
+
 def private_texts() -> dict:
     out = {}
     for pal in ("bashkir", "tatar", "turkish"):
@@ -263,7 +286,12 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
             if f is None:
                 return self.send_error(404)
             body = f.read_bytes()
-            self.send_response(200)
+            part = byte_range(self.headers.get("Range"), len(body))
+            self.send_response(206 if part else 200)
+            if part:  # the browser asks for a part when you jump or loop inside a song
+                self.send_header("Content-Range", f"bytes {part[0]}-{part[1]}/{len(body)}")
+                body = body[part[0]:part[1] + 1]
+            self.send_header("Accept-Ranges", "bytes")
             self.send_header("Content-Type", SONG_TYPES[f.suffix.lower()])
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
@@ -280,7 +308,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def do_POST(self):
-        if self.path not in ("/pictures", "/inbox", "/corpus", "/run"):
+        if self.path not in ("/pictures", "/inbox", "/corpus", "/run", "/zir-open"):
             return self.send_error(404)
         if not same_site(self.headers, self.server.server_address[1]) or \
                 self.headers.get("Content-Type", "").split(";")[0].strip() != "application/json":
@@ -290,7 +318,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
             if n > (40_000_000 if self.path == "/corpus" else 200_000):  # a whole book is fine
                 raise ValueError("too big")
             req = json.loads(self.rfile.read(n) or b"{}")
-            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text, "/run": run_job}[self.path](req)), 200
+            out, code = ({"/pictures": save_pictures, "/inbox": save_inbox, "/corpus": save_text, "/run": run_job, "/zir-open": open_songs}[self.path](req)), 200
         except (ValueError, json.JSONDecodeError) as e:
             out, code = {"error": str(e)}, 400
         body = json.dumps(out).encode("utf-8")
