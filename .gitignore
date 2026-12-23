@@ -21,3 +21,7 @@ inbox/done/
 corpus/private/
 app/data/*/texts_private.json
 hunt/
+
+# live page of the Turkish batch recorder, and half-written clips
+/recording_now.html
+*.part

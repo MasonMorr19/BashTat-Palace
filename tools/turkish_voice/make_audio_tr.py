@@ -42,6 +42,9 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+from say_numbers import misread, say_numbers  # noqa: E402
+
 DATA = ROOT / "app" / "data" / "turkish"
 OUT = ROOT / "palaces" / "turkish" / "audio_tr"
 MODEL = "facebook/mms-tts-tur"
@@ -76,7 +79,7 @@ def tr_lower(text: str) -> str:
 
 
 def speakable(text: str, vocab: set[str] | None) -> str:
-    t = tr_lower(text)
+    t = tr_lower(say_numbers(text, "tur"))
     if vocab:
         t = "".join(c if c in vocab else " " for c in t)
     return " ".join(t.split())
@@ -105,7 +108,7 @@ def beats(text: str) -> str:
 
 
 def crisp(text: str) -> str:
-    t = norm(text)
+    t = say_numbers(norm(text), "tur")      # the voice has no digits: "15 dakika" -> "on beş dakika"
     if " " not in t:
         t = beats(t)
     return t.rstrip(".!?,") + "."
@@ -137,8 +140,7 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
         out.append(p.get("name", ""))
         for r in p.get("rooms", []):
             out += [r.get("room", ""), r.get("word", ""), r.get("sentence", "")]
-            # quoted example sentences; the voice drops digits, so lines with numbers stay with the browser voice
-            out += [x["t"] for x in r.get("sentences", []) if not re.search(r"\d", x["t"])]
+            out += [x["t"] for x in r.get("sentences", [])]
     for s in (load("songs.json") or {}).get("songs", []):
         out.append(s.get("title", ""))
         out += s.get("words", [])
@@ -203,12 +205,16 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--all", action="store_true", help="also the open dictionary and example sentences")
     ap.add_argument("--no-crisp", action="store_true", help="turn off beats/stop/silence for endings")
+    ap.add_argument("--numbers", action="store_true",
+                    help="only re-record clips whose text has digits and was read before numbers were spelled out")
     a = ap.parse_args(argv)
     texts = collect(everything=a.all)
     OUT.mkdir(parents=True, exist_ok=True)
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
-    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index)]
+    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index) or misread(index[key(t)])]
+    if a.numbers:
+        todo = [e["text"] for e in index.values() if misread(e)]
     print(f"{len(texts)} Turkish texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
     if a.list:
         for t in texts[:40]:
@@ -253,6 +259,8 @@ def main(argv=None):
                 for p in s.encode(None):
                     c.mux(p)
             index[key(t)] = {"text": t, "said": say, "voice": a.model, "crisp": not a.no_crisp}
+            if re.search(r"[\d½¼¾]", t):
+                index[key(t)]["numbers"] = True
             made += 1
         if n % 10 == 0 or n == len(todo):
             el = time.time() - start
