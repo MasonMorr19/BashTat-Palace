@@ -25,3 +25,9 @@ hunt/
 # live page of the Turkish batch recorder, and half-written clips
 /recording_now.html
 *.part
+
+# BashTat Net as an Obsidian vault (tools/net_obsidian.py) is made on the PC
+obsidian/
+
+# 🎶 Zır: private songs (textbook tracks) stay on this PC
+songs/private/

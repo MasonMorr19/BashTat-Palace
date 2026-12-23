@@ -40,9 +40,47 @@ class TestPaint(unittest.TestCase):
                 paint._painters.clear()
                 paint._painters.update(old_p)
 
+    def test_three_passes_keep_every_version_and_run_once(self):
+        import paint_all
+        from unittest import mock
+        from PIL import Image
+        item = next(i for i in json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"] if i["palace"] == "russian")
+        calls = []
 
-if __name__ == "__main__":
-    unittest.main()
+        def redraw(img, prompt, seed, size):
+            calls.append((seed - item["seed"], size))
+            return Image.new("RGB", (size, size))
+        fakes = {"local": lambda p, n, s: Image.new("RGB", (512, 512)), "refine": redraw}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(paint, "ROOT", Path(tmp)), \
+                mock.patch.object(paint_all, "STOP", Path(tmp) / "palaces" / "STOP_PAINT"), \
+                mock.patch.dict(paint._painters, fakes):
+            (Path(tmp) / "palaces").mkdir()
+            args = ["--only", item["id"], "--limit", "1"]
+            paint_all.main(args)                       # pass 1 only
+            paint_all.main(args + ["--passes", "3"])   # a made picture gets passes 2 and 3
+            self.assertEqual(calls, [(1, 512), (2, 768)])
+            d = paint.pic_dir("russian")
+            self.assertEqual([f.name for f in paint.versions("russian", item["id"])],
+                             [f"{item['id']}.v{n}.jpg" for n in (1, 2, 3)])
+            self.assertEqual((d / f"{item['id']}.jpg").read_bytes(), (d / f"{item['id']}.v3.jpg").read_bytes())
+            rec = paint.read_index("russian")[item["id"]]
+            self.assertEqual((rec["shown"], rec["passes"], [x["v"] for x in rec["versions"]]), (3, 3, [1, 2, 3]))
+
+    def test_painter_uses_the_graphics_card_only_when_there_is_one(self):
+        import os
+        from types import SimpleNamespace as NS
+        from unittest import mock
+        card, none = (NS(cuda=NS(is_available=lambda ok=ok: ok)) for ok in (True, False))
+        with mock.patch.dict(os.environ):
+            os.environ.pop("BASHTAT_PAINT_DEVICE", None)
+            self.assertEqual(paint.local_device(card), "cuda")
+            self.assertEqual(paint.local_device(none), "cpu")
+            os.environ["BASHTAT_PAINT_DEVICE"] = "cpu"
+            self.assertEqual(paint.local_device(card), "cpu")
+            os.environ["BASHTAT_PAINT_DEVICE"] = "cuda"
+            self.assertRaises(RuntimeError, paint.local_device, none)
+            os.environ["BASHTAT_PAINT_DEVICE"] = "gpu"
+            self.assertRaises(ValueError, paint.local_device, card)
 
 
 class TestPaintAll(unittest.TestCase):
@@ -121,3 +159,21 @@ class TestVersions(unittest.TestCase):
     def test_walk_rotates_versions(self):
         self.assertIn("Other version", (ROOT / "app" / "app.py").read_text(encoding="utf-8"))
         self.assertIn("function rotate(btn)", (ROOT / "explorer" / "app.js").read_text(encoding="utf-8"))
+
+    def test_only_paints_ids_with_that_start(self):
+        import paint_all
+        from unittest import mock
+        items = json.loads(paint.PROMPTS.read_text(encoding="utf-8"))["items"]
+        first = next(i for i in items if i["palace"] == "russian")["id"]
+        painted = []
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(paint, "ROOT", Path(tmp)), \
+                mock.patch.object(paint_all, "STOP", Path(tmp) / "palaces" / "STOP_PAINT"), \
+                mock.patch.object(paint, "paint", lambda it, *a, **k: painted.append(it["id"])):
+            (Path(tmp) / "palaces").mkdir()
+            paint_all.main(["--only", first, "--limit", "3"])
+        self.assertTrue(painted)
+        self.assertTrue(all(p.startswith(first) for p in painted))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -250,7 +250,11 @@ def main(argv=None):
         if time.time() - start > a.hours * 3600:
             print(f"time cap of {a.hours} h reached; run again to go on")
             break
-        say = speakable(t if a.no_crisp else crisp(t), vocab)
+        try:
+            say = speakable(t if a.no_crisp else crisp(t), vocab)
+        except ValueError as e:  # e.g. "H5N1": a number inside a word stays with the browser voice
+            print(f"  skipped: {e}", flush=True)
+            continue
         if say:
             torch.manual_seed(0)  # same text, same clip
             with torch.no_grad():

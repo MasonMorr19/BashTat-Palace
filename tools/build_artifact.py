@@ -166,7 +166,7 @@ def pictures(out):
 # Add word, Text hunt and Study files need the PC; Eleven Pillars only explains the app; Truth Unveiled repeats
 # Golden Light; Independence is political text. Owner 2026-12-23: also leave Sacred Practice, Radio & podcasts and
 # TV & World TV to the PC and Streamlit apps, to keep room for more stations.
-HIDE = ["pillars", "study", "addword", "hunt", "indep", "truth", "sacred", "radio", "tv"]
+HIDE = ["pillars", "study", "addword", "hunt", "zir", "indep", "truth", "sacred", "radio", "tv"]
 
 
 OPEN_PALACES = ("bashkir", "tatar", "turkish", "russian")
