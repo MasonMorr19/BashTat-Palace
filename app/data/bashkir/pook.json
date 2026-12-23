@@ -6565,6 +6565,734 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ufa_folkloriada",
+      "locus": "locus_ufa",
+      "name": "Бөтә донъя фольклориадаһы",
+      "en": "The World Folkloriada in Ufa (2021)",
+      "kind": "festival",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "Ufa hosted the 6th CIOFF World Folkloriada, a world folk festival, in July 2021 (3 to 10 July), with folk groups from many countries."
+      ],
+      "sources": [
+        "https://www.themoscowtimes.com/2021/07/06/6th-world-folkloriada-kicks-off-in-russias-bashkortostan-a74443",
+        "https://eng.ufacity.info/press/news/411875.html"
+      ],
+      "unsure": "held every four years and about 2,000 performers from 60+ countries: one source (The Moscow Times); Bashkir name made by us",
+      "rooms": [
+        {
+          "zoom": "eagle",
+          "words": [
+            "ил",
+            "донъя",
+            "халыҡ"
+          ],
+          "imago": "a big open-air stage in a city park, flags of many countries in a long row",
+          "statue": "a golden eagle above the flags",
+          "action": "it flies along the row of flags",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "ил",
+          "words_en": [
+            {
+              "w": "ил",
+              "en": "country/land/homeland",
+              "src": "palace"
+            },
+            {
+              "w": "донъя",
+              "en": "world",
+              "src": "wiktionary"
+            },
+            {
+              "w": "халыҡ",
+              "en": "people/nation",
+              "src": "palace"
+            }
+          ],
+          "en": "country/land/homeland",
+          "sentence": "Был — Бөтә донъя фольклориадаһы.",
+          "sentence_en": "This is the World Folkloriada in Ufa (2021).",
+          "sentences": [
+            {
+              "t": "Был — Бөтә донъя фольклориадаһы.",
+              "en": "This is the World Folkloriada in Ufa (2021).",
+              "src": "pattern"
+            },
+            {
+              "t": "Греция иҫке ил.",
+              "en": "Greece is an old country.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/3935527"
+            }
+          ]
+        },
+        {
+          "zoom": "gate",
+          "words": [
+            "ишек",
+            "ҡунаҡ",
+            "тамашасы"
+          ],
+          "imago": "the festival gate, guests from far countries arriving in folk costumes",
+          "statue": "a dancer from Africa and a Bashkir girl",
+          "action": "they greet each other at the gate",
+          "room": "Инеү",
+          "room_en": "Gate",
+          "stair": "II · To Live",
+          "pic": "gate",
+          "word": "ишек",
+          "words_en": [
+            {
+              "w": "ишек",
+              "en": "door",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ҡунаҡ",
+              "en": "guest",
+              "src": "palace"
+            },
+            {
+              "w": "тамашасы",
+              "en": "spectator",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "door",
+          "sentence": "Бында ишек, ҡунаҡ һәм тамашасы бар.",
+          "sentence_en": "Here you find: door, guest and spectator.",
+          "sentences": [
+            {
+              "t": "Бында ишек, ҡунаҡ һәм тамашасы бар.",
+              "en": "Here you find: door, guest and spectator.",
+              "src": "pattern"
+            },
+            {
+              "t": "Телевизорҙарҙың күбеһе киң тамашасыға ярарлыҡ итеп эшләнгән.",
+              "en": "Most televisions are made in a way to please the general public.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "бейеүсе",
+            "төҫ",
+            "байраҡ"
+          ],
+          "imago": "a street parade of dancers in bright folk costumes, each group with its flag",
+          "statue": "a boy with a flag",
+          "action": "he marches proudly at the front",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "бейеүсе",
+          "words_en": [
+            {
+              "w": "бейеүсе",
+              "en": "dancer",
+              "src": "wiktionary"
+            },
+            {
+              "w": "төҫ",
+              "en": "color",
+              "src": "smol"
+            },
+            {
+              "w": "байраҡ",
+              "en": "flag, banner",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "dancer",
+          "sentence": "Бында бейеүсе, төҫ һәм байраҡ бар.",
+          "sentence_en": "Here you find: dancer, color and flag.",
+          "sentences": [
+            {
+              "t": "Бында бейеүсе, төҫ һәм байраҡ бар.",
+              "en": "Here you find: dancer, color and flag.",
+              "src": "pattern"
+            }
+          ]
+        },
+        {
+          "zoom": "heart",
+          "words": [
+            "сәхнә",
+            "бейеү",
+            "музыка"
+          ],
+          "imago": "dancers from many lands on one stage, spinning skirts and stamping boots",
+          "statue": "a Bashkir dance group",
+          "action": "they dance in a circle",
+          "room": "Үҙәк",
+          "room_en": "Heart",
+          "stair": "IV · To Imagine",
+          "pic": "heart",
+          "word": "сәхнә",
+          "words_en": [
+            {
+              "w": "сәхнә",
+              "en": "stage",
+              "src": "smol"
+            },
+            {
+              "w": "бейеү",
+              "en": "dance",
+              "src": "palace"
+            },
+            {
+              "w": "музыка",
+              "en": "music",
+              "src": "smol"
+            }
+          ],
+          "en": "stage",
+          "sentence": "Бында сәхнә, бейеү һәм музыка бар.",
+          "sentence_en": "Here you find: stage, dance and music.",
+          "sentences": [
+            {
+              "t": "Бында сәхнә, бейеү һәм музыка бар.",
+              "en": "Here you find: stage, dance and music.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Һөҙөмтәлә, артистар сәхнәлә марихуана тарта, ә театр үҙе тамашасыларҙы ҡушылырға саҡыра.",
+            "Уны музыкала, фильмдарҙа, әҙәбиәттә һәм популяр мәҙәниәттә һүрәтләү бөтә донъяла танылыу яуларға ярҙам итә."
+          ]
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "энә",
+            "еп",
+            "ҡул"
+          ],
+          "imago": "a needle and red thread embroidering a pattern on a costume sleeve",
+          "statue": "a grandmother's hands",
+          "action": "they sew the last stitch",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V · To Reason",
+          "pic": "close",
+          "word": "энә",
+          "words_en": [
+            {
+              "w": "энә",
+              "en": "needle (for sewing, knitting)",
+              "src": "wiktionary"
+            },
+            {
+              "w": "еп",
+              "en": "string",
+              "src": "smol"
+            },
+            {
+              "w": "ҡул",
+              "en": "hand",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            }
+          ],
+          "en": "needle (for sewing, knitting)",
+          "sentence": "Бында энә, еп һәм ҡул бар.",
+          "sentence_en": "Here you find: needle, string and hand.",
+          "sentences": [
+            {
+              "t": "Бында энә, еп һәм ҡул бар.",
+              "en": "Here you find: needle, string and hand.",
+              "src": "pattern"
+            },
+            {
+              "t": "Мин быңа ҡул ҡуйырға теләмәйем.",
+              "en": "I don't want to sign it.",
+              "src": "tatoeba",
+              "url": "https://tatoeba.org/sentences/show/12194971"
+            }
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "ҡурай",
+            "барабан",
+            "йыр"
+          ],
+          "imago": "a kurai and a drum from another land playing one tune together",
+          "statue": "two musicians",
+          "action": "they smile and play together",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "ҡурай",
+          "words_en": [
+            {
+              "w": "ҡурай",
+              "en": "kurai (Bashkir flute)",
+              "src": "our pick of the dictionary sense (SMOL / Wiktionary list it)"
+            },
+            {
+              "w": "барабан",
+              "en": "drum",
+              "src": "wiktionary"
+            },
+            {
+              "w": "йыр",
+              "en": "song",
+              "src": "palace"
+            }
+          ],
+          "en": "kurai (Bashkir flute)",
+          "sentence": "Бында ҡурай, барабан һәм йыр бар.",
+          "sentence_en": "Here you find: kurai, drum and song.",
+          "sentences": [
+            {
+              "t": "Бында ҡурай, барабан һәм йыр бар.",
+              "en": "Here you find: kurai, drum and song.",
+              "src": "pattern"
+            }
+          ]
+        },
+        {
+          "zoom": "lookout",
+          "words": [
+            "дуҫ",
+            "күк",
+            "тыныслыҡ"
+          ],
+          "imago": "evening sky over the festival, dancers of all countries holding hands in one big circle",
+          "statue": "friends from many nations",
+          "action": "they hold hands in peace",
+          "room": "Күренеш",
+          "room_en": "Lookout",
+          "stair": "VII · To Intend",
+          "pic": "lookout",
+          "word": "дуҫ",
+          "words_en": [
+            {
+              "w": "дуҫ",
+              "en": "friend",
+              "src": "palace"
+            },
+            {
+              "w": "күк",
+              "en": "sky/blue",
+              "src": "palace"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
+            }
+          ],
+          "en": "friend",
+          "sentence": "Бында дуҫ, күк һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: friend, sky and peace.",
+          "sentences": [
+            {
+              "t": "Бында дуҫ, күк һәм тыныслыҡ бар.",
+              "en": "Here you find: friend, sky and peace.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Яуым-төшөмдөң бер өлөшө күк күкрәү һәм йыш йәшендәр менән оҙатылды.",
+            "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.",
+            "Кешелә булған эске тыныслыҡ күләме уның тәнендәге һәм рухындағы көсөргәнешлек кимәленә ҡапма-ҡаршы.",
+            "БМО-ның был ауырыу буйынса белгесе Даниэль Лантань әйтеүенсә, был ауырыуҙы, моғайын, тыныслыҡ һаҡлаусылар таратҡандыр."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shihan_zilim",
+      "locus": "locus_three_shikhans",
+      "name": "Ҙилим йылғаһы",
+      "en": "The Zilim river and its white cliffs",
+      "kind": "river",
+      "lat": null,
+      "lon": null,
+      "facts": [
+        "The Zilim is a right tributary of the Ağiźel (Belaya), about 215 km long.",
+        "Tash-Asty is a small village of the Imendyashevo council in Gafuriysky District; Imendyashevo is where boat trips on the Zilim start, in the Zilim Nature Park."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zilim",
+        "https://en.wikipedia.org/wiki/Tash-Asty",
+        "https://bigcountry.travel/bashkiria/weekend-on-the-zilim-river-17077"
+      ],
+      "unsure": "length from one source; the white gypsum Aktash cliff from one travel source; placed at the Three Shikhans locus by us",
+      "rooms": [
+        {
+          "zoom": "eagle",
+          "words": [
+            "йылға",
+            "ҡая",
+            "урман"
+          ],
+          "imago": "a green river winding between forested hills and white cliffs",
+          "statue": "a golden eagle over the river bend",
+          "action": "it rides the wind above the cliffs",
+          "room": "Бөркөт күҙе",
+          "room_en": "Eagle's eye",
+          "stair": "I · To Be",
+          "pic": "eagle",
+          "word": "йылға",
+          "words_en": [
+            {
+              "w": "йылға",
+              "en": "river",
+              "src": "palace"
+            },
+            {
+              "w": "ҡая",
+              "en": "cliff",
+              "src": "palace"
+            },
+            {
+              "w": "урман",
+              "en": "forest",
+              "src": "palace"
+            }
+          ],
+          "en": "river",
+          "sentence": "Был — Ҙилим йылғаһы.",
+          "sentence_en": "This is the Zilim river and its white cliffs.",
+          "sentences": [
+            {
+              "t": "Был — Ҙилим йылғаһы.",
+              "en": "This is the Zilim river and its white cliffs.",
+              "src": "pattern"
+            },
+            {
+              "t": "Планеталағы йылғаларҙан диңгеҙгә ҡойолған һыуҙың 20 проценты Амазонка йылғаһынан килә.",
+              "en": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "zoom": "gate",
+          "words": [
+            "палатка",
+            "усаҡ",
+            "ағас"
+          ],
+          "imago": "a riverside camp with tents and a campfire under tall pines",
+          "statue": "a guide",
+          "action": "he hands out life jackets by the fire",
+          "room": "Инеү",
+          "room_en": "Gate",
+          "stair": "II · To Live",
+          "pic": "gate",
+          "word": "палатка",
+          "words_en": [
+            {
+              "w": "палатка",
+              "en": "tent",
+              "src": "smol"
+            },
+            {
+              "w": "усаҡ",
+              "en": "hearth, fireplace",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ағас",
+              "en": "tree/wood",
+              "src": "palace"
+            }
+          ],
+          "en": "tent",
+          "sentence": "Бында палатка, усаҡ һәм ағас бар.",
+          "sentence_en": "Here you find: tent, hearth and tree.",
+          "sentences": [
+            {
+              "t": "Бында палатка, усаҡ һәм ағас бар.",
+              "en": "Here you find: tent, hearth and tree.",
+              "src": "pattern"
+            },
+            {
+              "t": "Был дөйөм ҡулланыуға инә, ләкин рельстарҙың тимер өҫлөктәре вагондарҙың ағас тәгәрмәстәренең тиҙ туҙыуына килтергән.",
+              "en": "This became common practice, but the iron caused more wear on the wooden wheels of the wagons.",
+              "src": "flores",
+              "url": ""
+            }
+          ],
+          "avoid": [
+            "Был үҫемлектәр үткер, сәнскеле япраҡтар менән сатырланған бәләкәй пальма ағасына оҡшаған.",
+            "Шәхси биләмәлә йәки ҙурмы-бәләкәйме ҡалала палатка ҡуйыу кәрәкһеҙ иғтибарҙы йәлеп итәсәк.",
+            "Ҡәнғән ерендә ҙур урмандар булмаған, шуға күрә ағас үтә ҡиммәт булған.",
+            "Ниһайәт, ағас тәгәрмәстәрҙе тимер менән алмаштыралар. 1767 йылда беренсе тимер рельс юл асыла."
+          ]
+        },
+        {
+          "zoom": "path",
+          "words": [
+            "кәмә",
+            "ишкәк",
+            "һыу"
+          ],
+          "imago": "small catamaran boats floating down the clear river",
+          "statue": "two paddlers",
+          "action": "they paddle together around a rock",
+          "room": "Юл",
+          "room_en": "Path",
+          "stair": "III · To Think",
+          "pic": "path",
+          "word": "кәмә",
+          "words_en": [
+            {
+              "w": "кәмә",
+              "en": "boat",
+              "src": "smol"
+            },
+            {
+              "w": "ишкәк",
+              "en": "oar, paddle",
+              "src": "wiktionary"
+            },
+            {
+              "w": "һыу",
+              "en": "water",
+              "src": "palace"
+            }
+          ],
+          "en": "boat",
+          "sentence": "Бында кәмә, ишкәк һәм һыу бар.",
+          "sentence_en": "Here you find: boat, oar and water.",
+          "sentences": [
+            {
+              "t": "Бында кәмә, ишкәк һәм һыу бар.",
+              "en": "Here you find: boat, oar and water.",
+              "src": "pattern"
+            },
+            {
+              "t": "Һыу 100 фут киңлек участкала дамбанан ашып түгелә.",
+              "en": "Water is spilling over the levee in a section 100 feet wide.",
+              "src": "flores",
+              "url": ""
+            }
+          ],
+          "avoid": [
+            "Шул уҡ ваҡытта немец флоты, башлыса һыу аҫты кәмәләрен файҙаланып, был хәрәкәтте туҡтатырға тырышҡан.",
+            "Һыу аҫты кәмәләре – һыу аҫтында сәйәхәт итеү һәм унда оҙаҡҡа ҡалыуға тәғәйенләнгән караптар.",
+            "Был урында булғанда күл буйлап кәмәлә йөрөү уңайлы.",
+            "Ҡорос энә ер тартылыу арҡаһында һыу өҫтөндә йөҙә."
+          ]
+        },
+        {
+          "zoom": "heart",
+          "words": [
+            "аҡ",
+            "таш",
+            "яр"
+          ],
+          "imago": "a huge white cliff curving along the river like an amphitheatre",
+          "statue": "the boats far below",
+          "action": "they look tiny under the white wall",
+          "room": "Үҙәк",
+          "room_en": "Heart",
+          "stair": "IV · To Imagine",
+          "pic": "heart",
+          "word": "аҡ",
+          "words_en": [
+            {
+              "w": "аҡ",
+              "en": "white",
+              "src": "smol"
+            },
+            {
+              "w": "таш",
+              "en": "stone/rock",
+              "src": "palace"
+            },
+            {
+              "w": "яр",
+              "en": "bank",
+              "src": "smol"
+            }
+          ],
+          "en": "white",
+          "sentence": "Бында аҡ, таш һәм яр бар.",
+          "sentence_en": "Here you find: white, stone and bank.",
+          "sentences": [
+            {
+              "t": "Бында аҡ, таш һәм яр бар.",
+              "en": "Here you find: white, stone and bank.",
+              "src": "pattern"
+            },
+            {
+              "t": "Гонконгтың иң яҡшы күренеше менән һоҡланыр өсөн, утрауҙы ҡалдырып, Коулун яр буйына барығыҙ.",
+              "en": "To get the best views of Hong Kong, leave the island and head for the Kowloon waterfront opposite.",
+              "src": "flores",
+              "url": ""
+            }
+          ],
+          "avoid": [
+            "Телевидение репортаждары заводтан аҡ төтөн сыҡҡанын күрһәтә.",
+            "Ағымдың тотҡононан ҡотолғас та, яр яғына ҡарай йөҙөү ауыр күренергә мөмкин.",
+            "Гонконг утрауының күпселек биналары төньяҡ яр буйында мелиорацияланған ерҙәрҙә тығыҙ төҙөлгән.",
+            "Айҙың өҫтө таш һәм саң менән ҡапланған. Уның тышҡы ҡатламы ҡабыҡ тип атала."
+          ]
+        },
+        {
+          "zoom": "close",
+          "words": [
+            "балыҡ",
+            "ҡом",
+            "ҡармаҡ"
+          ],
+          "imago": "a small silver fish over sand in the shallow clear water",
+          "statue": "a child's fishing rod",
+          "action": "the hook dips into the water",
+          "room": "Яҡындан",
+          "room_en": "Close-up",
+          "stair": "V · To Reason",
+          "pic": "close",
+          "word": "балыҡ",
+          "words_en": [
+            {
+              "w": "балыҡ",
+              "en": "fish",
+              "src": "palace"
+            },
+            {
+              "w": "ҡом",
+              "en": "sand",
+              "src": "smol"
+            },
+            {
+              "w": "ҡармаҡ",
+              "en": "fishing rod",
+              "src": "wiktionary"
+            }
+          ],
+          "en": "fish",
+          "sentence": "Бында балыҡ, ҡом һәм ҡармаҡ бар.",
+          "sentence_en": "Here you find: fish, sand and fishing rod.",
+          "sentences": [
+            {
+              "t": "Бында балыҡ, ҡом һәм ҡармаҡ бар.",
+              "en": "Here you find: fish, sand and fishing rod.",
+              "src": "pattern"
+            }
+          ],
+          "avoid": [
+            "Балыҡ йыш ҡына һыуҙа токсиндарҙың юғары концентрацияһы арҡаһында үлә.",
+            "Был ылымыҡтар кешеләрҙең дә, балыҡтарҙың да нервыларын зарарлай алған нейротоксин бүлеп сығара."
+          ]
+        },
+        {
+          "zoom": "listen",
+          "words": [
+            "шарлауыҡ",
+            "ағым",
+            "ҡош"
+          ],
+          "imago": "a little waterfall falling into the river, birds in the trees",
+          "statue": "a girl sitting on a stone",
+          "action": "she closes her eyes and listens",
+          "room": "Тыңла",
+          "room_en": "Listen",
+          "stair": "VI · To Understand",
+          "pic": "listen",
+          "word": "шарлауыҡ",
+          "words_en": [
+            {
+              "w": "шарлауыҡ",
+              "en": "waterfall",
+              "src": "wiktionary"
+            },
+            {
+              "w": "ағым",
+              "en": "flow",
+              "src": "smol"
+            },
+            {
+              "w": "ҡош",
+              "en": "bird",
+              "src": "palace"
+            }
+          ],
+          "en": "waterfall",
+          "sentence": "Бында шарлауыҡ, ағым һәм ҡош бар.",
+          "sentence_en": "Here you find: waterfall, flow and bird.",
+          "sentences": [
+            {
+              "t": "Бында шарлауыҡ, ағым һәм ҡош бар.",
+              "en": "Here you find: waterfall, flow and bird.",
+              "src": "pattern"
+            },
+            {
+              "t": "Шарлауыҡтар янындағы күперҙән йәки һуҡмаҡтан үткәндә, әлбиттə, һыуланасаҡһығыҙ.",
+              "en": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "zoom": "lookout",
+          "words": [
+            "йондоҙ",
+            "усаҡ",
+            "тыныслыҡ"
+          ],
+          "imago": "a starry night over the river, the campfire glowing on the bank",
+          "statue": "the paddlers wrapped in blankets",
+          "action": "they watch the stars in peace",
+          "room": "Күренеш",
+          "room_en": "Lookout",
+          "stair": "VII · To Intend",
+          "pic": "lookout",
+          "word": "йондоҙ",
+          "words_en": [
+            {
+              "w": "йондоҙ",
+              "en": "star",
+              "src": "palace"
+            },
+            {
+              "w": "усаҡ",
+              "en": "hearth, fireplace",
+              "src": "wiktionary"
+            },
+            {
+              "w": "тыныслыҡ",
+              "en": "peace",
+              "src": "smol"
+            }
+          ],
+          "en": "star",
+          "sentence": "Бында йондоҙ, усаҡ һәм тыныслыҡ бар.",
+          "sentence_en": "Here you find: star, hearth and peace.",
+          "sentences": [
+            {
+              "t": "Бында йондоҙ, усаҡ һәм тыныслыҡ бар.",
+              "en": "Here you find: star, hearth and peace.",
+              "src": "pattern"
+            },
+            {
+              "t": "Денло ерҙәрен кире ҡайтарып алғандан һуң Англия оҙайлы тыныслыҡ осорон кисерә.",
+              "en": "England had experienced a long period of peace after the reconquest of the Danelaw.",
+              "src": "flores",
+              "url": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1147,6 +1147,132 @@
    "seed": 67698685
   },
   {
+   "id": "bashkir-pk-ufa_folkloriada-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Бөркөт күҙе",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, a big open-air stage in a city park, flags of many countries in a long row, a golden eagle above the flags, it flies along the row of flags",
+   "seed": 169539013
+  },
+  {
+   "id": "bashkir-pk-ufa_folkloriada-gate",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Инеү",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, the festival gate, guests from far countries arriving in folk costumes, a dancer from Africa and a Bashkir girl, they greet each other at the gate",
+   "seed": 45909888
+  },
+  {
+   "id": "bashkir-pk-ufa_folkloriada-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Юл",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, a street parade of dancers in bright folk costumes, each group with its flag, a boy with a flag, he marches proudly at the front",
+   "seed": 1919486101
+  },
+  {
+   "id": "bashkir-pk-ufa_folkloriada-heart",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Үҙәк",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, dancers from many lands on one stage, spinning skirts and stamping boots, a Bashkir dance group, they dance in a circle",
+   "seed": 1087896178
+  },
+  {
+   "id": "bashkir-pk-ufa_folkloriada-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Яҡындан",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, a needle and red thread embroidering a pattern on a costume sleeve, a grandmother's hands, they sew the last stitch",
+   "seed": 1235016950
+  },
+  {
+   "id": "bashkir-pk-ufa_folkloriada-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Тыңла",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, a kurai and a drum from another land playing one tune together, two musicians, they smile and play together",
+   "seed": 1812597054
+  },
+  {
+   "id": "bashkir-pk-ufa_folkloriada-lookout",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_ufa",
+   "title": "Бөтә донъя фольклориадаһы · Күренеш",
+   "prompt": "The World Folkloriada in Ufa, Bashkortostan, southern Ural mountains, evening sky over the festival, dancers of all countries holding hands in one big circle, friends from many nations, they hold hands in peace",
+   "seed": 1411034297
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-eagle",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Бөркөт күҙе",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, a green river winding between forested hills and white cliffs, a golden eagle over the river bend, it rides the wind above the cliffs",
+   "seed": 862439090
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-gate",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Инеү",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, a riverside camp with tents and a campfire under tall pines, a guide, he hands out life jackets by the fire",
+   "seed": 917700697
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-path",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Юл",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, small catamaran boats floating down the clear river, two paddlers, they paddle together around a rock",
+   "seed": 1698614109
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-heart",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Үҙәк",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, a huge white cliff curving along the river like an amphitheatre, the boats far below, they look tiny under the white wall",
+   "seed": 543475935
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-close",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Яҡындан",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, a small silver fish over sand in the shallow clear water, a child's fishing rod, the hook dips into the water",
+   "seed": 1459527875
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-listen",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Тыңла",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, a little waterfall falling into the river, birds in the trees, a girl sitting on a stone, she closes her eyes and listens",
+   "seed": 1537765762
+  },
+  {
+   "id": "bashkir-pk-shihan_zilim-lookout",
+   "palace": "bashkir",
+   "kind": "pook",
+   "locus": "locus_three_shikhans",
+   "title": "Ҙилим йылғаһы · Күренеш",
+   "prompt": "The Zilim river and its white cliffs, Bashkortostan, southern Ural mountains, a starry night over the river, the campfire glowing on the bank, the paddlers wrapped in blankets, they watch the stars in peace",
+   "seed": 1759653887
+  },
+  {
    "id": "bashkir-station_ufa_1-eagle",
    "palace": "bashkir",
    "kind": "station room",
