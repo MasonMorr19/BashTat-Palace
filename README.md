@@ -100,7 +100,7 @@ The laptop and Streamlit Community Cloud (main file `streamlit_app.py`) run **th
 
 | | Bashkort Mind | Tatar Mind |
 |---|---|---|
-| Palace walk | 8 loci (Өфө, Шүлгәнташ, Ямантау...) | 14 wings, 33 Vault stations + 21 study scenes |
+| Palace walk | 11 loci (Өфө, Шүлгәнташ, Ямантау... and the upper Ağiҙel) | 14 wings, 33 Vault stations + 21 study scenes |
 | Original walks, excluding Nature (unique / placements) | 282 / 287, all with audio | 505 / 536, all with audio |
 | TV channel | 📺 Bashkort Mind Media (5 channels, 1 with a stream from the IPTV repo; playlist download) | 📺 Tatar Mind TV (ТНВ to find) |
 | Own rooms | Golden Light, Independence, Four Birds, Ural-Batyr, Geography, Alphabet, Sentence Builder, Cultural Context, Truth Unveiled, Eleven Pillars | Verb Lab (149 verbs: chart, drills, chains, rules), Grammar, Сәлам course, Lectures & Books |
@@ -581,6 +581,15 @@ with the offline Bashkir voice, 21 pictures. Facts with only one source are mark
 Two more the same day: **the World Folkloriada** (Ufa hosted the 6th CIOFF World Folkloriada in July 2021:
 folk dancers of many lands, ending in one big circle of peace) and **the Zilim river** (boats from the
 Imendyashevo camp near Tash-Asty, the white cliff, a starry night by the fire), 14 rooms, 16 new lines.
+
+**New Bashkort stations: the upper Ağiҙel (2026-12-23).** The first three of the owner's 26 picks: **Сермән**
+(Sermenevo, a hollow stem learns to sing), **Иҫке Собханғол** (Starosubkhangulovo, a climb to a wild-bee tree) and
+**Нөгөш** (Nugush, an August day by the lake). Each has 14 words new to the palace, two in each of its seven pictures, and the
+walk ends on тыныслыҡ (peace). They live in `tools/bashkir_new_stations.json`, not in the imported palace;
+`tools/build_bashkir_mind.py` adds them and stops if a word is missing from the cross-checked word bank, is already in the
+palace, or a place has fewer than two sources. The walks are imagined; the place facts are kept to what the listed
+sources say. No native speaker has checked the words yet. To add the next station: edit that file, `station_rooms.json`
+and `station_scenes.json`, then run `build_bashkir_mind.py`, `paint/make_prompts.py`, `paint/paint_all.py` and `build_explorer.py`.
 
 ### Older notes: pook
 

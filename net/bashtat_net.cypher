@@ -4,7 +4,7 @@ CREATE CONSTRAINT node_id IF NOT EXISTS FOR (n:Node) REQUIRE n.id IS UNIQUE;
 MERGE (n:Node:Word {id: 'ba:1st person singular verbs'}) SET n += {kind: 'word', lang: 'ba', text: '1st person singular verbs', palace: false};
 MERGE (n:Node:Word {id: 'ba:абруй'}) SET n += {kind: 'word', lang: 'ba', text: 'абруй', palace: false};
 MERGE (n:Node:Word {id: 'ba:абстракт төшөнсә'}) SET n += {kind: 'word', lang: 'ba', text: 'абстракт төшөнсә', gloss: 'abstract concept', palace: false};
-MERGE (n:Node:Word {id: 'ba:август'}) SET n += {kind: 'word', lang: 'ba', text: 'август', palace: false};
+MERGE (n:Node:Word {id: 'ba:август'}) SET n += {kind: 'word', lang: 'ba', text: 'август', gloss: 'August', palace: true};
 MERGE (n:Node:Word {id: 'ba:автобус'}) SET n += {kind: 'word', lang: 'ba', text: 'автобус', gloss: 'bus', palace: true};
 MERGE (n:Node:Word {id: 'ba:адрес'}) SET n += {kind: 'word', lang: 'ba', text: 'адрес', palace: false};
 MERGE (n:Node:Word {id: 'ba:аждаһа'}) SET n += {kind: 'word', lang: 'ba', text: 'аждаһа', gloss: 'dragon', palace: true};
@@ -44,6 +44,7 @@ MERGE (n:Node:Word {id: 'ba:арыу'}) SET n += {kind: 'word', lang: 'ba', text
 MERGE (n:Node:Word {id: 'ba:арыулыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'арыулыҡ', gloss: 'purity', palace: false};
 MERGE (n:Node:Word {id: 'ba:арыш'}) SET n += {kind: 'word', lang: 'ba', text: 'арыш', gloss: 'rye', palace: true};
 MERGE (n:Node:Word {id: 'ba:арҡа'}) SET n += {kind: 'word', lang: 'ba', text: 'арҡа', palace: false};
+MERGE (n:Node:Word {id: 'ba:арҡан'}) SET n += {kind: 'word', lang: 'ba', text: 'арҡан', gloss: 'rope', palace: true};
 MERGE (n:Node:Word {id: 'ba:ас'}) SET n += {kind: 'word', lang: 'ba', text: 'ас', palace: false};
 MERGE (n:Node:Word {id: 'ba:асылыкүл'}) SET n += {kind: 'word', lang: 'ba', text: 'Асылыкүл', palace: false};
 MERGE (n:Node:Word {id: 'ba:асыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'асыҡ', palace: false};
@@ -55,7 +56,7 @@ MERGE (n:Node:Word {id: 'ba:ат таҡаһы'}) SET n += {kind: 'word', lang: '
 MERGE (n:Node:Word {id: 'ba:ата'}) SET n += {kind: 'word', lang: 'ba', text: 'ата', gloss: 'father', palace: true};
 MERGE (n:Node:Word {id: 'ba:ата-баба'}) SET n += {kind: 'word', lang: 'ba', text: 'ата-баба', gloss: 'ancestors', palace: false};
 MERGE (n:Node:Word {id: 'ba:ата-әсә'}) SET n += {kind: 'word', lang: 'ba', text: 'ата-әсә', gloss: 'parent', palace: false};
-MERGE (n:Node:Word {id: 'ba:атай'}) SET n += {kind: 'word', lang: 'ba', text: 'атай', palace: false};
+MERGE (n:Node:Word {id: 'ba:атай'}) SET n += {kind: 'word', lang: 'ba', text: 'атай', gloss: 'father', palace: true};
 MERGE (n:Node:Word {id: 'ba:ауаз'}) SET n += {kind: 'word', lang: 'ba', text: 'ауаз', palace: false};
 MERGE (n:Node:Word {id: 'ba:аусы'}) SET n += {kind: 'word', lang: 'ba', text: 'аусы', gloss: 'hunter', palace: true};
 MERGE (n:Node:Word {id: 'ba:ауыл'}) SET n += {kind: 'word', lang: 'ba', text: 'ауыл', gloss: 'village', palace: true};
@@ -131,6 +132,7 @@ MERGE (n:Node:Word {id: 'ba:барам'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:барлыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'барлыҡ', gloss: 'existence', palace: true};
 MERGE (n:Node:Word {id: 'ba:бармаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'бармаҡ', gloss: 'finger', palace: true};
 MERGE (n:Node:Word {id: 'ba:батыр'}) SET n += {kind: 'word', lang: 'ba', text: 'батыр', gloss: 'hero', palace: true};
+MERGE (n:Node:Word {id: 'ba:батырлыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'батырлыҡ', gloss: 'courage', palace: true};
 MERGE (n:Node:Word {id: 'ba:бау'}) SET n += {kind: 'word', lang: 'ba', text: 'бау', gloss: 'rope', palace: true};
 MERGE (n:Node:Word {id: 'ba:бауыр'}) SET n += {kind: 'word', lang: 'ba', text: 'бауыр', palace: false};
 MERGE (n:Node:Word {id: 'ba:баш'}) SET n += {kind: 'word', lang: 'ba', text: 'баш', palace: false};
@@ -207,12 +209,16 @@ MERGE (n:Node:Word {id: 'ba:бурзян'}) SET n += {kind: 'word', lang: 'ba', 
 MERGE (n:Node:Word {id: 'ba:бурзян балы'}) SET n += {kind: 'word', lang: 'ba', text: 'Бурзян балы', palace: false};
 MERGE (n:Node:Word {id: 'ba:бурыс'}) SET n += {kind: 'word', lang: 'ba', text: 'бурыс', gloss: 'duties', palace: false};
 MERGE (n:Node:Word {id: 'ba:бурысҡа'}) SET n += {kind: 'word', lang: 'ba', text: 'бурысҡа', palace: false};
+MERGE (n:Node:Word {id: 'ba:бурһыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'бурһыҡ', gloss: 'badger', palace: true};
+MERGE (n:Node:Word {id: 'ba:буш'}) SET n += {kind: 'word', lang: 'ba', text: 'буш', gloss: 'empty, hollow', palace: true};
 MERGE (n:Node:Word {id: 'ba:буяу'}) SET n += {kind: 'word', lang: 'ba', text: 'буяу', gloss: 'paint', palace: true};
 MERGE (n:Node:Word {id: 'ba:буҙа'}) SET n += {kind: 'word', lang: 'ba', text: 'буҙа', gloss: 'boza (fermented millet drink)', palace: true};
 MERGE (n:Node:Word {id: 'ba:быйма'}) SET n += {kind: 'word', lang: 'ba', text: 'быйма', palace: false};
+MERGE (n:Node:Word {id: 'ba:былбыл'}) SET n += {kind: 'word', lang: 'ba', text: 'былбыл', gloss: 'nightingale', palace: true};
 MERGE (n:Node:Word {id: 'ba:бында'}) SET n += {kind: 'word', lang: 'ba', text: 'бында', gloss: 'here', palace: true};
 MERGE (n:Node:Word {id: 'ba:бысаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'бысаҡ', gloss: 'knife', palace: true};
 MERGE (n:Node:Word {id: 'ba:бысҡы'}) SET n += {kind: 'word', lang: 'ba', text: 'бысҡы', gloss: 'saw', palace: true};
+MERGE (n:Node:Word {id: 'ba:быуа'}) SET n += {kind: 'word', lang: 'ba', text: 'быуа', gloss: 'dam', palace: true};
 MERGE (n:Node:Word {id: 'ba:быуат'}) SET n += {kind: 'word', lang: 'ba', text: 'быуат', gloss: 'century', palace: true};
 MERGE (n:Node:Word {id: 'ba:быҙау'}) SET n += {kind: 'word', lang: 'ba', text: 'быҙау', palace: false};
 MERGE (n:Node:Word {id: 'ba:бүлкә'}) SET n += {kind: 'word', lang: 'ba', text: 'бүлкә', palace: false};
@@ -304,6 +310,7 @@ MERGE (n:Node:Word {id: 'ba:ебәк кеүек'}) SET n += {kind: 'word', lang:
 MERGE (n:Node:Word {id: 'ba:ебәреү'}) SET n += {kind: 'word', lang: 'ba', text: 'ебәреү', palace: false};
 MERGE (n:Node:Word {id: 'ba:егет'}) SET n += {kind: 'word', lang: 'ba', text: 'егет', gloss: 'young man', palace: true};
 MERGE (n:Node:Word {id: 'ba:ей'}) SET n += {kind: 'word', lang: 'ba', text: 'ей', gloss: 'spirit/household spirit', palace: true};
+MERGE (n:Node:Word {id: 'ba:ейән'}) SET n += {kind: 'word', lang: 'ba', text: 'ейән', gloss: 'grandson', palace: true};
 MERGE (n:Node:Word {id: 'ba:ел'}) SET n += {kind: 'word', lang: 'ba', text: 'ел', gloss: 'wind', palace: true};
 MERGE (n:Node:Word {id: 'ba:елкә'}) SET n += {kind: 'word', lang: 'ba', text: 'елкә', palace: false};
 MERGE (n:Node:Word {id: 'ba:елкән'}) SET n += {kind: 'word', lang: 'ba', text: 'елкән', gloss: 'sail', palace: true};
@@ -317,6 +324,7 @@ MERGE (n:Node:Word {id: 'ba:еп'}) SET n += {kind: 'word', lang: 'ba', text: '�
 MERGE (n:Node:Word {id: 'ba:ер'}) SET n += {kind: 'word', lang: 'ba', text: 'ер', gloss: 'earth', palace: true};
 MERGE (n:Node:Word {id: 'ba:ер аҫты'}) SET n += {kind: 'word', lang: 'ba', text: 'ер аҫты', gloss: 'underworld', palace: false};
 MERGE (n:Node:Word {id: 'ba:ер формаһы'}) SET n += {kind: 'word', lang: 'ba', text: 'ер формаһы', gloss: 'landform', palace: false};
+MERGE (n:Node:Word {id: 'ba:ерек'}) SET n += {kind: 'word', lang: 'ba', text: 'ерек', gloss: 'alder', palace: true};
 MERGE (n:Node:Word {id: 'ba:ерән'}) SET n += {kind: 'word', lang: 'ba', text: 'ерән', palace: false};
 MERGE (n:Node:Word {id: 'ba:ете'}) SET n += {kind: 'word', lang: 'ba', text: 'ете', gloss: 'seven', palace: true};
 MERGE (n:Node:Word {id: 'ba:етәксе'}) SET n += {kind: 'word', lang: 'ba', text: 'етәксе', gloss: 'leader', palace: false};
@@ -357,10 +365,10 @@ MERGE (n:Node:Word {id: 'ba:ир'}) SET n += {kind: 'word', lang: 'ba', text: '�
 MERGE (n:Node:Word {id: 'ba:ир-ат'}) SET n += {kind: 'word', lang: 'ba', text: 'ир-ат', gloss: 'men', palace: true};
 MERGE (n:Node:Word {id: 'ba:ирек'}) SET n += {kind: 'word', lang: 'ba', text: 'ирек', gloss: 'freedom', palace: true};
 MERGE (n:Node:Word {id: 'ba:иремәл'}) SET n += {kind: 'word', lang: 'ba', text: 'Иремәл', gloss: 'Iremel (sacred mountain)', palace: true};
-MERGE (n:Node:Word {id: 'ba:ирен'}) SET n += {kind: 'word', lang: 'ba', text: 'ирен', palace: false};
+MERGE (n:Node:Word {id: 'ba:ирен'}) SET n += {kind: 'word', lang: 'ba', text: 'ирен', gloss: 'lip', palace: true};
 MERGE (n:Node:Word {id: 'ba:иркенлек'}) SET n += {kind: 'word', lang: 'ba', text: 'иркенлек', gloss: 'freedom', palace: true};
 MERGE (n:Node:Word {id: 'ba:ирмәк'}) SET n += {kind: 'word', lang: 'ba', text: 'ирмәк', palace: false};
-MERGE (n:Node:Word {id: 'ba:иртә'}) SET n += {kind: 'word', lang: 'ba', text: 'иртә', gloss: 'morning', palace: false};
+MERGE (n:Node:Word {id: 'ba:иртә'}) SET n += {kind: 'word', lang: 'ba', text: 'иртә', gloss: 'morning', palace: true};
 MERGE (n:Node:Word {id: 'ba:иртән'}) SET n += {kind: 'word', lang: 'ba', text: 'иртән', gloss: 'in the morning', palace: true};
 MERGE (n:Node:Word {id: 'ba:ирһеү'}) SET n += {kind: 'word', lang: 'ba', text: 'ирһеү', gloss: 'ugly', palace: false};
 MERGE (n:Node:Word {id: 'ba:ис'}) SET n += {kind: 'word', lang: 'ba', text: 'ис', palace: false};
@@ -394,6 +402,7 @@ MERGE (n:Node:Word {id: 'ba:йондоҙлоҡ'}) SET n += {kind: 'word', lang: 
 MERGE (n:Node:Word {id: 'ba:йорт'}) SET n += {kind: 'word', lang: 'ba', text: 'йорт', gloss: 'homestead', palace: true};
 MERGE (n:Node:Word {id: 'ba:йорт хайуаны'}) SET n += {kind: 'word', lang: 'ba', text: 'йорт хайуаны', gloss: 'domestic animal', palace: false};
 MERGE (n:Node:Word {id: 'ba:йоҡа тар таҡта'}) SET n += {kind: 'word', lang: 'ba', text: 'йоҡа тар таҡта', palace: false};
+MERGE (n:Node:Word {id: 'ba:йоҡлау'}) SET n += {kind: 'word', lang: 'ba', text: 'йоҡлау', gloss: 'to sleep', palace: true};
 MERGE (n:Node:Word {id: 'ba:йоҡлау урыны'}) SET n += {kind: 'word', lang: 'ba', text: 'йоҡлау урыны', gloss: 'sleeping place', palace: false};
 MERGE (n:Node:Word {id: 'ba:йоҡо'}) SET n += {kind: 'word', lang: 'ba', text: 'йоҡо', palace: false};
 MERGE (n:Node:Word {id: 'ba:йыл'}) SET n += {kind: 'word', lang: 'ba', text: 'йыл', gloss: 'year', palace: true};
@@ -406,15 +415,17 @@ MERGE (n:Node:Word {id: 'ba:йылға'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:йылға һыуы'}) SET n += {kind: 'word', lang: 'ba', text: 'йылға һыуы', gloss: 'river water', palace: false};
 MERGE (n:Node:Word {id: 'ba:йыр'}) SET n += {kind: 'word', lang: 'ba', text: 'йыр', gloss: 'song', palace: true};
 MERGE (n:Node:Word {id: 'ba:йыраҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'йыраҡ', palace: false};
-MERGE (n:Node:Word {id: 'ba:йырлау'}) SET n += {kind: 'word', lang: 'ba', text: 'йырлау', palace: false};
+MERGE (n:Node:Word {id: 'ba:йырлау'}) SET n += {kind: 'word', lang: 'ba', text: 'йырлау', gloss: 'to sing', palace: true};
 MERGE (n:Node:Word {id: 'ba:йырсы'}) SET n += {kind: 'word', lang: 'ba', text: 'йырсы', palace: false};
 MERGE (n:Node:Word {id: 'ba:йырткыс'}) SET n += {kind: 'word', lang: 'ba', text: 'йырткыс', gloss: 'predator', palace: false};
+MERGE (n:Node:Word {id: 'ba:йыртҡыс'}) SET n += {kind: 'word', lang: 'ba', text: 'йыртҡыс', gloss: 'predator', palace: true};
 MERGE (n:Node:Word {id: 'ba:йүгән'}) SET n += {kind: 'word', lang: 'ba', text: 'йүгән', gloss: 'bridle', palace: true};
 MERGE (n:Node:Word {id: 'ba:йүкә'}) SET n += {kind: 'word', lang: 'ba', text: 'йүкә', gloss: 'lime tree, linden (tree or flower).', palace: true};
 MERGE (n:Node:Word {id: 'ba:йүтәл'}) SET n += {kind: 'word', lang: 'ba', text: 'йүтәл', palace: false};
 MERGE (n:Node:Word {id: 'ba:йәй'}) SET n += {kind: 'word', lang: 'ba', text: 'йәй', gloss: 'summer', palace: true};
 MERGE (n:Node:Word {id: 'ba:йәйге'}) SET n += {kind: 'word', lang: 'ba', text: 'йәйге', palace: false};
 MERGE (n:Node:Word {id: 'ba:йәйләү'}) SET n += {kind: 'word', lang: 'ba', text: 'йәйләү', palace: false};
+MERGE (n:Node:Word {id: 'ba:йәйғор'}) SET n += {kind: 'word', lang: 'ba', text: 'йәйғор', gloss: 'rainbow', palace: true};
 MERGE (n:Node:Word {id: 'ba:йәки'}) SET n += {kind: 'word', lang: 'ba', text: 'йәки', palace: false};
 MERGE (n:Node:Word {id: 'ba:йәкшәмбе'}) SET n += {kind: 'word', lang: 'ba', text: 'йәкшәмбе', palace: false};
 MERGE (n:Node:Word {id: 'ba:йәл'}) SET n += {kind: 'word', lang: 'ba', text: 'йәл', palace: false};
@@ -423,7 +434,7 @@ MERGE (n:Node:Word {id: 'ba:йәмғиәт берлеге'}) SET n += {kind: 'wo
 MERGE (n:Node:Word {id: 'ba:йәмғиәт нигеҙе'}) SET n += {kind: 'word', lang: 'ba', text: 'йәмғиәт нигеҙе', gloss: 'foundation of society', palace: false};
 MERGE (n:Node:Word {id: 'ba:йәмәтләмәй'}) SET n += {kind: 'word', lang: 'ba', text: 'йәмәтләмәй', gloss: 'I hate', palace: false};
 MERGE (n:Node:Word {id: 'ba:йән'}) SET n += {kind: 'word', lang: 'ba', text: 'йән', palace: false};
-MERGE (n:Node:Word {id: 'ba:йәнлек'}) SET n += {kind: 'word', lang: 'ba', text: 'йәнлек', gloss: 'animal', palace: false};
+MERGE (n:Node:Word {id: 'ba:йәнлек'}) SET n += {kind: 'word', lang: 'ba', text: 'йәнлек', gloss: 'animal', palace: true};
 MERGE (n:Node:Word {id: 'ba:йәрә'}) SET n += {kind: 'word', lang: 'ba', text: 'йәрә', palace: false};
 MERGE (n:Node:Word {id: 'ba:йәш'}) SET n += {kind: 'word', lang: 'ba', text: 'йәш', gloss: 'age', palace: true};
 MERGE (n:Node:Word {id: 'ba:йәш кеше'}) SET n += {kind: 'word', lang: 'ba', text: 'йәш кеше', gloss: 'young person', palace: false};
@@ -484,6 +495,7 @@ MERGE (n:Node:Word {id: 'ba:кис'}) SET n += {kind: 'word', lang: 'ba', text: 
 MERGE (n:Node:Word {id: 'ba:кисен'}) SET n += {kind: 'word', lang: 'ba', text: 'кисен', gloss: 'in the evening', palace: true};
 MERGE (n:Node:Word {id: 'ba:кисереш'}) SET n += {kind: 'word', lang: 'ba', text: 'кисереш', palace: false};
 MERGE (n:Node:Word {id: 'ba:кисеү'}) SET n += {kind: 'word', lang: 'ba', text: 'кисеү', gloss: 'cutting', palace: false};
+MERGE (n:Node:Word {id: 'ba:киске аш'}) SET n += {kind: 'word', lang: 'ba', text: 'киске аш', gloss: 'supper', palace: true};
 MERGE (n:Node:Word {id: 'ba:кисә'}) SET n += {kind: 'word', lang: 'ba', text: 'кисә', gloss: 'yesterday', palace: true};
 MERGE (n:Node:Word {id: 'ba:китап'}) SET n += {kind: 'word', lang: 'ba', text: 'китап', gloss: 'book', palace: true};
 MERGE (n:Node:Word {id: 'ba:китапхана'}) SET n += {kind: 'word', lang: 'ba', text: 'китапхана', gloss: 'library', palace: true};
@@ -533,6 +545,7 @@ MERGE (n:Node:Word {id: 'ba:кәбеҫтә'}) SET n += {kind: 'word', lang: 'ba'
 MERGE (n:Node:Word {id: 'ba:кәзә'}) SET n += {kind: 'word', lang: 'ba', text: 'кәзә', palace: false};
 MERGE (n:Node:Word {id: 'ba:кәкүк'}) SET n += {kind: 'word', lang: 'ba', text: 'кәкүк', gloss: 'cuckoo', palace: true};
 MERGE (n:Node:Word {id: 'ba:кәмә'}) SET n += {kind: 'word', lang: 'ba', text: 'кәмә', gloss: 'boat', palace: true};
+MERGE (n:Node:Word {id: 'ba:кәнфит'}) SET n += {kind: 'word', lang: 'ba', text: 'кәнфит', gloss: 'sweet, candy', palace: true};
 MERGE (n:Node:Word {id: 'ba:кәр'}) SET n += {kind: 'word', lang: 'ba', text: 'кәр', palace: false};
 MERGE (n:Node:Word {id: 'ba:кәртә'}) SET n += {kind: 'word', lang: 'ba', text: 'кәртә', gloss: 'fence', palace: true};
 MERGE (n:Node:Word {id: 'ba:кәрәк'}) SET n += {kind: 'word', lang: 'ba', text: 'кәрәк', palace: false};
@@ -584,7 +597,7 @@ MERGE (n:Node:Word {id: 'ba:матдә'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:материал'}) SET n += {kind: 'word', lang: 'ba', text: 'материал', gloss: 'material', palace: false};
 MERGE (n:Node:Word {id: 'ba:матур'}) SET n += {kind: 'word', lang: 'ba', text: 'матур', gloss: 'beautiful', palace: true};
 MERGE (n:Node:Word {id: 'ba:матур ҡыҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'матур ҡыҙ', gloss: 'beautiful girl', palace: false};
-MERGE (n:Node:Word {id: 'ba:матурлыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'матурлыҡ', gloss: 'beauty', palace: false};
+MERGE (n:Node:Word {id: 'ba:матурлыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'матурлыҡ', gloss: 'beauty', palace: true};
 MERGE (n:Node:Word {id: 'ba:машина'}) SET n += {kind: 'word', lang: 'ba', text: 'машина', palace: false};
 MERGE (n:Node:Word {id: 'ba:машина заводы'}) SET n += {kind: 'word', lang: 'ba', text: 'машина заводы', palace: false};
 MERGE (n:Node:Word {id: 'ba:машина төҙөү'}) SET n += {kind: 'word', lang: 'ba', text: 'машина төҙөү', gloss: 'machine building', palace: false};
@@ -672,6 +685,7 @@ MERGE (n:Node:Word {id: 'ba:озон'}) SET n += {kind: 'word', lang: 'ba', text
 MERGE (n:Node:Word {id: 'ba:ойма'}) SET n += {kind: 'word', lang: 'ba', text: 'ойма', gloss: 'carving/woodwork pattern', palace: true};
 MERGE (n:Node:Word {id: 'ba:ойоҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ойоҡ', palace: false};
 MERGE (n:Node:Word {id: 'ba:октябрь'}) SET n += {kind: 'word', lang: 'ba', text: 'октябрь', palace: false};
+MERGE (n:Node:Word {id: 'ba:олон'}) SET n += {kind: 'word', lang: 'ba', text: 'олон', gloss: 'tree trunk', palace: true};
 MERGE (n:Node:Word {id: 'ba:он'}) SET n += {kind: 'word', lang: 'ba', text: 'он', gloss: 'flour', palace: true};
 MERGE (n:Node:Word {id: 'ba:оноҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'оноҡ', gloss: 'grandchild', palace: false};
 MERGE (n:Node:Word {id: 'ba:онтаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'онтаҡ', palace: false};
@@ -769,6 +783,7 @@ MERGE (n:Node:Word {id: 'ba:селән'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:сентябрь'}) SET n += {kind: 'word', lang: 'ba', text: 'сентябрь', palace: false};
 MERGE (n:Node:Word {id: 'ba:сер'}) SET n += {kind: 'word', lang: 'ba', text: 'сер', gloss: 'secret', palace: false};
 MERGE (n:Node:Word {id: 'ba:серле'}) SET n += {kind: 'word', lang: 'ba', text: 'серле', gloss: 'mysterious/secret', palace: true};
+MERGE (n:Node:Word {id: 'ba:серәкәй'}) SET n += {kind: 'word', lang: 'ba', text: 'серәкәй', gloss: 'mosquito, gnat', palace: true};
 MERGE (n:Node:Word {id: 'ba:сибәр'}) SET n += {kind: 'word', lang: 'ba', text: 'сибәр', palace: false};
 MERGE (n:Node:Word {id: 'ba:сигнал'}) SET n += {kind: 'word', lang: 'ba', text: 'сигнал', gloss: 'signal', palace: true};
 MERGE (n:Node:Word {id: 'ba:сик'}) SET n += {kind: 'word', lang: 'ba', text: 'сик', palace: false};
@@ -797,6 +812,7 @@ MERGE (n:Node:Word {id: 'ba:суртан'}) SET n += {kind: 'word', lang: 'ba', 
 MERGE (n:Node:Word {id: 'ba:сусаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'сусаҡ', palace: false};
 MERGE (n:Node:Word {id: 'ba:сусҡа'}) SET n += {kind: 'word', lang: 'ba', text: 'сусҡа', palace: false};
 MERGE (n:Node:Word {id: 'ba:суҡыш'}) SET n += {kind: 'word', lang: 'ba', text: 'суҡыш', palace: false};
+MERGE (n:Node:Word {id: 'ba:сыйырсыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'сыйырсыҡ', gloss: 'starling', palace: true};
 MERGE (n:Node:Word {id: 'ba:сынаяҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'сынаяҡ', palace: false};
 MERGE (n:Node:Word {id: 'ba:сыр'}) SET n += {kind: 'word', lang: 'ba', text: 'сыр', palace: false};
 MERGE (n:Node:Word {id: 'ba:сығанаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'сығанаҡ', gloss: 'resource', palace: false};
@@ -831,6 +847,7 @@ MERGE (n:Node:Word {id: 'ba:табиғәт'}) SET n += {kind: 'word', lang: 'ba'
 MERGE (n:Node:Word {id: 'ba:табиғәт көсө'}) SET n += {kind: 'word', lang: 'ba', text: 'табиғәт көсө', gloss: 'natural force', palace: false};
 MERGE (n:Node:Word {id: 'ba:табу'}) SET n += {kind: 'word', lang: 'ba', text: 'табу', palace: false};
 MERGE (n:Node:Word {id: 'ba:табын'}) SET n += {kind: 'word', lang: 'ba', text: 'табын', palace: false};
+MERGE (n:Node:Word {id: 'ba:тал'}) SET n += {kind: 'word', lang: 'ba', text: 'тал', gloss: 'willow', palace: true};
 MERGE (n:Node:Word {id: 'ba:тамамлау'}) SET n += {kind: 'word', lang: 'ba', text: 'тамамлау', palace: false};
 MERGE (n:Node:Word {id: 'ba:таман'}) SET n += {kind: 'word', lang: 'ba', text: 'таман', palace: false};
 MERGE (n:Node:Word {id: 'ba:тамашасы'}) SET n += {kind: 'word', lang: 'ba', text: 'тамашасы', gloss: 'spectator', palace: true};
@@ -878,6 +895,7 @@ MERGE (n:Node:Word {id: 'ba:территория'}) SET n += {kind: 'word', lang
 MERGE (n:Node:Word {id: 'ba:тест'}) SET n += {kind: 'word', lang: 'ba', text: 'тест', palace: false};
 MERGE (n:Node:Word {id: 'ba:технология'}) SET n += {kind: 'word', lang: 'ba', text: 'технология', gloss: 'technology', palace: true};
 MERGE (n:Node:Word {id: 'ba:теш'}) SET n += {kind: 'word', lang: 'ba', text: 'теш', palace: false};
+MERGE (n:Node:Word {id: 'ba:тешләү'}) SET n += {kind: 'word', lang: 'ba', text: 'тешләү', gloss: 'to bite', palace: true};
 MERGE (n:Node:Word {id: 'ba:теҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'теҙ', palace: false};
 MERGE (n:Node:Word {id: 'ba:теҙмә'}) SET n += {kind: 'word', lang: 'ba', text: 'теҙмә', palace: false};
 MERGE (n:Node:Word {id: 'ba:тикшереү'}) SET n += {kind: 'word', lang: 'ba', text: 'тикшереү', palace: false};
@@ -923,6 +941,7 @@ MERGE (n:Node:Word {id: 'ba:туй аши'}) SET n += {kind: 'word', lang: 'ba',
 MERGE (n:Node:Word {id: 'ba:туйымлыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'туйымлыҡ', palace: false};
 MERGE (n:Node:Word {id: 'ba:тулҡын'}) SET n += {kind: 'word', lang: 'ba', text: 'тулҡын', gloss: 'wave', palace: true};
 MERGE (n:Node:Word {id: 'ba:тулҡынлы'}) SET n += {kind: 'word', lang: 'ba', text: 'тулҡынлы', palace: false};
+MERGE (n:Node:Word {id: 'ba:тумыртҡа'}) SET n += {kind: 'word', lang: 'ba', text: 'тумыртҡа', gloss: 'woodpecker', palace: true};
 MERGE (n:Node:Word {id: 'ba:тун'}) SET n += {kind: 'word', lang: 'ba', text: 'тун', palace: false};
 MERGE (n:Node:Word {id: 'ba:тун еңе'}) SET n += {kind: 'word', lang: 'ba', text: 'тун еңе', palace: false};
 MERGE (n:Node:Word {id: 'ba:туп'}) SET n += {kind: 'word', lang: 'ba', text: 'туп', gloss: 'ball', palace: true};
@@ -982,6 +1001,7 @@ MERGE (n:Node:Word {id: 'ba:төлкө'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:төн'}) SET n += {kind: 'word', lang: 'ba', text: 'төн', gloss: 'night', palace: true};
 MERGE (n:Node:Word {id: 'ba:төн уртаһы'}) SET n += {kind: 'word', lang: 'ba', text: 'төн уртаһы', gloss: 'midnight', palace: false};
 MERGE (n:Node:Word {id: 'ba:төньяҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'төньяҡ', palace: false};
+MERGE (n:Node:Word {id: 'ba:төтәү'}) SET n += {kind: 'word', lang: 'ba', text: 'төтәү', gloss: 'to give off smoke', palace: true};
 MERGE (n:Node:Word {id: 'ba:төтөн'}) SET n += {kind: 'word', lang: 'ba', text: 'төтөн', gloss: 'smoke', palace: true};
 MERGE (n:Node:Word {id: 'ba:төш'}) SET n += {kind: 'word', lang: 'ba', text: 'төш', palace: false};
 MERGE (n:Node:Word {id: 'ba:төшөнсә'}) SET n += {kind: 'word', lang: 'ba', text: 'төшөнсә', gloss: 'concept', palace: false};
@@ -999,12 +1019,14 @@ MERGE (n:Node:Word {id: 'ba:уйын'}) SET n += {kind: 'word', lang: 'ba', text
 MERGE (n:Node:Word {id: 'ba:уйын-көлкө'}) SET n += {kind: 'word', lang: 'ba', text: 'уйын-көлкө', palace: false};
 MERGE (n:Node:Word {id: 'ba:уйындар'}) SET n += {kind: 'word', lang: 'ba', text: 'уйындар', gloss: 'games', palace: false};
 MERGE (n:Node:Word {id: 'ba:ул'}) SET n += {kind: 'word', lang: 'ba', text: 'ул', gloss: 'he/she/it', palace: true};
+MERGE (n:Node:Word {id: 'ba:ултырыу'}) SET n += {kind: 'word', lang: 'ba', text: 'ултырыу', gloss: 'to sit', palace: true};
 MERGE (n:Node:Word {id: 'ba:ултырғыс'}) SET n += {kind: 'word', lang: 'ba', text: 'ултырғыс', gloss: 'chair', palace: true};
 MERGE (n:Node:Word {id: 'ba:умарта'}) SET n += {kind: 'word', lang: 'ba', text: 'умарта', gloss: 'hive, beehive', palace: true};
 MERGE (n:Node:Word {id: 'ba:умартасы'}) SET n += {kind: 'word', lang: 'ba', text: 'умартасы', gloss: 'beekeeper', palace: true};
 MERGE (n:Node:Word {id: 'ba:умартасылыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'умартасылыҡ', palace: false};
 MERGE (n:Node:Word {id: 'ba:унда'}) SET n += {kind: 'word', lang: 'ba', text: 'унда', gloss: 'there', palace: true};
 MERGE (n:Node:Word {id: 'ba:университет'}) SET n += {kind: 'word', lang: 'ba', text: 'университет', gloss: 'university', palace: true};
+MERGE (n:Node:Word {id: 'ba:упҡын'}) SET n += {kind: 'word', lang: 'ba', text: 'упҡын', gloss: 'whirlpool, abyss', palace: true};
 MERGE (n:Node:Word {id: 'ba:урал тауҙары'}) SET n += {kind: 'word', lang: 'ba', text: 'Урал тауҙары', gloss: 'Ural Mountains', palace: false};
 MERGE (n:Node:Word {id: 'ba:урал-батыр'}) SET n += {kind: 'word', lang: 'ba', text: 'Урал-батыр', gloss: 'Ural-Batyr (epic hero)', palace: true};
 MERGE (n:Node:Word {id: 'ba:урам'}) SET n += {kind: 'word', lang: 'ba', text: 'урам', gloss: 'street', palace: true};
@@ -1243,6 +1265,7 @@ MERGE (n:Node:Word {id: 'ba:ҡайһы?'}) SET n += {kind: 'word', lang: 'ba', t
 MERGE (n:Node:Word {id: 'ba:ҡала'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡала', gloss: 'city', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡалаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡалаҡ', gloss: 'spoon', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡалын'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡалын', palace: false};
+MERGE (n:Node:Word {id: 'ba:ҡама'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡама', gloss: 'otter', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡамыр аштыҡтары'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡамыр аштыҡтары', gloss: 'grain foods', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡан'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡан', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡанат'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡанат', gloss: 'wing', palace: true};
@@ -1250,6 +1273,7 @@ MERGE (n:Node:Word {id: 'ba:ҡанун'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:ҡапҡа'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡапҡа', gloss: 'gate', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡар'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡар', gloss: 'snow', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡара'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡара', gloss: 'black', palace: true};
+MERGE (n:Node:Word {id: 'ba:ҡарама'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарама', gloss: 'elm', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡарасай'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарасай', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡарау'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарау', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡарағай'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарағай', gloss: 'pine tree', palace: true};
@@ -1258,6 +1282,7 @@ MERGE (n:Node:Word {id: 'ba:ҡараңғы'}) SET n += {kind: 'word', lang: 'ba'
 MERGE (n:Node:Word {id: 'ba:ҡараңғылыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡараңғылыҡ', gloss: 'darkness', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡарбуз'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарбуз', gloss: 'watermelon', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡариҙел'}) SET n += {kind: 'word', lang: 'ba', text: 'Ҡариҙел', gloss: 'Karidel', palace: false};
+MERGE (n:Node:Word {id: 'ba:ҡарлуғас'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарлуғас', gloss: 'swallow (the bird)', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡармаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡармаҡ', gloss: 'fishing rod', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡарсыға'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарсыға', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡарт'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡарт', gloss: 'elder', palace: false};
@@ -1294,6 +1319,7 @@ MERGE (n:Node:Word {id: 'ba:ҡойо'}) SET n += {kind: 'word', lang: 'ba', text
 MERGE (n:Node:Word {id: 'ba:ҡойроҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡойроҡ', gloss: 'tail', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡолаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡолаҡ', gloss: 'ear', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡом'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡом', gloss: 'sand', palace: true};
+MERGE (n:Node:Word {id: 'ba:ҡондоҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡондоҙ', gloss: 'beaver', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡорал'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡорал', gloss: 'tools', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡорама'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡорама', gloss: 'equipment', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡорамал'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡорамал', gloss: 'equipment', palace: true};
@@ -1325,7 +1351,7 @@ MERGE (n:Node:Word {id: 'ba:ҡурылыш'}) SET n += {kind: 'word', lang: 'ba'
 MERGE (n:Node:Word {id: 'ba:ҡурғау'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡурғау', gloss: 'to defend', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡурҡаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡурҡаҡ', gloss: 'coward', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡурҡыныс'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡурҡыныс', gloss: 'danger', palace: true};
-MERGE (n:Node:Word {id: 'ba:ҡурҡыу'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡурҡыу', palace: false};
+MERGE (n:Node:Word {id: 'ba:ҡурҡыу'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡурҡыу', gloss: 'fear', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡусты'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡусты', palace: false};
 MERGE (n:Node:Word {id: 'ba:ҡусҡар'}) SET n += {kind: 'word', lang: 'ba', text: 'ҡусҡар', gloss: 'snail', palace: true};
 MERGE (n:Node:Word {id: 'ba:ҡуштау'}) SET n += {kind: 'word', lang: 'ba', text: 'Ҡуштау', gloss: 'Kushtau (shikhan)', palace: true};
@@ -1371,7 +1397,7 @@ MERGE (n:Node:Word {id: 'ba:үҙәк'}) SET n += {kind: 'word', lang: 'ba', text
 MERGE (n:Node:Word {id: 'ba:үҙән'}) SET n += {kind: 'word', lang: 'ba', text: 'үҙән', gloss: 'valley', palace: false};
 MERGE (n:Node:Word {id: 'ba:үңәс'}) SET n += {kind: 'word', lang: 'ba', text: 'үңәс', palace: false};
 MERGE (n:Node:Word {id: 'ba:үңәҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'үңәҙ', palace: false};
-MERGE (n:Node:Word {id: 'ba:үҫемлек'}) SET n += {kind: 'word', lang: 'ba', text: 'үҫемлек', gloss: 'plant', palace: false};
+MERGE (n:Node:Word {id: 'ba:үҫемлек'}) SET n += {kind: 'word', lang: 'ba', text: 'үҫемлек', gloss: 'plant', palace: true};
 MERGE (n:Node:Word {id: 'ba:үҫеү'}) SET n += {kind: 'word', lang: 'ba', text: 'үҫеү', gloss: 'growth', palace: false};
 MERGE (n:Node:Word {id: 'ba:үҫкелек'}) SET n += {kind: 'word', lang: 'ba', text: 'үҫкелек', palace: false};
 MERGE (n:Node:Word {id: 'ba:һабантуй'}) SET n += {kind: 'word', lang: 'ba', text: 'Һабантуй', gloss: 'Sabantuy', palace: false};
@@ -1400,6 +1426,7 @@ MERGE (n:Node:Word {id: 'ba:һауа хәрәкәте'}) SET n += {kind: 'word',
 MERGE (n:Node:Word {id: 'ba:һаулыҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'һаулыҡ', gloss: 'health', palace: true};
 MERGE (n:Node:Word {id: 'ba:һауыт'}) SET n += {kind: 'word', lang: 'ba', text: 'һауыт', gloss: 'vessels', palace: true};
 MERGE (n:Node:Word {id: 'ba:һағыш'}) SET n += {kind: 'word', lang: 'ba', text: 'һағыш', gloss: 'sadness, longing', palace: true};
+MERGE (n:Node:Word {id: 'ba:һағыҙаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'һағыҙаҡ', gloss: 'wasp', palace: true};
 MERGE (n:Node:Word {id: 'ba:һаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'һаҡ', palace: false};
 MERGE (n:Node:Word {id: 'ba:һаҡал'}) SET n += {kind: 'word', lang: 'ba', text: 'һаҡал', palace: false};
 MERGE (n:Node:Word {id: 'ba:һаҡаллы'}) SET n += {kind: 'word', lang: 'ba', text: 'һаҡаллы', palace: false};
@@ -1410,7 +1437,7 @@ MERGE (n:Node:Word {id: 'ba:һеркә'}) SET n += {kind: 'word', lang: 'ba', te
 MERGE (n:Node:Word {id: 'ba:һеҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'һеҙ', gloss: 'you formal', palace: false};
 MERGE (n:Node:Word {id: 'ba:һеңер'}) SET n += {kind: 'word', lang: 'ba', text: 'һеңер', palace: false};
 MERGE (n:Node:Word {id: 'ba:һеңле'}) SET n += {kind: 'word', lang: 'ba', text: 'һеңле', palace: false};
-MERGE (n:Node:Word {id: 'ba:һикереү'}) SET n += {kind: 'word', lang: 'ba', text: 'һикереү', palace: false};
+MERGE (n:Node:Word {id: 'ba:һикереү'}) SET n += {kind: 'word', lang: 'ba', text: 'һикереү', gloss: 'to jump', palace: true};
 MERGE (n:Node:Word {id: 'ba:һиллек'}) SET n += {kind: 'word', lang: 'ba', text: 'һиллек', palace: false};
 MERGE (n:Node:Word {id: 'ba:һин'}) SET n += {kind: 'word', lang: 'ba', text: 'һин', gloss: 'you (singular informal)', palace: true};
 MERGE (n:Node:Word {id: 'ba:һипкел'}) SET n += {kind: 'word', lang: 'ba', text: 'һипкел', palace: false};
@@ -1423,6 +1450,7 @@ MERGE (n:Node:Word {id: 'ba:һу'}) SET n += {kind: 'word', lang: 'ba', text: '�
 MERGE (n:Node:Word {id: 'ba:һул'}) SET n += {kind: 'word', lang: 'ba', text: 'һул', palace: false};
 MERGE (n:Node:Word {id: 'ba:һум'}) SET n += {kind: 'word', lang: 'ba', text: 'һум', palace: false};
 MERGE (n:Node:Word {id: 'ba:һунарсы'}) SET n += {kind: 'word', lang: 'ba', text: 'һунарсы', gloss: 'hunter', palace: false};
+MERGE (n:Node:Word {id: 'ba:һурпа'}) SET n += {kind: 'word', lang: 'ba', text: 'һурпа', gloss: 'soup, broth', palace: true};
 MERGE (n:Node:Word {id: 'ba:һуған'}) SET n += {kind: 'word', lang: 'ba', text: 'һуған', gloss: 'onion', palace: true};
 MERGE (n:Node:Word {id: 'ba:һуҡмаҡ'}) SET n += {kind: 'word', lang: 'ba', text: 'һуҡмаҡ', gloss: 'path, trail, a transport route other than a road, worn by or', palace: true};
 MERGE (n:Node:Word {id: 'ba:һуң'}) SET n += {kind: 'word', lang: 'ba', text: 'һуң', gloss: 'late', palace: true};
@@ -1440,6 +1468,7 @@ MERGE (n:Node:Word {id: 'ba:һыуыҡлыҡ'}) SET n += {kind: 'word', lang: 'b
 MERGE (n:Node:Word {id: 'ba:һығымта'}) SET n += {kind: 'word', lang: 'ba', text: 'һығымта', palace: false};
 MERGE (n:Node:Word {id: 'ba:һыҙлау'}) SET n += {kind: 'word', lang: 'ba', text: 'һыҙлау', palace: false};
 MERGE (n:Node:Word {id: 'ba:һыҙыҡлы'}) SET n += {kind: 'word', lang: 'ba', text: 'һыҙыҡлы', palace: false};
+MERGE (n:Node:Word {id: 'ba:һыҙғырыу'}) SET n += {kind: 'word', lang: 'ba', text: 'һыҙғырыу', gloss: 'to whistle', palace: true};
 MERGE (n:Node:Word {id: 'ba:һыҙғыс'}) SET n += {kind: 'word', lang: 'ba', text: 'һыҙғыс', gloss: 'ruler', palace: true};
 MERGE (n:Node:Word {id: 'ba:һүрәт'}) SET n += {kind: 'word', lang: 'ba', text: 'һүрәт', gloss: 'drawing', palace: true};
 MERGE (n:Node:Word {id: 'ba:һүҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'һүҙ', gloss: 'word', palace: true};
@@ -1449,6 +1478,7 @@ MERGE (n:Node:Word {id: 'ba:һәйкәл'}) SET n += {kind: 'word', lang: 'ba', 
 MERGE (n:Node:Word {id: 'ba:һәлмәк'}) SET n += {kind: 'word', lang: 'ba', text: 'һәлмәк', palace: false};
 MERGE (n:Node:Word {id: 'ba:һәлһеҙ'}) SET n += {kind: 'word', lang: 'ba', text: 'һәлһеҙ', gloss: 'weak', palace: false};
 MERGE (n:Node:Word {id: 'ba:һәлһеҙлек'}) SET n += {kind: 'word', lang: 'ba', text: 'һәлһеҙлек', gloss: 'weakness', palace: false};
+MERGE (n:Node:Word {id: 'ba:һәләт'}) SET n += {kind: 'word', lang: 'ba', text: 'һәләт', gloss: 'ability, talent', palace: true};
 MERGE (n:Node:Word {id: 'ba:һәм'}) SET n += {kind: 'word', lang: 'ba', text: 'һәм', palace: false};
 MERGE (n:Node:Word {id: 'ba:һәнәғәт'}) SET n += {kind: 'word', lang: 'ba', text: 'һәнәғәт', gloss: 'industry', palace: true};
 MERGE (n:Node:Word {id: 'ba:һөйләшеү'}) SET n += {kind: 'word', lang: 'ba', text: 'һөйләшеү', gloss: 'chat', palace: true};
@@ -1487,8 +1517,10 @@ MERGE (n:Node:Word {id: 'ba:өгөт-нәсихәт биреү'}) SET n += {kind
 MERGE (n:Node:Word {id: 'ba:өй'}) SET n += {kind: 'word', lang: 'ba', text: 'өй', gloss: 'house/home', palace: true};
 MERGE (n:Node:Word {id: 'ba:өйлә'}) SET n += {kind: 'word', lang: 'ba', text: 'өйлә', palace: false};
 MERGE (n:Node:Word {id: 'ba:өйрәк'}) SET n += {kind: 'word', lang: 'ba', text: 'өйрәк', gloss: 'duck', palace: true};
+MERGE (n:Node:Word {id: 'ba:өйрәнеү'}) SET n += {kind: 'word', lang: 'ba', text: 'өйрәнеү', gloss: 'learning', palace: true};
 MERGE (n:Node:Word {id: 'ba:өйрәтеү'}) SET n += {kind: 'word', lang: 'ba', text: 'өйрәтеү', gloss: 'to teach/instruct', palace: true};
 MERGE (n:Node:Word {id: 'ba:өйөр'}) SET n += {kind: 'word', lang: 'ba', text: 'өйөр', palace: false};
+MERGE (n:Node:Word {id: 'ba:өкө'}) SET n += {kind: 'word', lang: 'ba', text: 'өкө', gloss: 'owl', palace: true};
 MERGE (n:Node:Word {id: 'ba:өлкә'}) SET n += {kind: 'word', lang: 'ba', text: 'өлкә', gloss: 'region', palace: true};
 MERGE (n:Node:Word {id: 'ba:өлпө'}) SET n += {kind: 'word', lang: 'ba', text: 'өлпө', palace: false};
 MERGE (n:Node:Word {id: 'ba:өләсәй'}) SET n += {kind: 'word', lang: 'ba', text: 'өләсәй', gloss: 'grandmother', palace: true};
@@ -1502,8 +1534,11 @@ MERGE (n:Node:Word {id: 'ba:өҫтәге'}) SET n += {kind: 'word', lang: 'ba', 
 MERGE (n:Node:Word {id: 'ba:өҫтәл'}) SET n += {kind: 'word', lang: 'ba', text: 'өҫтәл', gloss: 'desk', palace: true};
 MERGE (n:Node:Locus {id: 'locus:bashkir:Beloretsk'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Белорет – Ringdove\'s Forge'};
 MERGE (n:Node:Locus {id: 'locus:bashkir:Bizhbulyak'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Бижбуляк – Ringdove\'s Hearth'};
+MERGE (n:Node:Locus {id: 'locus:bashkir:Nugush'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Нөгөш – The August Shore'};
+MERGE (n:Node:Locus {id: 'locus:bashkir:Sermenevo'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Сермән – The Morning Meadow'};
 MERGE (n:Node:Locus {id: 'locus:bashkir:SevenGirls'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Ете Ҡыҙ – Seven Sisters in the Sky'};
 MERGE (n:Node:Locus {id: 'locus:bashkir:Shulgan-Tash'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Шүлгәнташ – Crow\'s Archive'};
+MERGE (n:Node:Locus {id: 'locus:bashkir:Starosubkhangulovo'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Иҫке Собханғол – The Honey Tree'};
 MERGE (n:Node:Locus {id: 'locus:bashkir:ThreeShihans'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Өс шихан – Toratau, Yuraktau, Kushtau'};
 MERGE (n:Node:Locus {id: 'locus:bashkir:TwoFountains'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Ике Фонтан – Meeting of Waters'};
 MERGE (n:Node:Locus {id: 'locus:bashkir:Ufa'}) SET n += {kind: 'locus', palace_id: 'bashkir', text: 'Өфө – Eagle\'s Perch'};
@@ -2088,8 +2123,11 @@ MERGE (n:Node:Word {id: 'ru:ячмень'}) SET n += {kind: 'word', lang: 'ru', 
 MERGE (n:Node:Word {id: 'ru:ёж'}) SET n += {kind: 'word', lang: 'ru', text: 'ёж', gloss: 'hedgehog', palace: true};
 MERGE (n:Node:Station {id: 'st:bashkir:Beloretsk:4'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Beloretsk 4'};
 MERGE (n:Node:Station {id: 'st:bashkir:Bizhbulyak:5'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Bizhbulyak 5'};
+MERGE (n:Node:Station {id: 'st:bashkir:Nugush:11'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Nugush 11 · August Shore'};
+MERGE (n:Node:Station {id: 'st:bashkir:Sermenevo:9'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Sermenevo 9 · Morning Meadow'};
 MERGE (n:Node:Station {id: 'st:bashkir:SevenGirls:7'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'SevenGirls 7 · The Dancing Waters'};
 MERGE (n:Node:Station {id: 'st:bashkir:Shulgan-Tash:2'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Shulgan-Tash 2'};
+MERGE (n:Node:Station {id: 'st:bashkir:Starosubkhangulovo:10'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Starosubkhangulovo 10 · Honey Tree'};
 MERGE (n:Node:Station {id: 'st:bashkir:ThreeShihans:3'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'ThreeShihans 3 · The Ancient Reef'};
 MERGE (n:Node:Station {id: 'st:bashkir:TwoFountains:2'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'TwoFountains 2 · The Meeting Point'};
 MERGE (n:Node:Station {id: 'st:bashkir:Ufa:1'}) SET n += {kind: 'station', palace_id: 'bashkir', text: 'Ufa 1 · The Parliament Steps'};
@@ -3598,6 +3636,7 @@ MERGE (n:Node:Word {id: 'tt:арба'}) SET n += {kind: 'word', lang: 'tt', text
 MERGE (n:Node:Word {id: 'tt:арзан'}) SET n += {kind: 'word', lang: 'tt', text: 'арзан', gloss: 'cheap', palace: true};
 MERGE (n:Node:Word {id: 'tt:арка'}) SET n += {kind: 'word', lang: 'tt', text: 'арка', gloss: 'back, spine', palace: true};
 MERGE (n:Node:Word {id: 'tt:аркадаш'}) SET n += {kind: 'word', lang: 'tt', text: 'аркадаш', palace: false};
+MERGE (n:Node:Word {id: 'tt:аркан'}) SET n += {kind: 'word', lang: 'tt', text: 'аркан', palace: false};
 MERGE (n:Node:Word {id: 'tt:арматура'}) SET n += {kind: 'word', lang: 'tt', text: 'арматура', palace: false};
 MERGE (n:Node:Word {id: 'tt:арпа'}) SET n += {kind: 'word', lang: 'tt', text: 'арпа', gloss: 'barley', palace: true};
 MERGE (n:Node:Word {id: 'tt:ару'}) SET n += {kind: 'word', lang: 'tt', text: 'ару', gloss: 'get tired', palace: true};
@@ -3609,6 +3648,7 @@ MERGE (n:Node:Word {id: 'tt:ассоциация'}) SET n += {kind: 'word', lang
 MERGE (n:Node:Word {id: 'tt:астына'}) SET n += {kind: 'word', lang: 'tt', text: 'астына', palace: false};
 MERGE (n:Node:Word {id: 'tt:ат'}) SET n += {kind: 'word', lang: 'tt', text: 'ат', gloss: 'horse', palace: true};
 MERGE (n:Node:Word {id: 'tt:ата'}) SET n += {kind: 'word', lang: 'tt', text: 'ата', palace: false};
+MERGE (n:Node:Word {id: 'tt:атай'}) SET n += {kind: 'word', lang: 'tt', text: 'атай', palace: false};
 MERGE (n:Node:Word {id: 'tt:аткый'}) SET n += {kind: 'word', lang: 'tt', text: 'аткый', palace: false};
 MERGE (n:Node:Word {id: 'tt:атлас'}) SET n += {kind: 'word', lang: 'tt', text: 'атлас', palace: false};
 MERGE (n:Node:Word {id: 'tt:атна'}) SET n += {kind: 'word', lang: 'tt', text: 'атна', gloss: 'week', palace: true};
@@ -3672,6 +3712,7 @@ MERGE (n:Node:Word {id: 'tt:барыш'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:баскыч'}) SET n += {kind: 'word', lang: 'tt', text: 'баскыч', gloss: 'staircase', palace: true};
 MERGE (n:Node:Word {id: 'tt:басма'}) SET n += {kind: 'word', lang: 'tt', text: 'басма', palace: false};
 MERGE (n:Node:Word {id: 'tt:батыр'}) SET n += {kind: 'word', lang: 'tt', text: 'батыр', palace: false};
+MERGE (n:Node:Word {id: 'tt:батырлык'}) SET n += {kind: 'word', lang: 'tt', text: 'батырлык', palace: false};
 MERGE (n:Node:Word {id: 'tt:бау'}) SET n += {kind: 'word', lang: 'tt', text: 'бау', gloss: 'rope, line', palace: true};
 MERGE (n:Node:Word {id: 'tt:баш'}) SET n += {kind: 'word', lang: 'tt', text: 'баш', gloss: 'head', palace: true};
 MERGE (n:Node:Word {id: 'tt:башка'}) SET n += {kind: 'word', lang: 'tt', text: 'башка', gloss: 'other', palace: true};
@@ -3738,14 +3779,18 @@ MERGE (n:Node:Word {id: 'tt:ботак'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:бригада'}) SET n += {kind: 'word', lang: 'tt', text: 'бригада', palace: false};
 MERGE (n:Node:Word {id: 'tt:бригадир'}) SET n += {kind: 'word', lang: 'tt', text: 'бригадир', palace: false};
 MERGE (n:Node:Word {id: 'tt:бу'}) SET n += {kind: 'word', lang: 'tt', text: 'бу', palace: false};
+MERGE (n:Node:Word {id: 'tt:буа'}) SET n += {kind: 'word', lang: 'tt', text: 'буа', palace: false};
 MERGE (n:Node:Word {id: 'tt:бугаз'}) SET n += {kind: 'word', lang: 'tt', text: 'бугаз', palace: false};
 MERGE (n:Node:Word {id: 'tt:буза'}) SET n += {kind: 'word', lang: 'tt', text: 'буза', palace: false};
 MERGE (n:Node:Word {id: 'tt:буй'}) SET n += {kind: 'word', lang: 'tt', text: 'буй', gloss: 'height, stature', palace: true};
 MERGE (n:Node:Word {id: 'tt:булдыру'}) SET n += {kind: 'word', lang: 'tt', text: 'булдыру', gloss: 'manage, pull off', palace: true};
 MERGE (n:Node:Word {id: 'tt:булу'}) SET n += {kind: 'word', lang: 'tt', text: 'булу', gloss: 'be, become', palace: true};
 MERGE (n:Node:Word {id: 'tt:булышчы'}) SET n += {kind: 'word', lang: 'tt', text: 'булышчы', palace: false};
+MERGE (n:Node:Word {id: 'tt:бурсык'}) SET n += {kind: 'word', lang: 'tt', text: 'бурсык', palace: false};
+MERGE (n:Node:Word {id: 'tt:буш'}) SET n += {kind: 'word', lang: 'tt', text: 'буш', palace: false};
 MERGE (n:Node:Word {id: 'tt:буя'}) SET n += {kind: 'word', lang: 'tt', text: 'буя', palace: false};
 MERGE (n:Node:Word {id: 'tt:буяу'}) SET n += {kind: 'word', lang: 'tt', text: 'буяу', gloss: 'color, paint', palace: true};
+MERGE (n:Node:Word {id: 'tt:былбыл'}) SET n += {kind: 'word', lang: 'tt', text: 'былбыл', palace: false};
 MERGE (n:Node:Word {id: 'tt:бүген'}) SET n += {kind: 'word', lang: 'tt', text: 'бүген', gloss: 'today', palace: true};
 MERGE (n:Node:Word {id: 'tt:бүлмә'}) SET n += {kind: 'word', lang: 'tt', text: 'бүлмә', gloss: 'room', palace: true};
 MERGE (n:Node:Word {id: 'tt:бүләк'}) SET n += {kind: 'word', lang: 'tt', text: 'бүләк', gloss: 'gift', palace: true};
@@ -3801,6 +3846,7 @@ MERGE (n:Node:Word {id: 'tt:гарәпчә'}) SET n += {kind: 'word', lang: 'tt'
 MERGE (n:Node:Word {id: 'tt:гаскәри'}) SET n += {kind: 'word', lang: 'tt', text: 'гаскәри', palace: false};
 MERGE (n:Node:Word {id: 'tt:гасыр'}) SET n += {kind: 'word', lang: 'tt', text: 'гасыр', gloss: 'century', palace: true};
 MERGE (n:Node:Word {id: 'tt:гашыйк'}) SET n += {kind: 'word', lang: 'tt', text: 'гашыйк', palace: false};
+MERGE (n:Node:Word {id: 'tt:гаярьлек'}) SET n += {kind: 'word', lang: 'tt', text: 'гаярьлек', palace: false};
 MERGE (n:Node:Word {id: 'tt:герб'}) SET n += {kind: 'word', lang: 'tt', text: 'герб', palace: false};
 MERGE (n:Node:Word {id: 'tt:герой'}) SET n += {kind: 'word', lang: 'tt', text: 'герой', palace: false};
 MERGE (n:Node:Word {id: 'tt:гимн'}) SET n += {kind: 'word', lang: 'tt', text: 'гимн', palace: false};
@@ -3885,6 +3931,7 @@ MERGE (n:Node:Word {id: 'tt:емкость'}) SET n += {kind: 'word', lang: 'tt'
 MERGE (n:Node:Word {id: 'tt:ер'}) SET n += {kind: 'word', lang: 'tt', text: 'ер', palace: false};
 MERGE (n:Node:Word {id: 'tt:ерак'}) SET n += {kind: 'word', lang: 'tt', text: 'ерак', gloss: 'far, faraway', palace: true};
 MERGE (n:Node:Word {id: 'tt:ерт'}) SET n += {kind: 'word', lang: 'tt', text: 'ерт', palace: false};
+MERGE (n:Node:Word {id: 'tt:ерткыч'}) SET n += {kind: 'word', lang: 'tt', text: 'ерткыч', palace: false};
 MERGE (n:Node:Word {id: 'tt:ефәк'}) SET n += {kind: 'word', lang: 'tt', text: 'ефәк', gloss: 'silk', palace: true};
 MERGE (n:Node:Word {id: 'tt:жирәбә'}) SET n += {kind: 'word', lang: 'tt', text: 'жирәбә', palace: false};
 MERGE (n:Node:Word {id: 'tt:журнал'}) SET n += {kind: 'word', lang: 'tt', text: 'журнал', gloss: 'magazine', palace: true};
@@ -3956,6 +4003,7 @@ MERGE (n:Node:Word {id: 'tt:июль'}) SET n += {kind: 'word', lang: 'tt', text
 MERGE (n:Node:Word {id: 'tt:июнь'}) SET n += {kind: 'word', lang: 'tt', text: 'июнь', gloss: 'June', palace: true};
 MERGE (n:Node:Word {id: 'tt:ияк'}) SET n += {kind: 'word', lang: 'tt', text: 'ияк', gloss: 'chin', palace: true};
 MERGE (n:Node:Word {id: 'tt:ияр'}) SET n += {kind: 'word', lang: 'tt', text: 'ияр', gloss: 'saddle', palace: true};
+MERGE (n:Node:Word {id: 'tt:иярлә'}) SET n += {kind: 'word', lang: 'tt', text: 'иярлә', palace: false};
 MERGE (n:Node:Word {id: 'tt:йозак'}) SET n += {kind: 'word', lang: 'tt', text: 'йозак', palace: false};
 MERGE (n:Node:Word {id: 'tt:йоклап китү'}) SET n += {kind: 'word', lang: 'tt', text: 'йоклап китү', gloss: 'fall asleep', palace: true};
 MERGE (n:Node:Word {id: 'tt:йокларга яту'}) SET n += {kind: 'word', lang: 'tt', text: 'йокларга яту', gloss: 'go to bed', palace: true};
@@ -3971,6 +4019,7 @@ MERGE (n:Node:Word {id: 'tt:йомырка'}) SET n += {kind: 'word', lang: 'tt'
 MERGE (n:Node:Word {id: 'tt:йомыш'}) SET n += {kind: 'word', lang: 'tt', text: 'йомыш', palace: false};
 MERGE (n:Node:Word {id: 'tt:йон'}) SET n += {kind: 'word', lang: 'tt', text: 'йон', palace: false};
 MERGE (n:Node:Word {id: 'tt:йорт'}) SET n += {kind: 'word', lang: 'tt', text: 'йорт', gloss: 'house', palace: true};
+MERGE (n:Node:Word {id: 'tt:йәйгор'}) SET n += {kind: 'word', lang: 'tt', text: 'йәйгор', palace: false};
 MERGE (n:Node:Word {id: 'tt:йөгерү'}) SET n += {kind: 'word', lang: 'tt', text: 'йөгерү', gloss: 'run', palace: true};
 MERGE (n:Node:Word {id: 'tt:йөгән'}) SET n += {kind: 'word', lang: 'tt', text: 'йөгән', palace: false};
 MERGE (n:Node:Word {id: 'tt:йөз'}) SET n += {kind: 'word', lang: 'tt', text: 'йөз', palace: false};
@@ -4018,6 +4067,7 @@ MERGE (n:Node:Word {id: 'tt:калфак'}) SET n += {kind: 'word', lang: 'tt', 
 MERGE (n:Node:Word {id: 'tt:калын'}) SET n += {kind: 'word', lang: 'tt', text: 'калын', gloss: 'thick', palace: true};
 MERGE (n:Node:Word {id: 'tt:калып'}) SET n += {kind: 'word', lang: 'tt', text: 'калып', palace: false};
 MERGE (n:Node:Word {id: 'tt:каләм'}) SET n += {kind: 'word', lang: 'tt', text: 'каләм', gloss: 'pen, pencil', palace: true};
+MERGE (n:Node:Word {id: 'tt:кама'}) SET n += {kind: 'word', lang: 'tt', text: 'кама', palace: false};
 MERGE (n:Node:Word {id: 'tt:камыр'}) SET n += {kind: 'word', lang: 'tt', text: 'камыр', palace: false};
 MERGE (n:Node:Word {id: 'tt:кан'}) SET n += {kind: 'word', lang: 'tt', text: 'кан', gloss: 'blood', palace: true};
 MERGE (n:Node:Word {id: 'tt:канат'}) SET n += {kind: 'word', lang: 'tt', text: 'канат', gloss: 'wing', palace: true};
@@ -4030,6 +4080,7 @@ MERGE (n:Node:Word {id: 'tt:кар'}) SET n += {kind: 'word', lang: 'tt', text: 
 MERGE (n:Node:Word {id: 'tt:кара'}) SET n += {kind: 'word', lang: 'tt', text: 'кара', gloss: 'black', palace: true};
 MERGE (n:Node:Word {id: 'tt:карават'}) SET n += {kind: 'word', lang: 'tt', text: 'карават', gloss: 'bed', palace: true};
 MERGE (n:Node:Word {id: 'tt:каравыл'}) SET n += {kind: 'word', lang: 'tt', text: 'каравыл', palace: false};
+MERGE (n:Node:Word {id: 'tt:карама'}) SET n += {kind: 'word', lang: 'tt', text: 'карама', palace: false};
 MERGE (n:Node:Word {id: 'tt:карандаш'}) SET n += {kind: 'word', lang: 'tt', text: 'карандаш', gloss: 'pencil', palace: true};
 MERGE (n:Node:Word {id: 'tt:карап тору'}) SET n += {kind: 'word', lang: 'tt', text: 'карап тору', gloss: 'look on, keep watching', palace: true};
 MERGE (n:Node:Word {id: 'tt:карау'}) SET n += {kind: 'word', lang: 'tt', text: 'карау', gloss: 'look, watch', palace: true};
@@ -4120,9 +4171,11 @@ MERGE (n:Node:Word {id: 'tt:комик'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:компас'}) SET n += {kind: 'word', lang: 'tt', text: 'компас', palace: false};
 MERGE (n:Node:Word {id: 'tt:конверт'}) SET n += {kind: 'word', lang: 'tt', text: 'конверт', gloss: 'envelope', palace: true};
 MERGE (n:Node:Word {id: 'tt:кондуктор'}) SET n += {kind: 'word', lang: 'tt', text: 'кондуктор', palace: false};
+MERGE (n:Node:Word {id: 'tt:кондыз'}) SET n += {kind: 'word', lang: 'tt', text: 'кондыз', palace: false};
 MERGE (n:Node:Word {id: 'tt:конституция'}) SET n += {kind: 'word', lang: 'tt', text: 'конституция', palace: false};
 MERGE (n:Node:Word {id: 'tt:контакт'}) SET n += {kind: 'word', lang: 'tt', text: 'контакт', gloss: 'contact', palace: true};
 MERGE (n:Node:Word {id: 'tt:конференция'}) SET n += {kind: 'word', lang: 'tt', text: 'конференция', gloss: 'conference', palace: true};
+MERGE (n:Node:Word {id: 'tt:конфет'}) SET n += {kind: 'word', lang: 'tt', text: 'конфет', palace: false};
 MERGE (n:Node:Word {id: 'tt:координацияләү'}) SET n += {kind: 'word', lang: 'tt', text: 'координацияләү', palace: false};
 MERGE (n:Node:Word {id: 'tt:кор'}) SET n += {kind: 'word', lang: 'tt', text: 'кор', palace: false};
 MERGE (n:Node:Word {id: 'tt:корал'}) SET n += {kind: 'word', lang: 'tt', text: 'корал', palace: false};
@@ -4211,8 +4264,10 @@ MERGE (n:Node:Word {id: 'tt:күңел'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:кәбестә'}) SET n += {kind: 'word', lang: 'tt', text: 'кәбестә', gloss: 'cabbage', palace: true};
 MERGE (n:Node:Word {id: 'tt:кәгазь'}) SET n += {kind: 'word', lang: 'tt', text: 'кәгазь', gloss: 'paper', palace: true};
 MERGE (n:Node:Word {id: 'tt:кәмә'}) SET n += {kind: 'word', lang: 'tt', text: 'кәмә', palace: false};
+MERGE (n:Node:Word {id: 'tt:кәнфит'}) SET n += {kind: 'word', lang: 'tt', text: 'кәнфит', palace: false};
 MERGE (n:Node:Word {id: 'tt:кәрван'}) SET n += {kind: 'word', lang: 'tt', text: 'кәрван', palace: false};
 MERGE (n:Node:Word {id: 'tt:кәҗә'}) SET n += {kind: 'word', lang: 'tt', text: 'кәҗә', gloss: 'goat', palace: true};
+MERGE (n:Node:Word {id: 'tt:кәүсә'}) SET n += {kind: 'word', lang: 'tt', text: 'кәүсә', palace: false};
 MERGE (n:Node:Word {id: 'tt:көз'}) SET n += {kind: 'word', lang: 'tt', text: 'көз', gloss: 'autumn', palace: true};
 MERGE (n:Node:Word {id: 'tt:көзге'}) SET n += {kind: 'word', lang: 'tt', text: 'көзге', gloss: 'autumn/fall (adj.)', palace: true};
 MERGE (n:Node:Word {id: 'tt:көй'}) SET n += {kind: 'word', lang: 'tt', text: 'көй', gloss: 'melody, tune', palace: true};
@@ -4255,6 +4310,7 @@ MERGE (n:Node:Word {id: 'tt:мамык'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:манара'}) SET n += {kind: 'word', lang: 'tt', text: 'манара', gloss: 'tower, minaret', palace: true};
 MERGE (n:Node:Word {id: 'tt:март'}) SET n += {kind: 'word', lang: 'tt', text: 'март', gloss: 'March', palace: true};
 MERGE (n:Node:Word {id: 'tt:матур'}) SET n += {kind: 'word', lang: 'tt', text: 'матур', gloss: 'beautiful', palace: true};
+MERGE (n:Node:Word {id: 'tt:матурлык'}) SET n += {kind: 'word', lang: 'tt', text: 'матурлык', palace: false};
 MERGE (n:Node:Word {id: 'tt:машина'}) SET n += {kind: 'word', lang: 'tt', text: 'машина', gloss: 'car', palace: true};
 MERGE (n:Node:Word {id: 'tt:маяк'}) SET n += {kind: 'word', lang: 'tt', text: 'маяк', palace: false};
 MERGE (n:Node:Word {id: 'tt:маңгай'}) SET n += {kind: 'word', lang: 'tt', text: 'маңгай', gloss: 'forehead', palace: true};
@@ -4327,9 +4383,11 @@ MERGE (n:Node:Word {id: 'tt:нәтиҗә'}) SET n += {kind: 'word', lang: 'tt', 
 MERGE (n:Node:Word {id: 'tt:обрядность'}) SET n += {kind: 'word', lang: 'tt', text: 'обрядность', palace: false};
 MERGE (n:Node:Word {id: 'tt:оек'}) SET n += {kind: 'word', lang: 'tt', text: 'оек', gloss: 'sock, stocking', palace: true};
 MERGE (n:Node:Word {id: 'tt:озын'}) SET n += {kind: 'word', lang: 'tt', text: 'озын', gloss: 'long, tall', palace: true};
+MERGE (n:Node:Word {id: 'tt:озынборын'}) SET n += {kind: 'word', lang: 'tt', text: 'озынборын', palace: false};
 MERGE (n:Node:Word {id: 'tt:океан'}) SET n += {kind: 'word', lang: 'tt', text: 'океан', palace: false};
 MERGE (n:Node:Word {id: 'tt:октябрь'}) SET n += {kind: 'word', lang: 'tt', text: 'октябрь', gloss: 'October', palace: true};
 MERGE (n:Node:Word {id: 'tt:он'}) SET n += {kind: 'word', lang: 'tt', text: 'он', gloss: 'flour', palace: true};
+MERGE (n:Node:Word {id: 'tt:онык'}) SET n += {kind: 'word', lang: 'tt', text: 'онык', palace: false};
 MERGE (n:Node:Word {id: 'tt:оныту'}) SET n += {kind: 'word', lang: 'tt', text: 'оныту', gloss: 'forget', palace: true};
 MERGE (n:Node:Word {id: 'tt:оста'}) SET n += {kind: 'word', lang: 'tt', text: 'оста', palace: false};
 MERGE (n:Node:Word {id: 'tt:осталыгы'}) SET n += {kind: 'word', lang: 'tt', text: 'осталыгы', palace: false};
@@ -4443,6 +4501,7 @@ MERGE (n:Node:Word {id: 'tt:стәрлетамак'}) SET n += {kind: 'word', la
 MERGE (n:Node:Word {id: 'tt:су'}) SET n += {kind: 'word', lang: 'tt', text: 'су', gloss: 'water', palace: true};
 MERGE (n:Node:Word {id: 'tt:суган'}) SET n += {kind: 'word', lang: 'tt', text: 'суган', gloss: 'onion', palace: true};
 MERGE (n:Node:Word {id: 'tt:сугыш'}) SET n += {kind: 'word', lang: 'tt', text: 'сугыш', palace: false};
+MERGE (n:Node:Word {id: 'tt:сугышта күрсәткән батырлыгы'}) SET n += {kind: 'word', lang: 'tt', text: 'сугышта күрсәткән батырлыгы', palace: false};
 MERGE (n:Node:Word {id: 'tt:сугышчы'}) SET n += {kind: 'word', lang: 'tt', text: 'сугышчы', palace: false};
 MERGE (n:Node:Word {id: 'tt:сукмак'}) SET n += {kind: 'word', lang: 'tt', text: 'сукмак', palace: false};
 MERGE (n:Node:Word {id: 'tt:сул'}) SET n += {kind: 'word', lang: 'tt', text: 'сул', gloss: 'left', palace: true};
@@ -4453,6 +4512,7 @@ MERGE (n:Node:Word {id: 'tt:сусаклагыч'}) SET n += {kind: 'word', lang
 MERGE (n:Node:Word {id: 'tt:суык'}) SET n += {kind: 'word', lang: 'tt', text: 'суык', gloss: 'cold', palace: true};
 MERGE (n:Node:Word {id: 'tt:суыткыч'}) SET n += {kind: 'word', lang: 'tt', text: 'суыткыч', gloss: 'refrigerator', palace: true};
 MERGE (n:Node:Word {id: 'tt:сыер'}) SET n += {kind: 'word', lang: 'tt', text: 'сыер', gloss: 'cow (сыер ите = beef)', palace: true};
+MERGE (n:Node:Word {id: 'tt:сыерчык'}) SET n += {kind: 'word', lang: 'tt', text: 'сыерчык', palace: false};
 MERGE (n:Node:Word {id: 'tt:сызгыч'}) SET n += {kind: 'word', lang: 'tt', text: 'сызгыч', gloss: 'ruler', palace: true};
 MERGE (n:Node:Word {id: 'tt:сызлау'}) SET n += {kind: 'word', lang: 'tt', text: 'сызлау', gloss: 'ache (dull/chronic pain)', palace: true};
 MERGE (n:Node:Word {id: 'tt:сый'}) SET n += {kind: 'word', lang: 'tt', text: 'сый', palace: false};
@@ -4467,6 +4527,7 @@ MERGE (n:Node:Word {id: 'tt:сәгать'}) SET n += {kind: 'word', lang: 'tt', 
 MERGE (n:Node:Word {id: 'tt:сәгать заводы'}) SET n += {kind: 'word', lang: 'tt', text: 'сәгать заводы', gloss: 'watch factory', palace: true};
 MERGE (n:Node:Word {id: 'tt:сәлам'}) SET n += {kind: 'word', lang: 'tt', text: 'сәлам', gloss: 'greeting, hello', palace: false};
 MERGE (n:Node:Word {id: 'tt:сәламәтлек'}) SET n += {kind: 'word', lang: 'tt', text: 'сәламәтлек', gloss: 'health', palace: true};
+MERGE (n:Node:Word {id: 'tt:сәләт'}) SET n += {kind: 'word', lang: 'tt', text: 'сәләт', palace: false};
 MERGE (n:Node:Word {id: 'tt:сәнгать'}) SET n += {kind: 'word', lang: 'tt', text: 'сәнгать', gloss: 'art', palace: true};
 MERGE (n:Node:Word {id: 'tt:сәнәгать'}) SET n += {kind: 'word', lang: 'tt', text: 'сәнәгать', gloss: 'industry', palace: true};
 MERGE (n:Node:Word {id: 'tt:сәфәр'}) SET n += {kind: 'word', lang: 'tt', text: 'сәфәр', palace: false};
@@ -4493,6 +4554,7 @@ MERGE (n:Node:Word {id: 'tt:тагын'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:таза'}) SET n += {kind: 'word', lang: 'tt', text: 'таза', gloss: 'healthy, strong', palace: true};
 MERGE (n:Node:Word {id: 'tt:тазару'}) SET n += {kind: 'word', lang: 'tt', text: 'тазару', gloss: 'become healthy/clean', palace: true};
 MERGE (n:Node:Word {id: 'tt:такта'}) SET n += {kind: 'word', lang: 'tt', text: 'такта', gloss: 'board, blackboard', palace: true};
+MERGE (n:Node:Word {id: 'tt:тал'}) SET n += {kind: 'word', lang: 'tt', text: 'тал', palace: false};
 MERGE (n:Node:Word {id: 'tt:тамак'}) SET n += {kind: 'word', lang: 'tt', text: 'тамак', gloss: 'throat; river mouth', palace: true};
 MERGE (n:Node:Word {id: 'tt:тамашачы'}) SET n += {kind: 'word', lang: 'tt', text: 'тамашачы', palace: false};
 MERGE (n:Node:Word {id: 'tt:тамчы'}) SET n += {kind: 'word', lang: 'tt', text: 'тамчы', gloss: 'drop', palace: true};
@@ -4554,6 +4616,7 @@ MERGE (n:Node:Word {id: 'tt:тугыз'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:тузан'}) SET n += {kind: 'word', lang: 'tt', text: 'тузан', gloss: 'dust', palace: true};
 MERGE (n:Node:Word {id: 'tt:тузганак'}) SET n += {kind: 'word', lang: 'tt', text: 'тузганак', gloss: 'dandelion', palace: true};
 MERGE (n:Node:Word {id: 'tt:туй'}) SET n += {kind: 'word', lang: 'tt', text: 'туй', gloss: 'wedding', palace: true};
+MERGE (n:Node:Word {id: 'tt:тукран'}) SET n += {kind: 'word', lang: 'tt', text: 'тукран', palace: false};
 MERGE (n:Node:Word {id: 'tt:туксан'}) SET n += {kind: 'word', lang: 'tt', text: 'туксан', palace: false};
 MERGE (n:Node:Word {id: 'tt:туктату'}) SET n += {kind: 'word', lang: 'tt', text: 'туктату', gloss: 'stop (something)', palace: true};
 MERGE (n:Node:Word {id: 'tt:туктау'}) SET n += {kind: 'word', lang: 'tt', text: 'туктау', gloss: 'stop (oneself)', palace: true};
@@ -4614,6 +4677,7 @@ MERGE (n:Node:Word {id: 'tt:уймак'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:уйнау'}) SET n += {kind: 'word', lang: 'tt', text: 'уйнау', gloss: 'play', palace: true};
 MERGE (n:Node:Word {id: 'tt:укала'}) SET n += {kind: 'word', lang: 'tt', text: 'укала', palace: false};
 MERGE (n:Node:Word {id: 'tt:уку'}) SET n += {kind: 'word', lang: 'tt', text: 'уку', gloss: 'read; study', palace: true};
+MERGE (n:Node:Word {id: 'tt:уку-укыту'}) SET n += {kind: 'word', lang: 'tt', text: 'уку-укыту', palace: false};
 MERGE (n:Node:Word {id: 'tt:укучы'}) SET n += {kind: 'word', lang: 'tt', text: 'укучы', gloss: 'reader', palace: true};
 MERGE (n:Node:Word {id: 'tt:укып бетерү'}) SET n += {kind: 'word', lang: 'tt', text: 'укып бетерү', gloss: 'finish reading', palace: true};
 MERGE (n:Node:Word {id: 'tt:укып утыру'}) SET n += {kind: 'word', lang: 'tt', text: 'укып утыру', gloss: 'be reading (seated)', palace: true};
@@ -4623,6 +4687,7 @@ MERGE (n:Node:Word {id: 'tt:умарта'}) SET n += {kind: 'word', lang: 'tt', 
 MERGE (n:Node:Word {id: 'tt:умартачы'}) SET n += {kind: 'word', lang: 'tt', text: 'умартачы', palace: false};
 MERGE (n:Node:Word {id: 'tt:ун'}) SET n += {kind: 'word', lang: 'tt', text: 'ун', palace: false};
 MERGE (n:Node:Word {id: 'tt:университет'}) SET n += {kind: 'word', lang: 'tt', text: 'университет', gloss: 'university', palace: true};
+MERGE (n:Node:Word {id: 'tt:упкын'}) SET n += {kind: 'word', lang: 'tt', text: 'упкын', palace: false};
 MERGE (n:Node:Word {id: 'tt:урам'}) SET n += {kind: 'word', lang: 'tt', text: 'урам', gloss: 'street', palace: true};
 MERGE (n:Node:Word {id: 'tt:урман'}) SET n += {kind: 'word', lang: 'tt', text: 'урман', gloss: 'forest', palace: true};
 MERGE (n:Node:Word {id: 'tt:урта'}) SET n += {kind: 'word', lang: 'tt', text: 'урта', gloss: 'middle', palace: true};
@@ -4633,6 +4698,7 @@ MERGE (n:Node:Word {id: 'tt:урынбасар'}) SET n += {kind: 'word', lang: 
 MERGE (n:Node:Word {id: 'tt:урындык'}) SET n += {kind: 'word', lang: 'tt', text: 'урындык', gloss: 'chair', palace: true};
 MERGE (n:Node:Word {id: 'tt:уса'}) SET n += {kind: 'word', lang: 'tt', text: 'Уса', palace: false};
 MERGE (n:Node:Word {id: 'tt:ут'}) SET n += {kind: 'word', lang: 'tt', text: 'ут', gloss: 'fire', palace: true};
+MERGE (n:Node:Word {id: 'tt:утал'}) SET n += {kind: 'word', lang: 'tt', text: 'утал', palace: false};
 MERGE (n:Node:Word {id: 'tt:утрау'}) SET n += {kind: 'word', lang: 'tt', text: 'утрау', gloss: 'island', palace: true};
 MERGE (n:Node:Word {id: 'tt:утыз'}) SET n += {kind: 'word', lang: 'tt', text: 'утыз', palace: false};
 MERGE (n:Node:Word {id: 'tt:утын'}) SET n += {kind: 'word', lang: 'tt', text: 'утын', gloss: 'firewood', palace: true};
@@ -4699,7 +4765,9 @@ MERGE (n:Node:Word {id: 'tt:чарык'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:чатыр'}) SET n += {kind: 'word', lang: 'tt', text: 'чатыр', palace: false};
 MERGE (n:Node:Word {id: 'tt:чебеш'}) SET n += {kind: 'word', lang: 'tt', text: 'чебеш', gloss: 'chick', palace: true};
 MERGE (n:Node:Word {id: 'tt:челән'}) SET n += {kind: 'word', lang: 'tt', text: 'челән', gloss: 'heron', palace: true};
+MERGE (n:Node:Word {id: 'tt:черки'}) SET n += {kind: 'word', lang: 'tt', text: 'черки', palace: false};
 MERGE (n:Node:Word {id: 'tt:чибәр'}) SET n += {kind: 'word', lang: 'tt', text: 'чибәр', gloss: 'beautiful', palace: true};
+MERGE (n:Node:Word {id: 'tt:чибәрлек'}) SET n += {kind: 'word', lang: 'tt', text: 'чибәрлек', palace: false};
 MERGE (n:Node:Word {id: 'tt:чиге'}) SET n += {kind: 'word', lang: 'tt', text: 'чиге', palace: false};
 MERGE (n:Node:Word {id: 'tt:чик'}) SET n += {kind: 'word', lang: 'tt', text: 'чик', gloss: 'border', palace: true};
 MERGE (n:Node:Word {id: 'tt:чикләвек'}) SET n += {kind: 'word', lang: 'tt', text: 'чикләвек', gloss: 'nut', palace: true};
@@ -4749,6 +4817,7 @@ MERGE (n:Node:Word {id: 'tt:шикәр'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:шимбә'}) SET n += {kind: 'word', lang: 'tt', text: 'шимбә', gloss: 'Saturday', palace: true};
 MERGE (n:Node:Word {id: 'tt:шорты'}) SET n += {kind: 'word', lang: 'tt', text: 'шорты', gloss: 'shorts', palace: true};
 MERGE (n:Node:Word {id: 'tt:шул'}) SET n += {kind: 'word', lang: 'tt', text: 'шул', palace: false};
+MERGE (n:Node:Word {id: 'tt:шулпа'}) SET n += {kind: 'word', lang: 'tt', text: 'шулпа', palace: false};
 MERGE (n:Node:Word {id: 'tt:шушы'}) SET n += {kind: 'word', lang: 'tt', text: 'шушы', palace: false};
 MERGE (n:Node:Word {id: 'tt:шуңа күрә'}) SET n += {kind: 'word', lang: 'tt', text: 'шуңа күрә', gloss: 'therefore, that\'s why', palace: true};
 MERGE (n:Node:Word {id: 'tt:шүлгән'}) SET n += {kind: 'word', lang: 'tt', text: 'шүлгән', palace: false};
@@ -4761,6 +4830,7 @@ MERGE (n:Node:Word {id: 'tt:шәүлегән'}) SET n += {kind: 'word', lang: 't
 MERGE (n:Node:Word {id: 'tt:шәһәр'}) SET n += {kind: 'word', lang: 'tt', text: 'шәһәр', gloss: 'city', palace: true};
 MERGE (n:Node:Word {id: 'tt:шөгыльләнү'}) SET n += {kind: 'word', lang: 'tt', text: 'шөгыльләнү', gloss: 'engage in, take up', palace: true};
 MERGE (n:Node:Word {id: 'tt:шөкер'}) SET n += {kind: 'word', lang: 'tt', text: 'шөкер', palace: false};
+MERGE (n:Node:Word {id: 'tt:шөпшә'}) SET n += {kind: 'word', lang: 'tt', text: 'шөпшә', palace: false};
 MERGE (n:Node:Word {id: 'tt:ыру'}) SET n += {kind: 'word', lang: 'tt', text: 'ыру', palace: false};
 MERGE (n:Node:Word {id: 'tt:ышану'}) SET n += {kind: 'word', lang: 'tt', text: 'ышану', palace: false};
 MERGE (n:Node:Word {id: 'tt:ышаныч'}) SET n += {kind: 'word', lang: 'tt', text: 'ышаныч', palace: false};
@@ -4820,6 +4890,7 @@ MERGE (n:Node:Word {id: 'tt:ялгыз'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:ялгыш'}) SET n += {kind: 'word', lang: 'tt', text: 'ялгыш', gloss: 'false, wrong', palace: true};
 MERGE (n:Node:Word {id: 'tt:ялкау'}) SET n += {kind: 'word', lang: 'tt', text: 'ялкау', gloss: 'lazy', palace: true};
 MERGE (n:Node:Word {id: 'tt:яман'}) SET n += {kind: 'word', lang: 'tt', text: 'яман', gloss: 'bad', palace: true};
+MERGE (n:Node:Word {id: 'tt:яндыру тыела'}) SET n += {kind: 'word', lang: 'tt', text: 'яндыру тыела', palace: false};
 MERGE (n:Node:Word {id: 'tt:яр'}) SET n += {kind: 'word', lang: 'tt', text: 'яр', gloss: 'shore', palace: true};
 MERGE (n:Node:Word {id: 'tt:яра'}) SET n += {kind: 'word', lang: 'tt', text: 'яра', gloss: 'wound', palace: true};
 MERGE (n:Node:Word {id: 'tt:ярату'}) SET n += {kind: 'word', lang: 'tt', text: 'ярату', gloss: 'love', palace: true};
@@ -4860,6 +4931,7 @@ MERGE (n:Node:Word {id: 'tt:җиләк'}) SET n += {kind: 'word', lang: 'tt', te
 MERGE (n:Node:Word {id: 'tt:җиләк-җимеш'}) SET n += {kind: 'word', lang: 'tt', text: 'җиләк-җимеш', gloss: 'fruit (collective), berries', palace: true};
 MERGE (n:Node:Word {id: 'tt:җимеш'}) SET n += {kind: 'word', lang: 'tt', text: 'җимеш', gloss: 'fruit', palace: true};
 MERGE (n:Node:Word {id: 'tt:җир'}) SET n += {kind: 'word', lang: 'tt', text: 'җир', palace: false};
+MERGE (n:Node:Word {id: 'tt:җирек'}) SET n += {kind: 'word', lang: 'tt', text: 'җирек', palace: false};
 MERGE (n:Node:Word {id: 'tt:җирлек'}) SET n += {kind: 'word', lang: 'tt', text: 'җирлек', palace: false};
 MERGE (n:Node:Word {id: 'tt:җирән'}) SET n += {kind: 'word', lang: 'tt', text: 'җирән', gloss: 'red-haired, ginger', palace: true};
 MERGE (n:Node:Word {id: 'tt:җитмеш'}) SET n += {kind: 'word', lang: 'tt', text: 'җитмеш', palace: false};
@@ -4944,13 +5016,16 @@ MERGE (n:Node:Word {id: 'tt:өт'}) SET n += {kind: 'word', lang: 'tt', text: '�
 MERGE (n:Node:Word {id: 'tt:өч'}) SET n += {kind: 'word', lang: 'tt', text: 'өч', palace: false};
 MERGE (n:Node:Word {id: 'tt:өчпочмак'}) SET n += {kind: 'word', lang: 'tt', text: 'өчпочмак', gloss: 'echpochmak, triangle pie', palace: true};
 MERGE (n:Node:Word {id: 'tt:өязе'}) SET n += {kind: 'word', lang: 'tt', text: 'өязе', palace: false};
+MATCH (a:Node {id: 'ba:август'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:автобус'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ай'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:айыу'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:алтын'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:арҡан'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ат'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ат сабышы'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ата'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:атай'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:аусы'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ахырғы'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:аш'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
@@ -4972,6 +5047,7 @@ MATCH (a:Node {id: 'ba:бар'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MER
 MATCH (a:Node {id: 'ba:барам'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:барлыҡ'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:батыр'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:батырлыҡ'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:башҡорт'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:башҡорт теле'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:башҡортостан'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
@@ -4984,9 +5060,13 @@ MATCH (a:Node {id: 'ba:биҙәк'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) M
 MATCH (a:Node {id: 'ba:болат'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:болот'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:боҙ'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:бурһыҡ'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:буш'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:буҙа'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:былбыл'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:бында'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:бысаҡ'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:быуа'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:быуат'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:бүре'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:бәйсезлек'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
@@ -5007,8 +5087,10 @@ MATCH (a:Node {id: 'ba:дүрт'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) M
 MATCH (a:Node {id: 'ba:дәүләт'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:егет'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ей'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ейән'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ел'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ер'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ерек'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ете'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:еңеү'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:завод'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
@@ -5019,7 +5101,9 @@ MATCH (a:Node {id: 'ba:ил'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:A
 MATCH (a:Node {id: 'ba:инҡилаб'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ир-ат'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:иремәл'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ирен'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:иркенлек'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:иртә'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:иртән'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ит'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:иҫке'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
@@ -5028,12 +5112,17 @@ MATCH (a:Node {id: 'ba:йола'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MER
 MATCH (a:Node {id: 'ba:йомаҡ'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йондоҙ'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йорт'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:йоҡлау'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йыл'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йылан'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йылға'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йыр'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:йырлау'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:йыртҡыс'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йәй'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:йәйғор'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йәмғиәт'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:йәнлек'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йәш'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йәшел'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:йөрәк'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
@@ -5043,11 +5132,13 @@ MATCH (a:Node {id: 'ba:кем?'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) ME
 MATCH (a:Node {id: 'ba:килә'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:кис'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:кисен'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:киске аш'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:конституция'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:күер'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:күк'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:күл'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:күрке'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:кәнфит'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:көмөш'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:көн'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:көн уртаһы'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
@@ -5058,6 +5149,7 @@ MATCH (a:Node {id: 'ba:көҙ'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MER
 MATCH (a:Node {id: 'ba:магазин'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:майҙан'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:матур'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:матурлыҡ'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:миллион'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:милләт'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:мин'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
@@ -5073,6 +5165,7 @@ MATCH (a:Node {id: 'ba:ниңә?'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) 
 MATCH (a:Node {id: 'ba:нур'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:нәҫел'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ойма'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:олон'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:осрашыу'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:оҫта'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:оҫталыҡ'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
@@ -5088,9 +5181,12 @@ MATCH (a:Node {id: 'ba:сайлау'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE 
 MATCH (a:Node {id: 'ba:салауат юлаев'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:сарыҡ'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:серле'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:серәкәй'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:сыйырсыҡ'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:сәй'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:сәскә'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:сәғәт'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:тал'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тарих'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тарихи'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тау'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
@@ -5099,6 +5195,7 @@ MATCH (a:Node {id: 'ba:театр'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a
 MATCH (a:Node {id: 'ba:тел'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:телмәр'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тереклек'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:тешләү'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тимер'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тимерсе'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тирмә'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
@@ -5109,6 +5206,7 @@ MATCH (a:Node {id: 'ba:тормош'}), (b:Node {id: 'st:bashkir:SevenGirls:7'})
 MATCH (a:Node {id: 'ba:тоҙ'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:трамвай'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:туй'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:тумыртҡа'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:туфраҡ'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:туғандар'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тыйыу'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
@@ -5119,12 +5217,15 @@ MATCH (a:Node {id: 'ba:тәрбиә'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'})
 MATCH (a:Node {id: 'ba:тәңре'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:тәүге'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:төн'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:төтәү'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:төҙөлөш'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:уй'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:уйын'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ул'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ултырыу'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:умартасы'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:унда'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:упҡын'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:урал-батыр'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:урам'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:урман'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
@@ -5171,14 +5272,18 @@ MATCH (a:Node {id: 'ba:ҡайғы'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) M
 MATCH (a:Node {id: 'ba:ҡайҙа'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡайһы?'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡала'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ҡама'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡанун'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡар'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ҡарама'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡараңғылыҡ'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ҡарлуғас'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡасан?'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡаты'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡатын'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡая'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡеүәт'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ҡондоҙ'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡорал'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡорамал'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡош'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
@@ -5190,6 +5295,7 @@ MATCH (a:Node {id: 'ba:ҡурай'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) M
 MATCH (a:Node {id: 'ba:ҡурсалау'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡурғау'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡурҡыныс'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:ҡурҡыу'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡуштау'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡымыҙ'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:ҡыш'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
@@ -5198,19 +5304,25 @@ MATCH (a:Node {id: 'ba:ҡәҙер'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) M
 MATCH (a:Node {id: 'ba:үлем'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:үлән'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:үҙгәреш'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:үҫемлек'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һай'}), (b:Node {id: 'st:bashkir:Yamantau:3'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һау бул'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һағыш'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:һағыҙаҡ'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һаҡлау'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:һикереү'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һин'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:һурпа'}), (b:Node {id: 'st:bashkir:Nugush:11'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һуң'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һый'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һыйыр'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һылыу'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һыу'}), (b:Node {id: 'st:bashkir:Shulgan-Tash:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:һыҙғырыу'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һүҙ'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һүҙлек'}), (b:Node {id: 'st:bashkir:Ufa:1'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һәйбәт'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:һәләт'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һәнәғәт'}), (b:Node {id: 'st:bashkir:Beloretsk:4'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һөйләү'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:һөйөү'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
@@ -5221,7 +5333,9 @@ MATCH (a:Node {id: 'ba:әллүк'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) M
 MATCH (a:Node {id: 'ba:әсә'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:әңгәмә'}), (b:Node {id: 'st:bashkir:TwoFountains:2'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:өй'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:өйрәнеү'}), (b:Node {id: 'st:bashkir:Sermenevo:9'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:өйрәтеү'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
+MATCH (a:Node {id: 'ba:өкө'}), (b:Node {id: 'st:bashkir:Starosubkhangulovo:10'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:өләсәй'}), (b:Node {id: 'st:bashkir:Bizhbulyak:5'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:өмөт'}), (b:Node {id: 'st:bashkir:SevenGirls:7'}) MERGE (a)-[r:AT]->(b);
 MATCH (a:Node {id: 'ba:өс'}), (b:Node {id: 'st:bashkir:ThreeShihans:3'}) MERGE (a)-[r:AT]->(b);
@@ -6904,8 +7018,11 @@ MATCH (a:Node {id: 'perch:turkish:trabzon_sumela'}), (b:Node {id: 'locus:turkish
 MATCH (a:Node {id: 'perch:turkish:troy'}), (b:Node {id: 'locus:turkish:Troy'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:Beloretsk:4'}), (b:Node {id: 'locus:bashkir:Beloretsk'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:Bizhbulyak:5'}), (b:Node {id: 'locus:bashkir:Bizhbulyak'}) MERGE (a)-[r:IN]->(b);
+MATCH (a:Node {id: 'st:bashkir:Nugush:11'}), (b:Node {id: 'locus:bashkir:Nugush'}) MERGE (a)-[r:IN]->(b);
+MATCH (a:Node {id: 'st:bashkir:Sermenevo:9'}), (b:Node {id: 'locus:bashkir:Sermenevo'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:SevenGirls:7'}), (b:Node {id: 'locus:bashkir:SevenGirls'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:Shulgan-Tash:2'}), (b:Node {id: 'locus:bashkir:Shulgan-Tash'}) MERGE (a)-[r:IN]->(b);
+MATCH (a:Node {id: 'st:bashkir:Starosubkhangulovo:10'}), (b:Node {id: 'locus:bashkir:Starosubkhangulovo'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:ThreeShihans:3'}), (b:Node {id: 'locus:bashkir:ThreeShihans'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:TwoFountains:2'}), (b:Node {id: 'locus:bashkir:TwoFountains'}) MERGE (a)-[r:IN]->(b);
 MATCH (a:Node {id: 'st:bashkir:Ufa:1'}), (b:Node {id: 'locus:bashkir:Ufa'}) MERGE (a)-[r:IN]->(b);
@@ -14660,10 +14777,13 @@ MATCH (a:Node {id: 'tt:арзан'}), (b:Node {id: 'ba:осһоҙ'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:арка'}), (b:Node {id: 'ba:арка'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:арка'}), (b:Node {id: 'ba:арҡа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:аркадаш'}), (b:Node {id: 'ba:дуҫ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:аркан'}), (b:Node {id: 'ba:арҡан'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:арпа'}), (b:Node {id: 'ba:арпа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ару'}), (b:Node {id: 'ba:арыу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:ат'}), (b:Node {id: 'ba:ат'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ата'}), (b:Node {id: 'ba:ата'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:ата'}), (b:Node {id: 'ba:атай'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:атай'}), (b:Node {id: 'ba:атай'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:аткый'}), (b:Node {id: 'ba:таяҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:атна'}), (b:Node {id: 'ba:аҙна'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:аучы'}), (b:Node {id: 'ba:аусы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14719,6 +14839,7 @@ MATCH (a:Node {id: 'tt:барлык'}), (b:Node {id: 'ba:барлыҡ'}) MERGE (
 MATCH (a:Node {id: 'tt:бармак'}), (b:Node {id: 'ba:бармаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:баскыч'}), (b:Node {id: 'ba:баҫҡыс'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:батыр'}), (b:Node {id: 'ba:батыр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:батырлык'}), (b:Node {id: 'ba:батырлыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:бау'}), (b:Node {id: 'ba:бау'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:баш'}), (b:Node {id: 'ba:баш'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:баш'}), (b:Node {id: 'ba:сусаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14762,11 +14883,15 @@ MATCH (a:Node {id: 'tt:борын'}), (b:Node {id: 'ba:танау'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:борынгы'}), (b:Node {id: 'ba:боронғо'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:борыч'}), (b:Node {id: 'ba:борос'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:борыч'}), (b:Node {id: 'ba:боросло'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:буа'}), (b:Node {id: 'ba:быуа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:буза'}), (b:Node {id: 'ba:буҙа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:буй'}), (b:Node {id: 'ba:буй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:булдыру'}), (b:Node {id: 'ba:булдырыу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:бурсык'}), (b:Node {id: 'ba:бурһыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:буш'}), (b:Node {id: 'ba:буш'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:буяу'}), (b:Node {id: 'ba:буяу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:буяу'}), (b:Node {id: 'ba:шал'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:былбыл'}), (b:Node {id: 'ba:былбыл'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:бүген'}), (b:Node {id: 'ba:бөгөн'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adv'};
 MATCH (a:Node {id: 'tt:бүлмә'}), (b:Node {id: 'ba:бүлкә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:бүлмә'}), (b:Node {id: 'ba:бүлмә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14800,6 +14925,7 @@ MATCH (a:Node {id: 'tt:гарәп'}), (b:Node {id: 'ba:ғәрәп'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:гасыр'}), (b:Node {id: 'ba:быуат'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:гасыр'}), (b:Node {id: 'ba:ғасыр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:гашыйк'}), (b:Node {id: 'ba:ғашиҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
+MATCH (a:Node {id: 'tt:гаярьлек'}), (b:Node {id: 'ba:батырлыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:герб'}), (b:Node {id: 'ba:герб'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:гимн'}), (b:Node {id: 'ba:гимн'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:гомер'}), (b:Node {id: 'ba:гомер'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14860,6 +14986,7 @@ MATCH (a:Node {id: 'tt:ер'}), (b:Node {id: 'ba:ер'}) MERGE (a)-[r:TWIN]->(b)
 MATCH (a:Node {id: 'tt:ерак'}), (b:Node {id: 'ba:алыҫ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:ерак'}), (b:Node {id: 'ba:йыраҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:ерт'}), (b:Node {id: 'ba:йорт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
+MATCH (a:Node {id: 'tt:ерткыч'}), (b:Node {id: 'ba:йыртҡыс'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ефәк'}), (b:Node {id: 'ba:ебәк'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ефәк'}), (b:Node {id: 'ba:ебәк кеүек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:жирәбә'}), (b:Node {id: 'ba:яҙмыш'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14912,6 +15039,7 @@ MATCH (a:Node {id: 'tt:ишәк'}), (b:Node {id: 'ba:ишәк'}) MERGE (a)-[r:TW
 MATCH (a:Node {id: 'tt:июль'}), (b:Node {id: 'ba:июль'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:июнь'}), (b:Node {id: 'ba:июнь'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ияк'}), (b:Node {id: 'ba:эйәк'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:иярлә'}), (b:Node {id: 'ba:иртә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
 MATCH (a:Node {id: 'tt:йокы'}), (b:Node {id: 'ba:йоҡо'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йола'}), (b:Node {id: 'ba:йола'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йолдыз'}), (b:Node {id: 'ba:йондоҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14921,6 +15049,7 @@ MATCH (a:Node {id: 'tt:йомшак'}), (b:Node {id: 'ba:йомшаҡ'}) MERGE (
 MATCH (a:Node {id: 'tt:йомырка'}), (b:Node {id: 'ba:йомортҡа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йомыш'}), (b:Node {id: 'ba:эш'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йорт'}), (b:Node {id: 'ba:йорт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:йәйгор'}), (b:Node {id: 'ba:йәйғор'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йөгән'}), (b:Node {id: 'ba:йүгән'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йөзем'}), (b:Node {id: 'ba:виноград'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:йөзем'}), (b:Node {id: 'ba:йөҙөм'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14952,6 +15081,7 @@ MATCH (a:Node {id: 'tt:калын'}), (b:Node {id: 'ba:ҡалын'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:каләм'}), (b:Node {id: 'ba:йөҙгөс'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:каләм'}), (b:Node {id: 'ba:ҡауырһын'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:каләм'}), (b:Node {id: 'ba:ҡәләм'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:кама'}), (b:Node {id: 'ba:ҡама'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кан'}), (b:Node {id: 'ba:ҡан'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:канат'}), (b:Node {id: 'ba:ҡанат'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:канун'}), (b:Node {id: 'ba:ҡанун'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -14959,6 +15089,7 @@ MATCH (a:Node {id: 'tt:капка'}), (b:Node {id: 'ba:ҡапҡа'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:кар'}), (b:Node {id: 'ba:кәр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кар'}), (b:Node {id: 'ba:ҡар'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кара'}), (b:Node {id: 'ba:ҡара'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
+MATCH (a:Node {id: 'tt:карама'}), (b:Node {id: 'ba:ҡарама'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:карау'}), (b:Node {id: 'ba:тикшереү'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:карау'}), (b:Node {id: 'ba:ҡарау'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:караңгы'}), (b:Node {id: 'ba:ҡараңғы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
@@ -14966,6 +15097,7 @@ MATCH (a:Node {id: 'tt:караңгылык'}), (b:Node {id: 'ba:ҡараңғы�
 MATCH (a:Node {id: 'tt:карбыз'}), (b:Node {id: 'ba:ҡарбуз'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:карга'}), (b:Node {id: 'ba:ала ҡарға'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
 MATCH (a:Node {id: 'tt:карга'}), (b:Node {id: 'ba:ҡарға'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:карлыгач'}), (b:Node {id: 'ba:ҡарлуғас'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кармак'}), (b:Node {id: 'ba:ҡармаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:карт'}), (b:Node {id: 'ba:ҡарт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:карчыга'}), (b:Node {id: 'ba:ҡарсыға'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15022,7 +15154,9 @@ MATCH (a:Node {id: 'tt:колак'}), (b:Node {id: 'ba:ҡолаҡ'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:колак'}), (b:Node {id: 'ba:үренде'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ком'}), (b:Node {id: 'ba:ҡом'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:команда'}), (b:Node {id: 'ba:команда'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:кондыз'}), (b:Node {id: 'ba:ҡондоҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:конституция'}), (b:Node {id: 'ba:конституция'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:конфет'}), (b:Node {id: 'ba:кәнфит'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:координацияләү'}), (b:Node {id: 'ba:көй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:корал'}), (b:Node {id: 'ba:ҡорал'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:корт'}), (b:Node {id: 'ba:ҡорт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15096,7 +15230,9 @@ MATCH (a:Node {id: 'tt:кәбестә'}), (b:Node {id: 'ba:кәбеҫтә'}) MER
 MATCH (a:Node {id: 'tt:кәгазь'}), (b:Node {id: 'ba:танытма'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кәгазь'}), (b:Node {id: 'ba:ҡағыҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кәмә'}), (b:Node {id: 'ba:кәмә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:кәнфит'}), (b:Node {id: 'ba:кәнфит'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:кәҗә'}), (b:Node {id: 'ba:кәзә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:кәүсә'}), (b:Node {id: 'ba:олон'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:көз'}), (b:Node {id: 'ba:көҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:көзге'}), (b:Node {id: 'ba:көҙгө'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:көй'}), (b:Node {id: 'ba:көй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15138,6 +15274,7 @@ MATCH (a:Node {id: 'tt:март'}), (b:Node {id: 'ba:март'}) MERGE (a)-[r:TW
 MATCH (a:Node {id: 'tt:матур'}), (b:Node {id: 'ba:зифалыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:матур'}), (b:Node {id: 'ba:матур'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:матур'}), (b:Node {id: 'ba:художестволы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
+MATCH (a:Node {id: 'tt:матурлык'}), (b:Node {id: 'ba:матурлыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:машина'}), (b:Node {id: 'ba:машина'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:маңгай'}), (b:Node {id: 'ba:маңлай'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:менү'}), (b:Node {id: 'ba:менеү'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15199,11 +15336,13 @@ MATCH (a:Node {id: 'tt:обрядность'}), (b:Node {id: 'ba:йола'}) MER
 MATCH (a:Node {id: 'tt:оек'}), (b:Node {id: 'ba:ойоҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:озын'}), (b:Node {id: 'ba:озон'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:озын'}), (b:Node {id: 'ba:оҙон'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
+MATCH (a:Node {id: 'tt:озынборын'}), (b:Node {id: 'ba:серәкәй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:октябрь'}), (b:Node {id: 'ba:октябрь'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:октябрь'}), (b:Node {id: 'ba:ҡарасай'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:он'}), (b:Node {id: 'ba:он'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:он'}), (b:Node {id: 'ba:онтаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:он'}), (b:Node {id: 'ba:порошок'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:онык'}), (b:Node {id: 'ba:ейән'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:оста'}), (b:Node {id: 'ba:оҫта'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:осталыгы'}), (b:Node {id: 'ba:оҫта'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:осталык'}), (b:Node {id: 'ba:оҫталыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15290,6 +15429,7 @@ MATCH (a:Node {id: 'tt:студент'}), (b:Node {id: 'ba:студент'}) MER
 MATCH (a:Node {id: 'tt:су'}), (b:Node {id: 'ba:һу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:су'}), (b:Node {id: 'ba:һыу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:суган'}), (b:Node {id: 'ba:һуған'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:сугышта күрсәткән батырлыгы'}), (b:Node {id: 'ba:батырлыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сукмак'}), (b:Node {id: 'ba:һуҡмаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сул'}), (b:Node {id: 'ba:һул'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:сум'}), (b:Node {id: 'ba:һум'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15298,6 +15438,7 @@ MATCH (a:Node {id: 'tt:сурәт'}), (b:Node {id: 'ba:һүрәт'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:суык'}), (b:Node {id: 'ba:һыуыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:суык'}), (b:Node {id: 'ba:һыуыҡлыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сыер'}), (b:Node {id: 'ba:һыйыр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:сыерчык'}), (b:Node {id: 'ba:сыйырсыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сызлау'}), (b:Node {id: 'ba:һыҙлау'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сый'}), (b:Node {id: 'ba:һый'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сыйдыр'}), (b:Node {id: 'ba:һыйыр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
@@ -15312,6 +15453,7 @@ MATCH (a:Node {id: 'tt:сәгать'}), (b:Node {id: 'ba:сәғәт'}) MERGE (a)
 MATCH (a:Node {id: 'tt:сәгать'}), (b:Node {id: 'ba:сәғәтлек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:сәгать'}), (b:Node {id: 'ba:часовой'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сәламәтлек'}), (b:Node {id: 'ba:сәләмәтлек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:сәләт'}), (b:Node {id: 'ba:һәләт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сәнгать'}), (b:Node {id: 'ba:сәнғәт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сәнәгать'}), (b:Node {id: 'ba:сәнәгать'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:сәнәгать'}), (b:Node {id: 'ba:сәнәғәт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15334,6 +15476,7 @@ MATCH (a:Node {id: 'tt:тавыш'}), (b:Node {id: 'ba:тауыш'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:тагын'}), (b:Node {id: 'ba:тағын'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adv'};
 MATCH (a:Node {id: 'tt:таза'}), (b:Node {id: 'ba:таҙа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:такта'}), (b:Node {id: 'ba:таҡта'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:тал'}), (b:Node {id: 'ba:тал'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:тамак'}), (b:Node {id: 'ba:тамаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:тамашачы'}), (b:Node {id: 'ba:тамашасы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:тамчы'}), (b:Node {id: 'ba:тамсы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15395,6 +15538,7 @@ MATCH (a:Node {id: 'tt:туган'}), (b:Node {id: 'ba:туған'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:тузан'}), (b:Node {id: 'ba:туҙан'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:туй'}), (b:Node {id: 'ba:байрам'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
 MATCH (a:Node {id: 'tt:туй'}), (b:Node {id: 'ba:туй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:тукран'}), (b:Node {id: 'ba:тумыртҡа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:туктау'}), (b:Node {id: 'ba:туҡтау'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:тун'}), (b:Node {id: 'ba:тун'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:туп'}), (b:Node {id: 'ba:пушка'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15453,12 +15597,14 @@ MATCH (a:Node {id: 'tt:уймак'}), (b:Node {id: 'ba:уймаҡ'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:уйнау'}), (b:Node {id: 'ba:уйнау'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:укала'}), (b:Node {id: 'ba:ҡала'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
 MATCH (a:Node {id: 'tt:уку'}), (b:Node {id: 'ba:уҡыу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:уку-укыту'}), (b:Node {id: 'ba:өйрәнеү'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:укытучы'}), (b:Node {id: 'ba:уҡытыусы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ул'}), (b:Node {id: 'ba:нул'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ул'}), (b:Node {id: 'ba:ул'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'det'};
 MATCH (a:Node {id: 'tt:умарта'}), (b:Node {id: 'ba:умарта'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:умартачы'}), (b:Node {id: 'ba:умартасы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:университет'}), (b:Node {id: 'ba:университет'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:упкын'}), (b:Node {id: 'ba:упҡын'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:урам'}), (b:Node {id: 'ba:урам'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:урман'}), (b:Node {id: 'ba:урман'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:урта'}), (b:Node {id: 'ba:урта'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
@@ -15467,6 +15613,7 @@ MATCH (a:Node {id: 'tt:урын'}), (b:Node {id: 'ba:урын'}) MERGE (a)-[r:TW
 MATCH (a:Node {id: 'tt:урындык'}), (b:Node {id: 'ba:ултырғыс'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:урындык'}), (b:Node {id: 'ba:урындыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ут'}), (b:Node {id: 'ba:ут'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:утал'}), (b:Node {id: 'ba:тал'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
 MATCH (a:Node {id: 'tt:утын'}), (b:Node {id: 'ba:утын'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:утыргыч'}), (b:Node {id: 'ba:ултырғыс'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:уфа'}), (b:Node {id: 'ba:уфа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15518,7 +15665,9 @@ MATCH (a:Node {id: 'tt:чакыру'}), (b:Node {id: 'ba:саҡырыу'}) MERGE
 MATCH (a:Node {id: 'tt:чалбар'}), (b:Node {id: 'ba:салбар'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:чана'}), (b:Node {id: 'ba:сана'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:чарык'}), (b:Node {id: 'ba:сарыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:черки'}), (b:Node {id: 'ba:серәкәй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:чибәр'}), (b:Node {id: 'ba:сибәр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
+MATCH (a:Node {id: 'tt:чибәрлек'}), (b:Node {id: 'ba:матурлыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:чик'}), (b:Node {id: 'ba:пограничник'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:чик'}), (b:Node {id: 'ba:сик'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:чик'}), (b:Node {id: 'ba:сик һаҡсыһы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'v'};
@@ -15564,6 +15713,7 @@ MATCH (a:Node {id: 'tt:шеш'}), (b:Node {id: 'ba:эренле шеш'}) MERGE 
 MATCH (a:Node {id: 'tt:шигырь'}), (b:Node {id: 'ba:шиғыр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:шикәр'}), (b:Node {id: 'ba:шәкәр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:шимбә'}), (b:Node {id: 'ba:шәмбе'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:шулпа'}), (b:Node {id: 'ba:һурпа'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:шуңа күрә'}), (b:Node {id: 'ba:шуға күрә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'cnjadv'};
 MATCH (a:Node {id: 'tt:шүлгән'}), (b:Node {id: 'ba:шүлгән'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:шәл'}), (b:Node {id: 'ba:шәл'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15573,6 +15723,7 @@ MATCH (a:Node {id: 'tt:шәп'}), (b:Node {id: 'ba:шәп'}) MERGE (a)-[r:TWIN]-
 MATCH (a:Node {id: 'tt:шәп'}), (b:Node {id: 'ba:ҡыйғыр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:шәһәр'}), (b:Node {id: 'ba:шәһәр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:шәһәр'}), (b:Node {id: 'ba:ҡала'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:шөпшә'}), (b:Node {id: 'ba:һағыҙаҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ыру'}), (b:Node {id: 'ba:ырыу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ышану'}), (b:Node {id: 'ba:ышаныу'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:эз'}), (b:Node {id: 'ba:эҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15611,6 +15762,7 @@ MATCH (a:Node {id: 'tt:юлдаш'}), (b:Node {id: 'ba:юлдаш'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:юрга'}), (b:Node {id: 'ba:юрға'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:юрган'}), (b:Node {id: 'ba:юрған'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ютәл'}), (b:Node {id: 'ba:йүтәл'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:ябалак'}), (b:Node {id: 'ba:өкө'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:ябык'}), (b:Node {id: 'ba:ябыҡ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:яз'}), (b:Node {id: 'ba:яҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:язгы'}), (b:Node {id: 'ba:яҙғы'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
@@ -15630,6 +15782,7 @@ MATCH (a:Node {id: 'tt:ялгыш'}), (b:Node {id: 'ba:ялғыш'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:ялгыш'}), (b:Node {id: 'ba:яңылыш'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:ялкау'}), (b:Node {id: 'ba:ялҡау'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:яман'}), (b:Node {id: 'ba:яман'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
+MATCH (a:Node {id: 'tt:яндыру тыела'}), (b:Node {id: 'ba:үҫемлек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:яр'}), (b:Node {id: 'ba:яр'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:яра'}), (b:Node {id: 'ba:йәрә'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:яра'}), (b:Node {id: 'ba:яра'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15675,6 +15828,7 @@ MATCH (a:Node {id: 'tt:җиләк'}), (b:Node {id: 'ba:еләкле'}) MERGE (a)
 MATCH (a:Node {id: 'tt:җиләк-җимеш'}), (b:Node {id: 'ba:еләк-емеш-еләк'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:җимеш'}), (b:Node {id: 'ba:емеш'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:җир'}), (b:Node {id: 'ba:ер'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:җирек'}), (b:Node {id: 'ba:ерек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:җирән'}), (b:Node {id: 'ba:ерән'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:җитәкче'}), (b:Node {id: 'ba:етәксе'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:җиң'}), (b:Node {id: 'ba:ең'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
@@ -15692,6 +15846,7 @@ MATCH (a:Node {id: 'tt:җырчы'}), (b:Node {id: 'ba:йырсы'}) MERGE (a)-[
 MATCH (a:Node {id: 'tt:җәй'}), (b:Node {id: 'ba:йәй'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:җәйге'}), (b:Node {id: 'ba:йәйге'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'adj'};
 MATCH (a:Node {id: 'tt:җәмгыять'}), (b:Node {id: 'ba:йәмғиәт'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
+MATCH (a:Node {id: 'tt:җәнлек'}), (b:Node {id: 'ba:йәнлек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:җәнлек'}), (b:Node {id: 'ba:кейек'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:үгез'}), (b:Node {id: 'ba:боға'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};
 MATCH (a:Node {id: 'tt:үгез'}), (b:Node {id: 'ba:үгеҙ'}) MERGE (a)-[r:TWIN]->(b) SET r += {source: 'Apertium', verified: false, pos: 'n'};

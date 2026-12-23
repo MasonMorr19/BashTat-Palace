@@ -19,6 +19,8 @@ SENSES = {
     "ҡатын": "wife", "йәш": "age", "ҡайғы": "grief",
 }
 SOURCES = ("smol", "wiktionary")
+NEW = Path(__file__).with_name("bashkir_new_stations.json")  # stations written here, not imported
+BANKS = (ROOT / "app/data/russian/bank.tsv", ROOT / "palaces/russian/words.tsv")
 CARDS = Path(__file__).with_name("bashkir_station_cards.tsv")
 BOOKS = {"A": "Bashkir–Russian 2018", "B": "Bashkir–Russian 2017",
          "C": "Bashkir–Russian 2015", "D": "Bashkir–Russian 1958"}
@@ -101,7 +103,37 @@ def build():
     missing = (SENSES.keys() | {card[0] for card in cards.values()}) - known
     if missing:
         raise ValueError(f"Missing station assignments: {sorted(missing)}")
+    add_new_stations(words, loci, known)
     return words, loci
+
+
+def add_new_stations(words, loci, known):
+    """Append the stations in bashkir_new_stations.json; each word must be in a cross-checked bank."""
+    new = read(NEW)
+    bank = {}
+    for path in BANKS:
+        with path.open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                bank.setdefault(row["bashkir"], row)
+    for name, item in new["loci"].items():
+        if name in loci or len(set(item["sources"])) < 2:
+            raise ValueError(f"{name}: already a locus, or fewer than two sources")
+        locus = loci[name] = item["locus"]
+        for station in locus["stations"]:
+            for word in station["words"]:
+                if word in known:
+                    raise ValueError(f"{word}: already in the Bashkort palace")
+                if word not in bank:
+                    raise ValueError(f"{word}: not in the cross-checked word bank")
+                words.append({
+                    "id": "ba_" + word, "bashkir": word, "english": new["words"][word],
+                    "ipa": "", "russian": bank[word]["russian"], "pos": bank[word].get("pos", ""),
+                    "memory_palace": {"locus": name, "bird": locus["bird"],
+                                      "station": station["number"], "mnemonic": ""},
+                    "cultural_context": {"ocm_codes": [], "significance": "",
+                                         "sources": ["BashTat cross-checked word bank (Wiktionary, Apertium)"]},
+                })
+                known.add(word)
 
 
 if __name__ == "__main__":
