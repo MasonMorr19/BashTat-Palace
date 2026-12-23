@@ -10977,5 +10977,887 @@
         "Bashkir–Russian 2017, PDF p. 26"
       ]
     }
+  },
+  {
+    "id": "ba_иртә",
+    "bashkir": "иртә",
+    "english": "morning",
+    "ipa": "",
+    "russian": "утро",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_матурлыҡ",
+    "bashkir": "матурлыҡ",
+    "english": "beauty",
+    "ipa": "",
+    "russian": "красота",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_атай",
+    "bashkir": "атай",
+    "english": "father",
+    "ipa": "",
+    "russian": "отец",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ейән",
+    "bashkir": "ейән",
+    "english": "grandson",
+    "ipa": "",
+    "russian": "внук",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_үҫемлек",
+    "bashkir": "үҫемлек",
+    "english": "plant",
+    "ipa": "",
+    "russian": "растение",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_буш",
+    "bashkir": "буш",
+    "english": "empty, hollow",
+    "ipa": "",
+    "russian": "пустой",
+    "pos": "adj",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_өйрәнеү",
+    "bashkir": "өйрәнеү",
+    "english": "learning",
+    "ipa": "",
+    "russian": "учение",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_һәләт",
+    "bashkir": "һәләт",
+    "english": "ability, talent",
+    "ipa": "",
+    "russian": "способность",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ирен",
+    "bashkir": "ирен",
+    "english": "lip",
+    "ipa": "",
+    "russian": "губа",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_сыйырсыҡ",
+    "bashkir": "сыйырсыҡ",
+    "english": "starling",
+    "ipa": "",
+    "russian": "скворец",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_һыҙғырыу",
+    "bashkir": "һыҙғырыу",
+    "english": "to whistle",
+    "ipa": "",
+    "russian": "свистеть",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_былбыл",
+    "bashkir": "былбыл",
+    "english": "nightingale",
+    "ipa": "",
+    "russian": "соловей",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_йырлау",
+    "bashkir": "йырлау",
+    "english": "to sing",
+    "ipa": "",
+    "russian": "петь",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_батырлыҡ",
+    "bashkir": "батырлыҡ",
+    "english": "courage",
+    "ipa": "",
+    "russian": "мужество",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Sermenevo",
+      "bird": "Ringdove",
+      "station": 9,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_йәнлек",
+    "bashkir": "йәнлек",
+    "english": "beast, wild animal",
+    "ipa": "",
+    "russian": "животное",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_йыртҡыс",
+    "bashkir": "йыртҡыс",
+    "english": "predator",
+    "ipa": "",
+    "russian": "хищник",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ҡарама",
+    "bashkir": "ҡарама",
+    "english": "elm",
+    "ipa": "",
+    "russian": "вяз",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ерек",
+    "bashkir": "ерек",
+    "english": "alder",
+    "ipa": "",
+    "russian": "ольха",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_бурһыҡ",
+    "bashkir": "бурһыҡ",
+    "english": "badger",
+    "ipa": "",
+    "russian": "барсук",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ҡурҡыу",
+    "bashkir": "ҡурҡыу",
+    "english": "fear",
+    "ipa": "",
+    "russian": "страх",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_олон",
+    "bashkir": "олон",
+    "english": "tree trunk",
+    "ipa": "",
+    "russian": "ствол",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_арҡан",
+    "bashkir": "арҡан",
+    "english": "rope",
+    "ipa": "",
+    "russian": "верёвка",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_һағыҙаҡ",
+    "bashkir": "һағыҙаҡ",
+    "english": "wasp",
+    "ipa": "",
+    "russian": "оса",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_тешләү",
+    "bashkir": "тешләү",
+    "english": "to bite",
+    "ipa": "",
+    "russian": "кусать",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_тумыртҡа",
+    "bashkir": "тумыртҡа",
+    "english": "woodpecker",
+    "ipa": "",
+    "russian": "дятел",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_өкө",
+    "bashkir": "өкө",
+    "english": "owl",
+    "ipa": "",
+    "russian": "сова",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_төтәү",
+    "bashkir": "төтәү",
+    "english": "to give off smoke",
+    "ipa": "",
+    "russian": "чадить",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_кәнфит",
+    "bashkir": "кәнфит",
+    "english": "sweet, candy",
+    "ipa": "",
+    "russian": "конфета",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Starosubkhangulovo",
+      "bird": "Crow",
+      "station": 10,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_быуа",
+    "bashkir": "быуа",
+    "english": "dam",
+    "ipa": "",
+    "russian": "дамба",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_упҡын",
+    "bashkir": "упҡын",
+    "english": "whirlpool, abyss",
+    "ipa": "",
+    "russian": "водоворот",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_август",
+    "bashkir": "август",
+    "english": "August",
+    "ipa": "",
+    "russian": "август",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_тал",
+    "bashkir": "тал",
+    "english": "willow",
+    "ipa": "",
+    "russian": "ива",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_һикереү",
+    "bashkir": "һикереү",
+    "english": "to jump",
+    "ipa": "",
+    "russian": "подпрыгивать",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ҡондоҙ",
+    "bashkir": "ҡондоҙ",
+    "english": "beaver",
+    "ipa": "",
+    "russian": "бобр",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_һурпа",
+    "bashkir": "һурпа",
+    "english": "soup, broth",
+    "ipa": "",
+    "russian": "суп",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_киске аш",
+    "bashkir": "киске аш",
+    "english": "supper",
+    "ipa": "",
+    "russian": "ужин",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_серәкәй",
+    "bashkir": "серәкәй",
+    "english": "mosquito, gnat",
+    "ipa": "",
+    "russian": "комар",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ҡама",
+    "bashkir": "ҡама",
+    "english": "otter",
+    "ipa": "",
+    "russian": "выдра",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ҡарлуғас",
+    "bashkir": "ҡарлуғас",
+    "english": "swallow (the bird)",
+    "ipa": "",
+    "russian": "ласточка",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_ултырыу",
+    "bashkir": "ултырыу",
+    "english": "to sit",
+    "ipa": "",
+    "russian": "сидеть",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_йәйғор",
+    "bashkir": "йәйғор",
+    "english": "rainbow",
+    "ipa": "",
+    "russian": "радуга",
+    "pos": "noun",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
+  },
+  {
+    "id": "ba_йоҡлау",
+    "bashkir": "йоҡлау",
+    "english": "to sleep",
+    "ipa": "",
+    "russian": "спать",
+    "pos": "verb",
+    "memory_palace": {
+      "locus": "Nugush",
+      "bird": "Ringdove",
+      "station": 11,
+      "mnemonic": ""
+    },
+    "cultural_context": {
+      "ocm_codes": [],
+      "significance": "",
+      "sources": [
+        "BashTat cross-checked word bank (Wiktionary, Apertium)"
+      ]
+    }
   }
 ]

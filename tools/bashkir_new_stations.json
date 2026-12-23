@@ -1,0 +1,181 @@
+{
+ "about": "New Bashkort stations written for BashTat (the imported eight stay untouched in palaces/bashkir). tools/build_bashkir_mind.py adds them to loci.json and words.json. Every word must be in the cross-checked bank (app/data/russian/bank.tsv) or palaces/russian/words.tsv. The walks are imagined; the place facts carry two sources each.",
+ "loci": {
+  "Sermenevo": {
+   "locus": {
+    "id": "locus_sermenevo",
+    "name": "Sermenevo",
+    "display_name": "Сермән – The Morning Meadow",
+    "bird": "Ringdove",
+    "symbol": "🎶",
+    "description": {
+     "short": "A mountain village south-west of Beloretsk.",
+     "long": "Сермән (Sermenevo) is a village in Beloretsk District, in the southern Urals. In this imagined walk a boy finds a hollow stem in the meadow, and his family teaches him to make it sing. The kurai, the Bashkir flute, begins the same way: as a plant.",
+     "ibn_arabi_connection": ""
+    },
+    "stations": [
+     {
+      "id": "station_sermenevo_1",
+      "number": 9,
+      "name": "Morning Meadow",
+      "display_name": "Morning Meadow – Where a Hollow Stem Learns to Sing",
+      "words": [
+       "иртә",
+       "матурлыҡ",
+       "атай",
+       "ейән",
+       "үҫемлек",
+       "буш",
+       "өйрәнеү",
+       "һәләт",
+       "ирен",
+       "сыйырсыҡ",
+       "һыҙғырыу",
+       "былбыл",
+       "йырлау",
+       "батырлыҡ"
+      ],
+      "opening_meditation": "Early morning (иртә), and the whole valley is beauty (матурлыҡ). A father (атай) opens the meadow gate for the little grandson (ейән). The boy picks a tall plant (үҫемлек). It is empty (буш) inside. 'Good,' says the old man. 'Only an empty stem has room for a song.'",
+      "closing_meditation": "First there was only breath on the lip (ирен), then a whistle (һыҙғырыу), and the nightingale (былбыл) answered. It takes courage (батырлыҡ) to sing (йырлау) in front of others. The valley listens. Тыныслыҡ: peace."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sermenevo",
+    "https://www.culture.ru/live/streaming-platform/42458/modelnaya-biblioteka-im-yanybaya-khammatova-s-sermenevo"
+   ]
+  },
+  "Starosubkhangulovo": {
+   "locus": {
+    "id": "locus_starosubkhangulovo",
+    "name": "Starosubkhangulovo",
+    "display_name": "Иҫке Собханғол – The Honey Tree",
+    "bird": "Crow",
+    "symbol": "🐝",
+    "description": {
+     "short": "The centre of Burzyan District, in the land of wild-hive honey.",
+     "long": "Иҫке Собханғол (Starosubkhangulovo) is the centre of Burzyan District, near the Shulgan-Tash reserve. People here still keep bees the old way, in hollows cut high in living trees. In this imagined walk you climb to one of those hives.",
+     "ibn_arabi_connection": ""
+    },
+    "stations": [
+     {
+      "id": "station_starosubkhangulovo_1",
+      "number": 10,
+      "name": "Honey Tree",
+      "display_name": "Honey Tree – Where the Forest Keeps Its Sweetness",
+      "words": [
+       "йәнлек",
+       "йыртҡыс",
+       "ҡарама",
+       "ерек",
+       "бурһыҡ",
+       "ҡурҡыу",
+       "олон",
+       "арҡан",
+       "һағыҙаҡ",
+       "тешләү",
+       "тумыртҡа",
+       "өкө",
+       "төтәү",
+       "кәнфит"
+      ],
+      "opening_meditation": "The forest is awake before you are. Somewhere a wild animal (йәнлек) moves, perhaps a predator (йыртҡыс). You pass the elm (ҡарама) and the alder (ерек). A badger (бурһыҡ) looks up, and for a moment you both feel fear (ҡурҡыу). Then a trunk (олон), and a rope (арҡан). It is time to climb.",
+      "closing_meditation": "The woodpecker (тумыртҡа) stops, the owl (өкө) blinks. A little smoke rises (төтәү), the hive grows calm, and what you carry down is sweeter than any candy (кәнфит). Take only a share and leave the rest for the bees. Тыныслыҡ: peace."
+     }
+    ]
+   },
+   "sources": [
+    "https://ru.ruwiki.ru/wiki/Старосубхангулово",
+    "https://en.wikipedia.org/wiki/Shulgan-Tash_Nature_Reserve"
+   ]
+  },
+  "Nugush": {
+   "locus": {
+    "id": "locus_nugush",
+    "name": "Nugush",
+    "display_name": "Нөгөш – The August Shore",
+    "bird": "Ringdove",
+    "symbol": "🌈",
+    "description": {
+     "short": "A mountain river and its reservoir in Meleuz District.",
+     "long": "Нөгөш (Nugush) is a right tributary of the Ağiҙel. In Meleuz District its water is held in a long man-made lake among the hills, where people come to rest. In this imagined walk you spend one August day on the shore.",
+     "ibn_arabi_connection": ""
+    },
+    "stations": [
+     {
+      "id": "station_nugush_1",
+      "number": 11,
+      "name": "August Shore",
+      "display_name": "August Shore – Where the River Rests",
+      "words": [
+       "быуа",
+       "упҡын",
+       "август",
+       "тал",
+       "һикереү",
+       "ҡондоҙ",
+       "һурпа",
+       "киске аш",
+       "серәкәй",
+       "ҡама",
+       "ҡарлуғас",
+       "ултырыу",
+       "йәйғор",
+       "йоҡлау"
+      ],
+      "opening_meditation": "At the dam (быуа) the water turns in a whirlpool (упҡын), then lies down to rest. It is August (август), and a willow (тал) holds the path open. Something jumps (һикереү): a beaver (ҡондоҙ)! On the fire there is broth (һурпа), and it is almost time for supper (киске аш).",
+      "closing_meditation": "The mosquito (серәкәй) has had its supper too. A swallow (ҡарлуғас) sits (ултырыу) for once. After the rain a rainbow (йәйғор) stands on the water, and everyone can sleep (йоҡлау). Тыныслыҡ: peace."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nugush_(river)",
+    "https://tonkosti.ru/Нугушское_водохранилище"
+   ]
+  }
+ },
+ "words": {
+  "иртә": "morning",
+  "матурлыҡ": "beauty",
+  "атай": "father",
+  "ейән": "grandson",
+  "үҫемлек": "plant",
+  "буш": "empty, hollow",
+  "өйрәнеү": "learning",
+  "һәләт": "ability, talent",
+  "ирен": "lip",
+  "сыйырсыҡ": "starling",
+  "һыҙғырыу": "to whistle",
+  "былбыл": "nightingale",
+  "йырлау": "to sing",
+  "батырлыҡ": "courage",
+  "йәнлек": "beast, wild animal",
+  "йыртҡыс": "predator",
+  "ҡарама": "elm",
+  "ерек": "alder",
+  "бурһыҡ": "badger",
+  "ҡурҡыу": "fear",
+  "олон": "tree trunk",
+  "арҡан": "rope",
+  "һағыҙаҡ": "wasp",
+  "тешләү": "to bite",
+  "тумыртҡа": "woodpecker",
+  "өкө": "owl",
+  "төтәү": "to give off smoke",
+  "кәнфит": "sweet, candy",
+  "быуа": "dam",
+  "упҡын": "whirlpool, abyss",
+  "август": "August",
+  "тал": "willow",
+  "һикереү": "to jump",
+  "ҡондоҙ": "beaver",
+  "һурпа": "soup, broth",
+  "киске аш": "supper",
+  "серәкәй": "mosquito, gnat",
+  "ҡама": "otter",
+  "ҡарлуғас": "swallow (the bird)",
+  "ултырыу": "to sit",
+  "йәйғор": "rainbow",
+  "йоҡлау": "to sleep"
+ }
+}
