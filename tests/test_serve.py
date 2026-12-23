@@ -34,6 +34,10 @@ class PicturesTest(unittest.TestCase):
 
 
 class ServeTest(unittest.TestCase):
+    def test_every_palace_can_save_its_pictures(self):
+        for palace in ("bashkir", "tatar", "turkish", "russian"):
+            self.assertTrue(serve.PID.fullmatch(f"{palace}-book_roadside-path"), palace)
+
     def test_page_data_and_a_clip(self):
         port = serve.free_port(8650)
         proc = subprocess.Popen([sys.executable, str(ROOT / "tools" / "serve.py"), "--port", str(port), "--no-browser"],

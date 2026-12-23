@@ -33,6 +33,20 @@ class BookCompanions(unittest.TestCase):
                  for s in x["stations"] for r in s["rooms"] for w in r["words"]}
         self.assertEqual({r["russian"] for r in self.rows}, books)
 
+    def test_book_cards_carry_their_partners_and_recordings(self):
+        import sys
+        sys.path.insert(0, str(RUSSIAN.parent.parent / "tools"))
+        import build_explorer as bx
+        text = (RUSSIAN.parent.parent / "explorer" / "data.js").read_text(encoding="utf-8")
+        data = json.loads(text.split("=", 1)[1].rstrip(";\n"))
+        cards = {x["w"]: x["peers"] for p in data["palaces"] if p["id"] == "russian" for w in p["wings"]
+                 for s in w["stations"] for x in s["words"] if "peers" in x}
+        for r in self.rows:
+            want = [r[o] for o in ("bashkir", "tatar", "turkish") if r[o]]
+            self.assertEqual([q[1] for q in cards[r["russian"]]], want)
+            for lang, term, clip, _ in cards[r["russian"]]:
+                self.assertEqual(clip, bx.clip_key(term), (lang, term))
+
 
 if __name__ == "__main__":
     unittest.main()

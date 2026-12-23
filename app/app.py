@@ -33,6 +33,14 @@ from build_explorer import beats, inline_page as explorer_page, map_page, study_
 import nature_walk  # noqa: E402
 import station_rooms  # noqa: E402
 
+
+def partner_line(word):
+    """The same word in the other Minds, for the Russian book stations (° = one source so far)."""
+    row = nature_walk.companions().get(word["bashkir"]) if current_palace() == "russian" else None
+    names = {"bashkir": "Bashkir", "tatar": "Tatar", "turkish": "Turkish"}
+    found = [f"{names[o]}: {row[o]}{'' if nature_walk.sure(row, o) else '°'}" for o in names if row and row[o]]
+    return f'<div class="partners">{" · ".join(found)}</div>' if found else ""
+
 # --- Audio Setup with Retry Logic ---
 try:
     from gtts import gTTS
@@ -1273,6 +1281,7 @@ if "Palace" in selected_page:
                                 <span class="ipa-text">{"" if current_palace() == "russian" and word.get("ipa") else beats(word['bashkir'])} {word.get('ipa', '')}</span>
                                 <div class="english-text">{word['english']}</div>
                                 <span class="russian-text">🇷🇺 {word.get('russian', '')}</span>
+                                {partner_line(word)}
                             </div>
                             '''
                             st.markdown(card_html, unsafe_allow_html=True)

@@ -60,11 +60,11 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Different words in the walks | 616 | 906 | 1,038 | 539 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
 | Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
-| Voice clips | 9,411 | 25,576 | 60,280 | 882 |
+| Voice clips | 9,441 | 25,619 | 60,296 | 882 |
 | Pictures | 221 | 502 | 705 | 298 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,149 voice clips and 1,726 pictures.
+**BashTat Net:** 10,348 nodes, 16,749 links. **All together:** 96,238 voice clips and 1,726 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -232,6 +232,8 @@ The newest Mind. It has two loci of its own, the three shared walks, its own dic
 
 - 📚 **Книжная полка (The Bookshelf):** nine stations for science-fiction books by Arkady and Boris Strugatsky and A. Poleshchuk, from *Пикник на обочине* to *Тайна Гомера*.
 - 🌸 **Чеховский сад (Chekhov's Garden):** nine stations for Chekhov's stories, from *Студент* to *Три года*.
+
+Under each book word the card shows its Bashkir, Tatar and Turkish partners, with ▶ to hear them; ° means one source so far ([list and sources](palaces/russian/book_companions.tsv)). 30 of the 252 words have no partner yet.
 
 Each station has a short story in Russian and English, seven Perches and fourteen upper-level words with their stress marks. **One example:** at *Пикник на обочине*, the Path room shows a hand throwing a metal nut with a white ribbon over tall grass, to see if the way is safe. Two words live in it: **га́йка** (nut) and **осторо́жность** (caution). The last room always ends on something hopeful. The stories, scenes and word lists are our own, with no text from the books and no endings given away. Edit the master file `palaces/russian/books.json`, then run `python tools/build_russian_loci.py`.
 
