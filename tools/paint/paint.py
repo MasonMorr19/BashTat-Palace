@@ -3,8 +3,8 @@
     python tools/paint/paint.py          # or double-click paint.bat; opens http://127.0.0.1:8766
 
 Two painters (pick one per picture in the page):
-  💻 this PC   stabilityai/sd-turbo on the processor (already in your Hugging Face cache; ~20-60 s
-               a picture at 512 px; offline). Licence: Stability AI community licence, non-commercial.
+  💻 this PC   stabilityai/sd-turbo (already in your Hugging Face cache; offline), on the NVIDIA
+               graphics card when there is one, else on the processor (~20-60 s a picture at 512 px). Licence: Stability AI community licence, non-commercial.
   ☁️ online    black-forest-labs/FLUX.1-schnell, the official Space on Hugging Face ZeroGPU, with YOUR
                Hugging Face login (free accounts get a few GPU minutes a day). Much better pictures
                (Apache-2.0 model), needs the internet; the prompt is sent to that Space.
@@ -51,11 +51,23 @@ def write_index(palace: str, idx: dict):
                                                 encoding="utf-8")
 
 
+def local_device(torch) -> str:
+    """"cuda" when this PC has an NVIDIA card PyTorch can use, else "cpu". BASHTAT_PAINT_DEVICE=cpu|cuda forces one."""
+    want = os.environ.get("BASHTAT_PAINT_DEVICE", "").strip().lower()
+    if want not in ("", "cpu", "cuda"):
+        raise ValueError(f"BASHTAT_PAINT_DEVICE must be cpu or cuda, not {want!r}")
+    if want == "cuda" and not torch.cuda.is_available():
+        raise RuntimeError("BASHTAT_PAINT_DEVICE=cuda, but PyTorch finds no NVIDIA card on this PC.")
+    return want or ("cuda" if torch.cuda.is_available() else "cpu")
+
+
 def load_local():
     import torch
     from diffusers import AutoPipelineForText2Image
     torch.set_num_threads(max(1, min(int(os.environ.get("BASHTAT_PAINT_THREADS", os.cpu_count() or 1)), os.cpu_count() or 1)))
-    pipe = AutoPipelineForText2Image.from_pretrained(LOCAL, torch_dtype=torch.float32).to("cpu")
+    dev = local_device(torch)
+    print(f"Painting on {'the graphics card: ' + torch.cuda.get_device_name(0) if dev == 'cuda' else 'the processor'}")
+    pipe = AutoPipelineForText2Image.from_pretrained(LOCAL, torch_dtype=torch.float16 if dev == "cuda" else torch.float32).to(dev)
     pipe.set_progress_bar_config(disable=True)
 
     def make(prompt, negative, seed, steps=1, on_step=None):
@@ -66,7 +78,7 @@ def load_local():
                 try:  # decode a small preview of this step so the page can show the picture improving
                     with torch.no_grad():
                         lat = k["latents"] / p.vae.config.scaling_factor
-                        im = p.vae.decode(lat).sample[0].clamp(-1, 1).add(1).div(2).permute(1, 2, 0).numpy()
+                        im = p.vae.decode(lat).sample[0].clamp(-1, 1).add(1).div(2).permute(1, 2, 0).float().cpu().numpy()
                     from PIL import Image
                     on_step(i + 1, steps, Image.fromarray((im * 255).astype("uint8")))
                 except Exception:
