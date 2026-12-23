@@ -121,6 +121,8 @@ def loci_palace(pid, title, native, data, audio):
                 "id": s["id"], "title": s.get("display_name") or s.get("name", ""),
                 "intro": s.get("opening_meditation", ""), "outro": s.get("closing_meditation", ""),
                 "words": mine,
+                **({"story": {**s["story"], "clip": clip_key(s["story"]["tt"])
+                              if clip_key(s["story"]["tt"]) in clips else ""}} if s.get("story") else {}),
                 "more": [{"w": x, "beats": beats(x), "clip": clip_key(x) if clip_key(x) in clips else ""}
                          for x in listed],
             })
@@ -455,8 +457,12 @@ def read_opt(path):
 def add_nature(palaces, clips):
     """Share the same visual route while keeping progress unique to each language."""
     words, places = nature_walk.load()
-    palaces.append({"id": "russian", "name": "Russian palace", "native": "Русский",
-                    "clipBase": CLIP_INDEX["russian"], "wings": []})
+    own = loci_palace("russian", "Russian palace", "Русский", "app/data/russian/", CLIP_INDEX["russian"])
+    for w in own["wings"]:           # Russian needs no syllable beats: the stressed spelling is on the card
+        for s in w["stations"]:
+            for x in s["words"]:
+                x["beats"], x["ipa"] = x["ipa"], ""
+    palaces.append(own)
     for palace in palaces:
         lang = palace["id"]
         wings = {}
@@ -486,14 +492,14 @@ def add_nature(palaces, clips):
 
 def build():
     palaces = [bashkir(), tatar(), turkish()]
+    clips = {p: clip_map(p) for p in CLIP_INDEX}
+    nature = add_nature(palaces, clips)
     for p in palaces:  # seven pictures at a station, two of its words each (tools/station_rooms.py)
         seven = station_rooms.load(p["id"])
         for w in p["wings"]:
             for s in w["stations"]:
                 if s["id"] in seven:
                     s["rooms"] = [{"zoom": r["zoom"], "words": r["words"]} for r in seven[s["id"]]]
-    clips = {p: clip_map(p) for p in CLIP_INDEX}
-    nature = add_nature(palaces, clips)
     data = {"app": "BashTat", "raw": RAW, "palaces": palaces, "verblab": verblab(), "tv": tv(), "media": media(), "rooms": rooms(), "pics": pics(),
             "places": places(), "clips": clips, "nature": nature,
             "comparisons": nature_walk.comparisons(),

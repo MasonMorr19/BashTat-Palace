@@ -1,0 +1,528 @@
+{
+ "bookshelf": {
+  "id": "bookshelf",
+  "display_name": "Книжная полка · The Bookshelf",
+  "symbol": "📚",
+  "bird": "",
+  "description": {
+   "short": "Nine stations for science-fiction books by the Strugatsky brothers and A. Poleshchuk. Our own short retellings; no text from the books."
+  },
+  "stations": [
+   {
+    "id": "book_roadside",
+    "number": 1,
+    "name": "Roadside Picnic",
+    "display_name": "Пикник на обочине · Roadside Picnic",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "Когда-то здесь остановились гости с далёких звёзд и сразу уехали. После них остались странные вещи и опасная пустая земля. По ночам туда ходят люди, которым нужны деньги, надежда или чудо.",
+     "en": "Once, guests from distant stars stopped here and left at once. They left behind strange things and a dangerous empty land. At night people go there who need money, hope or a miracle."
+    },
+    "scene": "a checked picnic blanket and a basket left on the grass beside an empty country road at sunset",
+    "words": [
+     "пустырь",
+     "заброшенный",
+     "граница",
+     "пропуск",
+     "гайка",
+     "осторожность",
+     "ужин",
+     "забота",
+     "находка",
+     "загадка",
+     "паутина",
+     "опасность",
+     "совесть",
+     "желание"
+    ]
+   },
+   {
+    "id": "book_god",
+    "number": 2,
+    "name": "Hard to Be a God",
+    "display_name": "Трудно быть богом · Hard to Be a God",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "На далёкой планете ещё идут Средние века. Среди рыцарей и монахов тайно живёт человек с Земли. Он всё видит, но ему нельзя вмешиваться, и это самое трудное.",
+     "en": "On a distant planet it is still the Middle Ages. Among knights and monks a person from Earth lives in secret. They see everything but must not interfere, and that is the hardest part."
+    },
+    "scene": "a medieval stone town at dusk, a lonely rider in a dark cloak on a muddy road",
+    "words": [
+     "крепость",
+     "черепица",
+     "стража",
+     "факел",
+     "плащ",
+     "седло",
+     "милосердие",
+     "лекарь",
+     "рукопись",
+     "чернила",
+     "невежество",
+     "шёпот",
+     "терпение",
+     "милость"
+    ]
+   },
+   {
+    "id": "book_monday",
+    "number": 3,
+    "name": "Monday Begins on Saturday",
+    "display_name": "Понедельник начинается в субботу · Monday Begins on Saturday",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "Молодой программист едет на север и попадает в институт, где изучают волшебство. Там говорит щука, исчезает диван, а люди работают даже в праздник. Им просто интересно.",
+     "en": "A young programmer travels north and ends up in an institute where magic is studied. There a pike talks, a sofa disappears, and people work even on a holiday. They are simply curious."
+    },
+    "scene": "an old wooden house on chicken legs beside a modern research institute, snow, night, lit windows",
+    "words": [
+     "учреждение",
+     "сугроб",
+     "вывеска",
+     "посетитель",
+     "коридор",
+     "заклинание",
+     "любопытство",
+     "сотрудник",
+     "щука",
+     "колодец",
+     "попугай",
+     "повторять",
+     "праздник",
+     "увлечение"
+    ]
+   },
+   {
+    "id": "book_doomed",
+    "number": 4,
+    "name": "The Doomed City",
+    "display_name": "Град обреченный · The Doomed City",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "В этом городе живут люди из разных стран и разных лет. Солнце там включают утром и выключают вечером. Никто не знает, зачем они здесь; им сказали только одно слово: «эксперимент».",
+     "en": "In this city live people from different countries and different years. The sun there is switched on in the morning and off in the evening. Nobody knows why they are here; they were told only one word: \"experiment\"."
+    },
+    "scene": "a long narrow city between a huge yellow wall and a blue abyss, bright round sun like a lamp",
+    "words": [
+     "пропасть",
+     "стена",
+     "выключатель",
+     "рассвет",
+     "мусор",
+     "грузовик",
+     "наставник",
+     "сомнение",
+     "печатная машинка",
+     "должность",
+     "стая",
+     "переполох",
+     "пустыня",
+     "смысл"
+    ]
+   },
+   {
+    "id": "book_swans",
+    "number": 5,
+    "name": "Lame Fate and Ugly Swans",
+    "display_name": "Хромая судьба и Гадкие лебеди · Lame Fate and Ugly Swans",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "Писатель прячет в папке свою главную рукопись. В ней город, где дождь идёт уже много лет. Дети этого города умнее взрослых, и взрослые начинают бояться будущего.",
+     "en": "A writer hides his most important manuscript in a folder. In it is a city where it has rained for many years. The children of that city are wiser than the adults, and the adults begin to fear the future."
+    },
+    "scene": "a grey town street in heavy rain, wet stones, one yellow lamp, a man with an umbrella",
+    "words": [
+     "ливень",
+     "туман",
+     "лечебница",
+     "ограда",
+     "лужа",
+     "сапог",
+     "поколение",
+     "отец",
+     "папка",
+     "черновик",
+     "вопрос",
+     "молчание",
+     "будущее",
+     "прояснение"
+    ]
+   },
+   {
+    "id": "book_billion",
+    "number": 6,
+    "name": "Definitely Maybe",
+    "display_name": "За миллиард лет до конца света · Definitely Maybe",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "Жарким летом учёный почти закончил важную работу. Вдруг ему начинают мешать: телефон, гости, странные подарки. Друзья сравнивают свои истории и понимают, что это не случайность.",
+     "en": "One hot summer a scientist has almost finished an important work. Suddenly things get in the way: the telephone, guests, strange gifts. The friends compare their stories and see that it is not chance."
+    },
+    "scene": "a tired man at a desk full of papers by an open window, hot summer evening in a big city",
+    "words": [
+     "зной",
+     "двор",
+     "посылка",
+     "курьер",
+     "лестница",
+     "сосед",
+     "кофе",
+     "беседа",
+     "телеграмма",
+     "уравнение",
+     "звонок",
+     "помеха",
+     "упорство",
+     "вселенная"
+    ]
+   },
+   {
+    "id": "book_inn",
+    "number": 7,
+    "name": "The Dead Mountaineer's Inn",
+    "display_name": "Отель «У погибшего альпиниста» · The Dead Mountaineer's Inn",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "Инспектор едет в горы, чтобы кататься на лыжах и отдыхать. Лавина закрывает единственную дорогу. В маленьком отеле остаются странные гости, большая собака и слишком много вопросов.",
+     "en": "An inspector goes to the mountains to ski and rest. An avalanche closes the only road. In the small hotel there remain strange guests, a big dog and too many questions."
+    },
+    "scene": "a small lonely hotel in a snowy mountain valley at night, warm yellow windows",
+    "words": [
+     "лавина",
+     "ущелье",
+     "хозяин",
+     "постоялец",
+     "лыжня",
+     "склон",
+     "камин",
+     "уют",
+     "чемодан",
+     "улика",
+     "сквозняк",
+     "шаги",
+     "доверие",
+     "перемирие"
+    ]
+   },
+   {
+    "id": "book_troika",
+    "number": 8,
+    "name": "Tale of the Troika",
+    "display_name": "Сказка о Тройке · Tale of the Troika",
+    "opening_meditation": "Arkady and Boris Strugatsky. Our own retelling.",
+    "story": {
+     "tt": "Лифт поднимает двух друзей на этаж, куда раньше никто не доезжал. Там комиссия с большой печатью решает судьбу чудес. Чудеса ждут в очереди и надеются, что их поймут.",
+     "en": "A lift takes two friends to a floor nobody could reach before. There a commission with a big stamp decides the fate of wonders. The wonders wait in a queue and hope to be understood."
+    },
+    "scene": "a long table with a green cloth, four serious officials, a huge round stamp, strange creatures waiting in a line",
+    "words": [
+     "лифт",
+     "этаж",
+     "очередь",
+     "справка",
+     "холм",
+     "болото",
+     "чудо",
+     "понимание",
+     "печать",
+     "заявление",
+     "заседание",
+     "чиновник",
+     "справедливость",
+     "свобода"
+    ]
+   },
+   {
+    "id": "book_homer",
+    "number": 9,
+    "name": "The Secret of Homer",
+    "display_name": "Тайна Гомера · The Secret of Homer",
+    "opening_meditation": "A. Poleshchuk. Our own retelling.",
+    "story": {
+     "tt": "Учитель рассказывает школьникам о древнем поэте. Ребята строят машину времени и едут его искать. На берегу моря сидит слепой старик и помнит всё.",
+     "en": "A teacher tells schoolchildren about an ancient poet. The young people build a time machine and go to look for him. By the sea sits a blind old man who remembers everything."
+    },
+    "scene": "an old blind poet with a grey beard sitting on a rock above a blue sea, a small island far away",
+    "words": [
+     "побережье",
+     "скала",
+     "изобретение",
+     "рычаг",
+     "роща",
+     "пастух",
+     "сыр",
+     "щедрость",
+     "струна",
+     "ладонь",
+     "древность",
+     "предание",
+     "память",
+     "возвращение"
+    ]
+   }
+  ]
+ },
+ "chekhov": {
+  "id": "chekhov",
+  "display_name": "Чеховский сад · Chekhov's Garden",
+  "symbol": "🌸",
+  "bird": "",
+  "description": {
+   "short": "Nine stations for Chekhov's stories. Our own short retellings, each ending on a peace word."
+  },
+  "stations": [
+   {
+    "id": "book_student",
+    "number": 1,
+    "name": "The Student",
+    "display_name": "Студент · The Student",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Холодным весенним вечером студент греется у костра и рассказывает двум женщинам старую историю. Они плачут, и он понимает: прошлое связано с настоящим. Ему становится радостно.",
+     "en": "On a cold spring evening a student warms himself at a fire and tells two women an old story. They weep, and he understands that the past is tied to the present. He becomes glad."
+    },
+    "scene": "a young man in a long coat and two peasant women by a bright fire, dark field, cold spring evening",
+    "words": [
+     "сумерки",
+     "равнина",
+     "огород",
+     "вдова",
+     "холод",
+     "тропинка",
+     "костёр",
+     "сочувствие",
+     "цепь",
+     "звено",
+     "рассказ",
+     "слеза",
+     "радость",
+     "правда"
+    ]
+   },
+   {
+    "id": "book_monk",
+    "number": 2,
+    "name": "The Black Monk",
+    "display_name": "Чёрный монах · The Black Monk",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Учёный приезжает отдохнуть в дом с огромным садом. Ему кажется, что он видит чёрного монаха, и он очень счастлив. Но счастье без покоя длится недолго.",
+     "en": "A scholar comes to rest at a house with a huge garden. It seems to them that they see a black monk, and they are very happy. But happiness without calm does not last long."
+    },
+    "scene": "a tall pale monk in black floating over a rye field at sunset, a man watching",
+    "words": [
+     "усадьба",
+     "оранжерея",
+     "садовник",
+     "калитка",
+     "рожь",
+     "вихрь",
+     "приёмный",
+     "воспитание",
+     "лепесток",
+     "роса",
+     "скрипка",
+     "романс",
+     "покой",
+     "мираж"
+    ]
+   },
+   {
+    "id": "book_ward",
+    "number": 3,
+    "name": "Ward No. 6",
+    "display_name": "Палата № 6 · Ward No. 6",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "В маленьком городе врач много читает и мало делает. Он говорит, что боль можно не замечать. Потом он сам узнаёт, что чувствуют те, кто заперт.",
+     "en": "In a small town a doctor reads much and does little. The doctor says pain need not be noticed. Then the doctor learns what those who are locked in feel."
+    },
+    "scene": "an old one-storey hospital in a yard full of tall grass, grey fence, evening",
+    "words": [
+     "больница",
+     "крапива",
+     "сторож",
+     "связка",
+     "обязанность",
+     "равнодушие",
+     "собеседник",
+     "сострадание",
+     "решётка",
+     "подоконник",
+     "боль",
+     "жалоба",
+     "достоинство",
+     "освобождение"
+    ]
+   },
+   {
+    "id": "book_grasshopper",
+    "number": 4,
+    "name": "The Grasshopper",
+    "display_name": "Попрыгунья · The Grasshopper",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Она ищет великих людей среди художников и музыкантов. Рядом тихо работает муж, простой врач. Слишком поздно она видит, кто был по-настоящему велик.",
+     "en": "She looks for great people among artists and musicians. Beside her a husband, a plain doctor, quietly works. Too late she sees who was truly great."
+    },
+    "scene": "a lively drawing room full of artists, a quiet doctor standing at the door with a tray",
+    "words": [
+     "пароход",
+     "плёс",
+     "гостиная",
+     "знаменитость",
+     "мольберт",
+     "этюд",
+     "скромность",
+     "преданность",
+     "кисть",
+     "краска",
+     "аплодисменты",
+     "тщеславие",
+     "раскаяние",
+     "ценность"
+    ]
+   },
+   {
+    "id": "book_ariadna",
+    "number": 5,
+    "name": "Ariadne",
+    "display_name": "Ариадна · Ariadne",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "На пароходе один пассажир рассказывает другому историю своей любви. Он думал, что любит человека, а любил мечту. Море слушает и молчит.",
+     "en": "On a steamer one passenger tells another the story of their love. They thought they loved a person, but they loved a dream. The sea listens and is silent."
+    },
+    "scene": "two travellers talking on the deck of an old steamer at night, stars, dark sea",
+    "words": [
+     "палуба",
+     "пролив",
+     "пристань",
+     "багаж",
+     "набережная",
+     "пальма",
+     "доверчивость",
+     "влюблённость",
+     "кружево",
+     "веер",
+     "признание",
+     "волна",
+     "равенство",
+     "уважение"
+    ]
+   },
+   {
+    "id": "book_murder",
+    "number": 6,
+    "name": "The Murder",
+    "display_name": "Убийство · The Murder",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Два брата спорят о вере, и спор становится страшнее, чем они хотели. Потом один из них долго живёт далеко от дома, на острове. Там он учится простому: любить людей.",
+     "en": "Two brothers argue about faith, and the argument becomes more terrible than they wanted. Then one of them lives for a long time far from home, on an island. There they learn a simple thing: to love people."
+    },
+    "scene": "a lonely roadside inn by a railway in a snowstorm, one yellow window",
+    "words": [
+     "метель",
+     "станция",
+     "трактир",
+     "путник",
+     "рельсы",
+     "одиночество",
+     "вера",
+     "спор",
+     "лампада",
+     "свеча",
+     "пение",
+     "хор",
+     "покаяние",
+     "прощение"
+    ]
+   },
+   {
+    "id": "book_kingdom",
+    "number": 7,
+    "name": "A Woman's Kingdom",
+    "display_name": "Бабье царство · A Woman's Kingdom",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Молодая женщина получила в наследство завод и тысячу рабочих. В праздник к ней идут гости и просители. Дом полон людей, а она чувствует себя одна.",
+     "en": "A young woman has inherited a factory and a thousand workers. On the holiday guests and people asking for help come to her. The house is full, yet she feels alone."
+    },
+    "scene": "a young woman in a fine dress at the top of a staircase, a Christmas tree, many guests below",
+    "words": [
+     "завод",
+     "труба",
+     "поздравление",
+     "наследство",
+     "цех",
+     "рабочий",
+     "кухня",
+     "сватовство",
+     "кошелёк",
+     "милостыня",
+     "просьба",
+     "смущение",
+     "благополучие",
+     "взаимность"
+    ]
+   },
+   {
+    "id": "book_volodyas",
+    "number": 8,
+    "name": "The Two Volodyas",
+    "display_name": "Володя большой и Володя маленький · The Two Volodyas",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Зимней ночью компания мчится на тройке за город. Молодой жене то весело, то страшно. В монастыре звонит колокол, и ей хочется другой жизни.",
+     "en": "On a winter night a party races out of town in a troika. The young wife is now merry, now afraid. A bell rings in the convent, and she wants another life."
+    },
+    "scene": "a sleigh with three horses racing through a snowy forest at night, laughing people in fur coats",
+    "words": [
+     "упряжка",
+     "просека",
+     "монастырь",
+     "ворота",
+     "полозья",
+     "иней",
+     "подруга",
+     "утешение",
+     "бубенец",
+     "узда",
+     "колокол",
+     "полночь",
+     "искренность",
+     "перемена"
+    ]
+   },
+   {
+    "id": "book_years",
+    "number": 9,
+    "name": "Three Years",
+    "display_name": "Три года · Three Years",
+    "opening_meditation": "Anton Chekhov. Our own retelling.",
+    "story": {
+     "tt": "Он любит, а она ещё нет. Проходят три года: свадьба, болезнь, склад, дети, старый зонтик. Любовь приходит тихо, когда её уже не ждут.",
+     "en": "He loves, and she does not yet. Three years pass: a wedding, an illness, a warehouse, children, an old parasol. Love comes quietly when nobody is waiting for it any more."
+    },
+    "scene": "a man under an old parasol by moonlight, smiling, a small town street",
+    "words": [
+     "переулок",
+     "купец",
+     "свадьба",
+     "жених",
+     "склад",
+     "приказчик",
+     "супруги",
+     "забвение",
+     "зонтик",
+     "воспоминание",
+     "пейзаж",
+     "тишина",
+     "привязанность",
+     "взросление"
+    ]
+   }
+  ]
+ }
+}

@@ -237,6 +237,17 @@ def build(root=ROOT):
                         edge(wid, perch, "perch", room=room["zoom"])
                         edge(ru, wid, "translation", via=en, source=nature_walk.ROUTES[scene["walk"]][0] + " · " + en)
 
+    # The Russian Mind's own loci (palaces/russian/books.json): words at stations, stations in loci
+    ru_loci = load(data / "russian" / "loci.json")
+    for w in load(data / "russian" / "words.json") or []:
+        mp = w["memory_palace"]
+        locus, n = mp["locus"], mp["station"]
+        lid = node(f"locus:russian:{locus}", kind="locus", palace_id="russian", text=ru_loci[locus]["display_name"])
+        sid = node(f"st:russian:{locus}:{n}", kind="station", palace_id="russian",
+                   text=ru_loci[locus]["stations"][n - 1]["display_name"])
+        edge(word("ru", w["bashkir"], w["english"], palace=True), sid, "at")
+        edge(sid, lid, "in")
+
     nodes_out = sorted(nodes.values(), key=lambda n: n["id"])
     edges_out = sorted(edges, key=lambda e: (e["kind"], e["a"], e["b"], e.get("rel", "")))
     counts = defaultdict(int)

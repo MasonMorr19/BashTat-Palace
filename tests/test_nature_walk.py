@@ -65,7 +65,10 @@ class NatureWalk(unittest.TestCase):
     def test_each_room_has_a_paint_job(self):
         prompts = bx.read("app/data/paint/prompts.json")["items"]
         ids = {x["id"] for x in prompts if x["palace"] == "russian"}
-        self.assertEqual(ids, {"russian-" + r["id"] for p in walk.load()[1] for r in p["rooms"]})
+        books = {i for i in ids if i.startswith("russian-book_")}
+        self.assertEqual(ids - books, {"russian-" + r["id"] for p in walk.load()[1] for r in p["rooms"]})
+        loci = bx.read("app/data/russian/loci.json")
+        self.assertEqual(len(books), 8 * sum(len(x["stations"]) for x in loci.values()))
 
     def test_media_gallery_has_all_tracks_and_resume_skips_finished_work(self):
         import nature_media as media
