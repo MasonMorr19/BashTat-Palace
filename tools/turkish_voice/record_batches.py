@@ -12,7 +12,7 @@ Same voice, number rule and file names as make_audio_tr.py; the difference is sp
     A clip is only counted once its finished file is on disk, so a crash loses at most what was not
     yet indexed, and those files are picked up again at the next start;
   * recording_now.html shows progress and the newest clips.
-Sentences with a palace word come first.
+Sentences with a palace word come first; sentences of more than 25 words come last of all.
 """
 from __future__ import annotations
 
@@ -34,10 +34,11 @@ import make_audio_tr as M  # noqa: E402
 
 PAGE = M.ROOT / "recording_now.html"
 STOP = M.OUT / "STOP"
+LONG = 25      # words
 
 
 def sentences() -> list[dict]:
-    """Every example sentence once, those with a palace word first."""
+    """Every example sentence once: palace words first, more than LONG words at the very end."""
     rows = json.loads((M.DATA / "examples.json").read_text(encoding="utf-8"))["sentences"]
     words = {M.tr_lower(w["bashkir"]) for w in json.loads((M.DATA / "words.json").read_text(encoding="utf-8"))}
     seen, out = set(), []
@@ -46,7 +47,7 @@ def sentences() -> list[dict]:
         if t and M.key(t) not in seen:
             seen.add(M.key(t))
             out.append({"t": t, "en": r.get("en", ""), "palace": bool(set(re.findall(r"\w+", M.tr_lower(t))) & words)})
-    return sorted(out, key=lambda r: not r["palace"])
+    return sorted(out, key=lambda r: (len(r["t"].split()) > LONG, not r["palace"]))
 
 
 def entry(text: str, said: str) -> dict:

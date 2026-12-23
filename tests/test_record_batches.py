@@ -12,11 +12,14 @@ import record_batches as R  # noqa: E402
 
 
 class RecordBatches(unittest.TestCase):
-    def test_every_sentence_once_and_palace_words_first(self):
+    def test_every_sentence_once_palace_words_first_long_ones_last(self):
         rows = R.sentences()
         self.assertGreater(len(rows), 13000)
         self.assertEqual(len(rows), len({R.M.key(r["t"]) for r in rows}))
-        flags = [r["palace"] for r in rows]
+        long = [len(r["t"].split()) > 25 for r in rows]
+        self.assertTrue(any(long))
+        self.assertEqual(long, sorted(long))
+        flags = [r["palace"] for r, x in zip(rows, long) if not x]
         self.assertEqual(flags, sorted(flags, reverse=True))
 
     def test_numbers_are_spelled_out(self):
