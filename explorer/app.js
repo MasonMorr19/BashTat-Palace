@@ -73,6 +73,14 @@
     })();
   }
 
+  // The same word in the other Minds (book stations): [palace, word, clip, two sources?].
+  function peerList(x) {
+    if (!x.peers || !x.peers.length) return "";
+    return '<div class="peers">' + x.peers.map(function (q) {
+      return '<button class="nature-peer" ' + (q[2] ? 'data-pgclip="' + q[0] + "|" + q[2] + '"' : "disabled") + "><small>" + esc(LANGNAME[q[0]]) +
+        '</small><span lang="' + LANGS[q[0]].code + '">' + esc(q[1]) + (q[3] ? "" : ' <span title="Only one source so far">°</span>') + "</span>" + (q[2] ? " ▶" : "") + "</button>";
+    }).join("") + (x.peers.some(function (q) { return !q[3]; }) ? "<small>° one source so far</small>" : "") + "</div>";
+  }
   function wordCard(p, x) {
     var btn = x.clip
       ? '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>'
@@ -81,7 +89,7 @@
       (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "") +
       '<div class="en">' + esc(x.en || "") + "</div>" +
       (x.ipa || x.pos ? '<div class="meta">' + esc([x.ipa, x.pos].filter(Boolean).join(" · ")) + "</div>" : "") +
-      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + btn + "</div>";
+      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + btn + peerList(x) + "</div>";
   }
 
   var WEB = !!window.BASHTAT_WEB; // the public web copy: no PC helpers, a welcome for visitors
@@ -1286,7 +1294,7 @@
 
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
   function viewNet() {
-    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
+    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : (window.BASHTAT_BASE || "") + "net.html");
     return '<p class="meta">One graph for all four Minds: words, their twins and cousins, the older Arabic, Persian and Turkic words behind them, the S-L-M peace root and the OCM themes. ' +
       'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
       '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';

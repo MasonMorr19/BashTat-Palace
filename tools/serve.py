@@ -38,8 +38,8 @@ def free_port(start):
     raise SystemExit(f"No free port between {start} and {start + 49}")
 
 
-PALACES = ("bashkir", "tatar", "turkish")
-PID = re.compile(r"(bashkir|tatar|turkish)-[A-Za-z0-9_.\-]+")
+PALACES = ("bashkir", "tatar", "turkish", "russian")
+PID = re.compile(r"(bashkir|tatar|turkish|russian)-[A-Za-z0-9_.\-]+")
 
 
 def save_pictures(req: dict, root: pathlib.Path = ROOT) -> dict:

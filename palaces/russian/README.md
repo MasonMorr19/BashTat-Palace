@@ -17,8 +17,8 @@ market, schoolroom, kitchen table, town library, street fair and holiday table. 
 Turkish partners (171, 165 and 211 words). Each partner names its sources: Russian Wiktionary, English
 Wiktionary (both CC BY-SA), the Apertium dictionaries (GPL-3.0), this app's dictionary and the word bank.
 One source means "likely, not confirmed"; and the app's dictionary is itself mostly Wiktionary, so it is only a
-half-independent check. An empty cell means no source gave a partner that fits the sense. Nothing shows in
-the app yet: the rooms read this file once the book stations are on main.
+half-independent check. An empty cell means no source gave a partner that fits the sense. Each word card in the book
+rooms shows its partners with ▶ to hear them; ° marks a partner with one source so far.
 
 ## 🚂 Journey across Russia (2026-12-23): real places
 
