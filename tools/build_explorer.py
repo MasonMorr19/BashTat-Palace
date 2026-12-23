@@ -458,10 +458,14 @@ def add_nature(palaces, clips):
     """Share the same visual route while keeping progress unique to each language."""
     words, places = nature_walk.load()
     own = loci_palace("russian", "Russian palace", "Русский", "app/data/russian/", CLIP_INDEX["russian"])
+    partners = nature_walk.companions()
     for w in own["wings"]:           # Russian needs no syllable beats: the stressed spelling is on the card
         for s in w["stations"]:
             for x in s["words"]:
                 x["beats"], x["ipa"] = x["ipa"], ""
+                row = partners.get(x["w"], {})
+                x["peers"] = [[o, row[o], clips[o].get(norm(row[o]), ""), int(nature_walk.sure(row, o))]
+                              for o in ("bashkir", "tatar", "turkish") if row.get(o)]
     palaces.append(own)
     for palace in palaces:
         lang = palace["id"]
