@@ -188,6 +188,8 @@ at most 256 files and 64 MiB a call; the first call with mode `replace`). Differ
 - PC-only parts (saving words to the inbox folder, ▶ jobs, private texts, downloads) do not work there;
   your progress stays in your own browser.
 - The page starts private; the owner makes it public with Share on its page.
+- Phones (V_1.3): every room fits the screen width (checked at Pixel 7 size, no sideways scrolling), Perch tables become
+  stacked cards with full-width pictures, walk words sit two to a row, and buttons are at least 40 px tall on touch screens.
 
 **Tatar verbs in the browser (Verb Lab tab):** 📊 a chart of any verb, 7 tenses ×
 6 persons, yes or not, every form split into coloured pieces (stem, not, tense,
