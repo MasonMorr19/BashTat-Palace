@@ -1046,7 +1046,7 @@ pages = [
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Review", "Perches", "Your Journey", "Study files", "Peace Gate"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate"))]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
     pages = [p for p in pages if not any(t in p for t in hidden)]
@@ -2618,6 +2618,18 @@ elif "Audio Dictionary" in selected_page:
     search_term = st.text_input(f"Search words ({LANG}, English, or Russian):",
                                  key="audio_search",
                                  placeholder="Type to search all words...")
+    # The open dictionary (tools/import_open.py), the same entries as the browser app's Dictionary
+    _lex = _load_json(current_palace(), "lexicon.json", {"entries": [], "sources": {}})
+    if search_term and _lex.get("entries"):
+        _q = search_term.lower().strip()
+        _hits = [e for e in _lex["entries"] if _q in e["w"].lower() or _q in e["en"].lower()]
+        _hits.sort(key=lambda e: (e["w"].lower() != _q, not e["w"].lower().startswith(_q), len(e["w"])))
+        with st.expander(f"📖 Open dictionary: {len(_hits):,} of {len(_lex['entries']):,} entries match", expanded=bool(_hits)):
+            for e in _hits[:80]:
+                st.markdown(f"**{e['w']}** {e['en']}  \n<small>{e.get('pos', '')} · {e['src']}</small>", unsafe_allow_html=True)
+            if len(_hits) > 80:
+                st.caption(f"{len(_hits) - 80:,} more: type more letters.")
+            st.caption("Open sources: " + " · ".join(f"{s['name']} ({s['licence']})" for s in _lex.get("sources", {}).values()))
 
     # Filter words based on search
     if search_term:

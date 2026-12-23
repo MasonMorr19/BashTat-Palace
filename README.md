@@ -58,8 +58,8 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Own stations | 11 | 54 | 61 | 0 |
 | Own Perches | 19 | 10 | 31 | 0 |
 | Different words in the walks | 616 | 906 | 1,038 | 308 |
-| Dictionary entries | 7,559 | 1,362 | 46,032 | 0 |
-| Example sentences | 1,721 | 8,463 | 13,780 | 0 |
+| Dictionary entries | 7,559 | 1,362 | 46,032 | 52,380 |
+| Example sentences | 1,721 | 8,463 | 13,780 | 5,050 |
 | Voice clips | 9,411 | 25,589 | 5,953 | 633 |
 | Pictures | 221 | 502 | 705 | 154 |
 
@@ -505,6 +505,8 @@ The 🔊 Audio Dictionary and 💬 Example Sentences rooms show these. **Example
 | Wiktionary via kaikki.org | Bashkir, Tatar and Turkish entries with part of speech | CC BY-SA 4.0 |
 | Tatoeba | Bashkir, Tatar and Turkish sentences with English translations (each links back) | CC BY 2.0 FR |
 | FLORES+ (gated: accept its terms on Hugging Face once) | 1,635 Bashkir and 1,643 Tatar sentences (dev + devtest), the same line in Bashkir, Tatar and English; each shows its twin. Peace first: news lines about killing, bombs or war are left out (`calm()` in the import) | CC BY-SA 4.0 |
+
+**Russian** (23 December 2026): `open_data/kaikki/russian.jsonl` (Wiktionary's Russian dictionary with English meanings, about 950 MB from kaikki.org) gives about 52,000 headwords, not their inflected forms. Each one shows its stress, gender and genitive for nouns (*рука́ · f · gen. руки́*), and its aspect partner for verbs (*зна́ть · impf ⇄ узна́ть*, *сказа́ть · pf ⇄ говори́ть*). Coarse, archaic and rare senses are left out. Wiktionary's own made-up usage examples with English become Russian example sentences. Quotations from books are left out. Tatoeba (`rus_sentences.tsv`) and FLORES+ (`rus_Cyrl`, with its Tatar twin) are added when present. Build one palace without touching the others with `python tools/import_open.py --src ..\open_data --only russian`. Streamlit's Audio Dictionary now searches the open dictionary too, for every palace.
 
 Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `open_data/kaikki/{bashkir,tatar}.jsonl`, `open_data/tatoeba/{bak,tat,eng}_sentences.tsv` + `links.csv`, `open_data/flores/{dev,devtest}/{bak_Cyrl,tat_Cyrl,eng_Latn}.jsonl`), then run `python tools/import_open.py --src ..\open_data`. A missing file is skipped. Copyrighted corpora (news collections, books, dictionaries) are never imported: they stay on the laptop. Meanings from open sources are not yet checked by a teacher, and the page says so.
 
