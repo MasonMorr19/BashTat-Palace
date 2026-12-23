@@ -61,10 +61,6 @@ class Net(unittest.TestCase):
         self.assertIn("root:s-l-m", page)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Origins(unittest.TestCase):
     """Word origins (Wiktionary etymologies): one source, so unverified; they join the Minds."""
 
@@ -190,3 +186,58 @@ class Obsidian(unittest.TestCase):
             p.write_text(p.read_text(encoding="utf-8") + "my own line\n", encoding="utf-8")
             net_obsidian.write(files, out)
             self.assertIn("my own line", p.read_text(encoding="utf-8"))
+
+
+class RussianInTheNet(unittest.TestCase):
+    """Russian stands in the graph as fully as the other Minds."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.g = json.loads(build_net.OUT_JSON.read_text(encoding="utf-8"))
+        cls.n = {x["id"]: x for x in cls.g["nodes"]}
+        cls.ru = {i for i, x in cls.n.items() if x.get("lang") == "ru" and x.get("palace")}
+
+    def test_every_palace_word_of_every_mind_has_a_theme_that_says_why(self):
+        themed = {e["a"] for e in self.g["edges"] if e["kind"] == "theme"}
+        for lang in ("ba", "tt", "tr", "ru"):
+            placed = {e["a"] for e in self.g["edges"] if e["kind"] in ("at", "perch") and e["a"].startswith(lang + ":")}
+            words = {i for i in placed if self.n[i].get("palace")}
+            self.assertGreater(len(words & themed) / len(words), 0.6 if lang == "ba" else 0.95, lang)
+        self.assertTrue(all(e.get("via") for e in self.g["edges"] if e["kind"] == "theme"))
+
+    def test_a_guess_about_a_room_does_not_travel(self):
+        """The counterexample: Turkish bahçe stands in a market, but Russian сад (garden) is no market word."""
+        why = {self.n[e["b"]]["text"]: e["via"] for e in self.g["edges"] if e["kind"] == "theme" and e["a"] == "ru:сад"}
+        self.assertTrue(why)
+        self.assertFalse([t for t in why if "Mercantile" in t], why)
+
+    def test_book_words_reach_their_partners(self):
+        import csv
+        with (ROOT / "palaces/russian/book_companions.tsv").open(encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f, delimiter="\t"))
+        links = {(e["a"], e["b"]): e for e in self.g["edges"] if e["kind"] == "translation"}
+        for r in rows:
+            for col, lang in (("bashkir", "ba"), ("tatar", "tt"), ("turkish", "tr")):
+                if r[col]:
+                    e = links[("ru:" + build_net.key(r["russian"]), f"{lang}:{build_net.key(r[col])}")]
+                    self.assertTrue(e["source"])
+
+    def test_russian_words_have_old_slavic_ancestors(self):
+        came = {}
+        for e in self.g["edges"]:
+            if e["kind"] == "origin":
+                came.setdefault(e["a"], set()).add(self.n[e["b"]].get("lang"))
+        self.assertGreater(sum("sla-pro" in came.get(i, ()) for i in self.ru), 200)
+        for i, langs in came.items():       # Slavic histories only for words that stand in a palace
+            if i.startswith("ru:") and "sla-pro" in langs:
+                self.assertTrue(self.n[i].get("palace"), i)
+
+    def test_the_viewer_opens_on_the_mind_you_are_in(self):
+        page = build_net.OUT_HTML.read_text(encoding="utf-8")
+        self.assertIn("const START = '';", page)
+        self.assertIn("russian: 'ru'", page)
+        self.assertIn("'#mind:' + p.id", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()

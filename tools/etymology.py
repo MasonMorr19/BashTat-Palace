@@ -7,6 +7,7 @@ Bashkir, Tatar, Turkish and Russian headword, the origins its etymology names:
   * Arabic (ar), Persian (fa, fa-cls) and Ottoman Turkish (ota) loans: shared by all three Turkic Minds
   * Proto-Turkic (trk-pro) and Proto-Common-Turkic roots: the old Turkic word behind ba/tt/tr cousins
   * Russian (ru) loans into Bashkir and Tatar, and Turkic, Arabic and Persian words behind Russian ones
+  * for Russian palace words also the Slavic, Greek, Latin, French and German words behind them
   * cousins ("compare Tatar ..."): the same old word alive in two Minds, for palace words only
 
 A spelling can hide several words. A palace word gets a history only when that history's meaning, or the
@@ -40,6 +41,8 @@ KEEP = {
     "tr": {"ar", "fa", "fa-cls", "ota", "trk-pro", "trk-cmn-pro", "trk-oat"},
     "ru": {"tt", "ba", "tr", "ota", "trk", "trk-pro", "trk-cmn-pro", "xqt", "zkz", "chg", "ar", "fa"},
 }
+# Only for words that stand in the Russian Mind: nearly every Russian word has a Slavic ancestor.
+PALACE_ONLY = {"ru": {"sla-pro", "orv", "cu", "grc", "la", "fr", "de"}}
 HOW = {"bor": "bor", "lbor": "bor", "ubor": "bor", "slbor": "bor", "der": "der", "uder": "der", "inh": "inh"}
 # Peace first: drug, prison and combat words get no place in the graph's extra Russian words.
 QUIET = set("гашиш кат кумарить напас марафет кайф байрактар джихад моджахед душман интифада кобель ясырь зиндан талиб макар".split())
@@ -47,7 +50,9 @@ STOP = set("a an the to of or and in on for with be is as at by from one somethi
 SAME = {"fa-cls": "fa", "trk-cmn-pro": "trk-pro"}  # one node for each origin language
 NAME = {"ar": "Arabic", "fa": "Persian", "ota": "Ottoman Turkish", "trk-pro": "Proto-Turkic", "ru": "Russian",
         "tt": "Tatar", "ba": "Bashkir", "tr": "Turkish", "chg": "Chagatai", "trk": "Turkic", "trk-oat": "Old Anatolian Turkish",
-        "xqt": "Karakhanid", "zkz": "Khazar"}
+        "xqt": "Karakhanid", "zkz": "Khazar",
+        "sla-pro": "Proto-Slavic", "orv": "Old East Slavic", "cu": "Old Church Slavonic", "grc": "Ancient Greek",
+        "la": "Latin", "fr": "French", "de": "German"}
 HARAKAT = re.compile("[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
 SKIP_TAGS = {"vulgar", "offensive", "derogatory", "slur", "ethnic"}
 
@@ -63,14 +68,15 @@ def tidy(lang: str, text: str) -> str:
     return "" if (not t or t in ("-", "—") or len(t) > 40) else t
 
 
-def origins(entry: dict, lang: str) -> list[dict]:
-    out = []
+def origins(entry: dict, lang: str, more: bool = False) -> list[dict]:
+    """Older words the entry names. more=True also keeps PALACE_ONLY languages."""
+    out, keep = [], KEEP[lang] | (PALACE_ONLY.get(lang, set()) if more else set())
     for t in entry.get("etymology_templates") or []:
         a = t.get("args") or {}
         if t.get("name") == "ety" and a.get("1") == lang and a.get("2", "").lstrip(":") in HOW:
             # the newer template holds the whole chain: "ota:قهوه<ety:der<ar:قهوة>>"
             for src, text in re.findall(r"(?:^|[<\n'\[])([a-z]{2,3}(?:-[a-z]{3})*):([^<>\n]+)", str(a.get("3", ""))):
-                word = tidy(SAME.get(src, src), text) if src in KEEP[lang] else ""
+                word = tidy(SAME.get(src, src), text) if src in keep else ""
                 o = {"lang": SAME.get(src, src), "w": word, "how": HOW[a["2"].lstrip(":")]}
                 if word and not any(x["lang"] == o["lang"] and x["w"] == word for x in out):
                     out.append(o)
@@ -78,7 +84,7 @@ def origins(entry: dict, lang: str) -> list[dict]:
         if t.get("name") not in TEMPLATES or a.get("1") != lang:
             continue
         src = a.get("2", "")
-        if src not in KEEP[lang]:
+        if src not in keep:
             continue
         word = tidy(SAME.get(src, src), a.get("3", ""))
         if not word:
@@ -135,8 +141,8 @@ def scan(src: Path) -> list[dict]:
                 senses = e.get("senses") or []
                 if senses and all(SKIP_TAGS & set(s.get("tags", [])) or {"form-of", "alt-of"} & set(s.get("tags", [])) for s in senses):
                     continue
-                os_, cs = origins(e, lang), cousins(e, lang)
                 wid = f"{lang}:{build_net.key(e['word'])}"
+                os_, cs = origins(e, lang, wid in palace), cousins(e, lang)
                 if wid not in palace:
                     cs = []
                     if lang == "ru" and build_net.key(e["word"]) in QUIET:

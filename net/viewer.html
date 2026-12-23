@@ -30,7 +30,8 @@
 <body>
 <header>
   <h1>🕸️ BashTat Net</h1>
-  <input id="q" placeholder="Search a word: сәлам, ат, selam, horse…" autocomplete="off">
+  <input id="q" placeholder="Search a word: сәлам, ат, selam, окно, horse…" autocomplete="off">
+  <span id="minds"></span>
   <span class="muted" id="stats"></span>
 </header>
 <main>
@@ -40,9 +41,9 @@
 </main>
 <script>
 const NET = /*NET_DATA*/null;
-const LANG = { ru: 'Russian', ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay', ar: 'Arabic', fa: 'Persian', ota: 'Ottoman Turkish', 'trk-pro': 'Proto-Turkic' };
-const COLOR = { ru: '#89b5ff', ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', perch: '#e0c25f', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff', ar: '#4fd1e0', fa: '#c49bff', ota: '#f2a65a', 'trk-pro': '#c8c8c8', 'trk-oat': '#c8c8c8', chg: '#c8c8c8' };
-const EDGE = { translation: 'same scene meaning', twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', origin: 'comes from', 'origin of': 'words that came from it', cognate: 'cousin word', aspect: 'aspect partner', perch: 'at Perch', rel: 'BashkortNet relation' };
+const LANG = { ru: 'Russian', ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay', ar: 'Arabic', fa: 'Persian', ota: 'Ottoman Turkish', 'trk-pro': 'Proto-Turkic', 'sla-pro': 'Proto-Slavic', orv: 'Old East Slavic', cu: 'Old Church Slavonic', grc: 'Ancient Greek', la: 'Latin', fr: 'French', de: 'German' };
+const COLOR = { ru: '#89b5ff', ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', perch: '#e0c25f', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff', ar: '#4fd1e0', fa: '#c49bff', ota: '#f2a65a', 'trk-pro': '#c8c8c8', 'trk-oat': '#c8c8c8', chg: '#c8c8c8', 'sla-pro': '#a9b8ff', orv: '#a9b8ff', cu: '#a9b8ff', grc: '#8fe0a0', la: '#8fe0a0', fr: '#8fe0a0', de: '#8fe0a0' };
+const EDGE = { translation: 'partner, same meaning', twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', origin: 'comes from', 'origin of': 'words that came from it', cognate: 'cousin word', aspect: 'aspect partner', perch: 'at Perch', rel: 'BashkortNet relation' };
 const byId = new Map(NET.nodes.map((n) => [n.id, n]));
 const adj = new Map();
 NET.edges.forEach((e) => { [[e.a, e.b], [e.b, e.a]].forEach(([x, y]) => { if (!adj.has(x)) adj.set(x, []); adj.get(x).push({ to: y, e }); }); });
@@ -50,16 +51,16 @@ const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': 
 const colorOf = (n) => COLOR[n.kind === 'word' ? n.lang : n.kind] || '#ccc';
 const labelOf = (n) => n.kind === 'word' ? `${n.text}` : n.text;
 document.getElementById('stats').textContent = `${NET.counts.nodes} nodes · ${NET.counts.edges} links · OCM floor: ` + Object.entries(NET.counts.ocm_floor).map(([k, v]) => `${k} ${v}`).join(', ');
-document.getElementById('legend').innerHTML = Object.entries({ Bashkir: COLOR.ba, Tatar: COLOR.tt, Turkish: COLOR.tr, Russian: COLOR.ru, Tagalog: COLOR.tl, Arabic: COLOR.ar, Persian: COLOR.fa, Ottoman: COLOR.ota, 'Old Turkic': COLOR['trk-pro'], Station: COLOR.station, Perch: COLOR.perch, Locus: COLOR.locus, 'OCM theme': COLOR.ocm, Root: COLOR.root }).map(([k, c]) => `<span><i class="dot" style="background:${c}"></i>${k}</span>`).join('');
+document.getElementById('legend').innerHTML = Object.entries({ Bashkir: COLOR.ba, Tatar: COLOR.tt, Turkish: COLOR.tr, Russian: COLOR.ru, Tagalog: COLOR.tl, Arabic: COLOR.ar, Persian: COLOR.fa, Ottoman: COLOR.ota, 'Old Turkic': COLOR['trk-pro'], 'Old Slavic': COLOR['sla-pro'], 'Greek, Latin, French, German': COLOR.grc, Station: COLOR.station, Perch: COLOR.perch, Locus: COLOR.locus, 'OCM theme': COLOR.ocm, Root: COLOR.root }).map(([k, c]) => `<span><i class="dot" style="background:${c}"></i>${k}</span>`).join('');
 
 function show(id) {
   const n = byId.get(id); if (!n) return;
   location.hash = encodeURIComponent(id);
   const nb = (adj.get(id) || []).slice(0, 36);
-  const W = 900, H = 640, cx = W / 2, cy = H / 2, R = Math.min(250, 120 + nb.length * 6);
+  const W = 900, H = 640, cx = W / 2, cy = H / 2, R = Math.min(265, 170 + nb.length * 6);
   let s = '';
   nb.forEach((x, i) => {
-    const a = (i / Math.max(1, nb.length)) * Math.PI * 2 - Math.PI / 2, px = cx + R * Math.cos(a), py = cy + R * Math.sin(a);
+    const a = (i / Math.max(1, nb.length)) * Math.PI * 2 - Math.PI / 2, px = cx + R * 1.35 * Math.cos(a), py = cy + R * Math.sin(a);
     const m = byId.get(x.to), dash = x.e.verified === false ? ' stroke-dasharray="6 5"' : '';
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" stroke="#3a4766" stroke-width="2"${dash}/>`;
     s += `<g style="cursor:pointer" data-id="${esc(x.to)}"><circle cx="${px}" cy="${py}" r="9" fill="${colorOf(m)}"/>`
@@ -83,13 +84,24 @@ function show(id) {
   document.querySelectorAll('#info [data-id]').forEach((c) => { c.onclick = () => show(c.dataset.id); });
 }
 const words = NET.nodes.filter((n) => n.kind !== 'station');
+// A Mind's best-connected palace words: a good place to start walking
+const best = (lang) => words.filter((n) => n.lang === lang && n.palace).sort((a, b) => (adj.get(b.id) || []).length - (adj.get(a.id) || []).length || (a.id < b.id ? -1 : 1));
+const MINDS = { bashkir: 'ba', tatar: 'tt', turkish: 'tr', russian: 'ru' };
+function hitList(hits) {
+  document.getElementById('hits').innerHTML = hits.map((n) => `<button data-id="${esc(n.id)}"><i class="dot" style="background:${colorOf(n)}"></i>${esc(labelOf(n))} <span class="muted">${esc(n.gloss || '')}</span></button>`).join('');
+  document.querySelectorAll('#hits [data-id]').forEach((b) => { b.onclick = () => show(b.dataset.id); });
+}
+function mind(name) { const top = best(MINDS[name]).slice(0, 12); hitList(top); if (top.length) show(top[0].id); }
+document.getElementById('minds').innerHTML = Object.entries(MINDS).map(([k, l]) => `<button class="chip" style="color:${COLOR[l]}" data-mind="${k}">${LANG[l]}</button>`).join('') + '<button class="chip" style="color:#fff" data-mind="">S-L-M peace</button>';
+document.querySelectorAll('[data-mind]').forEach((b) => { b.onclick = () => (b.dataset.mind ? mind(b.dataset.mind) : (hitList([]), show('root:s-l-m'))); });
 document.getElementById('q').oninput = (ev) => {
   const q = ev.target.value.trim().toLowerCase();
   const hits = q ? words.filter((n) => (n.text || '').toLowerCase().includes(q) || (n.gloss || '').toLowerCase().includes(q)).sort((a, b) => (b.palace ? 1 : 0) - (a.palace ? 1 : 0)).slice(0, 12) : [];
-  document.getElementById('hits').innerHTML = hits.map((n) => `<button data-id="${esc(n.id)}"><i class="dot" style="background:${colorOf(n)}"></i>${esc(labelOf(n))} <span class="muted">${esc(n.gloss || '')}</span></button>`).join('');
-  document.querySelectorAll('#hits [data-id]').forEach((b) => { b.onclick = () => show(b.dataset.id); });
+  hitList(hits);
 };
-show(decodeURIComponent(location.hash.slice(1)) || 'root:s-l-m');
+const START = ''; // the Streamlit room writes a Mind's name here; the browser app adds #mind:russian
+const at = decodeURIComponent(location.hash.slice(1)) || START;
+if (MINDS[at.replace('mind:', '')]) mind(at.replace('mind:', '')); else show(byId.has(at) ? at : 'root:s-l-m');
 </script>
 </body>
 </html>

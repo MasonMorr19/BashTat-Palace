@@ -1,5 +1,5 @@
 {
- "about": "Hand-kept OCM themes for each Tatar and Turkish palace station (OCM = HRAF Outline of Cultural Materials; names in app/data/bashkir/ocm_mapping.json). tools/build_net.py gives a palace word its station's themes when neither a twin nor an English gloss gave it one, and marks them via='station'. A station's theme is a guess about the room, not about each word: correct it here when a word sits badly.",
+ "about": "Hand-kept OCM themes for each Tatar, Turkish and Russian palace station and for each perch (OCM = HRAF Outline of Cultural Materials; names in app/data/bashkir/ocm_mapping.json). tools/build_net.py gives a palace word its station's or perch's themes when neither a twin, a sourced partner nor an English gloss gave it one, and marks them via='station ...' or via='perch ...'. A place's theme is a guess about the room, not about each word: correct it here when a word sits badly.",
  "stations": {
   "tatar": {
    "Landmarks": {
@@ -433,6 +433,381 @@
      728
     ]
    }
+  },
+  "russian": {
+   "bookshelf": {
+    "1": [
+     "318",
+     "152"
+    ],
+    "2": [
+     "577"
+    ],
+    "3": [
+     "815",
+     "773"
+    ],
+    "4": [
+     "633"
+    ],
+    "5": [
+     "538",
+     "132"
+    ],
+    "6": [
+     "815"
+    ],
+    "7": [
+     "485"
+    ],
+    "8": [
+     "647"
+    ],
+    "9": [
+     "5310"
+    ]
+   },
+   "chekhov": {
+    "1": [
+     "372",
+     "5310"
+    ],
+    "2": [
+     "245"
+    ],
+    "3": [
+     "743"
+    ],
+    "4": [
+     "532"
+    ],
+    "5": [
+     "484",
+     "152"
+    ],
+    "6": [
+     "577",
+     "780"
+    ],
+    "7": [
+     "565",
+     "348"
+    ],
+    "8": [
+     "593"
+    ],
+    "9": [
+     "593",
+     "441"
+    ]
+   }
+  }
+ },
+ "perches": {
+  "bashkir": {
+   "belorets_iremel": [
+    "133",
+    "778"
+   ],
+   "bizhbulyak_habantuy": [
+    "527",
+    "541"
+   ],
+   "bizhbulyak_tirma": [
+    "342"
+   ],
+   "bizhbulyak_umarta": [
+    "230",
+    "262"
+   ],
+   "shihan_toratau": [
+    "133"
+   ],
+   "shihan_yuraktau": [
+    "133"
+   ],
+   "shihan_zilim": [
+    "133",
+    "271"
+   ],
+   "shulgan_bees": [
+    "230",
+    "313"
+   ],
+   "shulgan_cave": [
+    "172",
+    "5311"
+   ],
+   "ufa_arena": [
+    "526"
+   ],
+   "ufa_bsu": [
+    "871",
+    "877"
+   ],
+   "ufa_folkloriada": [
+    "535",
+    "533"
+   ],
+   "ufa_gostiny": [
+    "443"
+   ],
+   "ufa_kurai": [
+    "534"
+   ],
+   "ufa_museum_silver": [
+    "306",
+    "301"
+   ],
+   "ufa_salawat": [
+    "173",
+    "5311"
+   ],
+   "yaman_reserve": [
+    "136",
+    "137"
+   ],
+   "yaman_summit": [
+    "133"
+   ],
+   "yamantau_uraltau": [
+    "773",
+    "133"
+   ]
+  },
+  "everyday": {
+   "classroom": [
+    "871",
+    "875"
+   ],
+   "fair": [
+    "541",
+    "443"
+   ],
+   "feast": [
+    "574",
+    "527"
+   ],
+   "home": [
+    "342",
+    "592"
+   ],
+   "kitchen": [
+    "252",
+    "415"
+   ],
+   "library": [
+    "344",
+    "538"
+   ],
+   "market": [
+    "443",
+    "262"
+   ]
+  },
+  "nature": {
+   "grove": [
+    "137"
+   ],
+   "island": [
+    "501",
+    "133"
+   ],
+   "mountain": [
+    "133",
+    "271"
+   ],
+   "orchard": [
+    "245"
+   ],
+   "tracks": [
+    "136"
+   ],
+   "winter": [
+    "132"
+   ]
+  },
+  "russia": {
+   "brics": [
+    "648"
+   ],
+   "classics": [
+    "533"
+   ],
+   "concert": [
+    "545",
+    "533"
+   ],
+   "forum": [
+    "883",
+    "623"
+   ],
+   "novgorod": [
+    "212",
+    "175"
+   ],
+   "omsk": [
+    "543",
+    "5311"
+   ],
+   "stars": [
+    "533"
+   ],
+   "tomsk": [
+    "871",
+    "633"
+   ],
+   "volga": [
+    "533",
+    "505"
+   ]
+  },
+  "tatar": {
+   "bolgar": [
+    "346",
+    "175"
+   ],
+   "kazan_ichigi": [
+    "281",
+    "291"
+   ],
+   "kazan_kremlin": [
+    "341",
+    "344"
+   ],
+   "kazan_old_quarter": [
+    "361",
+    "342"
+   ],
+   "kazan_shamail": [
+    "212",
+    "778"
+   ],
+   "kazan_tubatay": [
+    "265",
+    "252"
+   ],
+   "sabantuy_field": [
+    "527",
+    "526"
+   ],
+   "sviyazhsk": [
+    "346"
+   ],
+   "tukay_shurale": [
+    "773",
+    "313"
+   ],
+   "yelabuga_fort": [
+    "712",
+    "175"
+   ]
+  },
+  "turkish": {
+   "agri_dagi": [
+    "133"
+   ],
+   "agri_ishak_pasa": [
+    "341"
+   ],
+   "aksehir_nasreddin": [
+    "522"
+   ],
+   "ankara_anitkabir": [
+    "769",
+    "175"
+   ],
+   "ankara_haci_bayram": [
+    "346"
+   ],
+   "batman_hasankeyf": [
+    "632",
+    "175"
+   ],
+   "bursa_cumalikizik": [
+    "361",
+    "342"
+   ],
+   "bursa_iznik": [
+    "323"
+   ],
+   "bursa_karagoz": [
+    "536"
+   ],
+   "bursa_ulu_cami": [
+    "346"
+   ],
+   "duzce_konuralp": [
+    "175"
+   ],
+   "istanbul_ayasofya": [
+    "346",
+    "341"
+   ],
+   "istanbul_ebru": [
+    "5311"
+   ],
+   "istanbul_historic": [
+    "633",
+    "175"
+   ],
+   "istanbul_kahvehane": [
+    "272",
+    "521"
+   ],
+   "istanbul_suleymaniye": [
+    "346",
+    "341"
+   ],
+   "izmir_clock_tower": [
+    "805",
+    "344"
+   ],
+   "izmir_st_polycarp": [
+    "346"
+   ],
+   "kazan_bridge": [
+    "341"
+   ],
+   "kazan_kul_sharif": [
+    "346"
+   ],
+   "kazan_otag": [
+    "342"
+   ],
+   "kocaeli_1999": [
+    "731",
+    "476"
+   ],
+   "konya_alaeddin": [
+    "346"
+   ],
+   "konya_catalhoyuk": [
+    "172",
+    "342"
+   ],
+   "konya_kilim": [
+    "286"
+   ],
+   "konya_mevlana": [
+    "346",
+    "778"
+   ],
+   "sinop_fortress_prison": [
+    "697"
+   ],
+   "sinop_harbour": [
+    "504"
+   ],
+   "trabzon_ayasofya": [
+    "346"
+   ],
+   "trabzon_sumela": [
+    "346"
+   ],
+   "troy": [
+    "172"
+   ]
   }
  }
 }
