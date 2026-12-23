@@ -768,6 +768,96 @@
     return null;
   }
 
+  // ---- Russian Grammar: tables from Wiktionary (tools/russian_grammar.py), notes hand-kept. ----
+  var RGMODES = [["cases", "🧭 Cases"], ["adjs", "🎨 Adjectives"], ["verbs", "🔤 Verbs"], ["aspect", "⇄ Aspect"],
+    ["motion", "🚶 Verbs of motion"], ["parts", "🧩 Participles"], ["stress", "◌́ Moving stress"]];
+  var RCASE = { nominative: "Nom.", genitive: "Gen.", dative: "Dat.", accusative: "Acc.", instrumental: "Instr.", prepositional: "Prep." };
+  function plainRu(s) { return String(s || "").split(" / ")[0].normalize("NFD").replace(/\u0301/g, "").normalize("NFC"); }
+  function rsay(s) { return s ? { say: s } : "–"; }
+  function rpick(list, key) {
+    var cur = state[key] || (list[0] || {}).w;
+    return '<p><select id="' + key + '" lang="ru">' + list.map(function (e) {
+      return '<option value="' + esc(e.w) + '"' + (e.w === cur ? " selected" : "") + ">" + esc(e.w) + " · " + esc(e.en) + "</option>"; }).join("") +
+      "</select></p>";
+  }
+  function rfind(list, key) { var w = state[key] || (list[0] || {}).w; return list.filter(function (e) { return e.w === w; })[0] || list[0]; }
+  function viewRuGrammar() {
+    var g = D.rugrammar || {}, n = g.notes || {}, m = state.rgmode || "cases";
+    var h = '<nav class="modes">' + RGMODES.map(function (x) {
+      return '<button data-rgmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
+    if (!g.nouns) return h + '<div class="panel">No grammar tables yet: run tools/russian_grammar.py.</div>';
+    var cases = g.cases || [];
+    if (m === "cases") {
+      h += tbl(["Case", "Question", "Used for", "Prepositions", "Example"], (n.cases || []).map(function (c) {
+        return [c.ru + " · " + c.key, c.q, c.use, c.preps || "–", c.ex + " (" + c.en + ")"]; }));
+      var w = rfind(g.nouns, "rgn");
+      h += "<h3>Every case of a noun</h3>" + rpick(g.nouns, "rgn") +
+        '<p class="meta">' + esc(w.s) + " · " + ({ m: "masculine", f: "feminine", n: "neuter" }[w.g] || "") + (w.anim ? " · animate (accusative = genitive)" : "") + "</p>" +
+        tbl(["Case", "Singular", "Plural"], cases.map(function (c, i) { return [RCASE[c], rsay(w.sg[i]), rsay(w.pl[i])]; }));
+      var items = [];
+      g.nouns.forEach(function (x) { cases.forEach(function (c, i) {
+        if (i && x.sg[i]) items.push({ w: x, c: c, f: x.sg[i], num: "singular" });
+        if (i && x.pl[i]) items.push({ w: x, c: c, f: x.pl[i], num: "plural" }); }); });
+      h += "<h3>Case drill</h3>" + quiz("rucase", items, function (it) {
+        return '<p>Put <b class="big" lang="ru">' + esc(it.w.w) + "</b> (" + esc(it.w.en) + ") into the <b>" + it.c + " " + it.num + "</b>.</p>"; },
+        function (it) { return plainRu(it.f); }, function (it) { return "With stress: " + it.f; });
+    } else if (m === "adjs") {
+      var a = rfind(g.adjs, "rga");
+      h += rpick(g.adjs, "rga") + tbl(["Case", "Masculine", "Neuter", "Feminine", "Plural"], cases.map(function (c, i) {
+        return [RCASE[c], rsay(a.m[i]), rsay(a.n[i]), rsay(a.f[i]), rsay(a.pl[i])]; })) +
+        tbl(["Short forms (m, f, n, pl)", "Comparative"], [[a.short.filter(Boolean).join(", ") || "–", a.comp || "–"]]) +
+        '<p class="meta">Accusative shown for things; for people and animals the masculine and plural accusative are the same as the genitive.</p>';
+    } else if (m === "verbs") {
+      var v = rfind(g.verbs, "rgv");
+      h += rpick(g.verbs, "rgv") + '<p class="meta">' + esc(v.s) + " · " + esc(v.aspect) + (v.partner ? " ⇄ " + esc(v.partner) : "") + "</p>" +
+        tbl(["", v.now_is === "future" ? "Future (perfective)" : "Present"], ["я", "ты", "он / она", "мы", "вы", "они"].map(function (p, i) { return [p, rsay(v.now[i])]; })) +
+        tbl(["Past: он", "она", "оно", "они"], [v.past.map(rsay)]) + tbl(["Imperative: ты", "вы"], [v.imp.map(rsay)]);
+      var vi = [];
+      g.verbs.forEach(function (x) { x.now.forEach(function (f, i) { if (f) vi.push({ v: x, i: i, f: f }); }); });
+      h += "<h3>Conjugation drill</h3>" + quiz("ruverb", vi, function (it) {
+        return '<p><b lang="ru">' + ["я", "ты", "он / она", "мы", "вы", "они"][it.i] + "</b> + <b class=\"big\" lang=\"ru\">" + esc(it.v.w) + "</b> (" + esc(it.v.en) + ") in the " + it.v.now_is + "?</p>"; },
+        function (it) { return plainRu(it.f); }, function (it) { return "With stress: " + it.f; });
+    } else if (m === "aspect") {
+      h += tbl(["Rule", "Imperfective", "Perfective", "English"], (n.aspect || []).map(function (r) { return [r.rule, { say: r.impf }, { say: r.pf }, r.en]; }));
+      var pairs = g.verbs.filter(function (x) { return x.aspect === "impf" && x.partner; });
+      h += "<h3>Aspect pairs</h3>" + tbl(["Imperfective", "Perfective", "Meaning"], pairs.map(function (x) { return [rsay(x.s), rsay(x.partner), x.en]; }));
+      h += "<h3>Aspect drill</h3>" + quiz("ruaspect", pairs, function (it) {
+        return '<p>The perfective partner of <b class="big" lang="ru">' + esc(it.w) + "</b> (" + esc(it.en) + ")?</p>"; },
+        function (it) { return plainRu(it.partner); }, function (it) { return "Also: " + it.partner; });
+    } else if (m === "motion") {
+      var mo = n.motion || {}, byw = {};
+      g.verbs.forEach(function (x) { byw[x.w] = x; });
+      h += "<p>" + esc(mo.rule || "") + "</p>" + tbl(["One direction", "Round trip / habit", "Meaning", "я (now)", "я (often)"], (mo.pairs || []).map(function (p) {
+        return [rsay((byw[p[0]] || {}).s || p[0]), rsay((byw[p[1]] || {}).s || p[1]), p[2], rsay(((byw[p[0]] || {}).now || [])[0]), rsay(((byw[p[1]] || {}).now || [])[0])]; })) +
+        tbl(["Example", "English"], (mo.examples || []).map(function (x) { return [{ say: x.ru }, x.en]; })) +
+        "<h3>Prefixes</h3><p>" + esc(mo.prefix_rule || "") + "</p>" + tbl(["Prefix", "Meaning", "Examples"], (mo.prefixes || []).map(function (x) { return [x[0], x[1], x[2]]; }));
+    } else if (m === "parts") {
+      var pv = rfind(g.verbs, "rgv");
+      h += tbl(["Participle", "Ending", "Made from", "Example", "English"], (n.participles || []).map(function (x) { return [x.name, x.ru, x.from, { say: x.ex.split(", ")[0] }, x.en]; })) +
+        "<h3>The participles of one verb</h3>" + rpick(g.verbs, "rgv") +
+        tbl(["Present active", "Past active", "Present passive", "Past passive", "While …", "Having …"],
+          [["pres_act", "past_act", "pres_pass", "past_pass", "adv_pres", "adv_past"].map(function (k) { return rsay(pv.part[k]); })]);
+    } else if (m === "stress") {
+      var mv = g.nouns.filter(function (x) {
+        var a = (x.sg[0] || "").indexOf("\u0301"), b = (x.pl[0] || "").split(" / ")[0].indexOf("\u0301");
+        return x.sg[0] && x.pl[0] && plainRu(x.sg[0]).length > 2 && a !== b; });
+      h += "<p>" + esc(n.stress || "") + "</p><h3>Nouns whose stress moves (" + mv.length + ")</h3>" +
+        tbl(["Singular", "Genitive", "Plural", "Genitive plural", "Meaning"], mv.map(function (x) { return [rsay(x.sg[0]), rsay(x.sg[1]), rsay(x.pl[0]), rsay(x.pl[1]), x.en]; }));
+      var sv = g.verbs.filter(function (x) { return x.past[0] && x.past[1] && x.past[0].indexOf("\u0301") >= 0 && x.past[1].indexOf("\u0301") >= 0 &&
+        x.past[0].length - x.past[0].indexOf("\u0301") !== x.past[1].length - x.past[1].indexOf("\u0301") - 1; });
+      h += "<h3>Verbs whose past stress moves (" + sv.length + ")</h3>" + tbl(["он", "она", "оно", "они", "Meaning"], sv.map(function (x) { return x.past.map(rsay).concat([x.en]); }));
+    }
+    var s = g.source || {};
+    return h + '<p class="meta credits">Tables: <a href="' + esc(s.url || "") + '" target="_blank" rel="noopener">' + esc(s.name || "") + "</a> (" + esc(s.licence || "") + "). Notes and examples written for this app.</p>";
+  }
+  document.addEventListener("change", function (e) {
+    if (["rgn", "rga", "rgv"].indexOf(e.target.id) >= 0) { state[e.target.id] = e.target.value; render(); }
+  });
+  function ruGrammarClick(t) {
+    if (t.dataset.rgmode) { state.rgmode = t.dataset.rgmode; state.gq = null; return true; }
+    return null;
+  }
+
   // ---- Map: offline outlines (explorer/map.js), this palace's towns and landmarks. ----
   function viewMap(p) {
     var own = (D.places || {})[p.id] || [];
@@ -1666,7 +1756,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1677,7 +1767,7 @@
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","sents","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -1688,7 +1778,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -1713,7 +1803,7 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
@@ -1734,6 +1824,7 @@
     }
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
+    if (vc == null) vc = ruGrammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
     if (t.dataset.ch != null) { state.ch = +t.dataset.ch; render(); return; }
