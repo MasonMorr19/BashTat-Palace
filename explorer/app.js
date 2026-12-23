@@ -1095,6 +1095,33 @@
     state.awmsg = "Downloaded. Once import_words.bat has run, tap Clear this list."; render();
   }
 
+  // ---- 🎶 Zır: songs kept in songs/private/<palace>/ on this PC (textbook tracks and the like).
+  // Listed by tools/serve.py (GET /zir-list) and played from /zir/<palace>/<file>; never in the page, GitHub or the web copy.
+  var ZIR = null;
+  function viewZir(p) {
+    var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
+      "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
+    if (!onServer()) return h + '<div class="panel">Your songs play here when you open <b>BashTat.bat</b> on your PC. This copy has none, on purpose: songs from books stay private.</div>';
+    if (ZIR === null) {
+      ZIR = {};
+      fetch("/zir-list").then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ZIR = j || {}; render(); }).catch(function () { ZIR = {}; render(); });
+      return h + '<p class="meta">Looking for your songs…</p>';
+    }
+    var songs = ZIR[p.id] || [];
+    if (!songs.length) return h + '<div class="panel">No songs yet in songs/private/' + p.id + "/. Copy an .mp3 or .wav there, then press F5.</div>";
+    var known = {};
+    allWords(p).forEach(function (x) { known[String(x.w).toLowerCase()] = x.en; });
+    return h + songs.map(function (s) {
+      var words = {}, hits = [];
+      String(s.notes || "").toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).forEach(function (w) {
+        if (w && known[w] !== undefined && !words[w]) { words[w] = 1; hits.push(w); }
+      });
+      return '<div class="panel"><h3>' + esc(s.title) + '</h3><audio controls preload="none" style="width:100%" src="/zir/' + p.id + "/" + encodeURIComponent(s.file) + '"></audio>' +
+        (hits.length ? '<p class="meta">Palace words in it: ' + hits.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '">' + esc(w) + '</button> <span class="en">' + esc(known[w]) + "</span>"; }).join(" · ") + "</p>" : "") +
+        (s.notes ? '<pre style="white-space:pre-wrap;font:inherit">' + esc(s.notes) + "</pre>" : '<p class="meta">No words yet: keep them in ' + esc(s.file.replace(/\.[^.]+$/, "")) + ".txt beside the song.</p>") + "</div>";
+    }).join("");
+  }
+
   // ---- 📚 Text hunt: a book or text (.txt / .md, or pasted) becomes sentences to read, hear and record.
   // Open texts (free to share) go to corpus/open and GitHub; private ones (a book you own) stay in
   // corpus/private on this PC. Saving needs BashTat.bat; the word list works anywhere. tools/corpus.py ----
@@ -1760,7 +1787,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1782,7 +1809,7 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
