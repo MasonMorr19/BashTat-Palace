@@ -32,7 +32,7 @@ PROMPTS = ROOT / "app" / "data" / "paint" / "prompts.json"
 PORT = 8766
 LOCAL = "stabilityai/sd-turbo"
 ONLINE = "black-forest-labs/FLUX.1-schnell"
-_painters, _lock = {}, threading.Lock()
+_painters, _pipes, _lock = {}, {}, threading.RLock()
 
 
 def pic_dir(palace: str) -> Path:
@@ -69,6 +69,7 @@ def load_local():
     print(f"Painting on {'the graphics card: ' + torch.cuda.get_device_name(0) if dev == 'cuda' else 'the processor'}")
     pipe = AutoPipelineForText2Image.from_pretrained(LOCAL, torch_dtype=torch.float16 if dev == "cuda" else torch.float32).to(dev)
     pipe.set_progress_bar_config(disable=True)
+    _pipes["local"] = pipe
 
     def make(prompt, negative, seed, steps=1, on_step=None):
         g = torch.Generator("cpu").manual_seed(seed)
@@ -88,6 +89,28 @@ def load_local():
         return pipe(prompt=prompt, num_inference_steps=steps, guidance_scale=0.0, width=512, height=512,
                     generator=g, **kw).images[0]
     return make
+
+
+PASSES = 3          # pass 1 paints, passes 2 and 3 redraw it gently
+REFINE = 0.34       # how much a pass may change: 0.5 redrew a boy as a telescope, 0.34 kept him
+FINAL_SIZE = 768    # the last pass is painted bigger, for finer detail
+
+
+def load_refiner():
+    """Image-to-image with the same sd-turbo weights (shared with load_local, so no second copy in memory)."""
+    import torch
+    from diffusers import AutoPipelineForImage2Image
+    painter("local")
+    pipe = AutoPipelineForImage2Image.from_pipe(_pipes["local"])
+    pipe.set_progress_bar_config(disable=True)
+
+    def redraw(img, prompt, seed, size):
+        from PIL import Image
+        img = img.convert("RGB").resize((size, size), Image.LANCZOS)
+        g = torch.Generator("cpu").manual_seed(seed)
+        return pipe(prompt=prompt, image=img, strength=REFINE, num_inference_steps=3, guidance_scale=0.0,
+                    generator=g).images[0]
+    return redraw
 
 
 def load_online():
@@ -120,7 +143,7 @@ def load_online():
 def painter(where: str):
     with _lock:
         if where not in _painters:
-            _painters[where] = load_online() if where == "online" else load_local()
+            _painters[where] = {"online": load_online, "refine": load_refiner}.get(where, load_local)()
         return _painters[where]
 
 
@@ -173,6 +196,38 @@ def paint(item: dict, prompt: str, where: str, again: bool, style: str, negative
             "made": time.strftime("%Y-%m-%d %H:%M"), "steps": steps}
     idx[pid] = made | {"reroll": reroll, "title": item["title"], "seconds": round(time.time() - t0),
                        "shown": v, "versions": hist + [made | {"v": v}]}
+    write_index(pal, idx)
+    return idx[pid]
+
+
+def refine(item: dict, style: str) -> dict:
+    """Passes 2 and 3: redraw the picture the palace shows, gently, twice. Each pass is kept as a new version."""
+    import shutil
+    from PIL import Image
+    pal, pid = item["palace"], item["id"]
+    d = pic_dir(pal)
+    idx = read_index(pal)
+    rec = dict(idx.get(pid, {}))
+    prompt = rec.get("prompt", item["prompt"])
+    hist = list(rec.get("versions", []))
+    if not versions(pal, pid):  # keep a picture made before versions
+        shutil.copyfile(d / f"{pid}.jpg", d / f"{pid}.v1.jpg")
+        hist = [{k: rec[k] for k in ("prompt", "seed", "painter", "made") if k in rec} | {"v": 1}]
+    v = max([x.get("v", 0) for x in hist] + [int(f.stem.rsplit(".v", 1)[1]) for f in versions(pal, pid)])
+    with Image.open(d / f"{pid}.jpg") as f:  # closed before we overwrite it (Windows locks open files)
+        img = f.convert("RGB")
+    seed = rec.get("seed", item["seed"])
+    t0 = time.time()
+    for n in range(2, PASSES + 1):
+        img = painter("refine")(img, f"{style}. {prompt}", seed + n - 1, FINAL_SIZE if n == PASSES else 512)
+        v += 1
+        img.convert("RGB").save(d / f"{pid}.v{v}.jpg", quality=88)
+        hist.append({"prompt": prompt, "seed": seed + n - 1, "painter": LOCAL, "pass": n,
+                     "made": time.strftime("%Y-%m-%d %H:%M"), "v": v})
+    shutil.copyfile(d / f"{pid}.v{v}.jpg", d / f"{pid}.jpg")
+    idx = read_index(pal)
+    idx[pid] = rec | {"title": item["title"], "prompt": prompt, "seed": seed, "shown": v, "passes": PASSES,
+                      "refine_seconds": round(time.time() - t0), "versions": hist}
     write_index(pal, idx)
     return idx[pid]
 

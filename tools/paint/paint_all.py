@@ -3,6 +3,7 @@
     python tools/paint/paint_all.py                 # all palaces, only pictures not made yet
     python tools/paint/paint_all.py --palace tatar  # one palace
     python tools/paint/paint_all.py --only russian-book_  # only ids that start like this
+    python tools/paint/paint_all.py --passes 3      # paint, then redraw gently twice and show the third
     python tools/paint/paint_all.py --limit 5       # a short test
 
 Double-click paint_all.bat for a window you can watch. It uses the same offline painter as the
@@ -131,6 +132,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--palace", choices=["bashkir", "tatar", "turkish", "russian"])
     ap.add_argument("--only", default="", help="paint only pictures whose id starts with this")
+    ap.add_argument("--passes", type=int, choices=[1, paint.PASSES], default=1,
+                    help="3 = redraw each picture gently twice more, made ones too; every version is kept")
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args(argv)
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
@@ -138,12 +141,17 @@ def main(argv=None):
     total = [i for i in data["items"] if not a.palace or i["palace"] == a.palace]
     again = repaint_list(data["items"], a.palace)
     left = again + [it for it in todo(data["items"], a.palace) if it["id"] not in {x["id"] for x in again}]
+    if a.passes > 1:  # pictures already made, but not refined yet
+        queued = {x["id"] for x in left}
+        index = {p: paint.read_index(p) for p in {i["palace"] for i in total}}
+        left += [it | {"made": True} for it in total if it["id"] not in queued
+                 and index[it["palace"]].get(it["id"], {}).get("passes", 1) < a.passes]
     if a.only:
         left = [it for it in left if it["id"].startswith(a.only)]
     if a.limit:
         left = left[:a.limit]
     print(f"BashTat paint: {len(total) - len(todo(data['items'], a.palace))} of {len(total)} pictures made; "
-          f"painting {len(left)} now (offline, {paint.LOCAL}), {len(again)} of them repaints you asked for.")
+          f"painting {len(left)} now (offline, {paint.LOCAL}, {a.passes} pass{'es' if a.passes > 1 else ''} each), {len(again)} of them repaints you asked for.")
     if not left:
         print("Nothing to paint. All pictures are made.")
         return
@@ -168,7 +176,10 @@ def main(argv=None):
         if it.get("note"):  # your words from Settings > Pictures, e.g. "six minarets, blue tiles inside"
             prompt = f"{prompt}, {it['note']}"
         t0 = time.time()
-        paint.paint(it, prompt, "local", bool(it.get("repaint")), data["style"], data["negative"])
+        if not it.get("made"):
+            paint.paint(it, prompt, "local", bool(it.get("repaint")), data["style"], data["negative"])
+        if a.passes > 1:
+            paint.refine(it, data["style"])
         if it.get("repaint"):
             drop_from_repaint(it["id"])
         times.append(time.time() - t0)
