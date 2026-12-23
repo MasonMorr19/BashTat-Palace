@@ -31,6 +31,7 @@ from utils.retry import RetryConfig
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from build_explorer import beats, inline_page as explorer_page, map_page, study_zip  # noqa: E402
 import nature_walk  # noqa: E402
+import selam_plan  # noqa: E402
 
 # --- Audio Setup with Retry Logic ---
 try:
@@ -390,7 +391,7 @@ def load_selam():
     return _load_json("tatar", "selam.json", {"modules": []})
 
 
-def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str):
+def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str, listen: bool = False):
     """One multiple-choice question at a time, four options, score kept for the visit."""
     import random
     if len(items) < 2:
@@ -404,7 +405,11 @@ def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str):
     options = rng.sample(wrong, min(3, len(wrong))) + [answer_of(item)]
     rng.shuffle(options)
     st.markdown(intro)
-    st.markdown(f"### {prompt_of(item)}")
+    if listen:
+        if st.button("🔊 Listen", key=f"{key}_play_{state['seed']}"):
+            play_audio(prompt_of(item))
+    else:
+        st.markdown(f"### {prompt_of(item)}")
     cols = st.columns(len(options))
     for i, opt in enumerate(options):
         if cols[i].button(opt, key=f"{key}_opt_{state['seed']}_{i}", use_container_width=True):
@@ -4063,9 +4068,9 @@ elif "Сәлам course" in selected_page:
                                    format_func=lambda i: f"{lessons[i]['n']} {lessons[i]['tt']} · {lessons[i]['en']}")]
         kk = [dict(w, ans="Кем? (who)" if w["kem"] else "Нәрсә? (what)")
               for l in lessons for w in l["words"] if "kem" in w]
-        names = ["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "🗣️ Sentence quiz"]
+        names = ["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "🗣️ Sentence quiz", "🎧 Listen", "✏️ Fill the gap", "📅 My pace"]
         tabs = st.tabs(names + (["👤 Кем or Нәрсә?"] if kk else []))
-        tab_w, tab_s, tab_q, tab_f = tabs[:4]
+        tab_w, tab_s, tab_q, tab_f, tab_l, tab_g, tab_p = tabs[:7]
         with tab_w:
             if les.get("rule"):
                 st.info(les["rule"])
@@ -4098,8 +4103,27 @@ elif "Сәлам course" in selected_page:
         with tab_f:
             selam_quiz(f"selam_sent_{mod['id']}", [f for l in lessons for f in l.get("frames", [])],
                        lambda f: f["tt"], lambda f: f["en"], "Read the whole sentence, then pick what it says.")
+        frames = [f for l in lessons for f in l.get("frames", [])]
+        with tab_l:
+            selam_quiz(f"selam_listen_{mod['id']}", frames, lambda f: f["tt"], lambda f: f["en"],
+                       "Listen without reading, then pick what you heard.", listen=True)
+        with tab_g:
+            gaps = [dict(f, gap=selam_plan.gap(f["tt"])[0], word=selam_plan.gap(f["tt"])[1]) for f in frames]
+            selam_quiz(f"selam_gap_{mod['id']}", gaps, lambda f: f"{f['gap']}  \n*{f['en']}*", lambda f: f["word"],
+                       "One word is missing. Which one fits?")
+        with tab_p:
+            st.markdown("The course is usually taught over 10 to 15 weeks. An accelerated class can do it in 7. "
+                        "This is a map, not a deadline: stay in a week as long as you like.")
+            pace = st.selectbox("Pace", selam_plan.PACES, format_func=lambda x: x[1], index=1, key="selam_pace")
+            plan = selam_plan.weeks(mods, pace[0])
+            week = st.selectbox("Week", range(pace[0]), format_func=lambda i: f"Week {i + 1} · {len(plan[i])} lessons",
+                                key=f"selam_week_{pace[0]}")
+            for a, b in plan[week]:
+                x = mods[a]["lessons"][b]
+                st.markdown(f"- **{mods[a]['title']}, lesson {x['n']}:** {x['tt']} · {x['en']}")
+            st.markdown("#### A week's rhythm\n" + "\n".join(f"- **{d}:** {t}" for d, t in selam_plan.RHYTHM))
         if kk:
-            with tabs[4]:
+            with tabs[7]:
                 selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
                            "Do you ask **кем?** or **нәрсә?** about it? (Animals get кем? too.)")
 

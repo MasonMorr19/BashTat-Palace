@@ -2,7 +2,11 @@
 import json
 import pathlib
 import re
+import sys
 import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "tools"))
+import selam_plan  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "app" / "data" / "tatar" / "selam.json").read_text(encoding="utf-8"))
@@ -37,6 +41,23 @@ class SelamData(unittest.TestCase):
             self.assertGreaterEqual(len(frames), 4, m["id"])
             self.assertEqual(len(frames), len({f["tt"] for f in frames}), m["id"])
             self.assertEqual(len(frames), len({f["en"] for f in frames}), m["id"])
+
+    def test_gaps_can_be_filled(self):
+        for m in DATA["modules"]:
+            words = set()
+            for f in (f for l in m["lessons"] for f in l.get("frames", [])):
+                shown, word = selam_plan.gap(f["tt"])
+                self.assertEqual(shown.count("_____"), 1)
+                self.assertEqual(shown.replace("_____", word).lower(), f["tt"].lower())
+                words.add(word)
+            self.assertGreaterEqual(len(words), 4, m["id"])
+
+    def test_every_pace_covers_every_lesson_once_in_order(self):
+        every = [(a, b) for a, m in enumerate(DATA["modules"]) for b in range(len(m["lessons"]))]
+        for n, _ in selam_plan.PACES:
+            plan = selam_plan.weeks(DATA["modules"], n)
+            self.assertEqual([x for w in plan for x in w], every)
+            self.assertLessEqual(max(map(len, plan)) - min(map(len, plan)), 1)
 
     def test_kem_and_narse_both_present(self):
         for m in DATA["modules"]:

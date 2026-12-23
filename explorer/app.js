@@ -1485,7 +1485,7 @@
 
   // ---- 📗 Сәлам course and 🎓 Lectures & Books (Tatar Mind) ----
   // One question at a time, four options; the same rules as Streamlit's selam_quiz.
-  function mcq(key, items, promptOf, answerOf, intro) {
+  function mcq(key, items, promptOf, answerOf, intro, listen) {
     if (items.length < 2) return "<p>Not enough items here for a quiz.</p>";
     var q = (state.mcq = state.mcq || {})[key] = (state.mcq[key] || { seed: 0, right: 0, asked: 0, said: null });
     var seed = q.seed * 7919 + key.length * 31, pick = items[seed % items.length], ans = answerOf(pick);
@@ -1494,7 +1494,7 @@
     for (var i = 0; i < wrong.length && opts.length < 3; i++) opts.push(wrong[(seed + i * 5) % wrong.length]);
     opts = opts.filter(function (o, k) { return opts.indexOf(o) === k; });
     opts.splice(seed % (opts.length + 1), 0, ans);
-    return "<p>" + intro + '</p><h3 lang="tt">' + esc(promptOf(pick)) + '</h3><div class="row">' + opts.map(function (o) {
+    return "<p>" + intro + '</p><h3 lang="tt">' + (listen ? '<button class="pill" data-say="' + esc(promptOf(pick)) + '">🔊 Listen</button>' : esc(promptOf(pick))) + '</h3><div class="row">' + opts.map(function (o) {
       return '<button class="pill" data-mcq="' + esc(key) + '" data-ans="' + esc(o) + '" data-right="' + esc(ans) + '" data-tt="' + esc(pick.tt || "") + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
       (q.said ? '<p class="' + (q.said[0] ? "ok" : "warn") + '">' + (q.said[0] ? "✅ Yes: " : "Not quite. It was: ") + esc(q.said[1]) + "</p>" : "") +
       '<p class="meta">' + q.right + " of " + q.asked + " right this visit</p>";
@@ -1526,7 +1526,7 @@
     var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
     if (!mods.length) return "<p>No Сәлам modules yet.</p>";
     var mi = Math.min(state.selm || 0, mods.length - 1), mod = mods[mi], les = mod.lessons, li = Math.min(state.sell || 0, les.length - 1), l = les[li], tab = state.seltab || "words";
-    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["sent", "🗣️ Sentence quiz"]];
+    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["sent", "🗣️ Sentence quiz"], ["hear", "🎧 Listen"], ["gap", "✏️ Fill the gap"], ["pace", "📅 My pace"]];
     if (les.some(function (x) { return x.words.some(function (w) { return "kem" in w; }); })) TABS.push(["kem", "👤 Кем or Нәрсә?"]);
     else if (tab === "kem") tab = "words";
     var body;
@@ -1541,9 +1541,17 @@
       body = mcq("sit" + mi, sits, function (x) { return x.en; }, function (x) { return x.tt; }, "Read the moment, then pick what you would say.");
     } else if (tab === "quiz") {
       body = mcq("q" + mi + "_" + li, l.words, function (w) { return w.tt; }, function (w) { return w.en; }, "What does it mean? Tap the English.");
-    } else if (tab === "sent") {
+    } else if (tab === "sent" || tab === "hear" || tab === "gap") {
       var fr = []; les.forEach(function (x) { (x.frames || []).forEach(function (f) { fr.push(f); }); });
-      body = mcq("sent" + mi, fr, function (f) { return f.tt; }, function (f) { return f.en; }, "Read the whole sentence, then pick what it says.");
+      body = tab === "gap" ? mcq("gap" + mi, fr, function (f) { return f.gap + " (" + f.en + ")"; }, function (f) { return f.word; }, "One word is missing. Which one fits?") :
+        mcq(tab + mi, fr, function (f) { return f.tt; }, function (f) { return f.en; }, tab === "hear" ? "Listen without reading, then pick what you heard." : "Read the whole sentence, then pick what it says.", tab === "hear");
+    } else if (tab === "pace") {
+      var pi = state.selp === undefined ? 1 : state.selp, pc = S.paces[pi], wk = Math.min(state.selw || 0, pc.n - 1);
+      body = "<p>The course is usually taught over 10 to 15 weeks. An accelerated class can do it in 7. This is a map, not a deadline: stay in a week as long as you like.</p>" +
+        '<label>Pace <select id="selp">' + S.paces.map(function (p, i) { return '<option value="' + i + '"' + (i === pi ? " selected" : "") + ">" + esc(p.name) + "</option>"; }).join("") + "</select></label> " +
+        '<label>Week <select id="selw">' + pc.weeks.map(function (w, i) { return '<option value="' + i + '"' + (i === wk ? " selected" : "") + ">Week " + (i + 1) + " · " + w.length + " lessons</option>"; }).join("") + "</select></label>" +
+        "<ul>" + pc.weeks[wk].map(function (p) { var x = mods[p[0]].lessons[p[1]]; return "<li>" + '<button class="cell" data-selgo="' + p[0] + "," + p[1] + '"><b>' + esc(mods[p[0]].title + ", lesson " + x.n) + "</b> " + esc(x.tt + " · " + x.en) + "</button></li>"; }).join("") + "</ul>" +
+        "<h4>A week's rhythm</h4><ul>" + S.rhythm.map(function (r) { return "<li><b>" + esc(r[0]) + ":</b> " + esc(r[1]) + "</li>"; }).join("") + "</ul>";
     } else {
       var kk = []; les.forEach(function (x) { x.words.forEach(function (w) { if ("kem" in w) kk.push({ tt: w.tt, en: w.en, ans: w.kem ? "Кем? (who)" : "Нәрсә? (what)" }); }); });
       body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it? (Animals get кем? too.)");
@@ -1718,7 +1726,7 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-selgo],[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
@@ -1759,6 +1767,7 @@
       var sa = document.createElement("a"); sa.href = URL.createObjectURL(new Blob([JSON.stringify(dump, null, 1)], { type: "application/json" })); sa.download = "bashtat_progress_" + isoDay() + ".json"; document.body.appendChild(sa); sa.click(); sa.remove(); return; }
     if (t.id === "sreset") { if (!state.sresetArm) { state.sresetArm = true; state.smsg = ""; render(); return; }
       Object.keys(localStorage).filter(function (k) { return k.indexOf("bashtat-") === 0 && k !== SKEY; }).forEach(function (k) { localStorage.removeItem(k); }); state.sresetArm = false; state.smsg = "Progress reset. Your settings are kept."; render(); return; }
+    if (t.dataset.selgo) { var sg = t.dataset.selgo.split(","); state.selm = +sg[0]; state.sell = +sg[1]; state.seltab = "words"; render(); return; }
     if (t.dataset.seltab) { state.seltab = t.dataset.seltab; render(); return; }
     if (t.dataset.mcq) { var mq = state.mcq[t.dataset.mcq], okq = t.dataset.ans === t.dataset.right; mq.asked++; if (okq) mq.right++; mq.said = [okq, t.dataset.right]; mq.seed++; render(); if (t.dataset.tt) say(t.dataset.tt); return; }
     if (t.dataset.sptab) { stopTimer(); state.sptab = t.dataset.sptab; state.spmsg = ""; render(); return; }
@@ -1823,6 +1832,8 @@
     if (e.target.id === "srate") { var st0 = settings(); st0.rate = +e.target.value; try { localStorage.setItem(SKEY, JSON.stringify(st0)); } catch (er) { /* private mode */ } render(); }
     if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
     if (e.target.id === "selm") { state.selm = +e.target.value; state.sell = 0; render(); }
+    if (e.target.id === "selp") { state.selp = +e.target.value; state.selw = 0; render(); }
+    if (e.target.id === "selw") { state.selw = +e.target.value; render(); }
     if (e.target.id === "sell") { state.sell = +e.target.value; render(); }
     if (e.target.id === "ccode") { state.ccode = e.target.value; render(); }
     if (e.target.id === "ccsens") { state.ccsens = e.target.checked; render(); }

@@ -387,8 +387,11 @@ your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
 one module at a time: word cards with beats and the Tatar voice, "Say it in a
 sentence" lines, a short grammar note per lesson, and the quizzes: What do
 you say? for a moment in the day, a meaning quiz, a sentence quiz (read the
-whole sentence, pick what it says), and Кем or Нәрсә? in Modules 1 and 2. The data
-is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
+whole sentence, pick what it says), 🎧 Listen (the same sentences by ear),
+✏️ Fill the gap (one word is missing), and Кем or Нәрсә? in Modules 1 and 2.
+📅 My pace deals the 118 lessons out over 7, 10, 12 or 15 weeks: the course is
+usually taught over 10 to 15, and an accelerated class can do it in 7. It is a map,
+not a deadline (`tools/selam_plan.py`, shared by both versions). The data is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
 It holds **our own** word lists, sentences and situations only: the book's
 text, pictures and audio stay out of this public repo, and its own audio is on
 its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
