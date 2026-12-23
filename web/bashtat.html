@@ -1035,6 +1035,32 @@ blockquote { border-left:4px solid #d6d9e0; margin:10px 0; padding:4px 14px; col
   .nature-room { grid-template-columns:minmax(0,1fr); gap:10px; }
   .nature-room .word .w { font-size:1.8rem; }
 }
+/* ---- Phones (2026-12-23): nothing wider than the screen, Perch tables as stacked cards, bigger tap targets ---- */
+main img, main svg, main video, main iframe, main select, main input, main textarea { max-width:100%; }
+main code, main a, main td { overflow-wrap:anywhere; }
+@media (max-width:700px) {
+  main { overflow-x:hidden; }
+  main table { display:block; max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  .pics { grid-template-columns:minmax(0,1fr); }
+  .pook table.rooms, .pook table.rooms tbody, .pook table.rooms tr, .pook table.rooms td { display:block; width:auto; overflow:visible; }
+  .pook table.rooms tr:first-child { display:none; }               /* the header row: each card says what it is */
+  .pook table.rooms tr { border:1px solid #e3e5ea; border-radius:12px; padding:8px 10px; margin:10px 0; background:#fff; }
+  .pook table.rooms td { border:0; padding:4px 0; }
+  .pook table.rooms td .picbox:has(img.small) { width:100%; display:block; }
+  .pook table.rooms td img.pic.small { width:100%; max-width:100%; height:auto; border-radius:10px; }
+  .pook table.rooms .meta, main .meta { font-size:.85rem; }
+  .nature-room { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:10px; }
+  .nature-room > div:first-child { grid-column:1 / -1; }
+  .nature-room .word { padding:12px; } .nature-room .word .w { font-size:1.5rem; overflow-wrap:anywhere; }
+  .word .w { overflow-wrap:anywhere; }
+  main h1.title { font-size:1.7rem; }
+  #menu { top:8px; left:8px; padding:8px 14px; }
+}
+@media (pointer:coarse) {
+  .pill, .btn, main button:not(.cell) { min-height:40px; }
+  main button.cell { padding:4px 6px; min-height:32px; }
+  .radios button { padding:10px 8px; }
+}
 
 </style>
 </head>
