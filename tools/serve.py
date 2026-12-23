@@ -115,7 +115,7 @@ def save_text(req: dict) -> dict:
 JOBS = {"hunt": ("BashTat text hunt", "hunt.bat"), "import_words": ("BashTat word inbox", "import_words.bat"),
         "record": ("BashTat recording", "record_audio.bat"), "paint_all": ("BashTat painting pictures", "paint_all.bat"),
         "push": ("BashTat push to GitHub", "push_recordings.bat"), "stop_recording": ("stop", "stop_recording.bat"),
-        "stop_painting": ("stop", "stop_painting.bat")}
+        "stop_painting": ("stop", "stop_painting.bat"), "zir": ("BashTat Zir songs", "zir.bat")}
 
 
 def run_job(req: dict, root: pathlib.Path = ROOT, launch=None) -> dict:
