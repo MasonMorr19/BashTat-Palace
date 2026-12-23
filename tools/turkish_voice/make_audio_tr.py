@@ -137,6 +137,8 @@ def collect(data: Path = DATA, everything: bool = False) -> list[str]:
         out.append(p.get("name", ""))
         for r in p.get("rooms", []):
             out += [r.get("room", ""), r.get("word", ""), r.get("sentence", "")]
+            # quoted example sentences; the voice drops digits, so lines with numbers stay with the browser voice
+            out += [x["t"] for x in r.get("sentences", []) if not re.search(r"\d", x["t"])]
     for s in (load("songs.json") or {}).get("songs", []):
         out.append(s.get("title", ""))
         out += s.get("words", [])

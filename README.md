@@ -469,6 +469,9 @@ Download them into a folder outside the repo (`open_data/smol/en_ba.jsonl`, `ope
 
 `tools/audio_gaps.py` lists every Bashkir and Tatar text the apps can play (browser page and Streamlit) that has no recorded clip yet, area by area: the palace walk (station words, lines, pook places), the Streamlit rooms (words, Сәлам, expressions, Verb Lab), the Verb Lab chart (every infinitive and every form: 7 tenses, yes and no, all persons, 157 verbs), the Grammar guide, and, as optional areas, the open Dictionary and example sentences. It uses the same key as the apps (md5 of the tidied text), so a text it calls recorded really plays. Table on 14 December 2026, before the gap run:
 
+Turkish has its own recorder, `tools/turkish_voice/make_audio_tr.py --list`. Since 2026-12-23 it also reads the example sentences
+quoted in the Perch rooms (81 clips), except lines with digits: the offline voice skips numbers, so those keep the browser's voice.
+
 | Palace | Area | Texts | Recorded | Missing |
 |---|---|---|---|---|
 | bashkir | palace walk | 307 | 283 | 24 |
