@@ -286,8 +286,16 @@ def slim_data(path):
             encoding="utf-8")
 
 
+def base_of(version):
+    """The folder every file but index.html sits in, new for each version (V_1.14 -> v1-14/): the artifact
+    server refuses to bring back a path that an earlier upload removed, so each version uses fresh paths
+    and the last publish call removes the old version's files."""
+    return "v" + version.removeprefix("V_").replace(".", "-") + "/"
+
+
 def index_html(version):
     s = (EX / "index.html").read_text(encoding="utf-8")
+    base = base_of(version)
     for tag in ("<title>БашТат · BashTat</title>", '<h1 class="brand">🏰 БашТат · BashTat</h1>', '<script src="data.js"></script>'):
         if tag not in s:
             sys.exit(f"explorer/index.html no longer has {tag!r}; update tools/build_artifact.py")
@@ -297,7 +305,8 @@ def index_html(version):
     s = s.replace('<script src="data.js"></script>',
                   '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_WEB = true; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>\n' +
                   "\n".join(f'<script src="open-{p}.js"></script>' for p in OPEN_PALACES))
-    return s
+    s = re.sub(r'(<script src="|<link rel="stylesheet" href=")(?!https?:)([^"]+)"', lambda m: m.group(1) + base + m.group(2) + '"', s)
+    return s.replace("window.BASHTAT_CLIPROOT = \"\";", f"window.BASHTAT_CLIPROOT = \"\"; window.BASHTAT_BASE = {json.dumps(base)};")
 
 
 def check(out):
@@ -336,6 +345,11 @@ def main():
     so_far = sum(p.stat().st_size for p in out.rglob("*") if p.is_file())
     clips, packs = pack_audio(out, LIMIT - MARGIN - so_far - 8 * 2**20)  # room for audio/index.json (about 6 MiB at 80,000 clips)
     check(out)
+    base = out / base_of(version)
+    base.mkdir()
+    for x in sorted(out.iterdir()):
+        if x.name != "index.html" and x != base:
+            x.rename(base / x.name)
     files = sorted(p for p in out.rglob("*") if p.is_file())
     size = sum(p.stat().st_size for p in files)
     if len(files) > 500:
