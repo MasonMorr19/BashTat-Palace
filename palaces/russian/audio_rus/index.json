@@ -1,8 +1,38 @@
 {
+ "0001df50cebf8e9a87736bfd6add7558": {
+  "crisp": true,
+  "said": "выключатель",
+  "text": "выключатель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "002fbfe5340ab11cd6c22f5a9c5399f9": {
+  "crisp": true,
+  "said": "звонок",
+  "text": "звонок",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "009a7c47a66db47b534253974fb7a20b": {
+  "crisp": true,
+  "said": "коридор",
+  "text": "коридор",
+  "voice": "facebook/mms-tts-rus"
+ },
  "01856d25c39205b8ae7c7f8b1162fdf5": {
   "crisp": true,
   "said": "это пила",
   "text": "Это пила.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "01b6da4225b71f987420a5ddadfd385e": {
+  "crisp": true,
+  "said": "забота",
+  "text": "забота",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "02556f3870daa9182854230002d9ef22": {
+  "crisp": true,
+  "said": "правда",
+  "text": "правда",
   "voice": "facebook/mms-tts-rus"
  },
  "026f813c0f714b76f9fe763c056f0a46": {
@@ -11,16 +41,34 @@
   "text": "Это мука.",
   "voice": "facebook/mms-tts-rus"
  },
+ "02c52f38dd36a8387e6cbc5000191329": {
+  "crisp": true,
+  "said": "оранжерея",
+  "text": "оранжерея",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0359c6381cdb5fd421d0b558b79ffeda": {
   "crisp": true,
   "said": "это яблоко",
   "text": "Это яблоко.",
   "voice": "facebook/mms-tts-rus"
  },
+ "03f986d375ff1b275dbbdd31dcf34660": {
+  "crisp": true,
+  "said": "чиновник",
+  "text": "чиновник",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0472759969619b6181969c5df086e097": {
   "crisp": true,
   "said": "это молодость",
   "text": "Это молодость.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "051307fa10b2376ec4c4ce80330cd25d": {
+  "crisp": true,
+  "said": "собеседник",
+  "text": "собеседник",
   "voice": "facebook/mms-tts-rus"
  },
  "05653352f25b6f927dea0cc95c923022": {
@@ -33,6 +81,12 @@
   "crisp": true,
   "said": "это литература",
   "text": "Это литература.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "0691719c291b1d62d05426cafbf0cec4": {
+  "crisp": true,
+  "said": "свадьба",
+  "text": "свадьба",
   "voice": "facebook/mms-tts-rus"
  },
  "06939132e60894486ed1978ae12d13d3": {
@@ -63,6 +117,12 @@
   "crisp": true,
   "said": "ворона",
   "text": "ворона",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "07a2a4467a90f2d24a17a77475c30068": {
+  "crisp": true,
+  "said": "загадка",
+  "text": "загадка",
   "voice": "facebook/mms-tts-rus"
  },
  "07b87a82f0519ab1e8094b780f910edc": {
@@ -107,6 +167,12 @@
   "text": "Это стул.",
   "voice": "facebook/mms-tts-rus"
  },
+ "09161538ae3f4e9147aa2cc2f30149f3": {
+  "crisp": true,
+  "said": "рельсы",
+  "text": "рельсы",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0919b71f81c1c284af2ea8a41591b8ef": {
   "crisp": true,
   "said": "рыба",
@@ -123,6 +189,12 @@
   "crisp": true,
   "said": "щука",
   "text": "щука",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "0a1c03a624865234593da2b20b5ef96f": {
+  "crisp": true,
+  "said": "зной",
+  "text": "зной",
   "voice": "facebook/mms-tts-rus"
  },
  "0ae1cdffe19f2bdfc7aac55c25acd842": {
@@ -167,6 +239,12 @@
   "text": "медведь",
   "voice": "facebook/mms-tts-rus"
  },
+ "0dca49a73100ef5f020adc23f2675292": {
+  "crisp": true,
+  "said": "курьер",
+  "text": "курьер",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0dd6a225951ae51ba13d7812b0ac2d54": {
   "crisp": true,
   "said": "это кровать",
@@ -191,6 +269,12 @@
   "text": "Это подсолнечник.",
   "voice": "facebook/mms-tts-rus"
  },
+ "0fba9bdd40e1da111f4c4d3bc4311d2c": {
+  "crisp": true,
+  "said": "сыр",
+  "text": "сыр",
+  "voice": "facebook/mms-tts-rus"
+ },
  "0fe9ef886410f763de45bec48356b8e3": {
   "crisp": true,
   "said": "что это",
@@ -207,6 +291,12 @@
   "crisp": true,
   "said": "иволга",
   "text": "иволга",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "10d6949f9c47eb0b41f8907d5f4416d8": {
+  "crisp": true,
+  "said": "черепица",
+  "text": "черепица",
   "voice": "facebook/mms-tts-rus"
  },
  "11102017c177e52022b2e36f35971d29": {
@@ -255,6 +345,24 @@
   "crisp": true,
   "said": "колодец",
   "text": "колодец",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "148975e10290a2d4822024166938f12f": {
+  "crisp": true,
+  "said": "сумерки",
+  "text": "сумерки",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "14a4f13c86c7508a207a9e1ef263f6fc": {
+  "crisp": true,
+  "said": "приемный",
+  "text": "приёмный",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "14bbc808d255331c144ee67f445a178a": {
+  "crisp": true,
+  "said": "пристань",
+  "text": "пристань",
   "voice": "facebook/mms-tts-rus"
  },
  "15b16794c0d4bf400d1a3332dd7a5c47": {
@@ -395,6 +503,12 @@
   "text": "Это лягушка.",
   "voice": "facebook/mms-tts-rus"
  },
+ "1b45189971852b81962a77df0cddf5a7": {
+  "crisp": true,
+  "said": "стая",
+  "text": "стая",
+  "voice": "facebook/mms-tts-rus"
+ },
  "1b8294ab56629bdefa587eb6658e909d": {
   "crisp": true,
   "said": "лампа",
@@ -425,10 +539,22 @@
   "text": "платить",
   "voice": "facebook/mms-tts-rus"
  },
+ "1ca367453cea47715fb2eff24fe57cbb": {
+  "crisp": true,
+  "said": "приказчик",
+  "text": "приказчик",
+  "voice": "facebook/mms-tts-rus"
+ },
  "1ccdc6a4ee567befcc6af6b894268aed": {
   "crisp": true,
   "said": "береза",
   "text": "берёза",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1cea3a640bb818baa4056a0ac56ec026": {
+  "crisp": true,
+  "said": "посылка",
+  "text": "посылка",
   "voice": "facebook/mms-tts-rus"
  },
  "1d7e2250b0f7d63e042699b1fb3b816d": {
@@ -443,10 +569,22 @@
   "text": "Это дерево.",
   "voice": "facebook/mms-tts-rus"
  },
+ "1e7811deac0adec6e4d4dbf234c60223": {
+  "crisp": true,
+  "said": "садовник",
+  "text": "садовник",
+  "voice": "facebook/mms-tts-rus"
+ },
  "1e7cabfd63c5fa0aa7862381052cf0ae": {
   "crisp": true,
   "said": "это здоровье",
   "text": "Это здоровье.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "1ed80917374308a56b1ad0b6568091d5": {
+  "crisp": true,
+  "said": "уют",
+  "text": "уют",
   "voice": "facebook/mms-tts-rus"
  },
  "1f21c629a256769b043ba3061f49356e": {
@@ -473,6 +611,18 @@
   "text": "Это альбом.",
   "voice": "facebook/mms-tts-rus"
  },
+ "21131fac46df9ff79a21df133f2a0c6c": {
+  "crisp": true,
+  "said": "сватовство",
+  "text": "сватовство",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "216486b4f8ca73a5983de72366395213": {
+  "crisp": true,
+  "said": "учитель рассказывает школьникам о древнем поэте. ребята строят машину времени и едут его искать. на берегу моря сидит слепой старик и помнит все",
+  "text": "Учитель рассказывает школьникам о древнем поэте. Ребята строят машину времени и едут его искать. На берегу моря сидит слепой старик и помнит всё.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "225c5bbd194205daec36764bf6f11bd9": {
   "crisp": true,
   "said": "изумруд",
@@ -489,6 +639,12 @@
   "crisp": true,
   "said": "это лампа",
   "text": "Это лампа.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "229bb924ac526522628e9c1c9538557b": {
+  "crisp": true,
+  "said": "улика",
+  "text": "улика",
   "voice": "facebook/mms-tts-rus"
  },
  "22a68c39e3f1d7567e67793d3d35f1d4": {
@@ -569,10 +725,34 @@
   "text": "цена",
   "voice": "facebook/mms-tts-rus"
  },
+ "2540ff64ae2e52eec2e70c474ccbe8b2": {
+  "crisp": true,
+  "said": "забвение",
+  "text": "забвение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "255659f2526e1559d25af0a02a22468b": {
   "crisp": true,
   "said": "календарь",
   "text": "календарь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "262be54213bfcc76a488896b39e7faca": {
+  "crisp": true,
+  "said": "телеграмма",
+  "text": "телеграмма",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2684565fe709bb7b59a840636aa2883a": {
+  "crisp": true,
+  "said": "обязанность",
+  "text": "обязанность",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "269a6e7cb14f7713d547294542ad277f": {
+  "crisp": true,
+  "said": "поздравление",
+  "text": "поздравление",
   "voice": "facebook/mms-tts-rus"
  },
  "26ce82364b91b61a5f5ff1b76700fbde": {
@@ -611,6 +791,12 @@
   "text": "Это сова.",
   "voice": "facebook/mms-tts-rus"
  },
+ "2989b67cd1e866d6447ecb370e043bea": {
+  "crisp": true,
+  "said": "воспитание",
+  "text": "воспитание",
+  "voice": "facebook/mms-tts-rus"
+ },
  "298a37e2bc3b1547cbb601586e9a4451": {
   "crisp": true,
   "said": "это весна",
@@ -641,6 +827,12 @@
   "text": "Это договорённость.",
   "voice": "facebook/mms-tts-rus"
  },
+ "2d1251fe4fc0a67189eef78db8f95e9b": {
+  "crisp": true,
+  "said": "связка",
+  "text": "связка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "2d6e1ac6eb3e9293abada0cc3a4184ce": {
   "crisp": true,
   "said": "валюта",
@@ -663,6 +855,18 @@
   "crisp": true,
   "said": "гора",
   "text": "гора",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2e0729a945c5ff47bade65ec476b77a9": {
+  "crisp": true,
+  "said": "мольберт",
+  "text": "мольберт",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "2e1445296e1590ab5c0f77e7fcc0265b": {
+  "crisp": true,
+  "said": "радость",
+  "text": "радость",
   "voice": "facebook/mms-tts-rus"
  },
  "2e7fc04f40cecc39f374d5be5830c892": {
@@ -743,10 +947,28 @@
   "text": "Это бабочка.",
   "voice": "facebook/mms-tts-rus"
  },
+ "35c2a06849a45429b6db42a059c8e261": {
+  "crisp": true,
+  "said": "кошелек",
+  "text": "кошелёк",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "35d3b2dc37cd8968df5a731a0db2c1db": {
+  "crisp": true,
+  "said": "рассвет",
+  "text": "рассвет",
+  "voice": "facebook/mms-tts-rus"
+ },
  "35ee5328fe08a033c4d7df869f89a42c": {
   "crisp": true,
   "said": "ель",
   "text": "ель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "36095e32adee0441573b8c4d0e3fb765": {
+  "crisp": true,
+  "said": "заброшенный",
+  "text": "заброшенный",
   "voice": "facebook/mms-tts-rus"
  },
  "360b41d4720a8cc0c1e67dcbf549851e": {
@@ -791,6 +1013,12 @@
   "text": "лето",
   "voice": "facebook/mms-tts-rus"
  },
+ "38bde48766475d02c67845cf031f036f": {
+  "crisp": true,
+  "said": "романс",
+  "text": "романс",
+  "voice": "facebook/mms-tts-rus"
+ },
  "38dc5c13264a3723b306c82f643fc7c7": {
   "crisp": true,
   "said": "телега",
@@ -801,6 +1029,12 @@
   "crisp": true,
   "said": "это колокол",
   "text": "Это колокол.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "3a338eaffd60ea1add4a72c931b3ba9e": {
+  "crisp": true,
+  "said": "камин",
+  "text": "камин",
   "voice": "facebook/mms-tts-rus"
  },
  "3a394f1de48269a079793a26faafd512": {
@@ -851,6 +1085,12 @@
   "text": "занавеска",
   "voice": "facebook/mms-tts-rus"
  },
+ "3c51e04ada11fec7d219784ce5b08a05": {
+  "crisp": true,
+  "said": "пение",
+  "text": "пение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "3c69f30acee7c0e03ac66851b7957445": {
   "crisp": true,
   "said": "суп",
@@ -875,6 +1115,12 @@
   "text": "искусство",
   "voice": "facebook/mms-tts-rus"
  },
+ "3e24cdafa81f5517c17663d40472b58f": {
+  "crisp": true,
+  "said": "изобретение",
+  "text": "изобретение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "3e3507b3f318831d8e777082ab7c8299": {
   "crisp": true,
   "said": "газета",
@@ -887,10 +1133,22 @@
   "text": "Это специалист.",
   "voice": "facebook/mms-tts-rus"
  },
+ "3f14b04495247efb4e6f4f6fc8b1ad2b": {
+  "crisp": true,
+  "said": "поколение",
+  "text": "поколение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "3f2b14a51a9c6b17e88f5c9bfec4d06c": {
   "crisp": true,
   "said": "наследие",
   "text": "наследие",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "3fa3cb4ca9f8eeb5cf99bc9a7b535995": {
+  "crisp": true,
+  "said": "тишина",
+  "text": "тишина",
   "voice": "facebook/mms-tts-rus"
  },
  "402fc1c64d3e4253dc6567387856ecb8": {
@@ -903,6 +1161,18 @@
   "crisp": true,
   "said": "документ",
   "text": "документ",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "404a5a2b47e683eb5776fcd72fa5e342": {
+  "crisp": true,
+  "said": "на далекой планете еще идут средние века. среди рыцарей и монахов тайно живет человек с земли. он все видит но ему нельзя вмешиваться и это самое трудное",
+  "text": "На далёкой планете ещё идут Средние века. Среди рыцарей и монахов тайно живёт человек с Земли. Он всё видит, но ему нельзя вмешиваться, и это самое трудное.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4137df83cb0a3e2506741d1f50311e13": {
+  "crisp": true,
+  "said": "пейзаж",
+  "text": "пейзаж",
   "voice": "facebook/mms-tts-rus"
  },
  "41acb1a57215e8ffde93bffc43f0c85b": {
@@ -921,6 +1191,12 @@
   "crisp": true,
   "said": "цветок",
   "text": "цветок",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "42f0e5d199c8348a6c635075be0d2c73": {
+  "crisp": true,
+  "said": "вопрос",
+  "text": "вопрос",
   "voice": "facebook/mms-tts-rus"
  },
  "434b4dc3f8f75b88f8dbab7feff479d8": {
@@ -965,6 +1241,12 @@
   "text": "путешествие",
   "voice": "facebook/mms-tts-rus"
  },
+ "449b63bacbd5a223c82fa64c317bd1e6": {
+  "crisp": true,
+  "said": "возвращение",
+  "text": "возвращение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "44bd1327c93270f615f7532641235458": {
   "crisp": true,
   "said": "это лифт",
@@ -995,6 +1277,12 @@
   "text": "кукушка",
   "voice": "facebook/mms-tts-rus"
  },
+ "467c83219662f8c236907d948af28826": {
+  "crisp": true,
+  "said": "ограда",
+  "text": "ограда",
+  "voice": "facebook/mms-tts-rus"
+ },
  "4704a05e0f53afabe27065b72c714243": {
   "crisp": true,
   "said": "это суп",
@@ -1011,6 +1299,12 @@
   "crisp": true,
   "said": "пещера",
   "text": "пещера",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "47c914884b35ad91c57f2bfd05361399": {
+  "crisp": true,
+  "said": "этаж",
+  "text": "этаж",
   "voice": "facebook/mms-tts-rus"
  },
  "47dd55905e4f31b973182fe2c70a8836": {
@@ -1097,6 +1391,12 @@
   "text": "пила",
   "voice": "facebook/mms-tts-rus"
  },
+ "4b5f50f94d267902b04617daca172ce2": {
+  "crisp": true,
+  "said": "жарким летом ученый почти закончил важную работу. вдруг ему начинают мешать телефон гости странные подарки. друзья сравнивают свои истории и понимают что это не случайность",
+  "text": "Жарким летом учёный почти закончил важную работу. Вдруг ему начинают мешать: телефон, гости, странные подарки. Друзья сравнивают свои истории и понимают, что это не случайность.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "4c784e5861d2ca64d36c6ad44ba801e1": {
   "crisp": true,
   "said": "это друг",
@@ -1113,6 +1413,18 @@
   "crisp": true,
   "said": "это ворона",
   "text": "Это ворона.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4d284927aee14c00f25429ddc9ef8185": {
+  "crisp": true,
+  "said": "слеза",
+  "text": "слеза",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4d564b5d1ed1a9bde631a09a8dbe7ddb": {
+  "crisp": true,
+  "said": "воспоминание",
+  "text": "воспоминание",
   "voice": "facebook/mms-tts-rus"
  },
  "4d7c03121e8a015e761fcd22c6f4f9ce": {
@@ -1139,6 +1451,12 @@
   "text": "рожь",
   "voice": "facebook/mms-tts-rus"
  },
+ "4df5add7924d2ea7ec58b16262548008": {
+  "crisp": true,
+  "said": "монастырь",
+  "text": "монастырь",
+  "voice": "facebook/mms-tts-rus"
+ },
  "4dfe2f21c826d8044579aa4343600342": {
   "crisp": true,
   "said": "золото",
@@ -1149,6 +1467,12 @@
   "crisp": true,
   "said": "браслет",
   "text": "браслет",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4f4a64af6bc15cabc342c061124a3ab3": {
+  "crisp": true,
+  "said": "двор",
+  "text": "двор",
   "voice": "facebook/mms-tts-rus"
  },
  "4f4db2baf3df5e32e6564f85270ce4fc": {
@@ -1163,10 +1487,28 @@
   "text": "Это ложка.",
   "voice": "facebook/mms-tts-rus"
  },
+ "4fc290c4d85ad0b5c0bf1335e5554394": {
+  "crisp": true,
+  "said": "лужа",
+  "text": "лужа",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "4fef31482aaab5082b3d10715286ea71": {
+  "crisp": true,
+  "said": "увлечение",
+  "text": "увлечение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5035edc8ae38a93ca23c5820175a6d4e": {
   "crisp": true,
   "said": "это занавеска",
   "text": "Это занавеска.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "50bd871224926c0355f429edd97f2c51": {
+  "crisp": true,
+  "said": "усадьба",
+  "text": "усадьба",
   "voice": "facebook/mms-tts-rus"
  },
  "511c8d4e1872db49fce47ea5639c7d7f": {
@@ -1187,10 +1529,34 @@
   "text": "Это седло.",
   "voice": "facebook/mms-tts-rus"
  },
+ "5182cbf0dbab1d972c0c95e43cc04a0d": {
+  "crisp": true,
+  "said": "очередь",
+  "text": "очередь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "51b86a20998d064392264602139fe23f": {
+  "crisp": true,
+  "said": "стража",
+  "text": "стража",
+  "voice": "facebook/mms-tts-rus"
+ },
  "51fceb6fea33d4c848478d567d5ec9ed": {
   "crisp": true,
   "said": "это снег",
   "text": "Это снег.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "52027fd970732e6cdf3634bd1556826b": {
+  "crisp": true,
+  "said": "метель",
+  "text": "метель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "525cc855359cc91c28995ab9244928bb": {
+  "crisp": true,
+  "said": "путник",
+  "text": "путник",
   "voice": "facebook/mms-tts-rus"
  },
  "52799327ee80413234ef453a823d1fe5": {
@@ -1211,6 +1577,12 @@
   "text": "будущее",
   "voice": "facebook/mms-tts-rus"
  },
+ "52cdfb1f291ddf675600b6e786eb04fe": {
+  "crisp": true,
+  "said": "ученый приезжает отдохнуть в дом с огромным садом. ему кажется что он видит черного монаха и он очень счастлив. но счастье без покоя длится недолго",
+  "text": "Учёный приезжает отдохнуть в дом с огромным садом. Ему кажется, что он видит чёрного монаха, и он очень счастлив. Но счастье без покоя длится недолго.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5357697c1b34fc0e77d6ea021670e9f9": {
   "crisp": true,
   "said": "это конверт",
@@ -1229,6 +1601,18 @@
   "text": "Это песок.",
   "voice": "facebook/mms-tts-rus"
  },
+ "54052ce02d565135b877140608f93a5a": {
+  "crisp": true,
+  "said": "ливень",
+  "text": "ливень",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "545dffa137c3c4ec8d1f22fb1d8ad5dd": {
+  "crisp": true,
+  "said": "иней",
+  "text": "иней",
+  "voice": "facebook/mms-tts-rus"
+ },
  "546dba2ab8f5d36b779611e77f6accc4": {
   "crisp": true,
   "said": "мяч",
@@ -1241,10 +1625,28 @@
   "text": "поле",
   "voice": "facebook/mms-tts-rus"
  },
+ "549c81ed44798db69f9f93abf6d58081": {
+  "crisp": true,
+  "said": "писатель прячет в папке свою главную рукопись. в ней город где дождь идет уже много лет. дети этого города умнее взрослых и взрослые начинают бояться будущего",
+  "text": "Писатель прячет в папке свою главную рукопись. В ней город, где дождь идёт уже много лет. Дети этого города умнее взрослых, и взрослые начинают бояться будущего.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "55255a6b99f57bae989a5e51bdab3543": {
   "crisp": true,
   "said": "свеча",
   "text": "свеча",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "55558f00b52350a38a2bb4a19c6c4b70": {
+  "crisp": true,
+  "said": "равнина",
+  "text": "равнина",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "55fb5d76d6b249a0094e7a0a2f8be78c": {
+  "crisp": true,
+  "said": "просьба",
+  "text": "просьба",
   "voice": "facebook/mms-tts-rus"
  },
  "567136873e70d017ddc1b66cbaeabd2c": {
@@ -1277,10 +1679,28 @@
   "text": "морковь",
   "voice": "facebook/mms-tts-rus"
  },
+ "577fdba5c6f60be8f2a25f4d08b7cc6f": {
+  "crisp": true,
+  "said": "плащ",
+  "text": "плащ",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "57d449af8f36b0c76ad129b41aa8c028": {
+  "crisp": true,
+  "said": "сочувствие",
+  "text": "сочувствие",
+  "voice": "facebook/mms-tts-rus"
+ },
  "57f891f1c6e2f0a4ff7245a4ec5d5596": {
   "crisp": true,
   "said": "перечень",
   "text": "перечень",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "585dfeb4bc90e687b53c557c2c3b4829": {
+  "crisp": true,
+  "said": "аплодисменты",
+  "text": "аплодисменты",
   "voice": "facebook/mms-tts-rus"
  },
  "58e69f0bc301d10f0753366025116392": {
@@ -1295,16 +1715,34 @@
   "text": "корень",
   "voice": "facebook/mms-tts-rus"
  },
+ "592b50294350e621dbc1c612f66e5ba7": {
+  "crisp": true,
+  "said": "роща",
+  "text": "роща",
+  "voice": "facebook/mms-tts-rus"
+ },
  "59375c72b1b782decf054335e05fa6bc": {
   "crisp": true,
   "said": "шелк",
   "text": "шёлк",
   "voice": "facebook/mms-tts-rus"
  },
+ "5aa54b0420ce3dd6017648df10224233": {
+  "crisp": true,
+  "said": "доверие",
+  "text": "доверие",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5b155166dbd945eaa68aa52c80a2c1de": {
   "crisp": true,
   "said": "жемчуг",
   "text": "жемчуг",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5b18f6d31f163839a23a30bca25bec04": {
+  "crisp": true,
+  "said": "молодой программист едет на север и попадает в институт где изучают волшебство. там говорит щука исчезает диван а люди работают даже в праздник. им просто интересно",
+  "text": "Молодой программист едет на север и попадает в институт, где изучают волшебство. Там говорит щука, исчезает диван, а люди работают даже в праздник. Им просто интересно.",
   "voice": "facebook/mms-tts-rus"
  },
  "5be4cddc1b5eaf6805ed5c84efa5cb53": {
@@ -1337,6 +1775,18 @@
   "text": "весло",
   "voice": "facebook/mms-tts-rus"
  },
+ "5cacb2a1315ab881eb36cd8a347e5b0d": {
+  "crisp": true,
+  "said": "ужин",
+  "text": "ужин",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5ce6d9c8e1d65759d923979ec5696ef4": {
+  "crisp": true,
+  "said": "граница",
+  "text": "граница",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5cfa60ffc1714c8aff5b733a28e2c667": {
   "crisp": true,
   "said": "писатель",
@@ -1349,10 +1799,22 @@
   "text": "Это солнце.",
   "voice": "facebook/mms-tts-rus"
  },
+ "5d0f07df2098e3c1d896ba97760bb0a4": {
+  "crisp": true,
+  "said": "раскаяние",
+  "text": "раскаяние",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5d2738151c61d06850ea0e8336edbd9e": {
   "crisp": true,
   "said": "это игла",
   "text": "Это игла.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5d384c100243d55b8045182b99c40bbf": {
+  "crisp": true,
+  "said": "древность",
+  "text": "древность",
   "voice": "facebook/mms-tts-rus"
  },
  "5d4b89960d9662fce8c056afd0ae1682": {
@@ -1391,6 +1853,12 @@
   "text": "скала",
   "voice": "facebook/mms-tts-rus"
  },
+ "5e9171333d6d7c5d650fa173c79495ac": {
+  "crisp": true,
+  "said": "молодая женщина получила в наследство завод и тысячу рабочих. в праздник к ней идут гости и просители. дом полон людей а она чувствует себя одна",
+  "text": "Молодая женщина получила в наследство завод и тысячу рабочих. В праздник к ней идут гости и просители. Дом полон людей, а она чувствует себя одна.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5eaee1f5aaafe5c6263ed8153eacacff": {
   "crisp": true,
   "said": "это вода",
@@ -1403,10 +1871,28 @@
   "text": "Это календарь.",
   "voice": "facebook/mms-tts-rus"
  },
+ "5ed7c94ec8884f50eba42579d9153347": {
+  "crisp": true,
+  "said": "лепесток",
+  "text": "лепесток",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5efece14f4b986045a64e1839c9a3c5c": {
+  "crisp": true,
+  "said": "постоялец",
+  "text": "постоялец",
+  "voice": "facebook/mms-tts-rus"
+ },
  "5f41bb4f10e9745bc1ff20b10b8502fb": {
   "crisp": true,
   "said": "сова",
   "text": "сова",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "5f49bb6fa6d7dadc3c72fed5679bf808": {
+  "crisp": true,
+  "said": "сапог",
+  "text": "сапог",
   "voice": "facebook/mms-tts-rus"
  },
  "5f6d1e248ea63dd11c67b95dadeee532": {
@@ -1445,6 +1931,12 @@
   "text": "зелёный",
   "voice": "facebook/mms-tts-rus"
  },
+ "624b541560b5eac23e0bf8e6c71960fe": {
+  "crisp": true,
+  "said": "заседание",
+  "text": "заседание",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6270693d76d15c0b806abbb0929ca8a8": {
   "crisp": true,
   "said": "год",
@@ -1455,6 +1947,18 @@
   "crisp": true,
   "said": "час",
   "text": "час",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "62e68a7309997f119fa7d75cec38da1b": {
+  "crisp": true,
+  "said": "опасность",
+  "text": "опасность",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "63c717411354a74ba32d40254229174f": {
+  "crisp": true,
+  "said": "перемирие",
+  "text": "перемирие",
   "voice": "facebook/mms-tts-rus"
  },
  "640601d144a3613b6821586daa86b1a1": {
@@ -1481,6 +1985,12 @@
   "text": "природа",
   "voice": "facebook/mms-tts-rus"
  },
+ "64cea74d65d75cc1668e292dd6a5225f": {
+  "crisp": true,
+  "said": "трактир",
+  "text": "трактир",
+  "voice": "facebook/mms-tts-rus"
+ },
  "64d227cbce89b12f891475396ea7c40e": {
   "crisp": true,
   "said": "это письмо",
@@ -1493,6 +2003,18 @@
   "text": "текст",
   "voice": "facebook/mms-tts-rus"
  },
+ "656033ffe36bd92073578d6cf1a7bdb0": {
+  "crisp": true,
+  "said": "пропасть",
+  "text": "пропасть",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6592c6751b373179d02a0c6a8baf68a9": {
+  "crisp": true,
+  "said": "равенство",
+  "text": "равенство",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6636fad5f53c93ce5427713f1280f368": {
   "crisp": true,
   "said": "это сорока",
@@ -1503,6 +2025,12 @@
   "crisp": true,
   "said": "крест",
   "text": "крест",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "666db66c60ea71a039231f5a636a2c5d": {
+  "crisp": true,
+  "said": "шепот",
+  "text": "шёпот",
   "voice": "facebook/mms-tts-rus"
  },
  "66ddd166ab8de70f2797f3bc5b7d8f90": {
@@ -1523,16 +2051,34 @@
   "text": "крыша",
   "voice": "facebook/mms-tts-rus"
  },
+ "6718722c4dabc1c24d33df2d00a111c9": {
+  "crisp": true,
+  "said": "сотрудник",
+  "text": "сотрудник",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6748032de1f0d6135140ebb46b92de26": {
   "crisp": true,
   "said": "это лед",
   "text": "Это лёд.",
   "voice": "facebook/mms-tts-rus"
  },
+ "676a725a0f305b8f470dbcb0bc55b92d": {
+  "crisp": true,
+  "said": "вдова",
+  "text": "вдова",
+  "voice": "facebook/mms-tts-rus"
+ },
  "68761da2f3ee8455c18c30791b8f57d0": {
   "crisp": true,
   "said": "чечевица",
   "text": "чечевица",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "688119bd9d6884be793ee36b9bffebc5": {
+  "crisp": true,
+  "said": "палуба",
+  "text": "палуба",
   "voice": "facebook/mms-tts-rus"
  },
  "697a24cbbbcbdeecbb0ef74d5191c6a0": {
@@ -1553,6 +2099,24 @@
   "text": "Это конференция.",
   "voice": "facebook/mms-tts-rus"
  },
+ "6a4156c2aa9aeab5507af1de7a6df316": {
+  "crisp": true,
+  "said": "чемодан",
+  "text": "чемодан",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6a42473d299c5b4e9b76478e65fae58d": {
+  "crisp": true,
+  "said": "мусор",
+  "text": "мусор",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6a4cbf244c1b56414611758459673940": {
+  "crisp": true,
+  "said": "подоконник",
+  "text": "подоконник",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6a60a0e69d8393aa1b1510b058e7b763": {
   "crisp": true,
   "said": "запад",
@@ -1563,6 +2127,12 @@
   "crisp": true,
   "said": "это новый",
   "text": "Это новый.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6a834a1acf8ffdd8c3e0296bc6dadecc": {
+  "crisp": true,
+  "said": "взросление",
+  "text": "взросление",
   "voice": "facebook/mms-tts-rus"
  },
  "6ac361b957e16c6a764dacd27cde8d7e": {
@@ -1595,6 +2165,18 @@
   "text": "Это ковёр.",
   "voice": "facebook/mms-tts-rus"
  },
+ "6bcded63fc16ff303857223636a94f5d": {
+  "crisp": true,
+  "said": "он любит а она еще нет. проходят три года свадьба болезнь склад дети старый зонтик. любовь приходит тихо когда ее уже не ждут",
+  "text": "Он любит, а она ещё нет. Проходят три года: свадьба, болезнь, склад, дети, старый зонтик. Любовь приходит тихо, когда её уже не ждут.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6bf6f025f879f97490fe4bf563081a61": {
+  "crisp": true,
+  "said": "узда",
+  "text": "узда",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6cc53a0d7b4a8176ca737a8c784dcc3f": {
   "crisp": true,
   "said": "это виноград",
@@ -1619,6 +2201,18 @@
   "text": "Это молодой.",
   "voice": "facebook/mms-tts-rus"
  },
+ "6e48187ee19277e2edc2bf60a9b3949b": {
+  "crisp": true,
+  "said": "невежество",
+  "text": "невежество",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6ed12bc5c03d51059ab7cc5958a738c4": {
+  "crisp": true,
+  "said": "пальма",
+  "text": "пальма",
+  "voice": "facebook/mms-tts-rus"
+ },
  "6f4de572f1e7fff578e83b1154f27f59": {
   "crisp": true,
   "said": "это сосед",
@@ -1629,6 +2223,24 @@
   "crisp": true,
   "said": "культура",
   "text": "культура",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6fe38964a8be225fca8779d7edf2733f": {
+  "crisp": true,
+  "said": "набережная",
+  "text": "набережная",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "6fffc43c588f13ab197636da24c4b478": {
+  "crisp": true,
+  "said": "факел",
+  "text": "факел",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "701e810f176cc10917aa7e2ea0086243": {
+  "crisp": true,
+  "said": "равнодушие",
+  "text": "равнодушие",
   "voice": "facebook/mms-tts-rus"
  },
  "703587c079338dfcff71e56b271d177e": {
@@ -1653,6 +2265,12 @@
   "crisp": true,
   "said": "овца",
   "text": "овца",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7270bfff05e5ad0da1631cc66e3825e8": {
+  "crisp": true,
+  "said": "зимней ночью компания мчится на тройке за город. молодой жене то весело то страшно. в монастыре звонит колокол и ей хочется другой жизни",
+  "text": "Зимней ночью компания мчится на тройке за город. Молодой жене то весело, то страшно. В монастыре звонит колокол, и ей хочется другой жизни.",
   "voice": "facebook/mms-tts-rus"
  },
  "72b8bcb6cda933e15f081f8a67900ca6": {
@@ -1685,6 +2303,18 @@
   "text": "Это колодец.",
   "voice": "facebook/mms-tts-rus"
  },
+ "73b2b4bbe72e04ab918228db335d520d": {
+  "crisp": true,
+  "said": "переполох",
+  "text": "переполох",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "743aa79a97d4c828959bb3fba118c082": {
+  "crisp": true,
+  "said": "преданность",
+  "text": "преданность",
+  "voice": "facebook/mms-tts-rus"
+ },
  "748de0f331d98733c50454eacc18614e": {
   "crisp": true,
   "said": "это клен",
@@ -1703,6 +2333,18 @@
   "text": "Это история.",
   "voice": "facebook/mms-tts-rus"
  },
+ "74e7d6cdfb210395a8e01e5ae022c087": {
+  "crisp": true,
+  "said": "пароход",
+  "text": "пароход",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "74eee75e0c1062bcfe383036d8025cce": {
+  "crisp": true,
+  "said": "влюбленность",
+  "text": "влюблённость",
+  "voice": "facebook/mms-tts-rus"
+ },
  "7509d2c89152d529b9e2397ab39732c8": {
   "crisp": true,
   "said": "соль",
@@ -1719,6 +2361,12 @@
   "crisp": true,
   "said": "это свеча",
   "text": "Это свеча.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "75e58d47cd633a3e630d86e96b72881e": {
+  "crisp": true,
+  "said": "стена",
+  "text": "стена",
   "voice": "facebook/mms-tts-rus"
  },
  "75f09afda14e814d689a637649f5eddb": {
@@ -1745,6 +2393,12 @@
   "text": "Это кирпич.",
   "voice": "facebook/mms-tts-rus"
  },
+ "76c8745e9d9701db3fdefad14d1cd307": {
+  "crisp": true,
+  "said": "два брата спорят о вере и спор становится страшнее чем они хотели. потом один из них долго живет далеко от дома на острове. там он учится простому любить людей",
+  "text": "Два брата спорят о вере, и спор становится страшнее, чем они хотели. Потом один из них долго живёт далеко от дома, на острове. Там он учится простому: любить людей.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "76ccebf8ff456006e2bf1514458709c1": {
   "crisp": true,
   "said": "это помощь",
@@ -1767,6 +2421,18 @@
   "crisp": true,
   "said": "это лодка",
   "text": "Это лодка.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "77c7049a9ebf55c40a89344f340c824b": {
+  "crisp": true,
+  "said": "лыжня",
+  "text": "лыжня",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "77d164f75853fb77e995aa758bf62301": {
+  "crisp": true,
+  "said": "осторожность",
+  "text": "осторожность",
   "voice": "facebook/mms-tts-rus"
  },
  "77d425fa609d564e6bc4e06ebfc698c3": {
@@ -1811,6 +2477,12 @@
   "text": "мама",
   "voice": "facebook/mms-tts-rus"
  },
+ "79d353d83eb0562db7da9537eee97c1f": {
+  "crisp": true,
+  "said": "привязанность",
+  "text": "привязанность",
+  "voice": "facebook/mms-tts-rus"
+ },
  "79e7945e2857ae3022daa55271886b91": {
   "crisp": true,
   "said": "туман",
@@ -1829,10 +2501,34 @@
   "text": "Это гость.",
   "voice": "facebook/mms-tts-rus"
  },
+ "7a448a63239611272707e3e6a9f0e138": {
+  "crisp": true,
+  "said": "подруга",
+  "text": "подруга",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7bffb615257939976c9efa4bdaeb9770": {
+  "crisp": true,
+  "said": "цех",
+  "text": "цех",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7c8f443955d5b460daaa642cb1b920b0": {
+  "crisp": true,
+  "said": "смущение",
+  "text": "смущение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "7d44a40acddbd3af2eda21435c8a2f5e": {
   "crisp": true,
   "said": "учитель",
   "text": "учитель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7d4cf353b826222cf874b50e666c965a": {
+  "crisp": true,
+  "said": "заявление",
+  "text": "заявление",
   "voice": "facebook/mms-tts-rus"
  },
  "7d4dced478e74851be69e2cb2d677851": {
@@ -1847,6 +2543,12 @@
   "text": "мост",
   "voice": "facebook/mms-tts-rus"
  },
+ "7e0aa97634a9d6445868edb1210a743f": {
+  "crisp": true,
+  "said": "шаги",
+  "text": "шаги",
+  "voice": "facebook/mms-tts-rus"
+ },
  "7e1b35ccc49402577a85c2531343a876": {
   "crisp": true,
   "said": "голова",
@@ -1857,6 +2559,12 @@
   "crisp": true,
   "said": "это бумага",
   "text": "Это бумага.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "7ef914859f89bc55bcaf6f3e1590f7db": {
+  "crisp": true,
+  "said": "жених",
+  "text": "жених",
   "voice": "facebook/mms-tts-rus"
  },
  "7f0e23530676ab2744eceea764514c94": {
@@ -1973,6 +2681,12 @@
   "text": "область",
   "voice": "facebook/mms-tts-rus"
  },
+ "83fb08dd8d41b188d73e37455b47da32": {
+  "crisp": true,
+  "said": "скрипка",
+  "text": "скрипка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "840c24da7c7fb23d94b624c987eaa204": {
   "crisp": true,
   "said": "это флаг",
@@ -1983,6 +2697,12 @@
   "crisp": true,
   "said": "это корова",
   "text": "Это корова.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "843e3f5defcd81d26197616caded579f": {
+  "crisp": true,
+  "said": "полночь",
+  "text": "полночь",
   "voice": "facebook/mms-tts-rus"
  },
  "8494011a314866c72af39f621ed69276": {
@@ -2033,6 +2753,12 @@
   "text": "ветер",
   "voice": "facebook/mms-tts-rus"
  },
+ "871f898a39fd8cf8af923e1621897bb2": {
+  "crisp": true,
+  "said": "паутина",
+  "text": "паутина",
+  "voice": "facebook/mms-tts-rus"
+ },
  "87664e5d4375a7c89e31dc1eb36d175b": {
   "crisp": true,
   "said": "это чай",
@@ -2045,10 +2771,22 @@
   "text": "Это вечер.",
   "voice": "facebook/mms-tts-rus"
  },
+ "87921027250579a246556fbc4c6041af": {
+  "crisp": true,
+  "said": "справка",
+  "text": "справка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "88c074db318e77b23ec04fd0d6e9162c": {
   "crisp": true,
   "said": "улитка",
   "text": "улитка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "88f78aca76f8110b2c292e292093e55b": {
+  "crisp": true,
+  "said": "милосердие",
+  "text": "милосердие",
   "voice": "facebook/mms-tts-rus"
  },
  "89aa98f46405a278f992b1ff26cf79da": {
@@ -2087,6 +2825,12 @@
   "text": "Это муравей.",
   "voice": "facebook/mms-tts-rus"
  },
+ "8b62a59ab5e5c265a179bd20dab592c7": {
+  "crisp": true,
+  "said": "благополучие",
+  "text": "благополучие",
+  "voice": "facebook/mms-tts-rus"
+ },
  "8b856a9daf12604997c6a12e9ac92694": {
   "crisp": true,
   "said": "лиса",
@@ -2103,6 +2847,12 @@
   "crisp": true,
   "said": "свекла",
   "text": "свёкла",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8c7ea6d78f3b1abcfc31252cb7de39e0": {
+  "crisp": true,
+  "said": "совесть",
+  "text": "совесть",
   "voice": "facebook/mms-tts-rus"
  },
  "8c83246fbec62d4dd676d9130088b352": {
@@ -2141,6 +2891,18 @@
   "text": "ячмень",
   "voice": "facebook/mms-tts-rus"
  },
+ "8e7ae14080fb401d4a656a1fc23a16f2": {
+  "crisp": true,
+  "said": "завод",
+  "text": "завод",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "8f1d89539a9dfe728e947e276c83fe31": {
+  "crisp": true,
+  "said": "упряжка",
+  "text": "упряжка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "8f31965819b1b07aeac7e4b9ac63c11c": {
   "crisp": true,
   "said": "письмо",
@@ -2163,6 +2925,12 @@
   "crisp": true,
   "said": "свобода",
   "text": "свобода",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9052fa918ba66f3cd931de3f33151116": {
+  "crisp": true,
+  "said": "тропинка",
+  "text": "тропинка",
   "voice": "facebook/mms-tts-rus"
  },
  "90688a3635ba94054a9cb003dd76504b": {
@@ -2189,10 +2957,28 @@
   "text": "песня",
   "voice": "facebook/mms-tts-rus"
  },
+ "91307a7377c21efeb9cae3334c219623": {
+  "crisp": true,
+  "said": "беседа",
+  "text": "беседа",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "91c68ab83f08b074b2f92d56cbb9260c": {
+  "crisp": true,
+  "said": "находка",
+  "text": "находка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "9206f84199161e0b71cc27c68b171fa6": {
   "crisp": true,
   "said": "мелодия",
   "text": "мелодия",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9313276192ac6ed87972fc17e54b8439": {
+  "crisp": true,
+  "said": "рабочий",
+  "text": "рабочий",
   "voice": "facebook/mms-tts-rus"
  },
  "93a5964439fa7f40f002e28f6aea3eb0": {
@@ -2237,6 +3023,12 @@
   "text": "колыбель",
   "voice": "facebook/mms-tts-rus"
  },
+ "963fc21659c3e5662d54bfcb5de7562a": {
+  "crisp": true,
+  "said": "струна",
+  "text": "струна",
+  "voice": "facebook/mms-tts-rus"
+ },
  "96669db67c1f7d0b5c3ba1c14c4973b9": {
   "crisp": true,
   "said": "лестница",
@@ -2265,6 +3057,12 @@
   "crisp": true,
   "said": "это официальный",
   "text": "Это официальный.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "97e6e2cffd9dc615567da693fe1562a0": {
+  "crisp": true,
+  "said": "упорство",
+  "text": "упорство",
   "voice": "facebook/mms-tts-rus"
  },
  "980de4067e3cb0bc631f9df80fd694bc": {
@@ -2303,10 +3101,34 @@
   "text": "Это библиотека.",
   "voice": "facebook/mms-tts-rus"
  },
+ "9a0f4efe67ffd7ca3b0076c5d55eb7e1": {
+  "crisp": true,
+  "said": "желание",
+  "text": "желание",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9a49a30d40e13f9f0d08ae91a3390e00": {
+  "crisp": true,
+  "said": "печатная машинка",
+  "text": "печатная машинка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "9a544a812de884c0026b84571a7b26f8": {
   "crisp": true,
   "said": "орех",
   "text": "орех",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9a92e5b64d39d076e6f1de48d543390e": {
+  "crisp": true,
+  "said": "спор",
+  "text": "спор",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9ac517944bb31e24bc518d8b8e8eac1b": {
+  "crisp": true,
+  "said": "рукопись",
+  "text": "рукопись",
   "voice": "facebook/mms-tts-rus"
  },
  "9ae6bf7e41004d0f959ef6ead56f327d": {
@@ -2331,6 +3153,12 @@
   "crisp": true,
   "said": "деревня",
   "text": "деревня",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9b5dfa8b601b3f6b5b7289c6bf793146": {
+  "crisp": true,
+  "said": "освобождение",
+  "text": "освобождение",
   "voice": "facebook/mms-tts-rus"
  },
  "9b653e624d96ff972667d07cd1ae5c0a": {
@@ -2375,6 +3203,18 @@
   "text": "Это восток.",
   "voice": "facebook/mms-tts-rus"
  },
+ "9d8833a29f1acf417c5006c6dda79d9f": {
+  "crisp": true,
+  "said": "рычаг",
+  "text": "рычаг",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9dad87d41650e5fa3fde7acb8999b734": {
+  "crisp": true,
+  "said": "отец",
+  "text": "отец",
+  "voice": "facebook/mms-tts-rus"
+ },
  "9dadf3b5632f9681da1750d9f4ba0fb0": {
   "crisp": true,
   "said": "это змея",
@@ -2391,6 +3231,18 @@
   "crisp": true,
   "said": "это свобода",
   "text": "Это свобода.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9e8af4679ca6a09926490857f1283c36": {
+  "crisp": true,
+  "said": "лавина",
+  "text": "лавина",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "9ea231c8e1bf14c61a6f16774c3a52fe": {
+  "crisp": true,
+  "said": "гостиная",
+  "text": "гостиная",
   "voice": "facebook/mms-tts-rus"
  },
  "9eb6225e8cbe555c920669148772e764": {
@@ -2417,6 +3269,12 @@
   "text": "энергия",
   "voice": "facebook/mms-tts-rus"
  },
+ "a1bf457711c10ccb7bee711baa370e66": {
+  "crisp": true,
+  "said": "гайка",
+  "text": "гайка",
+  "voice": "facebook/mms-tts-rus"
+ },
  "a1c24b6bd247022228f198c689cbfbd9": {
   "crisp": true,
   "said": "это вишня",
@@ -2441,6 +3299,12 @@
   "text": "Это искусство.",
   "voice": "facebook/mms-tts-rus"
  },
+ "a28541a61d412f83df0ed1f6c2b1f6be": {
+  "crisp": true,
+  "said": "веер",
+  "text": "веер",
+  "voice": "facebook/mms-tts-rus"
+ },
  "a3192a96da8bcdb284b7e4e8a52a8389": {
   "crisp": true,
   "said": "это свекла",
@@ -2457,6 +3321,18 @@
   "crisp": true,
   "said": "язык",
   "text": "язык",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a48906871f338aafdb221618b550c144": {
+  "crisp": true,
+  "said": "решетка",
+  "text": "решётка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a4a2bf53760568580aa041b0b2e8364f": {
+  "crisp": true,
+  "said": "учреждение",
+  "text": "учреждение",
   "voice": "facebook/mms-tts-rus"
  },
  "a4caa524334607112e6f2f0d9ee75e99": {
@@ -2507,10 +3383,22 @@
   "text": "плот",
   "voice": "facebook/mms-tts-rus"
  },
+ "a6433cacf0c59eabbd2412f83b261792": {
+  "crisp": true,
+  "said": "склон",
+  "text": "склон",
+  "voice": "facebook/mms-tts-rus"
+ },
  "a65857b0a5f5145216ef4b34eb52d101": {
   "crisp": true,
   "said": "это цапля",
   "text": "Это цапля.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a68559da28b1be758f41416d33590a8d": {
+  "crisp": true,
+  "said": "бубенец",
+  "text": "бубенец",
   "voice": "facebook/mms-tts-rus"
  },
  "a72272f1791bd2b5c8a4823c83b3d4da": {
@@ -2531,10 +3419,34 @@
   "text": "алмаз",
   "voice": "facebook/mms-tts-rus"
  },
+ "a8b51049b0d0c42680ef6fbff7fa2411": {
+  "crisp": true,
+  "said": "попугай",
+  "text": "попугай",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a8ba452fc3457048eb70b7e569520fed": {
+  "crisp": true,
+  "said": "инспектор едет в горы чтобы кататься на лыжах и отдыхать. лавина закрывает единственную дорогу. в маленьком отеле остаются странные гости большая собака и слишком много вопросов",
+  "text": "Инспектор едет в горы, чтобы кататься на лыжах и отдыхать. Лавина закрывает единственную дорогу. В маленьком отеле остаются странные гости, большая собака и слишком много вопросов.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a96f77b01b7f4eb1e22c6f8e9142e1a1": {
+  "crisp": true,
+  "said": "наставник",
+  "text": "наставник",
+  "voice": "facebook/mms-tts-rus"
+ },
  "a9705117762f35c4940a622bc9940a01": {
   "crisp": true,
   "said": "сегодня",
   "text": "сегодня",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "a9b37f2415c1665b1541863b556c8831": {
+  "crisp": true,
+  "said": "прощение",
+  "text": "прощение",
   "voice": "facebook/mms-tts-rus"
  },
  "aa70e7e9fb0bf6da5c427a125b122a1c": {
@@ -2561,10 +3473,52 @@
   "text": "палец",
   "voice": "facebook/mms-tts-rus"
  },
+ "ab1e3cdae8c9318d0b8dfcc641daab81": {
+  "crisp": true,
+  "said": "она ищет великих людей среди художников и музыкантов. рядом тихо работает муж простой врач. слишком поздно она видит кто был по-настоящему велик",
+  "text": "Она ищет великих людей среди художников и музыкантов. Рядом тихо работает муж, простой врач. Слишком поздно она видит, кто был по-настоящему велик.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "abffefae463f5a35ae38ca3e96599c6f": {
+  "crisp": true,
+  "said": "роса",
+  "text": "роса",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ac0697959078f3de3867686050c71181": {
+  "crisp": true,
+  "said": "ценность",
+  "text": "ценность",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ac0973a921f6ec06cbd098c293330b7d": {
   "crisp": true,
   "said": "осень",
   "text": "осень",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ac6c25d197055c13ab9ca51c6fcdfb51": {
+  "crisp": true,
+  "said": "ущелье",
+  "text": "ущелье",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "acb24a141d62b98f33dfc26043076120": {
+  "crisp": true,
+  "said": "переулок",
+  "text": "переулок",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "acb5181b4c9949ebc6526ba2e3aa94a2": {
+  "crisp": true,
+  "said": "повторять",
+  "text": "повторять",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ad70c690cf479576bdaab8a42f8a2333": {
+  "crisp": true,
+  "said": "перемена",
+  "text": "перемена",
   "voice": "facebook/mms-tts-rus"
  },
  "ada8ff47cc2d8e9c410b34be803de7dc": {
@@ -2585,16 +3539,34 @@
   "text": "кровать",
   "voice": "facebook/mms-tts-rus"
  },
+ "ae57ba006c7b6e11cd33434ca3e9eb3c": {
+  "crisp": true,
+  "said": "милостыня",
+  "text": "милостыня",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ae82d22ac9d0bbf565792ded64377d12": {
   "crisp": true,
   "said": "фиалка",
   "text": "фиалка",
   "voice": "facebook/mms-tts-rus"
  },
+ "aed8b919a508c3ced6d7ebe3f8231716": {
+  "crisp": true,
+  "said": "багаж",
+  "text": "багаж",
+  "voice": "facebook/mms-tts-rus"
+ },
  "af886258aabe6cc9a44cd2ab03194e6f": {
   "crisp": true,
   "said": "это рыцарь",
   "text": "Это рыцарь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "aff4c117c1922c0dc32037e17a9b78ad": {
+  "crisp": true,
+  "said": "побережье",
+  "text": "побережье",
   "voice": "facebook/mms-tts-rus"
  },
  "aff66fb77a62d6e6df6a9c28bd2d1e8e": {
@@ -2609,10 +3581,28 @@
   "text": "Это семья.",
   "voice": "facebook/mms-tts-rus"
  },
+ "b01c9d3db75df349e7c622115d0315ff": {
+  "crisp": true,
+  "said": "плес",
+  "text": "плёс",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b0779f08bb90dc498fc7550a34acfc14": {
+  "crisp": true,
+  "said": "звено",
+  "text": "звено",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b0bb45aec124021f99cbc46143dfa7b5": {
   "crisp": true,
   "said": "крыло",
   "text": "крыло",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b0f086dadacc11902efa00daa2144207": {
+  "crisp": true,
+  "said": "склад",
+  "text": "склад",
   "voice": "facebook/mms-tts-rus"
  },
  "b16ee6b9a5e9c114c5e2140c3592d078": {
@@ -2645,6 +3635,12 @@
   "text": "линейка",
   "voice": "facebook/mms-tts-rus"
  },
+ "b318fb9a7e149354bee24fddfc0e790d": {
+  "crisp": true,
+  "said": "в маленьком городе врач много читает и мало делает. он говорит что боль можно не замечать. потом он сам узнает что чувствуют те кто заперт",
+  "text": "В маленьком городе врач много читает и мало делает. Он говорит, что боль можно не замечать. Потом он сам узнаёт, что чувствуют те, кто заперт.",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b36bb4a0529b2f88af0f37cbbec627eb": {
   "crisp": true,
   "said": "бровь",
@@ -2663,16 +3659,40 @@
   "text": "Это зима.",
   "voice": "facebook/mms-tts-rus"
  },
+ "b3b48c68c3b5f3477a45cae08dd754fe": {
+  "crisp": true,
+  "said": "костер",
+  "text": "костёр",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b3db18452e66cd3243554604d2034a63": {
   "crisp": true,
   "said": "это орех",
   "text": "Это орех.",
   "voice": "facebook/mms-tts-rus"
  },
+ "b3ff04ac92b450d692327d753b341fd1": {
+  "crisp": true,
+  "said": "любопытство",
+  "text": "любопытство",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b49680152a65c56db99139d7699eadf1": {
   "crisp": true,
   "said": "белый",
   "text": "белый",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b4de82733b6f8da6f255a7ab41408fc9": {
+  "crisp": true,
+  "said": "папка",
+  "text": "папка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b559035a0a33b9515d06c655693945d7": {
+  "crisp": true,
+  "said": "больница",
+  "text": "больница",
   "voice": "facebook/mms-tts-rus"
  },
  "b56c89268b67f62789dffcdd78e34d21": {
@@ -2699,6 +3719,12 @@
   "text": "Это большой.",
   "voice": "facebook/mms-tts-rus"
  },
+ "b5fee49ae3ab6aefb96545225ecd98b9": {
+  "crisp": true,
+  "said": "супруги",
+  "text": "супруги",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b6562fca5407835959a783c280e4018d": {
   "crisp": true,
   "said": "сковорода",
@@ -2717,16 +3743,34 @@
   "text": "профессия",
   "voice": "facebook/mms-tts-rus"
  },
+ "b72e0510567f10eff13b02a3fac04a39": {
+  "crisp": true,
+  "said": "холод",
+  "text": "холод",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b79c61c51bdfb4b8f1442203d9650031": {
   "crisp": true,
   "said": "ухо",
   "text": "ухо",
   "voice": "facebook/mms-tts-rus"
  },
+ "b7b421c03b84b1a3d3a109c1c776205d": {
+  "crisp": true,
+  "said": "купец",
+  "text": "купец",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b807149e187b2f3375f88ee5aa02862c": {
   "crisp": true,
   "said": "глаз",
   "text": "глаз",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "b83d0af71b37d90387e5c860bb1c96f7": {
+  "crisp": true,
+  "said": "тщеславие",
+  "text": "тщеславие",
   "voice": "facebook/mms-tts-rus"
  },
  "b846d2c1262890c55e62a0242ba24868": {
@@ -2753,6 +3797,12 @@
   "text": "платье",
   "voice": "facebook/mms-tts-rus"
  },
+ "b9825d279d5a8e23e7b7e74cf49fd6df": {
+  "crisp": true,
+  "said": "просека",
+  "text": "просека",
+  "voice": "facebook/mms-tts-rus"
+ },
  "b9c73edb2dfc6af6569c4e58812b3447": {
   "crisp": true,
   "said": "это природа",
@@ -2771,6 +3821,18 @@
   "text": "Это кукушка.",
   "voice": "facebook/mms-tts-rus"
  },
+ "ba3f946902fabbd2caccf7a6a2289a72": {
+  "crisp": true,
+  "said": "достоинство",
+  "text": "достоинство",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ba60b30aea2351ae0b6117600fd83f43": {
+  "crisp": true,
+  "said": "цепь",
+  "text": "цепь",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ba7993e607cc6d24356863c03077dbea": {
   "crisp": true,
   "said": "это фиалка",
@@ -2783,6 +3845,12 @@
   "text": "огурец",
   "voice": "facebook/mms-tts-rus"
  },
+ "bacc03531af4c2b019626995510d584b": {
+  "crisp": true,
+  "said": "кисть",
+  "text": "кисть",
+  "voice": "facebook/mms-tts-rus"
+ },
  "bae64f9d7b73615dc1845239bf9de612": {
   "crisp": true,
   "said": "век",
@@ -2793,6 +3861,12 @@
   "crisp": true,
   "said": "это утка",
   "text": "Это утка.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "bb3b6b9e4d339df5c755e7288094eb3a": {
+  "crisp": true,
+  "said": "кухня",
+  "text": "кухня",
   "voice": "facebook/mms-tts-rus"
  },
  "bb454d4869b57bf8a07accab00ce20e2": {
@@ -2843,10 +3917,22 @@
   "text": "чеснок",
   "voice": "facebook/mms-tts-rus"
  },
+ "bdaaf27bc0071c2e9dfc387001ec3b21": {
+  "crisp": true,
+  "said": "пустырь",
+  "text": "пустырь",
+  "voice": "facebook/mms-tts-rus"
+ },
  "bdb42d90df7c42f55aba7d9718311511": {
   "crisp": true,
   "said": "это тополь",
   "text": "Это тополь.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "be258a24f26a7981ae9d4b597b330928": {
+  "crisp": true,
+  "said": "мираж",
+  "text": "мираж",
   "voice": "facebook/mms-tts-rus"
  },
  "be5bb99417ed8d89c23b86c75795df5a": {
@@ -2885,10 +3971,22 @@
   "text": "адрес",
   "voice": "facebook/mms-tts-rus"
  },
+ "bef356e29984b615c4602395bd020b59": {
+  "crisp": true,
+  "said": "справедливость",
+  "text": "справедливость",
+  "voice": "facebook/mms-tts-rus"
+ },
  "bf457100a3490d868a3ddf360068ddb9": {
   "crisp": true,
   "said": "это вчера",
   "text": "Это вчера.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "bf4f1fa84bd97642c3f356c7e3c8f32e": {
+  "crisp": true,
+  "said": "сугроб",
+  "text": "сугроб",
   "voice": "facebook/mms-tts-rus"
  },
  "bf8a7fef27836fbbc2350e114687d344": {
@@ -2903,6 +4001,24 @@
   "text": "снег",
   "voice": "facebook/mms-tts-rus"
  },
+ "c00bdc91e6adcadd67d322a362e6a7d3": {
+  "crisp": true,
+  "said": "хор",
+  "text": "хор",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c01f25312943788ad6a4c47df7936dbf": {
+  "crisp": true,
+  "said": "боль",
+  "text": "боль",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c05acaae33121e37821939381b588eb2": {
+  "crisp": true,
+  "said": "взаимность",
+  "text": "взаимность",
+  "voice": "facebook/mms-tts-rus"
+ },
  "c05cce73fca4503a70dad55559a4550d": {
   "crisp": true,
   "said": "это дуб",
@@ -2913,6 +4029,12 @@
   "crisp": true,
   "said": "бабочка",
   "text": "бабочка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c10e445026d5553adfbe5d9061e72d10": {
+  "crisp": true,
+  "said": "болото",
+  "text": "болото",
   "voice": "facebook/mms-tts-rus"
  },
  "c1b755fc12bbcafde260c192c796aa4c": {
@@ -2945,6 +4067,18 @@
   "text": "дождь",
   "voice": "facebook/mms-tts-rus"
  },
+ "c2b68bf2c72b3fa9197cdb40d7b6bec0": {
+  "crisp": true,
+  "said": "лекарь",
+  "text": "лекарь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c31dbc6a0445db35e824eb9d86d36a29": {
+  "crisp": true,
+  "said": "понимание",
+  "text": "понимание",
+  "voice": "facebook/mms-tts-rus"
+ },
  "c3657b66c60a307292aae11f07b04ae7": {
   "crisp": true,
   "said": "ключ",
@@ -2975,10 +4109,34 @@
   "text": "мудрый",
   "voice": "facebook/mms-tts-rus"
  },
+ "c4a6daa0fb83a07358913bd2a5b9b398": {
+  "crisp": true,
+  "said": "посетитель",
+  "text": "посетитель",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c58252b3fe65ff3b96ad904d78bc8373": {
+  "crisp": true,
+  "said": "пропуск",
+  "text": "пропуск",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c5996e917323b0ef658036fd0dc1d1a8": {
+  "crisp": true,
+  "said": "чудо",
+  "text": "чудо",
+  "voice": "facebook/mms-tts-rus"
+ },
  "c5e1da89aa5f32bc72d5699c5f1457de": {
   "crisp": true,
   "said": "дыня",
   "text": "дыня",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c608ffa092e78c8c527badcd88b77a43": {
+  "crisp": true,
+  "said": "сомнение",
+  "text": "сомнение",
   "voice": "facebook/mms-tts-rus"
  },
  "c60fd0987ce56e395f49a8a583aa4567": {
@@ -3011,6 +4169,12 @@
   "text": "мать",
   "voice": "facebook/mms-tts-rus"
  },
+ "c78ff38fc6cc9a8e9af7de2d8e876584": {
+  "crisp": true,
+  "said": "крепость",
+  "text": "крепость",
+  "voice": "facebook/mms-tts-rus"
+ },
  "c795945ed68da974c33408a091b44d90": {
   "crisp": true,
   "said": "это ключ",
@@ -3021,6 +4185,12 @@
   "crisp": true,
   "said": "это дружба",
   "text": "Это дружба.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "c7f3a7fd4009bed86bd5be0d62337ec3": {
+  "crisp": true,
+  "said": "вихрь",
+  "text": "вихрь",
   "voice": "facebook/mms-tts-rus"
  },
  "c8b2f7101ea33d32a462a29263511571": {
@@ -3065,6 +4235,12 @@
   "text": "Это наследие.",
   "voice": "facebook/mms-tts-rus"
  },
+ "cb55cad64a0f8623dbc40819ea23dc7d": {
+  "crisp": true,
+  "said": "огород",
+  "text": "огород",
+  "voice": "facebook/mms-tts-rus"
+ },
  "cba9841b5b204240ab48f08effc7097b": {
   "crisp": true,
   "said": "это соловей",
@@ -3083,6 +4259,12 @@
   "text": "одуванчик",
   "voice": "facebook/mms-tts-rus"
  },
+ "cddffdfa05daf3d19a61f05764118f45": {
+  "crisp": true,
+  "said": "сторож",
+  "text": "сторож",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ceafc9afc787ad155dd9957c6bcdc6a8": {
   "crisp": true,
   "said": "красный",
@@ -3093,6 +4275,12 @@
   "crisp": true,
   "said": "это ветер",
   "text": "Это ветер.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "cf2fb66fbc4b1b7bcfdb1258a7fd410d": {
+  "crisp": true,
+  "said": "труба",
+  "text": "труба",
   "voice": "facebook/mms-tts-rus"
  },
  "cf6572e26bc8049335d70ffb66baf5de": {
@@ -3123,6 +4311,12 @@
   "crisp": true,
   "said": "бумага",
   "text": "бумага",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d0456dab476c69bdfccbaeeec83694af": {
+  "crisp": true,
+  "said": "щедрость",
+  "text": "щедрость",
   "voice": "facebook/mms-tts-rus"
  },
  "d04c671a320e47bb42707b5da5caf940": {
@@ -3161,6 +4355,12 @@
   "text": "Это одуванчик.",
   "voice": "facebook/mms-tts-rus"
  },
+ "d216214698b4831f50fe16b8fe289369": {
+  "crisp": true,
+  "said": "заклинание",
+  "text": "заклинание",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d21c21672d077bf0e0f3e205aece4944": {
   "crisp": true,
   "said": "это картофель",
@@ -3179,6 +4379,12 @@
   "text": "Это краска.",
   "voice": "facebook/mms-tts-rus"
  },
+ "d2bfca2f02297888a3c81bf41d55303f": {
+  "crisp": true,
+  "said": "милость",
+  "text": "милость",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d381a150b6b8ac440f78fd2e139c71c7": {
   "crisp": true,
   "said": "это море",
@@ -3195,6 +4401,18 @@
   "crisp": true,
   "said": "это живописец",
   "text": "Это живописец.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d3d7b090928b3c38ecda3d687adacfb6": {
+  "crisp": true,
+  "said": "холодным весенним вечером студент греется у костра и рассказывает двум женщинам старую историю. они плачут и он понимает прошлое связано с настоящим. ему становится радостно",
+  "text": "Холодным весенним вечером студент греется у костра и рассказывает двум женщинам старую историю. Они плачут, и он понимает: прошлое связано с настоящим. Ему становится радостно.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d3f4be9504112f922964e6dae1242542": {
+  "crisp": true,
+  "said": "вывеска",
+  "text": "вывеска",
   "voice": "facebook/mms-tts-rus"
  },
  "d40503d23b8950b896046b603ebeb745": {
@@ -3275,10 +4493,22 @@
   "text": "Это информация.",
   "voice": "facebook/mms-tts-rus"
  },
+ "d728a60a0599f8379f19495c69a9c3d8": {
+  "crisp": true,
+  "said": "ворота",
+  "text": "ворота",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d76f52b9e434072af9d192dc33927720": {
   "crisp": true,
   "said": "это пшеница",
   "text": "Это пшеница.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d7bfc88c9aedf68aeda92b9b49663846": {
+  "crisp": true,
+  "said": "лечебница",
+  "text": "лечебница",
   "voice": "facebook/mms-tts-rus"
  },
  "d7dbf2c4540a36f9c932a974e089e633": {
@@ -3299,6 +4529,12 @@
   "text": "дверь",
   "voice": "facebook/mms-tts-rus"
  },
+ "d86e0a9be1bf7767880fddf1a2fda3b9": {
+  "crisp": true,
+  "said": "терпение",
+  "text": "терпение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "d888644cb3cfc33b2475b0eb91dabf25": {
   "crisp": true,
   "said": "заяц",
@@ -3309,6 +4545,30 @@
   "crisp": true,
   "said": "сокол",
   "text": "сокол",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d8c0a1a7232943a2f4455ebd7f7e1bd4": {
+  "crisp": true,
+  "said": "вера",
+  "text": "вера",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d8caffe564ed9918a591885104830b4b": {
+  "crisp": true,
+  "said": "хозяин",
+  "text": "хозяин",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d904240133e5930b9f8c7fd9488497de": {
+  "crisp": true,
+  "said": "молчание",
+  "text": "молчание",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "d9c5165c2e647c8b52ec817d8d96c3dd": {
+  "crisp": true,
+  "said": "калитка",
+  "text": "калитка",
   "voice": "facebook/mms-tts-rus"
  },
  "d9fc31174cfbeee382714e5fc00f7a47": {
@@ -3329,6 +4589,24 @@
   "text": "Это центр.",
   "voice": "facebook/mms-tts-rus"
  },
+ "da7bc029ea4753d4f833a1a580228925": {
+  "crisp": true,
+  "said": "на пароходе один пассажир рассказывает другому историю своей любви. он думал что любит человека а любил мечту. море слушает и молчит",
+  "text": "На пароходе один пассажир рассказывает другому историю своей любви. Он думал, что любит человека, а любил мечту. Море слушает и молчит.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "dab36f5efe556db77459ba9e0ddecd37": {
+  "crisp": true,
+  "said": "когда-то здесь остановились гости с далеких звезд и сразу уехали. после них остались странные вещи и опасная пустая земля. по ночам туда ходят люди которым нужны деньги надежда или чудо",
+  "text": "Когда-то здесь остановились гости с далёких звёзд и сразу уехали. После них остались странные вещи и опасная пустая земля. По ночам туда ходят люди, которым нужны деньги, надежда или чудо.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "db2e19450461f4ec96dd08ae40477162": {
+  "crisp": true,
+  "said": "печать",
+  "text": "печать",
+  "voice": "facebook/mms-tts-rus"
+ },
  "db925209e39649f8bfc98dcd9230efc9": {
   "crisp": true,
   "said": "это лестница",
@@ -3347,6 +4625,30 @@
   "text": "друг",
   "voice": "facebook/mms-tts-rus"
  },
+ "ddf66def299390f59acf1d878abcf037": {
+  "crisp": true,
+  "said": "признание",
+  "text": "признание",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "de1280062cfb627355af9403838926bd": {
+  "crisp": true,
+  "said": "грузовик",
+  "text": "грузовик",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "de209a229d1964c2f217690e28854d7a": {
+  "crisp": true,
+  "said": "холм",
+  "text": "холм",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "de4ead5cf93ea7c0948a4e316c550d6b": {
+  "crisp": true,
+  "said": "прояснение",
+  "text": "прояснение",
+  "voice": "facebook/mms-tts-rus"
+ },
  "de586c1a4a3ef2fd66fa3d32bb8c17a2": {
   "crisp": true,
   "said": "это культура",
@@ -3357,6 +4659,30 @@
   "crisp": true,
   "said": "это заяц",
   "text": "Это заяц.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "df4dc2e7eacea9245962690270f9b298": {
+  "crisp": true,
+  "said": "искренность",
+  "text": "искренность",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "dfc1cf2f2d16915cd71d7a8ea22a7d4e": {
+  "crisp": true,
+  "said": "зонтик",
+  "text": "зонтик",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "dff7908763ddc4945596d283c47f9dab": {
+  "crisp": true,
+  "said": "лампада",
+  "text": "лампада",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e01971e88493891d3f6a8e13e4e90e23": {
+  "crisp": true,
+  "said": "жалоба",
+  "text": "жалоба",
   "voice": "facebook/mms-tts-rus"
  },
  "e01d2cea90d4cd8af319805b39c8374c": {
@@ -3371,10 +4697,34 @@
   "text": "седло",
   "voice": "facebook/mms-tts-rus"
  },
+ "e169ae844b3a473977b0589d0156d1b2": {
+  "crisp": true,
+  "said": "кружево",
+  "text": "кружево",
+  "voice": "facebook/mms-tts-rus"
+ },
  "e16d932cf0607c9a641e29d7f5bceeb3": {
   "crisp": true,
   "said": "гусь",
   "text": "гусь",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e172b7e9723145a024ee7cb4e97b3e7c": {
+  "crisp": true,
+  "said": "этюд",
+  "text": "этюд",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e1fc333b299310c5b0ce6a74321c502d": {
+  "crisp": true,
+  "said": "покаяние",
+  "text": "покаяние",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e2489a956af99abc69bc5a686f78b272": {
+  "crisp": true,
+  "said": "предание",
+  "text": "предание",
   "voice": "facebook/mms-tts-rus"
  },
  "e297922ec7ee7f4b41d9dffdeec625b4": {
@@ -3419,6 +4769,12 @@
   "text": "Это победитель.",
   "voice": "facebook/mms-tts-rus"
  },
+ "e36d0a318e213fa417a54eb9966ba48a": {
+  "crisp": true,
+  "said": "сквозняк",
+  "text": "сквозняк",
+  "voice": "facebook/mms-tts-rus"
+ },
  "e3bfa0ce1bed095fe0e7ae42412c2563": {
   "crisp": true,
   "said": "это смысл",
@@ -3437,6 +4793,18 @@
   "text": "восток",
   "voice": "facebook/mms-tts-rus"
  },
+ "e41499abd61db295d91fd1b86063b062": {
+  "crisp": true,
+  "said": "крапива",
+  "text": "крапива",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e41f0ee45c67dfbe7bf7540603030a1e": {
+  "crisp": true,
+  "said": "скромность",
+  "text": "скромность",
+  "voice": "facebook/mms-tts-rus"
+ },
  "e42264daa15af87248863e72cfb15872": {
   "crisp": true,
   "said": "волк",
@@ -3447,6 +4815,12 @@
   "crisp": true,
   "said": "кофе",
   "text": "кофе",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e4902ceb04e6c771c9b898a72c72ca79": {
+  "crisp": true,
+  "said": "ладонь",
+  "text": "ладонь",
   "voice": "facebook/mms-tts-rus"
  },
  "e49dcc378e581073275014a0ac5af712": {
@@ -3515,10 +4889,22 @@
   "text": "капля",
   "voice": "facebook/mms-tts-rus"
  },
+ "e79c51395b7361e9bc6dfb1d2adbe9b7": {
+  "crisp": true,
+  "said": "черновик",
+  "text": "черновик",
+  "voice": "facebook/mms-tts-rus"
+ },
  "e7b5ae722f286450973524dc76ab5c97": {
   "crisp": true,
   "said": "это платить",
   "text": "Это платить.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "e8d429d16a55e4108ac3c4d4fab72bcd": {
+  "crisp": true,
+  "said": "пустыня",
+  "text": "пустыня",
   "voice": "facebook/mms-tts-rus"
  },
  "e90738fce44f8f326e20cd2e11497ab2": {
@@ -3537,6 +4923,12 @@
   "crisp": true,
   "said": "солнце",
   "text": "солнце",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ea887667338c7c6707fc0fd1634f270c": {
+  "crisp": true,
+  "said": "станция",
+  "text": "станция",
   "voice": "facebook/mms-tts-rus"
  },
  "ea9104cb522f83e70d1dcabed4d6c519": {
@@ -3581,6 +4973,18 @@
   "text": "Это область.",
   "voice": "facebook/mms-tts-rus"
  },
+ "ebc3d5fb41a03dedc14ee2024e9fa312": {
+  "crisp": true,
+  "said": "лифт поднимает двух друзей на этаж куда раньше никто не доезжал. там комиссия с большой печатью решает судьбу чудес. чудеса ждут в очереди и надеются что их поймут",
+  "text": "Лифт поднимает двух друзей на этаж, куда раньше никто не доезжал. Там комиссия с большой печатью решает судьбу чудес. Чудеса ждут в очереди и надеются, что их поймут.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "ec1dae9febdaabab400d0009983feb79": {
+  "crisp": true,
+  "said": "чернила",
+  "text": "чернила",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ec9c07ddedcd156567a264cf74e0c921": {
   "crisp": true,
   "said": "плотник",
@@ -3611,10 +5015,22 @@
   "text": "Это поэт.",
   "voice": "facebook/mms-tts-rus"
  },
+ "eeabb3d006766c0ca04f8473f84d1c16": {
+  "crisp": true,
+  "said": "пастух",
+  "text": "пастух",
+  "voice": "facebook/mms-tts-rus"
+ },
  "ef3703e808ba903773de9367fc3e7df5": {
   "crisp": true,
   "said": "это подарок",
   "text": "Это подарок.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "efb60cf5745f876003ce0737b943b3f7": {
+  "crisp": true,
+  "said": "одиночество",
+  "text": "одиночество",
   "voice": "facebook/mms-tts-rus"
  },
  "f0fc85b9cbc88614156bed9afff4a3fe": {
@@ -3629,6 +5045,18 @@
   "text": "Это гриб.",
   "voice": "facebook/mms-tts-rus"
  },
+ "f17a3b8871181f684760bf58184a3014": {
+  "crisp": true,
+  "said": "утешение",
+  "text": "утешение",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "f2b3040a30855628f04bc5257f854b1b": {
+  "crisp": true,
+  "said": "помеха",
+  "text": "помеха",
+  "voice": "facebook/mms-tts-rus"
+ },
  "f3858ff113ae4f5c0edb02066f27f491": {
   "crisp": true,
   "said": "словарь",
@@ -3639,6 +5067,12 @@
   "crisp": true,
   "said": "это красный",
   "text": "Это красный.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "f43f19b42d911351c97150af7ebec6e2": {
+  "crisp": true,
+  "said": "наследство",
+  "text": "наследство",
   "voice": "facebook/mms-tts-rus"
  },
  "f475e6907e5b841cb1ac3080824297c8": {
@@ -3671,10 +5105,22 @@
   "text": "Это ячмень.",
   "voice": "facebook/mms-tts-rus"
  },
+ "f5898c7a2a32e1c57294f7224ab16d9c": {
+  "crisp": true,
+  "said": "пролив",
+  "text": "пролив",
+  "voice": "facebook/mms-tts-rus"
+ },
  "f616f98db98ff7d388bf3d700ca045bd": {
   "crisp": true,
   "said": "это перечень",
   "text": "Это перечень.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "f651b5721ba041f42ec80d99956a295f": {
+  "crisp": true,
+  "said": "знаменитость",
+  "text": "знаменитость",
   "voice": "facebook/mms-tts-rus"
  },
  "f6963d1020251c61d75b089a3b4717e3": {
@@ -3683,10 +5129,22 @@
   "text": "Это стебель.",
   "voice": "facebook/mms-tts-rus"
  },
+ "f715c03803d613b0406c4745307e37b1": {
+  "crisp": true,
+  "said": "покой",
+  "text": "покой",
+  "voice": "facebook/mms-tts-rus"
+ },
  "f771574c8f17930832e9c11d2a1fd2f2": {
   "crisp": true,
   "said": "ложка",
   "text": "ложка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "f79753b45ee10f799e7ed52cc4113cf0": {
+  "crisp": true,
+  "said": "полозья",
+  "text": "полозья",
   "voice": "facebook/mms-tts-rus"
  },
  "f7d280f3e3c4d08e698fe93b93b78e81": {
@@ -3699,6 +5157,12 @@
   "crisp": true,
   "said": "это теплый",
   "text": "Это тёплый.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "f7fdfcfd537f8c2ce1906aef3c6daa7f": {
+  "crisp": true,
+  "said": "рассказ",
+  "text": "рассказ",
   "voice": "facebook/mms-tts-rus"
  },
  "f906b4427fcd2b1fae86ef11c9ee8ee0": {
@@ -3725,10 +5189,22 @@
   "text": "Это медведь.",
   "voice": "facebook/mms-tts-rus"
  },
+ "f9e4abb7c07736c3b591cb2049133231": {
+  "crisp": true,
+  "said": "должность",
+  "text": "должность",
+  "voice": "facebook/mms-tts-rus"
+ },
  "fa39d32b4f75ae562e58038122d8a56a": {
   "crisp": true,
   "said": "лодка",
   "text": "лодка",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "fa41089afc8b254781444818e7bbd5b1": {
+  "crisp": true,
+  "said": "уравнение",
+  "text": "уравнение",
   "voice": "facebook/mms-tts-rus"
  },
  "fb33a7828da84504fc9e1583d50036f9": {
@@ -3755,6 +5231,12 @@
   "text": "одеяло",
   "voice": "facebook/mms-tts-rus"
  },
+ "fbf8217128209285298dc94b19e64ad4": {
+  "crisp": true,
+  "said": "в этом городе живут люди из разных стран и разных лет. солнце там включают утром и выключают вечером. никто не знает зачем они здесь им сказали только одно слово эксперимент",
+  "text": "В этом городе живут люди из разных стран и разных лет. Солнце там включают утром и выключают вечером. Никто не знает, зачем они здесь; им сказали только одно слово: «эксперимент».",
+  "voice": "facebook/mms-tts-rus"
+ },
  "fc8d34435c155bb74bbc849b3168e78a": {
   "crisp": true,
   "said": "большой",
@@ -3777,6 +5259,18 @@
   "crisp": true,
   "said": "это газета",
   "text": "Это газета.",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "fdc7dc2115deebe603311cf10b21260b": {
+  "crisp": true,
+  "said": "сострадание",
+  "text": "сострадание",
+  "voice": "facebook/mms-tts-rus"
+ },
+ "fe2504cb9aa13a5f6b0908e8d3112b55": {
+  "crisp": true,
+  "said": "доверчивость",
+  "text": "доверчивость",
   "voice": "facebook/mms-tts-rus"
  },
  "fe7a8c2d2b9cb1a4b0ea6aa5ab4671b6": {
