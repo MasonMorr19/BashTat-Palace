@@ -555,6 +555,9 @@ Three Bashkir Perches from the Ufa vlog scan (2026-12-23): **Gostiny Dvor**, Ufa
 races and the egg-and-spoon race; and **Умарталыҡ**, a Bashkir apiary and honey house (hives at a linden forest,
 honeycomb, tea with honey). 21 rooms, 63 words that the open dictionaries already have, 23 new lines recorded
 with the offline Bashkir voice, 21 pictures. Facts with only one source are marked `unsure`.
+Two more the same day: **the World Folkloriada** (Ufa hosted the 6th CIOFF World Folkloriada in July 2021:
+folk dancers of many lands, ending in one big circle of peace) and **the Zilim river** (boats from the
+Imendyashevo camp near Tash-Asty, the white cliff, a starry night by the fire), 14 rooms, 16 new lines.
 
 ### Older notes: pook
 
