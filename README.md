@@ -588,9 +588,9 @@ Choose 1: it makes about 80 test clips and opens `palaces/letter_test/index.html
 
 ## Pictures
 
-Every room has a painted scene, made offline by **SD-Turbo** on the PC's processor (about a minute each) from a prompt in `app/data/paint/prompts.json`. A prompt names the land and the room's scene. Landmark stations use a hand-written scene from `station_scenes.json`, so the Blue Mosque is painted as a mosque with six minarets, not as its colour words.
+Every room has a painted scene, made offline by **SD-Turbo** on the PC's NVIDIA graphics card when it has one, otherwise on its processor (about a minute each) from a prompt in `app/data/paint/prompts.json`. A prompt names the land and the room's scene. Landmark stations use a hand-written scene from `station_scenes.json`, so the Blue Mosque is painted as a mosque with six minarets, not as its colour words.
 
-- **Paint what is missing:** `paint_all.bat`. A live gallery opens in your browser and shows each picture as it is finished.
+- **Paint what is missing:** `paint_all.bat` (add `--palace russian` or `--only russian-book_` to paint one part, so two PCs can share the work). A live gallery opens in your browser and shows each picture as it is finished.
 - **Repaint one:** `paint.bat`, or ⚙️ Settings → Pictures with a note such as "six minarets, blue tiles inside". Old versions are kept, and you choose which one shows.
 - **Look before you keep.** The painter makes mistakes: it has drawn church spires in Bashkort villages and left out the very thing a word needs. New pictures are looked over by eye, checked against their two words and against the culture, and repainted when they miss.
 - Prompts are cut at about 55 words, because the offline painter reads no further.

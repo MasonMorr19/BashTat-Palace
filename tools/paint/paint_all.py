@@ -2,10 +2,11 @@
 
     python tools/paint/paint_all.py                 # all palaces, only pictures not made yet
     python tools/paint/paint_all.py --palace tatar  # one palace
+    python tools/paint/paint_all.py --only russian-book_  # only ids that start like this
     python tools/paint/paint_all.py --limit 5       # a short test
 
 Double-click paint_all.bat for a window you can watch. It uses the same offline painter as the
-paint app (stabilityai/sd-turbo on this PC's processor, from the Hugging Face cache; no internet)
+paint app (stabilityai/sd-turbo on this PC's NVIDIA card or processor, from the Hugging Face cache; no internet)
 and the same prompts (app/data/paint/prompts.json), so a picture made here and one made in the
 paint app are the same. Pictures you already made (or repainted by hand) are never overwritten.
 
@@ -129,6 +130,7 @@ def hm(seconds: float) -> str:
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--palace", choices=["bashkir", "tatar", "turkish", "russian"])
+    ap.add_argument("--only", default="", help="paint only pictures whose id starts with this")
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args(argv)
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
@@ -136,6 +138,8 @@ def main(argv=None):
     total = [i for i in data["items"] if not a.palace or i["palace"] == a.palace]
     again = repaint_list(data["items"], a.palace)
     left = again + [it for it in todo(data["items"], a.palace) if it["id"] not in {x["id"] for x in again}]
+    if a.only:
+        left = [it for it in left if it["id"].startswith(a.only)]
     if a.limit:
         left = left[:a.limit]
     print(f"BashTat paint: {len(total) - len(todo(data['items'], a.palace))} of {len(total)} pictures made; "
