@@ -42,6 +42,13 @@ The thirteen Perches are shared across languages. The street fair and the holida
 (2026-12-22) were inspired by Ufa vlog episodes about a street fair and Bashkir and Tatar food; they are
 imagined scenes, and their words come from the open word bank below.
 
+**🚂 Journey across Russia** (2026-12-23) is a third shared walk of seven *real* places: the BRICS summit
+hall in Kazan (2024), Veliky Novgorod (birch-bark letters, Sadko), Omsk's Vrubel art museum, Tomsk's
+university, the Volga in song and painting, a youth forum on the future, Rishat Tukhvatullin's concert tour, modern stars (AY YOLA, Andrey Gubin,
+Rinat Rakhmatullin, USAL) and classics (Salih Saydashev, Zagir Ismagilov, Ilham Shakirov); musicians named at the
+owner's request. 63 pictures, 126 new words in all four languages (Russian 308 in all),
+each recorded in four voices. Facts and sources: [palaces/russian/README.md](palaces/russian/README.md).
+
 ### Where new Russian–Bashkir pairs come from: the open word bank
 
 The learner's Russian–Bashkir volume is copyrighted, so it is only a local check (`tools/check_rus_bash.py`,

@@ -12,7 +12,9 @@ ZOOMS = ("eagle", "gate", "path", "heart", "close", "listen", "lookout")
 # tools/check_rus_bash.py) or from the open word bank app/data/russian/bank.tsv (source "bank": Russian
 # and English Wiktionary agree, with Apertium Tatar and checked Turkish; made by tools/ru_ba_bank.py).
 BANK = ROOT / "app/data/russian/bank.tsv"
-ROUTES = {"nature": ("Nature walk", "🌲"), "everyday": ("Everyday life", "🏠")}
+ROUTES = {"nature": ("Nature walk", "🌲"), "everyday": ("Everyday life", "🏠"),
+          "russia": ("Journey across Russia", "🚂")}
+REAL = {"russia"}  # walks of real places (sources in palaces/russian/README.md), not imagined scenes
 PATTERNS = {"russian": ("Что это?", "Это"), "bashkir": ("Был нимә?", "Был"),
             "tatar": ("Бу нәрсә?", "Бу"), "turkish": ("Bu ne?", "Bu")}
 
@@ -34,6 +36,7 @@ def load():
     words = {r["english"]: r for r in rows}
     places = json.loads((SOURCE / "perches.json").read_text(encoding="utf-8"))
     places.extend(json.loads((SOURCE / "everyday.json").read_text(encoding="utf-8")))
+    places.extend(json.loads((SOURCE / "russia.json").read_text(encoding="utf-8")))
     if len({p["id"] for p in places}) != len(places):
         raise ValueError("Perch IDs must be unique across walks")
     used = []

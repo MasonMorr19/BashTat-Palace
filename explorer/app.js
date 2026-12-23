@@ -1834,7 +1834,7 @@
   });
   document.getElementById("beatsToggle").addEventListener("change", render);
   // A bookmark opens a specific scene without writing to the learner's progress.
-  var route = location.hash.match(/^#(nature|everyday)\/([a-z]+)\/([a-z]+)$/);
+  var route = location.hash.match(/^#(nature|everyday|russia)\/([a-z]+)\/([a-z]+)$/);
   if (route) {
     var start = D.palaces.find(function (x) { return x.id === route[2]; });
     var walk = start && findWing(start, route[1]);
