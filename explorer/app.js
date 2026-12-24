@@ -423,6 +423,13 @@
   // say(): a real recording first (any text recorded for this palace, D.clips), else the
   // browser's Russian voice (no browser has Tatar or Bashkir), else a short note on screen.
   function tidy(t) { return String(t).split(/\s+/).filter(Boolean).join(" ").normalize("NFC"); }
+  // The Net (net.html, in a frame) asks for a word to be heard: play its recording if this app has one.
+  window.addEventListener("message", function (ev) {
+    var m = ev.data && ev.data.bashtatSay; if (!m || typeof m.text !== "string") return;
+    var pp = D.palaces.filter(function (x) { return LANGS[x.id] && LANGS[x.id].code === m.lang; })[0]; if (!pp) return;
+    var k = ((D.clips || {})[pp.id] || {})[tidy(m.text)];
+    if (k) play(pp, k); else toast("No recording of " + m.text + " yet.");
+  });
   function say(text) {
     var p = palace(), map = (D.clips || {})[p.id] || {}, k = map[tidy(text)];
     if (k) { play(p, k); return; }

@@ -238,6 +238,19 @@ class RussianInTheNet(unittest.TestCase):
         self.assertIn("russian: 'ru'", page)
         self.assertIn("'#mind:' + p.id", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))
 
+    def test_the_viewer_has_the_net_games(self):
+        page = build_net.OUT_HTML.read_text(encoding="utf-8")
+        for mode in ("['ladder', '🪜 Word ladder']", "['thread', '🧵 Daily thread']", "['islands', '🏝️ Theme islands']",
+                     "📡 Cognate radar", "bashtat-net-trail-v1"):
+            self.assertIn(mode, page)
+        self.assertIn("bashtatSay", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))  # the app plays the Net's words
+        # the Daily thread has a family for well over a year of days
+        came = {}
+        for e in self.g["edges"]:
+            if e["kind"] == "origin" and self.n[e["b"]].get("lang") in ("ar", "fa"):
+                came.setdefault(e["b"], set()).add(self.n[e["a"]].get("lang"))
+        self.assertGreater(sum(1 for v in came.values() if len(v & {"ba", "tt", "tr", "ru"}) >= 2), 365)
+
 
 if __name__ == "__main__":
     unittest.main()
