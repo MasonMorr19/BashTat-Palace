@@ -95,8 +95,8 @@ def save_batch(done: int, total: int) -> None:
     branch = git("branch", "--show-current").stdout.strip()
     if branch in ("", "main"):
         raise SystemExit("--push needs a branch of its own, never main")
-    git("add", "--", str(OUT))
-    git("commit", "-q", "-m", f"Russian dictionary clips: {done:,} of {total:,} [skip ci]", "--", str(OUT))
+    git("add", "--", str(OUT), f":(exclude){STOP.relative_to(ROOT).as_posix()}")
+    git("commit", "-q", "-m", f"Russian dictionary clips: {done:,} of {total:,} [skip ci]")
     r = git("push", "-q", "-u", "origin", branch)
     print("  saved and pushed" if r.returncode == 0 else "  saved here; push failed, trying again with the next batch: " + r.stderr[-200:], flush=True)
 
