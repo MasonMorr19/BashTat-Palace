@@ -769,6 +769,8 @@ main { max-width:1180px; padding:30px 28px; }
 main > .panel:first-of-type { border-left:6px solid var(--gold); font-size:1.05rem; }
 .word { padding:18px 20px; display:flex; flex-direction:column; }
 .word .w { font-size:2.3rem; color:var(--ink); }
+.word .w.long { font-size:1.5rem; } .word .w.longer { font-size:1.2rem; } .word .w.longest { font-size:.95rem; }
+.word { min-width:0; } .word .w .cell { max-width:100%; overflow-wrap:anywhere; }
 .word .beats { font-size:1.3rem; color:var(--accent); font-weight:600; }
 .word .en { font-size:1.1rem; font-weight:600; margin-top:4px; }
 .word .note { font-size:.95rem; line-height:1.5; background:color-mix(in srgb, var(--gold) 9%, transparent); border-radius:10px; padding:8px 10px; }
@@ -3032,6 +3034,11 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
       '<div class="three" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + cards + "</div><h3>The sound bridge</h3><p>" + esc(G.bridge) + "</p><h3>The counterexample</h3><p>" + esc(G.counter) + "</p>" +
       "<h3>Open the doors</h3>" + quiz + '<p class="meta">Every walk ends here, on a word for peace: ' + opts.map(esc).join(" · ") + ".</p>";
   }
+  // a long word gets smaller letters, so it stays inside its card
+  function fit(text) {
+    var n = Math.max.apply(null, text.split(/[\s-]+/).map(function (x) { return x.length; }));
+    return n > 12 ? " longest" : n > 8 ? " longer" : n > 5 ? " long" : "";
+  }
   function viewSelam() {
     var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
     if (!mods.length) return "<p>No Сәлам modules yet.</p>";
@@ -3042,7 +3049,7 @@ window.BASHTAT_GEO = {"box":[44.0,49.5,64.5,60.5],"regions":[{"type":"Feature","
     var body;
     if (tab === "words") {
       body = (l.rule ? '<p class="callout">' + esc(l.rule) + "</p>" : "") + '<div class="three">' + l.words.map(function (w) {
-        return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
+        return '<div class="word"><div class="w' + fit(w.tt) + '"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
           (w.beats && w.beats !== w.tt ? '<div class="beats">' + esc(w.beats) + "</div>" : "") + '<div class="en">' + esc(w.en) + (w.unsure ? " · <i>check with a native speaker</i>" : "") + "</div></div>"; }).join("") + "</div>" +
         (l.frames && l.frames.length ? "<h4>Say it in a sentence</h4>" + l.frames.map(function (f) {
           return '<p><button class="cell" data-say="' + esc(f.tt) + '" lang="tt"><b>' + esc(f.tt) + "</b></button><br>" + esc(f.en) + "</p>"; }).join("") : "");
