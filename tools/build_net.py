@@ -371,7 +371,17 @@ def viewer(g):
     for x in ff["pairs"]:
         for k in (f"{x[0]}:{x[1]}", f"{x[3]}:{x[4]}"):
             assert k in ids, f"false friend {k} is not in the Net"
-    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"], "falseFriends": ff},
+    stories = []  # 📖 Story Net: the book stations with their rooms (our own scenes) and words
+    for loc in load(ROOT / "palaces" / "russian" / "books.json")["loci"]:
+        for n, st in enumerate(loc["stations"], 1):
+            sid = f"st:russian:{loc['id']}:{n}"
+            assert sid in ids, f"book station {sid} is not in the Net"
+            stories.append({"locus": loc["id"], "shelf": loc["en"], "sid": sid, "ru": st["ru"], "en": st["en"], "story": st["story_en"],
+                            "rooms": [{"zoom": r["zoom"], "scene": r["scene"], "words": [f"ru:{w['ru']}" for w in r["words"]]} for r in st["rooms"]]})
+            for r in stories[-1]["rooms"]:
+                for w in r["words"]:
+                    assert w in ids, f"book word {w} is not in the Net"
+    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"], "falseFriends": ff, "stories": stories},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return tpl.replace("/*NET_DATA*/null", payload)
 

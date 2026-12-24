@@ -285,9 +285,61 @@ function toolFalse() {
     + '<details><summary class="muted">See all pairs</summary>' + FF.map((y) => `<div>${esc(y[1])} <small class="muted">${esc(y[2])}</small> · ${esc(y[4])} <small class="muted">${esc(y[5])}</small></div>`).join('') + `<p class="muted">Sources: ${esc(NET.falseFriends.src)}</p></details>`;
   return h;
 }
+
+// 📖 Story Net: each book station as a small graph: the book, its seven rooms (our own scenes), their
+// words, and the words' partners in the other Minds. Gold marks a word that ties two books together.
+const STORIES = NET.stories || [];
+const ZICON = { eagle: '🦅', gate: '🚪', path: '🛤️', heart: '❤️', close: '✋', listen: '👂', lookout: '🔭' };
+let story = { shelf: 'bookshelf', i: -1 };
+const bookWords = (b) => b.rooms.flatMap((r) => r.words);
+const partners = (id) => (adj.get(id) || []).filter((x) => x.e.kind === 'translation').map((x) => byId.get(x.to)).filter((m) => m && SAYLANG[m.lang] && m.lang !== 'ru');
+const themesOf = (b) => new Set(bookWords(b).flatMap((id) => (adj.get(id) || []).filter((x) => x.e.kind === 'theme').map((x) => x.to)));
+function toolStory() {
+  const shelves = [...new Set(STORIES.map((b) => b.locus))];
+  const books = STORIES.filter((b) => b.locus === story.shelf);
+  let h = '<h2 style="margin:0 0 6px">📖 Story Net</h2><p class="muted">Our own retellings drawn as a graph: places, objects and the words that tie them. Tap a word to walk on into the whole Net.</p><p>'
+    + shelves.map((s) => `<button class="chip${s === story.shelf ? ' now' : ''}" data-shelf="${esc(s)}">${esc(STORIES.find((b) => b.locus === s).shelf)}</button>`).join(' ')
+    + ' ' + books.map((b, i) => `<button class="chip${i === story.i ? ' now' : ''}" data-book="${i}">${esc(b.en)}</button>`).join(' ') + '</p>';
+  const W = 900, H = 560, cx = W / 2, cy = H / 2;
+  let svg = '';
+  if (story.i < 0) {
+    // the shelf: books joined by the themes their words share
+    const T = books.map(themesOf), pos = books.map((b, i) => { const a = i / books.length * Math.PI * 2 - Math.PI / 2; return [cx + 330 * Math.cos(a), cy + 220 * Math.sin(a)]; });
+    for (let i = 0; i < books.length; i++) for (let j = i + 1; j < books.length; j++) {
+      const k = [...T[i]].filter((t) => T[j].has(t)).length;
+      if (k >= 2) svg += `<line x1="${pos[i][0]}" y1="${pos[i][1]}" x2="${pos[j][0]}" y2="${pos[j][1]}" stroke="#d9b15f" stroke-opacity="${Math.min(0.9, 0.15 + k * 0.08)}" stroke-width="${Math.min(7, k)}"><title>${k} themes shared</title></line>`;
+    }
+    books.forEach((b, i) => { svg += `<g style="cursor:pointer" data-book="${i}"><circle cx="${pos[i][0]}" cy="${pos[i][1]}" r="16" fill="#7aa2e0"/><text x="${pos[i][0]}" y="${pos[i][1] + 36}" text-anchor="middle" fill="#eef0f5" font-size="16">${esc(b.en).slice(0, 34)}</text></g>`; });
+    h += `<svg viewBox="0 0 ${W} ${H}" id="storysvg">${svg}</svg><p class="muted">Lines join books whose words share two or more OCM themes; thicker means more. Tap a book to open it.</p>`;
+    return h;
+  }
+  const b = books[story.i], other = new Map();
+  STORIES.forEach((o) => { if (o !== b) bookWords(o).forEach((id) => { if (!other.has(id)) other.set(id, o.en); }); });
+  b.rooms.forEach((r, i) => {
+    const a = i / 7 * Math.PI * 2 - Math.PI / 2, rx = cx + 190 * Math.cos(a), ry = cy + 150 * Math.sin(a);
+    svg += `<line x1="${cx}" y1="${cy}" x2="${rx}" y2="${ry}" stroke="#3a4766" stroke-width="2"/>`;
+    r.words.forEach((id, k) => {
+      const a2 = a + (k ? 0.22 : -0.22), wx = cx + 370 * Math.cos(a2), wy = cy + 222 * Math.sin(a2), m = byId.get(id), tie = other.has(id);
+      svg += `<line x1="${rx}" y1="${ry}" x2="${wx}" y2="${wy}" stroke="${tie ? '#d9b15f' : '#3a4766'}" stroke-width="2"/>`
+        + `<g style="cursor:pointer" data-sword="${esc(id)}"><circle cx="${wx}" cy="${wy}" r="9" fill="${tie ? '#d9b15f' : COLOR.ru}"/>`
+        + `<text x="${wx}" y="${wy + (wy < cy ? -14 : 24)}" text-anchor="middle" fill="#eef0f5" font-size="16">${esc(m ? m.text : id.slice(3))}</text>`
+        + `<text x="${wx}" y="${wy + (wy < cy ? -32 : 40)}" text-anchor="middle" fill="#9aa3b5" font-size="12">${esc(m ? (m.gloss || '') : '').slice(0, 28)}</text></g>`;
+    });
+    svg += `<g><circle cx="${rx}" cy="${ry}" r="20" fill="#172033" stroke="#9b8bd9" stroke-width="2"/><text x="${rx}" y="${ry + 7}" text-anchor="middle" font-size="18">${ZICON[r.zoom] || '•'}</text><title>${esc(r.scene)}</title></g>`;
+  });
+  svg += `<circle cx="${cx}" cy="${cy}" r="22" fill="#7aa2e0"/><text x="${cx}" y="${cy - 32}" text-anchor="middle" fill="#d9b15f" font-size="20" font-weight="600">${esc(b.ru).slice(0, 40)}</text>`;
+  h += `<p><i>${esc(b.story)}</i></p><svg viewBox="0 0 ${W} ${H}" id="storysvg">${svg}</svg>`
+    + '<div class="grid4">' + b.rooms.map((r) => `<div class="panel"><p class="k" style="margin:0">${ZICON[r.zoom] || ''} ${esc(r.zoom)}</p><p class="muted" style="margin:4px 0">${esc(r.scene)}</p>`
+      + r.words.map((id) => { const m = byId.get(id); if (!m) return ''; const ps = partners(id);
+        return `<div><span class="chip" data-sword="${esc(id)}">${esc(m.text)}</span>${sayBtn(m)} <small class="muted">${esc(m.gloss || '')}</small>`
+          + (ps.length ? '<br>' + ps.map((q) => `<small style="color:${COLOR[q.lang]}">${esc(q.text)}</small>${sayBtn(q)}`).join(' ') : '')
+          + (other.has(id) ? `<br><small style="color:var(--gold)">also in ${esc(other.get(id))}</small>` : '') + '</div>'; }).join('') + '</div>').join('') + '</div>'
+    + '<p class="muted">Scenes and retellings are our own; no text from the books.</p>';
+  return h;
+}
 function drawTool() {
   const el = document.getElementById('tool');
-  el.innerHTML = mode === 'false' ? toolFalse() : mode === 'ladder' ? toolLadder() : mode === 'thread' ? toolThread() : mode === 'islands' ? toolIslands() : '';
+  el.innerHTML = mode === 'story' ? toolStory() : mode === 'false' ? toolFalse() : mode === 'ladder' ? toolLadder() : mode === 'thread' ? toolThread() : mode === 'islands' ? toolIslands() : '';
   el.querySelectorAll('[data-id]').forEach((c) => { c.onclick = () => show(c.dataset.id); });
   const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
   on('lgo', () => { lad.from = document.getElementById('lfrom').value; lad.to = document.getElementById('lto').value; runLadder(); });
@@ -301,10 +353,13 @@ function drawTool() {
   el.querySelectorAll('[data-iw]').forEach((c) => { c.onclick = () => isleStep(+c.dataset.iw); });
   on('inext', () => isleStep(isle.at + 1));
   el.querySelectorAll('[data-ffa]').forEach((c) => { c.onclick = () => { if (ffq.said) return; const x = FF[ffq.i % FF.length]; ffq.said = c.dataset.ffa; ffq.asked++; if (ffq.said === x[2]) ffq.right++; drawTool(); }; });
+  el.querySelectorAll('[data-shelf]').forEach((c) => { c.onclick = () => { story = { shelf: c.dataset.shelf, i: -1 }; drawTool(); }; });
+  el.querySelectorAll('[data-book]').forEach((c) => { c.onclick = () => { story.i = +c.dataset.book; drawTool(); const b = STORIES.filter((x) => x.locus === story.shelf)[story.i]; if (b) show(b.sid); }; });
+  el.querySelectorAll('[data-sword]').forEach((c) => { c.onclick = () => show(c.dataset.sword); });
   on('ffnext', () => { ffq.i++; ffq.said = null; drawTool(); });
   on('iback', () => isleStep(isle.at - 1));
 }
-const MODES = [['explore', '🧭 Explore'], ['ladder', '🪜 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands'], ['false', '🪞 False friends']];
+const MODES = [['explore', '🧭 Explore'], ['ladder', '🪜 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands'], ['false', '🪞 False friends'], ['story', '📖 Story Net']];
 function drawBar() {
   document.getElementById('bar').innerHTML = MODES.map(([k, l]) => `<button class="chip" data-mode="${k}" aria-pressed="${k === mode}">${l}</button>`).join('');
   document.querySelectorAll('[data-mode]').forEach((b) => { b.onclick = () => { mode = b.dataset.mode; drawBar(); drawTool(); }; });

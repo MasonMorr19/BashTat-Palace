@@ -250,6 +250,8 @@ class RussianInTheNet(unittest.TestCase):
             self.assertIn(f"{x[0]}:{x[1]}", self.n)
             self.assertIn(f"{x[3]}:{x[4]}", self.n)
             self.assertNotEqual(x[2], x[5])
+        self.assertIn("['story', '📖 Story Net']", page)
+        self.assertIn('"stories":[{"locus":"bookshelf"', page)  # the book stations reach the viewer
         self.assertIn("bashtatSay", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))  # the app plays the Net's words
         # the Daily thread has a family for well over a year of days
         came = {}
