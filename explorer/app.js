@@ -676,6 +676,13 @@
   // say(): a real recording first (any text recorded for this palace, D.clips), else the
   // browser's Russian voice (no browser has Tatar or Bashkir), else a short note on screen.
   function tidy(t) { return String(t).split(/\s+/).filter(Boolean).join(" ").normalize("NFC"); }
+  // The Net (net.html, in a frame) asks for a word to be heard: play its recording if this app has one.
+  window.addEventListener("message", function (ev) {
+    var m = ev.data && ev.data.bashtatSay; if (!m || typeof m.text !== "string") return;
+    var pp = D.palaces.filter(function (x) { return LANGS[x.id] && LANGS[x.id].code === m.lang; })[0]; if (!pp) return;
+    var k = ((D.clips || {})[pp.id] || {})[tidy(m.text)];
+    if (k) play(pp, k); else toast("No recording of " + m.text + " yet.");
+  });
   function say(text) {
     var p = palace(), map = (D.clips || {})[p.id] || {}, k = map[tidy(text)];
     if (k) { play(p, k); return; }
@@ -2459,6 +2466,75 @@
       '<p class="meta">' + q.right + " of " + q.asked + " right this visit</p>";
   }
   // 🕊️ Peace Gate: one word for peace in each Mind (app/data/shared/peace_gate.json).
+  // ☮️ Peace atlas: every walk's closing peace word on one map (app/data/shared/peace_atlas.json).
+  // A walk's closing word is the last word it teaches from the peace family; a walk with none closes
+  // at the Peace Gate, with its language's word for peace.
+  var ATICON = { bashkir: "🦅", tatar: "🕌", turkish: "🌹", russian: "🌲" }, ATCOLOR = { bashkir: "#1f7a4d", tatar: "#b0372b", turkish: "#b8325a", russian: "#2f5d9b" };
+  function atlasWalks() {
+    var A = (D.rooms || {}).atlas || {}, fam = new RegExp(A.family || "\\bpeace\\b", "i"), out = [];
+    D.palaces.forEach(function (pl) {
+      pl.wings.forEach(function (w) {
+        var units = w.illustrated ? w.stations.map(function (s) { return [s, [s]]; }) : [[null, w.stations]];
+        units.forEach(function (u) {
+          var words = [], last = null;
+          u[1].forEach(function (s) { (s.words || []).forEach(function (x) { words.push(x); }); });
+          words.forEach(function (x) { if (fam.test(x.en || "")) last = x; });
+          var gate = (A.peace || {})[pl.id] || {};
+          out.push({ palace: pl.id, wing: w.id, station: u[0] ? u[0].id : "", place: u[0] ? u[0].nature : "",
+            title: u[0] ? u[0].title : w.name, own: !!last, w: last ? last.w : gate.w, en: last ? last.en : gate.en, clip: last ? last.clip : gate.clip });
+        });
+      });
+    });
+    return out;
+  }
+  function atlasPlaces(walks) {
+    var A = (D.rooms || {}).atlas || {}, used = {};
+    var places = (A.places || []).map(function (pl) {
+      var mine = [];
+      pl.walks.forEach(function (r) {
+        walks.forEach(function (x) {
+          var hit = r[0] === "*" ? (x.wing === r[1] && x.place === r[2]) : (x.palace === r[0] && x.wing === r[1] && !x.station);
+          if (hit) { mine.push(x); used[x.palace + "|" + x.wing + "|" + x.station] = 1; }
+        });
+      });
+      return { pl: pl, walks: mine };
+    });
+    var loose = walks.filter(function (x) { return !used[x.palace + "|" + x.wing + "|" + x.station]; });
+    return { places: places, loose: loose };
+  }
+  function atlasLine(x) {
+    return '<div class="atline"><span title="' + esc(LANGNAME[x.palace] || x.palace) + '">' + (ATICON[x.palace] || "") + "</span> " + esc(x.title) + " · " +
+      (x.clip ? '<button class="nature-peer" data-pgclip="' + esc(x.palace + "|" + x.clip) + '">' : "<b>") +
+      '<span lang="' + LANGS[x.palace].code + '">' + esc(x.w) + "</span>" + (x.clip ? " ▶</button>" : "</b>") +
+      ' <small>' + esc(x.en) + (x.own ? "" : " · closes at the Peace Gate") + "</small></div>";
+  }
+  function viewAtlas(p) {
+    var A = (D.rooms || {}).atlas || {};
+    if (!A.places) return "<p>No Peace atlas data yet.</p>";
+    var walks = atlasWalks(), all = !!state.atall, shown = all ? walks : walks.filter(function (x) { return x.palace === p.id; });
+    var own = shown.filter(function (x) { return x.own; }).length, split = atlasPlaces(shown);
+    var pins = split.places.filter(function (x) { return x.walks.length; });
+    state.atpins = pins;
+    var list = pins.map(function (x, i) {
+      return '<div class="card"><h3><button class="linkish" data-atpin="' + i + '">📍 ' + esc(x.pl.name) + '</button> <small lang="' + L(p).code + '">' + esc(x.pl.native) + "</small></h3>" +
+        x.walks.map(atlasLine).join("") + '<p class="meta">Place: ' + esc(x.pl.src) + "</p></div>";
+    }).join("");
+    return '<p class="meta">' + esc(A.about) + "</p>" +
+      '<p><button class="btn" data-atall="' + (all ? "" : "1") + '">' + (all ? "Show only the " + esc(L(p).mind) : "Show all four Minds") + "</button> " +
+      '<button class="btn play" id="atplay">▶ Hear every closing word</button></p>' +
+      "<p><b>" + own + " of " + shown.length + "</b> walks end on their own peace word; the others close at the Peace Gate.</p>" +
+      '<div id="atlasmap"></div><div class="atlasgrid">' + list + "</div>" +
+      (split.loose.length ? '<h3>Walks with no single place</h3><div class="card">' + split.loose.map(atlasLine).join("") + "</div>" : "");
+  }
+  function atlasPlayAll() {
+    var walks = atlasWalks().filter(function (x) { return x.clip && (state.atall || x.palace === palace().id); }), i = 0;
+    (function next() {
+      if (i >= walks.length || state.tab !== "atlas") return;
+      var x = walks[i++], pp = D.palaces.filter(function (q) { return q.id === x.palace; })[0];
+      play(pp, x.clip, function () { setTimeout(next, 350); });
+    })();
+  }
+
   function viewPeace() {
     var G = (D.rooms || {}).peace || {}, doors = G.doors || [];
     if (!doors.length) return "<p>No Peace Gate data yet.</p>";
@@ -2636,7 +2712,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["baverbs", "🧩 Verb Sheet", ["bashkir"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["atlas", "☮️ Peace atlas"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -2647,7 +2723,7 @@
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","zir","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","atlas","zir","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -2658,9 +2734,15 @@
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "baverbs" ? viewBaVerbs(p) : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "atlas" ? viewAtlas(p) : state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
+    if (state.tab === "atlas" && window.BashTatMap && window.BashTatMap.drawAtlas) window.BashTatMap.drawAtlas(document.getElementById("atlasmap"), {
+      pins: (state.atpins || []).map(function (x) {
+        var pals = {}; x.walks.forEach(function (w) { pals[w.palace] = 1; }); var ks = Object.keys(pals);
+        return { lat: x.pl.lat, lon: x.pl.lon, label: x.pl.native || x.pl.name, big: x.walks.length > 2, color: ks.length === 1 ? ATCOLOR[ks[0]] : "#b7892f",
+          html: "<b>" + esc(x.pl.name) + "</b>" + x.walks.map(atlasLine).join("") };
+      }) });
     var lit = store(), all = [];
     p.wings.forEach(function (x) { x.stations.forEach(function (st) { all.push(st.id); }); });
     var n = all.filter(function (id) { return lit[id]; }).length;
@@ -2683,7 +2765,7 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tst],[data-tscat],#tsprac,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tst],[data-tscat],#tsprac,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-atall],#atplay,[data-atpin],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (pageRun && t.id !== "dplayall") { stopPage(); hush(); }  // anything else you tap ends the page playing
     if (t.dataset.pfirst) {
@@ -2697,6 +2779,9 @@
     if (t.id === "awdl") { downloadInbox(); return; }
     if (t.id === "awclear") { inboxSave([]); state.awmsg = "Cleared the words kept in this browser."; render(); return; }
     if (t.id === "psend") { var pr = picPrefs(); savePicPrefs(pr, { repaint: pr.repaint }); return; }
+    if (t.dataset.atall != null) { state.atall = !!t.dataset.atall; render(); return; }
+    if (t.id === "atplay") { atlasPlayAll(); return; }
+    if (t.dataset.atpin != null) return; // the map flies there (map.js)
     if (t.dataset.pgclip) { var pc = t.dataset.pgclip.split("|"), pp = D.palaces.filter(function (x) { return x.id === pc[0]; })[0]; if (pp) play(pp, pc[1]); return; }
     if (t.dataset.pg) {
       if (t.dataset.pg === "again") { state.pgq = 0; state.pgSaid = null; }

@@ -25,6 +25,21 @@
   #hits button { display:block; width:100%; text-align:left; margin:2px 0; padding:6px 10px; border-radius:8px; border:1px solid transparent; background:none; color:var(--ink); font-size:1rem; cursor:pointer; }
   #hits button:hover { border-color:var(--line); background:#0b101a; }
   text { font-family: system-ui, "Segoe UI", sans-serif; }
+  button.chip { color:var(--ink); font:inherit; font-size:1rem; }
+  #bar { padding:8px 22px 0; display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; }
+  #bar .chip[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); }
+  #trail { padding:6px 22px 0; font-size:.95rem; }
+  #trail .chip { font-size:.9rem; padding:2px 9px; }
+  #tool { margin:12px 22px 0; }
+  #tool:empty { display:none; }
+  .step { display:inline-flex; align-items:center; gap:6px; }
+  .arrow { color:var(--muted); margin:0 4px; font-size:.85rem; }
+  .now { border-color:var(--gold) !important; color:var(--gold); }
+  .diff b { color:var(--gold); text-decoration:underline; }
+  .say { cursor:pointer; background:none; border:0; color:var(--gold); font-size:1rem; }
+  .grid4 { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+  .grid4 .panel { padding:10px; }
+  .ff { border-left:4px solid #e05f5f; padding-left:10px; }
 </style>
 </head>
 <body>
@@ -34,16 +49,21 @@
   <span id="minds"></span>
   <span class="muted" id="stats"></span>
 </header>
+<nav id="bar"></nav>
+<div id="trail"></div>
+<div id="tool" class="panel"></div>
 <main>
   <div class="panel"><svg id="g" viewBox="0 0 900 640" role="img" aria-label="The chosen word and its neighbours"></svg>
     <p class="legend" id="legend"></p></div>
   <div class="panel"><div id="hits"></div><div id="info"></div></div>
 </main>
+<script src="my_notes.js"></script><!-- PC only, git-ignored: your Obsidian notes (tools/net_obsidian.py) -->
 <script>
 const NET = /*NET_DATA*/null;
 const LANG = { ru: 'Russian', ba: 'Bashkir', tt: 'Tatar', tr: 'Turkish', tl: 'Tagalog', ms: 'Malay', ar: 'Arabic', fa: 'Persian', ota: 'Ottoman Turkish', 'trk-pro': 'Proto-Turkic', 'sla-pro': 'Proto-Slavic', orv: 'Old East Slavic', cu: 'Old Church Slavonic', grc: 'Ancient Greek', la: 'Latin', fr: 'French', de: 'German' };
 const COLOR = { ru: '#89b5ff', ba: '#5cc0a8', tt: '#e08a5f', tr: '#d06a8c', tl: '#d9b15f', station: '#7aa2e0', perch: '#e0c25f', locus: '#9b8bd9', ocm: '#b5c06a', root: '#ffffff', ar: '#4fd1e0', fa: '#c49bff', ota: '#f2a65a', 'trk-pro': '#c8c8c8', 'trk-oat': '#c8c8c8', chg: '#c8c8c8', 'sla-pro': '#a9b8ff', orv: '#a9b8ff', cu: '#a9b8ff', grc: '#8fe0a0', la: '#8fe0a0', fr: '#8fe0a0', de: '#8fe0a0' };
 const EDGE = { translation: 'partner, same meaning', twin: 'twin (machine guess)', at: 'at station', in: 'in locus', theme: 'OCM theme', root: 'shared root', origin: 'comes from', 'origin of': 'words that came from it', cognate: 'cousin word', aspect: 'aspect partner', perch: 'at Perch', rel: 'BashkortNet relation' };
+const MYNOTES = window.BASHTAT_MY_NOTES || {};
 const byId = new Map(NET.nodes.map((n) => [n.id, n]));
 const adj = new Map();
 NET.edges.forEach((e) => { [[e.a, e.b], [e.b, e.a]].forEach(([x, y]) => { if (!adj.has(x)) adj.set(x, []); adj.get(x).push({ to: y, e }); }); });
@@ -56,6 +76,7 @@ document.getElementById('legend').innerHTML = Object.entries({ Bashkir: COLOR.ba
 function show(id) {
   const n = byId.get(id); if (!n) return;
   location.hash = encodeURIComponent(id);
+  if (typeof remember === 'function') remember(id);
   const nb = (adj.get(id) || []).slice(0, 36);
   const W = 900, H = 640, cx = W / 2, cy = H / 2, R = Math.min(265, 170 + nb.length * 6);
   let s = '';
@@ -64,17 +85,17 @@ function show(id) {
     const m = byId.get(x.to), dash = x.e.verified === false ? ' stroke-dasharray="6 5"' : '';
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" stroke="#3a4766" stroke-width="2"${dash}/>`;
     s += `<g style="cursor:pointer" data-id="${esc(x.to)}"><circle cx="${px}" cy="${py}" r="9" fill="${colorOf(m)}"/>`
-      + `<text x="${px}" y="${py + (py < cy ? -16 : 26)}" text-anchor="middle" fill="#eef0f5" font-size="17">${esc(labelOf(m)).slice(0, 26)}</text>`
+      + `<text x="${px}" y="${py + (py < cy ? -16 : 26)}" text-anchor="middle" fill="#eef0f5" font-size="17">${esc(labelOf(m)).slice(0, 26)}${MYNOTES[x.to] ? ' ✎' : ''}</text>`
       + `<text x="${px}" y="${py + (py < cy ? -34 : 44)}" text-anchor="middle" fill="#9aa3b5" font-size="12">${esc(x.e.rel || ({ bor: 'borrowed', inh: 'inherited', der: 'derived' })[x.e.how] || x.e.kind)}</text></g>`;
   });
-  s += `<circle cx="${cx}" cy="${cy}" r="16" fill="${colorOf(n)}"/><text x="${cx}" y="${cy - 26}" text-anchor="middle" fill="#d9b15f" font-size="24" font-weight="600">${esc(labelOf(n))}</text>`;
+  s += `<circle cx="${cx}" cy="${cy}" r="16" fill="${colorOf(n)}"/><text x="${cx}" y="${cy - 26}" text-anchor="middle" fill="#d9b15f" font-size="24" font-weight="600">${esc(labelOf(n))}${MYNOTES[id] ? ' ✎' : ''}</text>`;
   if (n.gloss) s += `<text x="${cx}" y="${cy + 40}" text-anchor="middle" fill="#9aa3b5" font-size="15">${esc(n.gloss).slice(0, 40)}</text>`;
   const svg = document.getElementById('g'); svg.innerHTML = s;
   svg.querySelectorAll('[data-id]').forEach((g) => { g.onclick = () => show(g.dataset.id); });
   const groups = {};
   (adj.get(id) || []).forEach((x) => { const k = x.e.rel ? 'rel · ' + x.e.rel : x.e.kind === 'origin' && x.e.b === id ? 'origin of' : x.e.kind; (groups[k] = groups[k] || []).push(x); });
   document.getElementById('info').innerHTML = `<p class="k">${esc(n.kind === 'word' ? LANG[n.lang] || n.lang : n.kind)}${n.palace ? ' · in a palace' : ''}</p>
-    <h2 style="margin:4px 0">${esc(labelOf(n))}</h2><p class="muted">${esc(n.gloss || '')}</p>`
+    <h2 style="margin:4px 0">${esc(labelOf(n))}${typeof sayBtn === 'function' ? sayBtn(n) : ''}</h2><p class="muted">${esc(n.gloss || '')}</p>` + (MYNOTES[n.id] ? `<p class="ff" style="border-color:var(--gold)">✎ <b>Your note</b> (from Obsidian)<br>${esc(MYNOTES[n.id]).replace(/\n/g, '<br>')}</p>` : '') + (typeof ffNote === 'function' ? ffNote(n) : '') + (typeof radar === 'function' ? radar(n) : '')
     + Object.entries(groups).map(([k, xs]) => `<p class="k">${esc(EDGE[k] || k)} (${xs.length})</p>` + xs.map((x) => {
       const m = byId.get(x.to);
       const note = x.e.via ? ` · via ${x.e.via}` : (x.e.source ? ` · ${x.e.source}` : '');
@@ -91,7 +112,7 @@ function hitList(hits) {
   document.getElementById('hits').innerHTML = hits.map((n) => `<button data-id="${esc(n.id)}"><i class="dot" style="background:${colorOf(n)}"></i>${esc(labelOf(n))} <span class="muted">${esc(n.gloss || '')}</span></button>`).join('');
   document.querySelectorAll('#hits [data-id]').forEach((b) => { b.onclick = () => show(b.dataset.id); });
 }
-function mind(name) { const top = best(MINDS[name]).slice(0, 12); hitList(top); if (top.length) show(top[0].id); }
+function mind(name) { mindLang = MINDS[name] || mindLang; const top = best(MINDS[name]).slice(0, 12); hitList(top); if (top.length) show(top[0].id); }
 document.getElementById('minds').innerHTML = Object.entries(MINDS).map(([k, l]) => `<button class="chip" style="color:${COLOR[l]}" data-mind="${k}">${LANG[l]}</button>`).join('') + '<button class="chip" style="color:#fff" data-mind="">S-L-M peace</button>';
 document.querySelectorAll('[data-mind]').forEach((b) => { b.onclick = () => (b.dataset.mind ? mind(b.dataset.mind) : (hitList([]), show('root:s-l-m'))); });
 document.getElementById('q').oninput = (ev) => {
@@ -99,6 +120,264 @@ document.getElementById('q').oninput = (ev) => {
   const hits = q ? words.filter((n) => (n.text || '').toLowerCase().includes(q) || (n.gloss || '').toLowerCase().includes(q)).sort((a, b) => (b.palace ? 1 : 0) - (a.palace ? 1 : 0)).slice(0, 12) : [];
   hitList(hits);
 };
+
+// ---- 🔊 Hear a word: the page around this one (the BashTat app) plays its recording, if it has one.
+const SAYLANG = { ba: 1, tt: 1, tr: 1, ru: 1 };
+const canSay = window.parent !== window;
+const sayBtn = (n) => canSay && n && n.kind === 'word' && SAYLANG[n.lang] ? ` <button class="say" data-say="${esc(n.lang + '|' + n.text)}" title="Listen">🔊</button>` : '';
+function say(lang, text) { if (canSay) window.parent.postMessage({ bashtatSay: { lang, text } }, '*'); }
+document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-say]'); if (!b) return; ev.stopPropagation(); const i = b.dataset.say.indexOf('|'); say(b.dataset.say.slice(0, i), b.dataset.say.slice(i + 1)); }, true);
+
+// ---- 👣 Breadcrumb trail: every word you open joins it; one tap takes you back. Kept in this browser
+// (bashtat-net-trail-v1), where the Review room can read it as a deck.
+const TKEY = 'bashtat-net-trail-v1';
+let trail = []; try { trail = JSON.parse(localStorage.getItem(TKEY) || '[]').filter((id) => byId.has(id)); } catch (e) { trail = []; }
+function drawTrail() {
+  document.getElementById('trail').innerHTML = trail.length ? '<span class="muted">👣 Your trail:</span> ' + trail.map((id, i) => `<span class="chip" data-tr="${esc(id)}">${esc(labelOf(byId.get(id)))}</span>`).join('<span class="arrow">›</span>')
+    + ' <button class="chip" id="trclear">Clear</button>' : '';
+  document.querySelectorAll('[data-tr]').forEach((c) => { c.onclick = () => show(c.dataset.tr); });
+  const cl = document.getElementById('trclear'); if (cl) cl.onclick = () => { trail = []; saveTrail(); };
+}
+function saveTrail() { try { localStorage.setItem(TKEY, JSON.stringify(trail)); } catch (e) { /* private mode */ } drawTrail(); }
+function remember(id) {
+  const n = byId.get(id); if (!n || n.kind !== 'word') return;
+  trail = trail.filter((x) => x !== id); trail.push(id); if (trail.length > 30) trail = trail.slice(-30); saveTrail();
+}
+
+// ---- 📡 Cognate radar: the word's twins in each Mind, with the letters that change marked.
+const RULES = [['ч', 'с', 'Tatar ч, Bashkir с'], ['с', 'һ', 'Tatar с, Bashkir һ'], ['з', 'ҙ', 'Tatar з, Bashkir ҙ'], ['җ', 'й', 'Tatar җ, Bashkir й'],
+  ['к', 'ҡ', 'к before back vowels is ҡ in Bashkir'], ['г', 'ғ', 'г before back vowels is ғ in Bashkir'], ['е', 'ә', ''], ['и', 'е', 'Tatar и, Bashkir е'], ['у', 'о', 'Tatar у, Bashkir о'], ['ү', 'ө', 'Tatar ү, Bashkir ө'], ['ы', 'ә', '']];
+function lcsMark(a, b) {
+  const m = a.length, n = b.length, T = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--) T[i][j] = a[i] === b[j] ? T[i + 1][j + 1] + 1 : Math.max(T[i + 1][j], T[i][j + 1]);
+  let i = 0, j = 0, out = '', pairs = [];
+  while (i < m || j < n) {
+    if (i < m && j < n && a[i] === b[j]) { out += esc(b[j]); i++; j++; }
+    else if (i < m && j < n && T[i + 1][j + 1] === T[i][j]) { out += '<b>' + esc(b[j]) + '</b>'; pairs.push([a[i], b[j]]); i++; j++; }
+    else if (j < n && (i >= m || T[i][j + 1] >= T[i + 1][j])) { out += '<b>' + esc(b[j]) + '</b>'; j++; }
+    else i++;
+  }
+  return { html: out, pairs };
+}
+function radar(n) {
+  if (n.kind !== 'word' || !SAYLANG[n.lang]) return '';
+  const near = new Map(); near.set(n.id, n);
+  // keep a twin only when its meaning shares a word with this one: göz (eye) is not звено (chain link)
+  const STOP = new Set(['a', 'an', 'the', 'to', 'of', 'or', 'and', 'be', 'in', 'on', 'for', 'one', 'something', 'someone', 'with']);
+  const toks = (g) => new Set(String(g || '').toLowerCase().match(/[a-z]+/g) || []);
+  const mine = [...toks(n.gloss)].filter((t) => !STOP.has(t));
+  // a twin with no meaning written must at least look alike (letters compared in Latin)
+  const LAT = { а: 'a', ә: 'e', б: 'b', в: 'v', г: 'g', ғ: 'g', д: 'd', ҙ: 'z', е: 'e', ё: 'yo', ж: 'j', җ: 'c', з: 'z', и: 'i', й: 'y', к: 'k', ҡ: 'k', л: 'l', м: 'm', н: 'n', ң: 'n', о: 'o', ө: 'ö', п: 'p', р: 'r', с: 's', ҫ: 's', т: 't', у: 'u', ү: 'ü', ф: 'f', х: 'h', һ: 'h', ц: 'ts', ч: 'ç', ш: 'ş', щ: 'ş', ы: 'ı', э: 'e', ю: 'yu', я: 'ya', ь: '', ъ: '' };
+  const lat = (t) => String(t).toLowerCase().replace(/[^\s]/g, (c) => (c in LAT ? LAT[c] : c)).replace(/[ğ]/g, 'g').replace(/[ıi]/g, 'i').replace(/[öo]/g, 'o').replace(/[üu]/g, 'u').replace(/[çc]/g, 'c').replace(/[şs]/g, 's').replace(/[e]/g, 'e');
+  const look = (a, b) => { a = lat(a); b = lat(b); const m = a.length, k = b.length; if (!m || !k) return 0; const T = Array.from({ length: m + 1 }, () => new Array(k + 1).fill(0));
+    for (let i = 1; i <= m; i++) for (let j = 1; j <= k; j++) T[i][j] = a[i - 1] === b[j - 1] ? T[i - 1][j - 1] + 1 : Math.max(T[i - 1][j], T[i][j - 1]); return 2 * T[m][k] / (m + k); };
+  const same = (m, via) => !mine.length ? true : m.gloss ? mine.some((t) => toks(m.gloss).has(t)) : look((via || n).text, m.text) >= 0.6;
+  const hop = (id) => (adj.get(id) || []).filter((x) => x.e.kind === 'twin' || x.e.kind === 'cognate' || x.e.kind === 'translation').map((x) => byId.get(x.to)).filter((m) => m && m.kind === 'word' && SAYLANG[m.lang] && same(m, byId.get(id)));
+  hop(n.id).forEach((m) => { near.set(m.id, m); hop(m.id).forEach((k) => near.set(k.id, k)); });
+  const by = {}; near.forEach((m) => { (by[m.lang] = by[m.lang] || []).push(m); });
+  if (Object.keys(by).length < 2) return '';
+  const cyr = /[а-яәөүҡғҙҫһңҗ]/i.test(n.text), rules = [];
+  const cells = ['ba', 'tt', 'tr', 'ru'].map((l) => {
+    const xs = (by[l] || []).slice(0, 3);
+    return `<div class="panel"><p class="k" style="margin:0">${LANG[l]}</p>` + (xs.length ? xs.map((m) => {
+      let txt = esc(m.text);
+      if (m.id !== n.id && cyr && /^[а-яёәөүҡғҙҫһңҗ -]+$/i.test(m.text) && (l === 'ba' || l === 'tt')) {
+        const d = lcsMark(n.text.toLowerCase(), m.text.toLowerCase()); txt = d.html;
+        d.pairs.forEach(([x, y]) => RULES.forEach((r) => { if (r[2] && ((r[0] === x && r[1] === y) || (r[1] === x && r[0] === y)) && rules.indexOf(r[2]) < 0) rules.push(r[2]); }));
+      }
+      return `<div><span class="chip diff" data-id="${esc(m.id)}">${txt}</span>${sayBtn(m)}</div>`;
+    }).join('') : '<span class="muted">no twin yet</span>') + '</div>';
+  }).join('');
+  return `<p class="k">📡 Cognate radar</p><div class="grid4">${cells}</div>` + (rules.length ? `<p class="muted">Sound changes here: ${rules.map(esc).join('; ')}.</p>` : '');
+}
+
+// ---- Modes: 🧭 Explore · 🔗 Word ladder · 🧵 Daily thread · 🏝️ Theme islands
+let mode = 'explore', mindLang = 'ba';
+const HUB = new Set(['station', 'perch', 'locus']);
+const COST = { ocm: 4 }; // a theme is a wide hub: cross one only when no closer road exists
+function findWord(q, lang) {
+  q = (q || '').trim().toLowerCase(); if (!q) return null;
+  const all = words.filter((n) => n.kind === 'word' && ((n.text || '').toLowerCase() === q || (n.gloss || '').toLowerCase().split(/[,;/] ?/).indexOf(q) >= 0));
+  all.sort((a, b) => (b.lang === lang) - (a.lang === lang) || (b.palace ? 1 : 0) - (a.palace ? 1 : 0) || (a.id < b.id ? -1 : 1));
+  return all[0] || null;
+}
+function ladder(a, b) {
+  // Dijkstra: one step a link, a theme crossing costs more, so ladders prefer real word-to-word links.
+  const dist = new Map([[a, 0]]), prev = new Map([[a, null]]), done = new Set();
+  let front = [a];
+  while (front.length) {
+    let bi = 0; for (let i = 1; i < front.length; i++) if (dist.get(front[i]) < dist.get(front[bi])) bi = i;
+    const u = front[bi]; front[bi] = front[front.length - 1]; front.pop();
+    if (done.has(u)) continue; done.add(u); if (u === b) break;
+    for (const x of adj.get(u) || []) {
+      const m = byId.get(x.to); if (!m || HUB.has(m.kind) || done.has(x.to)) continue;
+      const d = dist.get(u) + (COST[m.kind] || 1);
+      if (!dist.has(x.to) || d < dist.get(x.to)) { dist.set(x.to, d); prev.set(x.to, { from: u, e: x.e }); front.push(x.to); }
+    }
+  }
+  if (!done.has(b)) return null;
+  const path = []; for (let v = b; v; v = prev.get(v) && prev.get(v).from) path.unshift({ id: v, e: prev.get(v) && prev.get(v).e });
+  return path;
+}
+const REL = { CULT_ASSOC: 'goes with', ISA: 'is a kind of', ANT: 'opposite', HAS_PART: 'has', PART_OF: 'part of', HAS_TYPE: 'has a kind', MADE_FROM: 'made from', USED_FOR: 'used for', SYN: 'same as', DESCRIBES: 'describes', CHARACTERIZED_BY: 'known for' };
+const relName = (e) => e.rel ? (REL[e.rel] || e.rel.toLowerCase().replace(/_/g, ' ')) : e.kind === 'theme' ? 'shares the theme' : (EDGE[e.kind] || e.kind);
+const PEACE = { ba: 'тыныслыҡ', tt: 'тынычлык', tr: 'barış', ru: 'мир' };
+let lad = { from: '', to: '', path: null, at: 0, msg: '' };
+function toolLadder() {
+  const p = lad.path;
+  let h = '<h2 style="margin:0 0 6px">🔗 Word ladder</h2><p class="muted">Pick two words. The Net finds the shortest chain of links between them; walk it one step at a time.</p>'
+    + `<p><input id="lfrom" placeholder="from: rye, ат, ekmek…" value="${esc(lad.from)}"> <input id="lto" placeholder="to: peace" value="${esc(lad.to)}"> <button class="chip" id="lgo">Find the ladder</button> <button class="chip" id="lrand">🎲 Surprise me</button></p>`;
+  if (lad.msg) h += `<p class="muted">${esc(lad.msg)}</p>`;
+  if (p) {
+    h += `<p>${p.length - 1} steps: ` + p.map((s, i) => { const m = byId.get(s.id); return (i ? `<span class="arrow">${esc(relName(s.e))} ›</span>` : '') + `<span class="chip${i === lad.at ? ' now' : ''}" data-lstep="${i}">${esc(labelOf(m))}</span>`; }).join('') + '</p>'
+      + `<p><button class="chip" id="lback">‹ Back</button> <button class="chip" id="lnext">Next step ›</button> <span class="muted">Step ${lad.at + 1} of ${p.length}</span></p>`;
+  }
+  return h;
+}
+function runLadder() {
+  const a = findWord(lad.from, mindLang), b = findWord(lad.to || PEACE[mindLang], mindLang);
+  lad.path = null; lad.at = 0; lad.msg = '';
+  if (!a) lad.msg = `“${lad.from}” is not in the Net.`; else if (!b) lad.msg = `“${lad.to}” is not in the Net.`;
+  else { lad.path = ladder(a.id, b.id); if (!lad.path) lad.msg = `No road joins ${a.text} and ${b.text} yet: they sit on separate islands of the Net.`; else ladderStep(0); }
+  drawTool();
+}
+function ladderStep(i) { lad.at = i; const s = lad.path[i], m = byId.get(s.id); show(s.id); if (m && SAYLANG[m.lang]) say(m.lang, m.text); drawTool(); }
+
+// 🧵 Daily thread: one Arabic or Persian word a day, and the words it gave the four Minds.
+const ROOTS = words.filter((n) => n.kind === 'word' && (n.lang === 'ar' || n.lang === 'fa')).map((n) => {
+  const kids = (adj.get(n.id) || []).filter((x) => x.e.kind === 'origin' && x.e.b === n.id).map((x) => byId.get(x.to)).filter((m) => m && SAYLANG[m.lang]);
+  return { n, kids, langs: new Set(kids.map((m) => m.lang)).size };
+}).filter((r) => r.langs >= 2).sort((a, b) => b.langs - a.langs || (a.n.id < b.n.id ? -1 : 1));
+let dayShift = 0;
+function toolThread() {
+  if (!ROOTS.length) return '<p>No word families yet.</p>';
+  const day = Math.floor(Date.now() / 86400000) + dayShift, r = ROOTS[((day % ROOTS.length) + ROOTS.length) % ROOTS.length];
+  const by = {}; r.kids.forEach((m) => { (by[m.lang] = by[m.lang] || []).push(m); });
+  return `<h2 style="margin:0 0 6px">🧵 Daily thread</h2><p class="muted">Each day one old ${esc(LANG[r.n.lang])} word opens as a small family across the Minds. ${ROOTS.length} families in all.</p>`
+    + `<p style="font-size:1.6rem;margin:6px 0"><span class="chip" data-id="${esc(r.n.id)}" dir="rtl">${esc(r.n.text)}</span> <span class="muted">${esc(r.n.gloss || '')}</span></p>`
+    + '<div class="grid4">' + ['ba', 'tt', 'tr', 'ru'].map((l) => `<div class="panel"><p class="k" style="margin:0">${LANG[l]}</p>` + ((by[l] || []).map((m) => `<div><span class="chip" data-id="${esc(m.id)}">${esc(m.text)}</span>${sayBtn(m)} <small class="muted">${esc(m.gloss || '')}</small></div>`).join('') || '<span class="muted">none</span>') + '</div>').join('') + '</div>'
+    + '<p class="muted">Word histories from Wiktionary: likely, not checked twice.</p>'
+    + '<p><button class="chip" id="dprev">‹ Yesterday’s</button> <button class="chip" id="dnext">Tomorrow’s ›</button></p>';
+}
+
+// 🏝️ Theme islands: the OCM themes as islands; walking one is a small palace of its own.
+let isle = { id: '', at: 0 };
+function islandWords(id) { return (adj.get(id) || []).filter((x) => x.e.kind === 'theme').map((x) => byId.get(x.to)).filter((m) => m && m.kind === 'word' && m.lang === mindLang && m.palace); }
+function toolIslands() {
+  const all = NET.nodes.filter((n) => n.kind === 'ocm').map((n) => ({ n, ws: islandWords(n.id) })).filter((x) => x.ws.length >= 3).sort((a, b) => b.ws.length - a.ws.length);
+  let h = `<h2 style="margin:0 0 6px">🏝️ Theme islands</h2><p class="muted">${all.length} islands of ${esc(LANG[mindLang])} words, one for each OCM theme. Open one and walk it word by word.</p><p>`
+    + all.map((x) => `<span class="chip${x.n.id === isle.id ? ' now' : ''}" data-isle="${esc(x.n.id)}">${esc(x.n.text)} <small class="muted">${x.ws.length}</small></span>`).join('') + '</p>';
+  if (isle.id) {
+    const ws = islandWords(isle.id);
+    h += `<p>` + ws.map((m, i) => `<span class="chip${i === isle.at ? ' now' : ''}" data-iw="${i}">${esc(m.text)}</span>`).join('') + '</p>'
+      + `<p><button class="chip" id="iback">‹ Back</button> <button class="chip" id="inext">Next word ›</button> <span class="muted">${isle.at + 1} of ${ws.length}</span></p>`;
+  }
+  return h;
+}
+function isleStep(i) { const ws = islandWords(isle.id); if (!ws.length) return; isle.at = (i + ws.length) % ws.length; const m = ws[isle.at]; show(m.id); say(m.lang, m.text); drawTool(); }
+
+
+// 🎭 False friends: the same old word, two meanings now (app/data/net/false_friends.json), flagged in red.
+const FF = (NET.falseFriends || { pairs: [] }).pairs;
+const ffOf = (id) => FF.filter((x) => `${x[0]}:${x[1]}` === id || `${x[3]}:${x[4]}` === id);
+function ffNote(n) {
+  return ffOf(n.id).map((x) => { const mine = `${x[0]}:${x[1]}` === n.id, o = mine ? [x[3], x[4], x[5]] : [x[0], x[1], x[2]];
+    return `<p class="ff">🎭 <b>False friend.</b> In ${esc(LANG[o[0]])}, <span class="chip" data-id="${esc(o[0] + ':' + o[1])}">${esc(o[1])}</span> means <i>${esc(o[2])}</i>.${x[6] ? ' <span class="muted">' + esc(x[6]) + '</span>' : ''}</p>`; }).join('');
+}
+let ffq = { i: 0, said: null, right: 0, asked: 0 };
+function toolFalse() {
+  if (!FF.length) return '<p>No false friends yet.</p>';
+  const x = FF[ffq.i % FF.length], a = byId.get(`${x[0]}:${x[1]}`), b = byId.get(`${x[3]}:${x[4]}`);
+  const opts = [x[2], x[5]].sort();
+  let h = `<h2 style="margin:0 0 6px">🎭 False friends</h2><p class="muted">${esc(NET.falseFriends.about)}</p>`
+    + `<p style="font-size:1.3rem">${esc(LANG[x[0]])} <span class="chip" data-id="${esc(a.id)}">${esc(x[1])}</span>${sayBtn(a)} and ${esc(LANG[x[3]])} <span class="chip" data-id="${esc(b.id)}">${esc(x[4])}</span>${sayBtn(b)} look alike. What does the ${esc(LANG[x[0]])} word mean?</p><p>`
+    + opts.map((o) => `<button class="chip${ffq.said && o === x[2] ? ' now' : ''}" data-ffa="${esc(o)}">${esc(o)}</button>`).join(' ') + '</p>';
+  if (ffq.said) h += `<p>${ffq.said === x[2] ? '✅ Yes.' : '❌ Not quite.'} ${esc(x[1])} is <i>${esc(x[2])}</i>; ${esc(x[4])} is <i>${esc(x[5])}</i>.${x[6] ? ' ' + esc(x[6]) : ''}</p>`;
+  h += `<p><button class="chip" id="ffnext">Next pair ›</button> <span class="muted">${ffq.right} of ${ffq.asked} right · pair ${ffq.i % FF.length + 1} of ${FF.length}</span></p>`
+    + '<details><summary class="muted">See all pairs</summary>' + FF.map((y) => `<div>${esc(y[1])} <small class="muted">${esc(y[2])}</small> · ${esc(y[4])} <small class="muted">${esc(y[5])}</small></div>`).join('') + `<p class="muted">Sources: ${esc(NET.falseFriends.src)}</p></details>`;
+  return h;
+}
+
+// 📖 Story Net: each book station as a small graph: the book, its seven rooms (our own scenes), their
+// words, and the words' partners in the other Minds. Gold marks a word that ties two books together.
+const STORIES = NET.stories || [];
+const ZICON = { eagle: '🦅', gate: '🚪', path: '🛤️', heart: '❤️', close: '✋', listen: '👂', lookout: '🔭' };
+let story = { shelf: 'bookshelf', i: -1 };
+const bookWords = (b) => b.rooms.flatMap((r) => r.words);
+const partners = (id) => (adj.get(id) || []).filter((x) => x.e.kind === 'translation').map((x) => byId.get(x.to)).filter((m) => m && SAYLANG[m.lang] && m.lang !== 'ru');
+const themesOf = (b) => new Set(bookWords(b).flatMap((id) => (adj.get(id) || []).filter((x) => x.e.kind === 'theme').map((x) => x.to)));
+function toolStory() {
+  const shelves = [...new Set(STORIES.map((b) => b.locus))];
+  const books = STORIES.filter((b) => b.locus === story.shelf);
+  let h = '<h2 style="margin:0 0 6px">📖 Story Net</h2><p class="muted">Our own retellings drawn as a graph: places, objects and the words that tie them. Tap a word to walk on into the whole Net.</p><p>'
+    + shelves.map((s) => `<button class="chip${s === story.shelf ? ' now' : ''}" data-shelf="${esc(s)}">${esc(STORIES.find((b) => b.locus === s).shelf)}</button>`).join(' ')
+    + ' ' + books.map((b, i) => `<button class="chip${i === story.i ? ' now' : ''}" data-book="${i}">${esc(b.en)}</button>`).join(' ') + '</p>';
+  const W = 900, H = 560, cx = W / 2, cy = H / 2;
+  let svg = '';
+  if (story.i < 0) {
+    // the shelf: books joined by the themes their words share
+    const T = books.map(themesOf), pos = books.map((b, i) => { const a = i / books.length * Math.PI * 2 - Math.PI / 2; return [cx + 330 * Math.cos(a), cy + 220 * Math.sin(a)]; });
+    for (let i = 0; i < books.length; i++) for (let j = i + 1; j < books.length; j++) {
+      const k = [...T[i]].filter((t) => T[j].has(t)).length;
+      if (k >= 2) svg += `<line x1="${pos[i][0]}" y1="${pos[i][1]}" x2="${pos[j][0]}" y2="${pos[j][1]}" stroke="#d9b15f" stroke-opacity="${Math.min(0.9, 0.15 + k * 0.08)}" stroke-width="${Math.min(7, k)}"><title>${k} themes shared</title></line>`;
+    }
+    books.forEach((b, i) => { svg += `<g style="cursor:pointer" data-book="${i}"><circle cx="${pos[i][0]}" cy="${pos[i][1]}" r="16" fill="#7aa2e0"/><text x="${pos[i][0]}" y="${pos[i][1] + 36}" text-anchor="middle" fill="#eef0f5" font-size="16">${esc(b.en).slice(0, 34)}</text></g>`; });
+    h += `<svg viewBox="0 0 ${W} ${H}" id="storysvg">${svg}</svg><p class="muted">Lines join books whose words share two or more OCM themes; thicker means more. Tap a book to open it.</p>`;
+    return h;
+  }
+  const b = books[story.i], other = new Map();
+  STORIES.forEach((o) => { if (o !== b) bookWords(o).forEach((id) => { if (!other.has(id)) other.set(id, o.en); }); });
+  b.rooms.forEach((r, i) => {
+    const a = i / 7 * Math.PI * 2 - Math.PI / 2, rx = cx + 190 * Math.cos(a), ry = cy + 150 * Math.sin(a);
+    svg += `<line x1="${cx}" y1="${cy}" x2="${rx}" y2="${ry}" stroke="#3a4766" stroke-width="2"/>`;
+    r.words.forEach((id, k) => {
+      const a2 = a + (k ? 0.22 : -0.22), wx = cx + 370 * Math.cos(a2), wy = cy + 222 * Math.sin(a2), m = byId.get(id), tie = other.has(id);
+      svg += `<line x1="${rx}" y1="${ry}" x2="${wx}" y2="${wy}" stroke="${tie ? '#d9b15f' : '#3a4766'}" stroke-width="2"/>`
+        + `<g style="cursor:pointer" data-sword="${esc(id)}"><circle cx="${wx}" cy="${wy}" r="9" fill="${tie ? '#d9b15f' : COLOR.ru}"/>`
+        + `<text x="${wx}" y="${wy + (wy < cy ? -14 : 24)}" text-anchor="middle" fill="#eef0f5" font-size="16">${esc(m ? m.text : id.slice(3))}</text>`
+        + `<text x="${wx}" y="${wy + (wy < cy ? -32 : 40)}" text-anchor="middle" fill="#9aa3b5" font-size="12">${esc(m ? (m.gloss || '') : '').slice(0, 28)}</text></g>`;
+    });
+    svg += `<g><circle cx="${rx}" cy="${ry}" r="20" fill="#172033" stroke="#9b8bd9" stroke-width="2"/><text x="${rx}" y="${ry + 7}" text-anchor="middle" font-size="18">${ZICON[r.zoom] || '•'}</text><title>${esc(r.scene)}</title></g>`;
+  });
+  svg += `<circle cx="${cx}" cy="${cy}" r="22" fill="#7aa2e0"/><text x="${cx}" y="${cy - 32}" text-anchor="middle" fill="#d9b15f" font-size="20" font-weight="600">${esc(b.ru).slice(0, 40)}</text>`;
+  h += `<p><i>${esc(b.story)}</i></p><svg viewBox="0 0 ${W} ${H}" id="storysvg">${svg}</svg>`
+    + '<div class="grid4">' + b.rooms.map((r) => `<div class="panel"><p class="k" style="margin:0">${ZICON[r.zoom] || ''} ${esc(r.zoom)}</p><p class="muted" style="margin:4px 0">${esc(r.scene)}</p>`
+      + r.words.map((id) => { const m = byId.get(id); if (!m) return ''; const ps = partners(id);
+        return `<div><span class="chip" data-sword="${esc(id)}">${esc(m.text)}</span>${sayBtn(m)} <small class="muted">${esc(m.gloss || '')}</small>`
+          + (ps.length ? '<br>' + ps.map((q) => `<small style="color:${COLOR[q.lang]}">${esc(q.text)}</small>${sayBtn(q)}`).join(' ') : '')
+          + (other.has(id) ? `<br><small style="color:var(--gold)">also in ${esc(other.get(id))}</small>` : '') + '</div>'; }).join('') + '</div>').join('') + '</div>'
+    + '<p class="muted">Scenes and retellings are our own; no text from the books.</p>';
+  return h;
+}
+function drawTool() {
+  const el = document.getElementById('tool');
+  el.innerHTML = mode === 'notes' ? '<h2 style="margin:0 0 6px">✎ My notes</h2><p class="muted">What you wrote under “## My notes” in the Obsidian copy. It stays on this PC.</p><p>' + Object.keys(MYNOTES).filter((id) => byId.has(id)).map((id) => `<span class="chip" data-id="${esc(id)}">${esc(labelOf(byId.get(id)))} ✎</span>`).join('') + '</p>' : mode === 'story' ? toolStory() : mode === 'false' ? toolFalse() : mode === 'ladder' ? toolLadder() : mode === 'thread' ? toolThread() : mode === 'islands' ? toolIslands() : '';
+  el.querySelectorAll('[data-id]').forEach((c) => { c.onclick = () => show(c.dataset.id); });
+  const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
+  on('lgo', () => { lad.from = document.getElementById('lfrom').value; lad.to = document.getElementById('lto').value; runLadder(); });
+  on('lrand', () => { const pool = best(mindLang).slice(0, 400); lad.from = pool[Math.floor(Math.random() * pool.length)].text; lad.to = PEACE[mindLang]; runLadder(); });
+  on('lnext', () => ladderStep(Math.min(lad.at + 1, lad.path.length - 1)));
+  on('lback', () => ladderStep(Math.max(lad.at - 1, 0)));
+  el.querySelectorAll('[data-lstep]').forEach((c) => { c.onclick = () => ladderStep(+c.dataset.lstep); });
+  on('dprev', () => { dayShift--; drawTool(); });
+  on('dnext', () => { dayShift++; drawTool(); });
+  el.querySelectorAll('[data-isle]').forEach((c) => { c.onclick = () => { isle = { id: c.dataset.isle, at: 0 }; isleStep(0); }; });
+  el.querySelectorAll('[data-iw]').forEach((c) => { c.onclick = () => isleStep(+c.dataset.iw); });
+  on('inext', () => isleStep(isle.at + 1));
+  el.querySelectorAll('[data-ffa]').forEach((c) => { c.onclick = () => { if (ffq.said) return; const x = FF[ffq.i % FF.length]; ffq.said = c.dataset.ffa; ffq.asked++; if (ffq.said === x[2]) ffq.right++; drawTool(); }; });
+  el.querySelectorAll('[data-shelf]').forEach((c) => { c.onclick = () => { story = { shelf: c.dataset.shelf, i: -1 }; drawTool(); }; });
+  el.querySelectorAll('[data-book]').forEach((c) => { c.onclick = () => { story.i = +c.dataset.book; drawTool(); const b = STORIES.filter((x) => x.locus === story.shelf)[story.i]; if (b) show(b.sid); }; });
+  el.querySelectorAll('[data-sword]').forEach((c) => { c.onclick = () => show(c.dataset.sword); });
+  on('ffnext', () => { ffq.i++; ffq.said = null; drawTool(); });
+  on('iback', () => isleStep(isle.at - 1));
+}
+const MODES0 = [['explore', '🧭 Explore'], ['ladder', '🔗 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands'], ['false', '🎭 False friends'], ['story', '📖 Story Net']];
+const MODES = MODES0.concat(Object.keys(MYNOTES).length ? [['notes', '✎ My notes']] : []);
+function drawBar() {
+  document.getElementById('bar').innerHTML = MODES.map(([k, l]) => `<button class="chip" data-mode="${k}" aria-pressed="${k === mode}">${l}</button>`).join('');
+  document.querySelectorAll('[data-mode]').forEach((b) => { b.onclick = () => { mode = b.dataset.mode; drawBar(); drawTool(); }; });
+}
+drawBar(); drawTrail();
 const START = ''; // the Streamlit room writes a Mind's name here; the browser app adds #mind:russian
 const at = decodeURIComponent(location.hash.slice(1)) || START;
 if (MINDS[at.replace('mind:', '')]) mind(at.replace('mind:', '')); else show(byId.has(at) ? at : 'root:s-l-m');

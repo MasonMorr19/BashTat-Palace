@@ -238,6 +238,49 @@ class RussianInTheNet(unittest.TestCase):
         self.assertIn("russian: 'ru'", page)
         self.assertIn("'#mind:' + p.id", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))
 
+    def test_the_viewer_has_the_net_games(self):
+        page = build_net.OUT_HTML.read_text(encoding="utf-8")
+        for mode in ("['ladder', '🔗 Word ladder']", "['thread', '🧵 Daily thread']", "['islands', '🏝️ Theme islands']",
+                     "📡 Cognate radar", "bashtat-net-trail-v1"):
+            self.assertIn(mode, page)
+        self.assertIn("['false', '🎭 False friends']", page)
+        ff = json.loads((ROOT / "app/data/net/false_friends.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(ff["pairs"]), 15)
+        for x in ff["pairs"]:  # both words in the Net, two different meanings
+            self.assertIn(f"{x[0]}:{x[1]}", self.n)
+            self.assertIn(f"{x[3]}:{x[4]}", self.n)
+            self.assertNotEqual(x[2], x[5])
+        self.assertIn("['story', '📖 Story Net']", page)
+        self.assertIn('"stories":[{"locus":"bookshelf"', page)  # the book stations reach the viewer
+        self.assertIn("bashtatSay", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))  # the app plays the Net's words
+        # the Daily thread has a family for well over a year of days
+        came = {}
+        for e in self.g["edges"]:
+            if e["kind"] == "origin" and self.n[e["b"]].get("lang") in ("ar", "fa"):
+                came.setdefault(e["b"], set()).add(self.n[e["a"]].get("lang"))
+        self.assertGreater(sum(1 for v in came.values() if len(v & {"ba", "tt", "tr", "ru"}) >= 2), 365)
+
+
+class ObsidianAndBack(unittest.TestCase):
+    def test_your_notes_come_back_to_the_net_and_stay_on_the_pc(self):
+        import sys
+        import tempfile
+        sys.path.insert(0, str(ROOT / "tools"))
+        import net_obsidian
+        with tempfile.TemporaryDirectory() as d:
+            vault = Path(d) / "vault"
+            (vault / "Words").mkdir(parents=True)
+            (vault / "Words" / "ат (ba).md").write_text('---\nid: "ba:ат"\n---\n# ат\n\n## My notes\n\nA horse at Sabantuy.\n', encoding="utf-8")
+            (vault / "Words" / "su.md").write_text('---\nid: "tr:su"\n---\n# su\n\n## My notes\n\n', encoding="utf-8")
+            found = net_obsidian.collect(vault)
+            self.assertEqual(found, {"ba:ат": "A horse at Sabantuy."})
+            js = Path(d) / "my_notes.js"
+            net_obsidian.write_notes(found, js)
+            self.assertIn('"ba:ат": "A horse at Sabantuy."', js.read_text(encoding="utf-8"))
+        self.assertIn("web/my_notes.js", (ROOT / ".gitignore").read_text(encoding="utf-8"))
+        self.assertIn('<script src="my_notes.js"></script>', build_net.OUT_HTML.read_text(encoding="utf-8"))
+        self.assertNotIn("my_notes", (ROOT / "tools" / "build_artifact.py").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

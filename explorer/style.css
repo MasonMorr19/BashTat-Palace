@@ -459,3 +459,9 @@ main .pfchips .chip { text-transform:none; letter-spacing:0; font-size:.95rem; p
 .ownws { display:grid; grid-template-columns:1fr 1fr; gap:12px; } .ownws small { display:block; min-height:1.3em; color:var(--soft); }
 .ownthumb { height:56px; border-radius:8px; vertical-align:middle; }
 @media (max-width:520px) { .ownws { grid-template-columns:1fr; gap:0; } }
+
+/* ☮️ Peace atlas */
+#atlasmap { height: min(70vh, 600px); border: 1px solid var(--line, #d8d4c2); border-radius: 18px; background: #e3edf3; margin: 8px 0 14px; }
+.atlasgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.atline { margin: 4px 0; line-height: 1.7; }
+.atlasgrid .card { text-align: left; }

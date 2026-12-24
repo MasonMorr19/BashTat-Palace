@@ -28,6 +28,8 @@ hunt/
 
 # BashTat Net as an Obsidian vault (tools/net_obsidian.py) is made on the PC
 obsidian/
+# your Obsidian notes, read back into the Net viewer on the PC only
+web/my_notes.js
 
 # 🎶 Zır: private songs (textbook tracks) stay on this PC
 songs/private/

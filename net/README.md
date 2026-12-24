@@ -7,7 +7,7 @@ One offline graph over every Mind (Bashkort, Tatar, Turkish, and Russian), built
 | `bashtat_net.json` | **the master**: nodes and edges, made from the palace data |
 | `bashtat_net.cypher` | the same graph as Cypher `MERGE` statements, for Neo4j if you ever want it |
 | `queries.cypher` | eleven questions ready to paste into Neo4j |
-| `../web/net.html` | a one-file offline viewer: search a word, click to walk its neighbours |
+| `../web/net.html` | a one-file offline viewer: search a word, click to walk its neighbours; 📡 Cognate radar, 🔗 Word ladder (theme crossings cost 4 steps, so ladders prefer word-to-word links), 🧵 Daily thread, 🏝️ Theme islands and a 👣 trail kept in the browser (`bashtat-net-trail-v1`) |
 | `roots.json` | hand-kept roots shared across languages, each word with its source (first: **S-L-M**, peace) |
 | `station_ocm.json` | hand-kept OCM themes for each Tatar and Turkish station |
 | `viewer.html` | the template for `web/net.html` |

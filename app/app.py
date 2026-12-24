@@ -334,7 +334,7 @@ BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geo
 TATAR_ONLY = ("Verb Lab", "Tatar Grammar", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
 # Rooms written once, in the browser app (explorer/app.js): Streamlit shows that same room, so the
 # PC app and Streamlit keep the same content. Name -> browser room key.
-BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace",
+BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace", "☮️ Peace atlas": "atlas",
                  "➕ Add word": "addword", "📚 Text hunt": "hunt",
                  "📐 Russian Grammar": "rugrammar"}
 TURKISH_ONLY = ("Şiir ve Şarkı",)
@@ -1132,6 +1132,7 @@ pages = [
     "📻 Radio & podcasts",
     "📥 Study files",
     "🕊️ Peace Gate",
+    "☮️ Peace atlas",
     "📐 Russian Grammar",
     "➕ Add word",
     "📚 Text hunt",
@@ -1140,7 +1141,7 @@ pages = [
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY + RUSSIAN_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Russian Grammar", "Net Explorer"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Peace atlas", "Russian Grammar", "Net Explorer"))]
     pages = [p.replace("BashkortNet", NET_NAME["russian"]) for p in pages]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY + VERB_SHEET)
