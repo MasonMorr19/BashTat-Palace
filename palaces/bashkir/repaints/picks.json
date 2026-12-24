@@ -1,0 +1,257 @@
+{
+ "about": "Picked repaints for Bashkort rooms (Claude looked at both tries of all 48 on 2026-12-23). pick: a or b = that try; now = keep the picture the app already shows; again = neither. paint_again: why, with a clearer prompt. Most of these rooms belong to new stations that are not in the app yet, so nothing reads this folder.",
+ "items": [
+  {
+   "id": "bashkir-station_baymak_1-lookout",
+   "title": "Баймаҡ · бөркөт (eagle) + тырыш (diligent)",
+   "pick": "b",
+   "paint_again": "no farmer digging, only eagles",
+   "new_prompt": "Bashkortostan, southern Ural mountains, a farmer in a cap digging a vegetable field with a spade, one eagle high in the sky above him"
+  },
+  {
+   "id": "bashkir-station_baymak_1-path",
+   "title": "Баймаҡ · байтал (mare) + ҡолон (foal)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_belebey_1-close",
+   "title": "Бәләбәй · өтөр (comma) + сифат (adjective)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_birsk_1-eagle",
+   "title": "Бөрө · йәрминкә (fair) + муллыҡ (abundance)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_blagoveshchensk_1-listen",
+   "title": "Благовещен · ҡайсы (scissors) + үтек (iron (for clothes))",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_blagoveshchensk_1-path",
+   "title": "Благовещен · йышҡы (plane) + кәтмән (hoe)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_chishmy_1-lookout",
+   "title": "Шишмә · шәфҡәтле (compassionate) + йәннәт (paradise)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_dyurtyuli_1-path",
+   "title": "Дүртөйлө · иҙән (floor) + нигеҙ (basis)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_ishimbay_1-close",
+   "title": "Ишембай · тут (rust) + балға (hammer)",
+   "pick": "a",
+   "paint_again": "hammer yes, rust no",
+   "new_prompt": "Bashkortostan, southern Ural mountains, close view of an old iron hammer covered in orange rust lying on a wooden bench"
+  },
+  {
+   "id": "bashkir-station_ishimbay_1-eagle",
+   "title": "Ишембай · нөктә (point) + милек (property)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_karamaly_gubeyevo_1-listen",
+   "title": "Ҡарамалы-Ғөбәй · маҡтау (compliment) + һауыт-һаба (tableware)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_karamaly_gubeyevo_1-lookout",
+   "title": "Ҡарамалы-Ғөбәй · былау (pilaf) + ихласлыҡ (sincere)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_kumertau_1-close",
+   "title": "Күмертау · бур (chalk) + осҡон (spark)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_lake_asylykul_1-listen",
+   "title": "Асылыкүл · тәлмәрйен (frog) + ҡауҙы (stork)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_lake_asylykul_1-path",
+   "title": "Асылыкүл · һаҙ (bog) + ондатра (muskrat)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_meleuz_1",
+   "title": "Мәләүез (Meleuz)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_meleuz_1-close",
+   "title": "Мәләүез · эремсек (quark) + елен (udder)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_muraptalovo_1-listen",
+   "title": "Мораптал · илау (weep) + көлөү (laugh)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_neftekamsk_1-close",
+   "title": "Нефтекама · терһәк (elbow) + норма (norm)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_neftekamsk_1-heart",
+   "title": "Нефтекама · тән (body) + диета (diet)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_nugush_1-eagle",
+   "title": "August Shore · eagle",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_nugush_1-heart",
+   "title": "August Shore · heart",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_nugush_1-lookout",
+   "title": "August Shore · lookout",
+   "pick": "now"
+  },
+  {
+   "id": "bashkir-station_nugush_1-path",
+   "title": "August Shore · path",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_oktyabrsky_1-gate",
+   "title": "Октябрьский · музей (museum) + аҙналыҡ (weekly)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_oktyabrsky_1-lookout",
+   "title": "Октябрьский · йәкшәмбе (Sunday) + награда (reward)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_salavat_1-close",
+   "title": "Салауат · матдә (substance) + өсмөйөш (triangle)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_sermenevo_1-listen",
+   "title": "Morning Meadow · listen",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_sermenevo_1-lookout",
+   "title": "Morning Meadow · lookout",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_sermenevo_1-path",
+   "title": "Morning Meadow · path",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_sibay_1",
+   "title": "Сибай (Sibay)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_sibay_1-gate",
+   "title": "Сибай · директор (director) + яҡты (light, bright)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_starosubkhangulovo_1",
+   "title": "Honey Tree – Where the Forest Keeps Its Sweetness",
+   "pick": "now",
+   "paint_again": "bees float, no climber",
+   "new_prompt": "Bashkortostan, southern Ural mountains, a man climbing a tall straight pine with a rope around his waist, a dark hollow in the trunk with bees"
+  },
+  {
+   "id": "bashkir-station_starosubkhangulovo_1-heart",
+   "title": "Honey Tree · heart",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_starosubkhangulovo_1-listen",
+   "title": "Honey Tree · listen",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_starosubkhangulovo_1-lookout",
+   "title": "Honey Tree · lookout",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_starosubkhangulovo_1-path",
+   "title": "Honey Tree · path",
+   "pick": "now",
+   "paint_again": "boy and badger distorted",
+   "new_prompt": "Bashkortostan, southern Ural mountains, a badger with a black and white striped face on a forest path, a surprised boy a few steps away"
+  },
+  {
+   "id": "bashkir-station_sterlitamak_1-heart",
+   "title": "Стәрлетамаҡ · мода (fashion) + дизайн (design)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_temyasovo_1-close",
+   "title": "Темәс · ҡулъяҙма (manuscript) + билдә (sign)",
+   "pick": "b",
+   "paint_again": "no manuscript to see",
+   "new_prompt": "Bashkortostan, an old handwritten book lying open on a wooden table, brown ink lines, a red wax seal beside it"
+  },
+  {
+   "id": "bashkir-station_temyasovo_1-eagle",
+   "title": "Темәс · башҡала (capital) + дәүер (period)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_temyasovo_1-heart",
+   "title": "Темәс · бойондороҡһоҙлоҡ (independence) + министрлыҡ (ministry)",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_tuksanbayevo_1",
+   "title": "Туҡһанбай (Tuksanbayevo)",
+   "pick": "again",
+   "paint_again": "looks like a chapel; it must be a small wooden mosque with a crescent",
+   "new_prompt": "Bashkortostan, southern Ural mountains, a small white mosque with a green roof, one slim minaret topped by a crescent moon, birch trees"
+  },
+  {
+   "id": "bashkir-station_tuksanbayevo_1-eagle",
+   "title": "Туҡһанбай · мәҙрәсә (madrasa) + мулла (mullah)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_uchaly_1-close",
+   "title": "Учалы · боҙбармаҡ (icicle) + ҡурғаш (lead (metal))",
+   "pick": "b"
+  },
+  {
+   "id": "bashkir-station_yanaul_1-heart",
+   "title": "Яңауыл · кәләш (bride) + ир (husband, man)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_yangan_tau_1-eagle",
+   "title": "Янғантау · шифахана (sanatorium) + боҫ (steam)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_yangan_tau_1-heart",
+   "title": "Янғантау · арҡа (back) + яурын (shoulder)",
+   "pick": "a"
+  },
+  {
+   "id": "bashkir-station_yangan_tau_1-listen",
+   "title": "Янғантау · үпкә (lung) + еҫкәү (smell)",
+   "pick": "a"
+  }
+ ]
+}
