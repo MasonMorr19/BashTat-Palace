@@ -2,12 +2,22 @@
 to find in a picture and in a real sentence, and Perches whose rooms all hold words."""
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = (ROOT / "explorer" / "data.js").read_text(encoding="utf-8")
 DATA = json.JSONDecoder().raw_decode(RAW, RAW.index("=") + 1 + (len(RAW[RAW.index("=") + 1:]) - len(RAW[RAW.index("=") + 1:].lstrip())))[0]
+
+
+
+def clip(lang, text):
+    """The recording the app finds for a line, if its mp3 is there."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_explorer import CLIP_INDEX, norm
+    key = DATA["clips"][lang].get(norm(text))
+    return key and (ROOT / CLIP_INDEX[lang] / f"{key}.mp3").is_file()
 
 
 class ReviewAndPerches(unittest.TestCase):
@@ -67,15 +77,65 @@ class ReviewAndPerches(unittest.TestCase):
         roads = json.loads((ROOT / "app/data/shared/perch_routes.json").read_text(encoding="utf-8"))["routes"]
         self.assertEqual(DATA["rooms"]["routes"], roads)
         self.assertEqual(len({r["id"] for r in roads}), len(roads))
+        rooms = {p["id"]: {("walk-" + w["id"] + "-" if w.get("illustrated") else "place-") + x["id"]: {r["zoom"] for r in x["rooms"]}
+                           for w in p["wings"] for x in w.get("pook") or []} for p in DATA["palaces"]}
         for p in DATA["palaces"]:
-            rooms = {("walk-" + w["id"] + "-" if w.get("illustrated") else "place-") + x["id"]: {r["zoom"] for r in x["rooms"]}
-                     for w in p["wings"] for x in w.get("pook") or []}
             mine = [r for r in roads if p["id"] in r["minds"]]
             self.assertGreaterEqual(len(mine), 3, p["id"])
             for r in mine:
-                for key, line in r["stops"]:
+                for key, line, *there in r["stops"]:
                     self.assertTrue(line.strip(), (r["id"], key))
-                    self.assertLessEqual({"gate", "heart", "lookout"}, rooms.get(key, set()), (p["id"], r["id"], key))
+                    self.assertLessEqual({"gate", "heart", "lookout"}, rooms[there[0] if there else p["id"]].get(key, set()), (p["id"], r["id"], key))
+
+    def test_the_river_road_changes_language(self):
+        road = next(r for r in DATA["rooms"]["routes"] if r["id"] == "riverroad")
+        spoken = [x[2] for x in road["stops"]]
+        self.assertEqual(list(dict.fromkeys(spoken)), ["bashkir", "tatar", "russian"])  # each language once, in order
+        for _, _, pid, bend in road["stops"]:
+            self.assertEqual(len(bend), 3)
+            for en in bend:
+                for lang, text in ((q["id"], DATA["nature"][en][q["id"]]) for q in DATA["palaces"]):
+                    self.assertTrue(clip(lang, text), f"{lang}: {text}")
+
+    def test_conversations(self):
+        talks = DATA["rooms"]["talks"]
+        self.assertEqual(len(talks), 8)
+        for t in talks:
+            self.assertEqual({x["who"] for x in t["lines"]}, {"A", "B"}, t["id"])
+            for x in t["lines"]:
+                for q in DATA["palaces"]:
+                    self.assertTrue(x["en"] and x[q["id"]].strip(), t["id"])
+                    self.assertTrue(clip(q["id"], x[q["id"]]), f"no recording: {x[q['id']]}")
+        self.assertIn("peace", talks[-1]["lines"][-1]["en"].lower())  # the last word is peace
+
+    def test_every_pin_belongs_to_a_perch(self):
+        """📍 Perch map: a pin for each Perch that stands somewhere, inside the map, and none left over."""
+        pins = DATA["rooms"]["pins"]["pins"]
+        own = {x["id"]: x for p in DATA["palaces"] for w in p["wings"] for x in w.get("pook") or []}
+        self.assertEqual([k for k in pins if k not in own], [])
+        self.assertEqual([k for k in pins if own[k].get("lat") is not None], [], "has its own lat/lon already")
+        for k, at in pins.items():
+            self.assertTrue(35 <= at[0] <= 62 and 24 <= at[1] <= 90, (k, at))
+        real = {x["id"] for p in DATA["palaces"] for w in p["wings"] if not w.get("illustrated") for x in w.get("pook") or []}
+        self.assertEqual(sorted(k for k in real if k not in pins and own[k].get("lat") is None), ["sabantuy_field", "yamantau_uraltau"])
+
+    def test_seasons_have_perches_in_every_mind(self):
+        def words(p):
+            for w in p["wings"]:
+                for x in w.get("pook") or []:
+                    for r in x["rooms"]:
+                        yield from (r["words"] if w.get("illustrated") else [y.get("en") or "" for y in r.get("words_en") or [r]])
+                for s in w["stations"]:
+                    by = {y["w"]: y.get("en") or "" for y in s["words"] + (s.get("more") or [])}
+                    for r in s.get("rooms") or []:
+                        yield from (by.get(t, "") for t in r["words"])
+        head = lambda en: re.split(r"[,;(]", en.lower())[0].strip()
+        self.assertEqual(sorted(m for s in DATA["rooms"]["seasons"] for m in s["months"]), list(range(1, 13)))
+        for s in DATA["rooms"]["seasons"]:
+            self.assertNotIn(head("spring/source/wellspring"), s["words"])   # шишмә is water, not a season
+            self.assertNotIn(head("nut (for a bolt)"), s["words"])           # гайка does not grow on a tree
+            for p in DATA["palaces"]:
+                self.assertGreaterEqual(sum(head(e) in s["words"] for e in words(p)), 3, (s["id"], p["id"]))
 
     def test_your_own_perch_stays_in_the_browser(self):
         js = (ROOT / "explorer" / "app.js").read_text(encoding="utf-8")
