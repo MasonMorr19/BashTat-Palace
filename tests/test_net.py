@@ -261,5 +261,26 @@ class RussianInTheNet(unittest.TestCase):
         self.assertGreater(sum(1 for v in came.values() if len(v & {"ba", "tt", "tr", "ru"}) >= 2), 365)
 
 
+class ObsidianAndBack(unittest.TestCase):
+    def test_your_notes_come_back_to_the_net_and_stay_on_the_pc(self):
+        import sys
+        import tempfile
+        sys.path.insert(0, str(ROOT / "tools"))
+        import net_obsidian
+        with tempfile.TemporaryDirectory() as d:
+            vault = Path(d) / "vault"
+            (vault / "Words").mkdir(parents=True)
+            (vault / "Words" / "ат (ba).md").write_text('---\nid: "ba:ат"\n---\n# ат\n\n## My notes\n\nA horse at Sabantuy.\n', encoding="utf-8")
+            (vault / "Words" / "su.md").write_text('---\nid: "tr:su"\n---\n# su\n\n## My notes\n\n', encoding="utf-8")
+            found = net_obsidian.collect(vault)
+            self.assertEqual(found, {"ba:ат": "A horse at Sabantuy."})
+            js = Path(d) / "my_notes.js"
+            net_obsidian.write_notes(found, js)
+            self.assertIn('"ba:ат": "A horse at Sabantuy."', js.read_text(encoding="utf-8"))
+        self.assertIn("web/my_notes.js", (ROOT / ".gitignore").read_text(encoding="utf-8"))
+        self.assertIn('<script src="my_notes.js"></script>', build_net.OUT_HTML.read_text(encoding="utf-8"))
+        self.assertNotIn("my_notes", (ROOT / "tools" / "build_artifact.py").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()
