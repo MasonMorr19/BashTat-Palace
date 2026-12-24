@@ -160,7 +160,17 @@ function lcsMark(a, b) {
 function radar(n) {
   if (n.kind !== 'word' || !SAYLANG[n.lang]) return '';
   const near = new Map(); near.set(n.id, n);
-  const hop = (id) => (adj.get(id) || []).filter((x) => x.e.kind === 'twin' || x.e.kind === 'cognate' || x.e.kind === 'translation').map((x) => byId.get(x.to)).filter((m) => m && m.kind === 'word' && SAYLANG[m.lang]);
+  // keep a twin only when its meaning shares a word with this one: göz (eye) is not звено (chain link)
+  const STOP = new Set(['a', 'an', 'the', 'to', 'of', 'or', 'and', 'be', 'in', 'on', 'for', 'one', 'something', 'someone', 'with']);
+  const toks = (g) => new Set(String(g || '').toLowerCase().match(/[a-z]+/g) || []);
+  const mine = [...toks(n.gloss)].filter((t) => !STOP.has(t));
+  // a twin with no meaning written must at least look alike (letters compared in Latin)
+  const LAT = { а: 'a', ә: 'e', б: 'b', в: 'v', г: 'g', ғ: 'g', д: 'd', ҙ: 'z', е: 'e', ё: 'yo', ж: 'j', җ: 'c', з: 'z', и: 'i', й: 'y', к: 'k', ҡ: 'k', л: 'l', м: 'm', н: 'n', ң: 'n', о: 'o', ө: 'ö', п: 'p', р: 'r', с: 's', ҫ: 's', т: 't', у: 'u', ү: 'ü', ф: 'f', х: 'h', һ: 'h', ц: 'ts', ч: 'ç', ш: 'ş', щ: 'ş', ы: 'ı', э: 'e', ю: 'yu', я: 'ya', ь: '', ъ: '' };
+  const lat = (t) => String(t).toLowerCase().replace(/[^\s]/g, (c) => (c in LAT ? LAT[c] : c)).replace(/[ğ]/g, 'g').replace(/[ıi]/g, 'i').replace(/[öo]/g, 'o').replace(/[üu]/g, 'u').replace(/[çc]/g, 'c').replace(/[şs]/g, 's').replace(/[e]/g, 'e');
+  const look = (a, b) => { a = lat(a); b = lat(b); const m = a.length, k = b.length; if (!m || !k) return 0; const T = Array.from({ length: m + 1 }, () => new Array(k + 1).fill(0));
+    for (let i = 1; i <= m; i++) for (let j = 1; j <= k; j++) T[i][j] = a[i - 1] === b[j - 1] ? T[i - 1][j - 1] + 1 : Math.max(T[i - 1][j], T[i][j - 1]); return 2 * T[m][k] / (m + k); };
+  const same = (m, via) => !mine.length ? true : m.gloss ? mine.some((t) => toks(m.gloss).has(t)) : look((via || n).text, m.text) >= 0.6;
+  const hop = (id) => (adj.get(id) || []).filter((x) => x.e.kind === 'twin' || x.e.kind === 'cognate' || x.e.kind === 'translation').map((x) => byId.get(x.to)).filter((m) => m && m.kind === 'word' && SAYLANG[m.lang] && same(m, byId.get(id)));
   hop(n.id).forEach((m) => { near.set(m.id, m); hop(m.id).forEach((k) => near.set(k.id, k)); });
   const by = {}; near.forEach((m) => { (by[m.lang] = by[m.lang] || []).push(m); });
   if (Object.keys(by).length < 2) return '';
@@ -179,7 +189,7 @@ function radar(n) {
   return `<p class="k">📡 Cognate radar</p><div class="grid4">${cells}</div>` + (rules.length ? `<p class="muted">Sound changes here: ${rules.map(esc).join('; ')}.</p>` : '');
 }
 
-// ---- Modes: 🧭 Explore · 🪜 Word ladder · 🧵 Daily thread · 🏝️ Theme islands
+// ---- Modes: 🧭 Explore · 🔗 Word ladder · 🧵 Daily thread · 🏝️ Theme islands
 let mode = 'explore', mindLang = 'ba';
 const HUB = new Set(['station', 'perch', 'locus']);
 const COST = { ocm: 4 }; // a theme is a wide hub: cross one only when no closer road exists
@@ -208,12 +218,12 @@ function ladder(a, b) {
   return path;
 }
 const REL = { CULT_ASSOC: 'goes with', ISA: 'is a kind of', ANT: 'opposite', HAS_PART: 'has', PART_OF: 'part of', HAS_TYPE: 'has a kind', MADE_FROM: 'made from', USED_FOR: 'used for', SYN: 'same as', DESCRIBES: 'describes', CHARACTERIZED_BY: 'known for' };
-const relName = (e) => e.rel ? (REL[e.rel] || e.rel.toLowerCase().replace(/_/g, ' ')) : e.kind === 'theme' ? 'theme' : (EDGE[e.kind] || e.kind);
+const relName = (e) => e.rel ? (REL[e.rel] || e.rel.toLowerCase().replace(/_/g, ' ')) : e.kind === 'theme' ? 'shares the theme' : (EDGE[e.kind] || e.kind);
 const PEACE = { ba: 'тыныслыҡ', tt: 'тынычлык', tr: 'barış', ru: 'мир' };
 let lad = { from: '', to: '', path: null, at: 0, msg: '' };
 function toolLadder() {
   const p = lad.path;
-  let h = '<h2 style="margin:0 0 6px">🪜 Word ladder</h2><p class="muted">Pick two words. The Net finds the shortest chain of links between them; walk it one step at a time.</p>'
+  let h = '<h2 style="margin:0 0 6px">🔗 Word ladder</h2><p class="muted">Pick two words. The Net finds the shortest chain of links between them; walk it one step at a time.</p>'
     + `<p><input id="lfrom" placeholder="from: rye, ат, ekmek…" value="${esc(lad.from)}"> <input id="lto" placeholder="to: peace" value="${esc(lad.to)}"> <button class="chip" id="lgo">Find the ladder</button> <button class="chip" id="lrand">🎲 Surprise me</button></p>`;
   if (lad.msg) h += `<p class="muted">${esc(lad.msg)}</p>`;
   if (p) {
@@ -265,19 +275,19 @@ function toolIslands() {
 function isleStep(i) { const ws = islandWords(isle.id); if (!ws.length) return; isle.at = (i + ws.length) % ws.length; const m = ws[isle.at]; show(m.id); say(m.lang, m.text); drawTool(); }
 
 
-// 🪞 False friends: the same old word, two meanings now (app/data/net/false_friends.json), flagged in red.
+// 🎭 False friends: the same old word, two meanings now (app/data/net/false_friends.json), flagged in red.
 const FF = (NET.falseFriends || { pairs: [] }).pairs;
 const ffOf = (id) => FF.filter((x) => `${x[0]}:${x[1]}` === id || `${x[3]}:${x[4]}` === id);
 function ffNote(n) {
   return ffOf(n.id).map((x) => { const mine = `${x[0]}:${x[1]}` === n.id, o = mine ? [x[3], x[4], x[5]] : [x[0], x[1], x[2]];
-    return `<p class="ff">🪞 <b>False friend.</b> In ${esc(LANG[o[0]])}, <span class="chip" data-id="${esc(o[0] + ':' + o[1])}">${esc(o[1])}</span> means <i>${esc(o[2])}</i>.${x[6] ? ' <span class="muted">' + esc(x[6]) + '</span>' : ''}</p>`; }).join('');
+    return `<p class="ff">🎭 <b>False friend.</b> In ${esc(LANG[o[0]])}, <span class="chip" data-id="${esc(o[0] + ':' + o[1])}">${esc(o[1])}</span> means <i>${esc(o[2])}</i>.${x[6] ? ' <span class="muted">' + esc(x[6]) + '</span>' : ''}</p>`; }).join('');
 }
 let ffq = { i: 0, said: null, right: 0, asked: 0 };
 function toolFalse() {
   if (!FF.length) return '<p>No false friends yet.</p>';
   const x = FF[ffq.i % FF.length], a = byId.get(`${x[0]}:${x[1]}`), b = byId.get(`${x[3]}:${x[4]}`);
   const opts = [x[2], x[5]].sort();
-  let h = `<h2 style="margin:0 0 6px">🪞 False friends</h2><p class="muted">${esc(NET.falseFriends.about)}</p>`
+  let h = `<h2 style="margin:0 0 6px">🎭 False friends</h2><p class="muted">${esc(NET.falseFriends.about)}</p>`
     + `<p style="font-size:1.3rem">${esc(LANG[x[0]])} <span class="chip" data-id="${esc(a.id)}">${esc(x[1])}</span>${sayBtn(a)} and ${esc(LANG[x[3]])} <span class="chip" data-id="${esc(b.id)}">${esc(x[4])}</span>${sayBtn(b)} look alike. What does the ${esc(LANG[x[0]])} word mean?</p><p>`
     + opts.map((o) => `<button class="chip${ffq.said && o === x[2] ? ' now' : ''}" data-ffa="${esc(o)}">${esc(o)}</button>`).join(' ') + '</p>';
   if (ffq.said) h += `<p>${ffq.said === x[2] ? '✅ Yes.' : '❌ Not quite.'} ${esc(x[1])} is <i>${esc(x[2])}</i>; ${esc(x[4])} is <i>${esc(x[5])}</i>.${x[6] ? ' ' + esc(x[6]) : ''}</p>`;
@@ -359,7 +369,7 @@ function drawTool() {
   on('ffnext', () => { ffq.i++; ffq.said = null; drawTool(); });
   on('iback', () => isleStep(isle.at - 1));
 }
-const MODES = [['explore', '🧭 Explore'], ['ladder', '🪜 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands'], ['false', '🪞 False friends'], ['story', '📖 Story Net']];
+const MODES = [['explore', '🧭 Explore'], ['ladder', '🔗 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands'], ['false', '🎭 False friends'], ['story', '📖 Story Net']];
 function drawBar() {
   document.getElementById('bar').innerHTML = MODES.map(([k, l]) => `<button class="chip" data-mode="${k}" aria-pressed="${k === mode}">${l}</button>`).join('');
   document.querySelectorAll('[data-mode]').forEach((b) => { b.onclick = () => { mode = b.dataset.mode; drawBar(); drawTool(); }; });

@@ -240,10 +240,10 @@ class RussianInTheNet(unittest.TestCase):
 
     def test_the_viewer_has_the_net_games(self):
         page = build_net.OUT_HTML.read_text(encoding="utf-8")
-        for mode in ("['ladder', '🪜 Word ladder']", "['thread', '🧵 Daily thread']", "['islands', '🏝️ Theme islands']",
+        for mode in ("['ladder', '🔗 Word ladder']", "['thread', '🧵 Daily thread']", "['islands', '🏝️ Theme islands']",
                      "📡 Cognate radar", "bashtat-net-trail-v1"):
             self.assertIn(mode, page)
-        self.assertIn("['false', '🪞 False friends']", page)
+        self.assertIn("['false', '🎭 False friends']", page)
         ff = json.loads((ROOT / "app/data/net/false_friends.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(len(ff["pairs"]), 15)
         for x in ff["pairs"]:  # both words in the Net, two different meanings
