@@ -1666,7 +1666,7 @@
 
   // ---- 📗 Сәлам course and 🎓 Lectures & Books (Tatar Mind) ----
   // One question at a time, four options; the same rules as Streamlit's selam_quiz.
-  function mcq(key, items, promptOf, answerOf, intro) {
+  function mcq(key, items, promptOf, answerOf, intro, listen) {
     if (items.length < 2) return "<p>Not enough items here for a quiz.</p>";
     var q = (state.mcq = state.mcq || {})[key] = (state.mcq[key] || { seed: 0, right: 0, asked: 0, said: null });
     var seed = q.seed * 7919 + key.length * 31, pick = items[seed % items.length], ans = answerOf(pick);
@@ -1675,7 +1675,7 @@
     for (var i = 0; i < wrong.length && opts.length < 3; i++) opts.push(wrong[(seed + i * 5) % wrong.length]);
     opts = opts.filter(function (o, k) { return opts.indexOf(o) === k; });
     opts.splice(seed % (opts.length + 1), 0, ans);
-    return "<p>" + intro + '</p><h3 lang="tt">' + esc(promptOf(pick)) + '</h3><div class="row">' + opts.map(function (o) {
+    return "<p>" + intro + '</p><h3 lang="tt">' + (listen ? '<button class="pill" data-say="' + esc(promptOf(pick)) + '">🔊 Listen</button>' : esc(promptOf(pick))) + '</h3><div class="row">' + opts.map(function (o) {
       return '<button class="pill" data-mcq="' + esc(key) + '" data-ans="' + esc(o) + '" data-right="' + esc(ans) + '" data-tt="' + esc(pick.tt || "") + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
       (q.said ? '<p class="' + (q.said[0] ? "ok" : "warn") + '">' + (q.said[0] ? "✅ Yes: " : "Not quite. It was: ") + esc(q.said[1]) + "</p>" : "") +
       '<p class="meta">' + q.right + " of " + q.asked + " right this visit</p>";
@@ -1703,15 +1703,22 @@
       '<div class="three" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + cards + "</div><h3>The sound bridge</h3><p>" + esc(G.bridge) + "</p><h3>The counterexample</h3><p>" + esc(G.counter) + "</p>" +
       "<h3>Open the doors</h3>" + quiz + '<p class="meta">Every walk ends here, on a word for peace: ' + opts.map(esc).join(" · ") + ".</p>";
   }
+  // a long word gets smaller letters, so it stays inside its card
+  function fit(text) {
+    var n = Math.max.apply(null, text.split(/[\s-]+/).map(function (x) { return x.length; }));
+    return n > 12 ? " longest" : n > 8 ? " longer" : n > 5 ? " long" : "";
+  }
   function viewSelam() {
     var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
     if (!mods.length) return "<p>No Сәлам modules yet.</p>";
     var mi = Math.min(state.selm || 0, mods.length - 1), mod = mods[mi], les = mod.lessons, li = Math.min(state.sell || 0, les.length - 1), l = les[li], tab = state.seltab || "words";
-    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["kem", "👤 Кем or Нәрсә?"]];
+    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["sent", "🗣️ Sentence quiz"], ["hear", "🎧 Listen"], ["gap", "✏️ Fill the gap"]];
+    if (les.some(function (x) { return x.words.some(function (w) { return "kem" in w; }); })) TABS.push(["kem", "👤 Кем or Нәрсә?"]);
+    else if (tab === "kem") tab = "words";
     var body;
     if (tab === "words") {
       body = (l.rule ? '<p class="callout">' + esc(l.rule) + "</p>" : "") + '<div class="three">' + l.words.map(function (w) {
-        return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
+        return '<div class="word"><div class="w' + fit(w.tt) + '"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
           (w.beats && w.beats !== w.tt ? '<div class="beats">' + esc(w.beats) + "</div>" : "") + '<div class="en">' + esc(w.en) + (w.unsure ? " · <i>check with a native speaker</i>" : "") + "</div></div>"; }).join("") + "</div>" +
         (l.frames && l.frames.length ? "<h4>Say it in a sentence</h4>" + l.frames.map(function (f) {
           return '<p><button class="cell" data-say="' + esc(f.tt) + '" lang="tt"><b>' + esc(f.tt) + "</b></button><br>" + esc(f.en) + "</p>"; }).join("") : "");
@@ -1720,9 +1727,13 @@
       body = mcq("sit" + mi, sits, function (x) { return x.en; }, function (x) { return x.tt; }, "Read the moment, then pick what you would say.");
     } else if (tab === "quiz") {
       body = mcq("q" + mi + "_" + li, l.words, function (w) { return w.tt; }, function (w) { return w.en; }, "What does it mean? Tap the English.");
+    } else if (tab === "sent" || tab === "hear" || tab === "gap") {
+      var fr = []; les.forEach(function (x) { (x.frames || []).forEach(function (f) { fr.push(f); }); });
+      body = tab === "gap" ? mcq("gap" + mi, fr, function (f) { return f.gap + " (" + f.en + ")"; }, function (f) { return f.word; }, "One word is missing. Which one fits?") :
+        mcq(tab + mi, fr, function (f) { return f.tt; }, function (f) { return f.en; }, tab === "hear" ? "Listen without reading, then pick what you heard." : "Read the whole sentence, then pick what it says.", tab === "hear");
     } else {
       var kk = []; les.forEach(function (x) { x.words.forEach(function (w) { if ("kem" in w) kk.push({ tt: w.tt, en: w.en, ans: w.kem ? "Кем? (who)" : "Нәрсә? (what)" }); }); });
-      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it? (Animals get кем? too.)");
+      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it?");
     }
     return '<p class="meta"><i>Our own words and drills that follow the order of the <b>Сәлам</b> school course. The book\'s pages and its own audio are at <a href="https://selam.tatar/" target="_blank" rel="noopener">selam.tatar</a>.</i></p>' +
       '<label>Module <select id="selm">' + mods.map(function (m, i) { return '<option value="' + i + '"' + (i === mi ? " selected" : "") + ">" + esc(m.title) + "</option>"; }).join("") + "</select></label> " +

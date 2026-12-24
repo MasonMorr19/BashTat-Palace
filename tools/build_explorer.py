@@ -19,9 +19,10 @@ import sys
 import unicodedata
 
 if __package__:
-    from . import nature_walk, station_rooms
+    from . import nature_walk, selam_gaps, station_rooms
 else:
     import nature_walk
+    import selam_gaps
     import station_rooms
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -320,6 +321,8 @@ def selam():
         for les in m.get("lessons", []):
             for w in les.get("words", []):
                 w["beats"] = beats(w["tt"])
+            for f in les.get("frames", []):
+                f["gap"], f["word"] = selam_gaps.gap(f["tt"])
     return sd
 
 
