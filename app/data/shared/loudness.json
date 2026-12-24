@@ -1,15 +1,15 @@
 {
  "gainDb": {
   "bashkir": 0.0,
-  "russian": 0.0,
-  "tatar": 9.2,
-  "turkish": 4.9
+  "russian": 1.2,
+  "tatar": 9.3,
+  "turkish": 4.6
  },
  "measured": {
-  "bashkir": -19.5,
-  "russian": -19.5,
-  "tatar": -28.7,
-  "turkish": -24.4
+  "bashkir": -19.7,
+  "russian": -20.9,
+  "tatar": -29.0,
+  "turkish": -24.3
  },
  "note": "dB to add when a clip plays, so every language is as loud as the loudest (tools/loudness.py)"
 }

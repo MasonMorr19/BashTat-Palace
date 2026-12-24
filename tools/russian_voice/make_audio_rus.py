@@ -2,6 +2,7 @@
 
     python tools/turkish_voice/record_batches.py --lang russian            # record the example sentences
     python tools/turkish_voice/record_batches.py --lang russian --bench 40 # time it, keep nothing
+    python tools/turkish_voice/record_batches.py --lang russian --what words   # record dictionary words
 
 A clip is filed under the sentence as it is written, stress marks included (Я учу́сь), but the voice gets
 plain letters: it was trained on text without stress marks, so it chooses the stress by itself and can be
@@ -14,6 +15,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
@@ -22,7 +24,9 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "app" / "data" / "russian"
 OUT = ROOT / "palaces" / "russian" / "audio_rus"
 MODEL = "facebook/mms-tts-rus"
-PACE = 0.94      # a little slower than the voice's own speed
+WORDS = Path(__file__).resolve().parent / "dictionary_words.txt"      # chosen by pick_words.py
+WHAT = os.environ.get("BASHTAT_RECORD_WHAT", "sentences")             # set by --what
+PACE = 0.85 if WHAT == "words" else 0.94      # slower than the voice's own speed, single words most of all
 SPOKEN = Path(__file__).resolve().parent / "spoken.tsv"
 SAY = {"сша": "сэ шэ а", "дтп": "дэ тэ пэ", "нло": "эн эл о", "мчс": "эм чэ эс", "чп": "чэ пэ", "рф": "эр эф",
        "ссср": "эс эс эс эр", "ддт": "дэ дэ тэ", "сво": "эс вэ о", "кд": "ка дэ", "ека": "е ка а"}
@@ -92,6 +96,14 @@ def pieces(text: str) -> list[str]:
 
 def misread(entry: dict) -> bool:
     return False
+
+
+def words() -> list[dict]:
+    """The chosen dictionary words, most used first."""
+    en = {}
+    for e in json.loads((DATA / "lexicon.json").read_text(encoding="utf-8"))["entries"]:
+        en.setdefault(e["w"], e["en"])
+    return [{"t": w, "en": en.get(w, "")} for w in WORDS.read_text(encoding="utf-8").split("\n") if w]
 
 
 def sentences() -> list[dict]:
