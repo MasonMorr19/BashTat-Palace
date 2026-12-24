@@ -149,7 +149,7 @@ def even_audio(clip: bytes):
     palace's gain through a limiter. Languages that need no gain keep Streamlit's own player."""
     db = (_load_json("shared", "loudness.json", {}) or {}).get("gainDb", {}).get(current_palace(), 0)
     if not db:
-        st.audio(clip, format='audio/mp3')
+        st.audio(clip, format='audio/mp3', autoplay=True)
         return
     import base64
     import streamlit.components.v1 as components
@@ -164,9 +164,49 @@ document.getElementById("b").onclick = function () {{
     lim.threshold.value = -3; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1;
     g.gain.value = Math.pow(10, {db} / 20); s.buffer = b; s.connect(g); g.connect(lim); lim.connect(ctx.destination); s.start();
   }};
-  if (buf) go(buf); else ctx.decodeAudioData(raw.slice(0), go);
+  ctx.resume(); if (buf) go(buf); else ctx.decodeAudioData(raw.slice(0), go);
 }};
+document.getElementById("b").onclick();  // it only appears after a tap on 🔊, so it starts at once; the button repeats it
 </script>""", height=48)
+
+
+def play_page(lines: list):
+    """One button that plays the recorded clips of these (text, English) lines in turn, as loud as the
+    loudest language. The same button stops it, and the line being read is shown beside it."""
+    import base64
+    import streamlit.components.v1 as components
+    db = (_load_json("shared", "loudness.json", {}) or {}).get("gainDb", {}).get(current_palace(), 0)
+    rows = [[t, en, base64.b64encode(c).decode("ascii")] for t, en, c in ((t, en, mms_clip(t)) for t, en in lines) if c]
+    if not rows:
+        st.caption("No recorded voice on this page.")
+        return
+    data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
+    components.html(f"""<div style="font-family:sans-serif;display:flex;gap:14px;align-items:center">
+<button id="b" style="font-size:1.05rem;padding:8px 16px;border-radius:8px;cursor:pointer;white-space:nowrap">▶ Play this page</button>
+<div style="background:#fff;color:#31333f;border-radius:8px;padding:4px 10px"><b id="t">{len(rows)} recorded sentences</b><br><span id="e"></span></div></div>
+<script>
+var rows = {data}, ctx, src = null, run = 0, b = document.getElementById("b");
+function show(t, e) {{ document.getElementById("t").textContent = t; document.getElementById("e").textContent = e; }}
+function stop() {{ run++; if (src) {{ src.onended = null; src.stop(); src = null; }} b.textContent = "▶ Play this page"; }}
+function next(i, me) {{
+  if (me !== run) return;
+  if (i >= rows.length) {{ stop(); show("Done", rows.length + " sentences"); return; }}
+  show(rows[i][0], rows[i][1]);
+  var raw = Uint8Array.from(atob(rows[i][2]), function (c) {{ return c.charCodeAt(0); }}).buffer;
+  ctx.decodeAudioData(raw, function (buf) {{
+    if (me !== run) return;
+    var g = ctx.createGain(), lim = ctx.createDynamicsCompressor(); src = ctx.createBufferSource();
+    lim.threshold.value = -3; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1;
+    g.gain.value = Math.pow(10, {db} / 20); src.buffer = buf; src.connect(g); g.connect(lim); lim.connect(ctx.destination);
+    src.onended = function () {{ src = null; setTimeout(function () {{ next(i + 1, me); }}, 600); }}; src.start();
+  }}, function () {{ next(i + 1, me); }});
+}}
+b.onclick = function () {{
+  if (b.textContent.indexOf("Stop") >= 0) {{ stop(); return; }}
+  ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume();
+  b.textContent = "⏹ Stop"; next(0, ++run);
+}};
+</script>""", height=90)
 
 
 def play_audio(text: str, slow: bool = True, language: str = 'ru'):
@@ -4364,15 +4404,18 @@ elif "Example Sentences" in selected_page:
         st.number_input("Go to page", 1, pages_n, key=pk)
         _pager("top")
         pg = st.session_state[pk] - 1
-        for i, x in enumerate(hits[pg * per:(pg + 1) * per]):
+        shown = hits[pg * per:(pg + 1) * per]
+        if shown and st.toggle("▶ Play this page", key="ex_playall", help="Loads the recordings of the sentences below"):
+            play_page([(x["t"], x.get("en", "")) for x in shown])
+        for i, x in enumerate(shown):
             c1, c2 = st.columns([1, 12])
-            with c1:
-                if st.button("🔊", key=f"ex_{pg}_{i}"):
-                    play_audio(x["t"])
+            hear = c1.button("🔊", key=f"ex_{pg}_{i}")
             with c2:
                 st.markdown(f"<div style='font-size:1.3em'>{x['t']}</div>", unsafe_allow_html=True)
                 src = srcs.get(x.get("src"), {}).get("name", x.get("src", ""))
                 st.caption(f"{x.get('en', '')} · {src}")
+                if hear:
+                    play_audio(x["t"])
         _pager("foot")
         st.caption("Sources: " + " · ".join(f"[{v['name']}]({v['url']}) ({v['licence']})" for v in srcs.values()))
 

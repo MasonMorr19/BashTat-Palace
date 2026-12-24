@@ -321,7 +321,7 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 | 🗺️ **Palace** | The walk: loci, stations with their seven pictures, Perches, word cards with beats and ▶, and the lantern for each station |
 | 🗣️ **Words in context** | Four columns, Bashkir, Tatar, Turkish and Russian. Search in any of them or in English. *Dictionary finds* has 24 chosen comparisons; *All* adds the shared walks. *In context* adds 12 real examples when the optional FLORES+ pack is on the PC |
 | 🔊 **Audio Dictionary** | Your palace words first, then open dictionary entries, each with its source. It also finds a word hidden inside its endings (*китапларны* → *китап* "book" + plural + object); that is a guess, and is marked as one |
-| 💬 **Example Sentences** \* | Real sentences with English, 75 a page, with a page box, 🎲 a random page and the ← → keys. **Occasion** buttons (greetings, food, travel, shopping, health, holidays and 8 more, `tools/occasions.py`) show one group; ▶ Play this page plays them one after another |
+| 💬 **Example Sentences** \* | Real sentences with English, 75 a page, with a page box, 🎲 a random page and the ← → keys. **Occasion** buttons (greetings, food, travel, shopping, health, holidays and 8 more, `tools/occasions.py`) show one group; ▶ Play this page plays them one after another, marks the line being read, and turns into ⏹ Stop; one voice plays at a time |
 | 🔄 **Review** | A gentle Leitner box: a card rests 1, 2, 4, 8, then 16 days. A word counts once even if the walk visits it twice |
 | 🦅 **Perches** | Every small place in the Mind, each with its seven rooms |
 | 🕸️ **Net Explorer** | The word graph: twins, themes, places and relations |
