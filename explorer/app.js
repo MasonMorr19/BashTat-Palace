@@ -73,6 +73,14 @@
     })();
   }
 
+  // The same word in the other Minds (book stations): [palace, word, clip, two sources?].
+  function peerList(x) {
+    if (!x.peers || !x.peers.length) return "";
+    return '<div class="peers">' + x.peers.map(function (q) {
+      return '<button class="nature-peer" ' + (q[2] ? 'data-pgclip="' + q[0] + "|" + q[2] + '"' : "disabled") + "><small>" + esc(LANGNAME[q[0]]) +
+        '</small><span lang="' + LANGS[q[0]].code + '">' + esc(q[1]) + (q[3] ? "" : ' <span title="Only one source so far">°</span>') + "</span>" + (q[2] ? " ▶" : "") + "</button>";
+    }).join("") + (x.peers.some(function (q) { return !q[3]; }) ? "<small>° one source so far</small>" : "") + "</div>";
+  }
   function wordCard(p, x) {
     var btn = x.clip
       ? '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>'
@@ -81,7 +89,7 @@
       (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "") +
       '<div class="en">' + esc(x.en || "") + "</div>" +
       (x.ipa || x.pos ? '<div class="meta">' + esc([x.ipa, x.pos].filter(Boolean).join(" · ")) + "</div>" : "") +
-      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + btn + "</div>";
+      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + btn + peerList(x) + "</div>";
   }
 
   var WEB = !!window.BASHTAT_WEB; // the public web copy: no PC helpers, a welcome for visitors
@@ -301,6 +309,10 @@
       if (state.walkQuiz && state.walkQuiz.id === s.id) return h;
     } else h += picture(p, s.id);
     if (s.intro) h += '<div class="panel">' + esc(s.intro) + "</div>";
+    if (s.story) {
+      h += '<div class="panel"><h4>📖 The story</h4><div class="big">' + esc(s.story.tt) + "</div><div>" + esc(s.story.en) + "</div>" +
+        (s.story.clip ? '<button class="btn play" data-clip="' + esc(s.story.clip) + '">▶ Listen</button>' : "") + "</div>";
+    }
     if (s.seal && s.seal.root) {
       h += '<div class="panel"><h4>Seal</h4><div class="big">' + esc(s.seal.root) + " · " + esc(s.seal.en) + "</div>" +
         "<div>Peg: " + esc(s.seal.peg) + "</div><div>Statue: " + esc(s.seal.statue) + "</div><div>Action: " + esc(s.seal.action) + "</div>" +
@@ -768,6 +780,96 @@
     return null;
   }
 
+  // ---- Russian Grammar: tables from Wiktionary (tools/russian_grammar.py), notes hand-kept. ----
+  var RGMODES = [["cases", "🧭 Cases"], ["adjs", "🎨 Adjectives"], ["verbs", "🔤 Verbs"], ["aspect", "⇄ Aspect"],
+    ["motion", "🚶 Verbs of motion"], ["parts", "🧩 Participles"], ["stress", "◌́ Moving stress"]];
+  var RCASE = { nominative: "Nom.", genitive: "Gen.", dative: "Dat.", accusative: "Acc.", instrumental: "Instr.", prepositional: "Prep." };
+  function plainRu(s) { return String(s || "").split(" / ")[0].normalize("NFD").replace(/\u0301/g, "").normalize("NFC"); }
+  function rsay(s) { return s ? { say: s } : "–"; }
+  function rpick(list, key) {
+    var cur = state[key] || (list[0] || {}).w;
+    return '<p><select id="' + key + '" lang="ru">' + list.map(function (e) {
+      return '<option value="' + esc(e.w) + '"' + (e.w === cur ? " selected" : "") + ">" + esc(e.w) + " · " + esc(e.en) + "</option>"; }).join("") +
+      "</select></p>";
+  }
+  function rfind(list, key) { var w = state[key] || (list[0] || {}).w; return list.filter(function (e) { return e.w === w; })[0] || list[0]; }
+  function viewRuGrammar() {
+    var g = D.rugrammar || {}, n = g.notes || {}, m = state.rgmode || "cases";
+    var h = '<nav class="modes">' + RGMODES.map(function (x) {
+      return '<button data-rgmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
+    if (!g.nouns) return h + '<div class="panel">No grammar tables yet: run tools/russian_grammar.py.</div>';
+    var cases = g.cases || [];
+    if (m === "cases") {
+      h += tbl(["Case", "Question", "Used for", "Prepositions", "Example"], (n.cases || []).map(function (c) {
+        return [c.ru + " · " + c.key, c.q, c.use, c.preps || "–", c.ex + " (" + c.en + ")"]; }));
+      var w = rfind(g.nouns, "rgn");
+      h += "<h3>Every case of a noun</h3>" + rpick(g.nouns, "rgn") +
+        '<p class="meta">' + esc(w.s) + " · " + ({ m: "masculine", f: "feminine", n: "neuter" }[w.g] || "") + (w.anim ? " · animate (accusative = genitive)" : "") + "</p>" +
+        tbl(["Case", "Singular", "Plural"], cases.map(function (c, i) { return [RCASE[c], rsay(w.sg[i]), rsay(w.pl[i])]; }));
+      var items = [];
+      g.nouns.forEach(function (x) { cases.forEach(function (c, i) {
+        if (i && x.sg[i]) items.push({ w: x, c: c, f: x.sg[i], num: "singular" });
+        if (i && x.pl[i]) items.push({ w: x, c: c, f: x.pl[i], num: "plural" }); }); });
+      h += "<h3>Case drill</h3>" + quiz("rucase", items, function (it) {
+        return '<p>Put <b class="big" lang="ru">' + esc(it.w.w) + "</b> (" + esc(it.w.en) + ") into the <b>" + it.c + " " + it.num + "</b>.</p>"; },
+        function (it) { return plainRu(it.f); }, function (it) { return "With stress: " + it.f; });
+    } else if (m === "adjs") {
+      var a = rfind(g.adjs, "rga");
+      h += rpick(g.adjs, "rga") + tbl(["Case", "Masculine", "Neuter", "Feminine", "Plural"], cases.map(function (c, i) {
+        return [RCASE[c], rsay(a.m[i]), rsay(a.n[i]), rsay(a.f[i]), rsay(a.pl[i])]; })) +
+        tbl(["Short forms (m, f, n, pl)", "Comparative"], [[a.short.filter(Boolean).join(", ") || "–", a.comp || "–"]]) +
+        '<p class="meta">Accusative shown for things; for people and animals the masculine and plural accusative are the same as the genitive.</p>';
+    } else if (m === "verbs") {
+      var v = rfind(g.verbs, "rgv");
+      h += rpick(g.verbs, "rgv") + '<p class="meta">' + esc(v.s) + " · " + esc(v.aspect) + (v.partner ? " ⇄ " + esc(v.partner) : "") + "</p>" +
+        tbl(["", v.now_is === "future" ? "Future (perfective)" : "Present"], ["я", "ты", "он / она", "мы", "вы", "они"].map(function (p, i) { return [p, rsay(v.now[i])]; })) +
+        tbl(["Past: он", "она", "оно", "они"], [v.past.map(rsay)]) + tbl(["Imperative: ты", "вы"], [v.imp.map(rsay)]);
+      var vi = [];
+      g.verbs.forEach(function (x) { x.now.forEach(function (f, i) { if (f) vi.push({ v: x, i: i, f: f }); }); });
+      h += "<h3>Conjugation drill</h3>" + quiz("ruverb", vi, function (it) {
+        return '<p><b lang="ru">' + ["я", "ты", "он / она", "мы", "вы", "они"][it.i] + "</b> + <b class=\"big\" lang=\"ru\">" + esc(it.v.w) + "</b> (" + esc(it.v.en) + ") in the " + it.v.now_is + "?</p>"; },
+        function (it) { return plainRu(it.f); }, function (it) { return "With stress: " + it.f; });
+    } else if (m === "aspect") {
+      h += tbl(["Rule", "Imperfective", "Perfective", "English"], (n.aspect || []).map(function (r) { return [r.rule, { say: r.impf }, { say: r.pf }, r.en]; }));
+      var pairs = g.verbs.filter(function (x) { return x.aspect === "impf" && x.partner; });
+      h += "<h3>Aspect pairs</h3>" + tbl(["Imperfective", "Perfective", "Meaning"], pairs.map(function (x) { return [rsay(x.s), rsay(x.partner), x.en]; }));
+      h += "<h3>Aspect drill</h3>" + quiz("ruaspect", pairs, function (it) {
+        return '<p>The perfective partner of <b class="big" lang="ru">' + esc(it.w) + "</b> (" + esc(it.en) + ")?</p>"; },
+        function (it) { return plainRu(it.partner); }, function (it) { return "Also: " + it.partner; });
+    } else if (m === "motion") {
+      var mo = n.motion || {}, byw = {};
+      g.verbs.forEach(function (x) { byw[x.w] = x; });
+      h += "<p>" + esc(mo.rule || "") + "</p>" + tbl(["One direction", "Round trip / habit", "Meaning", "я (now)", "я (often)"], (mo.pairs || []).map(function (p) {
+        return [rsay((byw[p[0]] || {}).s || p[0]), rsay((byw[p[1]] || {}).s || p[1]), p[2], rsay(((byw[p[0]] || {}).now || [])[0]), rsay(((byw[p[1]] || {}).now || [])[0])]; })) +
+        tbl(["Example", "English"], (mo.examples || []).map(function (x) { return [{ say: x.ru }, x.en]; })) +
+        "<h3>Prefixes</h3><p>" + esc(mo.prefix_rule || "") + "</p>" + tbl(["Prefix", "Meaning", "Examples"], (mo.prefixes || []).map(function (x) { return [x[0], x[1], x[2]]; }));
+    } else if (m === "parts") {
+      var pv = rfind(g.verbs, "rgv");
+      h += tbl(["Participle", "Ending", "Made from", "Example", "English"], (n.participles || []).map(function (x) { return [x.name, x.ru, x.from, { say: x.ex.split(", ")[0] }, x.en]; })) +
+        "<h3>The participles of one verb</h3>" + rpick(g.verbs, "rgv") +
+        tbl(["Present active", "Past active", "Present passive", "Past passive", "While …", "Having …"],
+          [["pres_act", "past_act", "pres_pass", "past_pass", "adv_pres", "adv_past"].map(function (k) { return rsay(pv.part[k]); })]);
+    } else if (m === "stress") {
+      var mv = g.nouns.filter(function (x) {
+        var a = (x.sg[0] || "").indexOf("\u0301"), b = (x.pl[0] || "").split(" / ")[0].indexOf("\u0301");
+        return x.sg[0] && x.pl[0] && plainRu(x.sg[0]).length > 2 && a !== b; });
+      h += "<p>" + esc(n.stress || "") + "</p><h3>Nouns whose stress moves (" + mv.length + ")</h3>" +
+        tbl(["Singular", "Genitive", "Plural", "Genitive plural", "Meaning"], mv.map(function (x) { return [rsay(x.sg[0]), rsay(x.sg[1]), rsay(x.pl[0]), rsay(x.pl[1]), x.en]; }));
+      var sv = g.verbs.filter(function (x) { return x.past[0] && x.past[1] && x.past[0].indexOf("\u0301") >= 0 && x.past[1].indexOf("\u0301") >= 0 &&
+        x.past[0].length - x.past[0].indexOf("\u0301") !== x.past[1].length - x.past[1].indexOf("\u0301") - 1; });
+      h += "<h3>Verbs whose past stress moves (" + sv.length + ")</h3>" + tbl(["он", "она", "оно", "они", "Meaning"], sv.map(function (x) { return x.past.map(rsay).concat([x.en]); }));
+    }
+    var s = g.source || {};
+    return h + '<p class="meta credits">Tables: <a href="' + esc(s.url || "") + '" target="_blank" rel="noopener">' + esc(s.name || "") + "</a> (" + esc(s.licence || "") + "). Notes and examples written for this app.</p>";
+  }
+  document.addEventListener("change", function (e) {
+    if (["rgn", "rga", "rgv"].indexOf(e.target.id) >= 0) { state[e.target.id] = e.target.value; render(); }
+  });
+  function ruGrammarClick(t) {
+    if (t.dataset.rgmode) { state.rgmode = t.dataset.rgmode; state.gq = null; return true; }
+    return null;
+  }
+
   // ---- Map: offline outlines (explorer/map.js), this palace's towns and landmarks. ----
   function viewMap(p) {
     var own = (D.places || {})[p.id] || [];
@@ -870,12 +972,16 @@
     var seen = {}, own = (q || p.id === "russian") && !S ? allWords(p).filter(function (w) {
       if (seen[w.w] || !hit(w.w, w.en)) return false; seen[w.w] = 1; return true; }) : [];
     var ent = S ? [] : q ? o.entries.filter(function (e) { return hit(e[0], e[1]); }) : o.entries.slice(0, 30);
+    if (q) {  // the word itself first, then words that start with it, then the rest
+      var rank = function (e) { var w = String(e[0]).toLowerCase(); return w === q ? 0 : w.indexOf(q) === 0 ? 1 : w.indexOf(q) >= 0 ? 2 : 3; };
+      ent = ent.map(function (e, i) { return [rank(e), i, e]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
+    }
     var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
     var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + (S ? o.sentences.length.toLocaleString() + " example sentences · " + PER + " a page · type to search, or flip with ← →" :
-      (p.id === "russian" ? allWords(p).length + " recorded palace words" : o.entries.length.toLocaleString() + " open dictionary entries") + (q ? "" : " · type to search") +
+      (p.id === "russian" ? allWords(p).length + " recorded palace words · " : "") + o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
       (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
@@ -1001,6 +1107,81 @@
     state.awmsg = "Downloaded. Once import_words.bat has run, tap Clear this list."; render();
   }
 
+  // ---- 🎶 Zır: songs kept in songs/private/<palace>/ on this PC (textbook tracks and the like).
+  // Listed by tools/serve.py (GET /zir-list) and played from /zir/<palace>/<file>; never in the page, GitHub or the web copy.
+  var ZIR = null, ZKEY = "bashtat-zir", zOuts = null, zLoop = {};
+  function zSet() { try { return JSON.parse(localStorage.getItem(ZKEY)) || {}; } catch (e) { return {}; } }
+  function zSave(k, v) { var o = zSet(); o[k] = v; try { localStorage.setItem(ZKEY, JSON.stringify(o)); } catch (e) { /* private mode */ } }
+  function zApply(a) { // speed (the pitch stays) and where the sound goes
+    var o = zSet(); a.preservesPitch = true; a.playbackRate = +o.rate || 1;
+    var d = (zOuts || []).filter(function (x) { return x.label === o.out; })[0];
+    if (a.setSinkId) a.setSinkId(o.out && d ? d.deviceId : "").catch(function () { /* that output was unplugged */ });
+  }
+  function zFindOuts() { // the browser names the outputs only after you allow the microphone once; nothing is recorded
+    return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (m) {
+      m.getTracks().forEach(function (t) { t.stop(); });
+      return navigator.mediaDevices.enumerateDevices();
+    }).then(function (all) { zOuts = all.filter(function (x) { return x.kind === "audiooutput" && x.label; }); });
+  }
+  function zBar() {
+    var o = zSet(), canOut = "setSinkId" in HTMLMediaElement.prototype;
+    return '<div class="panel" id="zbar"><label>Speed <select id="zrate">' + [0.5, 0.6, 0.7, 0.8, 0.9, 1].map(function (v) {
+      return '<option value="' + v + '"' + (v === (+o.rate || 1) ? " selected" : "") + ">" + Math.round(v * 100) + "%</option>"; }).join("") + "</select></label> " +
+      (!canOut ? "" : zOuts ? '<label>Play through <select id="zout"><option value="">This PC\'s usual speakers</option>' + zOuts.filter(function (x) { return !/^(default|communications)$/.test(x.deviceId); }).map(function (x) {
+        return '<option' + (x.label === o.out ? " selected" : "") + ">" + esc(x.label) + "</option>"; }).join("") + "</select></label> "
+        : '<button class="pill" data-zouts="1">🎚️ Choose where it plays' + (o.out ? " (last time: " + esc(o.out) + ")" : "") + "</button> ") +
+      '<p class="meta" id="zmsg">To play a song straight into Ableton, choose CABLE Input here and CABLE Output in Ableton. How to: songs/README.md</p></div>';
+  }
+  document.addEventListener("play", function (e) { if (e.target.matches && e.target.matches("audio[data-zir]")) zApply(e.target); }, true);
+  document.addEventListener("timeupdate", function (e) {
+    var a = e.target, l = a.dataset && zLoop[a.dataset.zir];
+    if (l && l.b && !a.paused && (a.currentTime >= l.b || a.currentTime < l.a - 0.5)) a.currentTime = l.a;
+  }, true);
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "zrate") zSave("rate", +e.target.value);
+    else if (e.target.id === "zout") zSave("out", e.target.value);
+    else return;
+    document.querySelectorAll("audio[data-zir]").forEach(zApply);
+  });
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest("[data-zouts],[data-zloop]"), msg = document.getElementById("zmsg");
+    if (!t) return;
+    if (t.dataset.zouts) zFindOuts().then(render, function () { msg.textContent = "The browser needs one yes to the microphone question before it can name the outputs. Nothing is recorded."; });
+    else {
+      var box = t.closest(".panel"), a = box.querySelector("audio"), id = a.dataset.zir, l = zLoop[id] || { a: 0 };
+      if (t.dataset.zloop === "a") l = { a: a.currentTime };
+      else if (t.dataset.zloop === "b") l.b = a.currentTime > l.a + 0.3 ? a.currentTime : 0;
+      else l = null;
+      if (l) zLoop[id] = l; else delete zLoop[id];
+      box.querySelector(".zl").textContent = !l ? "" : l.b ? "🔁 repeating " + l.a.toFixed(1) + " to " + l.b.toFixed(1) + " s" : "starts at " + l.a.toFixed(1) + " s; now press “to here” a little later";
+    }
+  });
+  function viewZir(p) {
+    var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
+      "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
+    if (!onServer()) return h + '<div class="panel">Your songs play here when you open <b>BashTat.bat</b> on your PC. This copy has none, on purpose: songs from books stay private.</div>';
+    h += '<p class="meta">They are plain audio files, so you can also drag them into Ableton or any audio program. ▶ below opens the folder and can start the captions tool on whatever your speakers play.</p>' + runButtons(["zir"]);
+    if (ZIR === null) {
+      ZIR = {};
+      fetch("/zir-list").then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ZIR = j || {}; render(); }).catch(function () { ZIR = {}; render(); });
+      return h + '<p class="meta">Looking for your songs…</p>';
+    }
+    var songs = ZIR[p.id] || [];
+    if (!songs.length) return h + '<div class="panel">No songs yet in songs/private/' + p.id + "/. Copy an .mp3 or .wav there, then press F5.</div>";
+    var known = {};
+    allWords(p).forEach(function (x) { known[String(x.w).toLowerCase()] = x.en; });
+    return h + zBar() + songs.map(function (s) {
+      var words = {}, hits = [];
+      String(s.notes || "").toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).forEach(function (w) {
+        if (w && known[w] !== undefined && !words[w]) { words[w] = 1; hits.push(w); }
+      });
+      return '<div class="panel"><h3>' + esc(s.title) + '</h3><audio controls preload="metadata" style="width:100%" data-zir="' + esc(p.id + "/" + s.file) + '" src="/zir/' + p.id + "/" + encodeURIComponent(s.file) + '"></audio>' +
+        '<p>🔁 Repeat a part: <button class="pill" data-zloop="a">from here</button> <button class="pill" data-zloop="b">to here</button> <button class="pill" data-zloop="off">stop</button> <span class="zl meta"></span></p>' +
+        (hits.length ? '<p class="meta">Palace words in it: ' + hits.map(function (w) { return '<button class="cell" data-say="' + esc(w) + '">' + esc(w) + '</button> <span class="en">' + esc(known[w]) + "</span>"; }).join(" · ") + "</p>" : "") +
+        (s.notes ? '<pre style="white-space:pre-wrap;font:inherit">' + esc(s.notes) + "</pre>" : '<p class="meta">No words yet: keep them in ' + esc(s.file.replace(/\.[^.]+$/, "")) + ".txt beside the song.</p>") + "</div>";
+    }).join("");
+  }
+
   // ---- 📚 Text hunt: a book or text (.txt / .md, or pasted) becomes sentences to read, hear and record.
   // Open texts (free to share) go to corpus/open and GitHub; private ones (a book you own) stay in
   // corpus/private on this PC. Saving needs BashTat.bat; the word list works anywhere. tools/corpus.py ----
@@ -1065,7 +1246,7 @@
   // ▶ buttons: BashTat.bat starts a helper (.bat) in its own window; the page never runs anything else.
   function runButtons(jobs) {
     var L2 = { hunt: "▶ Process my texts (cut, record, push)", import_words: "▶ Import my words", record: "▶ Record missing audio",
-      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting" };
+      paint_all: "▶ Paint missing pictures", push: "▶ Push to GitHub", stop_recording: "⏸ Pause recording", stop_painting: "⏸ Pause painting", zir: "▶ Open my songs folder (and captions)" };
     if (!onServer()) return '<p class="meta">Open BashTat.bat to get the ▶ buttons (they start the helpers on this PC).</p>';
     return '<p class="row">' + jobs.map(function (j) { return '<button class="btn" data-run="' + j + '">' + L2[j] + "</button>"; }).join(" ") + "</p>" +
       (state.runmsg ? '<p class="ok">' + esc(state.runmsg) + "</p>" : "") +
@@ -1112,11 +1293,11 @@
   }
 
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
-  function viewNet() {
-    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
-    return '<p class="meta">One graph for all four Minds: words, their twins, the S-L-M peace root and the OCM themes. ' +
+  function viewNet(p) {
+    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : (window.BASHTAT_BASE || "") + "net.html");
+    return '<p class="meta">One graph for all four Minds: words, their twins and cousins, the older Arabic, Persian, Turkic and Slavic words behind them, the S-L-M peace root and the OCM themes. ' +
       'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
-      '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';
+      '<iframe class="netframe" src="' + esc(src + '#mind:' + p.id) + '" title="BashTat Net"></iframe>';
   }
 
   // ---- 📻 Radio & podcasts: found and checked on the PC by tools/find_media.py ----
@@ -1672,7 +1853,7 @@
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["settings", "⚙️ Settings"]];
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1683,7 +1864,7 @@
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","review","pook","net","journey","study","peace","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","zir","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -1693,8 +1874,8 @@
     var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
+      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     var lit = store(), all = [];
@@ -1719,7 +1900,7 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
@@ -1740,6 +1921,7 @@
     }
     var vc = verbClick(t);
     if (vc == null) vc = grammarClick(t);
+    if (vc == null) vc = ruGrammarClick(t);
     if (vc === false) return;
     if (vc) { render(); return; }
     if (t.dataset.ch != null) { state.ch = +t.dataset.ch; render(); return; }

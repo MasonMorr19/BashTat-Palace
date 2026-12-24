@@ -21,7 +21,13 @@ Edges (a -> b, kind):
                              inherited from a twin, else an identical English gloss, else the
                              station's hand-kept theme (net/station_ocm.json), and say so in 'via'
   root    word -> root       hand-kept, sourced (net/roots.json)
+  cognate word <-> word        the same old word alive in two Minds (Wiktionary, verified=False)
+  aspect  ru verb -> ru verb   an imperfective verb and its perfective partner
   rel     ba word -> ba word BashkortNet relations (ISA, HAS_PART ...) from the Bashkir palace; 'rel' names the type
+  translation ru word -> ba/tt/tr word  the shared walks' four-language scenes
+  origin  word -> older word   Wiktionary etymologies (app/data/net/etymology.json, tools/etymology.py):
+                             Arabic (ar), Persian (fa), Ottoman (ota), Proto-Turkic (trk-pro) words behind
+                             our words, and loans between Russian and Bashkir/Tatar/Turkish; verified=False
 
 python3 tools/build_net.py           build
 python3 tools/build_net.py --check   fail if the files are not what the build would write
@@ -32,6 +38,7 @@ else:
     import nature_walk
 
 import argparse
+import csv
 import html
 import json
 import re
@@ -42,7 +49,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "data"
 PALACES = [("bashkir", "ba"), ("tatar", "tt"), ("turkish", "tr")]
-LANG_NAME = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "tl": "Tagalog"}
+ALL = PALACES + (("russian", "ru"),) if isinstance(PALACES, tuple) else PALACES + [("russian", "ru")]
+LANG_NAME = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "tl": "Tagalog", "ru": "Russian"}
 OUT_JSON = ROOT / "net" / "bashtat_net.json"
 OUT_CYPHER = ROOT / "net" / "bashtat_net.cypher"
 OUT_HTML = ROOT / "web" / "net.html"
@@ -61,7 +69,7 @@ def gloss_key(text):
     return re.sub(r"^(to |a |an |the )", "", key(re.sub(r"\(.*?\)", "", str(text)))).strip(" .,;")
 
 
-def build(root=ROOT):
+def build(root=ROOT, origins=True):
     data = root / "app" / "data"
     nodes, edges = {}, []
     seen_edges = set()
@@ -77,7 +85,7 @@ def build(root=ROOT):
 
     def edge(a, b, kind, **attrs):
         sig = (a, b, kind, attrs.get("rel", ""))
-        if kind in ("twin",):
+        if kind in ("twin", "cognate", "aspect"):
             sig = (min(a, b), max(a, b), kind, "")
         if sig in seen_edges or a == b:
             return
@@ -176,43 +184,6 @@ def build(root=ROOT):
             b = word("tt", w["tatar_twin"])
             edge(a, b, "twin", source=w.get("twin_source") or "Turkish Mind word list", verified=False)
 
-    # 3. OCM floor: Tatar and Turkish words inherit themes from a twin, else from the same English gloss
-    themes = defaultdict(set)
-    for e in edges:
-        if e["kind"] == "theme":
-            themes[e["a"]].add(e["b"])
-    by_gloss = defaultdict(set)
-    for nid, n in nodes.items():
-        if n.get("lang") == "ba" and themes.get(nid):
-            by_gloss[gloss_key(n.get("gloss", ""))] |= themes[nid]
-    so_file = root / "net" / "station_ocm.json"
-    station_ocm = load(so_file).get("stations", {}) if so_file.exists() else {}
-    twin_of = defaultdict(set)
-    for e in edges:
-        if e["kind"] == "twin":
-            twin_of[e["a"]].add(e["b"])
-            twin_of[e["b"]].add(e["a"])
-    for lang in ("tt", "tr"):  # Tatar first, so Turkish can inherit through a Tatar twin
-        for nid, n in sorted(nodes.items()):
-            if n.get("kind") != "word" or n.get("lang") != lang or not n.get("palace"):
-                continue
-            got = {}
-            for t in sorted(twin_of[nid]):
-                for o in sorted(themes.get(t, ())):
-                    got.setdefault(o, f"twin {nodes[t]['lang']}:{nodes[t]['text']}")
-            if not got and n.get("gloss") and gloss_key(n["gloss"]) in by_gloss:
-                for o in sorted(by_gloss[gloss_key(n["gloss"])]):
-                    got.setdefault(o, f"same English gloss '{gloss_key(n['gloss'])}'")
-            if not got:  # last: the station's hand-kept theme (net/station_ocm.json)
-                for st in sorted(e["b"] for e in edges if e["a"] == nid and e["kind"] == "at" and e["b"].startswith("st:")):
-                    _, pal, locus, num = st.split(":", 3)
-                    for code in station_ocm.get(pal, {}).get(locus, {}).get(str(num), []):
-                        o = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
-                        got.setdefault(o, "station " + nodes[st]["text"])
-            for o, via in got.items():
-                edge(nid, o, "theme", via=via)
-                themes[nid].add(o)
-
     # 4. roots that cross the Minds (hand-kept, sourced)
     roots_file = root / "net" / "roots.json"
     if roots_file.exists():
@@ -237,19 +208,134 @@ def build(root=ROOT):
                         edge(wid, perch, "perch", room=room["zoom"])
                         edge(ru, wid, "translation", via=en, source=nature_walk.ROUTES[scene["walk"]][0] + " · " + en)
 
+    # The Russian Mind's own loci (palaces/russian/books.json): words at stations, stations in loci
+    ru_loci = load(data / "russian" / "loci.json")
+    for w in load(data / "russian" / "words.json") or []:
+        mp = w["memory_palace"]
+        locus, n = mp["locus"], mp["station"]
+        lid = node(f"locus:russian:{locus}", kind="locus", palace_id="russian", text=ru_loci[locus]["display_name"])
+        sid = node(f"st:russian:{locus}:{n}", kind="station", palace_id="russian",
+                   text=ru_loci[locus]["stations"][n - 1]["display_name"])
+        edge(word("ru", w["bashkir"], w["english"], palace=True), sid, "at")
+        edge(sid, lid, "in")
+
+    # The Bashkir, Tatar and Turkish partners of the book words, each with the dictionaries that name it
+    companions = root / "palaces" / "russian" / "book_companions.tsv"
+    if companions.is_file():
+        with companions.open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                for palace, lang in PALACES:
+                    src = row[palace + "_src"]
+                    if row[palace]:
+                        edge(word("ru", row["russian"], row["english"], palace=True), word(lang, row[palace], row["english"]),
+                             "translation", via=row["english"], source=src, verified=";" in src)
+
+    # 3. OCM floor: every Mind inherits themes from a twin or a sourced partner, else from the
+    # same English gloss, else from the station or perch (net/station_ocm.json)
+    themes = defaultdict(set)
+    for e in edges:
+        if e["kind"] == "theme":
+            themes[e["a"]].add(e["b"])
+    by_gloss = defaultdict(set)
+    for nid, n in nodes.items():
+        if n.get("lang") == "ba" and themes.get(nid):
+            by_gloss[gloss_key(n.get("gloss", ""))] |= themes[nid]
+    so_file = root / "net" / "station_ocm.json"
+    kept = load(so_file) if so_file.exists() else {}
+    station_ocm, perch_ocm = kept.get("stations", {}), kept.get("perches", {})
+    places = defaultdict(set)
+    for e in edges:
+        if e["kind"] in ("at", "perch"):
+            places[e["a"]].add(e["b"])
+    twin_of, pure, guessed = defaultdict(set), set(), set()
+    for e in edges:
+        if e["kind"] in ("twin", "translation"):
+            twin_of[e["a"]].add(e["b"])
+            twin_of[e["b"]].add(e["a"])
+            if e["kind"] == "twin":
+                pure |= {(e["a"], e["b"]), (e["b"], e["a"])}
+    for lang in ("tt", "tr", "ru", "ba"):  # Tatar first, so Turkish can inherit through a Tatar twin
+        for nid, n in sorted(nodes.items()):
+            if n.get("kind") != "word" or n.get("lang") != lang or not n.get("palace"):
+                continue
+            if themes.get(nid):
+                continue
+            got = {}
+            for t in sorted(twin_of[nid]):
+                for o in sorted(themes.get(t, set()) - {o for w, o in guessed if w == t}):  # a guess about a room stays in its room
+                    got.setdefault(o, ("twin " if (nid, t) in pure else "partner ") + f"{nodes[t]['lang']}:{nodes[t]['text']}")
+            if not got and n.get("gloss") and gloss_key(n["gloss"]) in by_gloss:
+                for o in sorted(by_gloss[gloss_key(n["gloss"])]):
+                    got.setdefault(o, f"same English gloss '{gloss_key(n['gloss'])}'")
+            if not got:  # last: the hand-kept theme of its station or perch
+                for st in sorted(places[nid]):
+                    if st.startswith("st:"):
+                        _, pal, locus, num = st.split(":", 3)
+                        codes, what = station_ocm.get(pal, {}).get(locus, {}).get(str(num), []), "station "
+                    else:
+                        _, pal, name = st.split(":", 2)
+                        codes, what = perch_ocm.get(pal, {}).get(name, []), "perch "
+                    for code in codes:
+                        o = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
+                        got.setdefault(o, what + nodes[st]["text"])
+                        guessed.add((nid, o))
+            for o, via in got.items():
+                edge(nid, o, "theme", via=via)
+                themes[nid].add(o)
+
+    # 5. word origins (Wiktionary etymologies, tools/etymology.py): Arabic, Persian, Ottoman and
+    # Proto-Turkic words behind our words, Russian loans into Bashkir and Tatar, Turkic loans into Russian.
+    # Kept when the word is in a palace, or when the origin joins words from two of our languages.
+    ety_file = data / "net" / "etymology.json"
+    if origins and ety_file.exists():
+        ety = load(ety_file)
+        names = ety.get("names", {})
+        ours = {"ba", "tt", "tr", "ru"}
+        by_origin = defaultdict(set)
+        for r in ety["words"]:
+            for o in r["from"]:
+                by_origin[(o["lang"], key(o["w"]))].add(r["lang"])
+                if o["lang"] in ours:  # a loan from one of our languages joins that word too
+                    by_origin[(o["lang"], key(o["w"]))].add(o["lang"])
+        for r in ety["words"]:
+            wid = f"{r['lang']}:{key(r['w'])}"
+            in_palace = (nodes.get(wid) or {}).get("palace")
+            for o in r["from"]:
+                langs = by_origin[(o["lang"], key(o["w"]))]
+                if not in_palace and len(langs & ours) < 2:
+                    continue
+                word(r["lang"], r["w"])
+                oid = word(o["lang"], o["w"], o.get("gloss", ""))
+                nodes[oid].setdefault("lang_name", names.get(o["lang"], o["lang"]))
+                edge(wid, oid, "origin", how=o.get("how", ""), source="Wiktionary etymology", verified=False)
+            for c in r.get("cousins", []) if in_palace else []:
+                edge(wid, word(c["lang"], c["w"], c.get("gloss", "")), "cognate", source="Wiktionary etymology", verified=False)
+
+    # 6. Russian aspect partners from the dictionary ("impf \u21c4 ..."), for the Russian verbs in the graph
+    ru_dict = data / "russian" / "lexicon.json"
+    if origins and ru_dict.exists():
+        verbs = {i for i, n in nodes.items() if n.get("lang") == "ru" and n.get("palace")}
+        for e in load(ru_dict)["entries"]:
+            me, m = f"ru:{key(e['w'])}", re.search(r"\b(impf|pf) \u21c4 ([^\u00b7]+)", e.get("pos", ""))
+            for other in re.split(r"[,;/]", m.group(2)) if m and me in verbs else []:
+                other = key(other)
+                if re.fullmatch(r"[\u0430-\u044f\u0451-]+", other):
+                    a, b = me, word("ru", other)
+                    edge(*((a, b) if m.group(1) == "impf" else (b, a)), "aspect", source="Wiktionary")
+
     nodes_out = sorted(nodes.values(), key=lambda n: n["id"])
     edges_out = sorted(edges, key=lambda e: (e["kind"], e["a"], e["b"], e.get("rel", "")))
     counts = defaultdict(int)
     for e in edges_out:
         counts[e["kind"]] += 1
     themed = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace") and themes.get(n["id"]))
-              for _, lang in PALACES}
-    total = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace")) for _, lang in PALACES}
+              for _, lang in ALL}
+    total = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace")) for _, lang in ALL}
     return {
         "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. "
                  "Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
         "counts": {"nodes": len(nodes_out), "edges": len(edges_out), "by_kind": dict(sorted(counts.items())),
-                   "ocm_floor": {LANG_NAME[l]: f"{themed[l]}/{total[l]}" for _, l in PALACES}},
+                   "ocm_floor": {LANG_NAME[l]: f"{themed[l]}/{total[l]}" for _, l in ALL}},
         "nodes": nodes_out,
         "edges": edges_out,
     }
@@ -261,15 +347,17 @@ def cypher(g):
             return "true" if v else "false"
         return "'" + str(v).replace("\\", "\\\\").replace("'", "\\'") + "'"
 
-    label = {"word": "Word", "station": "Station", "locus": "Locus", "ocm": "Theme", "root": "Root"}
+    label = {"word": "Word", "station": "Station", "locus": "Locus", "ocm": "Theme", "root": "Root", "perch": "Perch"}
     out = ["// BashTat Net for Neo4j, made by tools/build_net.py. Paste into Neo4j Browser or run with cypher-shell.",
            "// The offline master is net/bashtat_net.json; this file is only a copy.",
+           "// Questions ready to paste: net/queries.cypher",
            "CREATE CONSTRAINT node_id IF NOT EXISTS FOR (n:Node) REQUIRE n.id IS UNIQUE;"]
     for n in g["nodes"]:
         props = ", ".join(f"{k}: {lit(v)}" for k, v in n.items() if k != "id" and v not in ("", None))
-        out.append(f"MERGE (n:Node:{label.get(n['kind'], 'Node')} {{id: {lit(n['id'])}}})" + (f" SET n += {{{props}}};" if props else ";"))
+        lab = "Etymon" if n["kind"] == "word" and n.get("lang") not in ("ba", "tt", "tr", "ru", "tl") else label.get(n["kind"], "Node")
+        out.append(f"MERGE (n:Node:{lab} {{id: {lit(n['id'])}}})" + (f" SET n += {{{props}}};" if props else ";"))
     for e in g["edges"]:
-        rel = (e.get("rel") or e["kind"]).upper().replace(" ", "_")
+        rel = re.sub(r"\W+", "_", (e.get("rel") or e["kind"]).upper())
         props = ", ".join(f"{k}: {lit(v)}" for k, v in e.items() if k not in ("a", "b", "kind") and v not in ("", None))
         out.append(f"MATCH (a:Node {{id: {lit(e['a'])}}}), (b:Node {{id: {lit(e['b'])}}}) MERGE (a)-[r:{rel}]->(b)"
                    + (f" SET r += {{{props}}};" if props else ";"))

@@ -56,12 +56,13 @@ class EveryRoom(unittest.TestCase):
         """Streamlit has the same rooms as BashTat.bat: these five show the browser room itself."""
         for palace, names in (("tatar", ("Words in context", "Tatar Grammar", "Peace Gate", "Add word", "Text hunt")),
                               ("bashkir", ("Words in context", "Peace Gate", "Add word", "Text hunt")),
-                              ("russian", ("Words in context", "Peace Gate"))):
+                              ("russian", ("Words in context", "Peace Gate", "Russian Grammar", "Example Sentences"))):
             at = self.open()
             at.radio(key="palace_choice").set_value(palace).run()
             _, rooms = self.rooms(at)
             for name in names:
                 self.assertTrue(any(name in r for r in rooms), f"{palace}: {name}")
+            self.assertFalse(any("Zır" in r for r in rooms), "Zır lives only in BashTat.bat on the PC")
 
     def test_russian_mind(self):
         rooms = self.walk("russian")

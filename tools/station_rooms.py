@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "app" / "data"
-PALACES = ["bashkir", "tatar", "turkish"]
+PALACES = ["bashkir", "tatar", "turkish", "russian"]
 ZOOMS = ["eagle", "gate", "path", "heart", "close", "listen", "lookout"]
 
 

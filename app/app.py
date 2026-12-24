@@ -32,6 +32,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from build_explorer import beats, inline_page as explorer_page, map_page, study_zip  # noqa: E402
 import nature_walk  # noqa: E402
 import selam_gaps  # noqa: E402
+import station_rooms  # noqa: E402
+
+
+def partner_line(word):
+    """The same word in the other Minds, for the Russian book stations (° = one source so far)."""
+    row = nature_walk.companions().get(word["bashkir"]) if current_palace() == "russian" else None
+    names = {"bashkir": "Bashkir", "tatar": "Tatar", "turkish": "Turkish"}
+    found = [f"{names[o]}: {row[o]}{'' if nature_walk.sure(row, o) else '°'}" for o in names if row and row[o]]
+    return f'<div class="partners">{" · ".join(found)}</div>' if found else ""
 
 # --- Audio Setup with Retry Logic ---
 try:
@@ -261,9 +270,11 @@ TATAR_ONLY = ("Verb Lab", "Tatar Grammar", "Сәлам course", "Lectures & Book
 # Rooms written once, in the browser app (explorer/app.js): Streamlit shows that same room, so the
 # PC app and Streamlit keep the same content. Name -> browser room key.
 BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace",
-                 "➕ Add word": "addword", "📚 Text hunt": "hunt"}
+                 "➕ Add word": "addword", "📚 Text hunt": "hunt",
+                 "📐 Russian Grammar": "rugrammar"}
 TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı")
-NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
+RUSSIAN_ONLY = ("Russian Grammar",)
+NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet", "russian": "RusNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
 
@@ -288,6 +299,10 @@ def current_palace() -> str:
 
 def P() -> dict:
     return PALACES[current_palace()]
+
+
+PERCH_NAMES = {"eagle": "🦅 Eagle's Perch", "gate": "🚪 Gate", "path": "🛤️ Path", "heart": "❤️ Heart",
+               "close": "✋ Close up", "listen": "👂 Listen", "lookout": "🔭 Lookout"}
 
 
 def show_picture(pid: str, caption: str = "", width: int | None = None):
@@ -1044,17 +1059,19 @@ pages = [
     "📻 Radio & podcasts",
     "📥 Study files",
     "🕊️ Peace Gate",
+    "📐 Russian Grammar",
     "➕ Add word",
     "📚 Text hunt",
     "⚙️ Settings"
 ]
 if current_palace() == "bashkir":
-    pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY)]
+    pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY + RUSSIAN_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Review", "Perches", "Your Journey", "Study files", "Peace Gate"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Russian Grammar", "Net Explorer"))]
+    pages = [p.replace("BashkortNet", NET_NAME["russian"]) for p in pages]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
-    pages = [p for p in pages if not any(t in p for t in hidden)]
+    pages = [p for p in pages if not any(t in p for t in hidden + RUSSIAN_ONLY)]
     pages = [p.replace("BashkortNet", NET_NAME[current_palace()]) for p in pages]
     st.sidebar.caption(f"Coming to {P()['name']} as its {P()['lang']} content is written: "
                        + ", ".join(h for h in hidden if h not in TURKISH_ONLY) + ".")
@@ -1235,6 +1252,22 @@ if "Palace" in selected_page:
                     </div>
                     """, unsafe_allow_html=True)
 
+                # A book station: its story, then the seven Perches with two words each
+                if station.get("story"):
+                    st.markdown(f"**📖 {station['story']['tt']}**")
+                    st.caption(station["story"]["en"])
+                    if st.button("🔊 Hear the story", key=f"story_{station['id']}"):
+                        play_audio(station["story"]["tt"])
+                    st.markdown("#### Seven Perches")
+                    english = {w["bashkir"]: w["english"] for w in words_data}
+                    perches = station_rooms.load(current_palace()).get(station["id"], [])
+                    for start in range(0, len(perches), 4):
+                        for col, room in zip(st.columns(4), perches[start:start + 4]):
+                            with col:
+                                show_picture(f"{station['id']}-{room['zoom']}")
+                                st.markdown(f"**{PERCH_NAMES[room['zoom']]}**  \n" + "  \n".join(
+                                    f"{w} · {english.get(w, '')}" for w in room["words"]))
+
                 # Words in this station
                 st.markdown("#### Words at this Station:")
 
@@ -1251,9 +1284,10 @@ if "Palace" in selected_page:
                             card_html = f'''
                             <div class="word-card">
                                 <span class="bashkir-text">{word['bashkir']} {"✅" if is_learned else ""}</span>
-                                <span class="ipa-text">{beats(word['bashkir'])} {word.get('ipa', '')}</span>
+                                <span class="ipa-text">{"" if current_palace() == "russian" and word.get("ipa") else beats(word['bashkir'])} {word.get('ipa', '')}</span>
                                 <div class="english-text">{word['english']}</div>
                                 <span class="russian-text">🇷🇺 {word.get('russian', '')}</span>
+                                {partner_line(word)}
                             </div>
                             '''
                             st.markdown(card_html, unsafe_allow_html=True)
@@ -2623,6 +2657,18 @@ elif "Audio Dictionary" in selected_page:
     search_term = st.text_input(f"Search words ({LANG}, English, or Russian):",
                                  key="audio_search",
                                  placeholder="Type to search all words...")
+    # The open dictionary (tools/import_open.py), the same entries as the browser app's Dictionary
+    _lex = _load_json(current_palace(), "lexicon.json", {"entries": [], "sources": {}})
+    if search_term and _lex.get("entries"):
+        _q = search_term.lower().strip()
+        _hits = [e for e in _lex["entries"] if _q in e["w"].lower() or _q in e["en"].lower()]
+        _hits.sort(key=lambda e: (e["w"].lower() != _q, not e["w"].lower().startswith(_q), len(e["w"])))
+        with st.expander(f"📖 Open dictionary: {len(_hits):,} of {len(_lex['entries']):,} entries match", expanded=bool(_hits)):
+            for e in _hits[:80]:
+                st.markdown(f"**{e['w']}** {e['en']}  \n<small>{e.get('pos', '')} · {e['src']}</small>", unsafe_allow_html=True)
+            if len(_hits) > 80:
+                st.caption(f"{len(_hits) - 80:,} more: type more letters.")
+            st.caption("Open sources: " + " · ".join(f"{s['name']} ({s['licence']})" for s in _lex.get("sources", {}).values()))
 
     # Filter words based on search
     if search_term:
@@ -2990,14 +3036,15 @@ elif any(n in selected_page for n in NET_NAME.values()):
 
     # One Net for every Mind: the offline graph made by tools/build_net.py (net/bashtat_net.json is the master)
     net_page = ROOT_DIR / "web" / "net.html"
-    with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish)", expanded=True):
+    with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish, Russian)", expanded=True):
         st.markdown("Search any word to see its twins in the other languages, its palace station, its OCM themes "
                     "and roots shared across the Minds, such as **S-L-M** (*сәлам*, *сәләм*, *selam*, *salamat*). "
-                    "Dashed twin lines come from Apertium, a machine dictionary, so they are likely, not checked. "
+                    "Older words that ours came from (Arabic, Persian, Ottoman, old Turkic, old Slavic) have their own colours. "
+                    "Dashed lines rest on one source (Apertium twins, Wiktionary histories): likely, not checked twice. "
                     "Everything works offline; Neo4j is optional.")
         if net_page.is_file():
             import streamlit.components.v1 as components
-            components.html(net_page.read_text(encoding="utf-8"), height=760, scrolling=True)
+            components.html(net_page.read_text(encoding="utf-8").replace("const START = '';", f"const START = '{current_palace()}';"), height=760, scrolling=True)
             c1, c2, c3 = st.columns(3)
             c1.download_button("⬇️ Offline viewer (net.html)", net_page.read_bytes(), "bashtat_net.html", "text/html")
             for col, name, mime in ((c2, "bashtat_net.json", "application/json"), (c3, "bashtat_net.cypher", "text/plain")):
@@ -3012,49 +3059,28 @@ elif any(n in selected_page for n in NET_NAME.values()):
     ocm_labels = ocm_data.get('ocm_labels', {})
     bashkir_to_ocm = ocm_data.get('bashkir_to_ocm', {})
 
-    # Neo4j integration info
+    # The same graph for Neo4j and for Obsidian
     st.markdown("---")
-    st.markdown("### 🗄️ Neo4j Graph Database Integration")
-    st.info("""
-    **Future Development:** BashkortNet is designed to integrate with Neo4j graph database for advanced semantic queries.
-
-    **Planned Features:**
-    - Cypher query support for complex relationship traversal
-    - Visual graph exploration of word connections
-    - Export semantic network to Neo4j format
-    - Real-time knowledge graph updates
-
-    **Current Data Format:** The BashkortNet relationships in this app use JSON-LD compatible structures
-    that can be directly imported into Neo4j using APOC procedures.
-    """)
-
-    # Export to Neo4j format button
-    if st.button("📤 Export to Neo4j Format (Cypher)"):
-        # Generate Cypher statements
-        cypher_statements = []
-        cypher_statements.append("// Neo4j Cypher statements for BashkortNet")
-        cypher_statements.append("// Run these in Neo4j Browser or neo4j-admin")
-        cypher_statements.append("")
-
-        for word in words_data[:20]:  # Limit for display
-            bashkir = word['bashkir'].replace("'", "\\'")
-            english = word.get('english', '').replace("'", "\\'")
-            cypher_statements.append(f"CREATE (w:Word {{bashkir: '{bashkir}', english: '{english}', pos: '{word.get('pos', 'noun')}'}})")
-
-            # Add relations
-            bashkortnet_data = word.get('bashkortnet', {})
-            relations = bashkortnet_data.get('relations', {})
-            for rel_type, targets in relations.items():
-                for target in targets:
-                    if isinstance(target, dict):
-                        target_word = target.get('target', '').replace("'", "\\'")
-                    else:
-                        target_word = str(target).replace("'", "\\'")
-                    if target_word:
-                        cypher_statements.append(f"// {bashkir} -{rel_type}-> {target_word}")
-
-        st.code("\n".join(cypher_statements[:30]), language="cypher")
-        st.caption("*Showing first 30 statements. Full export available for download.*")
+    st.markdown("### 🗄️ Neo4j and 💎 Obsidian")
+    st.markdown("**Neo4j** answers questions, such as *which Arabic words live in three of our languages?* Load "
+                "`bashtat_net.cypher`, then paste a question from the file below. **Obsidian** is for wandering: every word "
+                "is a note you can walk from, with seven graphs already drawn. Both work with no internet.")
+    q_file = ROOT_DIR / "net" / "queries.cypher"
+    c1, c2 = st.columns(2)
+    if q_file.is_file():
+        c1.download_button("⬇️ Questions for Neo4j (queries.cypher)", q_file.read_bytes(), "bashtat_queries.cypher", "text/plain")
+        with st.expander("See the questions"):
+            st.code(q_file.read_text(encoding="utf-8"), language="cypher")
+    if c2.button("💎 Make the Obsidian vault"):
+        import io
+        import zipfile
+        import net_obsidian
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+            for rel, text in net_obsidian.notes(json.loads((ROOT_DIR / "net" / "bashtat_net.json").read_text(encoding="utf-8"))).items():
+                z.writestr("BashTat Net/" + rel, text)
+        c2.download_button("⬇️ BashTat Net vault (.zip)", buf.getvalue(), "BashTat_Net_Obsidian.zip", "application/zip")
+        c2.caption("Unzip it, then in Obsidian choose Open folder as vault.")
 
     st.markdown("---")
 

@@ -13,6 +13,13 @@ from the open, twice-checked word bank [bank.tsv](../../app/data/russian/bank.ts
 holds the Nature art prompts. [everyday.json](everyday.json) adds a home,
 market, schoolroom, kitchen table, town library, street fair and holiday table. Edits here do not require renumbering any older walk.
 
+[book_companions.tsv](book_companions.tsv) gives the 252 words of the book stations their Bashkir, Tatar and
+Turkish partners (171, 165 and 211 words). Each partner names its sources: Russian Wiktionary, English
+Wiktionary (both CC BY-SA), the Apertium dictionaries (GPL-3.0), this app's dictionary and the word bank.
+One source means "likely, not confirmed"; and the app's dictionary is itself mostly Wiktionary, so it is only a
+half-independent check. An empty cell means no source gave a partner that fits the sense. Each word card in the book
+rooms shows its partners with ▶ to hear them; ° marks a partner with one source so far.
+
 ## 🚂 Journey across Russia (2026-12-23): real places
 
 [russia.json](russia.json) is the third walk: nine real places, seven pictures each, 126 words from the

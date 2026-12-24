@@ -108,6 +108,14 @@ def build() -> dict:
                 items.append({"id": pid, "palace": palace, "kind": "station room", "locus": lk_of.get(sid, ""),
                               "title": f"{names.get(sid, sid)} · {r['zoom']}",
                               "prompt": fit(f"{REGION[palace]}, {clean(r['scene'])}"), "seed": seed(pid)})
+    # The Russian Mind's own loci: the master file's scenes as they are (a book can be set anywhere)
+    for lk, locus in json.loads((DATA / "russian" / "loci.json").read_text(encoding="utf-8")).items():
+        rooms = station_rooms.load("russian")
+        for st in locus["stations"]:
+            for part, scene in [("", st["scene"])] + [("-" + r["zoom"], r["scene"]) for r in rooms[st["id"]]]:
+                pid = f"russian-{st['id']}{part}"
+                items.append({"id": pid, "palace": "russian", "kind": "station room" if part else "station", "locus": lk,
+                              "title": st["name"] + (f" · {part[1:]}" if part else ""), "prompt": fit(scene), "seed": seed(pid)})
     items.extend(nature_walk.prompts(seed))
     return {"about": "Picture prompts for the paint app (tools/paint/paint.py), made by tools/paint/make_prompts.py "
                      "from loci.json, pook.json, words.json and station_scenes.json plus the shared nature walk. Edit in the app; this file is regenerated.",

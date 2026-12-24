@@ -1,0 +1,1992 @@
+{
+ "about": "The Russian Mind's own loci: stations built on books. Stories, scenes and word lists are our own; no text from the books. Master file, edit here.",
+ "loci": [
+  {
+   "id": "bookshelf",
+   "ru": "Книжная полка",
+   "en": "The Bookshelf",
+   "symbol": "📚",
+   "stations": [
+    {
+     "id": "roadside",
+     "ru": "Пикник на обочине",
+     "en": "Roadside Picnic",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "Когда-то здесь остановились гости с далёких звёзд и сразу уехали. После них остались странные вещи и опасная пустая земля. По ночам туда ходят люди, которым нужны деньги, надежда или чудо.",
+     "story_en": "Once, guests from distant stars stopped here and left at once. They left behind strange things and a dangerous empty land. At night people go there who need money, hope or a miracle.",
+     "main": "a checked picnic blanket and a basket left on the grass beside an empty country road at sunset",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "пустырь",
+         "en": "wasteland"
+        },
+        {
+         "ru": "заброшенный",
+         "en": "abandoned"
+        }
+       ],
+       "scene": "an abandoned factory town overgrown with grass, seen from above, rusty roofs, a long fence"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "граница",
+         "en": "border"
+        },
+        {
+         "ru": "пропуск",
+         "en": "pass, permit"
+        }
+       ],
+       "scene": "a striped road barrier and a small guard booth in the fog at dawn"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "гайка",
+         "en": "nut (for a bolt)"
+        },
+        {
+         "ru": "осторожность",
+         "en": "caution"
+        }
+       ],
+       "scene": "a man's hand throwing a metal nut with a white ribbon over tall grass"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "ужин",
+         "en": "supper"
+        },
+        {
+         "ru": "забота",
+         "en": "care"
+        }
+       ],
+       "scene": "a mother, a father and a small daughter eating soup at a kitchen table under a warm lamp"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "находка",
+         "en": "find, discovery"
+        },
+        {
+         "ru": "загадка",
+         "en": "riddle, mystery"
+        }
+       ],
+       "scene": "close view of an old leather bag with a strange blue shining glass thing inside"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "паутина",
+         "en": "cobweb"
+        },
+        {
+         "ru": "опасность",
+         "en": "danger"
+        }
+       ],
+       "scene": "a silver cobweb on a broken wooden fence, grey morning, nobody around"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "совесть",
+         "en": "conscience"
+        },
+        {
+         "ru": "желание",
+         "en": "wish"
+        }
+       ],
+       "scene": "a man sitting on the edge of a quarry at sunrise, a big golden ball far below"
+      }
+     ]
+    },
+    {
+     "id": "god",
+     "ru": "Трудно быть богом",
+     "en": "Hard to Be a God",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "На далёкой планете ещё идут Средние века. Среди рыцарей и монахов тайно живёт человек с Земли. Он всё видит, но ему нельзя вмешиваться, и это самое трудное.",
+     "story_en": "On a distant planet it is still the Middle Ages. Among knights and monks a person from Earth lives in secret. They see everything but must not interfere, and that is the hardest part.",
+     "main": "a medieval stone town at dusk, a lonely rider in a dark cloak on a muddy road",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "крепость",
+         "en": "fortress"
+        },
+        {
+         "ru": "черепица",
+         "en": "roof tiles"
+        }
+       ],
+       "scene": "a medieval fortress and crooked tiled roofs seen from above, smoke from chimneys"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "стража",
+         "en": "guard, watch"
+        },
+        {
+         "ru": "факел",
+         "en": "torch"
+        }
+       ],
+       "scene": "two guards in helmets by a heavy wooden town gate, burning torches"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "плащ",
+         "en": "cloak"
+        },
+        {
+         "ru": "седло",
+         "en": "saddle"
+        }
+       ],
+       "scene": "a dark horse with a leather saddle on a forest path, a rider in a long cloak"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "милосердие",
+         "en": "mercy"
+        },
+        {
+         "ru": "лекарь",
+         "en": "healer (old word)"
+        }
+       ],
+       "scene": "an old healer giving a drink to a sick boy in a poor wooden room"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "рукопись",
+         "en": "manuscript"
+        },
+        {
+         "ru": "чернила",
+         "en": "ink"
+        }
+       ],
+       "scene": "close view of an old handwritten book, a feather pen and a pot of ink"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "невежество",
+         "en": "ignorance"
+        },
+        {
+         "ru": "шёпот",
+         "en": "whisper"
+        }
+       ],
+       "scene": "two monks in grey hoods whispering in a dark stone corridor"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "терпение",
+         "en": "patience"
+        },
+        {
+         "ru": "милость",
+         "en": "grace, favour"
+        }
+       ],
+       "scene": "a man in a white shirt on a green hill with a bowl of red strawberries, a quiet town below"
+      }
+     ]
+    },
+    {
+     "id": "monday",
+     "ru": "Понедельник начинается в субботу",
+     "en": "Monday Begins on Saturday",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "Молодой программист едет на север и попадает в институт, где изучают волшебство. Там говорит щука, исчезает диван, а люди работают даже в праздник. Им просто интересно.",
+     "story_en": "A young programmer travels north and ends up in an institute where magic is studied. There a pike talks, a sofa disappears, and people work even on a holiday. They are simply curious.",
+     "main": "an old wooden house on chicken legs beside a modern research institute, snow, night, lit windows",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "учреждение",
+         "en": "institution"
+        },
+        {
+         "ru": "сугроб",
+         "en": "snowdrift"
+        }
+       ],
+       "scene": "a big institute building in deep snow seen from above at night, one window lit"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "вывеска",
+         "en": "signboard"
+        },
+        {
+         "ru": "посетитель",
+         "en": "visitor"
+        }
+       ],
+       "scene": "a young man with a backpack at an old wooden gate under a big oak tree"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "коридор",
+         "en": "corridor"
+        },
+        {
+         "ru": "заклинание",
+         "en": "spell"
+        }
+       ],
+       "scene": "a long corridor with many doors, coloured light and sparks under one door"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "любопытство",
+         "en": "curiosity"
+        },
+        {
+         "ru": "сотрудник",
+         "en": "colleague, staff member"
+        }
+       ],
+       "scene": "young scientists in white coats laughing around a table with a steaming flask"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "щука",
+         "en": "pike (fish)"
+        },
+        {
+         "ru": "колодец",
+         "en": "well"
+        }
+       ],
+       "scene": "a big green pike looking out of a wooden bucket on the edge of a well"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "попугай",
+         "en": "parrot"
+        },
+        {
+         "ru": "повторять",
+         "en": "to repeat"
+        }
+       ],
+       "scene": "a small green parrot with an open beak on a laboratory table"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "праздник",
+         "en": "holiday"
+        },
+        {
+         "ru": "увлечение",
+         "en": "passion, enthusiasm"
+        }
+       ],
+       "scene": "friends in winter coats by a decorated fir tree in the snow, a clock tower at midnight"
+      }
+     ]
+    },
+    {
+     "id": "doomed",
+     "ru": "Град обреченный",
+     "en": "The Doomed City",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "В этом городе живут люди из разных стран и разных лет. Солнце там включают утром и выключают вечером. Никто не знает, зачем они здесь; им сказали только одно слово: «эксперимент».",
+     "story_en": "In this city live people from different countries and different years. The sun there is switched on in the morning and off in the evening. Nobody knows why they are here; they were told only one word: \"experiment\".",
+     "main": "a long narrow city between a huge yellow wall and a blue abyss, bright round sun like a lamp",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "пропасть",
+         "en": "abyss",
+         "say": "про́пасть"
+        },
+        {
+         "ru": "стена",
+         "en": "wall"
+        }
+       ],
+       "scene": "a city on a narrow ledge seen from above, a giant wall on one side, empty blue air on the other"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "выключатель",
+         "en": "light switch"
+        },
+        {
+         "ru": "рассвет",
+         "en": "dawn"
+        }
+       ],
+       "scene": "a hand on a big old light switch, a bright sun shining in the window"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "мусор",
+         "en": "rubbish"
+        },
+        {
+         "ru": "грузовик",
+         "en": "lorry"
+        }
+       ],
+       "scene": "an old lorry full of rubbish bins on an empty street at dawn"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "наставник",
+         "en": "mentor"
+        },
+        {
+         "ru": "сомнение",
+         "en": "doubt"
+        }
+       ],
+       "scene": "a young worker and an old man in a coat talking on a park bench under a street lamp"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "печатная машинка",
+         "en": "typewriter",
+         "say": "печа́тная маши́нка"
+        },
+        {
+         "ru": "должность",
+         "en": "post, position"
+        }
+       ],
+       "scene": "close view of an old black typewriter and piles of paper on a desk"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "стая",
+         "en": "pack, flock"
+        },
+        {
+         "ru": "переполох",
+         "en": "commotion"
+        }
+       ],
+       "scene": "a group of baboons sitting on a city street, surprised people at the windows"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "пустыня",
+         "en": "desert"
+        },
+        {
+         "ru": "смысл",
+         "en": "meaning, sense"
+        }
+       ],
+       "scene": "a small group of travellers walking through a desert toward a white temple"
+      }
+     ]
+    },
+    {
+     "id": "swans",
+     "ru": "Хромая судьба и Гадкие лебеди",
+     "en": "Lame Fate and Ugly Swans",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "Писатель прячет в папке свою главную рукопись. В ней город, где дождь идёт уже много лет. Дети этого города умнее взрослых, и взрослые начинают бояться будущего.",
+     "story_en": "A writer hides his most important manuscript in a folder. In it is a city where it has rained for many years. The children of that city are wiser than the adults, and the adults begin to fear the future.",
+     "main": "a grey town street in heavy rain, wet stones, one yellow lamp, a man with an umbrella",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "ливень",
+         "en": "downpour"
+        },
+        {
+         "ru": "туман",
+         "en": "fog"
+        }
+       ],
+       "scene": "wet roofs of an old town in heavy rain and fog, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "лечебница",
+         "en": "clinic, sanatorium"
+        },
+        {
+         "ru": "ограда",
+         "en": "fence, railing"
+        }
+       ],
+       "scene": "an iron gate of an old hospital in a park, thick fog behind it"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "лужа",
+         "en": "puddle"
+        },
+        {
+         "ru": "сапог",
+         "en": "boot"
+        }
+       ],
+       "scene": "a child's rubber boots stepping through a big puddle"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "поколение",
+         "en": "generation"
+        },
+        {
+         "ru": "отец",
+         "en": "father"
+        }
+       ],
+       "scene": "a father in a wet coat and his daughter talking across a table"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "папка",
+         "en": "folder"
+        },
+        {
+         "ru": "черновик",
+         "en": "rough draft"
+        }
+       ],
+       "scene": "close view of a blue folder tied with a ribbon, white papers, a cup of tea"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "вопрос",
+         "en": "question"
+        },
+        {
+         "ru": "молчание",
+         "en": "silence, keeping silent"
+        }
+       ],
+       "scene": "a hall full of serious schoolchildren looking at a writer on the stage"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "будущее",
+         "en": "the future"
+        },
+        {
+         "ru": "прояснение",
+         "en": "clearing up (weather)"
+        }
+       ],
+       "scene": "children walking in a green field after the rain, bright sun, clear blue sky"
+      }
+     ]
+    },
+    {
+     "id": "billion",
+     "ru": "За миллиард лет до конца света",
+     "en": "Definitely Maybe",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "Жарким летом учёный почти закончил важную работу. Вдруг ему начинают мешать: телефон, гости, странные подарки. Друзья сравнивают свои истории и понимают, что это не случайность.",
+     "story_en": "One hot summer a scientist has almost finished an important work. Suddenly things get in the way: the telephone, guests, strange gifts. The friends compare their stories and see that it is not chance.",
+     "main": "a tired man at a desk full of papers by an open window, hot summer evening in a big city",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "зной",
+         "en": "scorching heat"
+        },
+        {
+         "ru": "двор",
+         "en": "courtyard"
+        }
+       ],
+       "scene": "a courtyard between tall city houses on a hot day seen from above, one tree"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "посылка",
+         "en": "parcel"
+        },
+        {
+         "ru": "курьер",
+         "en": "courier"
+        }
+       ],
+       "scene": "a courier with a big box of food at the door of a flat"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "лестница",
+         "en": "stairs"
+        },
+        {
+         "ru": "сосед",
+         "en": "neighbour"
+        }
+       ],
+       "scene": "a man in slippers going up the stairs to his neighbour's door"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "кофе",
+         "en": "coffee"
+        },
+        {
+         "ru": "беседа",
+         "en": "conversation"
+        }
+       ],
+       "scene": "three friends drinking coffee in a small kitchen at night"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "телеграмма",
+         "en": "telegram"
+        },
+        {
+         "ru": "уравнение",
+         "en": "equation"
+        }
+       ],
+       "scene": "close view of paper with mathematical curves, a telegram and a pencil"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "звонок",
+         "en": "ring, phone call"
+        },
+        {
+         "ru": "помеха",
+         "en": "hindrance"
+        }
+       ],
+       "scene": "an old black telephone ringing on a table, a man covering his ears"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "упорство",
+         "en": "persistence"
+        },
+        {
+         "ru": "вселенная",
+         "en": "universe"
+        }
+       ],
+       "scene": "a man on a balcony looking up at a sky full of stars"
+      }
+     ]
+    },
+    {
+     "id": "inn",
+     "ru": "Отель «У погибшего альпиниста»",
+     "en": "The Dead Mountaineer's Inn",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "Инспектор едет в горы, чтобы кататься на лыжах и отдыхать. Лавина закрывает единственную дорогу. В маленьком отеле остаются странные гости, большая собака и слишком много вопросов.",
+     "story_en": "An inspector goes to the mountains to ski and rest. An avalanche closes the only road. In the small hotel there remain strange guests, a big dog and too many questions.",
+     "main": "a small lonely hotel in a snowy mountain valley at night, warm yellow windows",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "лавина",
+         "en": "avalanche"
+        },
+        {
+         "ru": "ущелье",
+         "en": "gorge"
+        }
+       ],
+       "scene": "an avalanche rushing down a mountain into a narrow snowy valley, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "хозяин",
+         "en": "host, owner"
+        },
+        {
+         "ru": "постоялец",
+         "en": "hotel guest"
+        }
+       ],
+       "scene": "a kind hotel owner opening a wooden door to a guest with skis, snow outside"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "лыжня",
+         "en": "ski track"
+        },
+        {
+         "ru": "склон",
+         "en": "slope"
+        }
+       ],
+       "scene": "one skier going down a wide white slope in bright sun"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "камин",
+         "en": "fireplace"
+        },
+        {
+         "ru": "уют",
+         "en": "cosiness"
+        }
+       ],
+       "scene": "a big saint bernard dog sleeping by a fireplace, soft chairs"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "чемодан",
+         "en": "suitcase"
+        },
+        {
+         "ru": "улика",
+         "en": "clue, evidence"
+        }
+       ],
+       "scene": "close view of an old brown suitcase on a wooden floor, wet footprints beside it"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "сквозняк",
+         "en": "draught"
+        },
+        {
+         "ru": "шаги",
+         "en": "footsteps",
+         "say": "шаги́"
+        }
+       ],
+       "scene": "a dark hotel corridor with one open door and a moving curtain"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "доверие",
+         "en": "trust"
+        },
+        {
+         "ru": "перемирие",
+         "en": "truce"
+        }
+       ],
+       "scene": "two people shaking hands on a snowy roof at sunrise, mountains behind"
+      }
+     ]
+    },
+    {
+     "id": "troika",
+     "ru": "Сказка о Тройке",
+     "en": "Tale of the Troika",
+     "author": "Arkady and Boris Strugatsky",
+     "story_ru": "Лифт поднимает двух друзей на этаж, куда раньше никто не доезжал. Там комиссия с большой печатью решает судьбу чудес. Чудеса ждут в очереди и надеются, что их поймут.",
+     "story_en": "A lift takes two friends to a floor nobody could reach before. There a commission with a big stamp decides the fate of wonders. The wonders wait in a queue and hope to be understood.",
+     "main": "a long table with a green cloth, four serious officials, a huge round stamp, strange creatures waiting in a line",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "лифт",
+         "en": "lift"
+        },
+        {
+         "ru": "этаж",
+         "en": "floor, storey"
+        }
+       ],
+       "scene": "a very tall building in the clouds seen from above, one glowing lift going up"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "очередь",
+         "en": "queue"
+        },
+        {
+         "ru": "справка",
+         "en": "certificate"
+        }
+       ],
+       "scene": "a queue at an office door, people and a small friendly monster holding papers"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "холм",
+         "en": "hill"
+        },
+        {
+         "ru": "болото",
+         "en": "swamp"
+        }
+       ],
+       "scene": "two friends walking on a green hill above a misty swamp"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "чудо",
+         "en": "miracle"
+        },
+        {
+         "ru": "понимание",
+         "en": "understanding"
+        }
+       ],
+       "scene": "a young man gently shaking hands with a small shy furry creature"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "печать",
+         "en": "stamp, seal"
+        },
+        {
+         "ru": "заявление",
+         "en": "application"
+        }
+       ],
+       "scene": "close view of a big wooden round stamp on a pile of papers"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "заседание",
+         "en": "meeting, session"
+        },
+        {
+         "ru": "чиновник",
+         "en": "official"
+        }
+       ],
+       "scene": "tired officials at a long table, one of them asleep, a glass water jug"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "справедливость",
+         "en": "justice, fairness"
+        },
+        {
+         "ru": "свобода",
+         "en": "freedom"
+        }
+       ],
+       "scene": "a big winged creature flying away over the hills at sunset, two friends waving"
+      }
+     ]
+    },
+    {
+     "id": "homer",
+     "ru": "Тайна Гомера",
+     "en": "The Secret of Homer",
+     "author": "A. Poleshchuk",
+     "story_ru": "Учитель рассказывает школьникам о древнем поэте. Ребята строят машину времени и едут его искать. На берегу моря сидит слепой старик и помнит всё.",
+     "story_en": "A teacher tells schoolchildren about an ancient poet. The young people build a time machine and go to look for him. By the sea sits a blind old man who remembers everything.",
+     "main": "an old blind poet with a grey beard sitting on a rock above a blue sea, a small island far away",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "побережье",
+         "en": "coast"
+        },
+        {
+         "ru": "скала",
+         "en": "cliff, rock"
+        }
+       ],
+       "scene": "a rocky Greek coast with olive trees seen from above, blue sea"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "изобретение",
+         "en": "invention"
+        },
+        {
+         "ru": "рычаг",
+         "en": "lever"
+        }
+       ],
+       "scene": "a teenage boy at a strange shiny machine by the window of a school laboratory"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "роща",
+         "en": "grove"
+        },
+        {
+         "ru": "пастух",
+         "en": "shepherd"
+        }
+       ],
+       "scene": "a shepherd with goats on a stony road between green olive trees"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "сыр",
+         "en": "cheese"
+        },
+        {
+         "ru": "щедрость",
+         "en": "generosity"
+        }
+       ],
+       "scene": "a boy giving bread and cheese to an old man in a grey cloak"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "струна",
+         "en": "string"
+        },
+        {
+         "ru": "ладонь",
+         "en": "palm of the hand"
+        }
+       ],
+       "scene": "close view of an old hand on the strings of a wooden lyre"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "древность",
+         "en": "antiquity"
+        },
+        {
+         "ru": "предание",
+         "en": "legend, tradition"
+        }
+       ],
+       "scene": "a teacher telling a story to pupils in a warm classroom, an old Greek vase on the table"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "память",
+         "en": "memory"
+        },
+        {
+         "ru": "возвращение",
+         "en": "return"
+        }
+       ],
+       "scene": "an old man and a boy walking together on a path above the sea at sunrise"
+      }
+     ]
+    }
+   ],
+   "about": "Nine stations for science-fiction books by the Strugatsky brothers and A. Poleshchuk. Our own short retellings; no text from the books."
+  },
+  {
+   "id": "chekhov",
+   "ru": "Чеховский сад",
+   "en": "Chekhov's Garden",
+   "symbol": "🌸",
+   "stations": [
+    {
+     "id": "student",
+     "ru": "Студент",
+     "en": "The Student",
+     "author": "Anton Chekhov",
+     "story_ru": "Холодным весенним вечером студент греется у костра и рассказывает двум женщинам старую историю. Они плачут, и он понимает: прошлое связано с настоящим. Ему становится радостно.",
+     "story_en": "On a cold spring evening a student warms himself at a fire and tells two women an old story. They weep, and he understands that the past is tied to the present. He becomes glad.",
+     "main": "a young man in a long coat and two peasant women by a bright fire, dark field, cold spring evening",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "сумерки",
+         "en": "dusk"
+        },
+        {
+         "ru": "равнина",
+         "en": "plain"
+        }
+       ],
+       "scene": "a dark plain with one small fire far away, river, evening sky, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "огород",
+         "en": "vegetable garden"
+        },
+        {
+         "ru": "вдова",
+         "en": "widow"
+        }
+       ],
+       "scene": "two women in headscarves by a wooden gate of a vegetable garden at dusk"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "холод",
+         "en": "cold"
+        },
+        {
+         "ru": "тропинка",
+         "en": "footpath"
+        }
+       ],
+       "scene": "a student walking alone on a wet path through a meadow, cold wind, bare trees"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "костёр",
+         "en": "bonfire"
+        },
+        {
+         "ru": "сочувствие",
+         "en": "sympathy"
+        }
+       ],
+       "scene": "an old woman wiping her tears by a fire, a young man speaking softly"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "цепь",
+         "en": "chain"
+        },
+        {
+         "ru": "звено",
+         "en": "link"
+        }
+       ],
+       "scene": "close view of an old iron chain lying on dark wood, one link shining"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "рассказ",
+         "en": "story, tale"
+        },
+        {
+         "ru": "слеза",
+         "en": "tear"
+        }
+       ],
+       "scene": "two women listening by the fire, warm light on their faces"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "радость",
+         "en": "joy"
+        },
+        {
+         "ru": "правда",
+         "en": "truth"
+        }
+       ],
+       "scene": "a young man on a hill looking at his village, a thin red sunset"
+      }
+     ]
+    },
+    {
+     "id": "monk",
+     "ru": "Чёрный монах",
+     "en": "The Black Monk",
+     "author": "Anton Chekhov",
+     "story_ru": "Учёный приезжает отдохнуть в дом с огромным садом. Ему кажется, что он видит чёрного монаха, и он очень счастлив. Но счастье без покоя длится недолго.",
+     "story_en": "A scholar comes to rest at a house with a huge garden. It seems to them that they see a black monk, and they are very happy. But happiness without calm does not last long.",
+     "main": "a tall pale monk in black floating over a rye field at sunset, a man watching",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "усадьба",
+         "en": "country estate"
+        },
+        {
+         "ru": "оранжерея",
+         "en": "hothouse"
+        }
+       ],
+       "scene": "a big country house with a huge flower garden and a glass hothouse, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "садовник",
+         "en": "gardener"
+        },
+        {
+         "ru": "калитка",
+         "en": "garden gate"
+        }
+       ],
+       "scene": "an old gardener with a straw hat opening a small garden gate"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "рожь",
+         "en": "rye"
+        },
+        {
+         "ru": "вихрь",
+         "en": "whirlwind"
+        }
+       ],
+       "scene": "a narrow path through tall rye, a dark whirlwind far away"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "приёмный",
+         "en": "adopted, foster"
+        },
+        {
+         "ru": "воспитание",
+         "en": "upbringing"
+        }
+       ],
+       "scene": "an old man, his daughter and a young guest drinking tea on a terrace"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "лепесток",
+         "en": "petal"
+        },
+        {
+         "ru": "роса",
+         "en": "dew"
+        }
+       ],
+       "scene": "close view of a white flower with drops of dew"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "скрипка",
+         "en": "violin"
+        },
+        {
+         "ru": "романс",
+         "en": "art song"
+        }
+       ],
+       "scene": "a young woman playing the violin by an open window at night, garden outside"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "покой",
+         "en": "calm, rest"
+        },
+        {
+         "ru": "мираж",
+         "en": "mirage"
+        }
+       ],
+       "scene": "a man on a balcony above a quiet blue bay in moonlight"
+      }
+     ]
+    },
+    {
+     "id": "ward",
+     "ru": "Палата № 6",
+     "en": "Ward No. 6",
+     "author": "Anton Chekhov",
+     "story_ru": "В маленьком городе врач много читает и мало делает. Он говорит, что боль можно не замечать. Потом он сам узнаёт, что чувствуют те, кто заперт.",
+     "story_en": "In a small town a doctor reads much and does little. The doctor says pain need not be noticed. Then the doctor learns what those who are locked in feel.",
+     "main": "an old one-storey hospital in a yard full of tall grass, grey fence, evening",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "больница",
+         "en": "hospital"
+        },
+        {
+         "ru": "крапива",
+         "en": "nettle"
+        }
+       ],
+       "scene": "a small old hospital with a rusty roof in tall nettles, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "сторож",
+         "en": "watchman"
+        },
+        {
+         "ru": "связка",
+         "en": "bunch (of keys)"
+        }
+       ],
+       "scene": "an old watchman with a bunch of keys by a heavy door"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "обязанность",
+         "en": "duty"
+        },
+        {
+         "ru": "равнодушие",
+         "en": "indifference"
+        }
+       ],
+       "scene": "a tired doctor in a coat walking past a long row of waiting people"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "собеседник",
+         "en": "person one talks with"
+        },
+        {
+         "ru": "сострадание",
+         "en": "compassion"
+        }
+       ],
+       "scene": "two men sitting on a simple bed and talking, a small window behind them"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "решётка",
+         "en": "bars, grating"
+        },
+        {
+         "ru": "подоконник",
+         "en": "window sill"
+        }
+       ],
+       "scene": "close view of a window with iron bars, a geranium on the sill"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "боль",
+         "en": "pain"
+        },
+        {
+         "ru": "жалоба",
+         "en": "complaint"
+        }
+       ],
+       "scene": "a worried man at a window listening, night, a lamp"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "достоинство",
+         "en": "dignity"
+        },
+        {
+         "ru": "освобождение",
+         "en": "liberation"
+        }
+       ],
+       "scene": "an open door full of morning light, people walking out into a green yard"
+      }
+     ]
+    },
+    {
+     "id": "grasshopper",
+     "ru": "Попрыгунья",
+     "en": "The Grasshopper",
+     "author": "Anton Chekhov",
+     "story_ru": "Она ищет великих людей среди художников и музыкантов. Рядом тихо работает муж, простой врач. Слишком поздно она видит, кто был по-настоящему велик.",
+     "story_en": "She looks for great people among artists and musicians. Beside her a husband, a plain doctor, quietly works. Too late she sees who was truly great.",
+     "main": "a lively drawing room full of artists, a quiet doctor standing at the door with a tray",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "пароход",
+         "en": "steamer"
+        },
+        {
+         "ru": "плёс",
+         "en": "river reach"
+        }
+       ],
+       "scene": "a white steamer on the wide Volga on a moonlit night, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "гостиная",
+         "en": "drawing room"
+        },
+        {
+         "ru": "знаменитость",
+         "en": "celebrity"
+        }
+       ],
+       "scene": "elegant guests at the door of a room full of paintings and umbrellas"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "мольберт",
+         "en": "easel"
+        },
+        {
+         "ru": "этюд",
+         "en": "study, sketch"
+        }
+       ],
+       "scene": "a woman painting at an easel on a river bank"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "скромность",
+         "en": "modesty"
+        },
+        {
+         "ru": "преданность",
+         "en": "devotion"
+        }
+       ],
+       "scene": "a quiet doctor working at a desk late at night, a cup of tea beside him"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "кисть",
+         "en": "brush"
+        },
+        {
+         "ru": "краска",
+         "en": "paint"
+        }
+       ],
+       "scene": "close view of brushes, tubes of paint and a colourful palette"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "аплодисменты",
+         "en": "applause"
+        },
+        {
+         "ru": "тщеславие",
+         "en": "vanity"
+        }
+       ],
+       "scene": "a singer by a piano, guests clapping"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "раскаяние",
+         "en": "remorse"
+        },
+        {
+         "ru": "ценность",
+         "en": "value"
+        }
+       ],
+       "scene": "a woman alone at a window at dawn, a doctor's bag on a chair"
+      }
+     ]
+    },
+    {
+     "id": "ariadna",
+     "ru": "Ариадна",
+     "en": "Ariadne",
+     "author": "Anton Chekhov",
+     "story_ru": "На пароходе один пассажир рассказывает другому историю своей любви. Он думал, что любит человека, а любил мечту. Море слушает и молчит.",
+     "story_en": "On a steamer one passenger tells another the story of their love. They thought they loved a person, but they loved a dream. The sea listens and is silent.",
+     "main": "two travellers talking on the deck of an old steamer at night, stars, dark sea",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "палуба",
+         "en": "deck"
+        },
+        {
+         "ru": "пролив",
+         "en": "strait"
+        }
+       ],
+       "scene": "an old steamship on a blue sea seen from above, white foam behind it"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "пристань",
+         "en": "pier"
+        },
+        {
+         "ru": "багаж",
+         "en": "luggage"
+        }
+       ],
+       "scene": "travellers with trunks and hats on a sunny pier"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "набережная",
+         "en": "embankment, seafront"
+        },
+        {
+         "ru": "пальма",
+         "en": "palm tree"
+        }
+       ],
+       "scene": "a man and a woman walking by the sea under palm trees"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "доверчивость",
+         "en": "trustfulness"
+        },
+        {
+         "ru": "влюблённость",
+         "en": "being in love"
+        }
+       ],
+       "scene": "a young man giving flowers to a lady in a garden"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "кружево",
+         "en": "lace"
+        },
+        {
+         "ru": "веер",
+         "en": "fan"
+        }
+       ],
+       "scene": "close view of a lace fan and a pearl on a small table"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "признание",
+         "en": "confession"
+        },
+        {
+         "ru": "волна",
+         "en": "wave"
+        }
+       ],
+       "scene": "two men by the ship's rail, waves, moonlight"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "равенство",
+         "en": "equality"
+        },
+        {
+         "ru": "уважение",
+         "en": "respect"
+        }
+       ],
+       "scene": "a man and a woman reading together at one table, open window, sea"
+      }
+     ]
+    },
+    {
+     "id": "murder",
+     "ru": "Убийство",
+     "en": "The Murder",
+     "author": "Anton Chekhov",
+     "story_ru": "Два брата спорят о вере, и спор становится страшнее, чем они хотели. Потом один из них долго живёт далеко от дома, на острове. Там он учится простому: любить людей.",
+     "story_en": "Two brothers argue about faith, and the argument becomes more terrible than they wanted. Then one of them lives for a long time far from home, on an island. There they learn a simple thing: to love people.",
+     "main": "a lonely roadside inn by a railway in a snowstorm, one yellow window",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "метель",
+         "en": "snowstorm"
+        },
+        {
+         "ru": "станция",
+         "en": "station"
+        }
+       ],
+       "scene": "a small railway station in a snowstorm seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "трактир",
+         "en": "inn (old word)"
+        },
+        {
+         "ru": "путник",
+         "en": "traveller"
+        }
+       ],
+       "scene": "a traveller covered in snow at the door of a wooden roadside inn"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "рельсы",
+         "en": "rails",
+         "say": "ре́льсы"
+        },
+        {
+         "ru": "одиночество",
+         "en": "loneliness"
+        }
+       ],
+       "scene": "a man walking along snowy railway tracks at night with a lantern"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "вера",
+         "en": "faith"
+        },
+        {
+         "ru": "спор",
+         "en": "argument"
+        }
+       ],
+       "scene": "two brothers at a table with one candle, looking away from each other"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "лампада",
+         "en": "icon lamp"
+        },
+        {
+         "ru": "свеча",
+         "en": "candle"
+        }
+       ],
+       "scene": "close view of a small red glass lamp and a candle in a dark corner"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "пение",
+         "en": "singing"
+        },
+        {
+         "ru": "хор",
+         "en": "choir"
+        }
+       ],
+       "scene": "villagers singing together in a small wooden church, candles"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "покаяние",
+         "en": "repentance"
+        },
+        {
+         "ru": "прощение",
+         "en": "forgiveness"
+        }
+       ],
+       "scene": "a man on a sea shore looking home over the water, morning light"
+      }
+     ]
+    },
+    {
+     "id": "kingdom",
+     "ru": "Бабье царство",
+     "en": "A Woman's Kingdom",
+     "author": "Anton Chekhov",
+     "story_ru": "Молодая женщина получила в наследство завод и тысячу рабочих. В праздник к ней идут гости и просители. Дом полон людей, а она чувствует себя одна.",
+     "story_en": "A young woman has inherited a factory and a thousand workers. On the holiday guests and people asking for help come to her. The house is full, yet she feels alone.",
+     "main": "a young woman in a fine dress at the top of a staircase, a Christmas tree, many guests below",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "завод",
+         "en": "factory, works"
+        },
+        {
+         "ru": "труба",
+         "en": "chimney, pipe"
+        }
+       ],
+       "scene": "a big brick factory with smoking chimneys in the snow, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "поздравление",
+         "en": "congratulation, greeting"
+        },
+        {
+         "ru": "наследство",
+         "en": "inheritance"
+        }
+       ],
+       "scene": "guests with gifts at the door of a rich house, snow"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "цех",
+         "en": "workshop, shop floor"
+        },
+        {
+         "ru": "рабочий",
+         "en": "worker"
+        }
+       ],
+       "scene": "a woman walking past big machines and workers in a factory"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "кухня",
+         "en": "kitchen"
+        },
+        {
+         "ru": "сватовство",
+         "en": "matchmaking"
+        }
+       ],
+       "scene": "women laughing at a kitchen table with a samovar and pies"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "кошелёк",
+         "en": "purse"
+        },
+        {
+         "ru": "милостыня",
+         "en": "alms"
+        }
+       ],
+       "scene": "close view of an old purse, a few banknotes and a letter on a table"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "просьба",
+         "en": "request"
+        },
+        {
+         "ru": "смущение",
+         "en": "embarrassment"
+        }
+       ],
+       "scene": "a poor man with his hat in his hands before a young woman"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "благополучие",
+         "en": "well-being"
+        },
+        {
+         "ru": "взаимность",
+         "en": "mutual feeling"
+        }
+       ],
+       "scene": "a woman and a worker talking kindly by a snowy window"
+      }
+     ]
+    },
+    {
+     "id": "volodyas",
+     "ru": "Володя большой и Володя маленький",
+     "en": "The Two Volodyas",
+     "author": "Anton Chekhov",
+     "story_ru": "Зимней ночью компания мчится на тройке за город. Молодой жене то весело, то страшно. В монастыре звонит колокол, и ей хочется другой жизни.",
+     "story_en": "On a winter night a party races out of town in a troika. The young wife is now merry, now afraid. A bell rings in the convent, and she wants another life.",
+     "main": "a sleigh with three horses racing through a snowy forest at night, laughing people in fur coats",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "упряжка",
+         "en": "team of horses"
+        },
+        {
+         "ru": "просека",
+         "en": "forest clearing"
+        }
+       ],
+       "scene": "a three-horse sleigh on a white road through dark fir trees, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "монастырь",
+         "en": "monastery, convent"
+        },
+        {
+         "ru": "ворота",
+         "en": "gates"
+        }
+       ],
+       "scene": "white convent gates in the snow at night, a small lamp"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "полозья",
+         "en": "sleigh runners",
+         "say": "поло́зья"
+        },
+        {
+         "ru": "иней",
+         "en": "hoarfrost"
+        }
+       ],
+       "scene": "sleigh tracks in deep snow, trees white with frost"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "подруга",
+         "en": "(woman) friend"
+        },
+        {
+         "ru": "утешение",
+         "en": "comfort"
+        }
+       ],
+       "scene": "a young nun holding the hands of a crying woman in a fur coat"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "бубенец",
+         "en": "small bell"
+        },
+        {
+         "ru": "узда",
+         "en": "bridle"
+        }
+       ],
+       "scene": "close view of a horse's bridle with small brass bells"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "колокол",
+         "en": "bell"
+        },
+        {
+         "ru": "полночь",
+         "en": "midnight"
+        }
+       ],
+       "scene": "a big church bell in a white tower on a starry winter night"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "искренность",
+         "en": "sincerity"
+        },
+        {
+         "ru": "перемена",
+         "en": "change"
+        }
+       ],
+       "scene": "a woman without a hat standing in fresh snow at sunrise, calm face"
+      }
+     ]
+    },
+    {
+     "id": "years",
+     "ru": "Три года",
+     "en": "Three Years",
+     "author": "Anton Chekhov",
+     "story_ru": "Он любит, а она ещё нет. Проходят три года: свадьба, болезнь, склад, дети, старый зонтик. Любовь приходит тихо, когда её уже не ждут.",
+     "story_en": "He loves, and she does not yet. Three years pass: a wedding, an illness, a warehouse, children, an old parasol. Love comes quietly when nobody is waiting for it any more.",
+     "main": "a man under an old parasol by moonlight, smiling, a small town street",
+     "rooms": [
+      {
+       "zoom": "eagle",
+       "words": [
+        {
+         "ru": "переулок",
+         "en": "lane"
+        },
+        {
+         "ru": "купец",
+         "en": "merchant"
+        }
+       ],
+       "scene": "an old Moscow merchant quarter with small lanes and churches, seen from above"
+      },
+      {
+       "zoom": "gate",
+       "words": [
+        {
+         "ru": "свадьба",
+         "en": "wedding"
+        },
+        {
+         "ru": "жених",
+         "en": "bridegroom"
+        }
+       ],
+       "scene": "a bride and groom at the door of a white church, spring"
+      },
+      {
+       "zoom": "path",
+       "words": [
+        {
+         "ru": "склад",
+         "en": "warehouse"
+        },
+        {
+         "ru": "приказчик",
+         "en": "shop assistant (old word)"
+        }
+       ],
+       "scene": "clerks carrying boxes through a dark warehouse"
+      },
+      {
+       "zoom": "heart",
+       "words": [
+        {
+         "ru": "супруги",
+         "en": "married couple",
+         "say": "супру́ги"
+        },
+        {
+         "ru": "забвение",
+         "en": "oblivion, forgetting"
+        }
+       ],
+       "scene": "a husband and wife in one room looking out of two different windows"
+      },
+      {
+       "zoom": "close",
+       "words": [
+        {
+         "ru": "зонтик",
+         "en": "parasol"
+        },
+        {
+         "ru": "воспоминание",
+         "en": "memory, recollection"
+        }
+       ],
+       "scene": "close view of an old lace parasol on a wooden chair"
+      },
+      {
+       "zoom": "listen",
+       "words": [
+        {
+         "ru": "пейзаж",
+         "en": "landscape"
+        },
+        {
+         "ru": "тишина",
+         "en": "quiet"
+        }
+       ],
+       "scene": "a woman standing in front of a painting of an evening field in a gallery"
+      },
+      {
+       "zoom": "lookout",
+       "words": [
+        {
+         "ru": "привязанность",
+         "en": "attachment"
+        },
+        {
+         "ru": "взросление",
+         "en": "growing up",
+         "say": "взросле́ние"
+        }
+       ],
+       "scene": "a woman in a light dress on a garden terrace at sunrise, a man walking toward her"
+      }
+     ]
+    }
+   ],
+   "about": "Nine stations for Chekhov's stories. Our own short retellings, each ending on a peace word."
+  }
+ ]
+}

@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 EX = ROOT / "explorer"
 ART = ROOT / "tools" / "artifact"
 PACK_BYTES = 1_500_000
+MARGIN = 8 * 2**20         # keep this far under LIMIT
 LIMIT = 256 * 2**20          # the most one artifact version may hold (server said so on 2026-12-22)
 KBPS = 16                    # clips are 24 kbps in the repo; 16 kbps mono keeps all 39,000 under LIMIT
 JPEG_Q = 72                  # pictures re-saved at this quality (about half the size, same 512 px)
@@ -100,14 +101,110 @@ def news_only():
     return skip - keep
 
 
-def pack_audio(out):
-    """Concatenate every clip into <palace>-NN.mp3 bundles (MP3 frames join cleanly)."""
+def _walk_and_open():
+    s = (EX / "data.js").read_text(encoding="utf-8")
+    d = json.loads(s[s.index("{"):s.rindex("}") + 1])
+    return d["palaces"], d.get("open", {})
+
+
+def said_keys():
+    """Clip keys of every line the palaces themselves say (walks, stations, Perch rooms)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_explorer import clip_key
+    said = set()
+
+    def strings(x):
+        if isinstance(x, str):
+            said.add(clip_key(x))
+        elif isinstance(x, dict):
+            for v in x.values():
+                strings(v)
+        elif isinstance(x, list):
+            for v in x:
+                strings(v)
+    strings(_walk_and_open()[0])
+    return said
+
+
+def dictionary_rank(pid):
+    """Clip key -> sort key for a palace's open-dictionary words: the words its example sentences use
+    most come first (then shorter, then alphabetical), so a budget keeps the everyday words."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_explorer import clip_key, norm
+    o = _walk_and_open()[1].get(pid, {})
+    freq = {}
+    for x in o.get("sentences", []):
+        for t in re.findall(r"[^\W\d_]+(?:-[^\W\d_]+)*", norm(x[0])):
+            freq[t] = freq.get(t, 0) + 1
+    ex = ROOT / "app/data" / pid / "examples.json"
+    if ex.is_file():
+        for x in json.loads(ex.read_text(encoding="utf-8")).get("sentences", []):
+            for t in re.findall(r"[^\W\d_]+(?:-[^\W\d_]+)*", norm(x["t"])):
+                freq[t] = freq.get(t, 0) + 1
+    rank = {}
+    for e in o.get("entries", []):
+        w = norm(e[0])
+        rank.setdefault(clip_key(e[0]), (-freq.get(w, 0), len(w), w))
+    return rank
+
+
+def share_out(sizes, room):
+    """Water-fill: each palace gets an equal share of room; what one palace does not need goes to the rest.
+    sizes = {palace: [bytes of each extra clip, best first]}; returns {palace: how many clips fit}."""
+    left, need = room, {p: sum(v) for p, v in sizes.items()}
+    cap, open_ = {}, set(sizes)
+    while open_:
+        share = left / len(open_)
+        small = [p for p in open_ if need[p] <= share]
+        if not small:
+            for p in open_:
+                cap[p] = share
+            break
+        for p in small:
+            cap[p] = need[p]
+            left -= need[p]
+            open_.discard(p)
+    fit = {}
+    for p, v in sizes.items():
+        n, used = 0, 0
+        while n < len(v) and used + v[n] <= cap[p]:
+            used += v[n]
+            n += 1
+        fit[p] = n
+    return fit
+
+
+def pack_audio(out, room):
+    """Concatenate clips into <palace>-NN.mp3 bundles (MP3 frames join cleanly).
+
+    Every clip a palace walk, station or Perch says goes in. The other clips (mostly open-dictionary
+    words: Turkish alone has 46,000) share what is left of `room` bytes equally between the four
+    languages (owner 2026-12-23: "fit what you can and what is reasonable for each of the four
+    languages"), most-used words first. A word left out still plays with the browser's voice;
+    the PC and Streamlit apps keep every recording."""
     if not shutil.which("ffmpeg"):
         sys.exit("ffmpeg is needed to make the small clips")
     (out / "audio").mkdir(parents=True)
     packs, m = [], {}
-    skip = news_only()
+    skip, said = news_only(), said_keys()
+    chosen, extras, report = {}, {}, {}
     for pid, folder in PALACES.items():
+        files = [f for f in sorted((ROOT / folder).glob("*.mp3")) if f"{folder}/{f.name}" not in skip]
+        with ThreadPoolExecutor() as ex:
+            small = dict(zip(files, ex.map(small_clip, files)))
+        rank = dictionary_rank(pid)
+        core = [f for f in files if f.stem in said]
+        rest = sorted((f for f in files if f.stem not in said),
+                      key=lambda f: (0,) + rank[f.stem] if f.stem in rank else (1, 0, 0, f.stem))
+        chosen[pid], extras[pid] = (core, small), rest
+        room -= sum(len(small[f]) for f in core)
+    if room < 0:
+        sys.exit(f"the palace clips alone are {-room / 2**20:.1f} MiB over the budget")
+    fit = share_out({p: [len(chosen[p][1][f]) for f in extras[p]] for p in PALACES}, room)
+    for pid, folder in PALACES.items():
+        core, small = chosen[pid]
+        keep = set(core) | set(extras[pid][:fit[pid]])
+        report[pid] = (len(core), fit[pid], len(extras[pid]))
         cur, n = bytearray(), 0
 
         def flush():
@@ -117,10 +214,8 @@ def pack_audio(out):
                 (out / "audio" / name).write_bytes(bytes(cur))
                 packs.append(name)
                 cur, n = bytearray(), n + 1
-        files = [f for f in sorted((ROOT / folder).glob("*.mp3")) if f"{folder}/{f.name}" not in skip]
-        with ThreadPoolExecutor() as ex:
-            small = list(ex.map(small_clip, files))
-        for f, b in zip(files, small):
+        for f in sorted(keep):
+            b = small[f]
             if cur and len(cur) + len(b) > PACK_BYTES:
                 flush()
             m[f"{folder}/{f.name}"] = [len(packs), len(cur), len(b)]
@@ -128,6 +223,8 @@ def pack_audio(out):
         flush()
     assert m and all(v[0] < len(packs) for v in m.values()), "no clips packed"
     (out / "audio" / "index.json").write_text(json.dumps({"packs": packs, "map": m}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for pid, (c, f, e) in report.items():
+        print(f"  {pid}: {c} palace clips + {f} of {e} other clips")
     return len(m), len(packs)
 
 
@@ -166,7 +263,10 @@ def pictures(out):
 # Add word, Text hunt and Study files need the PC; Eleven Pillars only explains the app; Truth Unveiled repeats
 # Golden Light; Independence is political text. Owner 2026-12-23: also leave Sacred Practice, Radio & podcasts and
 # TV & World TV to the PC and Streamlit apps, to keep room for more stations.
-HIDE = ["pillars", "study", "addword", "hunt", "indep", "truth", "sacred", "radio", "tv"]
+HIDE = ["pillars", "study", "addword", "hunt", "zir", "indep", "truth", "sacred", "radio", "tv"]
+
+
+OPEN_PALACES = ("bashkir", "tatar", "turkish", "russian")
 
 
 def slim_data(path):
@@ -175,11 +275,27 @@ def slim_data(path):
     head, body = s.split("window.BASHTAT = ", 1)
     d = json.loads(body.rstrip().rstrip(";"))
     d["tv"], d["media"] = {}, {"radio": [], "podcasts": []}
+    # one file may hold at most 16 MiB: each palace's open dictionary goes in its own open-<palace>.js,
+    # loaded right after data.js (index_html)
+    opens = d.pop("open", {})
+    d["open"] = {}
     path.write_text(head + "window.BASHTAT = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    for pid, o in opens.items():
+        (path.parent / f"open-{pid}.js").write_text(
+            f"window.BASHTAT.open[{json.dumps(pid)}] = " + json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n",
+            encoding="utf-8")
+
+
+def base_of(version):
+    """The folder every file but index.html sits in, new for each version (V_1.14 -> v1-14/): the artifact
+    server refuses to bring back a path that an earlier upload removed, so each version uses fresh paths
+    and the last publish call removes the old version's files."""
+    return "v" + version.removeprefix("V_").replace(".", "-") + "/"
 
 
 def index_html(version):
     s = (EX / "index.html").read_text(encoding="utf-8")
+    base = base_of(version)
     for tag in ("<title>БашТат · BashTat</title>", '<h1 class="brand">🏰 БашТат · BashTat</h1>', '<script src="data.js"></script>'):
         if tag not in s:
             sys.exit(f"explorer/index.html no longer has {tag!r}; update tools/build_artifact.py")
@@ -187,8 +303,10 @@ def index_html(version):
     s = s.replace('<h1 class="brand">🏰 БашТат · BashTat</h1>',
                   f'<h1 class="brand">🏰 БашТат · BashTat</h1>\n  <p class="small" id="version">Web copy {version}</p>')
     s = s.replace('<script src="data.js"></script>',
-                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_WEB = true; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>')
-    return s
+                  '<script>window.BASHTAT_CLIPROOT = ""; window.BASHTAT_WEB = true; window.BASHTAT_HIDE = ' + json.dumps(HIDE) + ';</script>\n<script src="packs.js"></script>\n<script src="data.js"></script>\n' +
+                  "\n".join(f'<script src="open-{p}.js"></script>' for p in OPEN_PALACES))
+    s = re.sub(r'(<script src="|<link rel="stylesheet" href=")(?!https?:)([^"]+)"', lambda m: m.group(1) + base + m.group(2) + '"', s)
+    return s.replace("window.BASHTAT_CLIPROOT = \"\";", f"window.BASHTAT_CLIPROOT = \"\"; window.BASHTAT_BASE = {json.dumps(base)};")
 
 
 def check(out):
@@ -223,9 +341,15 @@ def main():
     shutil.copyfile(ART / "packs.js", out / "packs.js")
     shutil.copyfile(ROOT / "web" / "net.html", out / "net.html")
     (out / "index.html").write_text(index_html(version), encoding="utf-8")
-    clips, packs = pack_audio(out)
     pics = pictures(out)
+    so_far = sum(p.stat().st_size for p in out.rglob("*") if p.is_file())
+    clips, packs = pack_audio(out, LIMIT - MARGIN - so_far - 8 * 2**20)  # room for audio/index.json (about 6 MiB at 80,000 clips)
     check(out)
+    base = out / base_of(version)
+    base.mkdir()
+    for x in sorted(out.iterdir()):
+        if x.name != "index.html" and x != base:
+            x.rename(base / x.name)
     files = sorted(p for p in out.rglob("*") if p.is_file())
     size = sum(p.stat().st_size for p in files)
     if len(files) > 500:
@@ -233,7 +357,7 @@ def main():
     big = [p for p in files if p.stat().st_size > 16 * 2**20]
     if big:
         sys.exit(f"Over 16 MiB: {big}")
-    if size > LIMIT - 8 * 2**20:
+    if size > LIMIT - MARGIN:
         sys.exit(f"{size / 2**20:.1f} MiB is too close to the {LIMIT / 2**20:.0f} MiB an artifact may hold: lower KBPS or JPEG_Q")
     digest = hashlib.md5(b"".join(p.relative_to(out).as_posix().encode() + p.read_bytes() for p in files)).hexdigest()
     print(f"{version}: {len(files)} files, {size / 2**20:.1f} MiB, {clips} clips in {packs} bundles, {pics} pictures, md5 {digest}")
