@@ -36,7 +36,7 @@ if LANG == "russian":
 else:
     import make_audio_tr as M  # noqa: E402
 NAME = LANG.capitalize()
-WHAT = os.environ.get("BASHTAT_RECORD_WHAT", "sentences")    # set by --what: sentences, or Russian dictionary words
+WHAT = os.environ.get("BASHTAT_RECORD_WHAT", "sentences")    # set by --what: sentences, or Russian dictionary words or phrases
 
 PAGE = M.ROOT / "recording_now.html"
 STOP = M.OUT / "STOP"
@@ -47,6 +47,8 @@ def sentences() -> list[dict]:
     """Every example sentence once: palace words first, more than LONG words at the very end."""
     if WHAT == "words":
         return M.words()
+    if WHAT == "phrases":
+        return M.phrases()
     if hasattr(M, "sentences"):
         return M.sentences()
     rows = json.loads((M.DATA / "examples.json").read_text(encoding="utf-8"))["sentences"]
@@ -205,7 +207,7 @@ def draw(line: str, note: str, recent: list, n: int, total: int):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=("turkish", "russian"), default=LANG)
-    ap.add_argument("--what", choices=("sentences", "words"), default=WHAT)
+    ap.add_argument("--what", choices=("sentences", "words", "phrases"), default=WHAT)
     ap.add_argument("--batch", type=int, default=600)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--threads", type=int, default=1, help="processor threads for each voice")
@@ -213,8 +215,8 @@ def main(argv=None):
     ap.add_argument("--bench", type=int, default=0, help="time this many sentences and keep nothing")
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args(argv)
-    if a.what == "words" and a.lang != "russian":
-        ap.error("--what words is for Russian; the other dictionaries have their own recorders")
+    if a.what != "sentences" and a.lang != "russian":
+        ap.error("--what words and --what phrases are for Russian; the other dictionaries have their own recorders")
     if (a.lang, a.what) != (LANG, WHAT):       # start again with the other voice, so that every worker process loads it too
         raise SystemExit(subprocess.call([sys.executable, __file__, *(sys.argv[1:] if argv is None else argv)],
                                          env={**os.environ, "BASHTAT_RECORD_LANG": a.lang, "BASHTAT_RECORD_WHAT": a.what}))
