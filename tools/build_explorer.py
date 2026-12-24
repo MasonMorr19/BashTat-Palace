@@ -19,10 +19,11 @@ import sys
 import unicodedata
 
 if __package__:
-    from . import nature_walk, station_rooms
+    from . import nature_walk, occasions, station_rooms
 else:
     import nature_walk
     import station_rooms
+    import occasions
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "explorer" / "data.js"
@@ -440,10 +441,12 @@ def open_data(palace):
             have.add(mine.lower())
     if twins and any(e[3] == "twin" for e in entries):
         sources["twin"] = twins["source"]
+    sentences = ([[e["sentence"], e.get("sentence_en", ""), "", "mine", ""] for e in yours if e.get("sentence")] +
+                 [[s, "", "", "text", title.get(tid, tid)] for s, tid in texts.get("sentences", [])] +
+                 [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])])
     return {"entries": entries,
-            "sentences": [[e["sentence"], e.get("sentence_en", ""), "", "mine", ""] for e in yours if e.get("sentence")] +
-                         [[s, "", "", "text", title.get(tid, tid)] for s, tid in texts.get("sentences", [])] +
-                         [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
+            "sentences": sentences,
+            "occasions": occasions.index(sentences),  # {occasion id: [sentence numbers]} (tools/occasions.py)
             "texts": texts.get("texts", []),
             "mine": [{k: e[k] for k in ("w", "en", "src", "added", "place", "room", "sentence", "sentence_en", "twins") if k in e}
                      for e in yours],
@@ -511,7 +514,9 @@ def build():
                               for lang in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX},
             "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json"),
-            "rugrammar": read_opt(ROOT / "app" / "data" / "russian" / "grammar.json")}
+            "rugrammar": read_opt(ROOT / "app" / "data" / "russian" / "grammar.json"),
+            "occasionNames": [list(x) for x in occasions.labels()],  # in display order
+            "loudness": (read_opt(ROOT / "app" / "data" / "shared" / "loudness.json") or {}).get("gainDb", {})}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from the palaces. Do not edit by hand.\n" \

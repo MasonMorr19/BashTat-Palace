@@ -5,7 +5,7 @@ The part of the database that is not one note per thing. Edit the JSON carefully
 ```json
 {
  "title": "Нестед учак — The Nested Hearth",
- "intro": "Walk from the fire outward. Each ring is a place you belong to; each wing hangs rooms on that ring. Walk the same route every time (Ricci's rule) and the wheel turns on its own.",
+ "intro": "Walk from the fire outward. Each ring is a place you belong to; each wing hangs rooms on that ring.",
  "rings": [
   {
    "tt": "Учак",

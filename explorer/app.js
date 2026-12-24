@@ -60,11 +60,34 @@
     probe.onerror = function () { if (v > 1) { img.dataset.v = "1"; img.src = base + ".v1.jpg"; } };
     probe.src = base + ".v" + v + ".jpg";
   }
+  // Even volume: the voices were recorded at different levels (Tatar ~9 dB under Bashkir), so a
+  // clip is raised by its language's gain from tools/loudness.py, through a limiter so peaks never
+  // clip. Web Audio can't read file:// pages' clips, so there they play as recorded.
+  var mix = null;
+  function louder(a, p) {
+    var db = (D.loudness || {})[p.id] || 0;
+    if (!db || !/^https?:/.test(location.protocol) || !(window.AudioContext || window.webkitAudioContext)) return;
+    try {
+      if (!mix) {
+        var ctx = new (window.AudioContext || window.webkitAudioContext)(), lim = ctx.createDynamicsCompressor();
+        lim.threshold.value = -3; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1;
+        lim.connect(ctx.destination);
+        mix = { ctx: ctx, lim: lim };
+      }
+      if (mix.ctx.state === "suspended") mix.ctx.resume();
+      var g = mix.ctx.createGain();
+      g.gain.value = Math.pow(10, db / 20);
+      a.crossOrigin = "anonymous";  // the online copy (raw.githubusercontent.com) allows it; without it the clip goes silent
+      mix.ctx.createMediaElementSource(a).connect(g);
+      g.connect(mix.lim);
+    } catch (e) { /* plays as recorded */ }
+  }
   function play(p, clip, done) {
     var urls = clipUrls(p, clip), i = 0;
     (function next() {
       if (i >= urls.length) { if (done) done(); return; }
       var a = new Audio(urls[i++]), failed = false;
+      louder(a, p);
       // A missing file can fire both an error event and a rejected play promise.
       function retry() { if (!failed) { failed = true; next(); } }
       if (done) a.onended = done;
@@ -942,7 +965,7 @@
     if (!matched.length) return h + '<p>No matching words. Try the dictionary spelling.</p>';
     matched.forEach(function (row) {
       var example = usage[row.english];
-      h += '<section class="panel usage-case"><h3>' + esc(row.english) + ' <small>Rus–Bash I · p. ' + esc(row.page) + '</small></h3>';
+      h += '<section class="panel usage-case"><h3>' + esc(row.english) + '</h3>';
       if (example) h += '<p class="usage-cue">' + esc(example.cue) + '</p>';
       h += '<div class="usage-grid">' + D.palaces.map(function (p) {
         var term = row[p.id], clip = D.clips[p.id][term];
@@ -964,6 +987,21 @@
     return h;
   }
 
+  // ▶ Play this page (an occasion group): each sentence's clip in turn, the browser voice where none.
+  function playPage() {
+    var p = palace(), map = (D.clips || {})[p.id] || {};
+    var lines = [].slice.call(document.querySelectorAll(".drow [data-say]")).map(function (b) { return b.dataset.say; });
+    (function next(i) {
+      if (i >= lines.length || state.tab !== "sents") return;
+      var k = map[tidy(lines[i])];
+      if (k) play(p, k, function () { setTimeout(function () { next(i + 1); }, 600); });
+      else if (window.speechSynthesis) {
+        var u = new SpeechSynthesisUtterance(lines[i]); u.lang = L(p).voice; u.rate = settings().rate;
+        u.onend = function () { setTimeout(function () { next(i + 1); }, 600); };
+        speechSynthesis.speak(u);
+      } else next(i + 1);
+    })(0);
+  }
   function viewDict(p) {
     var o = (D.open || {})[p.id] || { entries: [], sentences: [], sources: {} };
     var q = (state.dq || "").trim().toLowerCase();
@@ -976,13 +1014,20 @@
       var rank = function (e) { var w = String(e[0]).toLowerCase(); return w === q ? 0 : w.indexOf(q) === 0 ? 1 : w.indexOf(q) >= 0 ? 2 : 3; };
       ent = ent.map(function (e, i) { return [rank(e), i, e]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
     }
-    var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
+    var occ = S && state.docc && (o.occasions || {})[state.docc] ? o.occasions[state.docc] : null;
+    var pool = occ ? occ.map(function (i) { return o.sentences[i]; }) : o.sentences;
+    var sen = !S ? [] : q ? pool.filter(function (x) { return hit(x[0], x[1]); }) : pool;
     var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + (S ? o.sentences.length.toLocaleString() + " example sentences · " + PER + " a page · type to search, or flip with ← →" :
       (p.id === "russian" ? allWords(p).length + " recorded palace words · " : "") + o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
       (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
+    if (S && o.occasions) h += '<div class="row occasions">' + '<button class="pill" data-docc=""' + ' aria-pressed="' + !state.docc + '">All</button> ' +
+      (D.occasionNames || []).filter(function (x) { return o.occasions[x[0]]; }).map(function (x) {
+        var k = x[0];
+        return '<button class="pill" data-docc="' + k + '" aria-pressed="' + (state.docc === k) + '">' + esc(x[1]) + " · " + o.occasions[k].length.toLocaleString() + "</button>";
+      }).join(" ") + "</div>" + (state.docc ? '<p class="meta">Sorted by words in the English line, so a few may sit in an odd group. <button class="btn" id="dplayall">▶ Play this page</button></p>' : "");
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
     if (form) h += '<div class="panel"><b>' + esc(state.dq.trim()) + '</b> = <button class="cell" data-say="' + esc(form.stem) + '">' + esc(form.stem) + "</button>" +
@@ -1609,6 +1654,14 @@
       quote(["“May the remembrance of Jesus unite with your breathing.” — Saint John of the Ladder", "“The prayer alone filled my consciousness.” — The Way of a Pilgrim"]) +
       '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-sptab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body;
   }
+  // 🧭 Rules of the walk (Ricci's rule and the older rules it grew from): shown only here, in Your Journey.
+  function walkRules() {
+    var R = PR().walkRules;
+    if (!R || !R.rules) return "";
+    return '<h3>🧭 Rules of the walk</h3><p><i>' + esc(R.intro) + '</i></p><div class="three">' + R.rules.map(function (r) {
+      return '<div class="panel"><h4>' + esc(r.name) + "</h4><p>" + esc(r.rule) + '</p><p class="meta">In BashTat: ' + esc(r.here) + '</p><p class="meta"><small>' + esc(r.source) + "</small></p></div>";
+    }).join("") + "</div><hr>";
+  }
   function viewJourney(p) {
     var j = jstore(), lang = lname(p), m = mastered(p), lit = store(), P = PR();
     var stations = 0; p.wings.forEach(function (w) { w.stations.forEach(function (s) { if (lit[s.id]) stations++; }); });
@@ -1635,6 +1688,7 @@
       col("ringdove", "🟡 ETHICAL", "Commitment &amp; duty", eth, [["Daily practice (50 reviews)", j.reviews >= 50], ["100+ reviews", j.reviews >= 100], ["Build 5 sentences", bstore().length >= 5]]) +
       col("anqa", "🟣 RELIGIOUS", "Identity &amp; transformation", rel, [["Truth Unveiled", !!j.truth], ["Reflect on your journey (3)", j.refl.length >= 3], ["500+ words", m >= 500]]) + "</div>" +
       '<p class="meta">Counted in this browser: ' + m + " words mastered (box 3+ in 🔄 Review), " + stations + " lanterns lit, " + j.reviews + " reviews on " + days + " days.</p><hr>" +
+      walkRules() +
       "<h3>📝 Reflection journal</h3><p><i>“Choose, and you shall see what validity there is in it.”</i> — Kierkegaard</p><p><b>Today's prompt:</b> <i>" + esc(today) + "</i></p>" +
       '<textarea id="jrefl" rows="6" style="width:100%"></textarea><p><button class="btn" id="jsave" data-prompt="' + esc(today) + '">Save reflection</button></p>' +
       (state.jmsg ? '<p class="ok">' + esc(state.jmsg) + "</p>" : "") +
@@ -1894,7 +1948,7 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
@@ -1947,6 +2001,8 @@
     if (t.dataset.gl != null) { state.gl = +t.dataset.gl; render(); return; }
     if (t.dataset.quiz) { var qa = t.dataset.quiz.split("|"); state.quiz = state.quiz || {}; state.quiz[qa[0]] = qa.slice(1).join("|"); render(); return; }
     if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
+    if (t.dataset.docc != null) { state.docc = t.dataset.docc; state.dpage = 0; render(); return; }
+    if (t.id === "dplayall") { playPage(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     stopTimer(); state.jmsg = ""; state.sresetArm = false; state.smsg = "";
     if (t.dataset.palace) {
