@@ -36,6 +36,7 @@ if LANG == "russian":
 else:
     import make_audio_tr as M  # noqa: E402
 NAME = LANG.capitalize()
+WHAT = os.environ.get("BASHTAT_RECORD_WHAT", "sentences")    # set by --what: sentences, or Russian dictionary words
 
 PAGE = M.ROOT / "recording_now.html"
 STOP = M.OUT / "STOP"
@@ -44,6 +45,8 @@ LONG = 25      # words
 
 def sentences() -> list[dict]:
     """Every example sentence once: palace words first, more than LONG words at the very end."""
+    if WHAT == "words":
+        return M.words()
     if hasattr(M, "sentences"):
         return M.sentences()
     rows = json.loads((M.DATA / "examples.json").read_text(encoding="utf-8"))["sentences"]
@@ -172,7 +175,7 @@ def commit(n: int, total: int, push: bool) -> str:
         return "nothing new to commit"
     # "[skip ci]": half-way through, the built app data cannot match the clips yet, so GitHub's tests would only
     # fail. The last commit of the branch is made by hand after a rebuild, without this mark, and is tested in full.
-    c = git("commit", "-q", "-m", f"{NAME} sentence clips: {n:,} of {total:,} [skip ci]\n\n"
+    c = git("commit", "-q", "-m", f"{NAME} {WHAT[:-1]} clips: {n:,} of {total:,} [skip ci]\n\n"
             "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     if c.returncode:
         return "COMMIT FAILED: " + (c.stderr or c.stdout).strip()[-300:]
@@ -195,13 +198,14 @@ def draw(line: str, note: str, recent: list, n: int, total: int):
         '.l{font-size:22px;color:#ffd76a}.c{border-bottom:1px solid #34483f;padding:10px 0}i{display:block;color:#b9c9bf}'
         'audio{height:34px;margin-top:6px}</style><script>setInterval(function(){for(var a of document.querySelectorAll("audio"))'
         'if(!a.paused)return;location.reload()},15000)</script>'
-        f'<h1>🎙 {NAME} sentences</h1><progress max="{total}" value="{n}"></progress><p class="l">{html.escape(line)}</p>'
+        f'<h1>🎙 {NAME} {WHAT}</h1><progress max="{total}" value="{n}"></progress><p class="l">{html.escape(line)}</p>'
         f'<p>{html.escape(note)}</p><p>Newest first. The page waits while you listen.</p>{rows}', encoding="utf-8")
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=("turkish", "russian"), default=LANG)
+    ap.add_argument("--what", choices=("sentences", "words"), default=WHAT)
     ap.add_argument("--batch", type=int, default=600)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--threads", type=int, default=1, help="processor threads for each voice")
@@ -209,9 +213,11 @@ def main(argv=None):
     ap.add_argument("--bench", type=int, default=0, help="time this many sentences and keep nothing")
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args(argv)
-    if a.lang != LANG:       # start again with the other voice, so that every worker process loads it too
+    if a.what == "words" and a.lang != "russian":
+        ap.error("--what words is for Russian; the other dictionaries have their own recorders")
+    if (a.lang, a.what) != (LANG, WHAT):       # start again with the other voice, so that every worker process loads it too
         raise SystemExit(subprocess.call([sys.executable, __file__, *(sys.argv[1:] if argv is None else argv)],
-                                         env={**os.environ, "BASHTAT_RECORD_LANG": a.lang}))
+                                         env={**os.environ, "BASHTAT_RECORD_LANG": a.lang, "BASHTAT_RECORD_WHAT": a.what}))
     rows = sentences()
     by_text = {r["t"]: r for r in rows}
     f = M.OUT / "index.json"
@@ -226,7 +232,7 @@ def main(argv=None):
     if a.limit:
         todo = todo[: a.limit]
     total, start_n = len(rows), len(rows) - len([r for r in rows if M.key(r["t"]) not in have])
-    print(f"{total:,} sentences, {start_n:,} recorded, {len(todo):,} to do now", flush=True)
+    print(f"{total:,} {WHAT}, {start_n:,} recorded, {len(todo):,} to do now", flush=True)
     if not todo:
         return
     if not a.bench:
