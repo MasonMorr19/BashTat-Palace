@@ -63,14 +63,16 @@
     if (live) { try { live.remove(); } catch (e) { /* its element was already replaced */ } live = null; }
     if (!G || !L || !el) { if (el) el.textContent = "The map files are missing."; return null; }
     var map = live = L.map(el, { zoomSnap: 0.25, attributionControl: true });
-    map.attributionControl.setPrefix(false).addAttribution("Outlines: Natural Earth (public domain) · offline, no web tiles");
+    map.attributionControl.setPrefix(false).addAttribution("Outlines: Natural Earth (public domain) · Crimea drawn neutral (dashed), as its status is disputed · offline, no web tiles");
     var b = G.box, HOME = { russian: "#2f5d9b", turkish: "#b8325a" };
     map.fitBounds([[b[1], b[0]], [b[3], b[2]]]);
     L.geoJSON({ type: "FeatureCollection", features: G.countries }, {
       style: function (f) {
         var h = f.properties.home;
+        if (f.properties.disputed) return { color: "#7d8580", weight: 1.2, dashArray: "4 4", fillColor: "#f4f1e6", fillOpacity: 1 };
         return h ? { color: HOME[h], weight: 1.5, fillColor: HOME[h], fillOpacity: 0.08 } : { color: "#9aa39b", weight: 0.8, fillColor: "#f4f1e6", fillOpacity: 1 };
-      }
+      },
+      onEachFeature: function (f, layer) { if (f.properties.disputed) layer.bindTooltip(esc(f.properties.en) + ": drawn neutral, its status disputed", { sticky: true }); }
     }).addTo(map);
     L.geoJSON({ type: "FeatureCollection", features: G.lakes }, { style: { color: "#5b8fb9", weight: 0.8, fillColor: "#a9c9e2", fillOpacity: 1 } }).addTo(map);
     L.geoJSON({ type: "FeatureCollection", features: G.rivers }, {

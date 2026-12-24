@@ -544,10 +544,18 @@
     var h = homeOf(p, x.w); if (!h) return "";
     return '<button class="linkish" data-rv="go|' + esc(h.wing.id) + "|" + esc(h.st.id) + '">📍 ' + esc(h.st.title) + "</button>";
   }
+  // The same word in the other Minds, for the back of a card: the illustrated walks' checked rows, else a book station's partners.
+  var fourIx = null;
+  function fourOf(p, x) {
+    if (!fourIx) { fourIx = {}; D.palaces.forEach(function (q) { var M = fourIx[q.id] = {}; Object.keys(D.nature || {}).forEach(function (en) { M[D.nature[en][q.id].toLowerCase()] = en; }); }); }
+    var en = fourIx[p.id][x.w.toLowerCase()], row = en && D.nature[en];
+    if (!row) return peerList(x);
+    return peerList({ peers: D.palaces.filter(function (q) { return q.id !== p.id; }).map(function (q) { return [q.id, row[q.id], ((D.clips || {})[q.id] || {})[tidy(row[q.id])], true]; }) });
+  }
   function rvCard(p, x) {
     return '<div class="rvword"><b lang="' + L(p).code + '">' + esc(x.w) + "</b> · " + esc(x.en) + (x.beats && x.beats !== x.w ? ' <span class="beats">' + esc(x.beats) + "</span>" : "") +
       (x.clip ? ' <button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : "") +
-      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + whereLine(p, x) + "</div>";
+      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + fourOf(p, x) + whereLine(p, x) + "</div>";
   }
   function rvRound(p) {
     var R = state.rv, code = L(p).code, q = R.qs[R.i], done = R.i >= R.qs.length, m = RVM.filter(function (z) { return z[0] === R.mode; })[0];
@@ -618,7 +626,7 @@
     if (state.flip) {
       h += "<hr>" + (state.rev ? '<div class="w">' + esc(x.w) + "</div>" + (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "")
                                 : '<div class="en big">' + esc(x.en) + "</div>") +
-        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + whereLine(p, x) +
+        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + fourOf(p, x) + whereLine(p, x) +
         '<div class="row"><button class="btn" data-grade="again">↺ Again</button><button class="btn good" data-grade="good">✓ Knew it</button></div>';
     } else {
       h += '<div class="row"><button class="btn" id="flip">Show answer</button></div>';
@@ -654,7 +662,7 @@
   // explorer/verbs.js (the same rules as tools/tatar_verbs.py, checked by tests). ----
   var E = window.TatarVerbs, VKEY = "bashtat-verbs-v1";
   var MODES = [["sheet", "📇 Worksheet"], ["chart", "📊 Chart"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"],
-               ["spot", "🔍 Spot the mistake"], ["wheel", "🎡 Wheel"], ["list", "📜 Verb list"]];
+               ["spot", "🔍 Spot the mistake"], ["wheel", "🎡 Wheel"], ["side", "↔️ Side by side"], ["list", "📜 Verb list"]];
   var KIND = { pre: "Fixed word", stem: "Stem", neg: "Not", tense: "Tense", pers: "Person" };
   function conj() { return (D.verblab && D.verblab.conj) || []; }
   function vfind(id) { return conj().filter(function (v) { return String(v.id) === String(id); })[0] || conj()[0]; }
@@ -877,7 +885,7 @@
     var m = state.vmode || "sheet";
     var h = '<nav class="modes">' + MODES.map(function (x) {
       return '<button data-vmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
-    return h + (m === "sheet" ? viewSheet() : m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "list" ? viewList() : viewDrill(m));
+    return h + (m === "sheet" ? viewSheet() : m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "side" ? viewSide() : m === "list" ? viewList() : viewDrill(m));
   }
   function verbClick(t) {
     var task = state.task;
@@ -1498,7 +1506,8 @@
     render(); if (top) window.scrollTo(0, 0);
   }
   document.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-rv],[data-pf]"); if (!b || b.disabled) return;
+    var b = e.target.closest("[data-rv],[data-pf],[data-vd]"); if (!b || b.disabled) return;
+    if (b.dataset.vd) { vdDo(palace(), b.dataset.vd); return; }
     if (b.dataset.rv) rvDo(palace(), b.dataset.rv); else pfDo(palace(), b.dataset.pf);
   });
   document.addEventListener("change", function (e) { if (e.target.id === "rvscope") rvDo(palace(), "scope|" + e.target.value); });
@@ -1791,8 +1800,8 @@
   function viewTrVerbs() {
     var V = (D.rooms || {}).trVerbs || { verbs: [] }, total = 0;
     V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
-    return viewTableSheet(palace(), V, "One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill or fix the tables in Obsidian " +
-      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in.");
+    return verbRoom(palace(), function () { return viewTableSheet(palace(), V, "One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill or fix the tables in Obsidian " +
+      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in."); });
   }
 
   // ---- Verb sheets laid out like the Tatar worksheet, for tables that are already filled in:
@@ -1851,9 +1860,120 @@
   }
   function viewBaVerbs(p) {
     var V = (D.rooms || {}).baVerbs || { verbs: [] };
-    return viewTableSheet(p, V, "The Tatar Verb Lab's verbs, in Bashkort: seven tenses, + and −, six persons, " + (V.filled || 0).toLocaleString() +
-      " forms. Made with Apertium's Bashkir grammar and put right where it slips; trust your ear and your teacher first, and fix a cell in app/data/bashkir/verb_fixes.json.");
+    return verbRoom(p, function () { return viewTableSheet(p, V, "The Tatar Verb Lab's verbs, in Bashkort: seven tenses, + and −, six persons, " + (V.filled || 0).toLocaleString() +
+      " forms. Made with Apertium's Bashkir grammar and put right where it slips; trust your ear and your teacher first, and fix a cell in app/data/bashkir/verb_fixes.json."); });
   }
+
+  // ---- ↔️ Side by side (one verb in Bashkort, Tatar and Turkish) and the drills for the table sheets
+  // (🧱 Build, ✍️ Fill, 🔍 Pick: Bashkort and Turkish; the Tatar Verb Lab has its own). ----
+  var VDM = [["sheet", "📇 Worksheet"], ["side", "↔️ Side by side"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"], ["spot", "🔍 Pick the form"]];
+  var TRIO = ["bashkir", "tatar", "turkish"], VDEN = ["I", "you", "he/she", "we", "you all", "they"], lastFill = 0;
+  function sheetOf(pid) { return ((D.rooms || {})[pid === "bashkir" ? "baVerbs" : "trVerbs"] || {}).verbs || []; }
+  function trioTable(pid, inf, t) {  // [tense name, [[+, −] for each of the six persons, or null]]
+    if (pid === "tatar") {
+      var v = conj().filter(function (x) { return x.inf === inf; })[0], k = E.TENSES[t][0], ps = personsFor(k);
+      return [E.TENSES[t][2], [0, 1, 2, 3, 4, 5].map(function (q) { return ps.indexOf(q) < 0 ? null : [E.form(v, k, q, false).form, E.form(v, k, q, true).form]; })];
+    }
+    var x = sheetOf(pid).filter(function (y) { return y.infinitive === inf; })[0].tenses[t];
+    return [x.native || x.tr, x.rows.map(function (r) { return [r[1], r[2]]; })];
+  }
+  function saySpan(pid, w) {
+    var k = ((D.clips || {})[pid] || {})[tidy(w)], code = LANGS[pid].code;
+    return k ? '<button class="cell" lang="' + code + '" data-vd="play|' + pid + "|" + k + '">' + esc(w) + "</button>" : '<span lang="' + code + '">' + esc(w) + "</span>";
+  }
+  function viewSide() {
+    var S = state.side || (state.side = { i: 0, t: 0, n: 0 }), all = (D.rooms || {}).trios || [], x = all[S.i];
+    var tabs = trioTable, cols = TRIO.map(function (pid) { return tabs(pid, x[pid], S.t); });
+    var h = '<p class="meta">One verb in three languages, the same tense open in each. ' + all.length + " verbs, partnered by hand.</p>" +
+      '<div class="triopick"><button class="btn" data-vd="step|-1" aria-label="Verb before">←</button><select id="vdpick" aria-label="Choose a verb">' + all.map(function (y, i) {
+        return '<option value="' + i + '"' + (i === S.i ? " selected" : "") + ">" + esc(y.en + " · " + y.bashkir + " · " + y.tatar + " · " + y.turkish) + "</option>"; }).join("") +
+      '</select><button class="btn" data-vd="step|1" aria-label="Next verb">→</button></div>' +
+      '<div class="tense-tabs">' + sheetOf("bashkir")[0].tenses.map(function (y, i) { return '<button data-vd="tense|' + i + '" class="' + (i === S.t ? "on" : "") + '">' + esc(y.en) + "</button>"; }).join("") + "</div>" +
+      '<div class="row"><button class="btn' + (S.n ? "" : " good") + '" aria-pressed="' + !S.n + '" data-vd="neg|0">+ yes</button> <button class="btn' + (S.n ? " good" : "") + '" aria-pressed="' + !!S.n + '" data-vd="neg|1">− not</button></div>';
+    h += '<div class="triowrap"><table class="trio"><thead><tr><th></th>' + TRIO.map(function (pid, i) {
+      return "<th><small>" + esc(LANGNAME[pid]) + "</small>" + saySpan(pid, x[pid]) + "<small>" + esc(cols[i][0]) + "</small></th>"; }).join("") + "</tr></thead><tbody>" +
+      VDEN.map(function (en, q) { return "<tr><th>" + en + "</th>" + cols.map(function (c, i) { return "<td>" + (c[1][q] ? saySpan(TRIO[i], c[1][q][S.n]) : "<small>—</small>") + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
+    if (x.note) h += '<p class="note">💡 ' + esc(x.note) + "</p>";
+    if (S.t === 2) h += '<p class="note">💡 All three can mean you did not see it yourself. In Bashkort and Tatar it is also “have done”.</p>';
+    if (S.t === 4) h += '<p class="note">💡 Close, not equal: in Bashkort and Tatar this is “will, perhaps”; the Turkish form is mostly for habits and offers.</p>';
+    return h + '<p class="meta">Green words have a recording: tap to hear them. The Bashkort forms are computer-made: trust your ear and your teacher first.</p>';
+  }
+  function vdTask(p, kind) {
+    for (var k = 0; k < 60; k++) {
+      var V = sheetOf(p.id), v = V[rnd(V.length)], x = v.tenses[rnd(v.tenses.length)], n = Math.random() < 0.3 ? 2 : 1;
+      var rows = x.rows.filter(function (r) { return r[n] && !/^[…—–-]*$/.test(r[n]); }), r = rows[rnd(rows.length)];
+      if (rows.length < 4) continue;
+      var T = { pal: p.id, kind: kind, v: v, x: x, n: n, rows: rows, r: r, got: [], used: {}, ans: {}, done: false };
+      if (kind === "spot") {
+        var no = []; rows.forEach(function (o) { no.push(o[n]); });
+        v.tenses.forEach(function (o) { o.rows.forEach(function (z) { if (z[0] === r[0]) no.push(z[n]); }); });
+        no = shuffle(no.filter(function (f, i) { return f && f !== r[n] && no.indexOf(f) === i; })).slice(0, 3); if (no.length < 3) continue;
+        T.opts = shuffle([r[n]].concat(no));
+      }
+      if (kind === "build") {
+        // the part all persons share, then this person's own ending
+        var s = rows[0][n]; rows.forEach(function (o) { while (o[n].indexOf(s) !== 0) s = s.slice(0, -1); });
+        var end = r[n].slice(s.length); if (s.length < 2 || !end) continue;
+        var more = rows.map(function (o) { return o[n].slice(s.length); }).filter(function (e, i, a) { return e && e !== end && a.indexOf(e) === i; });
+        if (more.length < 2) continue;
+        T.tiles = shuffle([s, end].concat(shuffle(more).slice(0, 3)));
+      }
+      return T;
+    }
+    return null;
+  }
+  function vdView(p, kind) {
+    var T = state.vd; if (!T || T.pal !== p.id || T.kind !== kind) T = state.vd = vdTask(p, kind);
+    if (!T) return '<div class="panel">No form to ask here yet.</div>';
+    var code = L(p).code, want = T.r[T.n], who = VDEN[T.x.rows.indexOf(T.r)], s = vscore();
+    var h = '<div class="panel card"><div class="big" lang="' + code + '"><b>' + esc(T.v.infinitive) + "</b></div><div>" + esc(T.v.english || "") + "</div><p>" + esc(T.x.en) +
+      ' · <span lang="' + code + '">' + esc(T.x.native || T.x.tr || "") + "</span>" + (T.n === 2 ? " · <b>not</b>" : "") + (kind === "fill" ? "" : ' · <b lang="' + code + '">' + esc(T.r[0]) + "</b> (" + who + ")") + "</p>";
+    var end = function () { return '<div class="rvres ' + (T.ok ? "yes" : "no") + '"><b>' + (T.ok ? "✓ Yes" : "Not quite. It is:") + '</b> <span class="big">' + saySpan(p.id, want) + "</span></div>"; };
+    if (kind === "build") {
+      h += '<div class="slot" lang="' + code + '">' + (esc(T.got.join("")) || "…") + "</div><p>" + T.tiles.map(function (x, i) {
+        return '<button class="tile" data-vd="tile|' + i + '"' + (T.used[i] || T.done ? " disabled" : "") + ' lang="' + code + '">' + esc(x) + "</button>"; }).join(" ") + "</p>" +
+        (T.done ? end() : '<p class="meta">First the part that stays, then the ending for ' + esc(T.r[0]) + '.</p><button data-vd="clear">Start again</button> ');
+    } else if (kind === "spot") {
+      h += "<p>" + T.opts.map(function (o, i) { return '<button class="tile big' + (T.done ? (o === want ? " good" : o === T.pick ? " bad" : "") : "") + '" data-vd="opt|' + i + '"' + (T.done ? " disabled" : "") + ' lang="' + code + '">' + esc(o) + "</button>"; }).join(" ") + "</p>" + (T.done ? end() : "");
+    } else {
+      h += '<table class="fill">' + T.rows.map(function (r, i) {
+        var a = T.ans[i] || "", ok = plain(a) === plain(r[T.n]);
+        return '<tr><th lang="' + code + '">' + esc(r[0]) + '</th><td><input data-vdfill="' + i + '" value="' + esc(a) + '" lang="' + code + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="' + esc(r[0]) + '"' + (T.done ? " disabled" : "") + "></td><td>" +
+          (T.done ? (ok ? "✅" : "❌ " + saySpan(p.id, r[T.n])) : "") + "</td></tr>"; }).join("") + "</table>" +
+        (T.done ? "" : '<div class="rvkeys">' + RVL[p.id].split("").map(function (c) { return '<button class="btn" data-vd="key|' + c + '">' + c + "</button>"; }).join("") + '</div><button class="good" data-vd="check">Check</button> ');
+    }
+    return h + '<button data-vd="next">Next ➜</button></div><p class="meta">' + (s.tries ? (s.right || 0) + " right out of " + s.tries + " tries, all time. No streaks, no rush." : "Take your time.") +
+      (p.id === "bashkir" ? " The Bashkort forms are computer-made; if your teacher says otherwise, your teacher is right." : "") + "</p>";
+  }
+  function verbRoom(p, sheet) {
+    var m = tsState(p.id).mode || "sheet";
+    return '<nav class="modes">' + VDM.map(function (x) { return '<button data-vd="mode|' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>" +
+      (m === "sheet" ? sheet() : m === "side" ? viewSide() : vdView(p, m));
+  }
+  function vdDo(p, cmd) {
+    var a = cmd.split("|"), T = state.vd, S = state.side, N = ((D.rooms || {}).trios || []).length, box;
+    if (a[0] === "play") { play(D.palaces.filter(function (x) { return x.id === a[1]; })[0], a[2]); return; }
+    if (a[0] === "mode") { tsState(p.id).mode = a[1]; state.vd = null; }
+    else if (a[0] === "step") S.i = (S.i + +a[1] + N) % N;
+    else if (a[0] === "tense") S.t = +a[1];
+    else if (a[0] === "neg") S.n = +a[1];
+    else if (a[0] === "next") { state.vd = null; lastFill = 0; }
+    else if (a[0] === "clear") { T.got = []; T.used = {}; }
+    else if (a[0] === "tile" && !T.done) {
+      T.used[a[1]] = 1; T.got.push(T.tiles[+a[1]]);
+      if (T.got.length === 2) { T.done = true; T.ok = T.got.join("") === T.r[T.n]; vmark(T.ok); }
+    } else if (a[0] === "opt" && !T.done) { T.pick = T.opts[+a[1]]; T.done = true; T.ok = T.pick === T.r[T.n]; vmark(T.ok); }
+    else if (a[0] === "check" && !T.done) { T.done = true; T.rows.forEach(function (r, i) { vmark(plain(T.ans[i] || "") === plain(r[T.n])); }); }
+    else if (a[0] === "key") {
+      box = document.querySelector('[data-vdfill="' + lastFill + '"]'); var at = box.selectionStart;
+      box.value = box.value.slice(0, at) + a[1] + box.value.slice(box.selectionEnd); T.ans[lastFill] = box.value; box.focus(); box.setSelectionRange(at + 1, at + 1); return;
+    }
+    render();
+    if (T && T.done && T.kind !== "fill" && /^(tile|opt)$/.test(a[0])) { var c = ((D.clips || {})[p.id] || {})[tidy(T.r[T.n])]; if (c) play(p, c); }
+  }
+  document.addEventListener("focusin", function (e) { if (e.target.dataset && e.target.dataset.vdfill != null) lastFill = +e.target.dataset.vdfill; });
+  document.addEventListener("input", function (e) { if (e.target.dataset && e.target.dataset.vdfill != null && state.vd) state.vd.ans[e.target.dataset.vdfill] = e.target.value; });
+  document.addEventListener("change", function (e) { if (e.target.id === "vdpick") { state.side.i = +e.target.value; render(); } });
 
   // ---- 🎶 Şiir ve Şarkı (Turkish Mind): songs and poet-singers of the walk. No lyrics (they belong to their writers). ----
   function viewSongs(p) {

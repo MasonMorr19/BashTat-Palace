@@ -30,6 +30,10 @@ class PeaceAtlas(unittest.TestCase):
                         self.assertTrue(any(st.get("nature") == ref[2] for st in wg["stations"]), (p["id"], ref))
                 else:
                     self.assertIn((ref[0], ref[1]), wings, ref)
+        crimea = [f for f in world["countries"] if f["properties"]["en"] == "Crimea"]
+        self.assertEqual(len(crimea), 1)
+        self.assertTrue(crimea[0]["properties"].get("disputed"))
+        self.assertEqual(crimea[0]["properties"]["home"], "")  # inside neither country on the peace map
         ids = [pl["id"] for pl in atlas["places"]]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(set(atlas["peace"]), {p["id"] for p in d["palaces"]})

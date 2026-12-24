@@ -36,6 +36,31 @@ class ReviewAndPerches(unittest.TestCase):
         for key in ("baVerbs", "trVerbs"):
             self.assertGreater(len(DATA["rooms"][key]["verbs"]), 40, key)
 
+    def test_every_verb_trio_has_its_three_sheets(self):
+        trios = DATA["rooms"]["trios"]
+        self.assertGreaterEqual(len(trios), 30)
+        have = {"bashkir": {v["infinitive"]: v for v in DATA["rooms"]["baVerbs"]["verbs"]},
+                "turkish": {v["infinitive"]: v for v in DATA["rooms"]["trVerbs"]["verbs"]},
+                "tatar": {v["inf"]: v for v in DATA["verblab"]["conj"]}}
+        for pid, sheet in have.items():
+            self.assertEqual([t[pid] for t in trios if t[pid] not in sheet], [], pid)
+        for pid in ("bashkir", "tatar"):
+            self.assertEqual(len({t[pid] for t in trios}), len(trios), f"{pid}: one partner each")
+        for t in trios:    # the same seven tenses, six persons each, + and -
+            for pid in ("bashkir", "turkish"):
+                tenses = have[pid][t[pid]]["tenses"]
+                self.assertEqual(len(tenses), 7, t)
+                self.assertTrue(all(len(x["rows"]) == 6 and all(r[1] and r[2] for r in x["rows"]) for x in tenses), t)
+        # the pair a match by English meaning gets wrong: туҡтатыу is to stop something, durmak to stop oneself
+        self.assertNotIn("туҡтатыу", [t["bashkir"] for t in trios])
+
+    def test_four_language_cards(self):
+        for p in DATA["palaces"]:
+            words = {x["w"].lower() for w in p["wings"] for s in w["stations"] for x in s["words"] if x.get("en")}
+            whole = [r for r in DATA["nature"].values() if r[p["id"]].lower() in words
+                     and all(r[q["id"]] in DATA["clips"][q["id"]] for q in DATA["palaces"])]
+            self.assertGreater(len(whole), 300, p["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

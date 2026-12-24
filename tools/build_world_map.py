@@ -11,6 +11,10 @@ https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/
   ne_50m_rivers_lake_centerlines.geojson
   ne_50m_lakes.geojson
 Idempotent: the same sources give the same file.
+
+Crimea: Natural Earth's default file draws who controls a place, so it puts Crimea inside Russia. Most
+countries and the UN General Assembly (resolution 68/262) treat it as part of Ukraine. On a peace map we
+draw it as its own neutral shape with a dashed edge, inside neither, and the map's credit says so.
 """
 import json
 import pathlib
@@ -69,16 +73,29 @@ def load(folder, name):
     return json.loads(path.read_text(encoding="utf-8"))["features"]
 
 
+def is_crimea(part):
+    """The Crimean peninsula as Natural Earth draws it: a polygon whose centre is on the peninsula."""
+    ring = part[0]
+    cx, cy = sum(p[0] for p in ring) / len(ring), sum(p[1] for p in ring) / len(ring)
+    return 32.3 < cx < 36.8 and 44.3 < cy < 46.3
+
+
 def build(folder):
-    countries = []
+    countries, crimea = [], []
     for f in load(folder, "ne_50m_admin_0_countries"):
         g, pr = f["geometry"], f["properties"]
         parts = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+        if pr["ADM0_A3"] in ("RUS", "UKR"):
+            crimea += [p for p in parts if is_crimea(p)]
+            parts = [p for p in parts if not is_crimea(p)]
         polys = [x for x in (poly(c) for c in parts) if x]
         if polys:
             a3 = pr["ADM0_A3"]
             countries.append({"type": "Feature", "properties": {"name": LABEL.get(a3, pr["NAME"]), "en": pr["NAME"], "home": HOME.get(a3, "")},
                               "geometry": {"type": "MultiPolygon", "coordinates": polys}})
+    assert len(crimea) == 1, f"expected Crimea as one shape, found {len(crimea)}"
+    countries.append({"type": "Feature", "properties": {"name": "Крым · Qırım", "en": "Crimea", "home": "", "disputed": True},
+                      "geometry": {"type": "MultiPolygon", "coordinates": [poly(crimea[0])]}})
     countries.sort(key=lambda f: f["properties"]["en"])
     rivers = {}
     for f in load(folder, "ne_50m_rivers_lake_centerlines"):
