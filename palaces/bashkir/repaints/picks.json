@@ -1,12 +1,13 @@
 {
- "about": "Picked repaints for Bashkort rooms (Claude looked at both tries of all 48 on 2026-12-23). pick: a or b = that try; now = keep the picture the app already shows; again = neither. paint_again: why, with a clearer prompt. Most of these rooms belong to new stations that are not in the app yet, so nothing reads this folder.",
+ "about": "Picked repaints for Bashkort rooms (Claude looked at both tries of all 48 on 2026-12-23). pick: a or b = that try; now = keep the picture the app already shows; again = neither; new = painted again, the picture here is the new one. paint_again: why, with a clearer prompt. Most of these rooms belong to new stations that are not in the app yet, so nothing reads this folder.",
  "items": [
   {
    "id": "bashkir-station_baymak_1-lookout",
    "title": "Баймаҡ · бөркөт (eagle) + тырыш (diligent)",
-   "pick": "b",
+   "pick": "new",
    "paint_again": "no farmer digging, only eagles",
-   "new_prompt": "Bashkortostan, southern Ural mountains, a farmer in a cap digging a vegetable field with a spade, one eagle high in the sky above him"
+   "new_prompt": "Bashkortostan, southern Ural mountains, a farmer in a cap digging a vegetable field with a spade, one eagle high in the sky above him",
+   "painted": "2026-12-23, pass 3"
   },
   {
    "id": "bashkir-station_baymak_1-path",
@@ -46,9 +47,10 @@
   {
    "id": "bashkir-station_ishimbay_1-close",
    "title": "Ишембай · тут (rust) + балға (hammer)",
-   "pick": "a",
+   "pick": "new",
    "paint_again": "hammer yes, rust no",
-   "new_prompt": "Bashkortostan, southern Ural mountains, close view of an old iron hammer covered in orange rust lying on a wooden bench"
+   "new_prompt": "a rusty hammer with a wooden handle and a corroded reddish brown iron head, top view",
+   "painted": "2026-12-23, pass 1"
   },
   {
    "id": "bashkir-station_ishimbay_1-eagle",
@@ -168,9 +170,10 @@
   {
    "id": "bashkir-station_starosubkhangulovo_1",
    "title": "Honey Tree – Where the Forest Keeps Its Sweetness",
-   "pick": "now",
+   "pick": "new",
    "paint_again": "bees float, no climber",
-   "new_prompt": "Bashkortostan, southern Ural mountains, a man climbing a tall straight pine with a rope around his waist, a dark hollow in the trunk with bees"
+   "new_prompt": "a beekeeper climbing a pine tree with a rope, honey bees",
+   "painted": "2026-12-23, pass 3"
   },
   {
    "id": "bashkir-station_starosubkhangulovo_1-heart",
@@ -190,9 +193,10 @@
   {
    "id": "bashkir-station_starosubkhangulovo_1-path",
    "title": "Honey Tree · path",
-   "pick": "now",
+   "pick": "new",
    "paint_again": "boy and badger distorted",
-   "new_prompt": "Bashkortostan, southern Ural mountains, a badger with a black and white striped face on a forest path, a surprised boy a few steps away"
+   "new_prompt": "a surprised little boy sitting on the grass next to a grey badger with a black and white striped face, forest",
+   "painted": "2026-12-23, pass 3"
   },
   {
    "id": "bashkir-station_sterlitamak_1-heart",
@@ -202,9 +206,10 @@
   {
    "id": "bashkir-station_temyasovo_1-close",
    "title": "Темәс · ҡулъяҙма (manuscript) + билдә (sign)",
-   "pick": "b",
+   "pick": "new",
    "paint_again": "no manuscript to see",
-   "new_prompt": "Bashkortostan, an old handwritten book lying open on a wooden table, brown ink lines, a red wax seal beside it"
+   "new_prompt": "Bashkortostan, an old handwritten book lying open on a wooden table, brown ink lines, a red wax seal beside it",
+   "painted": "2026-12-23, pass 2"
   },
   {
    "id": "bashkir-station_temyasovo_1-eagle",
@@ -219,9 +224,10 @@
   {
    "id": "bashkir-station_tuksanbayevo_1",
    "title": "Туҡһанбай (Tuksanbayevo)",
-   "pick": "again",
+   "pick": "new",
    "paint_again": "looks like a chapel; it must be a small wooden mosque with a crescent",
-   "new_prompt": "Bashkortostan, southern Ural mountains, a small white mosque with a green roof, one slim minaret topped by a crescent moon, birch trees"
+   "new_prompt": "a small white mosque with a green dome and a slim minaret topped by a golden crescent, birch trees, mountains",
+   "painted": "2026-12-23, pass 3; crescents drawn by script"
   },
   {
    "id": "bashkir-station_tuksanbayevo_1-eagle",
