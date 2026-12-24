@@ -40888,7 +40888,8 @@
  },
  "1d2d1413ac076a95031bac81a0c15417": {
   "crisp": true,
-  "said": "tab2",
+  "numbers": true,
+  "said": "tab iki",
   "text": "tab2",
   "voice": "facebook/mms-tts-tur"
  },
@@ -42047,7 +42048,8 @@
  },
  "1dfe996ecbe3b323ee7645933533a1bc": {
   "crisp": true,
-  "said": "1 nisan şaka günü",
+  "numbers": true,
+  "said": "bir nisan şaka günü",
   "text": "1 Nisan Şaka Günü",
   "voice": "facebook/mms-tts-tur"
  },
@@ -42613,7 +42615,8 @@
  },
  "1e6d75791c290e08eedc1bb6de43a711": {
   "crisp": true,
-  "said": "10'un-cu",
+  "numbers": true,
+  "said": "o-nun-cu",
   "text": "10'uncu",
   "voice": "facebook/mms-tts-tur"
  },
@@ -51465,6 +51468,12 @@
   "crisp": true,
   "said": "bu mektup sana",
   "text": "Bu mektup sana.",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "250459b37803995134104609f8c6179f": {
+  "crisp": true,
+  "said": "bu üretim",
+  "text": "Bu üretim.",
   "voice": "facebook/mms-tts-tur"
  },
  "250586b1bba2fa6fed5a51dacf2b89c8": {
@@ -63934,7 +63943,8 @@
  },
  "2dd6b7930e5c3433439902dd6132053d": {
   "crisp": true,
-  "said": "20'nci",
+  "numbers": true,
+  "said": "yir-min-ci",
   "text": "20'nci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -65297,7 +65307,8 @@
  },
  "2ede479c7df328ffd1d930ae01b8fa13": {
   "crisp": true,
-  "said": "60'ın-cı",
+  "numbers": true,
+  "said": "alt-mı-şın-cı",
   "text": "60'ıncı",
   "voice": "facebook/mms-tts-tur"
  },
@@ -73644,6 +73655,12 @@
   "text": "karpuzlar",
   "voice": "facebook/mms-tts-tur"
  },
+ "34e13e4130313a43da43e5bedbac5c05": {
+  "crisp": true,
+  "said": "bu ad",
+  "text": "Bu ad.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "34e341c7fc8f11a9fec2ac5db3fd4cfc": {
   "crisp": true,
   "said": "o huzurluydu",
@@ -78413,6 +78430,13 @@
   "text": "tör",
   "voice": "facebook/mms-tts-tur"
  },
+ "382ba5aa4b4f131fe6ab5e7a4b69dcf7": {
+  "crisp": true,
+  "numbers": true,
+  "said": "dr lee aynı zamanda türkiye'deki çocukların şimdi de hasta olmadan a he beş ne bir kuş gribi virüsüyle enfekte olmalarıyla ilgili haberler konusunda endişelerini ifade etti",
+  "text": "Dr. Lee, aynı zamanda Türkiye'deki çocukların şimdi de hasta olmadan A(H5N1) kuş gribi virüsüyle enfekte olmalarıyla ilgili haberler konusunda endişelerini ifade etti.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "382bb97e1256383c28032a02786c2c4a": {
   "crisp": true,
   "said": "ke-fal",
@@ -82425,7 +82449,8 @@
  },
  "3b0ee3e9df0e2f9650c4551b0154cc98": {
   "crisp": true,
-  "said": "6'ncı",
+  "numbers": true,
+  "said": "al-tın-cı",
   "text": "6'ncı",
   "voice": "facebook/mms-tts-tur"
  },
@@ -82497,7 +82522,8 @@
  },
  "3b1cf6fb0b77f74e2cf775359ab79a3f": {
   "crisp": true,
-  "said": "3'ün-cü",
+  "numbers": true,
+  "said": "ü-çün-cü",
   "text": "3'üncü",
   "voice": "facebook/mms-tts-tur"
  },
@@ -96318,7 +96344,8 @@
  },
  "44b0d3cd1103e5886fcbc9becf8272d5": {
   "crisp": true,
-  "said": "100'ün-cü",
+  "numbers": true,
+  "said": "yü-zün-cü",
   "text": "100'üncü",
   "voice": "facebook/mms-tts-tur"
  },
@@ -97437,6 +97464,12 @@
   "crisp": true,
   "said": "bö-rek",
   "text": "börek",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "4580d7067978e15a548694fbaacaeee6": {
+  "crisp": true,
+  "said": "bu kariyer",
+  "text": "Bu kariyer.",
   "voice": "facebook/mms-tts-tur"
  },
  "4580faac7b4923d8b654d774e05245a0": {
@@ -122098,7 +122131,8 @@
  },
  "56dec231f42ea49a7fbaae42484ca711": {
   "crisp": true,
-  "said": "0'in-ci",
+  "numbers": true,
+  "said": "sek-se-nin-ci",
   "text": "80'inci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -123906,7 +123940,8 @@
  },
  "58165d97463143685e4d773c251c3a15": {
   "crisp": true,
-  "said": "2'nci",
+  "numbers": true,
+  "said": "i-kin-ci",
   "text": "2'nci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -131706,7 +131741,8 @@
  },
  "5d80dc8316e51e79f1e16310d048845f": {
   "crisp": true,
-  "said": "40'ın-cı",
+  "numbers": true,
+  "said": "kır-kın-cı",
   "text": "40'ıncı",
   "voice": "facebook/mms-tts-tur"
  },
@@ -137439,6 +137475,13 @@
   "text": "karabiber",
   "voice": "facebook/mms-tts-tur"
  },
+ "619ec0169f97c77bc51ec09b25ecb0d9": {
+  "crisp": true,
+  "numbers": true,
+  "said": "bu normal bir arabada dikkatli bir şekilde planlanarak yapılabilir fakat bir dörde dört şiddetle tavsiye edilir ve birçok konuma sadece yüksek dingil mesafesi olan bir dörde dört ile ulaşılabilir",
+  "text": "Bu, normal bir arabada dikkatli bir şekilde planlanarak yapılabilir fakat bir 4x4 şiddetle tavsiye edilir ve birçok konuma sadece yüksek dingil mesafesi olan bir 4x4 ile ulaşılabilir.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "619edda63deef6b212f01643d2eaa432": {
   "crisp": true,
   "said": "ev-ri-mi-ni-ze",
@@ -139794,6 +139837,13 @@
   "text": "Salık",
   "voice": "facebook/mms-tts-tur"
  },
+ "638bae2900da183573f5c10b7f38d428": {
+  "crisp": true,
+  "numbers": true,
+  "said": "yıllardır kullanılmakta olan pek çok farklı film formatı vardır standart otuz beş mm film otuz altı çarpı yirmi dört milimetre negatif en yaygın kullanılanıdır",
+  "text": "Yıllardır kullanılmakta olan pek çok farklı film formatı vardır. Standart 35 mm film (36x24 mm negatif) en yaygın kullanılanıdır.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "638cb2748aeb769c3952fec15f95291d": {
   "crisp": true,
   "said": "elli üçüncü",
@@ -141396,6 +141446,12 @@
   "crisp": true,
   "said": "rast-la-ma",
   "text": "rastlama",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "64c1a59b9a5685f097bd67acb7a0e362": {
+  "crisp": true,
+  "said": "bu tahsil",
+  "text": "Bu tahsil.",
   "voice": "facebook/mms-tts-tur"
  },
  "64c1b08ec1ce9e53a11eaef53e5298f4": {
@@ -151260,6 +151316,12 @@
   "text": "mayınına",
   "voice": "facebook/mms-tts-tur"
  },
+ "6b672aeb764036ca09e386c30fc3b6e5": {
+  "crisp": true,
+  "said": "bu yakıt",
+  "text": "Bu yakıt.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "6b67a1e60cccb5fc77f68f00ff6664b7": {
   "crisp": true,
   "said": "cik-let-ler",
@@ -159102,7 +159164,8 @@
  },
  "70f31323b8a11eafbcff3e715339253e": {
   "crisp": true,
-  "said": "'in-ci",
+  "numbers": true,
+  "said": "be-şin-ci",
   "text": "5'inci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -169095,7 +169158,8 @@
  },
  "77e86f3fac18a87a4346c0616f725b7e": {
   "crisp": true,
-  "said": "izmit 1 ağustos 1",
+  "numbers": true,
+  "said": "izmit on yedi ağustos bin dokuz yüz doksan dokuz",
   "text": "İzmit, 17 Ağustos 1999",
   "voice": "facebook/mms-tts-tur"
  },
@@ -173364,7 +173428,8 @@
  },
  "7af563386858c050158e9c76630fdde8": {
   "crisp": true,
-  "said": "4'ün-cü",
+  "numbers": true,
+  "said": "dör-tün-cü",
   "text": "4'üncü",
   "voice": "facebook/mms-tts-tur"
  },
@@ -188880,6 +188945,12 @@
   "text": "Tuz, lütfen.",
   "voice": "facebook/mms-tts-tur"
  },
+ "85cbe66a0d304a0168582278a1d168d6": {
+  "crisp": true,
+  "said": "bu hidrojen",
+  "text": "Bu hidrojen.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "85cdd3005b0dcb0afe7fce0fe4985b17": {
   "crisp": true,
   "said": "sus-mak",
@@ -194734,7 +194805,8 @@
  },
  "89ecd829d3c8de8de929fe831c3e63ba": {
   "crisp": true,
-  "said": "30'un-cu",
+  "numbers": true,
+  "said": "o-tu-zun-cu",
   "text": "30'uncu",
   "voice": "facebook/mms-tts-tur"
  },
@@ -209221,6 +209293,13 @@
   "text": "gözetirsin",
   "voice": "facebook/mms-tts-tur"
  },
+ "93ce2e2fa85371377971cd00edf638d3": {
+  "crisp": true,
+  "numbers": true,
+  "said": "hırvatistan ve danimarka'daki şüpheli he beş ne bir vakaları doğrulanmadı",
+  "text": "Hırvatistan ve Danimarka'daki şüpheli H5N1 vakaları doğrulanmadı.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "93ceba387097e955b1fa2a90e490fecd": {
   "crisp": true,
   "said": "ba-ya",
@@ -216776,6 +216855,12 @@
   "crisp": true,
   "said": "va-nad-yum",
   "text": "vanadyum",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "99167f315dcdee3dfcdbe2e8d9e52e97": {
+  "crisp": true,
+  "said": "bu rekabet",
+  "text": "Bu rekabet.",
   "voice": "facebook/mms-tts-tur"
  },
  "9916e01b8a8b01422e83ee3ab60cf204": {
@@ -229081,7 +229166,8 @@
  },
  "a2091d0b22e5543027472775d1ca22f5": {
   "crisp": true,
-  "said": "31 çekmek",
+  "numbers": true,
+  "said": "otuz bir çekmek",
   "text": "31 çekmek",
   "voice": "facebook/mms-tts-tur"
  },
@@ -229681,7 +229767,8 @@
  },
  "a27385e0d9a2d0550f38e112d18e4cfd": {
   "crisp": true,
-  "said": "bu izmit 1 ağustos 1",
+  "numbers": true,
+  "said": "bu izmit on yedi ağustos bin dokuz yüz doksan dokuz",
   "text": "Bu — İzmit, 17 Ağustos 1999.",
   "voice": "facebook/mms-tts-tur"
  },
@@ -238106,7 +238193,8 @@
  },
  "a84fc0d2d6d2eca2667c6baa7816d21d": {
   "crisp": true,
-  "said": "0'ın-cı",
+  "numbers": true,
+  "said": "dok-sa-nın-cı",
   "text": "90'ıncı",
   "voice": "facebook/mms-tts-tur"
  },
@@ -258517,7 +258605,8 @@
  },
  "b6f88125414df8e8f79e54abd0ee8c8b": {
   "crisp": true,
-  "said": "0'in-ci",
+  "numbers": true,
+  "said": "yet-mi-şin-ci",
   "text": "70'inci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -271625,7 +271714,8 @@
  },
  "c08013877fa5cd43e57bf38b74549610": {
   "crisp": true,
-  "said": "1'in-ci",
+  "numbers": true,
+  "said": "bi-rin-ci",
   "text": "1'inci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -276484,6 +276574,12 @@
   "crisp": true,
   "said": "çık-ma-ya-cak-lar",
   "text": "çıkmayacaklar",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "c3d30b7c1c282328b14dc712927b4472": {
+  "crisp": true,
+  "said": "bu muhabir",
+  "text": "Bu muhabir.",
   "voice": "facebook/mms-tts-tur"
  },
  "c3d3a3c46dd7a1485ecc543d73774685": {
@@ -283671,6 +283767,12 @@
   "text": "değilin",
   "voice": "facebook/mms-tts-tur"
  },
+ "c8dba52a497cbf8eea087273e69c1693": {
+  "crisp": true,
+  "said": "bu hareket",
+  "text": "Bu hareket.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "c8dda2f25fe3abdc1c7bc8a578473f7f": {
   "crisp": true,
   "said": "apart otel",
@@ -286754,7 +286856,8 @@
  },
  "cb0e6de427598d66161b5d4fdd68b37b": {
   "crisp": true,
-  "said": "0'nci",
+  "numbers": true,
+  "said": "el-lin-ci",
   "text": "50'nci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -294916,7 +295019,8 @@
  },
  "d0e17f106b29b1aebc4aa0a41fcb759e": {
   "crisp": true,
-  "said": "'in-ci",
+  "numbers": true,
+  "said": "se-ki-zin-ci",
   "text": "8'inci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -300498,7 +300602,8 @@
  },
  "d4ea4758f229215d0324db8ca0da551a": {
   "crisp": true,
-  "said": "'un-cu",
+  "numbers": true,
+  "said": "do-ku-zun-cu",
   "text": "9'uncu",
   "voice": "facebook/mms-tts-tur"
  },
@@ -312282,6 +312387,12 @@
   "text": "gaco",
   "voice": "facebook/mms-tts-tur"
  },
+ "dd2cab26e69d5784dab5e8a18571cd0b": {
+  "crisp": true,
+  "said": "bu hafta",
+  "text": "Bu hafta.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "dd2cd4a7e71caabe4ec9a3e079b20727": {
   "crisp": true,
   "said": "ben boşandım",
@@ -315291,7 +315402,8 @@
  },
  "df647da0039bd3f666369cd052eac078": {
   "crisp": true,
-  "said": "0'lar",
+  "numbers": true,
+  "said": "dok-san-lar",
   "text": "90'lar",
   "voice": "facebook/mms-tts-tur"
  },
@@ -316874,6 +316986,12 @@
   "crisp": true,
   "said": "dön-dü-rül-mek",
   "text": "döndürülmek",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "e081444967d1abf09c80386d76bc6d23": {
+  "crisp": true,
+  "said": "bu beklenti",
+  "text": "Bu beklenti.",
   "voice": "facebook/mms-tts-tur"
  },
  "e0818bd2028ebc520715b4d1c177893e": {
@@ -331157,6 +331275,12 @@
   "text": "gücün",
   "voice": "facebook/mms-tts-tur"
  },
+ "ea6cf0ca9b9f028c417c7fcf945768f1": {
+  "crisp": true,
+  "said": "bu yanıt",
+  "text": "Bu yanıt.",
+  "voice": "facebook/mms-tts-tur"
+ },
  "ea6d0010d6cc8e17462e94c2108e52c3": {
   "crisp": true,
   "said": "ar-pa-nın",
@@ -334624,6 +334748,12 @@
   "crisp": true,
   "said": "ovechkin'in gecedeki ilk asisti çaylak nicklas backstrom'un maçı kazandıran golüne dönüştü",
   "text": "Ovechkin'in gecedeki ilk asisti, çaylak Nicklas Backstrom'un maçı kazandıran golüne dönüştü.",
+  "voice": "facebook/mms-tts-tur"
+ },
+ "ecc6add0f09cc4d4e1c2739004a4f930": {
+  "crisp": true,
+  "said": "bu ekonomi",
+  "text": "Bu ekonomi.",
   "voice": "facebook/mms-tts-tur"
  },
  "ecc79ad3ae7b89f01212649626136064": {
@@ -344203,7 +344333,8 @@
  },
  "f3b876d0dfea7faa20c0ce69d26cfd82": {
   "crisp": true,
-  "said": "1000'in-ci",
+  "numbers": true,
+  "said": "bi-nin-ci",
   "text": "1000'inci",
   "voice": "facebook/mms-tts-tur"
  },
@@ -346312,7 +346443,8 @@
  },
  "f4fe7bd1e1807e8c5d248aaaa67cae2d": {
   "crisp": true,
-  "said": "'nci",
+  "numbers": true,
+  "said": "ye-din-ci",
   "text": "7'nci",
   "voice": "facebook/mms-tts-tur"
  },

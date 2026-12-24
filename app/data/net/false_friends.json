@@ -1,0 +1,24 @@
+{
+  "about": "🎭 False friends: words from the same old word that now mean different things in two Minds. Each pair is a cognate in Wiktionary, and each meaning is checked in two places: Wiktionary (kaikki.org) and the palace dictionaries. Hand-picked, so near-synonyms (fog and smoke, mosque and small mosque) are left out.",
+  "src": "Wiktionary cognate links; meanings from Wiktionary (kaikki.org) and the palace dictionaries, 2026-12-24",
+  "pairs": [
+    ["ba", "ейән", "grandson", "tr", "yeğen", "nephew or niece", ""],
+    ["ba", "кисә", "yesterday", "tr", "gece", "night", "Bashkir кисә is also an evening party."],
+    ["ba", "кис", "evening", "tr", "geç", "late", ""],
+    ["ba", "төтөн", "smoke", "tr", "tütün", "tobacco", ""],
+    ["ba", "эйе", "yes", "tr", "iyi", "good", ""],
+    ["ba", "яҙ", "spring (the season)", "tr", "yaz", "summer", "Old Turkish yaz could also mean spring."],
+    ["ba", "ҡайын", "birch", "tr", "kayın", "beech", ""],
+    ["ba", "ҡала", "city, town", "tr", "kale", "fortress, castle", ""],
+    ["ba", "ҡорт", "bee, worm", "tr", "kurt", "wolf", "Wiktionary gives wolf as a rarer sense of ҡорт too."],
+    ["ba", "һуң", "late, after", "tr", "son", "last, end", ""],
+    ["ba", "һүрәт", "picture, drawing", "tr", "surat", "face", ""],
+    ["ba", "өлкә", "region, province", "tr", "ülke", "country", ""],
+    ["ba", "тауар", "goods, wares", "tr", "davar", "sheep, goats, livestock", ""],
+    ["ba", "арба", "cart", "tr", "araba", "car", "Turkish araba was a cart first, and still can be."],
+    ["ba", "матур", "beautiful", "tr", "bahadır", "brave, hero", ""],
+    ["ba", "йәшен", "lightning", "tr", "ışın", "ray of light", ""],
+    ["ba", "бейек", "high, tall", "tr", "büyük", "big, great", ""],
+    ["ba", "кейәү", "bridegroom", "tt", "кияү", "son-in-law", "Bashkir кейәү is also a young husband."]
+  ]
+}

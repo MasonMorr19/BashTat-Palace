@@ -37,7 +37,7 @@ PIC_PACK = 3_000_000         # about 3 MB of base64 pictures a file
 CACHE = Path.home() / ".cache" / "bashtat-artifact"
 PALACES = {"bashkir": "palaces/bashkir/app/audio_bak", "tatar": "palaces/tatar/audio_tat", "turkish": "palaces/turkish/audio_tr",
            "russian": "palaces/russian/audio_rus"}
-COPY = ["app.js", "data.js", "verbs.js", "cases.js", "map.js", "style.css", "map/volga-map.js",
+COPY = ["app.js", "data.js", "verbs.js", "cases.js", "map.js", "style.css", "map/volga-map.js", "map/world-map.js",
         "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css", "vendor/leaflet/LICENSE"]
 # Words and word pairs that must never reach the web copy (names and places the owner asked to keep out,
 # and the private parts' names), kept as md5 prefixes so this public file does not spell them.

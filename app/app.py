@@ -31,6 +31,7 @@ from utils.retry import RetryConfig
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from build_explorer import beats, inline_page as explorer_page, map_page, study_zip  # noqa: E402
 import nature_walk  # noqa: E402
+import selam_gaps  # noqa: E402
 import station_rooms  # noqa: E402
 
 
@@ -143,11 +144,76 @@ def generate_audio_with_retry(text: str, slow: bool = True, language: str = 'ru'
     return None
 
 
+def even_audio(clip: bytes):
+    """Play a recorded clip as loud as the loudest language (tools/loudness.py): the browser adds this
+    palace's gain through a limiter. Languages that need no gain keep Streamlit's own player."""
+    db = (_load_json("shared", "loudness.json", {}) or {}).get("gainDb", {}).get(current_palace(), 0)
+    if not db:
+        st.audio(clip, format='audio/mp3', autoplay=True)
+        return
+    import base64
+    import streamlit.components.v1 as components
+    b64 = base64.b64encode(clip).decode("ascii")
+    components.html(f"""<button id="b" style="font-size:1.1rem;padding:6px 14px;border-radius:8px;cursor:pointer">▶ Play</button>
+<script>
+var ctx, buf, raw = Uint8Array.from(atob("{b64}"), function (c) {{ return c.charCodeAt(0); }}).buffer;
+document.getElementById("b").onclick = function () {{
+  ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+  var go = function (b) {{
+    buf = b; var s = ctx.createBufferSource(), g = ctx.createGain(), lim = ctx.createDynamicsCompressor();
+    lim.threshold.value = -3; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1;
+    g.gain.value = Math.pow(10, {db} / 20); s.buffer = b; s.connect(g); g.connect(lim); lim.connect(ctx.destination); s.start();
+  }};
+  ctx.resume(); if (buf) go(buf); else ctx.decodeAudioData(raw.slice(0), go);
+}};
+document.getElementById("b").onclick();  // it only appears after a tap on 🔊, so it starts at once; the button repeats it
+</script>""", height=48)
+
+
+def play_page(lines: list):
+    """One button that plays the recorded clips of these (text, English) lines in turn, as loud as the
+    loudest language. The same button stops it, and the line being read is shown beside it."""
+    import base64
+    import streamlit.components.v1 as components
+    db = (_load_json("shared", "loudness.json", {}) or {}).get("gainDb", {}).get(current_palace(), 0)
+    rows = [[t, en, base64.b64encode(c).decode("ascii")] for t, en, c in ((t, en, mms_clip(t)) for t, en in lines) if c]
+    if not rows:
+        st.caption("No recorded voice on this page.")
+        return
+    data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
+    components.html(f"""<div style="font-family:sans-serif;display:flex;gap:14px;align-items:center">
+<button id="b" style="font-size:1.05rem;padding:8px 16px;border-radius:8px;cursor:pointer;white-space:nowrap">▶ Play this page</button>
+<div style="background:#fff;color:#31333f;border-radius:8px;padding:4px 10px"><b id="t">{len(rows)} recorded sentences</b><br><span id="e"></span></div></div>
+<script>
+var rows = {data}, ctx, src = null, run = 0, b = document.getElementById("b");
+function show(t, e) {{ document.getElementById("t").textContent = t; document.getElementById("e").textContent = e; }}
+function stop() {{ run++; if (src) {{ src.onended = null; src.stop(); src = null; }} b.textContent = "▶ Play this page"; }}
+function next(i, me) {{
+  if (me !== run) return;
+  if (i >= rows.length) {{ stop(); show("Done", rows.length + " sentences"); return; }}
+  show(rows[i][0], rows[i][1]);
+  var raw = Uint8Array.from(atob(rows[i][2]), function (c) {{ return c.charCodeAt(0); }}).buffer;
+  ctx.decodeAudioData(raw, function (buf) {{
+    if (me !== run) return;
+    var g = ctx.createGain(), lim = ctx.createDynamicsCompressor(); src = ctx.createBufferSource();
+    lim.threshold.value = -3; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1;
+    g.gain.value = Math.pow(10, {db} / 20); src.buffer = buf; src.connect(g); g.connect(lim); lim.connect(ctx.destination);
+    src.onended = function () {{ src = null; setTimeout(function () {{ next(i + 1, me); }}, 600); }}; src.start();
+  }}, function () {{ next(i + 1, me); }});
+}}
+b.onclick = function () {{
+  if (b.textContent.indexOf("Stop") >= 0) {{ stop(); return; }}
+  ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume();
+  b.textContent = "⏹ Stop"; next(0, ++run);
+}};
+</script>""", height=90)
+
+
 def play_audio(text: str, slow: bool = True, language: str = 'ru'):
     """Generate and play audio for the palace's text with caching and retry logic."""
     clip = mms_clip(text)
     if clip:
-        st.audio(clip, format='audio/mp3')
+        even_audio(clip)
         st.caption(f"🎙️ {P()['lang']} voice ({P().get('voice', 'Meta MMS')})")
         return
     if language == 'ru':
@@ -268,12 +334,13 @@ BASHKIR_ONLY = ("Golden Light", "Independence", "Four Birds", "Ural-Batyr", "Geo
 TATAR_ONLY = ("Verb Lab", "Tatar Grammar", "Сәлам course", "Lectures & Books", "Tatar Mind TV", "Tatarstan map")
 # Rooms written once, in the browser app (explorer/app.js): Streamlit shows that same room, so the
 # PC app and Streamlit keep the same content. Name -> browser room key.
-BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace",
+BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace", "☮️ Peace atlas": "atlas",
                  "➕ Add word": "addword", "📚 Text hunt": "hunt",
                  "📐 Russian Grammar": "rugrammar"}
-TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı")
+TURKISH_ONLY = ("Şiir ve Şarkı",)
+VERB_SHEET = ("Verb Sheet",)  # Bashkort and Turkish (Tatar has the fuller Verb Lab)
 RUSSIAN_ONLY = ("Russian Grammar",)
-NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
+NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet", "russian": "RusNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
 
@@ -290,6 +357,13 @@ def browser_room(tab: str, palace: str):
     start = "<script>window.BASHTAT_START = " + json.dumps({"tab": tab, "palace": palace}) + ";</script>"
     html = explorer_page(hosted=True).replace('<script>\nwindow.BASHTAT_HOSTED', start + '<script>\nwindow.BASHTAT_HOSTED', 1)
     components.html(html, height=900, scrolling=True)
+
+
+def new_room_first(tab: str, older: str):
+    """The browser app's room on top; the older Streamlit page stays one click away."""
+    if st.radio("Room", ["✨ New room", older], horizontal=True, key=f"which_{tab}", label_visibility="collapsed") != older:
+        browser_room(tab, current_palace())
+        st.stop()
 
 
 def current_palace() -> str:
@@ -405,7 +479,7 @@ def load_selam():
     return _load_json("tatar", "selam.json", {"modules": []})
 
 
-def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str):
+def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str, listen: bool = False):
     """One multiple-choice question at a time, four options, score kept for the visit."""
     import random
     if len(items) < 2:
@@ -419,7 +493,11 @@ def selam_quiz(key: str, items: list, prompt_of, answer_of, intro: str):
     options = rng.sample(wrong, min(3, len(wrong))) + [answer_of(item)]
     rng.shuffle(options)
     st.markdown(intro)
-    st.markdown(f"### {prompt_of(item)}")
+    if listen:
+        if st.button("🔊 Listen", key=f"{key}_play_{state['seed']}"):
+            play_audio(prompt_of(item))
+    else:
+        st.markdown(f"### {prompt_of(item)}")
     cols = st.columns(len(options))
     for i, opt in enumerate(options):
         if cols[i].button(opt, key=f"{key}_opt_{state['seed']}_{i}", use_container_width=True):
@@ -1054,6 +1132,7 @@ pages = [
     "📻 Radio & podcasts",
     "📥 Study files",
     "🕊️ Peace Gate",
+    "☮️ Peace atlas",
     "📐 Russian Grammar",
     "➕ Add word",
     "📚 Text hunt",
@@ -1062,13 +1141,14 @@ pages = [
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY + RUSSIAN_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Russian Grammar"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Peace atlas", "Russian Grammar", "Net Explorer"))]
+    pages = [p.replace("BashkortNet", NET_NAME["russian"]) for p in pages]
 else:
-    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
+    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY + VERB_SHEET)
     pages = [p for p in pages if not any(t in p for t in hidden + RUSSIAN_ONLY)]
     pages = [p.replace("BashkortNet", NET_NAME[current_palace()]) for p in pages]
     st.sidebar.caption(f"Coming to {P()['name']} as its {P()['lang']} content is written: "
-                       + ", ".join(h for h in hidden if h not in TURKISH_ONLY) + ".")
+                       + ", ".join(h for h in hidden if h not in TURKISH_ONLY + VERB_SHEET) + ".")
 
 selected_page = st.sidebar.radio("Navigate", pages, label_visibility="collapsed")
 LANG = P()["lang"]  # "Bashkir" or "Tatar": the shared rooms speak of the palace you are in
@@ -2792,6 +2872,7 @@ elif "Audio Dictionary" in selected_page:
 
 # === PAGE: REVIEW (Fixed ZeroDivisionError) ===
 elif "Review" in selected_page:
+    new_room_first("review", "🗂️ Older review list (SM-2)")
     st.title("🔄 Spaced Repetition Review")
     st.markdown("*Review learned words using the SM-2 algorithm for optimal retention.*")
 
@@ -3033,12 +3114,12 @@ elif any(n in selected_page for n in NET_NAME.values()):
     with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish, Russian)", expanded=True):
         st.markdown("Search any word to see its twins in the other languages, its palace station, its OCM themes "
                     "and roots shared across the Minds, such as **S-L-M** (*сәлам*, *сәләм*, *selam*, *salamat*). "
-                    "Older words that ours came from (Arabic, Persian, Ottoman, old Turkic) have their own colours. "
+                    "Older words that ours came from (Arabic, Persian, Ottoman, old Turkic, old Slavic) have their own colours. "
                     "Dashed lines rest on one source (Apertium twins, Wiktionary histories): likely, not checked twice. "
                     "Everything works offline; Neo4j is optional.")
         if net_page.is_file():
             import streamlit.components.v1 as components
-            components.html(net_page.read_text(encoding="utf-8"), height=760, scrolling=True)
+            components.html(net_page.read_text(encoding="utf-8").replace("const START = '';", f"const START = '{current_palace()}';"), height=760, scrolling=True)
             c1, c2, c3 = st.columns(3)
             c1.download_button("⬇️ Offline viewer (net.html)", net_page.read_bytes(), "bashtat_net.html", "text/html")
             for col, name, mime in ((c2, "bashtat_net.json", "application/json"), (c3, "bashtat_net.cypher", "text/plain")):
@@ -3058,7 +3139,7 @@ elif any(n in selected_page for n in NET_NAME.values()):
     st.markdown("### 🗄️ Neo4j and 💎 Obsidian")
     st.markdown("**Neo4j** answers questions, such as *which Arabic words live in three of our languages?* Load "
                 "`bashtat_net.cypher`, then paste a question from the file below. **Obsidian** is for wandering: every word "
-                "is a note you can walk from, with five graphs already drawn. Both work with no internet.")
+                "is a note you can walk from, with seven graphs already drawn. Both work with no internet.")
     q_file = ROOT_DIR / "net" / "queries.cypher"
     c1, c2 = st.columns(2)
     if q_file.is_file():
@@ -3863,6 +3944,18 @@ elif "Your Journey" in selected_page:
     
     st.markdown("---")
     
+    # Rules of the walk (Ricci's rule and the older rules it grew from): only on this page
+    _rules = _PRACTICE.get("walkRules") or {}
+    if _rules.get("rules"):
+        st.markdown("### 🧭 Rules of the walk")
+        st.markdown(f"*{_rules['intro']}*")
+        _cols = st.columns(3)
+        for _i, _r in enumerate(_rules["rules"]):
+            with _cols[_i % 3]:
+                st.markdown(f"**{_r['name']}**  \n{_r['rule']}")
+                st.caption(f"In BashTat: {_r['here']} · {_r['source']}")
+        st.markdown("---")
+
     # Reflection Journal
     st.markdown("### 📝 Reflection Journal")
     st.markdown("*\"Choose, and you shall see what validity there is in it.\"* — Kierkegaard")
@@ -4086,7 +4179,11 @@ elif "Сәлам course" in selected_page:
         lessons = mod["lessons"]
         les = lessons[st.selectbox("Lesson", range(len(lessons)), key=f"selam_lesson_{mod['id']}",
                                    format_func=lambda i: f"{lessons[i]['n']} {lessons[i]['tt']} · {lessons[i]['en']}")]
-        tab_w, tab_s, tab_q, tab_k = st.tabs(["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "👤 Кем or Нәрсә?"])
+        kk = [dict(w, ans="Кем? (who)" if w["kem"] else "Нәрсә? (what)")
+              for l in lessons for w in l["words"] if "kem" in w]
+        names = ["🃏 Words", "💬 What do you say?", "❓ Meaning quiz", "🗣️ Sentence quiz", "🎧 Listen", "✏️ Fill the gap"]
+        tabs = st.tabs(names + (["👤 Кем or Нәрсә?"] if kk else []))
+        tab_w, tab_s, tab_q, tab_f, tab_l, tab_g = tabs[:6]
         with tab_w:
             if les.get("rule"):
                 st.info(les["rule"])
@@ -4116,11 +4213,21 @@ elif "Сәлам course" in selected_page:
         with tab_q:
             selam_quiz(f"selam_q_{mod['id']}_{les['n']}", les["words"], lambda w: w["tt"], lambda w: w["en"],
                        "What does it mean? Tap the English.")
-        with tab_k:
-            kk = [dict(w, ans="Кем? (who)" if w["kem"] else "Нәрсә? (what)")
-                  for l in lessons for w in l["words"] if "kem" in w]
-            selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
-                       "Do you ask **кем?** or **нәрсә?** about it? (Animals get кем? too.)")
+        with tab_f:
+            selam_quiz(f"selam_sent_{mod['id']}", [f for l in lessons for f in l.get("frames", [])],
+                       lambda f: f["tt"], lambda f: f["en"], "Read the whole sentence, then pick what it says.")
+        frames = [f for l in lessons for f in l.get("frames", [])]
+        with tab_l:
+            selam_quiz(f"selam_listen_{mod['id']}", frames, lambda f: f["tt"], lambda f: f["en"],
+                       "Listen without reading, then pick what you heard.", listen=True)
+        with tab_g:
+            gaps = [dict(f, gap=selam_gaps.gap(f["tt"])[0], word=selam_gaps.gap(f["tt"])[1]) for f in frames]
+            selam_quiz(f"selam_gap_{mod['id']}", gaps, lambda f: f"{f['gap']}  \n*{f['en']}*", lambda f: f["word"],
+                       "One word is missing. Which one fits?")
+        if kk:
+            with tabs[6]:
+                selam_quiz(f"selam_kem_{mod['id']}", kk, lambda w: f"{w['tt']} ({w['en']})", lambda w: w["ans"],
+                           "Do you ask **кем?** or **нәрсә?** about it?")
 
 elif "Lectures & Books" in selected_page:
     st.title("🎓 Lectures & Books — Лекцияләр һәм китаплар")
@@ -4150,36 +4257,9 @@ elif "Tatarstan map" in selected_page:
 
 # === PAGE: VERB SHEET (Turkish Mind) ===
 elif "Verb Sheet" in selected_page:
-    st.title("📇 Fiil tablosu · Turkish verb sheet")
-    data = _load_json("turkish", "verbs.json", {"verbs": [], "filled": 0})
-    total = sum(len(t["rows"]) * 2 for v in data["verbs"] for t in v["tenses"])
-    st.markdown("*One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in "
-                "Obsidian (Türkiye Vault → verbs/), then run **build_turkish.bat**. … = not filled in yet.*")
-    st.caption(f"🏮 {data['filled']} of {total} forms filled in")
-    q = st.text_input("Search a verb (Turkish or English)", key="tr_verb_search").strip().lower()
-    verbs = [v for v in data["verbs"] if not q or q in v["infinitive"].lower() or q in v["english"].lower()]
-    ncol = 3  # desktop rule: three equal columns (Streamlit stacks them on a phone)
-    for i in range(0, len(verbs), ncol):
-        cols = st.columns(ncol)
-        for col, v in zip(cols, verbs[i:i + ncol]):
-            with col.container(border=True):
-                st.markdown(f"<div style='font-size:1.7em;font-weight:700'>{v['infinitive']}</div>"
-                            f"<div style='color:#666'>{v['english']} · {v['station']}</div>", unsafe_allow_html=True)
-                if st.button("🔊", key=f"trv_say_{v['infinitive']}"):
-                    play_audio(v["infinitive"])
-                tabs = st.tabs([t["en"] for t in v["tenses"]])
-                for tab, t in zip(tabs, v["tenses"]):
-                    with tab:
-                        rows = "".join(
-                            f"<tr><td style='color:#777'>{p}</td>"
-                            f"<td style='background:#eaf4ec;font-size:1.15em'>{yes}</td>"
-                            f"<td style='background:#f9ebe6;color:#9a3b2b;font-size:1.15em'>{no}</td></tr>"
-                            for p, yes, no in t["rows"])
-                        st.markdown(f"<div style='color:#777;font-size:.9em'>{t['tr']} · {t['suffix']}</div>"
-                                    "<table style='width:100%;border-collapse:collapse'>"
-                                    "<tr><th></th><th style='background:#cfe3d2'>+ yes</th>"
-                                    f"<th style='background:#f0d2cb'>− no</th></tr>{rows}</table>",
-                                    unsafe_allow_html=True)
+    # The browser app's own sheet (Tatar worksheet layout), so the PC app and Streamlit match
+    st.title("🧩 Bashkort verb sheet" if current_palace() == "bashkir" else "📇 Fiil tablosu · Turkish verb sheet")
+    browser_room("baverbs" if current_palace() == "bashkir" else "trverbs", current_palace())
 
 # === PAGE: ŞİİR VE ŞARKI (Turkish Mind) ===
 elif "Şiir ve Şarkı" in selected_page:
@@ -4205,6 +4285,7 @@ elif "Şiir ve Şarkı" in selected_page:
 
 # === PAGE: POOK PLACES (Turkish Mind) ===
 elif "Perches" in selected_page:
+    new_room_first("pook", "📜 Older list")
     st.title("🦅 Perches · zoom in room by room")
     entries, places = nature_walk.load()
     st.subheader("🌲 Nature walk · 🏠 Everyday life")
@@ -4274,11 +4355,18 @@ elif "Example Sentences" in selected_page:
     if not sents:
         st.info(f"No open example sentences for {P()['name']} yet.")
     else:
+        import occasions  # tools/occasions.py: the same groups as the browser app
+        occ_ix = occasions.index(sents, lambda x: x.get("en", ""))
+        occ_names = dict(occasions.labels())
+        occ_keys = [""] + [k for k in occ_names if k in occ_ix]
+        occ = st.radio("Occasion", occ_keys, horizontal=True, key="ex_occ",
+                       format_func=lambda k: "All" if not k else f"{occ_names[k]} · {len(occ_ix[k]):,}")
+        pool = [sents[i] for i in occ_ix[occ]] if occ else sents
         q = st.text_input(f"Search {LANG} or English", key="ex_q", placeholder="Type a word...").strip().lower()
-        hits = [x for x in sents if not q or q in x["t"].lower() or q in x.get("en", "").lower()]
+        hits = [x for x in pool if not q or q in x["t"].lower() or q in x.get("en", "").lower()]
         per = 75
         pages_n = max(1, -(-len(hits) // per))
-        pk = f"ex_pg_{current_palace()}_{q}"  # one page number per palace and search
+        pk = f"ex_pg_{current_palace()}_{occ}_{q}"  # one page number per palace, occasion and search
 
         def _flip(to):
             st.session_state[pk] = max(1, min(pages_n, to))
@@ -4300,15 +4388,18 @@ elif "Example Sentences" in selected_page:
         st.number_input("Go to page", 1, pages_n, key=pk)
         _pager("top")
         pg = st.session_state[pk] - 1
-        for i, x in enumerate(hits[pg * per:(pg + 1) * per]):
+        shown = hits[pg * per:(pg + 1) * per]
+        if shown and st.toggle("▶ Play this page", key="ex_playall", help="Loads the recordings of the sentences below"):
+            play_page([(x["t"], x.get("en", "")) for x in shown])
+        for i, x in enumerate(shown):
             c1, c2 = st.columns([1, 12])
-            with c1:
-                if st.button("🔊", key=f"ex_{pg}_{i}"):
-                    play_audio(x["t"])
+            hear = c1.button("🔊", key=f"ex_{pg}_{i}")
             with c2:
                 st.markdown(f"<div style='font-size:1.3em'>{x['t']}</div>", unsafe_allow_html=True)
                 src = srcs.get(x.get("src"), {}).get("name", x.get("src", ""))
                 st.caption(f"{x.get('en', '')} · {src}")
+                if hear:
+                    play_audio(x["t"])
         _pager("foot")
         st.caption("Sources: " + " · ".join(f"[{v['name']}]({v['url']}) ({v['licence']})" for v in srcs.values()))
 

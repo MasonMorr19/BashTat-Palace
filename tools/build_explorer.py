@@ -19,10 +19,12 @@ import sys
 import unicodedata
 
 if __package__:
-    from . import nature_walk, station_rooms
+    from . import nature_walk, occasions, selam_gaps, station_rooms
 else:
     import nature_walk
+    import selam_gaps
     import station_rooms
+    import occasions
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "explorer" / "data.js"
@@ -228,7 +230,11 @@ def rooms():
     gl = read_opt(ROOT / "app" / "data" / "bashkir" / "golden_light_data.json")
     abc = gl.get("alphabet", {})
     epic = read_opt(ROOT / "app" / "data" / "bashkir" / "ural_batyr_epic.json")
+    ba_verbs = read_opt(ROOT / "app" / "data" / "bashkir" / "verbs.json")  # tools/bashkir_verbs.py
     return {"trVerbs": {"filled": tr_verbs.get("filled", 0), "verbs": tr_verbs.get("verbs", [])},
+            "baVerbs": {"filled": ba_verbs.get("filled", 0), "verbs": ba_verbs.get("verbs", [])},
+            "trios": read_opt(ROOT / "app" / "data" / "shared" / "verb_trios.json").get("trios", []),  # ↔️ Side by side
+            "routes": read_opt(ROOT / "app" / "data" / "shared" / "perch_routes.json").get("routes", []),  # 🥾 Walk-through
             "songs": songs.get("songs", []),
             "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")},
             "golden": gl.get("golden_light", {}), "independence": gl.get("independence", {}),
@@ -237,6 +243,7 @@ def rooms():
             "practice": read_opt(ROOT / "app" / "data" / "shared" / "practice.json"),
             "selam": selam(),
             "peace": peace_gate(),
+            "atlas": peace_atlas(),
             "builder": builder(),
             "lectures": read_opt(ROOT / "app" / "data" / "tatar" / "media.json") or [],
             "culture": culture(),
@@ -312,6 +319,21 @@ def peace_gate():
     return d
 
 
+def peace_atlas():
+    """☮️ Peace atlas (app/data/shared/peace_atlas.json): the places, the peace-word family and each
+    language's word for peace with its clip (the Peace Gate's doors; Russian from the atlas file).
+    The page finds each walk's closing word itself, from the walks in this file."""
+    a = read_opt(ROOT / "app" / "data" / "shared" / "peace_atlas.json")
+    if not a:
+        return {}
+    gate = {d["palace"]: d for d in peace_gate().get("doors", []) if d.get("palace")}
+    words = {p: {"w": d["w"], "en": "peace", "clip": d.get("clip", "")} for p, d in gate.items()}
+    ru = a["russian_peace"]
+    words["russian"] = {"w": ru["w"], "en": ru["en"], "clip": clip_map("russian").get(norm(ru["w"]), "")}
+    assert all(x["clip"] for x in words.values()), "every language's word for peace needs a recording"
+    return {"about": a["about"], "family": a["family"], "peace": words, "places": a["places"]}
+
+
 def selam():
     """📗 Сәлам course (Tatar Mind): our drills in the order of the school course (app/data/tatar/selam.json),
     with the beats of each word added, as the Streamlit room shows them."""
@@ -320,6 +342,8 @@ def selam():
         for les in m.get("lessons", []):
             for w in les.get("words", []):
                 w["beats"] = beats(w["tt"])
+            for f in les.get("frames", []):
+                f["gap"], f["word"] = selam_gaps.gap(f["tt"])
     return sd
 
 
@@ -440,10 +464,12 @@ def open_data(palace):
             have.add(mine.lower())
     if twins and any(e[3] == "twin" for e in entries):
         sources["twin"] = twins["source"]
+    sentences = ([[e["sentence"], e.get("sentence_en", ""), "", "mine", ""] for e in yours if e.get("sentence")] +
+                 [[s, "", "", "text", title.get(tid, tid)] for s, tid in texts.get("sentences", [])] +
+                 [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])])
     return {"entries": entries,
-            "sentences": [[e["sentence"], e.get("sentence_en", ""), "", "mine", ""] for e in yours if e.get("sentence")] +
-                         [[s, "", "", "text", title.get(tid, tid)] for s, tid in texts.get("sentences", [])] +
-                         [[x["t"], x["en"], x.get("url", ""), x["src"], x.get("twin", "")] for x in ex.get("sentences", [])],
+            "sentences": sentences,
+            "occasions": occasions.index(sentences),  # {occasion id: [sentence numbers]} (tools/occasions.py)
             "texts": texts.get("texts", []),
             "mine": [{k: e[k] for k in ("w", "en", "src", "added", "place", "room", "sentence", "sentence_en", "twins") if k in e}
                      for e in yours],
@@ -511,7 +537,9 @@ def build():
                               for lang in CLIP_INDEX},
             "open": {p: open_data(p) for p in CLIP_INDEX},
             "endings": read_opt(ROOT / "app" / "data" / "shared" / "endings.json"),
-            "rugrammar": read_opt(ROOT / "app" / "data" / "russian" / "grammar.json")}
+            "rugrammar": read_opt(ROOT / "app" / "data" / "russian" / "grammar.json"),
+            "occasionNames": [list(x) for x in occasions.labels()],  # in display order
+            "loudness": (read_opt(ROOT / "app" / "data" / "shared" / "loudness.json") or {}).get("gainDb", {})}
     body = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     body = body.replace("</", "<\\/")  # safe to inline in a <script> (Streamlit)
     return "// Made by tools/build_explorer.py from the palaces. Do not edit by hand.\n" \
@@ -535,6 +563,7 @@ def inline_page(hosted=True):
         '<link rel="stylesheet" href="vendor/leaflet/leaflet.css">': "<style>\n" + (here / "vendor" / "leaflet" / "leaflet.css").read_text(encoding="utf-8") + "\n</style>",
         '<script src="vendor/leaflet/leaflet.js"></script>': "<script>\n" + (here / "vendor" / "leaflet" / "leaflet.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="map/volga-map.js"></script>': "<script>\n" + (here / "map" / "volga-map.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="map/world-map.js"></script>': "<script>\n" + (here / "map" / "world-map.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="map.js"></script>': "<script>\n" + (here / "map.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
     }

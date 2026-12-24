@@ -40,6 +40,7 @@ bak = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(bak)
 sys.path.insert(0, str(ROOT / "tools"))
 from build_explorer import beats  # noqa: E402
+from say_numbers import misread, say_numbers  # noqa: E402
 
 norm, key, collect, BASHKIR_ONLY = bak.norm, bak.key, bak.collect, bak.BASHKIR_ONLY
 
@@ -64,7 +65,7 @@ def voice_for(text: str, russian: set[str]) -> str:
 
 def crisp(text: str) -> str:
     """One word -> its beats; the line closes with a stop (dropped later if the voice lacks '.')."""
-    t = norm(text)
+    t = say_numbers(norm(text), "bak")      # the voice has no digits: "11 йыл" -> "ун бер йыл"
     if " " not in t:
         t = beats(t)
     return t.rstrip(".!?,") + "."
@@ -86,6 +87,8 @@ def main(argv=None):
     ap.add_argument("--gaps", nargs="*", metavar="AREA",
                     help="also record every Bashkir text the apps can play that has no clip yet (tools/audio_gaps.py); "
                          "no AREA = palace walk and Streamlit rooms; or name areas, e.g. dictionary sentences")
+    ap.add_argument("--numbers", action="store_true",
+                    help="only re-record clips whose text has digits and was read before numbers were spelled out")
     a = ap.parse_args(argv)
     texts = collect(APP)
     if a.gaps is not None:
@@ -94,7 +97,9 @@ def main(argv=None):
         texts += [t for t in audio_gaps.missing("bashkir", set(a.gaps) or None) if key(t) not in seen]
     idx_f = OUT / "index.json"
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
-    todo = [t for t in texts if not index.get(key(t), {}).get("crisp")]
+    todo = [t for t in texts if not index.get(key(t), {}).get("crisp") or misread(index[key(t)])]
+    if a.numbers:
+        todo = [e["text"] for e in index.values() if misread(e)]
     russian = russian_words()
     rus = [t for t in texts if voice_for(t, russian) == "rus"]
     print(f"{len(texts)} Bashkir texts, {len(texts) - len(todo)} already crisp, {len(todo)} to (re)record; "
@@ -156,6 +161,8 @@ def main(argv=None):
                 c.mux(p)
         tmp.replace(OUT / f"{key(t)}.mp3")
         index[key(t)] = {"text": t, "said": s, "voice": bak.MODEL if v == "bak" else RUS_MODEL, "crisp": True}
+        if re.search(r"[\d½¼¾]", t):
+            index[key(t)]["numbers"] = True
         made += 1
         if made % 50 == 0:
             print(f"  {made}/{len(todo)}  {t} -> {s}")

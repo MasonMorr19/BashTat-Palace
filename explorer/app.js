@@ -60,13 +60,40 @@
     probe.onerror = function () { if (v > 1) { img.dataset.v = "1"; img.src = base + ".v1.jpg"; } };
     probe.src = base + ".v" + v + ".jpg";
   }
+  // Even volume: the voices were recorded at different levels (Tatar ~9 dB under Bashkir), so a
+  // clip is raised by its language's gain from tools/loudness.py, through a limiter so peaks never
+  // clip. Web Audio can't read file:// pages' clips, so there they play as recorded.
+  var mix = null;
+  function louder(a, p) {
+    var db = (D.loudness || {})[p.id] || 0;
+    if (!db || !/^https?:/.test(location.protocol) || !(window.AudioContext || window.webkitAudioContext)) return;
+    try {
+      if (!mix) {
+        var ctx = new (window.AudioContext || window.webkitAudioContext)(), lim = ctx.createDynamicsCompressor();
+        lim.threshold.value = -3; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1;
+        lim.connect(ctx.destination);
+        mix = { ctx: ctx, lim: lim };
+      }
+      if (mix.ctx.state === "suspended") mix.ctx.resume();
+      var g = mix.ctx.createGain();
+      g.gain.value = Math.pow(10, db / 20);
+      a.crossOrigin = "anonymous";  // the online copy (raw.githubusercontent.com) allows it; without it the clip goes silent
+      mix.ctx.createMediaElementSource(a).connect(g);
+      g.connect(mix.lim);
+    } catch (e) { /* plays as recorded */ }
+  }
+  var now = null;  // one voice at a time: a new clip stops the one before it
+  function hush() { if (now) { var a = now; now = null; a.pause(); } if (window.speechSynthesis) speechSynthesis.cancel(); }
   function play(p, clip, done) {
+    hush();
     var urls = clipUrls(p, clip), i = 0;
     (function next() {
       if (i >= urls.length) { if (done) done(); return; }
       var a = new Audio(urls[i++]), failed = false;
+      now = a;
+      louder(a, p);
       // A missing file can fire both an error event and a rejected play promise.
-      function retry() { if (!failed) { failed = true; next(); } }
+      function retry() { if (!failed && now === a) { failed = true; next(); } }
       if (done) a.onended = done;
       a.onerror = retry;
       a.play().catch(retry);
@@ -246,7 +273,7 @@
           (D.clips[p.id][word] ? 'data-clip="' + D.clips[p.id][word] + '">▶ Listen' : 'disabled>Not recorded') +
           '</button><details><summary>Ask &amp; answer</summary>' + shortExchange(p, en) +
           '</details><details><summary>Compare voices</summary>' + peers +
-          '<small>' + esc(row.source === "bank" ? "Wiktionary ru + en · Apertium" : "Rus–Bash · I · p. " + row.page) + '</small></details></div>';
+          '<small>' + esc(row.source === "bank" ? "Wiktionary ru + en · Apertium" : "Rus–Bash I") + '</small></details></div>';
       }).join("");
       return '<section class="nature-room"><div><h4>' + (i + 1) + ' · ' + labels[room.zoom] + '</h4>' +
         picture(art, room.id, "pic") + '</div>' + cards + '</section>';
@@ -359,9 +386,9 @@
   function today() { return Math.floor(Date.now() / 86400000); }
   function cardKey(p, x) { return p.id + ":" + x.w; }
   var recent = []; // the last two cards graded this visit: shown again only if nothing else is ready
-  function nextCard(p) {
+  function nextCard(p, sc) {
     var r = rstore(), t = today(), ready = [];
-    allWords(p).forEach(function (x) {
+    (sc && sc !== "all" ? scopeWords(p, sc) : allWords(p)).forEach(function (x) {
       var c = r[cardKey(p, x)];
       if (!c || c.next <= t) ready.push({ x: x, c: c });
     });
@@ -371,29 +398,255 @@
     var pick = seen.length ? seen[0] : pool[0]; // shaky cards first, then new ones in walk order
     return pick && pick.x;
   }
+  // ---- 🔄 Review: rounds of ten in nine ways. Every answer about a word moves its Leitner box (grade by the
+  // same rule as the cards), so all the ways share one memory. Verb rounds are practice only. ----
+  var RVM = [["cards", "🃏 Cards", "Think of the answer, then turn the card."], ["mix", "🎲 Mix", "A little of everything."],
+    ["listen", "👂 Listen", "Hear the word, pick what it means."], ["pick", "🎯 Pick", "Read the English, pick the word."],
+    ["picture", "🖼️ Picture", "Which word lives in this picture?"], ["gap", "🧱 Gap", "A real sentence with one word missing."],
+    ["type", "✍️ Type", "Write the word from memory."], ["pairs", "🧩 Pairs", "Match five words with their meanings."],
+    ["verbs", "📇 Verb forms", "Pick the right form from the verb sheet."]];
+  var RVL = { bashkir: "әөүғҡҙҫһң", tatar: "әөүҗңһ", turkish: "çğıöşü", russian: "ёйщъэ" };
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = rnd(i + 1), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  var homes = {};  // palace -> word -> where it lives
+  function homeOf(p, w) {
+    if (!homes[p.id]) { var H = homes[p.id] = {}; p.wings.forEach(function (g) { g.stations.forEach(function (s) {
+      s.words.forEach(function (x) { if (!H[x.w]) H[x.w] = { wing: g, st: s }; }); }); }); }
+    return homes[p.id][w];
+  }
+  function scopeWords(p, sc) {
+    var r = rstore(), t = today();
+    return allWords(p).filter(function (x) {
+      var c = r[cardKey(p, x)], h;
+      if (sc === "all") return true;
+      if (sc === "due") return c && c.next <= t;
+      if (sc === "shaky") return c && c.box < 3;
+      if (sc === "new") return !c;
+      h = homeOf(p, x.w); return h && h.wing.id === sc;
+    });
+  }
+  // Shaky and rested words first, then new ones, then the ones still resting.
+  function rvOrder(p, words) {
+    var r = rstore(), t = today();
+    return shuffle(words).map(function (x) { var c = r[cardKey(p, x)]; return { x: x, k: !c ? 10 : c.next <= t ? c.box : 20 + c.box }; })
+      .sort(function (a, b) { return a.k - b.k; }).map(function (o) { return o.x; });
+  }
+  function toks(s) { return String(s).toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).filter(Boolean); }
+  var gapIx = {};  // palace -> word form -> short sentences that hold it
+  function gapsFor(p) {
+    if (!gapIx[p.id]) {
+      var G = gapIx[p.id] = {}; allWords(p).forEach(function (x) { if (/^\S+$/.test(x.w)) G[x.w.toLowerCase()] = []; });
+      (((D.open || {})[p.id] || {}).sentences || []).forEach(function (s) {
+        var t = toks(s[0]); if (t.length < 3 || t.length > 9) return;
+        t.forEach(function (k) { if (Object.prototype.hasOwnProperty.call(G, k) && G[k].length < 12) G[k].push(s); });
+      });
+    }
+    return gapIx[p.id];
+  }
+  function picRooms(p) {  // [picture maker, words of the room]
+    var out = [];
+    p.wings.forEach(function (w) {
+      w.stations.forEach(function (s) { (s.rooms || []).forEach(function (r) { out.push({ pal: p, pic: s.id + "-" + r.zoom, words: r.words, wing: w.id }); }); });
+      if (w.illustrated) (w.pook || []).forEach(function (pl) { pl.rooms.forEach(function (r) {
+        out.push({ pal: D.palaces.find(function (x) { return x.id === "russian"; }), pic: r.id, words: r.words.map(function (en) { return D.nature[en][p.id]; }), wing: w.id }); }); });
+    });
+    return out;
+  }
+  function others(p, x, pool, field) {
+    var got = [], seen = {}; seen[String(x[field]).toLowerCase()] = 1; seen["w" + x.w] = 1;
+    [pool, allWords(p)].forEach(function (src) {
+      shuffle(src).forEach(function (y) {
+        var k = String(y[field]).toLowerCase(); if (got.length >= 3 || seen[k] || seen["w" + y.w] || y.en === x.en) return;
+        seen[k] = 1; got.push(y[field]); });
+    });
+    return got;
+  }
+  function verbTable(p) {
+    if (p.id === "tatar") return null;
+    return ((D.rooms || {})[p.id === "bashkir" ? "baVerbs" : "trVerbs"] || {}).verbs || [];
+  }
+  function verbQ(p) {
+    var form, head, wrong = [], n = Math.random() < 0.3;
+    if (p.id === "tatar") {
+      var v = pickVerb(), t = E.TENSES[rnd(E.TENSES.length)], ps = personsFor(t[0]), q = ps[rnd(ps.length)];
+      form = E.form(v, t[0], q, n).form; head = [v.inf, v.en, t[1], E.PERSONS[q][0]];
+      personsFor(t[0]).forEach(function (o) { wrong.push(E.form(v, t[0], o, n).form); });
+      E.TENSES.forEach(function (o) { if (personsFor(o[0]).indexOf(q) >= 0) wrong.push(E.form(v, o[0], q, n).form); });
+    } else {
+      var V = verbTable(p), vb = V[rnd(V.length)], tn = vb.tenses[rnd(vb.tenses.length)], row = tn.rows[rnd(tn.rows.length)], col = n ? 2 : 1;
+      form = row[col]; head = [vb.infinitive, vb.english, tn.tr + " · " + tn.en, row[0]];
+      tn.rows.forEach(function (o) { wrong.push(o[col]); });
+      vb.tenses.forEach(function (o) { o.rows.forEach(function (z) { if (z[0] === row[0]) wrong.push(z[col]); }); });
+    }
+    wrong = shuffle(wrong.filter(function (f, i) { return f && !/^[…—–-]*$/.test(f) && f !== form && wrong.indexOf(f) === i; })).slice(0, 3);
+    if (!form || /^[…—–-]*$/.test(form) || wrong.length < 3) return null;
+    return { kind: "verbs", head: head, neg: n, ans: form, opts: shuffle([form].concat(wrong)) };
+  }
+  function rvQuestion(p, kind, x, pool) {
+    var q = { kind: kind, x: x }, o;
+    if (kind === "listen") { if (!x.clip) return null; o = others(p, x, pool, "en"); q.ans = x.en; }
+    else if (kind === "pick") { o = others(p, x, pool, "w"); q.ans = x.w; }
+    else if (kind === "picture") {
+      var R = picRooms(p).filter(function (r) { return r.words.indexOf(x.w) >= 0; }); if (!R.length) return null;
+      q.room = R[rnd(R.length)]; o = others(p, x, pool, "w").filter(function (w) { return q.room.words.indexOf(w) < 0; }); q.ans = x.w;
+    } else if (kind === "gap") {
+      var g = gapsFor(p)[x.w.toLowerCase()] || []; if (!g.length) return null;
+      q.s = g[rnd(g.length)]; o = others(p, x, pool.filter(function (y) { return /^\S+$/.test(y.w); }), "w"); q.ans = x.w;
+    } else if (kind === "type") { q.ans = x.w; return q; }
+    if (!o || o.length < 2) return null;
+    q.opts = shuffle([q.ans].concat(o)); return q;
+  }
+  function rvStart(p, mode, scope, only) {
+    var pool = only || scopeWords(p, scope), qs = [], used = {}, tries;
+    if (mode === "verbs") { for (tries = 0; tries < 80 && qs.length < 10; tries++) { var vq = verbQ(p); if (vq) qs.push(vq); } }
+    else if (mode === "pairs") {
+      var five = [], en = {}; rvOrder(p, pool).forEach(function (x) { if (five.length < 5 && !en[x.en]) { en[x.en] = 1; five.push(x); } });
+      if (five.length > 1) qs = [{ kind: "pairs", xs: five, left: shuffle(five), right: shuffle(five), done: {}, slip: {} }];
+    } else {
+      var kinds = ["listen", "pick", "picture", "gap", "type"];
+      rvOrder(p, pool).forEach(function (x) {
+        if (qs.length >= 10 || used[x.w]) return;
+        var q = null, ks = mode === "mix" ? kinds.slice(qs.length % 5).concat(kinds.slice(0, qs.length % 5)) : [mode];
+        ks.some(function (k) { q = rvQuestion(p, k, x, pool); return q; });
+        if (q) { used[x.w] = 1; qs.push(q); }
+      });
+    }
+    state.rv = { pal: p.id, mode: mode, scope: scope, qs: qs, i: 0, right: 0, missed: [], picked: null };
+  }
+  function gradeWord(p, x, good) {
+    var r = rstore(), k = cardKey(p, x), c = r[k] || { box: 0 };
+    c.box = good ? Math.min(5, c.box + 1) : 1; c.next = today() + (good ? DAYS[c.box] : 0);
+    r[k] = c; rsave(r); var jg = jstore(); jg.reviews++; jg.days[isoDay()] = 1; jsave(jg);
+  }
+  function plain(s) { return tidy(s).toLowerCase().replace(/[.,!?;:«»"“”()]/g, "").replace(/ё/g, "е").trim(); }
+  function rvAnswer(p, val) {
+    var R = state.rv, q = R && R.qs[R.i]; if (!q || R.picked != null) return;
+    var ok = q.kind === "type" ? plain(val) === plain(q.ans) : val === q.ans;
+    R.picked = val; R.ok = ok; if (ok) R.right++; else if (q.x) R.missed.push(q.x);
+    if (q.x) gradeWord(p, q.x, ok); else { var jg = jstore(); jg.days[isoDay()] = 1; jsave(jg); }
+    render(); rvSound(p, q);
+  }
+  function rvSound(p, q) { if (q.x && q.x.clip) play(p, q.x.clip); else if (q.kind === "verbs") { var k = ((D.clips || {})[p.id] || {})[tidy(q.ans)]; if (k) play(p, k); } }
+  function rvNext(p) {
+    var R = state.rv; R.i++; R.picked = null; render();
+    var q = R.qs[R.i]; if (q && q.kind === "listen") rvSound(p, q);
+    var b = document.getElementById("rvtype"); if (b) b.focus();
+  }
+  function rvPair(p, side, i) {
+    var R = state.rv, q = R.qs[0], x = q[side][i]; if (q.done[x.w]) return;
+    if (!q.sel || q.sel[0] === side) { q.sel = [side, i]; render(); if (side === "left" && x.clip) play(p, x.clip); return; }
+    var y = q[q.sel[0]][q.sel[1]]; q.sel = null;
+    if (x === y) { q.done[x.w] = 1; if (!q.slip[x.w]) R.right++; else R.missed.push(x); gradeWord(p, x, !q.slip[x.w]); if (x.clip) play(p, x.clip); }
+    else { q.slip[(side === "left" ? x : y).w] = 1; toast("Not a pair. Listen again and try another."); }
+    if (Object.keys(q.done).length === q.xs.length) R.i = 1;
+    render();
+  }
+  function whereLine(p, x) {
+    var h = homeOf(p, x.w); if (!h) return "";
+    return '<button class="linkish" data-rv="go|' + esc(h.wing.id) + "|" + esc(h.st.id) + '">📍 ' + esc(h.st.title) + "</button>";
+  }
+  // The same word in the other Minds, for the back of a card: the illustrated walks' checked rows, else a book station's partners.
+  var fourIx = null;
+  function fourOf(p, x) {
+    if (!fourIx) { fourIx = {}; D.palaces.forEach(function (q) { var M = fourIx[q.id] = {}; Object.keys(D.nature || {}).forEach(function (en) { M[D.nature[en][q.id].toLowerCase()] = en; }); }); }
+    var en = fourIx[p.id][x.w.toLowerCase()], row = en && D.nature[en];
+    if (!row) return peerList(x);
+    return peerList({ peers: D.palaces.filter(function (q) { return q.id !== p.id; }).map(function (q) { return [q.id, row[q.id], ((D.clips || {})[q.id] || {})[tidy(row[q.id])], true]; }) });
+  }
+  function rvCard(p, x) {
+    return '<div class="rvword"><b lang="' + L(p).code + '">' + esc(x.w) + "</b> · " + esc(x.en) + (x.beats && x.beats !== x.w ? ' <span class="beats">' + esc(x.beats) + "</span>" : "") +
+      (x.clip ? ' <button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : "") +
+      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + fourOf(p, x) + whereLine(p, x) + "</div>";
+  }
+  function rvRound(p) {
+    var R = state.rv, code = L(p).code, q = R.qs[R.i], done = R.i >= R.qs.length, m = RVM.filter(function (z) { return z[0] === R.mode; })[0];
+    if (!R.qs.length) return '<div class="panel">Nothing to ask here in “' + esc(m[1]) + "” yet. Pick another place or another way.</div>";
+    if (done) {
+      var total = R.mode === "pairs" ? R.qs[0].xs.length : R.qs.length, seen = {}, miss = R.missed.filter(function (x) { if (seen[x.w]) return false; seen[x.w] = 1; return true; });
+      var door = (((D.rooms || {}).peace || {}).doors || []).filter(function (d) { return d.palace === p.id; })[0];
+      return '<div class="panel rvend"><h3>🏮 Round walked: ' + R.right + " of " + total + "</h3>" +
+        (miss.length ? "<p>These come back first next time:</p>" + miss.map(function (x) { return rvCard(p, x); }).join("") : "<p>Every one of them. They can rest now.</p>") +
+        (door ? '<p class="rvpeace">🕊️ <button class="cell" data-say="' + esc(door.w) + '" lang="' + code + '">' + esc(door.w) + "</button> · peace</p>" : "") +
+        '<div class="row"><button class="btn good" data-rv="again">Another round</button>' + (miss.length > 1 && R.mode !== "verbs" ? ' <button class="btn" data-rv="missed">Only the missed ones</button>' : "") + "</div></div>";
+    }
+    var h = '<div class="rvbar" role="img" aria-label="Question ' + (R.i + 1) + " of " + R.qs.length + '"><i style="width:' + 100 * R.i / R.qs.length + '%"></i></div>';
+    if (q.kind === "pairs") return '<div class="panel rvq"><p class="meta">Tap a word, then its meaning.</p><div class="rvpairs">' + ["left", "right"].map(function (side) {
+      return "<div>" + q[side].map(function (x, i) {
+        var on = q.sel && q.sel[0] === side && q.sel[1] === i;
+        return '<button class="rvopt' + (q.done[x.w] ? " yes" : on ? " on" : "") + '"' + (q.done[x.w] ? " disabled" : "") + (side === "left" ? ' lang="' + code + '"' : "") + ' data-rv="pair|' + side + "|" + i + '">' + esc(side === "left" ? x.w : x.en) + "</button>"; }).join("") + "</div>"; }).join("") + "</div></div>";
+    var shown = R.picked != null, big = "";
+    if (q.kind === "listen") big = '<button class="btn play rvear" data-clip="' + esc(q.x.clip) + '">👂 Hear it again</button><p class="meta">What does it mean?</p>';
+    if (q.kind === "pick") big = '<div class="big">' + esc(q.x.en) + "</div>";
+    if (q.kind === "picture") big = '<div class="rvpic">' + picture(q.room.pal, q.room.pic) + '</div><p class="meta">Which word lives here?</p>';
+    if (q.kind === "gap") big = '<div class="big rvgap" lang="' + code + '">' + (shown ? '<button class="cell" data-say="' + esc(q.s[0]) + '">' + esc(q.s[0]) + "</button>" :
+      esc(q.s[0]).split(/([\p{L}\p{M}'’-]+)/u).map(function (t) { return t.toLowerCase() === q.x.w.toLowerCase() ? "<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>" : t; }).join("")) + '</div><p class="en">' + esc(q.s[1]) + "</p>";
+    if (q.kind === "type") big = '<div class="big">' + esc(q.x.en) + "</div>" + (q.x.clip ? '<button class="btn play" data-clip="' + esc(q.x.clip) + '">▶ A hint: hear it</button>' : "");
+    if (q.kind === "verbs") big = '<div class="big"><b lang="' + code + '">' + esc(q.head[0]) + "</b> · " + esc(q.head[1]) + "</div><p><b lang=\"" + code + '">' + esc(q.head[3]) + "</b> · " + esc(q.head[2]) + (q.neg ? " · <b>not</b>" : "") + "</p>";
+    h += '<div class="panel rvq">' + big;
+    if (q.kind === "type") h += '<div class="row"><input id="rvtype" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" lang="' + code + '" aria-label="Write the word"' + (shown ? ' disabled value="' + esc(R.picked) + '"' : "") + "></div>" +
+      (shown ? "" : '<div class="rvkeys">' + RVL[p.id].split("").map(function (c) { return '<button class="btn" data-rv="key|' + c + '">' + c + "</button>"; }).join("") + '</div><div class="row"><button class="btn good" data-rv="check">Check</button> <button class="btn" data-rv="skip">I don’t know yet</button></div>');
+    else h += '<div class="rvopts">' + q.opts.map(function (o, i) {
+      return '<button class="rvopt' + (shown ? (o === q.ans ? " yes" : o === R.picked ? " no" : "") : "") + '"' + (shown ? " disabled" : "") + (q.kind === "listen" ? "" : ' lang="' + code + '"') + ' data-rv="ans|' + i + '"><small>' + (i + 1) + "</small> " + esc(o) + "</button>"; }).join("") + "</div>";
+    if (shown) h += '<div class="rvres ' + (R.ok ? "yes" : "no") + '"><b>' + (R.ok ? "✓ Yes" : "It was: " + esc(q.ans)) + "</b>" + (q.x ? rvCard(p, q.x) : "") + '<button class="btn good" data-rv="next">' + (R.i + 1 < R.qs.length ? "Next →" : "Finish") + "</button></div>";
+    return h + '<p class="meta">Keys: 1–4 answer · Enter next</p></div>';
+  }
   function viewReview(p) {
-    if (!state.flip || !state.card) state.card = nextCard(p);
-    var x = state.card, r = rstore(), words = allWords(p);
-    var boxes = [0, 0, 0, 0, 0, 0];
-    words.forEach(function (w) { var c = r[cardKey(p, w)]; boxes[c ? c.box : 0]++; });
-    var h = '<div class="panel"><h4>Review · ' + esc(p.name) + "</h4>" +
-      "<div>New " + boxes[0] + " · Box 1: " + boxes[1] + " · 2: " + boxes[2] + " · 3: " + boxes[3] + " · 4: " + boxes[4] +
-      " · 5: " + boxes[5] + "</div>" +
-      '<label><input type="checkbox" id="revToggle"' + (state.rev ? " checked" : "") + "> Start from English</label></div>";
-    if (!x) return h + '<div class="panel big">Every card is resting. 🏮 Come back tomorrow, or walk the palace.</div>';
+    var mode = state.rvmode || "cards", sc = state.rvscope || "all", r = rstore(), words = allWords(p), t = today(), boxes = [0, 0, 0, 0, 0, 0], due = 0, shaky = [];
+    if (mode === "verbs" && p.id === "russian") mode = "cards";
+    if (!/^(all|due|shaky|new)$/.test(sc) && !p.wings.some(function (w) { return w.id === sc; })) sc = "all";
+    words.forEach(function (w) { var c = r[cardKey(p, w)]; boxes[c ? c.box : 0]++; if (c && c.next <= t) due++; if (c && c.box < 3) shaky.push([c.box, w]); });
+    var ways = RVM.filter(function (m) { return m[0] !== "verbs" || p.id !== "russian"; }), known = boxes[3] + boxes[4] + boxes[5];
+    var h = '<div class="panel rvtop"><div class="rvboxes" role="img" aria-label="New ' + boxes[0] + ", boxes 1 to 5: " + boxes.slice(1).join(", ") + '">' + boxes.map(function (n, i) {
+      return n ? '<i class="b' + i + '" style="flex:' + n + '"></i>' : ""; }).join("") + "</div><div><b>" + known.toLocaleString() + "</b> of " + words.length.toLocaleString() + " words known well · " + shaky.length + " still shaky · " + boxes[0].toLocaleString() + " new" +
+      '</div><details><summary>The five boxes</summary><p class="meta">New ' + boxes[0] + " · Box 1: " + boxes[1] + " · 2: " + boxes[2] + " · 3: " + boxes[3] + " · 4: " + boxes[4] + " · 5: " + boxes[5] +
+      ". A word you know moves up a box and rests 1, 2, 4, 8, then 16 days. A miss brings it back to box 1.</p></details></div>";
+    h += '<div class="chips pfchips">' + ways.map(function (m) { return '<button class="chip' + (m[0] === mode ? " on" : "") + '" aria-pressed="' + (m[0] === mode) + '" data-rv="mode|' + m[0] + '">' + m[1] + "</button>"; }).join("") + "</div>";
+    h += '<p class="meta">' + ways.filter(function (m) { return m[0] === mode; })[0][2] + "</p>";
+    if (mode !== "verbs") h += '<label class="rvscope">Which words <select id="rvscope">' + [["all", "The whole palace"], ["due", "Ready to come back (" + due + ")"], ["shaky", "Still shaky (" + shaky.length + ")"], ["new", "New words (" + boxes[0] + ")"]]
+      .concat(p.wings.map(function (w) { return [w.id, (w.symbol + " " + w.name).trim()]; })).map(function (o) { return '<option value="' + esc(o[0]) + '"' + (o[0] === sc ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select></label>";
+    if (mode === "cards") h += reviewCard(p, sc);
+    else {
+      if (!state.rv || state.rv.pal !== p.id || state.rv.mode !== mode || state.rv.scope !== sc) rvStart(p, mode, sc);
+      h += rvRound(p);
+    }
+    shaky.sort(function (a, b) { return a[0] - b[0]; });
+    if (shaky.length) h += '<details class="panel"><summary>🌱 Words still shaky (' + shaky.length + ")</summary>" + shaky.slice(0, 20).map(function (o) { return rvCard(p, o[1]); }).join("") + "</details>";
+    h += '<details class="panel"' + (state.rvplaces ? " open" : "") + '><summary>🗺️ Place by place</summary><div class="rvplaces">' + p.wings.map(function (w) {
+      var ws = scopeWords(p, w.id), k = ws.filter(function (x) { var c = r[cardKey(p, x)]; return c && c.box >= 3; }).length;
+      return ws.length ? '<button class="rvplace" data-rv="scope|' + esc(w.id) + '"><span>' + esc((w.symbol + " " + w.name).trim()) + '</span><span class="rvbar"><i style="width:' + 100 * k / ws.length + '%"></i></span><small>' + k + " of " + ws.length + "</small></button>" : ""; }).join("") + "</div></details>";
+    return h;
+  }
+  function reviewCard(p, sc) {
+    if (!state.flip || !state.card) state.card = nextCard(p, sc);
+    var x = state.card;
+    var h = '<label class="rvscope"><input type="checkbox" id="revToggle"' + (state.rev ? " checked" : "") + "> Start from English</label>";
+    if (!x) return h + '<div class="panel big">Every card here is resting. 🏮 Come back tomorrow, pick another place, or walk the palace.</div>';
     var front = state.rev ? '<div class="en big">' + esc(x.en) + "</div>" : '<div class="w">' + esc(x.w) + "</div>" +
       (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "");
     h += '<div class="word card">' + front;
     if (state.flip) {
       h += "<hr>" + (state.rev ? '<div class="w">' + esc(x.w) + "</div>" + (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "")
                                 : '<div class="en big">' + esc(x.en) + "</div>") +
-        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") +
+        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + fourOf(p, x) + whereLine(p, x) +
         '<div class="row"><button class="btn" data-grade="again">↺ Again</button><button class="btn good" data-grade="good">✓ Knew it</button></div>';
     } else {
       h += '<div class="row"><button class="btn" id="flip">Show answer</button></div>';
     }
-    if (x.clip) h += '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>';
+    if (x.clip && (!state.rev || state.flip)) h += '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>';
     return h + "</div>";
+  }
+  function rvDo(p, cmd) {
+    var a = cmd.split("|"), R = state.rv, q = R && R.qs[R.i], box;
+    if (a[0] === "mode") { state.rvmode = a[1]; state.rv = null; state.flip = false; render(); q = state.rv && state.rv.qs[0]; if (q && q.kind === "listen") rvSound(p, q); }
+    else if (a[0] === "scope") { state.rvscope = a[1]; state.rv = null; state.flip = false; state.card = null; render(); window.scrollTo(0, 0); }
+    else if (a[0] === "ans" && q) rvAnswer(p, q.opts[+a[1]]);
+    else if (a[0] === "pair") rvPair(p, a[1], +a[2]);
+    else if (a[0] === "next") rvNext(p);
+    else if (a[0] === "again") { rvStart(p, R.mode, R.scope); R = state.rv; render(); if (R.qs[0] && R.qs[0].kind === "listen") rvSound(p, R.qs[0]); }
+    else if (a[0] === "missed") { rvStart(p, R.mode, R.scope, R.missed); render(); }
+    else if (a[0] === "check") { box = document.getElementById("rvtype"); if (box && box.value.trim()) rvAnswer(p, box.value); }
+    else if (a[0] === "skip") rvAnswer(p, "");
+    else if (a[0] === "key") { box = document.getElementById("rvtype"); var at = box.selectionStart; box.value = box.value.slice(0, at) + a[1] + box.value.slice(box.selectionEnd); box.focus(); box.setSelectionRange(at + 1, at + 1); }
+    else if (a[0] === "go") { state.tab = "palace"; state.wing = a[1]; state.station = a[2]; state.q = ""; render(); window.scrollTo(0, 0); }
   }
   function grade(p, how) {
     var x = state.card; if (!x) return;
@@ -409,7 +662,7 @@
   // explorer/verbs.js (the same rules as tools/tatar_verbs.py, checked by tests). ----
   var E = window.TatarVerbs, VKEY = "bashtat-verbs-v1";
   var MODES = [["sheet", "📇 Worksheet"], ["chart", "📊 Chart"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"],
-               ["spot", "🔍 Spot the mistake"], ["wheel", "🎡 Wheel"], ["list", "📜 Verb list"]];
+               ["spot", "🔍 Spot the mistake"], ["wheel", "🎡 Wheel"], ["side", "↔️ Side by side"], ["list", "📜 Verb list"]];
   var KIND = { pre: "Fixed word", stem: "Stem", neg: "Not", tense: "Tense", pers: "Person" };
   function conj() { return (D.verblab && D.verblab.conj) || []; }
   function vfind(id) { return conj().filter(function (v) { return String(v.id) === String(id); })[0] || conj()[0]; }
@@ -423,6 +676,13 @@
   // say(): a real recording first (any text recorded for this palace, D.clips), else the
   // browser's Russian voice (no browser has Tatar or Bashkir), else a short note on screen.
   function tidy(t) { return String(t).split(/\s+/).filter(Boolean).join(" ").normalize("NFC"); }
+  // The Net (net.html, in a frame) asks for a word to be heard: play its recording if this app has one.
+  window.addEventListener("message", function (ev) {
+    var m = ev.data && ev.data.bashtatSay; if (!m || typeof m.text !== "string") return;
+    var pp = D.palaces.filter(function (x) { return LANGS[x.id] && LANGS[x.id].code === m.lang; })[0]; if (!pp) return;
+    var k = ((D.clips || {})[pp.id] || {})[tidy(m.text)];
+    if (k) play(pp, k); else toast("No recording of " + m.text + " yet.");
+  });
   function say(text) {
     var p = palace(), map = (D.clips || {})[p.id] || {}, k = map[tidy(text)];
     if (k) { play(p, k); return; }
@@ -625,7 +885,7 @@
     var m = state.vmode || "sheet";
     var h = '<nav class="modes">' + MODES.map(function (x) {
       return '<button data-vmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>";
-    return h + (m === "sheet" ? viewSheet() : m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "list" ? viewList() : viewDrill(m));
+    return h + (m === "sheet" ? viewSheet() : m === "chart" ? viewChart() : m === "wheel" ? viewWheel() : m === "side" ? viewSide() : m === "list" ? viewList() : viewDrill(m));
   }
   function verbClick(t) {
     var task = state.task;
@@ -942,7 +1202,7 @@
     if (!matched.length) return h + '<p>No matching words. Try the dictionary spelling.</p>';
     matched.forEach(function (row) {
       var example = usage[row.english];
-      h += '<section class="panel usage-case"><h3>' + esc(row.english) + ' <small>Rus–Bash I · p. ' + esc(row.page) + '</small></h3>';
+      h += '<section class="panel usage-case"><h3>' + esc(row.english) + '</h3>';
       if (example) h += '<p class="usage-cue">' + esc(example.cue) + '</p>';
       h += '<div class="usage-grid">' + D.palaces.map(function (p) {
         var term = row[p.id], clip = D.clips[p.id][term];
@@ -964,6 +1224,34 @@
     return h;
   }
 
+  // ▶ Play this page (an occasion group): each sentence's clip in turn, the browser voice where none.
+  // The same button stops it; so does leaving the page or tapping another sentence.
+  var pageRun = null;
+  function stopPage() {
+    var b = document.getElementById("dplayall");
+    pageRun = null;
+    if (b) b.textContent = "▶ Play this page";
+    [].forEach.call(document.querySelectorAll(".drow.now"), function (r) { r.classList.remove("now"); });
+  }
+  function playPage() {
+    if (pageRun) { stopPage(); hush(); return; }
+    var p = palace(), map = (D.clips || {})[p.id] || {}, run = pageRun = {};
+    var cells = [].slice.call(document.querySelectorAll(".drow [data-say]")), lines = cells.map(function (b) { return b.dataset.say; });
+    document.getElementById("dplayall").textContent = "⏹ Stop";
+    (function next(i) {
+      if (pageRun !== run) return;
+      if (i >= lines.length || !document.contains(cells[i])) { stopPage(); return; }
+      [].forEach.call(document.querySelectorAll(".drow.now"), function (r) { r.classList.remove("now"); });
+      var row = cells[i].closest(".drow"); row.classList.add("now"); row.scrollIntoView({ block: "nearest" });
+      var k = map[tidy(lines[i])];
+      if (k) play(p, k, function () { setTimeout(function () { next(i + 1); }, 600); });
+      else if (window.speechSynthesis) {
+        var u = new SpeechSynthesisUtterance(lines[i]); u.lang = L(p).voice; u.rate = settings().rate;
+        u.onend = function () { setTimeout(function () { next(i + 1); }, 600); };
+        speechSynthesis.speak(u);
+      } else next(i + 1);
+    })(0);
+  }
   function viewDict(p) {
     var o = (D.open || {})[p.id] || { entries: [], sentences: [], sources: {} };
     var q = (state.dq || "").trim().toLowerCase();
@@ -976,13 +1264,20 @@
       var rank = function (e) { var w = String(e[0]).toLowerCase(); return w === q ? 0 : w.indexOf(q) === 0 ? 1 : w.indexOf(q) >= 0 ? 2 : 3; };
       ent = ent.map(function (e, i) { return [rank(e), i, e]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
     }
-    var sen = !S ? [] : q ? o.sentences.filter(function (x) { return hit(x[0], x[1]); }) : o.sentences;
+    var occ = S && state.docc && (o.occasions || {})[state.docc] ? o.occasions[state.docc] : null;
+    var pool = occ ? occ.map(function (i) { return o.sentences[i]; }) : o.sentences;
+    var sen = !S ? [] : q ? pool.filter(function (x) { return hit(x[0], x[1]); }) : pool;
     var PER = 75, pages = Math.max(1, Math.ceil(sen.length / PER)), pg = Math.min(state.dpage || 0, pages - 1);
     function src(k) { var s = o.sources[k]; return s ? s.name : k; }
     var h = '<input class="search" id="dq" placeholder="Search ' + esc(p.name) + ' or English" value="' + esc(state.dq || "") + '">';
     h += '<p class="meta">' + (S ? o.sentences.length.toLocaleString() + " example sentences · " + PER + " a page · type to search, or flip with ← →" :
       (p.id === "russian" ? allWords(p).length + " recorded palace words · " : "") + o.entries.length.toLocaleString() + " open dictionary entries" + (q ? "" : " · type to search") +
       (o.sentences.length ? ' · <button class="pill" data-tab="sents">💬 ' + o.sentences.length.toLocaleString() + " example sentences</button>" : "")) + "</p>";
+    if (S && o.occasions) h += '<div class="row occasions">' + '<button class="pill" data-docc=""' + ' aria-pressed="' + !state.docc + '">All</button> ' +
+      (D.occasionNames || []).filter(function (x) { return o.occasions[x[0]]; }).map(function (x) {
+        var k = x[0];
+        return '<button class="pill" data-docc="' + k + '" aria-pressed="' + (state.docc === k) + '">' + esc(x[1]) + " · " + o.occasions[k].length.toLocaleString() + "</button>";
+      }).join(" ") + "</div>" + '<p class="meta">' + (state.docc ? "Sorted by words in the English line, so a few may sit in an odd group. " : "") + '<button class="btn" id="dplayall">▶ Play this page</button></p>';
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
     if (form) h += '<div class="panel"><b>' + esc(state.dq.trim()) + '</b> = <button class="cell" data-say="' + esc(form.stem) + '">' + esc(form.stem) + "</button>" +
@@ -1041,15 +1336,339 @@
   }
 
   // ---- 🦅 Perches (small places, once called pook): every small real place in this palace, wing by wing ----
-  function viewPookAll(p) {
-    var h = "", n = 0;
-    p.wings.forEach(function (w) { if (w.pook && w.pook.length) {
-      n += w.pook.length;
-      h = w.illustrated ? viewPook(p, w) + h : h + viewPook(p, w);
-    } });
-    return '<p class="meta">' + n + " Perches within the loci, seven rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
-      (h || '<div class="panel">No pook places in this palace yet.</div>');
+  // ---- 🦅 Perches: a finder over every seven-picture place of the palace, and a zoom-in walk through one.
+  // Three kinds: real places with facts (pook), the illustrated walks, and stations with seven pictures. ----
+  var PFKEY = "bashtat-perch-v1", PFZ = ["eagle", "gate", "path", "heart", "close", "listen", "lookout"];
+  var PFZN = { eagle: "🦅 Eagle's eye", gate: "🚪 Gate", path: "🛤️ Path", heart: "❤️ Heart", close: "✋ Close-up", listen: "👂 Listen", lookout: "🔭 Lookout" };
+  var PFT = [["all", "All"], ["place", "🏛️ Real places"], ["walk", "🌲 Illustrated walks"], ["station", "🏮 Stations"], ["own", "✍️ Yours"]];
+  function pfStore() { try { return JSON.parse(localStorage.getItem(PFKEY) || "{}"); } catch (e) { return {}; } }
+  function pfSave(o) { try { localStorage.setItem(PFKEY, JSON.stringify(o)); } catch (e) { /* private mode */ } }
+  var perchIx = {};
+  function perchBase(p) {
+    if (perchIx[p.id]) return perchIx[p.id];
+    var out = [], clips = (D.clips || {})[p.id] || {}, art = D.palaces.find(function (x) { return x.id === "russian"; });
+    p.wings.forEach(function (w) {
+      (w.pook || []).forEach(function (x) {
+        if (w.illustrated) out.push({ key: "walk-" + w.id + "-" + x.id, type: "walk", name: x.name, en: w.name, kind: "walk", wing: w, x: x, rooms: x.rooms.map(function (r) {
+          return { zoom: r.zoom, pal: art, pic: r.id, scene: r.prompt, words: r.words.map(function (en) { var t = D.nature[en][p.id]; return { w: t, en: en, clip: clips[t] }; }), lines: [] }; }) });
+        else out.push({ key: "place-" + x.id, type: "place", name: x.name, en: x.en, kind: x.kind || "place", wing: w, x: x, rooms: x.rooms.map(function (r) {
+          return { zoom: r.zoom, pal: p, pic: "pk-" + x.id + "-" + (r.pic || String(r.room_en || r.room).toLowerCase()), title: r.room, scene: [r.imago, r.statue, r.action].filter(Boolean).join(" · "),
+            words: r.words_en && r.words_en.length ? r.words_en : [{ w: r.word, en: r.en, clip: r.clip }],
+            lines: r.sentences && r.sentences.length ? r.sentences : r.sentence ? [{ t: r.sentence, en: r.sentence_en }] : [] }; }) });
+      });
+      w.stations.forEach(function (s) { if (!s.rooms || !s.rooms.length) return;
+        var by = {}; (s.words || []).concat(s.more || []).forEach(function (x) { if (!by[x.w]) by[x.w] = x; });
+        out.push({ key: "station-" + s.id, type: "station", name: s.title, en: w.name.split(" – ")[0], kind: "station", wing: w, st: s, rooms: s.rooms.map(function (r) {
+          return { zoom: r.zoom, pal: p, pic: s.id + "-" + r.zoom, scene: "", words: r.words.map(function (t) { return by[t] || { w: t, en: "", clip: clips[t] }; }), lines: [] }; }) });
+      });
+    });
+    out.forEach(function (o) { o.hay = (o.name + " " + o.en + " " + o.kind + " " + o.wing.name).toLowerCase(); });
+    return perchIx[p.id] = out;
   }
+
+  // ---- ✍️ Your own Perch: kept in this browser only (localStorage), in the same shape as the others. ----
+  var OWNKEY = "bashtat-own-perch-v1", ownIx = {}, OWNW = { name: "✍️ Your own" };
+  function ownStore() { try { var o = JSON.parse(localStorage.getItem(OWNKEY) || "{}"); return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } }
+  function ownSave(o) { ownIx = {}; try { localStorage.setItem(OWNKEY, JSON.stringify(o)); return true; } catch (e) { return false; } }
+  function ownList(pid) { var a = ownStore()[pid]; return Array.isArray(a) ? a : []; }
+  // Every word of this Mind that has an English meaning, with the first picture it is seen in.
+  var ownWix = {};
+  function ownWords(p) {
+    if (ownWix[p.id]) return ownWix[p.id];
+    var M = {}, clips = (D.clips || {})[p.id] || {};
+    perchBase(p).forEach(function (o) { o.rooms.forEach(function (r) { r.words.forEach(function (x) { var k = String(x.w).toLowerCase(); if (x.en && !M[k]) M[k] = { w: x.w, en: x.en, clip: x.clip || clips[x.w], pal: r.pal, pic: r.pic }; }); }); });
+    allWords(p).forEach(function (x) { var k = x.w.toLowerCase(); if (!M[k]) M[k] = { w: x.w, en: x.en, clip: x.clip }; });
+    return ownWix[p.id] = M;
+  }
+  function ownPerches(p) {
+    if (ownIx[p.id]) return ownIx[p.id];
+    var W = ownWords(p);
+    return ownIx[p.id] = ownList(p.id).map(function (o) {
+      var rooms = (o.rooms || []).map(function (r, i) {
+        var ws = (r.words || []).map(function (w) { return W[String(w).toLowerCase()] || { w: String(w), en: "" }; }), seen = ws.filter(function (x) { return x.pic; })[0];
+        return { zoom: PFZ[i], pal: seen && seen.pal, pic: seen && seen.pic, img: /^data:image\/jpeg;base64,/.test(r.img || "") ? r.img : "", title: "", scene: r.scene || "", words: ws, lines: [] };
+      }).filter(function (r) { return r.scene || r.words.length || r.img; });
+      return { key: "own-" + o.id, type: "own", name: o.name, en: "Only on this device", kind: "own", wing: OWNW, rooms: rooms, own: o.id, hay: (o.name + " own").toLowerCase() };
+    }).filter(function (o) { return o.rooms.length; });
+  }
+  function perches(p) { var own = ownPerches(p); return own.length ? own.concat(perchBase(p)) : perchBase(p); }
+  function roomPic(r) {
+    if (r.img) return '<span class="picbox"><img class="pic" alt="" src="' + esc(r.img) + '"></span>';
+    return r.pic ? picture(r.pal, r.pic) : '<span class="ownblank">' + (PFZN[r.zoom] || "✍️").split(" ")[0] + "</span>";
+  }
+  function viewOwn(p) {
+    var O = pf().own, code = L(p).code, W = ownWords(p);
+    var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ✍️ Your own</div><div class="panel"><p class="meta">Pick a place you know by heart: your street, a classroom, a kitchen. Walk through it in your mind and leave a word in each spot. It stays in this browser; nothing is sent anywhere.</p>' +
+      '<label class="ownroom">Name of the place <input data-own="name" maxlength="80" value="' + esc(O.name) + '" placeholder="My grandmother\'s kitchen"></label></div>' +
+      '<datalist id="ownwords">' + Object.keys(W).map(function (k) { return '<option value="' + esc(W[k].w) + '">' + esc(W[k].en) + "</option>"; }).join("") + "</datalist>";
+    h += PFZ.map(function (z, i) {
+      var r = O.rooms[i];
+      return '<div class="panel ownroom"><h4>' + PFZN[z] + '</h4><label>What do you see? <input data-own="scene|' + i + '" maxlength="200" value="' + esc(r.scene) + '" placeholder="' + esc(OWNHINT[i]) + '"></label><div class="ownws">' + [0, 1].map(function (n) {
+        var x = W[String(r.words[n] || "").toLowerCase()];
+        return '<label>Word ' + (n + 1) + ' <input list="ownwords" lang="' + code + '" data-own="word|' + i + "|" + n + '" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" value="' + esc(r.words[n] || "") + '" placeholder="Type it, or its English"><small data-ownen="' + i + "|" + n + '">' + (x ? esc(x.en) + (x.clip ? " · ▶ recorded" : "") : "") + "</small></label>"; }).join("") + "</div>" +
+        '<div class="row"><label class="btn">📷 ' + (r.img ? "Another photo" : "Add a photo") + ' <input type="file" accept="image/*" data-ownimg="' + i + '" hidden></label>' + (r.img ? ' <img class="ownthumb" alt="Your photo" src="' + esc(r.img) + '"> <button class="btn" data-pf="ownnoimg|' + i + '">Take it out</button>' : "") + "</div></div>"; }).join("");
+    return h + (O.msg ? '<p class="note" role="status">' + esc(O.msg) + "</p>" : "") + '<div class="row"><button class="btn good" data-pf="ownsave">🏮 Save my Perch</button> <button class="btn" data-pf="close">Leave without saving</button></div>';
+  }
+  var OWNHINT = ["The whole place from above", "The door, the first thing you touch", "The way in", "The middle, where people sit", "One small thing in your hand", "What do you hear?", "The view when you turn round"];
+  function ownEdit(p, id) {
+    var o = ownList(p.id).filter(function (x) { return x.id === id; })[0] || { id: "", name: "", rooms: [] };
+    pf().own = { pal: p.id, id: o.id, name: o.name, rooms: PFZ.map(function (_, i) { var r = (o.rooms || [])[i] || {}; return { scene: r.scene || "", words: (r.words || []).slice(0, 2), img: r.img || "" }; }) };
+  }
+  // An English word typed in a word box becomes the word of this Mind.
+  function ownWord(p, t) {
+    t = tidy(t); var W = ownWords(p), k = t.toLowerCase(); if (!t || W[k]) return t && W[k].w || "";
+    var ks = Object.keys(W), hit = ks.filter(function (x) { return W[x].en.toLowerCase() === k; })[0] || ks.filter(function (x) { return W[x].en.toLowerCase().split(/[,;\/(]\s*/).some(function (e) { return e.trim() === k; }); })[0];
+    return hit ? W[hit].w : t;
+  }
+  function ownKeep(p) {
+    var O = pf().own, S = ownStore(), a = ownList(p.id).slice();
+    var rec = { id: O.id || String(Date.now()), name: tidy(O.name), rooms: O.rooms.map(function (r) { return { scene: r.scene.trim(), words: r.words.map(function (w) { return ownWord(p, w || ""); }).filter(Boolean), img: r.img }; }) };
+    if (!rec.name) { O.msg = "Give the place a name first."; return; }
+    if (!rec.rooms.some(function (r) { return r.scene || r.words.length || r.img; })) { O.msg = "Leave a word, a line or a photo in at least one spot."; return; }
+    var at = a.map(function (x) { return x.id; }).indexOf(rec.id); if (at < 0) a.unshift(rec); else a[at] = rec;
+    S[p.id] = a;
+    if (!ownSave(S)) { O.msg = "This browser has no room left. Take out a photo and save again."; return; }
+    pf().own = null; pf().open = "own-" + rec.id; pf().room = 0; pf().done = false;
+  }
+  document.addEventListener("input", function (e) {
+    var k = e.target.dataset && e.target.dataset.own, O = pf().own; if (!k || !O) return;
+    var a = k.split("|"), v = e.target.value;
+    if (a[0] === "name") O.name = v; else if (a[0] === "scene") O.rooms[+a[1]].scene = v;
+    else { O.rooms[+a[1]].words[+a[2]] = v; var x = ownWords(palace())[ownWord(palace(), v).toLowerCase()], el = document.querySelector('[data-ownen="' + a[1] + "|" + a[2] + '"]');
+      el.textContent = x ? x.w + " · " + x.en + (x.clip ? " · ▶ recorded" : "") : v.trim() ? "Not in this palace yet: kept as you typed it" : ""; }
+  });
+  document.addEventListener("change", function (e) {
+    var i = e.target.dataset && e.target.dataset.ownimg, f = e.target.files && e.target.files[0], O = pf().own; if (i == null || !f || !O) return;
+    var url = URL.createObjectURL(f), im = new Image();
+    im.onload = function () {  // small and stripped of its place and date
+      var s = Math.min(1, 640 / Math.max(im.width, im.height)), c = document.createElement("canvas"); c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+      c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); O.rooms[+i].img = c.toDataURL("image/jpeg", 0.75); O.msg = ""; URL.revokeObjectURL(url); render(); };
+    im.onerror = function () { O.msg = "That file could not be opened as a picture."; URL.revokeObjectURL(url); render(); };
+    im.src = url;
+  });
+
+  // ---- 🥾 Walk-through mode: Perches joined into one road (app/data/shared/perch_routes.json). ----
+  function wkRoutes(p) { return ((D.rooms || {}).routes || []).filter(function (r) { return r.minds.indexOf(p.id) >= 0; }); }
+  function wkSteps(p, r, full) {
+    var out = []; r.stops.forEach(function (s, n) {
+      var o = pfFind(p, s[0]); if (!o) return;
+      o.rooms.forEach(function (z, i) { if (full || ["gate", "heart", "lookout"].indexOf(z.zoom) >= 0) out.push({ o: o, i: i, stop: n, say: s[1], first: !out.length || out[out.length - 1].stop !== n }); }); });
+    return out;
+  }
+  function wkMenu(p) {
+    return '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › 🥾 Walk-through</div><p class="meta">Several Perches joined into one road, seen through your own eyes. Step on when you have heard the words, or let it walk for you.</p>' +
+      '<div class="pfgrid">' + wkRoutes(p).map(function (r) {
+        var S = wkSteps(p, r, false), z = S[0].o.rooms[S[0].i];
+        return '<div class="pfcard wkcard">' + roomPic(z).replace(/<button[^]*?<\/button>/, "") + "<b>" + r.icon + " " + esc(r.name) + "</b><small>" + r.stops.length + " places, " + esc(r.how) + '</small><span class="row"><button class="btn good" data-pf="wkgo|' + r.id + '|0">' + S.length + ' steps</button> <button class="btn" data-pf="wkgo|' + r.id + '|1">Every picture · ' + wkSteps(p, r, true).length + "</button></span></div>"; }).join("") + "</div>";
+  }
+  function viewWk(p) {
+    var K = pf().wk, code = L(p).code;
+    if (!K.id) return wkMenu(p);
+    var r = wkRoutes(p).filter(function (x) { return x.id === K.id; })[0]; if (!r) { K.id = null; return wkMenu(p); }
+    var S = wkSteps(p, r, K.full);
+    if (K.at >= S.length) {
+      var door = (((D.rooms || {}).peace || {}).doors || []).filter(function (d) { return d.palace === p.id; })[0], seen = {};
+      return '<div class="crumbs"><button class="linkish" data-pf="walks">🥾 All roads</button></div><div class="panel rvend"><h3>🏮 You walked: ' + r.icon + " " + esc(r.name) + "</h3>" +
+        (door ? '<p class="rvpeace">🕊️ <button class="cell" data-say="' + esc(door.w) + '" lang="' + code + '">' + esc(door.w) + "</button> · peace</p>" : "") + "<p>What did you pass? Say it, then tap to check.</p><p>" + S.map(function (s) { return s.o.rooms[s.i].words[0]; }).filter(function (x) { if (!x || !x.en || seen[x.w]) return false; seen[x.w] = 1; return true; }).map(function (x) {
+          return '<button class="btn" data-wkw="' + esc(x.w) + '" lang="' + code + '">' + esc(x.en) + "</button>"; }).join(" ") + '</p><button class="btn good" data-pf="walks">Another road</button></div>';
+    }
+    var s = S[K.at], z = s.o.rooms[s.i];
+    return '<div class="crumbs"><button class="linkish" data-pf="walks">🥾 All roads</button> › ' + r.icon + " " + esc(r.name) + '</div><div class="panel pfone wk">' +
+      '<div class="wkroad" role="img" aria-label="Place ' + (s.stop + 1) + " of " + r.stops.length + '">' + r.stops.map(function (_, n) { return '<i class="' + (n < s.stop ? "on" : n === s.stop ? "here" : "") + '">' + (n === s.stop ? r.icon : "") + "</i>"; }).join("") + "</div>" +
+      (s.first ? '<p class="wksay">' + esc(s.say) + "</p>" : "") + '<div class="pfstage">' + roomPic(z) + "</div><h4>" + esc(s.o.name) + ' <span class="meta">' + esc(PFZN[z.zoom] || "") + "</span></h4>" +
+      '<div class="pfwords">' + z.words.map(function (x) { return '<div class="pfword"><b lang="' + code + '">' + esc(x.w) + "</b><span>" + esc(x.en || "") + "</span>" + (x.clip ? '<button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : '<button class="btn play" data-say="' + esc(x.w) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>') + "</div>"; }).join("") + "</div>" +
+      '<div class="row pfnav"><button class="btn" data-pf="wkat|' + (K.at - 1) + '"' + (K.at ? "" : " disabled") + '>← Back</button> <button class="btn good" data-pf="wkat|' + (K.at + 1) + '">' + (K.at + 1 < S.length ? "Step on →" : "🕊️ Arrive") + '</button> <button class="btn" data-pf="wkauto">' + (K.auto ? "⏹ Stop" : "▶ Walk it for me") + '</button></div><p class="meta">Step ' + (K.at + 1) + " of " + S.length + "</p></div>";
+  }
+  function wkSee(p) { var K = pf().wk, r = wkRoutes(p).filter(function (x) { return x.id === K.id; })[0], s = r && wkSteps(p, r, K.full)[K.at]; if (s) pfVisit(p, s.o.key, s.i); return s; }
+  function wkAuto(p) {
+    var run = tourRun = {}, K = pf().wk; K.auto = true;
+    (function step() {
+      if (tourRun !== run || state.tab !== "pook" || pf().wk !== K || state.palace !== p.id) return;
+      var s = wkSee(p); if (!s) { pfStop(); render(); return; }
+      render();
+      sayAll(p, s.o.rooms[s.i].words, function () { return tourRun === run; }, function () { K.at++; step(); }, s.first ? 2500 : 600);
+    })();
+  }
+  // Say the words one after another, then go on; a missing or stuck sound never holds up the walk.
+  function sayAll(p, words, alive, then, wait) {
+    var ws = words.slice();
+    setTimeout(function word() {
+      if (!alive()) return;
+      if (!ws.length) { setTimeout(function () { if (alive()) then(); }, 1200); return; }
+      var x = ws.shift(), once = false, go = function () { if (!once) { once = true; setTimeout(word, 700); } };
+      if (x.clip) { play(p, x.clip, go); setTimeout(go, 6000); } else setTimeout(go, 900);
+    }, wait);
+  }
+  function pfFind(p, key) { return perches(p).filter(function (o) { return o.key === key; })[0]; }
+  function pf() { return state.pf || (state.pf = { q: "", type: "all", see: "all", n: 24 }); }
+  // Rooms whose words match: whole word first, then the start of a word.
+  function pfRooms(o, q) {
+    var hit = [];
+    o.rooms.forEach(function (r, i) { r.words.forEach(function (x) {
+      var a = String(x.w).toLowerCase(), b = String(x.en || "").toLowerCase(), all = toks(a).concat(toks(b));
+      var k = a === q || b === q || all.indexOf(q) >= 0 ? 0 : all.some(function (t) { return t.indexOf(q) === 0; }) || a.indexOf(q) === 0 || b.indexOf(q) === 0 ? 1 : -1;
+      if (k >= 0) hit.push({ i: i, x: x, k: k }); }); });
+    return hit.sort(function (a, b) { return a.k - b.k; });
+  }
+  function pfList(p) {
+    var F = pf(), q = F.q.trim().toLowerCase(), V = pfStore()[p.id] || {};
+    return perches(p).map(function (o) {
+      var seen = (V[o.key] || []).length, hits = q ? pfRooms(o, q) : [], named = q && o.hay.indexOf(q) >= 0;
+      return { o: o, hits: hits, seen: seen, k: !q ? 0 : hits.length ? hits[0].k : named ? 2 : 9 };
+    }).filter(function (m) {
+      return m.k < 9 && (F.type === "all" || m.o.type === F.type) && (F.see === "all" || (F.see === "new" ? !m.seen : m.seen >= m.o.rooms.length));
+    }).sort(function (a, b) { return a.k - b.k; });
+  }
+  function pfCard(p, m) {
+    var o = m.o, h = m.hits[0], r = o.rooms[h ? h.i : 0];
+    return '<button class="pfcard" data-pf="open|' + esc(o.key) + "|" + (h ? h.i : 0) + '">' + roomPic(r).replace(/<button[^]*?<\/button>/, "") + "<b>" + esc(o.name) + "</b><small>" + esc(o.en) + "</small>" +
+      (h ? '<span class="pfhit">' + PFZN[r.zoom].split(" ")[0] + " <b lang=\"" + L(p).code + '">' + esc(h.x.w) + "</b> · " + esc(h.x.en) + "</span>" : "") +
+      '<span class="pfdots" role="img" aria-label="' + m.seen + " of " + o.rooms.length + ' rooms visited">' + o.rooms.map(function (_, i) { return '<i class="' + (((pfStore()[p.id] || {})[o.key] || []).indexOf(i) >= 0 ? "on" : "") + '"></i>'; }).join("") + "</span></button>";
+  }
+  function pfResults(p) {
+    var F = pf(), M = pfList(p), q = F.q.trim().toLowerCase(), h = "";
+    h += '<p class="meta">' + M.length + (M.length === 1 ? " Perch" : " Perches") + (q ? " for “" + esc(F.q.trim()) + "”. A card with a word opens right at its picture." : "") + "</p>";
+    if (q) {  // the same idea in the other Minds
+      var peers = D.palaces.filter(function (o) { return o.id !== p.id; }).map(function (o) {
+        var n = perches(o).filter(function (x) { return pfRooms(x, q).length || x.hay.indexOf(q) >= 0; }).length;
+        return n ? '<button class="chip" data-pf="mind|' + o.id + '">' + esc(lname(o)) + " · " + n + "</button>" : ""; }).join("");
+      if (peers) h += '<div class="chips pfchips"><b class="meta">Also in</b> ' + peers + "</div>";
+    }
+    if (!M.length) return h + '<div class="panel">No Perch here yet. Try an English word like “river” or “bread”, or clear the filters.</div>';
+    return h + '<div class="pfgrid">' + M.slice(0, F.n).map(function (m) { return pfCard(p, m); }).join("") + "</div>" + (M.length > F.n ? '<button class="btn" data-pf="more">Show more</button>' : "");
+  }
+  function pfVisit(p, key, i) {
+    var S = pfStore(), P1 = S[p.id] = S[p.id] || {}, a = P1[key] = P1[key] || [];
+    if (a.indexOf(i) < 0) { a.push(i); pfSave(S); var j = jstore(); j.days[isoDay()] = 1; jsave(j); }
+  }
+  function pfNear(p, o) {  // Perches that share a word: fly on through the vocabulary
+    var mine = {}, out = []; o.rooms.forEach(function (r) { r.words.forEach(function (x) { mine[x.w] = 1; }); });
+    perches(p).forEach(function (z) { if (z.key === o.key) return;
+      z.rooms.some(function (r, i) { return r.words.some(function (x) { if (!mine[x.w]) return false; out.push({ o: z, i: i, x: x }); return true; }); }); });
+    return out;
+  }
+  function viewPerch(p, o) {
+    var F = pf(), i = Math.max(0, Math.min(o.rooms.length - 1, F.room || 0)), r = o.rooms[i], code = L(p).code, V = (pfStore()[p.id] || {})[o.key] || [];
+    var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ' + esc(o.wing.name.split(" – ")[0]) + "</div>";
+    h += '<div class="panel pfone"><h3>' + esc(o.name) + ' <small class="meta">' + esc(o.en) + '</small></h3><div class="pfzoom">' + o.rooms.map(function (z, n) {
+      return '<button class="' + (n === i ? "on" : V.indexOf(n) >= 0 ? "seen" : "") + '" aria-pressed="' + (n === i) + '" title="' + esc(PFZN[z.zoom] || z.zoom) + '" data-pf="room|' + n + '">' + (PFZN[z.zoom] || "•").split(" ")[0] + "</button>"; }).join("") + "</div>";
+    h += '<div class="pfstage z' + PFZ.indexOf(r.zoom) + '">' + roomPic(r) + "</div>" +
+      "<h4>" + esc(PFZN[r.zoom] || r.zoom) + (r.title ? ' <span class="meta" lang="' + code + '">' + esc(r.title) + "</span>" : "") + "</h4>" + (r.scene ? '<p class="scene">' + esc(r.scene) + "</p>" : "");
+    h += '<div class="pfwords">' + r.words.map(function (x, n) {
+      var hid = F.cover && !(F.shown || {})[n];
+      return '<div class="pfword">' + (hid ? '<button class="btn" data-pf="show|' + n + '">🙈 ' + esc(x.en || "?") + "</button>" : '<b lang="' + code + '">' + esc(x.w) + "</b><span>" + esc(x.en || "") + "</span>" +
+        (x.clip ? '<button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : '<button class="btn play" data-say="' + esc(x.w) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>')) + "</div>"; }).join("") + "</div>";
+    if (r.lines.length && !F.cover) h += "<div>" + r.lines.map(function (s) { return '<p><button class="cell" data-say="' + esc(s.t) + '" lang="' + code + '">' + esc(s.t) + '</button> <span class="en">' + esc(s.en) + "</span></p>"; }).join("") + "</div>";
+    h += '<div class="row pfnav"><button class="btn" data-pf="room|' + (i - 1) + '"' + (i ? "" : " disabled") + '>← Back out</button> <button class="btn good" data-pf="' + (i + 1 < o.rooms.length ? "room|" + (i + 1) : "done") + '">' + (i + 1 < o.rooms.length ? "Zoom in →" : "🕊️ Finish") + "</button> " +
+      '<button class="btn" data-pf="tour">' + (F.tour ? "⏹ Stop" : "▶ Walk it for me") + '</button> <button class="btn" data-pf="cover">' + (F.cover ? "👁 Show the words" : "🙈 Cover the words") + "</button></div></div>";
+    if (F.done) {
+      var door = (((D.rooms || {}).peace || {}).doors || []).filter(function (d) { return d.palace === p.id; })[0];
+      h += '<div class="panel rvend"><h3>🏮 You walked all of ' + esc(o.name) + "</h3>" + (door ? '<p class="rvpeace">🕊️ <button class="cell" data-say="' + esc(door.w) + '" lang="' + code + '">' + esc(door.w) + "</button> · peace</p>" : "") + '<button class="btn good" data-pf="surprise">Another Perch</button></div>';
+    }
+    var near = shuffleOnce(o, pfNear(p, o));
+    if (near.length) h += "<h3>Fly on by a shared word</h3><div class=\"chips pfchips\">" + near.slice(0, 6).map(function (n) { return '<button class="chip" data-pf="open|' + esc(n.o.key) + "|" + n.i + '"><b lang="' + code + '">' + esc(n.x.w) + "</b> → " + esc(n.o.name) + "</button>"; }).join("") + "</div>";
+    if (o.type === "own") h += '<div class="row"><button class="btn" data-pf="ownedit|' + esc(o.own) + '">✍️ Change it</button> <button class="btn" data-pf="owndel|' + esc(o.own) + '">' + (F.del === o.own ? "Yes, remove it for good" : "Remove") + "</button></div>";
+    if (o.type === "walk") h += '<h3>The same Perch in another Mind</h3><div class="chips pfchips">' + D.palaces.filter(function (z) { return z.id !== p.id; }).map(function (z) { return '<button class="chip" data-pf="mind|' + z.id + '">' + esc(lname(z)) + "</button>"; }).join("") + "</div>";
+    if (o.type === "station") h += '<button class="btn" data-rv="go|' + esc(o.wing.id) + "|" + esc(o.st.id) + '">🏮 Open this station</button>';
+    if (o.type === "place") h += '<details class="panel"><summary>Facts, sources and the whole table</summary>' + viewPook(p, { name: o.wing.name, pook: [o.x] }) + "</details>";
+    if (o.type === "walk") h += '<details class="panel"><summary>All seven pictures, with questions and four voices</summary>' + natureRooms(p, o.x) + "</details>";
+    return h;
+  }
+  var nearKept = {};
+  function shuffleOnce(o, a) { return nearKept[o.key] || (nearKept[o.key] = shuffle(a)); }
+  // Which Perch is this? One picture, four names.
+  function pfQuiz(p) {
+    var all = perchBase(p), o = all[rnd(all.length)], names = {}; names[o.name] = 1;
+    var wrong = shuffle(all).filter(function (z) { if (names[z.name]) return false; names[z.name] = 1; return true; }).slice(0, 3);
+    var old = pf().quiz || { right: 0, n: 0 };
+    pf().quiz = { o: o, r: rnd(o.rooms.length), opts: shuffle([o].concat(wrong)), pick: null, right: old.right, n: old.n };
+  }
+  function viewPfQuiz(p) {
+    var Q = pf().quiz, r = Q.o.rooms[Q.r];
+    return '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › Where am I?</div><div class="panel rvq"><div class="rvpic">' + picture(r.pal, r.pic) + '</div><p class="meta">Where in the palace are you?' + (Q.n ? " · " + Q.right + " of " + Q.n : "") + '</p><div class="rvopts">' + Q.opts.map(function (o, i) {
+      return '<button class="rvopt' + (Q.pick == null ? "" : o === Q.o ? " yes" : i === Q.pick ? " no" : "") + '"' + (Q.pick == null ? "" : " disabled") + ' data-pf="guess|' + i + '">' + esc(o.name) + "</button>"; }).join("") + "</div>" +
+      (Q.pick == null ? "" : '<div class="rvres ' + (Q.opts[Q.pick] === Q.o ? "yes" : "no") + '"><b>' + (Q.opts[Q.pick] === Q.o ? "✓ Yes, you are there" : "It was: " + esc(Q.o.name)) + "</b><p>" + r.words.map(function (x) { return '<button class="cell" data-say="' + esc(x.w) + '" lang="' + L(p).code + '">' + esc(x.w) + "</button> " + esc(x.en || ""); }).join(" · ") +
+        '</p><button class="btn" data-pf="open|' + esc(Q.o.key) + "|" + Q.r + '">Go there</button> <button class="btn good" data-pf="quiz">Next →</button></div>') + "</div>";
+  }
+  function viewPookAll(p) {
+    var F = pf(), all = perches(p), open = F.open && pfFind(p, F.open);
+    if (F.quiz && F.quiz.o && all.indexOf(F.quiz.o) >= 0) return viewPfQuiz(p);
+    if (F.own && F.own.pal !== p.id) F.own = null;  // you changed Mind while writing: its words belong to the other one
+    if (F.own) return viewOwn(p);
+    if (F.wk) return viewWk(p);
+    if (open) return viewPerch(p, open);
+    var V = pfStore()[p.id] || {}, rooms = 0, seen = 0; all.forEach(function (o) { rooms += o.rooms.length; seen += (V[o.key] || []).length; });
+    var base = perchBase(p), day = base[today() % base.length];
+    var n = {}; all.forEach(function (o) { n[o.type] = (n[o.type] || 0) + 1; });
+    var h = '<p class="meta">' + all.length + " Perches, " + rooms.toLocaleString() + " pictures. Each zooms in from the eagle's eye to the lookout." + (seen ? " 🏮 You have been in " + seen.toLocaleString() + " of them." : "") + "</p>" +
+      '<div class="row"><input id="pfq" class="search" type="search" aria-label="Find a Perch" placeholder="Find a place or a word: river, bread, ' + esc(base[0].rooms[0].words[0].w) + '…" value="' + esc(F.q) + '"></div>' +
+      '<div class="chips pfchips">' + PFT.filter(function (t) { return t[0] === "all" || n[t[0]]; }).map(function (t) { return '<button class="chip' + (F.type === t[0] ? " on" : "") + '" aria-pressed="' + (F.type === t[0]) + '" data-pf="type|' + t[0] + '">' + t[1] + (n[t[0]] ? " · " + n[t[0]] : "") + "</button>"; }).join("") +
+      [["new", "Not visited yet"], ["full", "🏮 Fully walked"]].map(function (t) { return '<button class="chip' + (F.see === t[0] ? " on" : "") + '" aria-pressed="' + (F.see === t[0]) + '" data-pf="see|' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div>" +
+      '<div class="row"><button class="btn" data-pf="open|' + esc(day.key) + '|0">🌅 Perch of the day: ' + esc(day.name) + '</button> <button class="btn" data-pf="surprise">🎲 Surprise me</button> <button class="btn" data-pf="quiz">📍 Where am I?</button> <button class="btn" data-pf="walks">🥾 Walk-through</button> <button class="btn" data-pf="ownedit|">✍️ Make your own Perch</button></div>';
+    return h + '<div id="pfres">' + pfResults(p) + "</div>";
+  }
+  var tourRun = null;
+  function pfStop() { tourRun = null; if (state.pf) { state.pf.tour = false; if (state.pf.wk) state.pf.wk.auto = false; } }
+  function pfTour(p, o) {
+    var run = tourRun = {}, F = pf(); F.tour = true; F.cover = false;
+    (function room(i) {
+      if (tourRun !== run || state.tab !== "pook" || F.open !== o.key) return;
+      if (i >= o.rooms.length) { pfStop(); F.done = true; render(); return; }
+      F.room = i; pfVisit(p, o.key, i); render();
+      sayAll(p, o.rooms[i].words, function () { return tourRun === run; }, function () { room(i + 1); }, 0);
+    })(F.room && F.room < o.rooms.length - 1 ? F.room : 0);
+  }
+  function pfDo(p, cmd) {
+    var a = cmd.split("|"), F = pf(), o = F.open && pfFind(p, F.open), wasTour = F.tour, wasAuto = F.wk && F.wk.auto, top = false;
+    if (a[0] !== "tour" || wasTour) { pfStop(); if (wasTour || wasAuto) hush(); }
+    if (a[0] !== "owndel") F.del = null;
+    if (a[0] === "tour") { if (!wasTour) { F.done = false; pfTour(p, o); return; } }
+    else if (a[0] === "walks") { F.wk = { id: null }; F.open = null; F.own = null; top = true; }
+    else if (a[0] === "wkgo") { F.wk = { id: a[1], full: a[2] === "1", at: 0 }; wkSee(p); top = true; }
+    else if (a[0] === "wkat") { F.wk.at = Math.max(0, +a[1]); wkSee(p); }
+    else if (a[0] === "wkauto") { if (!wasAuto) { wkAuto(p); return; } }
+    else if (a[0] === "ownedit") { ownEdit(p, a[1]); F.wk = null; top = true; }
+    else if (a[0] === "ownnoimg") F.own.rooms[+a[1]].img = "";
+    else if (a[0] === "ownsave") { ownKeep(p); top = !F.own; if (!F.own) pfVisit(p, F.open, 0); }
+    else if (a[0] === "owndel") { if (F.del !== a[1]) F.del = a[1]; else { var OS = ownStore(); OS[p.id] = ownList(p.id).filter(function (x) { return x.id !== a[1]; }); ownSave(OS); F.del = null; F.open = null; } }
+    else if (a[0] === "open") { F.quiz = null; F.wk = null; F.own = null; F.open = a[1]; F.room = +a[2]; F.done = false; F.shown = {}; pfVisit(p, a[1], F.room); top = true; }
+    else if (a[0] === "surprise") { var all = perches(p), V = pfStore()[p.id] || {}, un = all.filter(function (z) { return !V[z.key]; }), z = (un.length ? un : all); z = z[rnd(z.length)]; return pfDo(p, "open|" + z.key + "|0"); }
+    else if (a[0] === "room") { F.room = +a[1]; F.shown = {}; F.done = false; pfVisit(p, F.open, F.room); }
+    else if (a[0] === "done") F.done = true;
+    else if (a[0] === "close") { F.open = null; F.quiz = null; F.wk = null; F.own = null; top = true; }
+    else if (a[0] === "type") { F.type = a[1]; F.n = 24; }
+    else if (a[0] === "see") { F.see = F.see === a[1] ? "all" : a[1]; F.n = 24; }
+    else if (a[0] === "more") F.n += 24;
+    else if (a[0] === "cover") { F.cover = !F.cover; F.shown = {}; }
+    else if (a[0] === "show") { F.shown = F.shown || {}; F.shown[a[1]] = 1; var x = o.rooms[F.room || 0].words[+a[1]]; render(); if (x.clip) play(p, x.clip); return; }
+    else if (a[0] === "mind") { state.palace = a[1]; if (F.open && !pfFind(palace(), F.open)) F.open = null; }
+    else if (a[0] === "quiz") pfQuiz(p);
+    else if (a[0] === "guess" && F.quiz.pick == null) { F.quiz.pick = +a[1]; F.quiz.n++; if (F.quiz.opts[+a[1]] === F.quiz.o) F.quiz.right++; }
+    render(); if (top) window.scrollTo(0, 0);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-rv],[data-pf],[data-vd]"); if (!b || b.disabled) return;
+    if (b.dataset.vd) { vdDo(palace(), b.dataset.vd); return; }
+    if (b.dataset.rv) rvDo(palace(), b.dataset.rv); else pfDo(palace(), b.dataset.pf);
+  });
+  document.addEventListener("click", function (e) {  // the end of a road: English turns into the word
+    var b = e.target.closest("[data-wkw]"); if (b) { b.textContent = b.dataset.wkw; b.classList.add("good"); say(b.dataset.wkw); }
+  });
+  document.addEventListener("change", function (e) { if (e.target.id === "rvscope") rvDo(palace(), "scope|" + e.target.value); });
+  document.addEventListener("input", function (e) { if (e.target.id === "pfq") { pf().q = e.target.value; pf().n = 24; document.getElementById("pfres").innerHTML = pfResults(palace()); } });
+  document.addEventListener("keydown", function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var typing = /^(input|textarea|select)$/i.test(e.target.tagName || ""), R = state.rv;
+    if (state.tab === "review" && (state.rvmode || "cards") !== "cards" && R && R.qs[R.i]) {
+      if (e.key === "Enter" && !/^(button|summary|select|a)$/i.test(e.target.tagName || "")) { e.preventDefault(); rvDo(palace(), R.picked != null ? "next" : "check"); }
+      else if (!typing && R.picked == null && R.qs[R.i].opts && /^[1-4]$/.test(e.key) && R.qs[R.i].opts[e.key - 1] != null) rvDo(palace(), "ans|" + (e.key - 1));
+    }
+    if (state.tab === "pook" && !typing && state.pf && state.pf.open && !state.pf.quiz) {
+      var o = pfFind(palace(), state.pf.open), i = state.pf.room || 0;
+      if (o && e.key === "ArrowRight" && i < o.rooms.length - 1) rvKey(e, "room|" + (i + 1)); else if (o && e.key === "ArrowLeft" && i > 0) rvKey(e, "room|" + (i - 1));
+    }
+  });
+  function rvKey(e, cmd) { e.preventDefault(); pfDo(palace(), cmd); }
 
   // ---- ➕ Add word: the word inbox. On BashTat.bat (localhost) a word goes straight into inbox/<palace>.tsv;
   // opened as a plain file it waits in this browser (localStorage "bashtat-inbox-v1") until you download it.
@@ -1293,11 +1912,11 @@
   }
 
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
-  function viewNet() {
+  function viewNet(p) {
     var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : (window.BASHTAT_BASE || "") + "net.html");
-    return '<p class="meta">One graph for all four Minds: words, their twins and cousins, the older Arabic, Persian and Turkic words behind them, the S-L-M peace root and the OCM themes. ' +
+    return '<p class="meta">One graph for all four Minds: words, their twins and cousins, the older Arabic, Persian, Turkic and Slavic words behind them, the S-L-M peace root and the OCM themes. ' +
       'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
-      '<iframe class="netframe" src="' + esc(src) + '" title="BashTat Net"></iframe>';
+      '<iframe class="netframe" src="' + esc(src + '#mind:' + p.id) + '" title="BashTat Net"></iframe>';
   }
 
   // ---- 📻 Radio & podcasts: found and checked on the PC by tools/find_media.py ----
@@ -1323,25 +1942,182 @@
 
   // ---- 📇 Verb Sheet (Turkish Mind): one card per verb, a tab per tense, + and − per person ----
   function viewTrVerbs() {
-    var V = (D.rooms || {}).trVerbs || { verbs: [] }, q = (state.tvq || "").trim().toLowerCase();
-    var total = 0; V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
-    var verbs = V.verbs.filter(function (v) { return !q || v.infinitive.toLowerCase().indexOf(q) >= 0 || v.english.toLowerCase().indexOf(q) >= 0; });
-    state.tvt = state.tvt || {};
-    return '<p class="meta">One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in Obsidian ' +
-      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in.</p>" +
-      '<input class="search" id="tvq" placeholder="Search a verb (Turkish or English)" value="' + esc(state.tvq || "") + '">' +
-      '<div class="vgrid">' + verbs.map(function (v) {
-        var cur = state.tvt[v.infinitive] || v.tenses[0].key, t = v.tenses.filter(function (x) { return x.key === cur; })[0] || v.tenses[0];
-        return '<div class="vbox"><div class="vinf"><button class="cell" data-say="' + esc(v.infinitive) + '">' + esc(v.infinitive) + "</button></div>" +
-          '<div class="meta">' + esc(v.english) + " · " + esc(v.station) + "</div>" +
-          '<div class="ttabs">' + v.tenses.map(function (x) {
-            return '<button class="pill" data-tvt="' + esc(v.infinitive) + "|" + esc(x.key) + '" aria-pressed="' + (x.key === t.key) + '">' + esc(x.en) + "</button>"; }).join("") + "</div>" +
-          '<div class="meta">' + esc(t.tr) + " · " + esc(t.suffix) + "</div>" +
-          '<table class="vt"><tr><th></th><th class="y">+ yes</th><th class="n">− no</th></tr>' + t.rows.map(function (r) {
-            return '<tr><td class="meta">' + esc(r[0]) + '</td><td class="y"><button class="cell" data-say="' + esc(r[1]) + '">' + esc(r[1]) +
-              '</button></td><td class="n"><button class="cell" data-say="' + esc(r[2]) + '">' + esc(r[2]) + "</button></td></tr>"; }).join("") + "</table></div>";
-      }).join("") + "</div>";
+    var V = (D.rooms || {}).trVerbs || { verbs: [] }, total = 0;
+    V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
+    return verbRoom(palace(), function () { return viewTableSheet(palace(), V, "One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill or fix the tables in Obsidian " +
+      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in."); });
   }
+
+  // ---- Verb sheets laid out like the Tatar worksheet, for tables that are already filled in:
+  // 🧩 Bashkort (forms from Apertium's Bashkir grammar, tools/bashkir_verbs.py) and 📇 Turkish
+  // (Türkiye Vault sheets, tools/turkish_verbs.py). Same card: tense tabs, + / − columns,
+  // category chips, search, practice (forms hidden until tapped) and print. ----
+  var HARM = { bashkir: [["калын", "ҡалын · back"], ["нечкә", "нәҙек · front"]], turkish: [["kalın", "kalın · back"], ["ince", "ince · front"]] };
+  function isBack(word) {
+    var m = String(word).toLowerCase().match(/[аәоөуүыеиэяюёaeıioöuü]/g) || [];
+    for (var i = m.length - 1; i >= 0; i--) { if ("аоуыяюёaıou".indexOf(m[i]) >= 0) return true; if ("әөүеиэeiöü".indexOf(m[i]) >= 0) return false; }
+    return true;
+  }
+  function tsState(pid) { state.ts = state.ts || {}; return state.ts[pid] || (state.ts[pid] = { q: "", cat: "All", prac: false, t: {} }); }
+  function tsCat(pid, v) { return v.pre ? "Compound" : pid === "turkish" ? String(v.station || "Other").replace(/\s*\d+$/, "") : (v.cat || "Other"); }
+  function tableCard(p, v, i) {
+    var w = tsState(p.id), code = L(p).code, cmp = !!v.pre;
+    var stem = v.infinitive.split(" ").pop().replace(/(mek|mak|ыу|еү|у|ү)$/, ""), b = v.back != null ? v.back : isBack(stem);
+    var cur = w.t[i] || v.tenses[0].key, hn = HARM[p.id] || HARM.turkish;
+    var h = '<article class="vcard ' + (cmp ? "cmp" : b ? "b" : "f") + '"><div class="head"><div class="hw" lang="' + code + '">' + esc(v.infinitive) +
+      ' <button class="say" data-say="' + esc(v.infinitive) + '" title="Listen">🔊</button></div><div class="en">' + esc(v.english || "") + "</div>" +
+      (v.tatar ? '<div class="gloss">Tatar twin: <span lang="tt">' + esc(v.tatar) + "</span></div>" : "") +
+      '<div class="tags"><span class="tag h ' + (b ? "b" : "f") + '">' + (b ? hn[0][1] : hn[1][1]) + "</span>" +
+      (cmp ? '<span class="tag cmp">compound</span>' : '<span class="tag">' + esc(tsCat(p.id, v)) + "</span>") + "</div></div>";
+    h += '<div class="tense-tabs">' + v.tenses.map(function (x) {
+      return '<button data-tst="' + i + ":" + esc(x.key) + '" class="' + (x.key === cur ? "on" : "") + '" title="' + esc(x.native || x.tr || "") + '">' + esc(x.en) + "</button>"; }).join("") + "</div>";
+    v.tenses.forEach(function (x) {
+      h += '<div class="tense-panel' + (x.key === cur ? " on" : "") + '"><div class="tname">' + esc(x.en) + ' · <span lang="' + code + '">' + esc(x.native || x.tr || "") + "</span>" +
+        (x.suffix && x.suffix !== "—" ? ' · <span class="meta">' + esc(x.suffix) + "</span>" : "") + "</div>" +
+        '<table><thead><tr><th></th><th>+ affirmative</th><th>− negative</th></tr></thead><tbody>' + x.rows.map(function (r) {
+          return '<tr><td class="pers" lang="' + code + '">' + esc(r[0]) + "</td>" + [1, 2].map(function (k) {
+            var f = r[k] || "…", pre = v.pre ? v.pre + " " : "", body = pre && f.indexOf(pre) === 0 ?
+              '<span class="frozen">' + esc(pre) + '</span><span class="conj">' + esc(f.slice(pre.length)) + "</span>" : esc(f);
+            return '<td class="' + (k === 2 ? "neg" : "aff") + '"><span class="reveal"' + (f === "…" ? "" : ' data-say="' + esc(f) + '"') + ' lang="' + code + '">' + body + "</span></td>";
+          }).join("") + "</tr>";
+        }).join("") + "</tbody></table></div>";
+    });
+    return h + (cmp ? '<div class="note">Only the last verb changes; <b lang="' + code + '">' + esc(v.pre) + "</b> stays frozen.</div>" : "") + "</article>";
+  }
+  function viewTableSheet(p, V, intro) {
+    var w = tsState(p.id), q = w.q.trim().toLowerCase(), all = V.verbs || [], cats = ["All"];
+    all.forEach(function (v) { var c = tsCat(p.id, v); if (cats.indexOf(c) < 0) cats.push(c); });
+    var shown = [];
+    all.forEach(function (v, i) {
+      if ((w.cat === "All" || tsCat(p.id, v) === w.cat) && (!q || (v.infinitive + " " + (v.english || "") + " " + (v.tatar || "")).toLowerCase().indexOf(q) >= 0)) shown.push(tableCard(p, v, i));
+    });
+    var hn = HARM[p.id] || HARM.turkish;
+    var h = '<p class="meta">' + intro + "</p>" +
+      '<div class="ws-controls"><div class="row"><input id="tsq" class="search" placeholder="Search a verb (' + esc(lname(p)) + ' or English)" value="' + esc(w.q) + '">' +
+      '<button id="tsprac" class="wsbtn' + (w.prac ? " on" : "") + '">' + (w.prac ? "🙈 Practice on" : "👁 Practice") + "</button>" +
+      '<button id="wsprint" class="wsbtn">🖨 Print</button></div><div class="chips">' + cats.map(function (c) {
+        return '<button class="chip' + (c === w.cat ? " on" : "") + (c === "Compound" ? " cmp" : "") + '" data-tscat="' + esc(c) + '">' + esc(c) + "</button>"; }).join("") + "</div></div>";
+    h += '<div class="ws-legend"><span><i class="dot b"></i><b>' + esc(hn[0][1]) + "</b> vowels (а о у ы / a ı o u)</span><span><i class=\"dot f\"></i><b>" + esc(hn[1][1]) + "</b> vowels (ә ө ү е и / e i ö ü)</span>" +
+      (all.some(function (v) { return v.pre; }) ? '<span><i class="dot c"></i><b>Compound</b>: frozen part grey, the changing verb in colour</span>' : "") + "<span>Tap a form to hear it</span></div>";
+    if (w.prac) h += '<p class="meta">Practice: every form is hidden. Say it aloud, then tap to check.</p>';
+    return h + '<div class="vgrid' + (w.prac ? " practice" : "") + '">' + shown.join("") + '</div><p class="count">' + shown.length + " of " + all.length + " verbs</p>";
+  }
+  function viewBaVerbs(p) {
+    var V = (D.rooms || {}).baVerbs || { verbs: [] };
+    return verbRoom(p, function () { return viewTableSheet(p, V, "The Tatar Verb Lab's verbs, in Bashkort: seven tenses, + and −, six persons, " + (V.filled || 0).toLocaleString() +
+      " forms. Made with Apertium's Bashkir grammar and put right where it slips; trust your ear and your teacher first, and fix a cell in app/data/bashkir/verb_fixes.json."); });
+  }
+
+  // ---- ↔️ Side by side (one verb in Bashkort, Tatar and Turkish) and the drills for the table sheets
+  // (🧱 Build, ✍️ Fill, 🔍 Pick: Bashkort and Turkish; the Tatar Verb Lab has its own). ----
+  var VDM = [["sheet", "📇 Worksheet"], ["side", "↔️ Side by side"], ["build", "🧱 Build a form"], ["fill", "✍️ Fill in"], ["spot", "🔍 Pick the form"]];
+  var TRIO = ["bashkir", "tatar", "turkish"], VDEN = ["I", "you", "he/she", "we", "you all", "they"], lastFill = 0;
+  function sheetOf(pid) { return ((D.rooms || {})[pid === "bashkir" ? "baVerbs" : "trVerbs"] || {}).verbs || []; }
+  function trioTable(pid, inf, t) {  // [tense name, [[+, −] for each of the six persons, or null]]
+    if (pid === "tatar") {
+      var v = conj().filter(function (x) { return x.inf === inf; })[0], k = E.TENSES[t][0], ps = personsFor(k);
+      return [E.TENSES[t][2], [0, 1, 2, 3, 4, 5].map(function (q) { return ps.indexOf(q) < 0 ? null : [E.form(v, k, q, false).form, E.form(v, k, q, true).form]; })];
+    }
+    var x = sheetOf(pid).filter(function (y) { return y.infinitive === inf; })[0].tenses[t];
+    return [x.native || x.tr, x.rows.map(function (r) { return [r[1], r[2]]; })];
+  }
+  function saySpan(pid, w) {
+    var k = ((D.clips || {})[pid] || {})[tidy(w)], code = LANGS[pid].code;
+    return k ? '<button class="cell" lang="' + code + '" data-vd="play|' + pid + "|" + k + '">' + esc(w) + "</button>" : '<span lang="' + code + '">' + esc(w) + "</span>";
+  }
+  function viewSide() {
+    var S = state.side || (state.side = { i: 0, t: 0, n: 0 }), all = (D.rooms || {}).trios || [], x = all[S.i];
+    var tabs = trioTable, cols = TRIO.map(function (pid) { return tabs(pid, x[pid], S.t); });
+    var h = '<p class="meta">One verb in three languages, the same tense open in each. ' + all.length + " verbs, partnered by hand.</p>" +
+      '<div class="triopick"><button class="btn" data-vd="step|-1" aria-label="Verb before">←</button><select id="vdpick" aria-label="Choose a verb">' + all.map(function (y, i) {
+        return '<option value="' + i + '"' + (i === S.i ? " selected" : "") + ">" + esc(y.en + " · " + y.bashkir + " · " + y.tatar + " · " + y.turkish) + "</option>"; }).join("") +
+      '</select><button class="btn" data-vd="step|1" aria-label="Next verb">→</button></div>' +
+      '<div class="tense-tabs">' + sheetOf("bashkir")[0].tenses.map(function (y, i) { return '<button data-vd="tense|' + i + '" class="' + (i === S.t ? "on" : "") + '">' + esc(y.en) + "</button>"; }).join("") + "</div>" +
+      '<div class="row"><button class="btn' + (S.n ? "" : " good") + '" aria-pressed="' + !S.n + '" data-vd="neg|0">+ yes</button> <button class="btn' + (S.n ? " good" : "") + '" aria-pressed="' + !!S.n + '" data-vd="neg|1">− not</button></div>';
+    h += '<div class="triowrap"><table class="trio"><thead><tr><th></th>' + TRIO.map(function (pid, i) {
+      return "<th><small>" + esc(LANGNAME[pid]) + "</small>" + saySpan(pid, x[pid]) + "<small>" + esc(cols[i][0]) + "</small></th>"; }).join("") + "</tr></thead><tbody>" +
+      VDEN.map(function (en, q) { return "<tr><th>" + en + "</th>" + cols.map(function (c, i) { return "<td>" + (c[1][q] ? saySpan(TRIO[i], c[1][q][S.n]) : "<small>—</small>") + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
+    if (x.note) h += '<p class="note">💡 ' + esc(x.note) + "</p>";
+    if (S.t === 2) h += '<p class="note">💡 All three can mean you did not see it yourself. In Bashkort and Tatar it is also “have done”.</p>';
+    if (S.t === 4) h += '<p class="note">💡 Close, not equal: in Bashkort and Tatar this is “will, perhaps”; the Turkish form is mostly for habits and offers.</p>';
+    return h + '<p class="meta">Green words have a recording: tap to hear them. The Bashkort forms are computer-made: trust your ear and your teacher first.</p>';
+  }
+  function vdTask(p, kind) {
+    for (var k = 0; k < 60; k++) {
+      var V = sheetOf(p.id), v = V[rnd(V.length)], x = v.tenses[rnd(v.tenses.length)], n = Math.random() < 0.3 ? 2 : 1;
+      var rows = x.rows.filter(function (r) { return r[n] && !/^[…—–-]*$/.test(r[n]); }), r = rows[rnd(rows.length)];
+      if (rows.length < 4) continue;
+      var T = { pal: p.id, kind: kind, v: v, x: x, n: n, rows: rows, r: r, got: [], used: {}, ans: {}, done: false };
+      if (kind === "spot") {
+        var no = []; rows.forEach(function (o) { no.push(o[n]); });
+        v.tenses.forEach(function (o) { o.rows.forEach(function (z) { if (z[0] === r[0]) no.push(z[n]); }); });
+        no = shuffle(no.filter(function (f, i) { return f && f !== r[n] && no.indexOf(f) === i; })).slice(0, 3); if (no.length < 3) continue;
+        T.opts = shuffle([r[n]].concat(no));
+      }
+      if (kind === "build") {
+        // the part all persons share, then this person's own ending
+        var s = rows[0][n]; rows.forEach(function (o) { while (o[n].indexOf(s) !== 0) s = s.slice(0, -1); });
+        var end = r[n].slice(s.length); if (s.length < 2 || !end) continue;
+        var more = rows.map(function (o) { return o[n].slice(s.length); }).filter(function (e, i, a) { return e && e !== end && a.indexOf(e) === i; });
+        if (more.length < 2) continue;
+        T.tiles = shuffle([s, end].concat(shuffle(more).slice(0, 3)));
+      }
+      return T;
+    }
+    return null;
+  }
+  function vdView(p, kind) {
+    var T = state.vd; if (!T || T.pal !== p.id || T.kind !== kind) T = state.vd = vdTask(p, kind);
+    if (!T) return '<div class="panel">No form to ask here yet.</div>';
+    var code = L(p).code, want = T.r[T.n], who = VDEN[T.x.rows.indexOf(T.r)], s = vscore();
+    var h = '<div class="panel card"><div class="big" lang="' + code + '"><b>' + esc(T.v.infinitive) + "</b></div><div>" + esc(T.v.english || "") + "</div><p>" + esc(T.x.en) +
+      ' · <span lang="' + code + '">' + esc(T.x.native || T.x.tr || "") + "</span>" + (T.n === 2 ? " · <b>not</b>" : "") + (kind === "fill" ? "" : ' · <b lang="' + code + '">' + esc(T.r[0]) + "</b> (" + who + ")") + "</p>";
+    var end = function () { return '<div class="rvres ' + (T.ok ? "yes" : "no") + '"><b>' + (T.ok ? "✓ Yes" : "Not quite. It is:") + '</b> <span class="big">' + saySpan(p.id, want) + "</span></div>"; };
+    if (kind === "build") {
+      h += '<div class="slot" lang="' + code + '">' + (esc(T.got.join("")) || "…") + "</div><p>" + T.tiles.map(function (x, i) {
+        return '<button class="tile" data-vd="tile|' + i + '"' + (T.used[i] || T.done ? " disabled" : "") + ' lang="' + code + '">' + esc(x) + "</button>"; }).join(" ") + "</p>" +
+        (T.done ? end() : '<p class="meta">First the part that stays, then the ending for ' + esc(T.r[0]) + '.</p><button data-vd="clear">Start again</button> ');
+    } else if (kind === "spot") {
+      h += "<p>" + T.opts.map(function (o, i) { return '<button class="tile big' + (T.done ? (o === want ? " good" : o === T.pick ? " bad" : "") : "") + '" data-vd="opt|' + i + '"' + (T.done ? " disabled" : "") + ' lang="' + code + '">' + esc(o) + "</button>"; }).join(" ") + "</p>" + (T.done ? end() : "");
+    } else {
+      h += '<table class="fill">' + T.rows.map(function (r, i) {
+        var a = T.ans[i] || "", ok = plain(a) === plain(r[T.n]);
+        return '<tr><th lang="' + code + '">' + esc(r[0]) + '</th><td><input data-vdfill="' + i + '" value="' + esc(a) + '" lang="' + code + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="' + esc(r[0]) + '"' + (T.done ? " disabled" : "") + "></td><td>" +
+          (T.done ? (ok ? "✅" : "❌ " + saySpan(p.id, r[T.n])) : "") + "</td></tr>"; }).join("") + "</table>" +
+        (T.done ? "" : '<div class="rvkeys">' + RVL[p.id].split("").map(function (c) { return '<button class="btn" data-vd="key|' + c + '">' + c + "</button>"; }).join("") + '</div><button class="good" data-vd="check">Check</button> ');
+    }
+    return h + '<button data-vd="next">Next ➜</button></div><p class="meta">' + (s.tries ? (s.right || 0) + " right out of " + s.tries + " tries, all time. No streaks, no rush." : "Take your time.") +
+      (p.id === "bashkir" ? " The Bashkort forms are computer-made; if your teacher says otherwise, your teacher is right." : "") + "</p>";
+  }
+  function verbRoom(p, sheet) {
+    var m = tsState(p.id).mode || "sheet";
+    return '<nav class="modes">' + VDM.map(function (x) { return '<button data-vd="mode|' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + "</button>"; }).join("") + "</nav>" +
+      (m === "sheet" ? sheet() : m === "side" ? viewSide() : vdView(p, m));
+  }
+  function vdDo(p, cmd) {
+    var a = cmd.split("|"), T = state.vd, S = state.side, N = ((D.rooms || {}).trios || []).length, box;
+    if (a[0] === "play") { play(D.palaces.filter(function (x) { return x.id === a[1]; })[0], a[2]); return; }
+    if (a[0] === "mode") { tsState(p.id).mode = a[1]; state.vd = null; }
+    else if (a[0] === "step") S.i = (S.i + +a[1] + N) % N;
+    else if (a[0] === "tense") S.t = +a[1];
+    else if (a[0] === "neg") S.n = +a[1];
+    else if (a[0] === "next") { state.vd = null; lastFill = 0; }
+    else if (a[0] === "clear") { T.got = []; T.used = {}; }
+    else if (a[0] === "tile" && !T.done) {
+      T.used[a[1]] = 1; T.got.push(T.tiles[+a[1]]);
+      if (T.got.length === 2) { T.done = true; T.ok = T.got.join("") === T.r[T.n]; vmark(T.ok); }
+    } else if (a[0] === "opt" && !T.done) { T.pick = T.opts[+a[1]]; T.done = true; T.ok = T.pick === T.r[T.n]; vmark(T.ok); }
+    else if (a[0] === "check" && !T.done) { T.done = true; T.rows.forEach(function (r, i) { vmark(plain(T.ans[i] || "") === plain(r[T.n])); }); }
+    else if (a[0] === "key") {
+      box = document.querySelector('[data-vdfill="' + lastFill + '"]'); var at = box.selectionStart;
+      box.value = box.value.slice(0, at) + a[1] + box.value.slice(box.selectionEnd); T.ans[lastFill] = box.value; box.focus(); box.setSelectionRange(at + 1, at + 1); return;
+    }
+    render();
+    if (T && T.done && T.kind !== "fill" && /^(tile|opt)$/.test(a[0])) { var c = ((D.clips || {})[p.id] || {})[tidy(T.r[T.n])]; if (c) play(p, c); }
+  }
+  document.addEventListener("focusin", function (e) { if (e.target.dataset && e.target.dataset.vdfill != null) lastFill = +e.target.dataset.vdfill; });
+  document.addEventListener("input", function (e) { if (e.target.dataset && e.target.dataset.vdfill != null && state.vd) state.vd.ans[e.target.dataset.vdfill] = e.target.value; });
+  document.addEventListener("change", function (e) { if (e.target.id === "vdpick") { state.side.i = +e.target.value; render(); } });
 
   // ---- 🎶 Şiir ve Şarkı (Turkish Mind): songs and poet-singers of the walk. No lyrics (they belong to their writers). ----
   function viewSongs(p) {
@@ -1609,6 +2385,14 @@
       quote(["“May the remembrance of Jesus unite with your breathing.” — Saint John of the Ladder", "“The prayer alone filled my consciousness.” — The Way of a Pilgrim"]) +
       '<div class="ttabs">' + TABS.map(function (t) { return '<button class="pill" data-sptab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + "</button>"; }).join("") + "</div>" + body;
   }
+  // 🧭 Rules of the walk (Ricci's rule and the older rules it grew from): shown only here, in Your Journey.
+  function walkRules() {
+    var R = PR().walkRules;
+    if (!R || !R.rules) return "";
+    return '<h3>🧭 Rules of the walk</h3><p><i>' + esc(R.intro) + '</i></p><div class="three">' + R.rules.map(function (r) {
+      return '<div class="panel"><h4>' + esc(r.name) + "</h4><p>" + esc(r.rule) + '</p><p class="meta">In BashTat: ' + esc(r.here) + '</p><p class="meta"><small>' + esc(r.source) + "</small></p></div>";
+    }).join("") + "</div><hr>";
+  }
   function viewJourney(p) {
     var j = jstore(), lang = lname(p), m = mastered(p), lit = store(), P = PR();
     var stations = 0; p.wings.forEach(function (w) { w.stations.forEach(function (s) { if (lit[s.id]) stations++; }); });
@@ -1635,6 +2419,7 @@
       col("ringdove", "🟡 ETHICAL", "Commitment &amp; duty", eth, [["Daily practice (50 reviews)", j.reviews >= 50], ["100+ reviews", j.reviews >= 100], ["Build 5 sentences", bstore().length >= 5]]) +
       col("anqa", "🟣 RELIGIOUS", "Identity &amp; transformation", rel, [["Truth Unveiled", !!j.truth], ["Reflect on your journey (3)", j.refl.length >= 3], ["500+ words", m >= 500]]) + "</div>" +
       '<p class="meta">Counted in this browser: ' + m + " words mastered (box 3+ in 🔄 Review), " + stations + " lanterns lit, " + j.reviews + " reviews on " + days + " days.</p><hr>" +
+      walkRules() +
       "<h3>📝 Reflection journal</h3><p><i>“Choose, and you shall see what validity there is in it.”</i> — Kierkegaard</p><p><b>Today's prompt:</b> <i>" + esc(today) + "</i></p>" +
       '<textarea id="jrefl" rows="6" style="width:100%"></textarea><p><button class="btn" id="jsave" data-prompt="' + esc(today) + '">Save reflection</button></p>' +
       (state.jmsg ? '<p class="ok">' + esc(state.jmsg) + "</p>" : "") +
@@ -1666,7 +2451,7 @@
 
   // ---- 📗 Сәлам course and 🎓 Lectures & Books (Tatar Mind) ----
   // One question at a time, four options; the same rules as Streamlit's selam_quiz.
-  function mcq(key, items, promptOf, answerOf, intro) {
+  function mcq(key, items, promptOf, answerOf, intro, listen) {
     if (items.length < 2) return "<p>Not enough items here for a quiz.</p>";
     var q = (state.mcq = state.mcq || {})[key] = (state.mcq[key] || { seed: 0, right: 0, asked: 0, said: null });
     var seed = q.seed * 7919 + key.length * 31, pick = items[seed % items.length], ans = answerOf(pick);
@@ -1675,12 +2460,81 @@
     for (var i = 0; i < wrong.length && opts.length < 3; i++) opts.push(wrong[(seed + i * 5) % wrong.length]);
     opts = opts.filter(function (o, k) { return opts.indexOf(o) === k; });
     opts.splice(seed % (opts.length + 1), 0, ans);
-    return "<p>" + intro + '</p><h3 lang="tt">' + esc(promptOf(pick)) + '</h3><div class="row">' + opts.map(function (o) {
+    return "<p>" + intro + '</p><h3 lang="tt">' + (listen ? '<button class="pill" data-say="' + esc(promptOf(pick)) + '">🔊 Listen</button>' : esc(promptOf(pick))) + '</h3><div class="row">' + opts.map(function (o) {
       return '<button class="pill" data-mcq="' + esc(key) + '" data-ans="' + esc(o) + '" data-right="' + esc(ans) + '" data-tt="' + esc(pick.tt || "") + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
       (q.said ? '<p class="' + (q.said[0] ? "ok" : "warn") + '">' + (q.said[0] ? "✅ Yes: " : "Not quite. It was: ") + esc(q.said[1]) + "</p>" : "") +
       '<p class="meta">' + q.right + " of " + q.asked + " right this visit</p>";
   }
   // 🕊️ Peace Gate: one word for peace in each Mind (app/data/shared/peace_gate.json).
+  // ☮️ Peace atlas: every walk's closing peace word on one map (app/data/shared/peace_atlas.json).
+  // A walk's closing word is the last word it teaches from the peace family; a walk with none closes
+  // at the Peace Gate, with its language's word for peace.
+  var ATICON = { bashkir: "🦅", tatar: "🕌", turkish: "🌹", russian: "🌲" }, ATCOLOR = { bashkir: "#1f7a4d", tatar: "#b0372b", turkish: "#b8325a", russian: "#2f5d9b" };
+  function atlasWalks() {
+    var A = (D.rooms || {}).atlas || {}, fam = new RegExp(A.family || "\\bpeace\\b", "i"), out = [];
+    D.palaces.forEach(function (pl) {
+      pl.wings.forEach(function (w) {
+        var units = w.illustrated ? w.stations.map(function (s) { return [s, [s]]; }) : [[null, w.stations]];
+        units.forEach(function (u) {
+          var words = [], last = null;
+          u[1].forEach(function (s) { (s.words || []).forEach(function (x) { words.push(x); }); });
+          words.forEach(function (x) { if (fam.test(x.en || "")) last = x; });
+          var gate = (A.peace || {})[pl.id] || {};
+          out.push({ palace: pl.id, wing: w.id, station: u[0] ? u[0].id : "", place: u[0] ? u[0].nature : "",
+            title: u[0] ? u[0].title : w.name, own: !!last, w: last ? last.w : gate.w, en: last ? last.en : gate.en, clip: last ? last.clip : gate.clip });
+        });
+      });
+    });
+    return out;
+  }
+  function atlasPlaces(walks) {
+    var A = (D.rooms || {}).atlas || {}, used = {};
+    var places = (A.places || []).map(function (pl) {
+      var mine = [];
+      pl.walks.forEach(function (r) {
+        walks.forEach(function (x) {
+          var hit = r[0] === "*" ? (x.wing === r[1] && x.place === r[2]) : (x.palace === r[0] && x.wing === r[1] && !x.station);
+          if (hit) { mine.push(x); used[x.palace + "|" + x.wing + "|" + x.station] = 1; }
+        });
+      });
+      return { pl: pl, walks: mine };
+    });
+    var loose = walks.filter(function (x) { return !used[x.palace + "|" + x.wing + "|" + x.station]; });
+    return { places: places, loose: loose };
+  }
+  function atlasLine(x) {
+    return '<div class="atline"><span title="' + esc(LANGNAME[x.palace] || x.palace) + '">' + (ATICON[x.palace] || "") + "</span> " + esc(x.title) + " · " +
+      (x.clip ? '<button class="nature-peer" data-pgclip="' + esc(x.palace + "|" + x.clip) + '">' : "<b>") +
+      '<span lang="' + LANGS[x.palace].code + '">' + esc(x.w) + "</span>" + (x.clip ? " ▶</button>" : "</b>") +
+      ' <small>' + esc(x.en) + (x.own ? "" : " · closes at the Peace Gate") + "</small></div>";
+  }
+  function viewAtlas(p) {
+    var A = (D.rooms || {}).atlas || {};
+    if (!A.places) return "<p>No Peace atlas data yet.</p>";
+    var walks = atlasWalks(), all = !!state.atall, shown = all ? walks : walks.filter(function (x) { return x.palace === p.id; });
+    var own = shown.filter(function (x) { return x.own; }).length, split = atlasPlaces(shown);
+    var pins = split.places.filter(function (x) { return x.walks.length; });
+    state.atpins = pins;
+    var list = pins.map(function (x, i) {
+      return '<div class="card"><h3><button class="linkish" data-atpin="' + i + '">📍 ' + esc(x.pl.name) + '</button> <small lang="' + L(p).code + '">' + esc(x.pl.native) + "</small></h3>" +
+        x.walks.map(atlasLine).join("") + '<p class="meta">Place: ' + esc(x.pl.src) + "</p></div>";
+    }).join("");
+    return '<p class="meta">' + esc(A.about) + "</p>" +
+      '<p><button class="btn" data-atall="' + (all ? "" : "1") + '">' + (all ? "Show only the " + esc(L(p).mind) : "Show all four Minds") + "</button> " +
+      '<button class="btn play" id="atplay">▶ Hear every closing word</button></p>' +
+      "<p><b>" + own + " of " + shown.length + "</b> walks end on their own peace word; the others close at the Peace Gate.</p>" +
+      '<div id="atlasmap"></div><div class="atlasgrid">' + list + "</div>" +
+      (split.loose.length ? '<h3>Walks with no single place</h3><div class="card">' + split.loose.map(atlasLine).join("") + "</div>" : "");
+  }
+  function atlasPlayAll() {
+    var walks = atlasWalks().filter(function (x) { return x.clip && (state.atall || x.palace === palace().id); }), i = 0;
+    (function next() {
+      if (i >= walks.length || state.tab !== "atlas") return;
+      var x = walks[i++], pp = D.palaces.filter(function (q) { return q.id === x.palace; })[0];
+      play(pp, x.clip, function () { setTimeout(next, 350); });
+    })();
+  }
+
   function viewPeace() {
     var G = (D.rooms || {}).peace || {}, doors = G.doors || [];
     if (!doors.length) return "<p>No Peace Gate data yet.</p>";
@@ -1703,15 +2557,22 @@
       '<div class="three" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + cards + "</div><h3>The sound bridge</h3><p>" + esc(G.bridge) + "</p><h3>The counterexample</h3><p>" + esc(G.counter) + "</p>" +
       "<h3>Open the doors</h3>" + quiz + '<p class="meta">Every walk ends here, on a word for peace: ' + opts.map(esc).join(" · ") + ".</p>";
   }
+  // a long word gets smaller letters, so it stays inside its card
+  function fit(text) {
+    var n = Math.max.apply(null, text.split(/[\s-]+/).map(function (x) { return x.length; }));
+    return n > 12 ? " longest" : n > 8 ? " longer" : n > 5 ? " long" : "";
+  }
   function viewSelam() {
     var S = (D.rooms || {}).selam || {}, mods = S.modules || [];
     if (!mods.length) return "<p>No Сәлам modules yet.</p>";
     var mi = Math.min(state.selm || 0, mods.length - 1), mod = mods[mi], les = mod.lessons, li = Math.min(state.sell || 0, les.length - 1), l = les[li], tab = state.seltab || "words";
-    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["kem", "👤 Кем or Нәрсә?"]];
+    var TABS = [["words", "🃏 Words"], ["sit", "💬 What do you say?"], ["quiz", "❓ Meaning quiz"], ["sent", "🗣️ Sentence quiz"], ["hear", "🎧 Listen"], ["gap", "✏️ Fill the gap"]];
+    if (les.some(function (x) { return x.words.some(function (w) { return "kem" in w; }); })) TABS.push(["kem", "👤 Кем or Нәрсә?"]);
+    else if (tab === "kem") tab = "words";
     var body;
     if (tab === "words") {
       body = (l.rule ? '<p class="callout">' + esc(l.rule) + "</p>" : "") + '<div class="three">' + l.words.map(function (w) {
-        return '<div class="word"><div class="w"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
+        return '<div class="word"><div class="w' + fit(w.tt) + '"><button class="cell" data-say="' + esc(w.tt) + '" lang="tt">' + esc(w.tt) + "</button></div>" +
           (w.beats && w.beats !== w.tt ? '<div class="beats">' + esc(w.beats) + "</div>" : "") + '<div class="en">' + esc(w.en) + (w.unsure ? " · <i>check with a native speaker</i>" : "") + "</div></div>"; }).join("") + "</div>" +
         (l.frames && l.frames.length ? "<h4>Say it in a sentence</h4>" + l.frames.map(function (f) {
           return '<p><button class="cell" data-say="' + esc(f.tt) + '" lang="tt"><b>' + esc(f.tt) + "</b></button><br>" + esc(f.en) + "</p>"; }).join("") : "");
@@ -1720,9 +2581,13 @@
       body = mcq("sit" + mi, sits, function (x) { return x.en; }, function (x) { return x.tt; }, "Read the moment, then pick what you would say.");
     } else if (tab === "quiz") {
       body = mcq("q" + mi + "_" + li, l.words, function (w) { return w.tt; }, function (w) { return w.en; }, "What does it mean? Tap the English.");
+    } else if (tab === "sent" || tab === "hear" || tab === "gap") {
+      var fr = []; les.forEach(function (x) { (x.frames || []).forEach(function (f) { fr.push(f); }); });
+      body = tab === "gap" ? mcq("gap" + mi, fr, function (f) { return f.gap + " (" + f.en + ")"; }, function (f) { return f.word; }, "One word is missing. Which one fits?") :
+        mcq(tab + mi, fr, function (f) { return f.tt; }, function (f) { return f.en; }, tab === "hear" ? "Listen without reading, then pick what you heard." : "Read the whole sentence, then pick what it says.", tab === "hear");
     } else {
       var kk = []; les.forEach(function (x) { x.words.forEach(function (w) { if ("kem" in w) kk.push({ tt: w.tt, en: w.en, ans: w.kem ? "Кем? (who)" : "Нәрсә? (what)" }); }); });
-      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it? (Animals get кем? too.)");
+      body = mcq("kem" + mi, kk, function (w) { return w.tt + " (" + w.en + ")"; }, function (w) { return w.ans; }, "Do you ask <b>кем?</b> or <b>нәрсә?</b> about it?");
     }
     return '<p class="meta"><i>Our own words and drills that follow the order of the <b>Сәлам</b> school course. The book\'s pages and its own audio are at <a href="https://selam.tatar/" target="_blank" rel="noopener">selam.tatar</a>.</i></p>' +
       '<label>Module <select id="selm">' + mods.map(function (m, i) { return '<option value="' + i + '"' + (i === mi ? " selected" : "") + ">" + esc(m.title) + "</option>"; }).join("") + "</select></label> " +
@@ -1846,8 +2711,8 @@
   var ROOMS = [["palace", "🗺️ Palace"], ["contexts", "🗣️ Words in context"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
-    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
-    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
+    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["baverbs", "🧩 Verb Sheet", ["bashkir"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
+    ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["atlas", "☮️ Peace atlas"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
     document.body.className = p.id + (document.getElementById("beatsToggle").checked ? "" : " nobeats");
@@ -1858,7 +2723,7 @@
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","zir","settings"].includes(t[0]);
+      if (p.id === "russian") return ["palace","contexts","dict","sents","rugrammar","review","pook","net","journey","study","peace","atlas","zir","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -1868,10 +2733,16 @@
     var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet() : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
-      state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "baverbs" ? viewBaVerbs(p) : state.tab === "songs" ? viewSongs(p) :
+      state.tab === "atlas" ? viewAtlas(p) : state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
+    if (state.tab === "atlas" && window.BashTatMap && window.BashTatMap.drawAtlas) window.BashTatMap.drawAtlas(document.getElementById("atlasmap"), {
+      pins: (state.atpins || []).map(function (x) {
+        var pals = {}; x.walks.forEach(function (w) { pals[w.palace] = 1; }); var ks = Object.keys(pals);
+        return { lat: x.pl.lat, lon: x.pl.lon, label: x.pl.native || x.pl.name, big: x.walks.length > 2, color: ks.length === 1 ? ATCOLOR[ks[0]] : "#b7892f",
+          html: "<b>" + esc(x.pl.name) + "</b>" + x.walks.map(atlasLine).join("") };
+      }) });
     var lit = store(), all = [];
     p.wings.forEach(function (x) { x.stations.forEach(function (st) { all.push(st.id); }); });
     var n = all.filter(function (id) { return lit[id]; }).length;
@@ -1894,8 +2765,9 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tst],[data-tscat],#tsprac,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-atall],#atplay,[data-atpin],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
+    if (pageRun && t.id !== "dplayall") { stopPage(); hush(); }  // anything else you tap ends the page playing
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
       if (v) { pf.first[t.dataset.pfirst] = v; var one = {}; one[t.dataset.pfirst] = v; savePicPrefs(pf, { first: one }); } return;
@@ -1907,6 +2779,9 @@
     if (t.id === "awdl") { downloadInbox(); return; }
     if (t.id === "awclear") { inboxSave([]); state.awmsg = "Cleared the words kept in this browser."; render(); return; }
     if (t.id === "psend") { var pr = picPrefs(); savePicPrefs(pr, { repaint: pr.repaint }); return; }
+    if (t.dataset.atall != null) { state.atall = !!t.dataset.atall; render(); return; }
+    if (t.id === "atplay") { atlasPlayAll(); return; }
+    if (t.dataset.atpin != null) return; // the map flies there (map.js)
     if (t.dataset.pgclip) { var pc = t.dataset.pgclip.split("|"), pp = D.palaces.filter(function (x) { return x.id === pc[0]; })[0]; if (pp) play(pp, pc[1]); return; }
     if (t.dataset.pg) {
       if (t.dataset.pg === "again") { state.pgq = 0; state.pgSaid = null; }
@@ -1947,6 +2822,11 @@
     if (t.dataset.gl != null) { state.gl = +t.dataset.gl; render(); return; }
     if (t.dataset.quiz) { var qa = t.dataset.quiz.split("|"); state.quiz = state.quiz || {}; state.quiz[qa[0]] = qa.slice(1).join("|"); render(); return; }
     if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
+    if (t.dataset.tst) { var tk = t.dataset.tst.split(":"); tsState(state.palace).t[tk[0]] = tk[1]; render(); return; }
+    if (t.dataset.tscat != null) { tsState(state.palace).cat = t.dataset.tscat; render(); return; }
+    if (t.id === "tsprac") { var tw = tsState(state.palace); tw.prac = !tw.prac; render(); return; }
+    if (t.dataset.docc != null) { state.docc = t.dataset.docc; state.dpage = 0; render(); return; }
+    if (t.id === "dplayall") { playPage(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
     stopTimer(); state.jmsg = ""; state.sresetArm = false; state.smsg = "";
     if (t.dataset.palace) {
@@ -1979,6 +2859,7 @@
     if (e.target.id === "q") { state.q = e.target.value; render(); }
     if (e.target.id === "dq") { state.dq = e.target.value; state.dpage = 0; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
     if (e.target.id === "tvq") { state.tvq = e.target.value; render(); var tq = document.getElementById("tvq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
+    if (e.target.id === "tsq") { tsState(state.palace).q = e.target.value; render(); var tq = document.getElementById("tsq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
@@ -1998,7 +2879,7 @@
     if (e.target.id === "ccw") { state.ccw = e.target.value; render(); }
     if (e.target.id === "spw") { state.spw = e.target.value; render(); }
     if (e.target.id === "srate") { var st0 = settings(); st0.rate = +e.target.value; try { localStorage.setItem(SKEY, JSON.stringify(st0)); } catch (er) { /* private mode */ } render(); }
-    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
+    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); ownIx = {}; state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
     if (e.target.id === "selm") { state.selm = +e.target.value; state.sell = 0; render(); }
     if (e.target.id === "sell") { state.sell = +e.target.value; render(); }
     if (e.target.id === "ccode") { state.ccode = e.target.value; render(); }

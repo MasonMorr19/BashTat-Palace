@@ -130,5 +130,58 @@
   "Describe a moment when a {lang} word suddenly 'clicked' for you.",
   "What would you tell someone just beginning this journey?"
  ],
- "_about": "Shared by the browser app (explorer/app.js) and Streamlit (app/app.py): Sacred Practice, Your Journey, The Eleven Pillars. {lang} = the palace's language."
+ "_about": "Shared by the browser app (explorer/app.js) and Streamlit (app/app.py): Sacred Practice, Your Journey, The Eleven Pillars. {lang} = the palace's language.",
+ "walkRules": {
+  "intro": "How a memory palace stays sharp. These are the old rules the walks in BashTat are built on.",
+  "rules": [
+   {
+    "name": "Ricci's rule: the same road every time",
+    "rule": "Walk the stations in the same order every time. The order is the index: once it is fixed, the place tells you what comes next.",
+    "here": "Every walk keeps its order; the wheel turns on its own once the road is fixed.",
+    "source": "Matteo Ricci, Xiguo jifa (1596); Spence, The Memory Palace of Matteo Ricci"
+   },
+   {
+    "name": "Forward and backward",
+    "rule": "Places in a row let you start anywhere and go either way. Walk a palace backward now and then to test it.",
+    "here": "Open any station and walk on from there, then try the walk in reverse.",
+    "source": "Rhetorica ad Herennium III.17-18; Yates, The Art of Memory"
+   },
+   {
+    "name": "Mark every tenth place",
+    "rule": "Give every fifth or tenth place a sign so you never lose count. Ricci put the character 十 (ten) on every tenth.",
+    "here": "Count your lanterns 🏮 in tens: a lit tenth station is a milestone.",
+    "source": "Rhetorica ad Herennium III.18; Spence, The Memory Palace of Matteo Ricci"
+   },
+   {
+    "name": "Each place unlike the next",
+    "rule": "Places that look alike blur together. Keep every station different in shape, colour and use.",
+    "here": "Seven different pictures per station, two words each.",
+    "source": "Rhetorica ad Herennium III.19; Yates, The Art of Memory"
+   },
+   {
+    "name": "Calm, clear, middle-sized places",
+    "rule": "Quiet places hold images best: not crowded, not too bright or too dark, not too big or too small, with a little space between them.",
+    "here": "Perches 🦅 zoom from a wide view down to one small spot, so each image has its own room.",
+    "source": "Rhetorica ad Herennium III.19; Yates, The Art of Memory"
+   },
+   {
+    "name": "Images that move you",
+    "rule": "Ordinary images fade. Make the picture unusual, beautiful or funny, and let it do something.",
+    "here": "Act out the word in its picture: see it, say it aloud, then let it settle.",
+    "source": "Rhetorica ad Herennium III.22; Yates, The Art of Memory"
+   },
+   {
+    "name": "Walk it again, further apart",
+    "rule": "A palace you do not visit fades. Come back after 1, 2, 4, 8 and 16 days.",
+    "here": "🔄 Review moves a word up a box each time you know it.",
+    "source": "Ebbinghaus, Memory (1885); the Leitner box system"
+   },
+   {
+    "name": "End on peace",
+    "rule": "Every walk ends on a word for peace, so the road always leads home.",
+    "here": "🕊️ Peace Gate and the last word of every walk.",
+    "source": "BashTat's own rule"
+   }
+  ]
+ }
 }

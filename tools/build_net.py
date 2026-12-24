@@ -38,6 +38,7 @@ else:
     import nature_walk
 
 import argparse
+import csv
 import html
 import json
 import re
@@ -48,6 +49,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "data"
 PALACES = [("bashkir", "ba"), ("tatar", "tt"), ("turkish", "tr")]
+ALL = PALACES + (("russian", "ru"),) if isinstance(PALACES, tuple) else PALACES + [("russian", "ru")]
 LANG_NAME = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "tl": "Tagalog", "ru": "Russian"}
 OUT_JSON = ROOT / "net" / "bashtat_net.json"
 OUT_CYPHER = ROOT / "net" / "bashtat_net.cypher"
@@ -182,43 +184,6 @@ def build(root=ROOT, origins=True):
             b = word("tt", w["tatar_twin"])
             edge(a, b, "twin", source=w.get("twin_source") or "Turkish Mind word list", verified=False)
 
-    # 3. OCM floor: Tatar and Turkish words inherit themes from a twin, else from the same English gloss
-    themes = defaultdict(set)
-    for e in edges:
-        if e["kind"] == "theme":
-            themes[e["a"]].add(e["b"])
-    by_gloss = defaultdict(set)
-    for nid, n in nodes.items():
-        if n.get("lang") == "ba" and themes.get(nid):
-            by_gloss[gloss_key(n.get("gloss", ""))] |= themes[nid]
-    so_file = root / "net" / "station_ocm.json"
-    station_ocm = load(so_file).get("stations", {}) if so_file.exists() else {}
-    twin_of = defaultdict(set)
-    for e in edges:
-        if e["kind"] == "twin":
-            twin_of[e["a"]].add(e["b"])
-            twin_of[e["b"]].add(e["a"])
-    for lang in ("tt", "tr"):  # Tatar first, so Turkish can inherit through a Tatar twin
-        for nid, n in sorted(nodes.items()):
-            if n.get("kind") != "word" or n.get("lang") != lang or not n.get("palace"):
-                continue
-            got = {}
-            for t in sorted(twin_of[nid]):
-                for o in sorted(themes.get(t, ())):
-                    got.setdefault(o, f"twin {nodes[t]['lang']}:{nodes[t]['text']}")
-            if not got and n.get("gloss") and gloss_key(n["gloss"]) in by_gloss:
-                for o in sorted(by_gloss[gloss_key(n["gloss"])]):
-                    got.setdefault(o, f"same English gloss '{gloss_key(n['gloss'])}'")
-            if not got:  # last: the station's hand-kept theme (net/station_ocm.json)
-                for st in sorted(e["b"] for e in edges if e["a"] == nid and e["kind"] == "at" and e["b"].startswith("st:")):
-                    _, pal, locus, num = st.split(":", 3)
-                    for code in station_ocm.get(pal, {}).get(locus, {}).get(str(num), []):
-                        o = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
-                        got.setdefault(o, "station " + nodes[st]["text"])
-            for o, via in got.items():
-                edge(nid, o, "theme", via=via)
-                themes[nid].add(o)
-
     # 4. roots that cross the Minds (hand-kept, sourced)
     roots_file = root / "net" / "roots.json"
     if roots_file.exists():
@@ -253,6 +218,70 @@ def build(root=ROOT, origins=True):
                    text=ru_loci[locus]["stations"][n - 1]["display_name"])
         edge(word("ru", w["bashkir"], w["english"], palace=True), sid, "at")
         edge(sid, lid, "in")
+
+    # The Bashkir, Tatar and Turkish partners of the book words, each with the dictionaries that name it
+    companions = root / "palaces" / "russian" / "book_companions.tsv"
+    if companions.is_file():
+        with companions.open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                for palace, lang in PALACES:
+                    src = row[palace + "_src"]
+                    if row[palace]:
+                        edge(word("ru", row["russian"], row["english"], palace=True), word(lang, row[palace], row["english"]),
+                             "translation", via=row["english"], source=src, verified=";" in src)
+
+    # 3. OCM floor: every Mind inherits themes from a twin or a sourced partner, else from the
+    # same English gloss, else from the station or perch (net/station_ocm.json)
+    themes = defaultdict(set)
+    for e in edges:
+        if e["kind"] == "theme":
+            themes[e["a"]].add(e["b"])
+    by_gloss = defaultdict(set)
+    for nid, n in nodes.items():
+        if n.get("lang") == "ba" and themes.get(nid):
+            by_gloss[gloss_key(n.get("gloss", ""))] |= themes[nid]
+    so_file = root / "net" / "station_ocm.json"
+    kept = load(so_file) if so_file.exists() else {}
+    station_ocm, perch_ocm = kept.get("stations", {}), kept.get("perches", {})
+    places = defaultdict(set)
+    for e in edges:
+        if e["kind"] in ("at", "perch"):
+            places[e["a"]].add(e["b"])
+    twin_of, pure, guessed = defaultdict(set), set(), set()
+    for e in edges:
+        if e["kind"] in ("twin", "translation"):
+            twin_of[e["a"]].add(e["b"])
+            twin_of[e["b"]].add(e["a"])
+            if e["kind"] == "twin":
+                pure |= {(e["a"], e["b"]), (e["b"], e["a"])}
+    for lang in ("tt", "tr", "ru", "ba"):  # Tatar first, so Turkish can inherit through a Tatar twin
+        for nid, n in sorted(nodes.items()):
+            if n.get("kind") != "word" or n.get("lang") != lang or not n.get("palace"):
+                continue
+            if themes.get(nid):
+                continue
+            got = {}
+            for t in sorted(twin_of[nid]):
+                for o in sorted(themes.get(t, set()) - {o for w, o in guessed if w == t}):  # a guess about a room stays in its room
+                    got.setdefault(o, ("twin " if (nid, t) in pure else "partner ") + f"{nodes[t]['lang']}:{nodes[t]['text']}")
+            if not got and n.get("gloss") and gloss_key(n["gloss"]) in by_gloss:
+                for o in sorted(by_gloss[gloss_key(n["gloss"])]):
+                    got.setdefault(o, f"same English gloss '{gloss_key(n['gloss'])}'")
+            if not got:  # last: the hand-kept theme of its station or perch
+                for st in sorted(places[nid]):
+                    if st.startswith("st:"):
+                        _, pal, locus, num = st.split(":", 3)
+                        codes, what = station_ocm.get(pal, {}).get(locus, {}).get(str(num), []), "station "
+                    else:
+                        _, pal, name = st.split(":", 2)
+                        codes, what = perch_ocm.get(pal, {}).get(name, []), "perch "
+                    for code in codes:
+                        o = node(f"ocm:{code}", kind="ocm", text=f"{code} {labels.get(str(code), '')}".strip())
+                        got.setdefault(o, what + nodes[st]["text"])
+                        guessed.add((nid, o))
+            for o, via in got.items():
+                edge(nid, o, "theme", via=via)
+                themes[nid].add(o)
 
     # 5. word origins (Wiktionary etymologies, tools/etymology.py): Arabic, Persian, Ottoman and
     # Proto-Turkic words behind our words, Russian loans into Bashkir and Tatar, Turkic loans into Russian.
@@ -300,13 +329,13 @@ def build(root=ROOT, origins=True):
     for e in edges_out:
         counts[e["kind"]] += 1
     themed = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace") and themes.get(n["id"]))
-              for _, lang in PALACES}
-    total = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace")) for _, lang in PALACES}
+              for _, lang in ALL}
+    total = {lang: sum(1 for n in nodes_out if n.get("lang") == lang and n.get("palace")) for _, lang in ALL}
     return {
         "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. "
                  "Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
         "counts": {"nodes": len(nodes_out), "edges": len(edges_out), "by_kind": dict(sorted(counts.items())),
-                   "ocm_floor": {LANG_NAME[l]: f"{themed[l]}/{total[l]}" for _, l in PALACES}},
+                   "ocm_floor": {LANG_NAME[l]: f"{themed[l]}/{total[l]}" for _, l in ALL}},
         "nodes": nodes_out,
         "edges": edges_out,
     }
@@ -337,7 +366,22 @@ def cypher(g):
 
 def viewer(g):
     tpl = (ROOT / "net" / "viewer.html").read_text(encoding="utf-8")
-    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"]},
+    ff = load(ROOT / "app" / "data" / "net" / "false_friends.json")
+    ids = {n["id"] for n in g["nodes"]}
+    for x in ff["pairs"]:
+        for k in (f"{x[0]}:{x[1]}", f"{x[3]}:{x[4]}"):
+            assert k in ids, f"false friend {k} is not in the Net"
+    stories = []  # 📖 Story Net: the book stations with their rooms (our own scenes) and words
+    for loc in load(ROOT / "palaces" / "russian" / "books.json")["loci"]:
+        for n, st in enumerate(loc["stations"], 1):
+            sid = f"st:russian:{loc['id']}:{n}"
+            assert sid in ids, f"book station {sid} is not in the Net"
+            stories.append({"locus": loc["id"], "shelf": loc["en"], "sid": sid, "ru": st["ru"], "en": st["en"], "story": st["story_en"],
+                            "rooms": [{"zoom": r["zoom"], "scene": r["scene"], "words": [f"ru:{w['ru']}" for w in r["words"]]} for r in st["rooms"]]})
+            for r in stories[-1]["rooms"]:
+                for w in r["words"]:
+                    assert w in ids, f"book word {w} is not in the Net"
+    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"], "falseFriends": ff, "stories": stories},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return tpl.replace("/*NET_DATA*/null", payload)
 

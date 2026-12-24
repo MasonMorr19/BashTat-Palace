@@ -1,5 +1,5 @@
 {
- "about": "Our own word lists and drills that follow the order of the Сәлам school course (grade 1 workbook, Module 1). Hand-kept: no text, pictures or audio from the book. The book and its audio: https://selam.tatar/",
+ "about": "Our own word lists, sentences and drills that follow the order of topics in the Сәлам school course workbooks. Hand-kept: no text, pictures or audio from the books. The course and its audio: https://selam.tatar/",
  "modules": [
   {
    "id": "m1",
@@ -379,13 +379,11 @@
       },
       {
        "tt": "песи",
-       "en": "cat",
-       "kem": true
+       "en": "cat"
       },
       {
        "tt": "эт",
-       "en": "dog",
-       "kem": true
+       "en": "dog"
       },
       {
        "tt": "Кем?",
@@ -406,7 +404,7 @@
        "en": "What is this? — This is an exercise book."
       }
      ],
-     "rule": "Tatar asks кем? (who?) for people and also for animals, and нәрсә? (what?) for things."
+     "rule": "Tatar asks кем? (who?) for people and нәрсә? (what?) for things. For animals our sources do not settle it, so the quiz leaves them out: ask a native speaker."
     },
     {
      "n": 6,
@@ -984,83 +982,67 @@
      "words": [
       {
        "tt": "хайван",
-       "en": "animal",
-       "kem": true
+       "en": "animal"
       },
       {
        "tt": "йорт хайваны",
-       "en": "pet, farm animal",
-       "kem": true
+       "en": "pet, farm animal"
       },
       {
        "tt": "ат",
-       "en": "horse",
-       "kem": true
+       "en": "horse"
       },
       {
        "tt": "сыер",
-       "en": "cow",
-       "kem": true
+       "en": "cow"
       },
       {
        "tt": "сарык",
-       "en": "sheep",
-       "kem": true
+       "en": "sheep"
       },
       {
        "tt": "кәҗә",
-       "en": "goat",
-       "kem": true
+       "en": "goat"
       },
       {
        "tt": "этәч",
-       "en": "rooster",
-       "kem": true
+       "en": "rooster"
       },
       {
        "tt": "эт",
-       "en": "dog",
-       "kem": true
+       "en": "dog"
       },
       {
        "tt": "песи",
-       "en": "cat",
-       "kem": true
+       "en": "cat"
       },
       {
        "tt": "урман",
-       "en": "forest",
-       "kem": false
+       "en": "forest"
       },
       {
        "tt": "төлке",
-       "en": "fox",
-       "kem": true
+       "en": "fox"
       },
       {
        "tt": "бүре",
-       "en": "wolf",
-       "kem": true
+       "en": "wolf"
       },
       {
        "tt": "аю",
-       "en": "bear",
-       "kem": true
+       "en": "bear"
       },
       {
        "tt": "куян",
-       "en": "hare",
-       "kem": true
+       "en": "hare"
       },
       {
        "tt": "тиен",
-       "en": "squirrel",
-       "kem": true
+       "en": "squirrel"
       },
       {
        "tt": "керпе",
-       "en": "hedgehog",
-       "kem": true
+       "en": "hedgehog"
       },
       {
        "tt": "хәйләкәр",
@@ -1312,6 +1294,7946 @@
       }
      ],
      "rule": "Place words come after the noun: өстәл астында (under the table), шкаф эчендә (inside the cupboard), карават янында (next to the bed)."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "Module 3",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Хәерле көн!",
+     "en": "Good day! Where things are",
+     "words": [
+      {
+       "tt": "өстендә",
+       "en": "on top of"
+      },
+      {
+       "tt": "астында",
+       "en": "under"
+      },
+      {
+       "tt": "янында",
+       "en": "next to"
+      },
+      {
+       "tt": "алдында",
+       "en": "in front of"
+      },
+      {
+       "tt": "артында",
+       "en": "behind"
+      },
+      {
+       "tt": "кояш",
+       "en": "sun"
+      },
+      {
+       "tt": "елга",
+       "en": "river"
+      },
+      {
+       "tt": "урман",
+       "en": "forest"
+      },
+      {
+       "tt": "йорт",
+       "en": "house"
+      },
+      {
+       "tt": "каникул",
+       "en": "school holidays"
+      },
+      {
+       "tt": "тәнәфес",
+       "en": "break between lessons"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Йорт артында урман бар.",
+       "en": "There is a forest behind the house."
+      },
+      {
+       "tt": "Китап өстәл өстендә.",
+       "en": "The book is on the table."
+      },
+      {
+       "tt": "Тәнәфестә без уйныйбыз.",
+       "en": "At break we play."
+      }
+     ],
+     "rule": "Place words follow the noun: өстәл өстендә (on the table), йорт артында (behind the house). To say what you do not do, add -ма/-мә or -мый/-ми: уйный (plays), уйнамый (does not play)."
+    },
+    {
+     "n": 2,
+     "tt": "Супермаркет",
+     "en": "At the supermarket",
+     "words": [
+      {
+       "tt": "кибет",
+       "en": "shop"
+      },
+      {
+       "tt": "сатып ала",
+       "en": "buys"
+      },
+      {
+       "tt": "сата",
+       "en": "sells"
+      },
+      {
+       "tt": "ашамлык",
+       "en": "food, groceries"
+      },
+      {
+       "tt": "кәрзин",
+       "en": "basket"
+      },
+      {
+       "tt": "сыр",
+       "en": "cheese"
+      },
+      {
+       "tt": "катык",
+       "en": "katyk (Tatar yoghurt)"
+      },
+      {
+       "tt": "кәбестә",
+       "en": "cabbage"
+      },
+      {
+       "tt": "кыяр",
+       "en": "cucumber"
+      },
+      {
+       "tt": "суган",
+       "en": "onion"
+      },
+      {
+       "tt": "кишер",
+       "en": "carrot"
+      },
+      {
+       "tt": "туңдырма",
+       "en": "ice cream"
+      },
+      {
+       "tt": "сум",
+       "en": "rouble"
+      },
+      {
+       "tt": "акча",
+       "en": "money"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу сыр ничә сум тора?",
+       "en": "How much does this cheese cost?"
+      },
+      {
+       "tt": "Әни кибеттә катык сатып ала.",
+       "en": "Mum buys katyk at the shop."
+      },
+      {
+       "tt": "Кәрзиндә кыяр һәм кишер бар.",
+       "en": "There are cucumbers and carrots in the basket."
+      }
+     ],
+     "situations": [
+      {
+       "en": "At the shop you want to know the price.",
+       "tt": "Бу ничә сум тора?"
+      }
+     ],
+     "rule": "Price question: ничә сум тора? (how many roubles does it cost?). Answer: йөз сум тора (it costs a hundred roubles)."
+    },
+    {
+     "n": 3,
+     "tt": "Шәһәрдә",
+     "en": "In town",
+     "words": [
+      {
+       "tt": "шәһәр",
+       "en": "town, city"
+      },
+      {
+       "tt": "урам",
+       "en": "street"
+      },
+      {
+       "tt": "бина",
+       "en": "building"
+      },
+      {
+       "tt": "даруханә",
+       "en": "pharmacy"
+      },
+      {
+       "tt": "китапханә",
+       "en": "library"
+      },
+      {
+       "tt": "хастаханә",
+       "en": "hospital"
+      },
+      {
+       "tt": "тукталыш",
+       "en": "bus stop"
+      },
+      {
+       "tt": "күпер",
+       "en": "bridge"
+      },
+      {
+       "tt": "мәйдан",
+       "en": "square"
+      },
+      {
+       "tt": "киң",
+       "en": "wide"
+      },
+      {
+       "tt": "биек",
+       "en": "tall, high"
+      },
+      {
+       "tt": "тар",
+       "en": "narrow"
+      },
+      {
+       "tt": "каршында",
+       "en": "opposite"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин китапханәгә барам.",
+       "en": "I am going to the library."
+      },
+      {
+       "tt": "Без музейдан кайтабыз.",
+       "en": "We are coming back from the museum."
+      },
+      {
+       "tt": "Даруханә тукталыш каршында.",
+       "en": "The pharmacy is opposite the bus stop."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You need medicine and stop someone in the street to ask the way.",
+       "tt": "Даруханә кайда?"
+      }
+     ],
+     "rule": "Going to: -га/-гә, after voiceless sounds -ка/-кә (урамга, кибеткә). Coming from: -дан/-дән, -тан/-тән, and -нан/-нән after м, н, ң (авылдан, кибеттән, урманнан)."
+    },
+    {
+     "n": 4,
+     "tt": "Транспорт",
+     "en": "Getting around",
+     "words": [
+      {
+       "tt": "машина",
+       "en": "car"
+      },
+      {
+       "tt": "очкыч",
+       "en": "aeroplane"
+      },
+      {
+       "tt": "көймә",
+       "en": "boat"
+      },
+      {
+       "tt": "поезд",
+       "en": "train"
+      },
+      {
+       "tt": "автобус",
+       "en": "bus"
+      },
+      {
+       "tt": "вокзал",
+       "en": "station"
+      },
+      {
+       "tt": "юл",
+       "en": "road, way"
+      },
+      {
+       "tt": "бара",
+       "en": "goes"
+      },
+      {
+       "tt": "йөзә",
+       "en": "swims, sails"
+      },
+      {
+       "tt": "оча",
+       "en": "flies"
+      },
+      {
+       "tt": "йөртүче",
+       "en": "driver"
+      },
+      {
+       "tt": "очучы",
+       "en": "pilot"
+      },
+      {
+       "tt": "тиз",
+       "en": "fast"
+      },
+      {
+       "tt": "уңайлы",
+       "en": "comfortable, handy"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Без авылга поезд белән барабыз.",
+       "en": "We go to the village by train."
+      },
+      {
+       "tt": "Көймә елгада йөзә.",
+       "en": "The boat sails on the river."
+      },
+      {
+       "tt": "Очкыч бик тиз оча.",
+       "en": "The aeroplane flies very fast."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend is leaving on a journey.",
+       "tt": "Хәерле юл!"
+      }
+     ],
+     "rule": "\"By\" a means of transport is белән after the noun: автобус белән (by bus). The same word means \"with\": дустым белән (with my friend)."
+    },
+    {
+     "n": 5,
+     "tt": "Зоопаркта",
+     "en": "At the zoo",
+     "words": [
+      {
+       "tt": "арыслан",
+       "en": "lion"
+      },
+      {
+       "tt": "маймыл",
+       "en": "monkey"
+      },
+      {
+       "tt": "фил",
+       "en": "elephant"
+      },
+      {
+       "tt": "аю",
+       "en": "bear"
+      },
+      {
+       "tt": "төлке",
+       "en": "fox"
+      },
+      {
+       "tt": "бүре",
+       "en": "wolf"
+      },
+      {
+       "tt": "керпе",
+       "en": "hedgehog"
+      },
+      {
+       "tt": "тиен",
+       "en": "squirrel"
+      },
+      {
+       "tt": "көчле",
+       "en": "strong"
+      },
+      {
+       "tt": "йомшак",
+       "en": "soft"
+      },
+      {
+       "tt": "хәйләкәр",
+       "en": "sly"
+      },
+      {
+       "tt": "куркак",
+       "en": "timid"
+      },
+      {
+       "tt": "усал",
+       "en": "fierce, mean"
+      },
+      {
+       "tt": "сикерә",
+       "en": "jumps"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Тиен биек агачта яши.",
+       "en": "The squirrel lives in a tall tree."
+      },
+      {
+       "tt": "Фил зур һәм көчле.",
+       "en": "The elephant is big and strong."
+      },
+      {
+       "tt": "Төлке — хәйләкәр хайван.",
+       "en": "The fox is a sly animal."
+      }
+     ],
+     "rule": "\"Is\" is not said in the present: Фил зур (the elephant is big). In writing, a dash often stands between two nouns: Төлке — хайван."
+    },
+    {
+     "n": 6,
+     "tt": "Туган җиремне яратам",
+     "en": "I love my homeland",
+     "words": [
+      {
+       "tt": "туган җир",
+       "en": "homeland"
+      },
+      {
+       "tt": "ил",
+       "en": "country"
+      },
+      {
+       "tt": "башкала",
+       "en": "capital"
+      },
+      {
+       "tt": "халык",
+       "en": "people, nation"
+      },
+      {
+       "tt": "тел",
+       "en": "language"
+      },
+      {
+       "tt": "татарча",
+       "en": "in Tatar"
+      },
+      {
+       "tt": "русча",
+       "en": "in Russian"
+      },
+      {
+       "tt": "инглизчә",
+       "en": "in English"
+      },
+      {
+       "tt": "төрекчә",
+       "en": "in Turkish"
+      },
+      {
+       "tt": "сөйләшә",
+       "en": "speaks"
+      },
+      {
+       "tt": "яши",
+       "en": "lives"
+      },
+      {
+       "tt": "ярата",
+       "en": "loves"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин татарча сөйләшәм.",
+       "en": "I speak Tatar."
+      },
+      {
+       "tt": "Төркиядә төрекчә сөйләшәләр.",
+       "en": "In Turkey they speak Turkish."
+      },
+      {
+       "tt": "Казан — Татарстанның башкаласы.",
+       "en": "Kazan is the capital of Tatarstan."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You want to know whether a new friend speaks Tatar.",
+       "tt": "Син татарча сөйләшәсеңме?"
+      }
+     ],
+     "rule": "-ча/-чә makes \"in the language of\": татар → татарча, төрек → төрекчә, инглиз → инглизчә."
+    },
+    {
+     "n": 7,
+     "tt": "Яхшы һөнәр",
+     "en": "A good trade",
+     "words": [
+      {
+       "tt": "һөнәр",
+       "en": "trade, profession"
+      },
+      {
+       "tt": "укытучы",
+       "en": "teacher"
+      },
+      {
+       "tt": "табиб",
+       "en": "doctor"
+      },
+      {
+       "tt": "пешекче",
+       "en": "cook"
+      },
+      {
+       "tt": "тегүче",
+       "en": "tailor"
+      },
+      {
+       "tt": "сатучы",
+       "en": "seller"
+      },
+      {
+       "tt": "төзүче",
+       "en": "builder"
+      },
+      {
+       "tt": "язучы",
+       "en": "writer"
+      },
+      {
+       "tt": "җырчы",
+       "en": "singer"
+      },
+      {
+       "tt": "рәссам",
+       "en": "artist, painter"
+      },
+      {
+       "tt": "шагыйрь",
+       "en": "poet"
+      },
+      {
+       "tt": "игенче",
+       "en": "farmer, grain grower"
+      },
+      {
+       "tt": "эшли",
+       "en": "works"
+      },
+      {
+       "tt": "кирәк",
+       "en": "needed"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Минем апам — табиб.",
+       "en": "My older sister is a doctor."
+      },
+      {
+       "tt": "Рәссам диңгез рәсемен ясый.",
+       "en": "The artist is painting a picture of the sea."
+      },
+      {
+       "tt": "Төзүче яңа күпер төзи.",
+       "en": "The builder is building a new bridge."
+      }
+     ],
+     "rule": "-чы/-че names the person who does it: сату (selling) → сатучы, төзү (building) → төзүче, җыр (song) → җырчы."
+    },
+    {
+     "n": 8,
+     "tt": "Спорт",
+     "en": "Sport",
+     "words": [
+      {
+       "tt": "ярыш",
+       "en": "competition"
+      },
+      {
+       "tt": "көрәш",
+       "en": "Tatar belt wrestling"
+      },
+      {
+       "tt": "йөзү",
+       "en": "swimming"
+      },
+      {
+       "tt": "чаңгы",
+       "en": "skis"
+      },
+      {
+       "tt": "тимераяк",
+       "en": "skates"
+      },
+      {
+       "tt": "ат чабышы",
+       "en": "horse race"
+      },
+      {
+       "tt": "шахмат",
+       "en": "chess"
+      },
+      {
+       "tt": "җиңә",
+       "en": "wins"
+      },
+      {
+       "tt": "көрәшә",
+       "en": "wrestles"
+      },
+      {
+       "tt": "йөгерә",
+       "en": "runs"
+      },
+      {
+       "tt": "спортчы",
+       "en": "athlete"
+      },
+      {
+       "tt": "туп",
+       "en": "ball"
+      },
+      {
+       "tt": "Сабантуй",
+       "en": "Sabantuy, the plough feast"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Сабантуйда көрәш һәм ат чабышы була.",
+       "en": "At Sabantuy there is wrestling and a horse race."
+      },
+      {
+       "tt": "Мин кышын чаңгыда шуам.",
+       "en": "In winter I ski."
+      },
+      {
+       "tt": "Энем шахмат уйный.",
+       "en": "My little brother plays chess."
+      }
+     ],
+     "rule": "Order numbers add -нчы/-нче or -ынчы/-енче: бер → беренче (first), ике → икенче (second), өч → өченче (third)."
+    },
+    {
+     "n": 9,
+     "tt": "Көн тәртибе",
+     "en": "The day's routine",
+     "words": [
+      {
+       "tt": "иртән",
+       "en": "in the morning"
+      },
+      {
+       "tt": "көндез",
+       "en": "in the daytime"
+      },
+      {
+       "tt": "кичен",
+       "en": "in the evening"
+      },
+      {
+       "tt": "төнлә",
+       "en": "at night"
+      },
+      {
+       "tt": "сәгать",
+       "en": "hour, clock"
+      },
+      {
+       "tt": "ярты",
+       "en": "half"
+      },
+      {
+       "tt": "уяна",
+       "en": "wakes up"
+      },
+      {
+       "tt": "тора",
+       "en": "gets up, stands"
+      },
+      {
+       "tt": "юына",
+       "en": "washes"
+      },
+      {
+       "tt": "чистарта",
+       "en": "cleans"
+      },
+      {
+       "tt": "ята",
+       "en": "lies down"
+      },
+      {
+       "tt": "йоклый",
+       "en": "sleeps"
+      },
+      {
+       "tt": "зарядка",
+       "en": "morning exercises (Russian loan)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин иртән сәгать җидедә торам.",
+       "en": "I get up at seven in the morning."
+      },
+      {
+       "tt": "Сәгать сигезенче яртыда мәктәпкә барам.",
+       "en": "At half past seven I go to school."
+      },
+      {
+       "tt": "Кичен без китап укыйбыз.",
+       "en": "In the evening we read books."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your phone is flat and you want to know the time.",
+       "tt": "Сәгать ничә?"
+      }
+     ],
+     "rule": "Clock time: сәгать җидедә (at seven). Half past looks ahead to the next hour, as in Russian: сигезенче яртыда is half past seven, \"half of the eighth\"."
+    },
+    {
+     "n": 10,
+     "tt": "Бүген нинди дәресләр бар?",
+     "en": "What lessons are there today?",
+     "words": [
+      {
+       "tt": "дүшәмбе",
+       "en": "Monday"
+      },
+      {
+       "tt": "сишәмбе",
+       "en": "Tuesday"
+      },
+      {
+       "tt": "чәршәмбе",
+       "en": "Wednesday"
+      },
+      {
+       "tt": "пәнҗешәмбе",
+       "en": "Thursday"
+      },
+      {
+       "tt": "җомга",
+       "en": "Friday"
+      },
+      {
+       "tt": "шимбә",
+       "en": "Saturday"
+      },
+      {
+       "tt": "якшәмбе",
+       "en": "Sunday"
+      },
+      {
+       "tt": "атна",
+       "en": "week"
+      },
+      {
+       "tt": "дәрес",
+       "en": "lesson"
+      },
+      {
+       "tt": "бүген",
+       "en": "today"
+      },
+      {
+       "tt": "иртәгә",
+       "en": "tomorrow"
+      },
+      {
+       "tt": "кичә",
+       "en": "yesterday"
+      },
+      {
+       "tt": "ял итә",
+       "en": "rests"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бүген сишәмбе, иртәгә чәршәмбе.",
+       "en": "Today is Tuesday, tomorrow is Wednesday."
+      },
+      {
+       "tt": "Кичә без математика дәресендә мәсьәлә чиштек.",
+       "en": "Yesterday we solved a problem in maths."
+      },
+      {
+       "tt": "Якшәмбе көнне гаиләм белән ял итәм.",
+       "en": "On Sunday I rest with my family."
+      }
+     ],
+     "rule": "The definite past: -ды/-де, after voiceless sounds -ты/-те. Мин бардым, син бардың, ул барды, без бардык, сез бардыгыз, алар бардылар."
+    },
+    {
+     "n": 11,
+     "tt": "Яраткан шөгыльләрем",
+     "en": "My favourite things to do",
+     "words": [
+      {
+       "tt": "шөгыль",
+       "en": "pastime, activity"
+      },
+      {
+       "tt": "җырлый",
+       "en": "sings"
+      },
+      {
+       "tt": "бии",
+       "en": "dances"
+      },
+      {
+       "tt": "тыңлый",
+       "en": "listens"
+      },
+      {
+       "tt": "карый",
+       "en": "looks, watches"
+      },
+      {
+       "tt": "ашарга пешерә",
+       "en": "cooks a meal"
+      },
+      {
+       "tt": "шуа",
+       "en": "slides, skates"
+      },
+      {
+       "tt": "белә",
+       "en": "knows, can"
+      },
+      {
+       "tt": "көй",
+       "en": "melody"
+      },
+      {
+       "tt": "рәсем ясый",
+       "en": "draws"
+      },
+      {
+       "tt": "булыша",
+       "en": "helps"
+      },
+      {
+       "tt": "буш вакыт",
+       "en": "free time"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин йөзә беләм, ә энем белми.",
+       "en": "I can swim, but my little brother can't."
+      },
+      {
+       "tt": "Буш вакытта мин рәсем ясыйм.",
+       "en": "In my free time I draw."
+      },
+      {
+       "tt": "Апам матур җырлый белә.",
+       "en": "My older sister can sing beautifully."
+      }
+     ],
+     "rule": "\"Can, know how to\" is белә after the verb form in -а/-ә/-ый/-и: йөзә беләм (I can swim), җырлый белмим (I can't sing)."
+    },
+    {
+     "n": 12,
+     "tt": "Яраткан уеным",
+     "en": "My favourite game",
+     "words": [
+      {
+       "tt": "уен",
+       "en": "game"
+      },
+      {
+       "tt": "уенчык",
+       "en": "toy"
+      },
+      {
+       "tt": "курчак",
+       "en": "doll"
+      },
+      {
+       "tt": "шакмак",
+       "en": "cube, block"
+      },
+      {
+       "tt": "качышлы",
+       "en": "hide-and-seek"
+      },
+      {
+       "tt": "мавыктыргыч",
+       "en": "exciting"
+      },
+      {
+       "tt": "күңелле",
+       "en": "fun, cheerful"
+      },
+      {
+       "tt": "агач",
+       "en": "tree, wood"
+      },
+      {
+       "tt": "тимер",
+       "en": "iron"
+      },
+      {
+       "tt": "чүпрәк",
+       "en": "cloth, rag"
+      },
+      {
+       "tt": "ясалган",
+       "en": "made"
+      },
+      {
+       "tt": "бергә",
+       "en": "together"
+      },
+      {
+       "tt": "дус",
+       "en": "friend"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу курчак чүпрәктән ясалган.",
+       "en": "This doll is made of cloth."
+      },
+      {
+       "tt": "Без качышлы уйнарга яратабыз.",
+       "en": "We love playing hide-and-seek."
+      },
+      {
+       "tt": "Дуслар белән уйнау күңелле.",
+       "en": "Playing with friends is fun."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You have a ball and want your friend to join in.",
+       "tt": "Әйдә уйныйбыз!"
+      }
+     ],
+     "rule": "\"Love to do\" uses the -рга/-ргә form: уйнарга яратам (I love to play), укырга яратам. \"Made of\" uses the from-ending: агачтан ясалган (made of wood)."
+    },
+    {
+     "n": 13,
+     "tt": "Башкала",
+     "en": "The capital",
+     "words": [
+      {
+       "tt": "манара",
+       "en": "tower, minaret"
+      },
+      {
+       "tt": "кирмән",
+       "en": "fortress, kremlin"
+      },
+      {
+       "tt": "үзәк",
+       "en": "centre"
+      },
+      {
+       "tt": "истәлекле",
+       "en": "memorable, historic"
+      },
+      {
+       "tt": "искиткеч",
+       "en": "wonderful"
+      },
+      {
+       "tt": "борынгы",
+       "en": "ancient"
+      },
+      {
+       "tt": "кадәр",
+       "en": "until, as far as"
+      },
+      {
+       "tt": "соң",
+       "en": "after"
+      },
+      {
+       "tt": "төзелгән",
+       "en": "built"
+      },
+      {
+       "tt": "адаша",
+       "en": "gets lost"
+      },
+      {
+       "tt": "дөнья",
+       "en": "world"
+      },
+      {
+       "tt": "сәнгать",
+       "en": "art"
+      },
+      {
+       "tt": "җир асты",
+       "en": "underground"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Без үзәккә кадәр җәяү бардык.",
+       "en": "We walked as far as the centre."
+      },
+      {
+       "tt": "Музейдан соң без паркта ял иттек.",
+       "en": "After the museum we rested in the park."
+      },
+      {
+       "tt": "Бу манара бик борынгы.",
+       "en": "This tower is very ancient."
+      }
+     ],
+     "rule": "кадәр (until) follows the to-form: үзәккә кадәр. соң (after) follows the from-form: дәрестән соң. The reported past -ган/-гән tells what you did not see: ул барган (he went, they say)."
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "Module 4",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Илләр һәм өлкәләр",
+     "en": "Countries and regions",
+     "words": [
+      {
+       "tt": "өлкә",
+       "en": "region"
+      },
+      {
+       "tt": "дәүләт",
+       "en": "state"
+      },
+      {
+       "tt": "төньяк",
+       "en": "north"
+      },
+      {
+       "tt": "көньяк",
+       "en": "south"
+      },
+      {
+       "tt": "көнчыгыш",
+       "en": "east"
+      },
+      {
+       "tt": "көнбатыш",
+       "en": "west"
+      },
+      {
+       "tt": "диңгез",
+       "en": "sea"
+      },
+      {
+       "tt": "тау",
+       "en": "mountain"
+      },
+      {
+       "tt": "күл",
+       "en": "lake"
+      },
+      {
+       "tt": "милләт",
+       "en": "nationality"
+      },
+      {
+       "tt": "тарихи",
+       "en": "historical"
+      },
+      {
+       "tt": "чит ил",
+       "en": "foreign country"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Төньякта кыш озын һәм салкын.",
+       "en": "In the north the winter is long and cold."
+      },
+      {
+       "tt": "Абыем чит илгә барган.",
+       "en": "My older brother has been abroad."
+      },
+      {
+       "tt": "Россиядә төрле милләтләр яши.",
+       "en": "Different nationalities live in Russia."
+      }
+     ],
+     "rule": "The reported past with persons: барганмын, баргансың, барган, барганбыз, баргансыз, барганнар. \"Did not\": бармаганмын, бармаган."
+    },
+    {
+     "n": 2,
+     "tt": "Кая сәяхәт итәбез?",
+     "en": "Where shall we travel?",
+     "words": [
+      {
+       "tt": "сәяхәт",
+       "en": "journey"
+      },
+      {
+       "tt": "сәяхәт итә",
+       "en": "travels"
+      },
+      {
+       "tt": "кунакханә",
+       "en": "hotel"
+      },
+      {
+       "tt": "күргәзмә",
+       "en": "exhibition"
+      },
+      {
+       "tt": "тели",
+       "en": "wishes, wants"
+      },
+      {
+       "tt": "теләк",
+       "en": "wish"
+      },
+      {
+       "tt": "могҗиза",
+       "en": "wonder, miracle"
+      },
+      {
+       "tt": "су коена",
+       "en": "bathes, swims"
+      },
+      {
+       "tt": "кызына",
+       "en": "sunbathes"
+      },
+      {
+       "tt": "менә",
+       "en": "climbs; here is"
+      },
+      {
+       "tt": "кунак",
+       "en": "guest"
+      },
+      {
+       "tt": "юлдаш",
+       "en": "travelling companion"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин Байкал күлен күрергә телим.",
+       "en": "I want to see Lake Baikal."
+      },
+      {
+       "tt": "Минем тауга менәсем килә.",
+       "en": "I feel like climbing a mountain."
+      },
+      {
+       "tt": "Без кунакханәдә өч көн яшәдек.",
+       "en": "We stayed in the hotel for three days."
+      }
+     ],
+     "rule": "Two ways to want: күрергә телим (I wish to see) and, more from the heart, күрәсем килә (I feel like seeing). The second says \"my seeing comes\": минем күрәсем, синең күрәсең, аның күрәсе килә."
+    },
+    {
+     "n": 3,
+     "tt": "Хат язам",
+     "en": "I am writing a letter",
+     "words": [
+      {
+       "tt": "хат",
+       "en": "letter"
+      },
+      {
+       "tt": "кәгазь",
+       "en": "paper"
+      },
+      {
+       "tt": "почта",
+       "en": "post office"
+      },
+      {
+       "tt": "марка",
+       "en": "stamp"
+      },
+      {
+       "tt": "бүләк",
+       "en": "gift"
+      },
+      {
+       "tt": "җибәрә",
+       "en": "sends"
+      },
+      {
+       "tt": "ала",
+       "en": "takes, gets"
+      },
+      {
+       "tt": "яза",
+       "en": "writes"
+      },
+      {
+       "tt": "сәлам",
+       "en": "greeting"
+      },
+      {
+       "tt": "җавап",
+       "en": "answer"
+      },
+      {
+       "tt": "адрес",
+       "en": "address"
+      },
+      {
+       "tt": "хәбәр",
+       "en": "news, message"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин дәү әниемә хат язам.",
+       "en": "I am writing a letter to my grandma."
+      },
+      {
+       "tt": "Хатың өчен рәхмәт!",
+       "en": "Thank you for your letter!"
+      },
+      {
+       "tt": "Ул дустына бүләк җибәрә.",
+       "en": "She sends a gift to her friend."
+      }
+     ],
+     "situations": [
+      {
+       "en": "A friend's letter has arrived. You write back.",
+       "tt": "Хатың өчен рәхмәт!"
+      }
+     ],
+     "rule": "Whose? The owner takes -ның/-нең, or минем, синең; the thing takes an ending: минем хатым, синең хатың, аның хаты, безнең хатыбыз, сезнең хатыгыз, аларның хатлары."
+    },
+    {
+     "n": 4,
+     "tt": "Туганнарым — дусларым",
+     "en": "My relatives, my friends",
+     "words": [
+      {
+       "tt": "туган",
+       "en": "relative; birth"
+      },
+      {
+       "tt": "нәсел",
+       "en": "family line"
+      },
+      {
+       "tt": "онык",
+       "en": "grandchild"
+      },
+      {
+       "tt": "дәү әти",
+       "en": "grandfather"
+      },
+      {
+       "tt": "дәү әни",
+       "en": "grandmother"
+      },
+      {
+       "tt": "акыллы",
+       "en": "clever"
+      },
+      {
+       "tt": "игелекле",
+       "en": "kind, good-hearted"
+      },
+      {
+       "tt": "юмарт",
+       "en": "generous"
+      },
+      {
+       "tt": "тыйнак",
+       "en": "modest"
+      },
+      {
+       "tt": "кыю",
+       "en": "brave"
+      },
+      {
+       "tt": "саран",
+       "en": "stingy"
+      },
+      {
+       "tt": "ялкау",
+       "en": "lazy"
+      },
+      {
+       "tt": "шаян",
+       "en": "playful"
+      },
+      {
+       "tt": "карт",
+       "en": "old"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Минем дәү әнием бик юмарт кеше.",
+       "en": "My grandma is a very generous person."
+      },
+      {
+       "tt": "Энем шаян, ләкин акыллы.",
+       "en": "My little brother is playful but clever."
+      },
+      {
+       "tt": "Бездә биш онык бар.",
+       "en": "There are five grandchildren in our family."
+      }
+     ],
+     "rule": "With and without: -лы/-ле means having, -сыз/-сез means lacking. Акыл (mind) → акыллы (clever), акылсыз (foolish); тоз (salt) → тозлы, тозсыз."
+    },
+    {
+     "n": 5,
+     "tt": "Кем буласың килә?",
+     "en": "Who do you want to be?",
+     "words": [
+      {
+       "tt": "эш",
+       "en": "work"
+      },
+      {
+       "tt": "эшче",
+       "en": "worker"
+      },
+      {
+       "tt": "хисапчы",
+       "en": "accountant"
+      },
+      {
+       "tt": "биюче",
+       "en": "dancer"
+      },
+      {
+       "tt": "галим",
+       "en": "scholar, scientist"
+      },
+      {
+       "tt": "китапханәче",
+       "en": "librarian"
+      },
+      {
+       "tt": "завод",
+       "en": "factory"
+      },
+      {
+       "tt": "ашханә",
+       "en": "canteen"
+      },
+      {
+       "tt": "дәвалый",
+       "en": "treats, heals"
+      },
+      {
+       "tt": "укыта",
+       "en": "teaches"
+      },
+      {
+       "tt": "тегә",
+       "en": "sews"
+      },
+      {
+       "tt": "төзи",
+       "en": "builds"
+      },
+      {
+       "tt": "кызыклы",
+       "en": "interesting"
+      },
+      {
+       "tt": "иң",
+       "en": "the most"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Минем галим буласым килә.",
+       "en": "I want to be a scientist."
+      },
+      {
+       "tt": "Укытучы балаларны укыта.",
+       "en": "The teacher teaches children."
+      },
+      {
+       "tt": "Иң кызыклы һөнәр нинди?",
+       "en": "What is the most interesting profession?"
+      }
+     ],
+     "rule": "\"I want to be\": минем ... буласым килә; \"do you want to be\": синең ... буласың киләме? The most: иң before the describing word, иң кызыклы (most interesting)."
+    },
+    {
+     "n": 6,
+     "tt": "Матурлык",
+     "en": "Beauty and dress",
+     "words": [
+      {
+       "tt": "матурлык",
+       "en": "beauty"
+      },
+      {
+       "tt": "калфак",
+       "en": "kalfak, a woman's embroidered cap"
+      },
+      {
+       "tt": "түбәтәй",
+       "en": "skullcap"
+      },
+      {
+       "tt": "читек",
+       "en": "soft leather boots"
+      },
+      {
+       "tt": "яулык",
+       "en": "headscarf"
+      },
+      {
+       "tt": "алъяпкыч",
+       "en": "apron"
+      },
+      {
+       "tt": "алка",
+       "en": "earring"
+      },
+      {
+       "tt": "беләзек",
+       "en": "bracelet"
+      },
+      {
+       "tt": "муенса",
+       "en": "necklace"
+      },
+      {
+       "tt": "бизәк",
+       "en": "pattern, ornament"
+      },
+      {
+       "tt": "заманча",
+       "en": "modern"
+      },
+      {
+       "tt": "җиңел",
+       "en": "light, easy"
+      },
+      {
+       "tt": "сала",
+       "en": "puts on; puts"
+      },
+      {
+       "tt": "мода",
+       "en": "fashion (loan)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Әбинең матур калфагы бар.",
+       "en": "Grandmother has a beautiful kalfak."
+      },
+      {
+       "tt": "Бу яулык сиңа бик килешә.",
+       "en": "This headscarf suits you very well."
+      },
+      {
+       "tt": "Элек татар кызлары читек кигән.",
+       "en": "In the past Tatar girls wore soft leather boots."
+      }
+     ],
+     "rule": "The same noun can carry к or г, п or б: when an ending starts with a vowel, к → г and п → б. Калфак → калфагы, итәк → итәге, китап → китабы."
+    },
+    {
+     "n": 7,
+     "tt": "Бакчада нәрсә үсә?",
+     "en": "What grows in the garden?",
+     "words": [
+      {
+       "tt": "бакча",
+       "en": "garden"
+      },
+      {
+       "tt": "үсә",
+       "en": "grows"
+      },
+      {
+       "tt": "яшелчә",
+       "en": "vegetable"
+      },
+      {
+       "tt": "җиләк",
+       "en": "berry"
+      },
+      {
+       "tt": "җимеш",
+       "en": "fruit"
+      },
+      {
+       "tt": "чия",
+       "en": "cherry"
+      },
+      {
+       "tt": "кабак",
+       "en": "pumpkin"
+      },
+      {
+       "tt": "чөгендер",
+       "en": "beetroot"
+      },
+      {
+       "tt": "шалкан",
+       "en": "turnip"
+      },
+      {
+       "tt": "карбыз",
+       "en": "watermelon"
+      },
+      {
+       "tt": "түтәл",
+       "en": "garden bed"
+      },
+      {
+       "tt": "казый",
+       "en": "digs"
+      },
+      {
+       "tt": "су сибә",
+       "en": "waters"
+      },
+      {
+       "tt": "җыя",
+       "en": "gathers"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бабай түтәлгә су сибә.",
+       "en": "Grandpa waters the garden bed."
+      },
+      {
+       "tt": "Без көзен бәрәңге казыйбыз.",
+       "en": "In autumn we dig potatoes."
+      },
+      {
+       "tt": "Әби бакчада чия җыя.",
+       "en": "Grandma gathers cherries in the garden."
+      }
+     ],
+     "rule": "A definite object takes -ны/-не: чияне җыям (I gather the cherries), әбине яратам (I love grandma). A thing in general has no ending: чия җыям (I pick cherries)."
+    },
+    {
+     "n": 8,
+     "tt": "Бүген нәрсә пешерәбез?",
+     "en": "What shall we cook today?",
+     "words": [
+      {
+       "tt": "пешерә",
+       "en": "cooks"
+      },
+      {
+       "tt": "токмач",
+       "en": "noodles"
+      },
+      {
+       "tt": "ботка",
+       "en": "porridge"
+      },
+      {
+       "tt": "өчпочмак",
+       "en": "triangle pie"
+      },
+      {
+       "tt": "бәлеш",
+       "en": "meat and potato pie"
+      },
+      {
+       "tt": "чәкчәк",
+       "en": "chak-chak, honey sweet"
+      },
+      {
+       "tt": "коймак",
+       "en": "pancake"
+      },
+      {
+       "tt": "камыр",
+       "en": "dough"
+      },
+      {
+       "tt": "он",
+       "en": "flour"
+      },
+      {
+       "tt": "ит",
+       "en": "meat"
+      },
+      {
+       "tt": "кашык",
+       "en": "spoon"
+      },
+      {
+       "tt": "тәлинкә",
+       "en": "plate"
+      },
+      {
+       "tt": "тәмле",
+       "en": "tasty"
+      },
+      {
+       "tt": "кичке аш",
+       "en": "supper"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бүген без өчпочмак пешерәбез.",
+       "en": "Today we are baking triangle pies."
+      },
+      {
+       "tt": "Камыр өчен он, су һәм тоз кирәк.",
+       "en": "For the dough we need flour, water and salt."
+      },
+      {
+       "tt": "Апам токмачны бик нечкә кисә.",
+       "en": "My older sister cuts the noodles very thin."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Everyone sits down to eat. You wish them a good meal.",
+       "tt": "Ашларың тәмле булсын!"
+      }
+     ],
+     "rule": "Let's: add -ыйк/-ик to the verb: пешерик (let's cook), барыйк (let's go). өчен (for) follows the noun with no ending: камыр өчен."
+    },
+    {
+     "n": 9,
+     "tt": "Сәламәт бул",
+     "en": "Be healthy",
+     "words": [
+      {
+       "tt": "сәламәт",
+       "en": "healthy"
+      },
+      {
+       "tt": "авырый",
+       "en": "is ill"
+      },
+      {
+       "tt": "авырта",
+       "en": "hurts"
+      },
+      {
+       "tt": "йөткерә",
+       "en": "coughs"
+      },
+      {
+       "tt": "төчкерә",
+       "en": "sneezes"
+      },
+      {
+       "tt": "дару",
+       "en": "medicine"
+      },
+      {
+       "tt": "тамак",
+       "en": "throat"
+      },
+      {
+       "tt": "теш",
+       "en": "tooth"
+      },
+      {
+       "tt": "баш",
+       "en": "head"
+      },
+      {
+       "tt": "эч",
+       "en": "stomach, belly"
+      },
+      {
+       "tt": "салкын тия",
+       "en": "catches a cold"
+      },
+      {
+       "tt": "ярый",
+       "en": "it is allowed"
+      },
+      {
+       "tt": "ярамый",
+       "en": "it is not allowed"
+      },
+      {
+       "tt": "шифаханә",
+       "en": "clinic, hospital"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Минем башым авырта.",
+       "en": "My head hurts."
+      },
+      {
+       "tt": "Салкын су эчәргә ярамый.",
+       "en": "You must not drink cold water."
+      },
+      {
+       "tt": "Көн саен җәяү йөрү файдалы.",
+       "en": "Walking every day is good for you."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend has a cold. You wish them good health.",
+       "tt": "Сәламәт бул!"
+      }
+     ],
+     "rule": "May and must: -рга ярый (may), -рга ярамый (must not), -рга кирәк (need to). Эчәргә ярый, эчәргә ярамый, эчәргә кирәк."
+    },
+    {
+     "n": 10,
+     "tt": "Тышкы кыяфәт",
+     "en": "What someone looks like",
+     "words": [
+      {
+       "tt": "кыяфәт",
+       "en": "appearance"
+      },
+      {
+       "tt": "буй",
+       "en": "height"
+      },
+      {
+       "tt": "чәч",
+       "en": "hair"
+      },
+      {
+       "tt": "муен",
+       "en": "neck"
+      },
+      {
+       "tt": "иңбаш",
+       "en": "shoulder"
+      },
+      {
+       "tt": "бармак",
+       "en": "finger"
+      },
+      {
+       "tt": "тез",
+       "en": "knee"
+      },
+      {
+       "tt": "яңак",
+       "en": "cheek"
+      },
+      {
+       "tt": "озын",
+       "en": "long"
+      },
+      {
+       "tt": "кыска",
+       "en": "short"
+      },
+      {
+       "tt": "арык",
+       "en": "thin"
+      },
+      {
+       "tt": "юан",
+       "en": "stout, thick"
+      },
+      {
+       "tt": "беркайчан",
+       "en": "never"
+      },
+      {
+       "tt": "еш",
+       "en": "often"
+      },
+      {
+       "tt": "кайвакыт",
+       "en": "sometimes"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Апамның чәче озын һәм кара.",
+       "en": "My older sister's hair is long and black."
+      },
+      {
+       "tt": "Ул беркайчан соңга калмый.",
+       "en": "He is never late."
+      },
+      {
+       "tt": "Энемнең күзләре зәңгәр.",
+       "en": "My little brother's eyes are blue."
+      }
+     ],
+     "rule": "Беркайчан (never) still needs the \"not\" verb: беркайчан ашамый (never eats). Whose body part? чәчем (my hair), чәчең (your hair), чәче (his or her hair)."
+    },
+    {
+     "n": 11,
+     "tt": "Һава торышы төрле була",
+     "en": "All kinds of weather",
+     "words": [
+      {
+       "tt": "һава торышы",
+       "en": "weather"
+      },
+      {
+       "tt": "яңгыр",
+       "en": "rain"
+      },
+      {
+       "tt": "кар",
+       "en": "snow"
+      },
+      {
+       "tt": "томан",
+       "en": "fog"
+      },
+      {
+       "tt": "буран",
+       "en": "snowstorm"
+      },
+      {
+       "tt": "яшен",
+       "en": "lightning"
+      },
+      {
+       "tt": "күк күкри",
+       "en": "it thunders"
+      },
+      {
+       "tt": "эссе",
+       "en": "hot"
+      },
+      {
+       "tt": "суык",
+       "en": "cold, frosty"
+      },
+      {
+       "tt": "ява",
+       "en": "falls (rain, snow)"
+      },
+      {
+       "tt": "исә",
+       "en": "blows"
+      },
+      {
+       "tt": "чөнки",
+       "en": "because"
+      },
+      {
+       "tt": "ләкин",
+       "en": "but"
+      },
+      {
+       "tt": "зонт",
+       "en": "umbrella (loan)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин зонт алам, чөнки яңгыр ява.",
+       "en": "I take an umbrella because it is raining."
+      },
+      {
+       "tt": "Кояш чыкты, ләкин җил салкын.",
+       "en": "The sun came out, but the wind is cold."
+      },
+      {
+       "tt": "Буранлы көндә без өйдә утырабыз.",
+       "en": "On a snowstorm day we stay at home."
+      }
+     ],
+     "rule": "Rain and snow \"fall\": яңгыр ява, кар ява. Wind \"blows\": җил исә. Чөнки (because) opens the reason; ләкин (but) opens the turn."
+    },
+    {
+     "n": 12,
+     "tt": "Яхшы һәм начар гадәтләр",
+     "en": "Good and bad habits",
+     "words": [
+      {
+       "tt": "гадәт",
+       "en": "habit"
+      },
+      {
+       "tt": "яхшы",
+       "en": "good"
+      },
+      {
+       "tt": "начар",
+       "en": "bad"
+      },
+      {
+       "tt": "әдәпле",
+       "en": "well-mannered"
+      },
+      {
+       "tt": "ярдәм итә",
+       "en": "helps"
+      },
+      {
+       "tt": "исәнләшә",
+       "en": "greets"
+      },
+      {
+       "tt": "рәнҗетә",
+       "en": "offends, hurts"
+      },
+      {
+       "tt": "соңга кала",
+       "en": "is late"
+      },
+      {
+       "tt": "гафу ит",
+       "en": "forgive me"
+      },
+      {
+       "tt": "зинһар",
+       "en": "please"
+      },
+      {
+       "tt": "рәхмәт",
+       "en": "thank you"
+      },
+      {
+       "tt": "тыныч йокы",
+       "en": "good night, peaceful sleep"
+      },
+      {
+       "tt": "җәяү",
+       "en": "on foot"
+      },
+      {
+       "tt": "тынычлык",
+       "en": "peace"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин өлкәннәргә ярдәм итәм.",
+       "en": "I help older people."
+      },
+      {
+       "tt": "Соңга калдым, гафу итегез!",
+       "en": "I'm late, please forgive me!"
+      },
+      {
+       "tt": "Яхшы сүз тынычлык китерә.",
+       "en": "A good word brings peace."
+      }
+     ],
+     "situations": [
+      {
+       "en": "The lesson has begun and you open the classroom door.",
+       "tt": "Гафу итегез, соңга калдым."
+      },
+      {
+       "en": "You can't lift a heavy box alone.",
+       "tt": "Зинһар, ярдәм итегез!"
+      },
+      {
+       "en": "It is your friend's birthday.",
+       "tt": "Туган көнең белән!"
+      }
+     ],
+     "rule": "Do and don't: the bare stem is the command, -ма/-мә forbids it: бар! (go!), барма! (don't go!). Add -гыз/-гез to be polite: килегез, килмәгез."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "title": "Module 5",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Таныш булыйк!",
+     "en": "Let's get acquainted!",
+     "words": [
+      {
+       "tt": "танышу",
+       "en": "getting acquainted"
+      },
+      {
+       "tt": "исем",
+       "en": "name"
+      },
+      {
+       "tt": "яшь",
+       "en": "age; young"
+      },
+      {
+       "tt": "сыйныф",
+       "en": "class"
+      },
+      {
+       "tt": "сыйныфташ",
+       "en": "classmate"
+      },
+      {
+       "tt": "сыйныф бүлмәсе",
+       "en": "classroom"
+      },
+      {
+       "tt": "быел",
+       "en": "this year"
+      },
+      {
+       "tt": "былтыр",
+       "en": "last year"
+      },
+      {
+       "tt": "күченә",
+       "en": "moves house"
+      },
+      {
+       "tt": "туган көн",
+       "en": "birthday"
+      },
+      {
+       "tt": "истәлек",
+       "en": "memory, keepsake"
+      },
+      {
+       "tt": "җәйге",
+       "en": "summer (adjective)"
+      },
+      {
+       "tt": "көзге",
+       "en": "autumn (adjective)"
+      },
+      {
+       "tt": "үзем",
+       "en": "myself"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Без быел яңа фатирга күчендек.",
+       "en": "This year we moved to a new flat."
+      },
+      {
+       "tt": "Сыйныфта егерме биш укучы бар.",
+       "en": "There are twenty-five pupils in the class."
+      },
+      {
+       "tt": "Минем туган көнем — утызынчы май.",
+       "en": "My birthday is the thirtieth of May."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You meet someone your own age and ask their name.",
+       "tt": "Синең исемең ничек?"
+      }
+     ],
+     "rule": "Tens to learn by heart: ун, егерме, утыз, кырык, илле, алтмыш, җитмеш, сиксән, туксан, йөз. \"I am ten\" is миңа ун яшь, literally \"to me ten years\"."
+    },
+    {
+     "n": 2,
+     "tt": "Һөнәрләр",
+     "en": "Professions",
+     "words": [
+      {
+       "tt": "белгеч",
+       "en": "specialist"
+      },
+      {
+       "tt": "хәрби",
+       "en": "soldier, military"
+      },
+      {
+       "tt": "коткаручы",
+       "en": "rescuer"
+      },
+      {
+       "tt": "уйлап табучы",
+       "en": "inventor"
+      },
+      {
+       "tt": "тәрбияче",
+       "en": "nursery teacher"
+      },
+      {
+       "tt": "теш табибы",
+       "en": "dentist"
+      },
+      {
+       "tt": "сәхнә",
+       "en": "stage"
+      },
+      {
+       "tt": "иҗади",
+       "en": "creative"
+      },
+      {
+       "tt": "җаваплы",
+       "en": "responsible"
+      },
+      {
+       "tt": "гадел",
+       "en": "fair, just"
+      },
+      {
+       "tt": "максатчан",
+       "en": "purposeful"
+      },
+      {
+       "tt": "тырыш",
+       "en": "hard-working"
+      },
+      {
+       "tt": "сайлый",
+       "en": "chooses"
+      },
+      {
+       "tt": "саклый",
+       "en": "guards, keeps"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Коткаручы кыю һәм җаваплы булырга тиеш.",
+       "en": "A rescuer must be brave and responsible."
+      },
+      {
+       "tt": "Абыем теш табибы булырга тели.",
+       "en": "My older brother wants to be a dentist."
+      },
+      {
+       "tt": "Артист сәхнәдә җырлый.",
+       "en": "The performer sings on stage."
+      }
+     ],
+     "rule": "\"Must, ought to\" is тиеш after the -рга form: булырга тиеш (must be), эшләргә тиеш (must work)."
+    },
+    {
+     "n": 3,
+     "tt": "Тормыштагы геройлар",
+     "en": "Heroes in real life",
+     "words": [
+      {
+       "tt": "тормыш",
+       "en": "life"
+      },
+      {
+       "tt": "батыр",
+       "en": "hero, brave"
+      },
+      {
+       "tt": "янгын",
+       "en": "fire (disaster)"
+      },
+      {
+       "tt": "янгын сүндерүче",
+       "en": "firefighter"
+      },
+      {
+       "tt": "хәтәр",
+       "en": "dangerous"
+      },
+      {
+       "tt": "мөһим",
+       "en": "important"
+      },
+      {
+       "tt": "файдалы",
+       "en": "useful"
+      },
+      {
+       "tt": "файда",
+       "en": "benefit"
+      },
+      {
+       "tt": "киләчәк",
+       "en": "future"
+      },
+      {
+       "tt": "горурлана",
+       "en": "is proud"
+      },
+      {
+       "tt": "коткара",
+       "en": "rescues"
+      },
+      {
+       "tt": "булып эшли",
+       "en": "works as"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Янгын сүндерүче кешеләрне коткара.",
+       "en": "The firefighter rescues people."
+      },
+      {
+       "tt": "Мин әнием белән горурланам.",
+       "en": "I am proud of my mum."
+      },
+      {
+       "tt": "Абый йөртүче булып эшли.",
+       "en": "My uncle works as a driver."
+      }
+     ],
+     "rule": "Comparing: -рак/-рәк means \"more\": мөһим → мөһимрәк (more important). A final к softens to г: кызык → кызыграк (more interesting). For the most, иң: иң мөһим."
+    },
+    {
+     "n": 4,
+     "tt": "Походта",
+     "en": "On a hike",
+     "words": [
+      {
+       "tt": "чатыр",
+       "en": "tent"
+      },
+      {
+       "tt": "учак",
+       "en": "campfire"
+      },
+      {
+       "tt": "мәгарә",
+       "en": "cave"
+      },
+      {
+       "tt": "балык тота",
+       "en": "catches fish"
+      },
+      {
+       "tt": "шырпы",
+       "en": "matches"
+      },
+      {
+       "tt": "агулы",
+       "en": "poisonous"
+      },
+      {
+       "tt": "гөмбә",
+       "en": "mushroom"
+      },
+      {
+       "tt": "юнәлеш",
+       "en": "direction"
+      },
+      {
+       "tt": "поши",
+       "en": "moose"
+      },
+      {
+       "tt": "тирән",
+       "en": "deep"
+      },
+      {
+       "tt": "куркыныч",
+       "en": "frightening, dangerous"
+      },
+      {
+       "tt": "көлке",
+       "en": "funny"
+      },
+      {
+       "tt": "яга",
+       "en": "lights, burns"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Без елга буенда чатыр кордык.",
+       "en": "We put up a tent by the river."
+      },
+      {
+       "tt": "Кич белән учак яктык.",
+       "en": "In the evening we lit a campfire."
+      },
+      {
+       "tt": "Агулы гөмбәләргә кагылма!",
+       "en": "Don't touch poisonous mushrooms!"
+      }
+     ],
+     "rule": "If: -са/-сә plus a person ending. Барсам (if I go), барсаң (if you go), барса (if he or she goes): яңгыр яуса, өйдә калабыз (if it rains, we stay at home)."
+    },
+    {
+     "n": 5,
+     "tt": "Табигатьне яратам",
+     "en": "I love nature",
+     "words": [
+      {
+       "tt": "табигать",
+       "en": "nature"
+      },
+      {
+       "tt": "үсемлек",
+       "en": "plant"
+      },
+      {
+       "tt": "хайван",
+       "en": "animal"
+      },
+      {
+       "tt": "үлән",
+       "en": "grass"
+      },
+      {
+       "tt": "яфрак",
+       "en": "leaf"
+      },
+      {
+       "tt": "күбәләк",
+       "en": "butterfly"
+      },
+      {
+       "tt": "һава",
+       "en": "air"
+      },
+      {
+       "tt": "чиста",
+       "en": "clean"
+      },
+      {
+       "tt": "байлык",
+       "en": "wealth"
+      },
+      {
+       "tt": "хәзинә",
+       "en": "treasure"
+      },
+      {
+       "tt": "серле",
+       "en": "mysterious"
+      },
+      {
+       "tt": "табышмак",
+       "en": "riddle"
+      },
+      {
+       "tt": "ел фасылы",
+       "en": "season"
+      },
+      {
+       "tt": "пычрата",
+       "en": "makes dirty"
+      },
+      {
+       "tt": "сындыра",
+       "en": "breaks"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Урманда чүп ташлама!",
+       "en": "Don't throw litter in the forest!"
+      },
+      {
+       "tt": "Су — зур байлык.",
+       "en": "Water is a great treasure."
+      },
+      {
+       "tt": "Күлдә бик чиста су.",
+       "en": "The water in the lake is very clean."
+      }
+     ],
+     "rule": "Four shapes of one command: сындыр (break), сындырма (don't break), сындырмагыз (don't break, polite or to many), сындырырга ярамый (one must not break)."
+    },
+    {
+     "n": 6,
+     "tt": "Көтелмәгән хәлләр",
+     "en": "Unexpected events",
+     "words": [
+      {
+       "tt": "хәл",
+       "en": "event; condition"
+      },
+      {
+       "tt": "көтелмәгән",
+       "en": "unexpected"
+      },
+      {
+       "tt": "йоклап кала",
+       "en": "oversleeps"
+      },
+      {
+       "tt": "оныта",
+       "en": "forgets"
+      },
+      {
+       "tt": "югалта",
+       "en": "loses"
+      },
+      {
+       "tt": "егыла",
+       "en": "falls down"
+      },
+      {
+       "tt": "ертыла",
+       "en": "tears, gets torn"
+      },
+      {
+       "tt": "ачкыч",
+       "en": "key"
+      },
+      {
+       "tt": "кинәт",
+       "en": "suddenly"
+      },
+      {
+       "tt": "нигә",
+       "en": "why"
+      },
+      {
+       "tt": "узды",
+       "en": "passed, went by"
+      },
+      {
+       "tt": "уңышлы",
+       "en": "successful"
+      },
+      {
+       "tt": "киңәш",
+       "en": "advice"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин ачкычымны югалттым.",
+       "en": "I lost my key."
+      },
+      {
+       "tt": "Кинәт яңгыр ява башлады.",
+       "en": "Suddenly it began to rain."
+      },
+      {
+       "tt": "Көнең ничек узды?",
+       "en": "How did your day go?"
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend comes in looking upset.",
+       "tt": "Ни булды?"
+      }
+     ],
+     "rule": "\"Did not\": -мады/-мәде. Оныттым (I forgot), онытмадым (I did not forget); югалттың (you lost), югалтмадың (you did not lose)."
+    },
+    {
+     "n": 7,
+     "tt": "Татарстан Республикасы",
+     "en": "The Republic of Tatarstan",
+     "words": [
+      {
+       "tt": "әләм",
+       "en": "flag"
+      },
+      {
+       "tt": "халык саны",
+       "en": "population"
+      },
+      {
+       "tt": "чиктәш",
+       "en": "bordering, neighbouring"
+      },
+      {
+       "tt": "чик",
+       "en": "border"
+      },
+      {
+       "tt": "күрше",
+       "en": "neighbour"
+      },
+      {
+       "tt": "район",
+       "en": "district"
+      },
+      {
+       "tt": "нефть",
+       "en": "oil, petroleum"
+      },
+      {
+       "tt": "ак барс",
+       "en": "white leopard"
+      },
+      {
+       "tt": "канат",
+       "en": "wing"
+      },
+      {
+       "tt": "калкан",
+       "en": "shield"
+      },
+      {
+       "tt": "урнашкан",
+       "en": "is situated"
+      },
+      {
+       "tt": "Идел",
+       "en": "the Volga"
+      },
+      {
+       "tt": "кала",
+       "en": "city (older, poetic word)"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Татарстан әләмендә яшел, ак һәм кызыл төсләр бар.",
+       "en": "On the flag of Tatarstan there are green, white and red."
+      },
+      {
+       "tt": "Казан Идел буенда урнашкан.",
+       "en": "Kazan is situated on the Volga."
+      },
+      {
+       "tt": "Татарстан Башкортстан белән чиктәш.",
+       "en": "Tatarstan borders Bashkortostan."
+      }
+     ],
+     "rule": "Names with a noun link through -ы/-е/-сы/-се, and the place ending then takes н: Казан шәһәре → Казан шәһәрендә (in the city of Kazan), Идел елгасы → Идел елгасында."
+    },
+    {
+     "n": 8,
+     "tt": "Чит илләр",
+     "en": "Foreign countries",
+     "words": [
+      {
+       "tt": "утрау",
+       "en": "island"
+      },
+      {
+       "tt": "ярымутрау",
+       "en": "peninsula"
+      },
+      {
+       "tt": "чүл",
+       "en": "desert"
+      },
+      {
+       "tt": "океан",
+       "en": "ocean"
+      },
+      {
+       "tt": "дөнья яклары",
+       "en": "points of the compass"
+      },
+      {
+       "tt": "Мисыр",
+       "en": "Egypt"
+      },
+      {
+       "tt": "Төркия",
+       "en": "Türkiye"
+      },
+      {
+       "tt": "Һиндстан",
+       "en": "India"
+      },
+      {
+       "tt": "Кытай",
+       "en": "China"
+      },
+      {
+       "tt": "Япония",
+       "en": "Japan"
+      },
+      {
+       "tt": "хыял",
+       "en": "dream"
+      },
+      {
+       "tt": "хыяллана",
+       "en": "dreams"
+      },
+      {
+       "tt": "сәяхәтче",
+       "en": "traveller"
+      },
+      {
+       "tt": "әйләнә",
+       "en": "goes round, turns"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин Япониягә барырга хыялланам.",
+       "en": "I dream of going to Japan."
+      },
+      {
+       "tt": "Мисырда зур чүл бар.",
+       "en": "There is a big desert in Egypt."
+      },
+      {
+       "tt": "Сәяхәтче дөньяны әйләнде.",
+       "en": "The traveller went round the world."
+      }
+     ],
+     "rule": "After the linking ending, \"to\" is -на/-нә and \"from\" is -ннан/-ннән: Кипр утравы → Кипр утравына (to), Кипр утравыннан (from)."
+    },
+    {
+     "n": 9,
+     "tt": "Россиянең җиде могҗизасы",
+     "en": "The seven wonders of Russia",
+     "words": [
+      {
+       "tt": "сарай",
+       "en": "palace"
+      },
+      {
+       "tt": "багана",
+       "en": "pillar, column"
+      },
+      {
+       "tt": "үзән",
+       "en": "valley"
+      },
+      {
+       "tt": "чишмә",
+       "en": "spring (of water)"
+      },
+      {
+       "tt": "төбәк",
+       "en": "region"
+      },
+      {
+       "tt": "Ватан",
+       "en": "Fatherland"
+      },
+      {
+       "tt": "ерак",
+       "en": "far"
+      },
+      {
+       "tt": "ераклык",
+       "en": "distance"
+      },
+      {
+       "tt": "артык",
+       "en": "more than; extra"
+      },
+      {
+       "tt": "тоташтыра",
+       "en": "connects"
+      },
+      {
+       "tt": "туктала",
+       "en": "stops, halts"
+      },
+      {
+       "tt": "сәфәр",
+       "en": "journey, trip"
+      },
+      {
+       "tt": "чакрым",
+       "en": "kilometre, verst"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Байкал — дөньяда иң тирән күл.",
+       "en": "Baikal is the deepest lake in the world."
+      },
+      {
+       "tt": "Тимер юл шәһәрләрне тоташтыра.",
+       "en": "The railway connects cities."
+      },
+      {
+       "tt": "Казаннан Мәскәүгә кадәр юл озын.",
+       "en": "The road from Kazan to Moscow is long."
+      }
+     ],
+     "rule": "Small words that stand after the noun: белән (with), турында (about), өчен (for), кадәр (as far as), соң (after). Байкал турында (about Baikal), әбием өчен (for my grandma)."
+    },
+    {
+     "n": 10,
+     "tt": "Кунаклар",
+     "en": "Guests",
+     "words": [
+      {
+       "tt": "хуҗа",
+       "en": "host, owner"
+      },
+      {
+       "tt": "чакыру",
+       "en": "invitation"
+      },
+      {
+       "tt": "чакыра",
+       "en": "invites"
+      },
+      {
+       "tt": "котлый",
+       "en": "congratulates"
+      },
+      {
+       "tt": "күчтәнәч",
+       "en": "treat brought as a gift"
+      },
+      {
+       "tt": "табын",
+       "en": "laid table, feast"
+      },
+      {
+       "tt": "идән",
+       "en": "floor"
+      },
+      {
+       "tt": "тузан",
+       "en": "dust"
+      },
+      {
+       "tt": "җыештыра",
+       "en": "tidies"
+      },
+      {
+       "tt": "сөлге",
+       "en": "towel"
+      },
+      {
+       "tt": "пөхтә",
+       "en": "neat"
+      },
+      {
+       "tt": "бәхет",
+       "en": "happiness"
+      },
+      {
+       "tt": "шатлык",
+       "en": "joy"
+      },
+      {
+       "tt": "күңел ача",
+       "en": "has fun"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Кунаклар күчтәнәч алып килде.",
+       "en": "The guests brought treats."
+      },
+      {
+       "tt": "Мин сине туган көнемә чакырам.",
+       "en": "I invite you to my birthday."
+      },
+      {
+       "tt": "Сиңа бәхет һәм шатлык телим!",
+       "en": "I wish you happiness and joy!"
+      }
+     ],
+     "situations": [
+      {
+       "en": "Guests are standing at your door.",
+       "tt": "Рәхим итегез!"
+      },
+      {
+       "en": "A guest hands you a present.",
+       "tt": "Бүләгең өчен рәхмәт!"
+      }
+     ],
+     "rule": "-лык/-лек turns a quality into a thing: сәламәт → сәламәтлек (health), шат → шатлык (joy), тыныч → тынычлык (peace), дус → дуслык (friendship)."
+    },
+    {
+     "n": 11,
+     "tt": "Бәйрәмнәр",
+     "en": "Festivals",
+     "words": [
+      {
+       "tt": "бәйрәм",
+       "en": "festival, holiday"
+      },
+      {
+       "tt": "Нәүрүз",
+       "en": "Nauryz, the spring new year"
+      },
+      {
+       "tt": "Яңа ел",
+       "en": "New Year"
+      },
+      {
+       "tt": "Рамазан",
+       "en": "Ramadan"
+      },
+      {
+       "tt": "Раштуа",
+       "en": "Christmas"
+      },
+      {
+       "tt": "чыршы",
+       "en": "fir tree"
+      },
+      {
+       "tt": "салют",
+       "en": "fireworks (loan)"
+      },
+      {
+       "tt": "үткәрә",
+       "en": "holds, spends"
+      },
+      {
+       "tt": "үткәрелә",
+       "en": "is held"
+      },
+      {
+       "tt": "чүлмәк",
+       "en": "clay pot"
+      },
+      {
+       "tt": "тәкә",
+       "en": "ram"
+      },
+      {
+       "tt": "капчык",
+       "en": "sack"
+      },
+      {
+       "tt": "халыкара",
+       "en": "international"
+      },
+      {
+       "tt": "дини",
+       "en": "religious"
+      },
+      {
+       "tt": "бизи",
+       "en": "decorates"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Нәүрүз яз башында үткәрелә.",
+       "en": "Nauryz is held at the start of spring."
+      },
+      {
+       "tt": "Яңа елда без урамда чана шуабыз.",
+       "en": "At New Year we go sledging outside."
+      },
+      {
+       "tt": "Сабантуйда батырга тәкә бирәләр.",
+       "en": "At Sabantuy the champion is given a ram."
+      }
+     ],
+     "situations": [
+      {
+       "en": "It is a festival day and you meet a neighbour.",
+       "tt": "Бәйрәм белән!"
+      }
+     ],
+     "rule": "Being done: -ел/-ыл/-л inside the verb. Үткәрә (holds) → үткәрелә (is held); бирә (gives) → бирелә (is given)."
+    },
+    {
+     "n": 12,
+     "tt": "Бүген нәрсә пешерәбез?",
+     "en": "What shall we cook today? (more)",
+     "words": [
+      {
+       "tt": "камыр баса",
+       "en": "kneads dough"
+      },
+      {
+       "tt": "турый",
+       "en": "chops"
+      },
+      {
+       "tt": "болгата",
+       "en": "stirs"
+      },
+      {
+       "tt": "кыздыра",
+       "en": "fries"
+      },
+      {
+       "tt": "борыч",
+       "en": "pepper"
+      },
+      {
+       "tt": "карабодай",
+       "en": "buckwheat"
+      },
+      {
+       "tt": "дөге",
+       "en": "rice"
+      },
+      {
+       "tt": "солы",
+       "en": "oats"
+      },
+      {
+       "tt": "борчак",
+       "en": "peas"
+      },
+      {
+       "tt": "чикләвек",
+       "en": "nut"
+      },
+      {
+       "tt": "зарарлы",
+       "en": "harmful"
+      },
+      {
+       "tt": "чынаяк",
+       "en": "teacup"
+      },
+      {
+       "tt": "пычак",
+       "en": "knife"
+      },
+      {
+       "tt": "аш кашыгы",
+       "en": "tablespoon"
+      },
+      {
+       "tt": "бәя",
+       "en": "price"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Башта суганны вак итеп турыйбыз.",
+       "en": "First we chop the onion finely."
+      },
+      {
+       "tt": "Солы боткасы бик файдалы.",
+       "en": "Oat porridge is very good for you."
+      },
+      {
+       "tt": "Минем өчпочмак ашыйсым килә.",
+       "en": "I feel like eating a triangle pie."
+      }
+     ],
+     "situations": [
+      {
+       "en": "A guest's cup is empty.",
+       "tt": "Тагын чәй эчәсегез киләме?"
+      }
+     ],
+     "rule": "More than: the thing compared takes the from-ending. Ботка бургердан файдалырак (porridge is healthier than a burger)."
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "title": "Module 6",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Кеше холкы",
+     "en": "People's character",
+     "words": [
+      {
+       "tt": "холык",
+       "en": "character, temper"
+      },
+      {
+       "tt": "сыйфат",
+       "en": "quality"
+      },
+      {
+       "tt": "сәләтле",
+       "en": "talented"
+      },
+      {
+       "tt": "сәләт",
+       "en": "talent"
+      },
+      {
+       "tt": "сабыр",
+       "en": "patient"
+      },
+      {
+       "tt": "оялчан",
+       "en": "shy"
+      },
+      {
+       "tt": "ягымлы",
+       "en": "gentle, pleasant"
+      },
+      {
+       "tt": "тәрбияле",
+       "en": "well brought up"
+      },
+      {
+       "tt": "таләпчән",
+       "en": "demanding"
+      },
+      {
+       "tt": "үзсүзле",
+       "en": "stubborn"
+      },
+      {
+       "tt": "мактанчык",
+       "en": "boastful"
+      },
+      {
+       "tt": "йомык",
+       "en": "reserved, closed"
+      },
+      {
+       "tt": "надан",
+       "en": "ignorant"
+      },
+      {
+       "tt": "аралашучан",
+       "en": "sociable"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Сабыр кеше ашыкмый.",
+       "en": "A patient person does not hurry."
+      },
+      {
+       "tt": "Сеңлем оялчан, ләкин бик ягымлы.",
+       "en": "My little sister is shy but very gentle."
+      },
+      {
+       "tt": "Мактанчык булма!",
+       "en": "Don't be boastful!"
+      }
+     ],
+     "rule": "Someone, something: add -дер/-дыр/-тер/-тыр to a question word. Кем → кемдер (someone), нәрсә → нәрсәдер (something), кайда → кайдадыр (somewhere)."
+    },
+    {
+     "n": 2,
+     "tt": "Спортны яратам",
+     "en": "I love sport",
+     "words": [
+      {
+       "tt": "шугалак",
+       "en": "ice rink"
+      },
+      {
+       "tt": "боз",
+       "en": "ice"
+      },
+      {
+       "tt": "чана",
+       "en": "sledge"
+      },
+      {
+       "tt": "кәшәкә",
+       "en": "stick (hockey)"
+      },
+      {
+       "tt": "капка",
+       "en": "gate, goal"
+      },
+      {
+       "tt": "җиңүче",
+       "en": "winner"
+      },
+      {
+       "tt": "җиңел атлетика",
+       "en": "athletics"
+      },
+      {
+       "tt": "узыша",
+       "en": "races"
+      },
+      {
+       "tt": "ата",
+       "en": "throws, shoots"
+      },
+      {
+       "tt": "күнегү",
+       "en": "exercise"
+      },
+      {
+       "tt": "нык",
+       "en": "strong, firm"
+      },
+      {
+       "tt": "җитез",
+       "en": "nimble"
+      },
+      {
+       "tt": "алтын",
+       "en": "gold"
+      },
+      {
+       "tt": "көмеш",
+       "en": "silver"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Җиңүчегә алтын медаль бирделәр.",
+       "en": "The winner was given a gold medal."
+      },
+      {
+       "tt": "Шугалакта боз бик шома.",
+       "en": "The ice at the rink is very smooth."
+      },
+      {
+       "tt": "Җитез бала тиз йөгерә.",
+       "en": "A nimble child runs fast."
+      }
+     ],
+     "rule": "Two past tenses side by side: ул җиңде (he won, I saw it) and ул җиңгән (he won, so I heard, or so it turned out)."
+    },
+    {
+     "n": 3,
+     "tt": "Минем кумирым",
+     "en": "Someone I look up to",
+     "words": [
+      {
+       "tt": "атаклы",
+       "en": "famous"
+      },
+      {
+       "tt": "танылган",
+       "en": "well-known"
+      },
+      {
+       "tt": "оста",
+       "en": "skilled, master"
+      },
+      {
+       "tt": "үрнәк",
+       "en": "example, model"
+      },
+      {
+       "tt": "йолдыз",
+       "en": "star"
+      },
+      {
+       "tt": "бөек",
+       "en": "great"
+      },
+      {
+       "tt": "шәхес",
+       "en": "personality, person"
+      },
+      {
+       "tt": "тамашачы",
+       "en": "viewer, audience"
+      },
+      {
+       "tt": "моңлы",
+       "en": "soulful, melodious"
+      },
+      {
+       "tt": "уңыш",
+       "en": "success"
+      },
+      {
+       "tt": "ирешә",
+       "en": "achieves, reaches"
+      },
+      {
+       "tt": "кечкенәдән",
+       "en": "since childhood"
+      },
+      {
+       "tt": "багышлый",
+       "en": "dedicates"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Ул уңышка тырышып иреште.",
+       "en": "He reached success by working hard."
+      },
+      {
+       "tt": "Әбием — минем өчен үрнәк.",
+       "en": "My grandma is an example for me."
+      },
+      {
+       "tt": "Тамашачылар озак кул чапты.",
+       "en": "The audience clapped for a long time."
+      }
+     ],
+     "rule": "моң is a feeling word with no single English match: the longing, tender depth in a Tatar tune or voice. Моңлы җыр is a song that has it."
+    },
+    {
+     "n": 4,
+     "tt": "Белем алу",
+     "en": "Getting an education",
+     "words": [
+      {
+       "tt": "белем",
+       "en": "knowledge, education"
+      },
+      {
+       "tt": "белем ала",
+       "en": "gets an education"
+      },
+      {
+       "tt": "өйрәнә",
+       "en": "learns"
+      },
+      {
+       "tt": "түгәрәк",
+       "en": "club; circle; round"
+      },
+      {
+       "tt": "фән",
+       "en": "science, subject"
+      },
+      {
+       "tt": "тәмамлый",
+       "en": "finishes, graduates"
+      },
+      {
+       "tt": "керә",
+       "en": "enters"
+      },
+      {
+       "tt": "татар теле",
+       "en": "the Tatar language"
+      },
+      {
+       "tt": "сүзлек",
+       "en": "dictionary"
+      },
+      {
+       "tt": "кагыйдә",
+       "en": "rule"
+      },
+      {
+       "tt": "ачыш",
+       "en": "discovery"
+      },
+      {
+       "tt": "фәнни",
+       "en": "scientific"
+      },
+      {
+       "tt": "түләүле",
+       "en": "paid, for a fee"
+      },
+      {
+       "tt": "ятлый",
+       "en": "learns by heart"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Мин татар телен яратып өйрәнәм.",
+       "en": "I learn Tatar with love."
+      },
+      {
+       "tt": "Апам мәктәпне быел тәмамлый.",
+       "en": "My older sister finishes school this year."
+      },
+      {
+       "tt": "Көн саен биш сүз ятлыйм.",
+       "en": "I learn five words by heart every day."
+      }
+     ],
+     "rule": "The sure future: -ачак/-әчәк, after a vowel -ячак/-ячәк. Барачакмын, барачаксың, барачак, барачакбыз, барачаксыз, барачаклар."
+    },
+    {
+     "n": 5,
+     "tt": "Яраткан китабым",
+     "en": "My favourite book",
+     "words": [
+      {
+       "tt": "әкият",
+       "en": "fairy tale"
+      },
+      {
+       "tt": "шигырь",
+       "en": "poem"
+      },
+      {
+       "tt": "хикәя",
+       "en": "story"
+      },
+      {
+       "tt": "маҗара",
+       "en": "adventure"
+      },
+      {
+       "tt": "әсәр",
+       "en": "work (of art, writing)"
+      },
+      {
+       "tt": "автор",
+       "en": "author"
+      },
+      {
+       "tt": "төп",
+       "en": "main"
+      },
+      {
+       "tt": "герой",
+       "en": "hero, character"
+      },
+      {
+       "tt": "эзли",
+       "en": "looks for"
+      },
+      {
+       "tt": "таба",
+       "en": "finds"
+      },
+      {
+       "tt": "тылсымлы",
+       "en": "magical"
+      },
+      {
+       "tt": "битләр",
+       "en": "pages"
+      },
+      {
+       "tt": "кызык",
+       "en": "interesting, funny"
+      },
+      {
+       "tt": "урман иясе",
+       "en": "forest spirit, master of the forest"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу әкиятне әбием сөйләде.",
+       "en": "My grandma told this fairy tale."
+      },
+      {
+       "tt": "Төп герой хәзинә эзли.",
+       "en": "The main character is looking for treasure."
+      },
+      {
+       "tt": "Китап укыган кеше күп белә.",
+       "en": "A person who reads books knows a lot."
+      }
+     ],
+     "rule": "The -ган/-гән form can stand before a noun and describe it: укыган китап (the book that was read), яраткан җыр (a favourite song), ятлаган сүз (a word learned by heart)."
+    },
+    {
+     "n": 6,
+     "tt": "Музыка яратасыңмы?",
+     "en": "Do you like music?",
+     "words": [
+      {
+       "tt": "халык җыры",
+       "en": "folk song"
+      },
+      {
+       "tt": "курай",
+       "en": "kurai, reed flute"
+      },
+      {
+       "tt": "кубыз",
+       "en": "jaw harp"
+      },
+      {
+       "tt": "гармун",
+       "en": "accordion"
+      },
+      {
+       "tt": "сызгыра",
+       "en": "whistles"
+      },
+      {
+       "tt": "тавыш",
+       "en": "voice, sound"
+      },
+      {
+       "tt": "төркем",
+       "en": "group"
+      },
+      {
+       "tt": "оештыра",
+       "en": "organises"
+      },
+      {
+       "tt": "алкыш",
+       "en": "applause"
+      },
+      {
+       "tt": "тынлык",
+       "en": "silence"
+      },
+      {
+       "tt": "киләсе",
+       "en": "next, coming"
+      },
+      {
+       "tt": "шуңа",
+       "en": "that is why"
+      },
+      {
+       "tt": "бары",
+       "en": "only"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Абый кичен гармунда уйный.",
+       "en": "In the evening my uncle plays the accordion."
+      },
+      {
+       "tt": "Мин халык җырларын яратам.",
+       "en": "I love folk songs."
+      },
+      {
+       "tt": "Курай тавышы бик моңлы.",
+       "en": "The sound of the kurai is very soulful."
+      }
+     ],
+     "rule": "Playing an instrument takes the place ending: курайда уйный (plays the kurai), гармунда уйный. Playing a game does not: шахмат уйный."
+    },
+    {
+     "n": 7,
+     "tt": "Ял урыннары һәм истәлекле җирләр",
+     "en": "Places to rest and places to remember",
+     "words": [
+      {
+       "tt": "ял",
+       "en": "rest, holiday"
+      },
+      {
+       "tt": "урын",
+       "en": "place"
+      },
+      {
+       "tt": "атынгыч",
+       "en": "swing"
+      },
+      {
+       "tt": "эскәмия",
+       "en": "bench"
+      },
+      {
+       "tt": "комлык",
+       "en": "sandpit"
+      },
+      {
+       "tt": "һәйкәл",
+       "en": "monument"
+      },
+      {
+       "tt": "мәйданчык",
+       "en": "playground, small ground"
+      },
+      {
+       "tt": "чокыр",
+       "en": "pit, hollow"
+      },
+      {
+       "tt": "теге",
+       "en": "that (over there)"
+      },
+      {
+       "tt": "шунда",
+       "en": "there, in that very place"
+      },
+      {
+       "tt": "буйлап",
+       "en": "along"
+      },
+      {
+       "tt": "туя",
+       "en": "has enough, is full"
+      },
+      {
+       "tt": "бераз",
+       "en": "a little"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Паркта эскәмиядә утырдык.",
+       "en": "We sat on a bench in the park."
+      },
+      {
+       "tt": "Елга буйлап җәяү йөрдек.",
+       "en": "We walked along the river."
+      },
+      {
+       "tt": "Бераз ял итик!",
+       "en": "Let's rest a little!"
+      }
+     ],
+     "rule": "Pointing words: бу (this), шул (that, the one we mean), теге (that one over there). In a place: монда (here), шунда (there), тегендә (over there)."
+    },
+    {
+     "n": 8,
+     "tt": "Музейлар һәм истәлекле урыннар",
+     "en": "Museums and memorable places",
+     "words": [
+      {
+       "tt": "гасыр",
+       "en": "century"
+      },
+      {
+       "tt": "тарих",
+       "en": "history"
+      },
+      {
+       "tt": "мәчет",
+       "en": "mosque"
+      },
+      {
+       "tt": "таш",
+       "en": "stone"
+      },
+      {
+       "tt": "кадерле",
+       "en": "dear, precious"
+      },
+      {
+       "tt": "тыюлык",
+       "en": "nature or heritage reserve"
+      },
+      {
+       "tt": "җиһаз",
+       "en": "equipment, furniture"
+      },
+      {
+       "tt": "табыла",
+       "en": "is found"
+      },
+      {
+       "tt": "үткән",
+       "en": "past"
+      },
+      {
+       "tt": "күрсәтә",
+       "en": "shows"
+      },
+      {
+       "tt": "саклана",
+       "en": "is preserved"
+      },
+      {
+       "tt": "ачык",
+       "en": "open"
+      },
+      {
+       "tt": "ябык",
+       "en": "closed"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Болгарда борынгы Ак мәчет бар.",
+       "en": "In Bolgar there is a White Mosque."
+      },
+      {
+       "tt": "Музей дүшәмбе көнне ябык.",
+       "en": "The museum is closed on Monday."
+      },
+      {
+       "tt": "Минем музейда төнлә булганым юк.",
+       "en": "I have never been in a museum at night."
+      }
+     ],
+     "rule": "Have you ever? -ган with an owner ending and бар or юк: минем барганым бар (I have been), синең барганың бармы? (have you ever been?), аның барганы юк (he has never been)."
+    },
+    {
+     "n": 9,
+     "tt": "Һәйкәлләр һәм яңа дөнья могҗизалары",
+     "en": "Monuments and new wonders of the world",
+     "words": [
+      {
+       "tt": "сын",
+       "en": "statue"
+      },
+      {
+       "tt": "дивар",
+       "en": "wall"
+      },
+      {
+       "tt": "яшерен",
+       "en": "secret, hidden"
+      },
+      {
+       "tt": "риваять",
+       "en": "legend"
+      },
+      {
+       "tt": "казый",
+       "en": "digs"
+      },
+      {
+       "tt": "су асты",
+       "en": "underwater"
+      },
+      {
+       "tt": "азатлык",
+       "en": "freedom"
+      },
+      {
+       "tt": "сәер",
+       "en": "strange"
+      },
+      {
+       "tt": "кораб",
+       "en": "ship"
+      },
+      {
+       "tt": "баткан",
+       "en": "sunken"
+      },
+      {
+       "tt": "тора",
+       "en": "stands"
+      },
+      {
+       "tt": "дөрес",
+       "en": "correct"
+      },
+      {
+       "tt": "ялгыш",
+       "en": "mistaken, wrong"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу манара турында матур риваять бар.",
+       "en": "There is a beautiful legend about this tower."
+      },
+      {
+       "tt": "Диңгез төбендә баткан кораб ята.",
+       "en": "A sunken ship lies on the sea bed."
+      },
+      {
+       "tt": "Тынычлык булса, шәһәр үсә.",
+       "en": "If there is peace, a city grows."
+      }
+     ],
+     "rule": "If not: -маса/-мәсә. Килсәм (if I come), килмәсәм (if I don't come); яңгыр яуса (if it rains), яңгыр яумаса (if it doesn't rain)."
+    },
+    {
+     "n": 10,
+     "tt": "Төрле милләтләр",
+     "en": "Different peoples",
+     "words": [
+      {
+       "tt": "башкорт",
+       "en": "Bashkort"
+      },
+      {
+       "tt": "чуаш",
+       "en": "Chuvash"
+      },
+      {
+       "tt": "мари",
+       "en": "Mari"
+      },
+      {
+       "tt": "удмурт",
+       "en": "Udmurt"
+      },
+      {
+       "tt": "рус",
+       "en": "Russian"
+      },
+      {
+       "tt": "үзенчәлек",
+       "en": "special feature"
+      },
+      {
+       "tt": "бөдрә",
+       "en": "curly"
+      },
+      {
+       "tt": "туры",
+       "en": "straight"
+      },
+      {
+       "tt": "керфек",
+       "en": "eyelash"
+      },
+      {
+       "tt": "каш",
+       "en": "eyebrow"
+      },
+      {
+       "tt": "маңгай",
+       "en": "forehead"
+      },
+      {
+       "tt": "тасвирлый",
+       "en": "describes"
+      },
+      {
+       "tt": "охшаган",
+       "en": "similar, alike"
+      },
+      {
+       "tt": "дуслык",
+       "en": "friendship"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Башкорт һәм татар телләре охшаган.",
+       "en": "The Bashkort and Tatar languages are alike."
+      },
+      {
+       "tt": "Күршеләребез чуаш, без дус яшибез.",
+       "en": "Our neighbours are Chuvash and we live as friends."
+      },
+      {
+       "tt": "Аның чәче бөдрә, кашы кара.",
+       "en": "Their hair is curly and their eyebrows are black."
+      }
+     ],
+     "rule": "Ул means he, she or it: Tatar has no gender. Аның (his, her, its) and алар (they) work the same way, so only the setting tells you who is meant."
+    },
+    {
+     "n": 11,
+     "tt": "Милли киемнәр",
+     "en": "National dress",
+     "words": [
+      {
+       "tt": "милли кием",
+       "en": "national dress"
+      },
+      {
+       "tt": "камзул",
+       "en": "kamzul, fitted waistcoat"
+      },
+      {
+       "tt": "чигү",
+       "en": "embroidery"
+      },
+      {
+       "tt": "чигә",
+       "en": "embroiders"
+      },
+      {
+       "tt": "итәк",
+       "en": "skirt"
+      },
+      {
+       "tt": "сандык",
+       "en": "chest, trunk"
+      },
+      {
+       "tt": "ир-ат",
+       "en": "men"
+      },
+      {
+       "tt": "хатын-кыз",
+       "en": "women"
+      },
+      {
+       "tt": "тун",
+       "en": "fur coat"
+      },
+      {
+       "tt": "бияләй",
+       "en": "mitten"
+      },
+      {
+       "tt": "киез итек",
+       "en": "felt boots"
+      },
+      {
+       "tt": "кигән",
+       "en": "wore; wearing"
+      },
+      {
+       "tt": "тегелгән",
+       "en": "sewn"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Дәү әнинең сандыгында чигүле яулык саклана.",
+       "en": "An embroidered headscarf is kept in grandma's chest."
+      },
+      {
+       "tt": "Камзул бәрхеттән тегелгән.",
+       "en": "The kamzul is sewn from velvet."
+      },
+      {
+       "tt": "Кыш җиткәч, бияләй киябез.",
+       "en": "When winter comes we put on mittens."
+      }
+     ],
+     "rule": "When, once: -гач/-гәч, after voiceless sounds -кач/-кәч. Кыш җиткәч (when winter has come), өйгә кайткач (once I got home)."
+    },
+    {
+     "n": 12,
+     "tt": "Киләчәккә планнар",
+     "en": "Plans for the future",
+     "words": [
+      {
+       "tt": "җәйге ял",
+       "en": "summer holiday"
+      },
+      {
+       "tt": "уздыра",
+       "en": "spends (time)"
+      },
+      {
+       "tt": "җыена",
+       "en": "gets ready; intends"
+      },
+      {
+       "tt": "уйлый",
+       "en": "thinks"
+      },
+      {
+       "tt": "алдан",
+       "en": "in advance"
+      },
+      {
+       "tt": "вакыт",
+       "en": "time"
+      },
+      {
+       "tt": "бушка",
+       "en": "in vain; for free"
+      },
+      {
+       "tt": "ышанмаслык",
+       "en": "unbelievable"
+      },
+      {
+       "tt": "шалтырата",
+       "en": "phones"
+      },
+      {
+       "tt": "өлгерә",
+       "en": "manages in time; ripens"
+      },
+      {
+       "tt": "кирәк булыр",
+       "en": "will be needed"
+      },
+      {
+       "tt": "тәҗрибә",
+       "en": "experience"
+      },
+      {
+       "tt": "очраша",
+       "en": "meets"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Җәй көне әбиләргә кайтачакмын.",
+       "en": "In summer I will go to my grandparents'."
+      },
+      {
+       "tt": "Мин вакытны бушка уздырмаячакмын.",
+       "en": "I will not waste my time."
+      },
+      {
+       "tt": "Без иртәгә паркта очрашачакбыз.",
+       "en": "We will meet in the park tomorrow."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You part from a friend and look forward to the next meeting.",
+       "tt": "Киләсе очрашуга кадәр!"
+      },
+      {
+       "en": "Your friend is nervous before an exam. You believe in them.",
+       "tt": "Ышанам, булдырасың!"
+      },
+      {
+       "en": "You hurt your friend's feelings and want to make peace.",
+       "tt": "Кичер мине."
+      }
+     ],
+     "rule": "\"Will not\": -маячак/-мәячәк. Бармаячакмын (I will not go), онытмаячакмын (I will not forget)."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "title": "Module 7",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Саумы, дуслар!",
+     "en": "Hello, friends!",
+     "words": [
+      {
+       "tt": "саумы",
+       "en": "hello (to one friend)"
+      },
+      {
+       "tt": "чынбарлык",
+       "en": "reality"
+      },
+      {
+       "tt": "вакыйга",
+       "en": "event"
+      },
+      {
+       "tt": "узган",
+       "en": "past, last"
+      },
+      {
+       "tt": "озын гомер",
+       "en": "long life"
+      },
+      {
+       "tt": "мәзәк",
+       "en": "joke, funny story"
+      },
+      {
+       "tt": "шаярта",
+       "en": "jokes, plays about"
+      },
+      {
+       "tt": "моңсу",
+       "en": "sad, wistful"
+      },
+      {
+       "tt": "җитди",
+       "en": "serious"
+      },
+      {
+       "tt": "зирәк",
+       "en": "quick-witted"
+      },
+      {
+       "tt": "тыйнаксыз",
+       "en": "immodest"
+      },
+      {
+       "tt": "якын",
+       "en": "near, close"
+      },
+      {
+       "tt": "тиз үтә",
+       "en": "goes by fast"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Җәй бик тиз үтте.",
+       "en": "The summer went by very fast."
+      },
+      {
+       "tt": "Якын дустым мәзәк сөйләргә ярата.",
+       "en": "My close friend loves telling jokes."
+      },
+      {
+       "tt": "Энем җитди, ә мин шаян.",
+       "en": "My little brother is serious and I am playful."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You run into a friend after the holidays.",
+       "tt": "Саумы, хәлләр ничек?"
+      }
+     ],
+     "rule": "The -п form joins two actions: укып утыра (sits reading), ял итеп кайтты (came back rested). Ала after it means being able: килә ала (can come), килә алмый (cannot come)."
+    },
+    {
+     "n": 2,
+     "tt": "Яшәү мохите",
+     "en": "The living environment",
+     "words": [
+      {
+       "tt": "мохит",
+       "en": "environment"
+      },
+      {
+       "tt": "кит",
+       "en": "whale"
+      },
+      {
+       "tt": "бөркет",
+       "en": "eagle"
+      },
+      {
+       "tt": "ябалак",
+       "en": "owl"
+      },
+      {
+       "tt": "елан",
+       "en": "snake"
+      },
+      {
+       "tt": "ташбака",
+       "en": "tortoise"
+      },
+      {
+       "tt": "бака",
+       "en": "frog"
+      },
+      {
+       "tt": "бөҗәк",
+       "en": "insect"
+      },
+      {
+       "tt": "канатлы",
+       "en": "winged"
+      },
+      {
+       "tt": "мөгез",
+       "en": "horn"
+      },
+      {
+       "tt": "тояк",
+       "en": "hoof"
+      },
+      {
+       "tt": "койрык",
+       "en": "tail"
+      },
+      {
+       "tt": "каурый",
+       "en": "feather"
+      },
+      {
+       "tt": "тырнак",
+       "en": "claw, nail"
+      },
+      {
+       "tt": "ерткыч",
+       "en": "predator"
+      },
+      {
+       "tt": "болын",
+       "en": "meadow"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бөркет биек тауда оя кора.",
+       "en": "The eagle builds its nest on a high mountain."
+      },
+      {
+       "tt": "Ташбака озак яши.",
+       "en": "A tortoise lives a long time."
+      },
+      {
+       "tt": "Болында атлар йөри.",
+       "en": "Horses roam in the meadow."
+      }
+     ],
+     "rule": "Place words made from nouns: диңгез буенда (by the sea), күл төбендә (at the bottom of the lake), тау башында (at the top of the mountain)."
+    },
+    {
+     "n": 3,
+     "tt": "Экстремаль спорт",
+     "en": "Extreme sport",
+     "words": [
+      {
+       "tt": "чыдам",
+       "en": "enduring, tough"
+      },
+      {
+       "tt": "сыгылмалы",
+       "en": "flexible"
+      },
+      {
+       "tt": "ихтыяр көче",
+       "en": "willpower"
+      },
+      {
+       "tt": "йодрык",
+       "en": "fist"
+      },
+      {
+       "tt": "арка",
+       "en": "back (body)"
+      },
+      {
+       "tt": "хәрәкәт",
+       "en": "movement"
+      },
+      {
+       "tt": "тизлек",
+       "en": "speed"
+      },
+      {
+       "tt": "биеклек",
+       "en": "height"
+      },
+      {
+       "tt": "чума",
+       "en": "dives"
+      },
+      {
+       "tt": "таш кыя",
+       "en": "rock cliff"
+      },
+      {
+       "tt": "очлам",
+       "en": "peak"
+      },
+      {
+       "tt": "тәвәккәл",
+       "en": "daring, resolute"
+      },
+      {
+       "tt": "курку",
+       "en": "fear"
+      },
+      {
+       "tt": "җиңү",
+       "en": "victory"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Тәвәккәл кеше биеклектән курыкмый.",
+       "en": "A daring person is not afraid of heights."
+      },
+      {
+       "tt": "Көн саен күнегү ясасаң, чыдам булырсың.",
+       "en": "If you exercise every day, you will grow tough."
+      },
+      {
+       "tt": "Чын җиңү — үз куркуыңны җиңү.",
+       "en": "The real victory is over your own fear."
+      }
+     ],
+     "rule": "The \"perhaps\" future: -ыр/-ер/-ар/-әр/-р, negative -мас/-мәс. Барыр (he may go), бармас (he probably won't), булырмын (I may be), булмам (I won't be)."
+    },
+    {
+     "n": 4,
+     "tt": "Акча. Акча тоту",
+     "en": "Money and spending it",
+     "words": [
+      {
+       "tt": "янчык",
+       "en": "purse"
+      },
+      {
+       "tt": "кесә",
+       "en": "pocket"
+      },
+      {
+       "tt": "кесә акчасы",
+       "en": "pocket money"
+      },
+      {
+       "tt": "акча тота",
+       "en": "spends money"
+      },
+      {
+       "tt": "акча эшли",
+       "en": "earns money"
+      },
+      {
+       "tt": "саклап тота",
+       "en": "spends carefully"
+      },
+      {
+       "tt": "җитә",
+       "en": "is enough"
+      },
+      {
+       "tt": "җитми",
+       "en": "is not enough"
+      },
+      {
+       "tt": "мохтаҗ",
+       "en": "in need"
+      },
+      {
+       "tt": "арзан",
+       "en": "cheap"
+      },
+      {
+       "tt": "кыйммәт",
+       "en": "expensive; dear"
+      },
+      {
+       "tt": "табыш",
+       "en": "find; profit"
+      },
+      {
+       "tt": "бай",
+       "en": "rich"
+      },
+      {
+       "tt": "ярлы",
+       "en": "poor"
+      },
+      {
+       "tt": "юмартлык",
+       "en": "generosity"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Кесә акчасын саклап тотам.",
+       "en": "I spend my pocket money carefully."
+      },
+      {
+       "tt": "Яңа велосипедка акча җитми.",
+       "en": "There isn't enough money for a new bicycle."
+      },
+      {
+       "tt": "Мохтаҗ кешегә ярдәм итү — изге эш.",
+       "en": "Helping a person in need is a good deed."
+      }
+     ],
+     "rule": "Need to: миңа + -рга кирәк. Миңа эшләргә кирәк (I need to work), сиңа сакларга кирәк (you need to save). The person takes the to-form."
+    },
+    {
+     "n": 5,
+     "tt": "Шопинг",
+     "en": "Shopping",
+     "words": [
+      {
+       "tt": "ташлама",
+       "en": "discount"
+      },
+      {
+       "tt": "сатып алучы",
+       "en": "buyer"
+      },
+      {
+       "tt": "үлчәм",
+       "en": "size"
+      },
+      {
+       "tt": "килешә",
+       "en": "suits; agrees"
+      },
+      {
+       "tt": "алыштыра",
+       "en": "exchanges"
+      },
+      {
+       "tt": "сыйфатлы",
+       "en": "good quality"
+      },
+      {
+       "tt": "кирәкле",
+       "en": "needed, useful"
+      },
+      {
+       "tt": "чират",
+       "en": "queue"
+      },
+      {
+       "tt": "чек",
+       "en": "receipt (loan)"
+      },
+      {
+       "tt": "бүләк итә",
+       "en": "gives as a gift"
+      },
+      {
+       "tt": "киеп карый",
+       "en": "tries on"
+      },
+      {
+       "tt": "сәүдә үзәге",
+       "en": "shopping centre"
+      },
+      {
+       "tt": "әйбер",
+       "en": "thing"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу күлмәкне киеп карарга буламы?",
+       "en": "May I try on this dress?"
+      },
+      {
+       "tt": "Ташлама вакытында чират озын.",
+       "en": "At sale time the queue is long."
+      },
+      {
+       "tt": "Башта уйла, аннары сатып ал.",
+       "en": "Think first, then buy."
+      }
+     ],
+     "situations": [
+      {
+       "en": "The seller names a price that is too high for you.",
+       "tt": "Арзанрагы юкмы?"
+      },
+      {
+       "en": "You try on a jacket and ask your friend's opinion.",
+       "tt": "Бу миңа килешәме?"
+      }
+     ],
+     "rule": "-п карый means \"tries, does and sees\": киеп карый (tries on), ашап карый (tastes), укып карый (has a look through)."
+    },
+    {
+     "n": 6,
+     "tt": "Мегаполис",
+     "en": "The big city",
+     "words": [
+      {
+       "tt": "шау-шу",
+       "en": "noise, bustle"
+      },
+      {
+       "tt": "тынычлык",
+       "en": "peace, quiet"
+      },
+      {
+       "tt": "мөмкинлек",
+       "en": "opportunity"
+      },
+      {
+       "tt": "өстенлек",
+       "en": "advantage"
+      },
+      {
+       "tt": "кимчелек",
+       "en": "drawback"
+      },
+      {
+       "tt": "гаҗәп",
+       "en": "amazing"
+      },
+      {
+       "tt": "җайлы",
+       "en": "convenient"
+      },
+      {
+       "tt": "тавышлы",
+       "en": "noisy"
+      },
+      {
+       "tt": "саф һава",
+       "en": "fresh air"
+      },
+      {
+       "tt": "халык күп",
+       "en": "crowded"
+      },
+      {
+       "tt": "тыгын",
+       "en": "traffic jam"
+      },
+      {
+       "tt": "җәмәгать транспорты",
+       "en": "public transport"
+      },
+      {
+       "tt": "үсеш",
+       "en": "growth, development"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Зур шәһәрдә мөмкинлекләр күп.",
+       "en": "There are many opportunities in a big city."
+      },
+      {
+       "tt": "Авылда саф һава һәм тынычлык.",
+       "en": "In the village there is fresh air and peace."
+      },
+      {
+       "tt": "Метро белән барырга җайлырак.",
+       "en": "It is more convenient to go by metro."
+      }
+     ],
+     "rule": "-лек/-лык makes the noun: өстен (superior) → өстенлек (advantage), мөмкин (possible) → мөмкинлек (opportunity)."
+    },
+    {
+     "n": 7,
+     "tt": "Шәһәремнең серләре",
+     "en": "Secrets of my city",
+     "words": [
+      {
+       "tt": "сер",
+       "en": "secret"
+      },
+      {
+       "tt": "патша",
+       "en": "tsar"
+      },
+      {
+       "tt": "хан",
+       "en": "khan"
+      },
+      {
+       "tt": "ханбикә",
+       "en": "khan's wife, queen"
+      },
+      {
+       "tt": "аждаһа",
+       "en": "dragon"
+      },
+      {
+       "tt": "Зилант",
+       "en": "Zilant, the winged dragon of Kazan"
+      },
+      {
+       "tt": "авыш",
+       "en": "leaning"
+      },
+      {
+       "tt": "кирпеч",
+       "en": "brick"
+      },
+      {
+       "tt": "катлы",
+       "en": "storeyed"
+      },
+      {
+       "tt": "буын",
+       "en": "generation"
+      },
+      {
+       "tt": "сакчы",
+       "en": "guard"
+      },
+      {
+       "tt": "чыганак",
+       "en": "source; spring"
+      },
+      {
+       "tt": "мирас",
+       "en": "heritage"
+      },
+      {
+       "tt": "хөрмәт итә",
+       "en": "respects"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Казан гербында канатлы Зилант бар.",
+       "en": "On the coat of arms of Kazan there is the winged Zilant."
+      },
+      {
+       "tt": "Сөембикә манарасы бераз авыш.",
+       "en": "The Söyembikä tower leans a little."
+      },
+      {
+       "tt": "Риваятьләр буыннан буынга күчә.",
+       "en": "Legends pass from generation to generation."
+      }
+     ],
+     "rule": "Used to: the present form + иде. Сөйли иде (used to tell), яши иде (used to live), белә иде (used to know). Әбием риваятьләр сөйли иде: my grandma used to tell legends."
+    },
+    {
+     "n": 8,
+     "tt": "Күңел ачу",
+     "en": "Having fun",
+     "words": [
+      {
+       "tt": "күңел",
+       "en": "heart, mood, soul"
+      },
+      {
+       "tt": "хис",
+       "en": "feeling"
+      },
+      {
+       "tt": "борчылу",
+       "en": "worry"
+      },
+      {
+       "tt": "кызыксыну",
+       "en": "interest, curiosity"
+      },
+      {
+       "tt": "рәхәт",
+       "en": "pleasant, at ease"
+      },
+      {
+       "tt": "ләззәт",
+       "en": "delight"
+      },
+      {
+       "tt": "соклану",
+       "en": "admiration"
+      },
+      {
+       "tt": "ихтирам",
+       "en": "respect"
+      },
+      {
+       "tt": "шатлыклы",
+       "en": "joyful"
+      },
+      {
+       "tt": "горурлык",
+       "en": "pride"
+      },
+      {
+       "tt": "ышаныч",
+       "en": "trust"
+      },
+      {
+       "tt": "ярату",
+       "en": "love"
+      },
+      {
+       "tt": "кәеф",
+       "en": "mood"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Атлар белән аралашу күңелгә рәхәт бирә.",
+       "en": "Being with horses puts the heart at ease."
+      },
+      {
+       "tt": "Бүген кәефем бик яхшы.",
+       "en": "I am in a very good mood today."
+      },
+      {
+       "tt": "Дуслык ышанычтан башлана.",
+       "en": "Friendship begins with trust."
+      }
+     ],
+     "rule": "Бу (this) changes its shape: моның (of this), моңа (to this), моны (this, object), монда (here), моннан (from this). Ул does too: аның, аңа, аны, анда, аннан."
+    },
+    {
+     "n": 9,
+     "tt": "Шәхес булу",
+     "en": "Becoming a person of character",
+     "words": [
+      {
+       "tt": "максат",
+       "en": "aim, goal"
+      },
+      {
+       "tt": "вәгъдә",
+       "en": "promise"
+      },
+      {
+       "tt": "ният",
+       "en": "intention"
+      },
+      {
+       "tt": "мөнәсәбәт",
+       "en": "relationship"
+      },
+      {
+       "tt": "ихтыяр",
+       "en": "will"
+      },
+      {
+       "tt": "эшчәнлек",
+       "en": "activity"
+      },
+      {
+       "tt": "мәгълүмат",
+       "en": "information"
+      },
+      {
+       "tt": "намус",
+       "en": "conscience"
+      },
+      {
+       "tt": "намуслы",
+       "en": "honest"
+      },
+      {
+       "tt": "гадилек",
+       "en": "simplicity"
+      },
+      {
+       "tt": "тырышлык",
+       "en": "effort, diligence"
+      },
+      {
+       "tt": "нәтиҗә",
+       "en": "result"
+      },
+      {
+       "tt": "үти",
+       "en": "fulfils"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Намуслы кеше вәгъдәсен үти.",
+       "en": "An honest person keeps a promise."
+      },
+      {
+       "tt": "Максат куй һәм ашыкма.",
+       "en": "Set a goal and don't hurry."
+      },
+      {
+       "tt": "Тырышлык яхшы нәтиҗә бирә.",
+       "en": "Effort gives a good result."
+      }
+     ],
+     "rule": "Own, self: үзем (I myself), үзең, үзе, үзебез, үзегез, үзләре. Before a noun plain үз is enough: үз юлым (my own path), үз сүзең (your own word)."
+    },
+    {
+     "n": 10,
+     "tt": "Фильммы, сериалмы?",
+     "en": "A film or a series?",
+     "words": [
+      {
+       "tt": "көлкеле",
+       "en": "funny"
+      },
+      {
+       "tt": "куркынычлы",
+       "en": "scary, dangerous"
+      },
+      {
+       "tt": "мәхәббәт",
+       "en": "love"
+      },
+      {
+       "tt": "гашыйк",
+       "en": "in love"
+      },
+      {
+       "tt": "төшерә",
+       "en": "films, takes a photo"
+      },
+      {
+       "tt": "уйный",
+       "en": "plays, acts"
+      },
+      {
+       "tt": "режиссёр",
+       "en": "director (loan)"
+      },
+      {
+       "tt": "тәрҗемә",
+       "en": "translation"
+      },
+      {
+       "tt": "дәвам",
+       "en": "continuation"
+      },
+      {
+       "tt": "ахыр",
+       "en": "end"
+      },
+      {
+       "tt": "башы",
+       "en": "its beginning"
+      },
+      {
+       "tt": "тәэсирле",
+       "en": "moving, impressive"
+      },
+      {
+       "tt": "сирәк",
+       "en": "rarely"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу фильмның ахыры бик тәэсирле.",
+       "en": "The end of this film is very moving."
+      },
+      {
+       "tt": "Без көлкеле фильмнар карарга яратабыз.",
+       "en": "We love watching funny films."
+      },
+      {
+       "tt": "Мин сериалны сирәк карыйм.",
+       "en": "I rarely watch series."
+      }
+     ],
+     "rule": "\"Or\" in a question is said by asking twice: фильммы, сериалмы? (a film or a series?), чәйме, кофемы? (tea or coffee?). In a statement use яки: чәй яки кофе."
+    },
+    {
+     "n": 11,
+     "tt": "Күп уйнасаң…",
+     "en": "If you play too much…",
+     "words": [
+      {
+       "tt": "зыян",
+       "en": "harm"
+      },
+      {
+       "tt": "зыянлы",
+       "en": "harmful"
+      },
+      {
+       "tt": "арый",
+       "en": "gets tired"
+      },
+      {
+       "tt": "ял",
+       "en": "rest"
+      },
+      {
+       "tt": "көндәш",
+       "en": "rival"
+      },
+      {
+       "tt": "уенчы",
+       "en": "player"
+      },
+      {
+       "tt": "команда",
+       "en": "team (loan)"
+      },
+      {
+       "tt": "чыга",
+       "en": "goes out, comes out"
+      },
+      {
+       "tt": "туктый",
+       "en": "stops"
+      },
+      {
+       "tt": "башлый",
+       "en": "begins"
+      },
+      {
+       "tt": "бетә",
+       "en": "ends, runs out"
+      },
+      {
+       "tt": "алмаш",
+       "en": "turn; replacement; pronoun"
+      },
+      {
+       "tt": "чама",
+       "en": "measure, sense of limit"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Экранга күп карасаң, күзләр арый.",
+       "en": "If you look at a screen too much, your eyes get tired."
+      },
+      {
+       "tt": "Уен бетте, көндәшләр кул бирештеләр.",
+       "en": "The game ended and the rivals shook hands."
+      },
+      {
+       "tt": "Һәр эштә чама кирәк.",
+       "en": "Everything needs a sense of limit."
+      }
+     ],
+     "rule": "The -п form with another verb shades the meaning: йоклап китә (falls asleep), укып бетерә (reads to the end), көлеп җибәрә (bursts out laughing)."
+    },
+    {
+     "n": 12,
+     "tt": "Китап юлы",
+     "en": "The road of a book",
+     "words": [
+      {
+       "tt": "тышлык",
+       "en": "cover"
+      },
+      {
+       "tt": "бүлек",
+       "en": "chapter, section"
+      },
+      {
+       "tt": "киштә",
+       "en": "shelf"
+      },
+      {
+       "tt": "кыстыргыч",
+       "en": "bookmark; clip"
+      },
+      {
+       "tt": "нәшрият",
+       "en": "publishing house"
+      },
+      {
+       "tt": "бастыра",
+       "en": "prints, publishes"
+      },
+      {
+       "tt": "укучы",
+       "en": "reader; pupil"
+      },
+      {
+       "tt": "кулъязма",
+       "en": "manuscript"
+      },
+      {
+       "tt": "шәм",
+       "en": "candle"
+      },
+      {
+       "tt": "кое",
+       "en": "well"
+      },
+      {
+       "tt": "элемтә",
+       "en": "connection, communication"
+      },
+      {
+       "tt": "хаклы",
+       "en": "right, in the right"
+      },
+      {
+       "tt": "бәйләнеш",
+       "en": "link, tie"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Китапның беренче бүлеген укыдым.",
+       "en": "I read the first chapter of the book."
+      },
+      {
+       "tt": "Элек кешеләр шәм яктысында укыган.",
+       "en": "People once read by candlelight."
+      },
+      {
+       "tt": "Кыстыргычны китап арасына куйдым.",
+       "en": "I put the bookmark in the book."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You argued, but now you see your friend was right.",
+       "tt": "Хаклы син."
+      }
+     ],
+     "rule": "It is possible: -п була. Урманда гөмбә җыеп була (one can gather mushrooms in the forest); it is not possible: -п булмый."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "title": "Module 8",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Туган илем",
+     "en": "My native land",
+     "words": [
+      {
+       "tt": "кунакчыл",
+       "en": "hospitable"
+      },
+      {
+       "tt": "гореф-гадәт",
+       "en": "customs, traditions"
+      },
+      {
+       "tt": "мәдәният",
+       "en": "culture"
+      },
+      {
+       "tt": "уртача",
+       "en": "average, moderate"
+      },
+      {
+       "tt": "күпчелек",
+       "en": "majority"
+      },
+      {
+       "tt": "күренекле",
+       "en": "prominent"
+      },
+      {
+       "tt": "нигез",
+       "en": "foundation, base"
+      },
+      {
+       "tt": "гөл",
+       "en": "flower, houseplant"
+      },
+      {
+       "tt": "иркә",
+       "en": "tender, caressing"
+      },
+      {
+       "tt": "яшәү урыны",
+       "en": "place of residence"
+      },
+      {
+       "tt": "туган як",
+       "en": "native parts"
+      },
+      {
+       "tt": "кадерле",
+       "en": "dear"
+      },
+      {
+       "tt": "патшабикә",
+       "en": "queen"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Татар халкы бик кунакчыл.",
+       "en": "The Tatar people are very hospitable."
+      },
+      {
+       "tt": "Туган як һәркемгә кадерле.",
+       "en": "One's native parts are dear to everyone."
+      },
+      {
+       "tt": "Без гореф-гадәтләрне саклыйбыз.",
+       "en": "We keep our customs."
+      }
+     ],
+     "rule": "Doubled words make one idea: гореф-гадәт (customs), җиләк-җимеш (fruit and berries), савыт-саба (dishes), туган-тумача (relatives)."
+    },
+    {
+     "n": 2,
+     "tt": "Кызыклы вакыйгалар",
+     "en": "Interesting events",
+     "words": [
+      {
+       "tt": "яңалык",
+       "en": "news; novelty"
+      },
+      {
+       "tt": "гаҗәпләнә",
+       "en": "is surprised"
+      },
+      {
+       "tt": "соклана",
+       "en": "admires"
+      },
+      {
+       "tt": "шатлана",
+       "en": "is glad"
+      },
+      {
+       "tt": "тәэсир",
+       "en": "impression"
+      },
+      {
+       "tt": "гадәти",
+       "en": "ordinary"
+      },
+      {
+       "tt": "гадәттән тыш",
+       "en": "extraordinary"
+      },
+      {
+       "tt": "аулак өй",
+       "en": "awlaq öy, young people's evening at home"
+      },
+      {
+       "tt": "балкыш",
+       "en": "radiance, glow"
+      },
+      {
+       "tt": "яулый",
+       "en": "conquers, wins"
+      },
+      {
+       "tt": "очрак",
+       "en": "case, occasion"
+      },
+      {
+       "tt": "хатирә",
+       "en": "memory, recollection"
+      },
+      {
+       "tt": "онытылмас",
+       "en": "unforgettable"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу яңалыкка мин бик гаҗәпләндем.",
+       "en": "I was very surprised at this news."
+      },
+      {
+       "tt": "Элек яшьләр аулак өйдә җыелган.",
+       "en": "Young people used to gather for an evening at home."
+      },
+      {
+       "tt": "Ул көн онытылмас хатирә булып калды.",
+       "en": "That day stayed as an unforgettable memory."
+      }
+     ],
+     "rule": "Start and finish: сөйли башлый (begins to tell) uses the -а/-ә/-ый/-и form; сөйләп бетерә (finishes telling) uses the -п form."
+    },
+    {
+     "n": 3,
+     "tt": "Проблемалар",
+     "en": "Problems",
+     "words": [
+      {
+       "tt": "кыенлык",
+       "en": "difficulty"
+      },
+      {
+       "tt": "чишелеш",
+       "en": "solution"
+      },
+      {
+       "tt": "чишә",
+       "en": "solves; unties"
+      },
+      {
+       "tt": "үсмер",
+       "en": "teenager"
+      },
+      {
+       "tt": "аңлаша",
+       "en": "comes to an understanding"
+      },
+      {
+       "tt": "ачулы",
+       "en": "angry"
+      },
+      {
+       "tt": "ачулана",
+       "en": "gets angry; scolds"
+      },
+      {
+       "tt": "талаша",
+       "en": "quarrels"
+      },
+      {
+       "tt": "татулаша",
+       "en": "makes peace"
+      },
+      {
+       "tt": "кичерә",
+       "en": "forgives"
+      },
+      {
+       "tt": "алдаша",
+       "en": "lies, deceives"
+      },
+      {
+       "tt": "ышанычлы",
+       "en": "reliable"
+      },
+      {
+       "tt": "мәрхәмәтле",
+       "en": "merciful, kind"
+      },
+      {
+       "tt": "түземсез",
+       "en": "impatient"
+      },
+      {
+       "tt": "килешү",
+       "en": "agreement"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Дуслар талашты, ләкин тиз татулашты.",
+       "en": "The friends quarrelled but soon made peace."
+      },
+      {
+       "tt": "Ачуың килсә, башта унга кадәр сана.",
+       "en": "If you are angry, count to ten first."
+      },
+      {
+       "tt": "Һәр кыенлыкның чишелеше бар.",
+       "en": "Every difficulty has a solution."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You quarrelled with your friend yesterday. You want peace.",
+       "tt": "Әйдә, татулашыйк!"
+      },
+      {
+       "en": "Your friend tells you why they are upset.",
+       "tt": "Мин сине аңлыйм."
+      }
+     ],
+     "rule": "Each other: -ш inside the verb makes it mutual. Аңлый (understands) → аңлаша (they understand each other), яза → языша (they write to each other), бирә → бирешә."
+    },
+    {
+     "n": 4,
+     "tt": "Интернет",
+     "en": "The internet",
+     "words": [
+      {
+       "tt": "челтәр",
+       "en": "net, network"
+      },
+      {
+       "tt": "социаль челтәр",
+       "en": "social network"
+      },
+      {
+       "tt": "кулланучы",
+       "en": "user"
+      },
+      {
+       "tt": "язылучы",
+       "en": "subscriber"
+      },
+      {
+       "tt": "хәбәр җибәрә",
+       "en": "sends a message"
+      },
+      {
+       "tt": "сәхифә",
+       "en": "page (web)"
+      },
+      {
+       "tt": "эзләү",
+       "en": "search"
+      },
+      {
+       "tt": "йөкли",
+       "en": "loads, downloads"
+      },
+      {
+       "tt": "тоташа",
+       "en": "gets connected"
+      },
+      {
+       "tt": "бушлай",
+       "en": "free of charge"
+      },
+      {
+       "tt": "серсүз",
+       "en": "password (secret word)"
+      },
+      {
+       "tt": "күзәтә",
+       "en": "watches, observes"
+      },
+      {
+       "tt": "шәхси",
+       "en": "personal"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Шәхси мәгълүматны чит кешегә бирмә.",
+       "en": "Don't give personal information to a stranger."
+      },
+      {
+       "tt": "Интернетта сүзлек эзлим.",
+       "en": "I am looking for a dictionary on the internet."
+      },
+      {
+       "tt": "Дустым белән көн саен языша идек.",
+       "en": "My friend and I used to write to each other every day."
+      }
+     ],
+     "rule": "Without: -сыз/-сез. Интернетсыз (without the internet), телефонсыз (without a phone), дуссыз (without a friend). Телефонсыз бер көн: one day without a phone."
+    },
+    {
+     "n": 5,
+     "tt": "Гаджет-җайланма",
+     "en": "Gadgets",
+     "words": [
+      {
+       "tt": "җайланма",
+       "en": "device"
+      },
+      {
+       "tt": "колакчын",
+       "en": "earphone; hat with ear flaps"
+      },
+      {
+       "tt": "саклагыч",
+       "en": "storage device; keeper"
+      },
+      {
+       "tt": "кушымта",
+       "en": "app; appendix"
+      },
+      {
+       "tt": "хәтер",
+       "en": "memory"
+      },
+      {
+       "tt": "яңарта",
+       "en": "renews, updates"
+      },
+      {
+       "tt": "ватыла",
+       "en": "gets broken"
+      },
+      {
+       "tt": "төзәтә",
+       "en": "repairs, corrects"
+      },
+      {
+       "tt": "кабыза",
+       "en": "switches on, lights"
+      },
+      {
+       "tt": "сүндерә",
+       "en": "switches off, puts out"
+      },
+      {
+       "tt": "тавышсыз",
+       "en": "silent"
+      },
+      {
+       "tt": "кулайлы",
+       "en": "handy"
+      },
+      {
+       "tt": "каты",
+       "en": "hard, solid"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Йоклар алдыннан телефонны сүндер.",
+       "en": "Switch off the phone before sleep."
+      },
+      {
+       "tt": "Колакчын белән татарча җыр тыңлыйм.",
+       "en": "I listen to a Tatar song with earphones."
+      },
+      {
+       "tt": "Телефонның хәтере тулган.",
+       "en": "The phone's memory is full."
+      }
+     ],
+     "rule": "The one that is there: -дагы/-дәге, -тагы/-тәге. Өстәлдәге телефон (the phone on the table), өйдәге китап (the book at home)."
+    },
+    {
+     "n": 6,
+     "tt": "Фән һәм техника",
+     "en": "Science and technology",
+     "words": [
+      {
+       "tt": "мәсьәлә",
+       "en": "problem, question"
+      },
+      {
+       "tt": "фән",
+       "en": "science"
+      },
+      {
+       "tt": "өчпочмак",
+       "en": "triangle; triangle pie"
+      },
+      {
+       "tt": "турыпочмак",
+       "en": "rectangle"
+      },
+      {
+       "tt": "бакыр",
+       "en": "copper"
+      },
+      {
+       "tt": "көч",
+       "en": "strength, power"
+      },
+      {
+       "tt": "җиңеләйтә",
+       "en": "makes easier"
+      },
+      {
+       "tt": "тизләтә",
+       "en": "speeds up"
+      },
+      {
+       "tt": "үзгәртә",
+       "en": "changes"
+      },
+      {
+       "tt": "куллана",
+       "en": "uses"
+      },
+      {
+       "tt": "сәбәп",
+       "en": "reason, cause"
+      },
+      {
+       "tt": "уйланма",
+       "en": "invention"
+      },
+      {
+       "tt": "икән",
+       "en": "it turns out, apparently"
+      },
+      {
+       "tt": "төймә",
+       "en": "button"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Галимнәр яңа дару уйлап тапкан.",
+       "en": "Scientists have invented a new medicine."
+      },
+      {
+       "tt": "Техника тормышны җиңеләйтә.",
+       "en": "Technology makes life easier."
+      },
+      {
+       "tt": "Математик мәсьәләне бергә чиштек.",
+       "en": "We solved the maths problem together."
+      }
+     ],
+     "rule": "Doing it to oneself: -н/-ын/-ен. Юа (washes) → юына (washes oneself), киендерә (dresses someone) → киенә (gets dressed), карый → карана (looks around)."
+    },
+    {
+     "n": 7,
+     "tt": "Мода",
+     "en": "Fashion",
+     "words": [
+      {
+       "tt": "зәвык",
+       "en": "taste"
+      },
+      {
+       "tt": "зәвыклы",
+       "en": "tasteful"
+      },
+      {
+       "tt": "эчке дөнья",
+       "en": "inner world"
+      },
+      {
+       "tt": "яшәү рәвеше",
+       "en": "way of life"
+      },
+      {
+       "tt": "тәртипле",
+       "en": "orderly, well-behaved"
+      },
+      {
+       "tt": "уңган",
+       "en": "hard-working, capable"
+      },
+      {
+       "tt": "чама белән",
+       "en": "in moderation"
+      },
+      {
+       "tt": "бизәнә",
+       "en": "adorns oneself"
+      },
+      {
+       "tt": "гүзәл",
+       "en": "beautiful"
+      },
+      {
+       "tt": "чагыла",
+       "en": "is reflected"
+      },
+      {
+       "tt": "мактый",
+       "en": "praises"
+      },
+      {
+       "tt": "тәнкыйть",
+       "en": "criticism"
+      },
+      {
+       "tt": "киенә",
+       "en": "gets dressed"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Матур киенү өчен күп акча кирәкми.",
+       "en": "You don't need much money to dress well."
+      },
+      {
+       "tt": "Эчке дөнья киемнән мөһимрәк.",
+       "en": "The inner world matters more than clothes."
+      },
+      {
+       "tt": "Әбием миңа зәвыклы күлмәк текте.",
+       "en": "My grandma sewed me a tasteful dress."
+      }
+     ],
+     "rule": "Let him, let her, let it: -сын/-сен. Булсын (let it be), килсен (let them come), бармасын (let them not go). Тәмле булсын! is \"may it be tasty\"."
+    },
+    {
+     "n": 8,
+     "tt": "Заманча дизайн",
+     "en": "Modern design",
+     "words": [
+      {
+       "tt": "бүлмә",
+       "en": "room"
+      },
+      {
+       "tt": "йокы бүлмәсе",
+       "en": "bedroom"
+      },
+      {
+       "tt": "аш бүлмәсе",
+       "en": "kitchen"
+      },
+      {
+       "tt": "кунак бүлмәсе",
+       "en": "living room"
+      },
+      {
+       "tt": "келәм",
+       "en": "carpet"
+      },
+      {
+       "tt": "кәнәфи",
+       "en": "sofa, armchair"
+      },
+      {
+       "tt": "суыткыч",
+       "en": "refrigerator"
+      },
+      {
+       "tt": "пыяла",
+       "en": "glass (material)"
+      },
+      {
+       "tt": "якты",
+       "en": "bright"
+      },
+      {
+       "tt": "иркен",
+       "en": "spacious"
+      },
+      {
+       "tt": "тукыма",
+       "en": "fabric"
+      },
+      {
+       "tt": "сакал",
+       "en": "beard"
+      },
+      {
+       "tt": "мыек",
+       "en": "moustache"
+      },
+      {
+       "tt": "урнаштыра",
+       "en": "places, arranges"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Йокы бүлмәсе якты һәм тыныч.",
+       "en": "The bedroom is bright and quiet."
+      },
+      {
+       "tt": "Идәндә кызыл келәм ята.",
+       "en": "A red carpet lies on the floor."
+      },
+      {
+       "tt": "Бу савыт пыяладан ясалган.",
+       "en": "This dish is made of glass."
+      }
+     ],
+     "rule": "Passive with н after л or a vowel: сала (builds, puts) → салына (is built), сайлый → сайлана (is chosen), ала → алына (is taken)."
+    },
+    {
+     "n": 9,
+     "tt": "Гаиләм зур",
+     "en": "My family is large",
+     "words": [
+      {
+       "tt": "тату",
+       "en": "living in harmony"
+      },
+      {
+       "tt": "бертуган",
+       "en": "full brother or sister"
+      },
+      {
+       "tt": "килен",
+       "en": "daughter-in-law, bride"
+      },
+      {
+       "tt": "кияү",
+       "en": "son-in-law, bridegroom"
+      },
+      {
+       "tt": "җиңги",
+       "en": "older brother's wife"
+      },
+      {
+       "tt": "җизни",
+       "en": "older sister's husband"
+      },
+      {
+       "tt": "өйләнә",
+       "en": "marries (a man does)"
+      },
+      {
+       "tt": "кияүгә чыга",
+       "en": "marries (a woman does)"
+      },
+      {
+       "tt": "туй",
+       "en": "wedding"
+      },
+      {
+       "tt": "шәҗәрә",
+       "en": "family tree"
+      },
+      {
+       "tt": "охшый",
+       "en": "resembles"
+      },
+      {
+       "tt": "ир",
+       "en": "man, husband"
+      },
+      {
+       "tt": "хатын",
+       "en": "woman, wife"
+      },
+      {
+       "tt": "туган-тумача",
+       "en": "relatives"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Безнең гаилә зур һәм тату.",
+       "en": "Our family is large and lives in harmony."
+      },
+      {
+       "tt": "Мин бабайга охшаганмын.",
+       "en": "I take after my grandfather."
+      },
+      {
+       "tt": "Шәҗәрәне буыннан буынга саклыйлар.",
+       "en": "The family tree is kept from generation to generation."
+      }
+     ],
+     "rule": "Two verbs for marrying: a man өйләнә (takes a home), a woman кияүгә чыга (goes out to a bridegroom). Kin words depend on age: абый is older brother or uncle, эне is younger brother."
+    },
+    {
+     "n": 10,
+     "tt": "Тәмле булсын!",
+     "en": "Enjoy your meal!",
+     "words": [
+      {
+       "tt": "тук",
+       "en": "full, not hungry"
+      },
+      {
+       "tt": "ач",
+       "en": "hungry"
+      },
+      {
+       "tt": "тамагым тук",
+       "en": "I am full"
+      },
+      {
+       "tt": "телем",
+       "en": "slice"
+      },
+      {
+       "tt": "кисәк",
+       "en": "piece"
+      },
+      {
+       "tt": "сарымсак",
+       "en": "garlic"
+      },
+      {
+       "tt": "май",
+       "en": "butter, oil; May"
+      },
+      {
+       "tt": "ипи",
+       "en": "bread"
+      },
+      {
+       "tt": "төче",
+       "en": "unsalted, fresh (water, bread)"
+      },
+      {
+       "tt": "әче",
+       "en": "sour, bitter, hot"
+      },
+      {
+       "tt": "тозлы",
+       "en": "salty"
+      },
+      {
+       "tt": "баллы",
+       "en": "sweet, honeyed"
+      },
+      {
+       "tt": "туклану",
+       "en": "nutrition"
+      },
+      {
+       "tt": "авыз итә",
+       "en": "tastes a little"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Рәхмәт, тамагым тук.",
+       "en": "Thank you, I am full."
+      },
+      {
+       "tt": "Бер телем ипигә май яктым.",
+       "en": "I spread butter on a slice of bread."
+      },
+      {
+       "tt": "Авыз итегез, бәлеш бик тәмле!",
+       "en": "Have a taste, the pie is delicious!"
+      }
+     ],
+     "situations": [
+      {
+       "en": "The host offers a third helping and you have eaten enough.",
+       "tt": "Рәхмәт, тамагым тук."
+      },
+      {
+       "en": "You put your home-made pie in front of the guests.",
+       "tt": "Авыз итегез!"
+      }
+     ],
+     "rule": "Counting with a measure word: бер телем ипи (a slice of bread), бер кисәк бәлеш (a piece of pie), бер баш суган (one onion, \"a head\"). No ending is needed on the second noun."
+    },
+    {
+     "n": 11,
+     "tt": "Сәламәтлек",
+     "en": "Health",
+     "words": [
+      {
+       "tt": "авыру",
+       "en": "illness; ill person"
+      },
+      {
+       "tt": "чир",
+       "en": "illness"
+      },
+      {
+       "tt": "йөрәк",
+       "en": "heart"
+      },
+      {
+       "tt": "үпкә",
+       "en": "lung"
+      },
+      {
+       "tt": "бавыр",
+       "en": "liver"
+      },
+      {
+       "tt": "сөяк",
+       "en": "bone"
+      },
+      {
+       "tt": "кан",
+       "en": "blood"
+      },
+      {
+       "tt": "томау",
+       "en": "runny nose, cold"
+      },
+      {
+       "tt": "йогышлы",
+       "en": "infectious"
+      },
+      {
+       "tt": "дәва",
+       "en": "cure, remedy"
+      },
+      {
+       "tt": "билге",
+       "en": "sign, mark"
+      },
+      {
+       "tt": "баш мие",
+       "en": "brain"
+      },
+      {
+       "tt": "саф",
+       "en": "pure, clean"
+      },
+      {
+       "tt": "тән",
+       "en": "body"
+      },
+      {
+       "tt": "җан",
+       "en": "soul"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Саф һава — үзе дәва.",
+       "en": "Fresh air is itself a cure."
+      },
+      {
+       "tt": "Йөрәк көне-төне эшли.",
+       "en": "The heart works day and night."
+      },
+      {
+       "tt": "Кулларны еш юарга кирәк.",
+       "en": "Hands should be washed often."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your teacher is ill. You send a message.",
+       "tt": "Тизрәк савыгыгыз!"
+      }
+     ],
+     "rule": "\"Which does\": the present form + торган before a noun. Йога торган авыру (an illness that spreads), дәвалый торган үлән (a herb that heals)."
+    },
+    {
+     "n": 12,
+     "tt": "Киләчәк",
+     "en": "The future",
+     "words": [
+      {
+       "tt": "киләчәк буын",
+       "en": "future generation"
+      },
+      {
+       "tt": "фараз",
+       "en": "guess, forecast"
+      },
+      {
+       "tt": "көтә",
+       "en": "waits; tends"
+      },
+      {
+       "tt": "барлыкка килә",
+       "en": "comes into being"
+      },
+      {
+       "tt": "юкка чыга",
+       "en": "disappears"
+      },
+      {
+       "tt": "үзгәрә",
+       "en": "changes (by itself)"
+      },
+      {
+       "tt": "мәгариф",
+       "en": "education system"
+      },
+      {
+       "tt": "авыл хуҗалыгы",
+       "en": "farming, agriculture"
+      },
+      {
+       "tt": "хезмәт",
+       "en": "labour, work, service"
+      },
+      {
+       "tt": "өмет",
+       "en": "hope"
+      },
+      {
+       "tt": "өметләнә",
+       "en": "hopes"
+      },
+      {
+       "tt": "башкара",
+       "en": "carries out, performs"
+      },
+      {
+       "tt": "яхшырта",
+       "en": "improves"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Киләчәккә өмет белән карыйм.",
+       "en": "I look to the future with hope."
+      },
+      {
+       "tt": "Кайбер һөнәрләр юкка чыгачак.",
+       "en": "Some professions will disappear."
+      },
+      {
+       "tt": "Тынычлык булса, киләчәк якты булыр.",
+       "en": "If there is peace, the future will be bright."
+      }
+     ],
+     "rule": "Time words with башы, уртасы, ахыры: җәй башында (at the start of summer), ел уртасында (in the middle of the year), атна ахырында (at the end of the week)."
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "title": "Module 9",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Теләкләрем-хыялларым",
+     "en": "My wishes and dreams",
+     "words": [
+      {
+       "tt": "теләк",
+       "en": "wish"
+      },
+      {
+       "tt": "хыял",
+       "en": "dream"
+      },
+      {
+       "tt": "чынга аша",
+       "en": "comes true"
+      },
+      {
+       "tt": "тормышка ашыра",
+       "en": "makes real, carries out"
+      },
+      {
+       "tt": "сабырлык",
+       "en": "patience"
+      },
+      {
+       "tt": "илһам",
+       "en": "inspiration"
+      },
+      {
+       "tt": "илһамландыра",
+       "en": "inspires"
+      },
+      {
+       "tt": "мөмкин",
+       "en": "possible"
+      },
+      {
+       "tt": "ышана",
+       "en": "believes"
+      },
+      {
+       "tt": "иминлек",
+       "en": "safety, well-being"
+      },
+      {
+       "tt": "теләктәшлек",
+       "en": "sympathy, solidarity"
+      },
+      {
+       "tt": "яшьтәш",
+       "en": "person of the same age"
+      },
+      {
+       "tt": "кабул итә",
+       "en": "accepts, receives"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Хыялларың чынга ашсын!",
+       "en": "May your dreams come true!"
+      },
+      {
+       "tt": "Сабырлык белән барысына да ирешеп була.",
+       "en": "With patience everything can be reached."
+      },
+      {
+       "tt": "Табигать мине илһамландыра.",
+       "en": "Nature inspires me."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend tells you what they hope for. You wish them well.",
+       "tt": "Хыялларың чынга ашсын!"
+      }
+     ],
+     "rule": "Wish for someone: name + -сын/-сен on the verb. Юлың уң булсын! (may your road be lucky), бәхетең артсын! (may your happiness grow)."
+    },
+    {
+     "n": 2,
+     "tt": "Татарлар Россиядә һәм дөньяда",
+     "en": "Tatars in Russia and in the world",
+     "words": [
+      {
+       "tt": "милләттәш",
+       "en": "person of the same nation"
+      },
+      {
+       "tt": "бөтендөнья",
+       "en": "worldwide"
+      },
+      {
+       "tt": "берләшә",
+       "en": "unites"
+      },
+      {
+       "tt": "саклап кала",
+       "en": "preserves"
+      },
+      {
+       "tt": "тарала",
+       "en": "spreads, scatters"
+      },
+      {
+       "tt": "күпсанлы",
+       "en": "numerous"
+      },
+      {
+       "tt": "аралаша",
+       "en": "keeps in touch, socialises"
+      },
+      {
+       "tt": "хөрмәт",
+       "en": "respect"
+      },
+      {
+       "tt": "туган тел",
+       "en": "mother tongue"
+      },
+      {
+       "tt": "мәртәбә",
+       "en": "honour; time (once, twice)"
+      },
+      {
+       "tt": "хәбәрләшә",
+       "en": "keeps in contact"
+      },
+      {
+       "tt": "катнаша",
+       "en": "takes part"
+      },
+      {
+       "tt": "зурлый",
+       "en": "honours, celebrates"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Татарлар дөньяның күп илләрендә яши.",
+       "en": "Tatars live in many countries of the world."
+      },
+      {
+       "tt": "Туган телне саклап калу мөһим.",
+       "en": "It is important to preserve the mother tongue."
+      },
+      {
+       "tt": "Без туганнар белән еш хәбәрләшәбез.",
+       "en": "We are often in contact with our relatives."
+      }
+     ],
+     "rule": "Fellow: -таш/-тәш, -даш/-дәш means someone who shares it. Сыйныф → сыйныфташ (classmate), милләт → милләттәш (of the same nation), юл → юлдаш (fellow traveller)."
+    },
+    {
+     "n": 3,
+     "tt": "Бөек ачышлар",
+     "en": "Great discoveries",
+     "words": [
+      {
+       "tt": "уйлап таба",
+       "en": "invents"
+      },
+      {
+       "tt": "ача",
+       "en": "opens; discovers"
+      },
+      {
+       "tt": "күзәнәк",
+       "en": "cell (biology)"
+      },
+      {
+       "tt": "күзлек",
+       "en": "glasses"
+      },
+      {
+       "tt": "тавыш яздыру",
+       "en": "sound recording"
+      },
+      {
+       "tt": "мәшһүр",
+       "en": "famous"
+      },
+      {
+       "tt": "төзелеш",
+       "en": "structure; construction"
+      },
+      {
+       "tt": "ысул",
+       "en": "method, way"
+      },
+      {
+       "tt": "корал",
+       "en": "tool; weapon"
+      },
+      {
+       "tt": "кирәксез",
+       "en": "unnecessary"
+      },
+      {
+       "tt": "һәлакәт",
+       "en": "disaster, accident"
+      },
+      {
+       "tt": "өлеш",
+       "en": "part, share"
+      },
+      {
+       "tt": "гыйлем",
+       "en": "knowledge, learning"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Микроскоп күзгә күренмәгән дөньяны ачты.",
+       "en": "The microscope opened up a world the eye cannot see."
+      },
+      {
+       "tt": "Китап бастыру ысулын кем уйлап тапкан?",
+       "en": "Who invented the way of printing books?"
+      },
+      {
+       "tt": "Галимнәр фәнгә зур өлеш керткән.",
+       "en": "Scholars have made a great contribution to science."
+      }
+     ],
+     "rule": "Like, -shaped: сыман. Шар сыман (like a ball), яшен сыман тиз (fast as lightning). Кебек works the same way: кош кебек (like a bird)."
+    },
+    {
+     "n": 4,
+     "tt": "Экология",
+     "en": "Ecology",
+     "words": [
+      {
+       "tt": "әйләнә-тирә мохит",
+       "en": "the environment around us"
+      },
+      {
+       "tt": "чүп",
+       "en": "rubbish"
+      },
+      {
+       "tt": "чүп аера",
+       "en": "sorts rubbish"
+      },
+      {
+       "tt": "җир тетрәү",
+       "en": "earthquake"
+      },
+      {
+       "tt": "су басу",
+       "en": "flood"
+      },
+      {
+       "tt": "корылык",
+       "en": "drought"
+      },
+      {
+       "tt": "янартау",
+       "en": "volcano"
+      },
+      {
+       "tt": "киметә",
+       "en": "reduces"
+      },
+      {
+       "tt": "яңадан",
+       "en": "again, anew"
+      },
+      {
+       "tt": "эшкәртә",
+       "en": "processes, recycles"
+      },
+      {
+       "tt": "әрәм итә",
+       "en": "wastes"
+      },
+      {
+       "tt": "түгелә",
+       "en": "spills"
+      },
+      {
+       "tt": "агач утырта",
+       "en": "plants a tree"
+      },
+      {
+       "tt": "пычрата",
+       "en": "pollutes"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Суны әрәм итмә!",
+       "en": "Don't waste water!"
+      },
+      {
+       "tt": "Яз көне без агач утыртабыз.",
+       "en": "In spring we plant trees."
+      },
+      {
+       "tt": "Иске кәгазьне яңадан эшкәртәләр.",
+       "en": "Old paper is recycled."
+      }
+     ],
+     "rule": "Thinking words that open a sentence: минемчә (in my view), бәлки (perhaps), әлбәттә (of course), кыскасы (in short), гомумән (in general)."
+    },
+    {
+     "n": 5,
+     "tt": "Стресс булса, нишләргә?",
+     "en": "What to do under stress?",
+     "words": [
+      {
+       "tt": "борчыла",
+       "en": "worries"
+      },
+      {
+       "tt": "елмая",
+       "en": "smiles"
+      },
+      {
+       "tt": "елый",
+       "en": "cries"
+      },
+      {
+       "tt": "кайгы",
+       "en": "grief"
+      },
+      {
+       "tt": "кайгырта",
+       "en": "takes care of"
+      },
+      {
+       "tt": "йокы туйдыра",
+       "en": "gets enough sleep"
+      },
+      {
+       "tt": "тыныч",
+       "en": "calm"
+      },
+      {
+       "tt": "тынычлана",
+       "en": "calms down"
+      },
+      {
+       "tt": "ирешү",
+       "en": "achieving"
+      },
+      {
+       "tt": "ирәнә",
+       "en": "is too lazy to"
+      },
+      {
+       "tt": "кичектерә",
+       "en": "puts off"
+      },
+      {
+       "tt": "үпкәли",
+       "en": "takes offence"
+      },
+      {
+       "tt": "сөендерә",
+       "en": "makes happy"
+      },
+      {
+       "tt": "авырлык",
+       "en": "weight; difficulty"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Борчылсаң, саф һавага чык.",
+       "en": "If you are worried, go out into the fresh air."
+      },
+      {
+       "tt": "Елмаю кәефне күтәрә.",
+       "en": "A smile lifts the mood."
+      },
+      {
+       "tt": "Тирән сула һәм тынычлан.",
+       "en": "Breathe deeply and calm down."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend is afraid of tomorrow's test.",
+       "tt": "Борчылма, барысы да яхшы булыр."
+      },
+      {
+       "en": "Someone close to you is crying.",
+       "tt": "Тынычлан, мин синең белән."
+      }
+     ],
+     "rule": "Or else: югыйсә. Иртә ят, югыйсә арырсың (go to bed early, or else you will be tired). Димәк (so, that means) draws the conclusion."
+    },
+    {
+     "n": 6,
+     "tt": "Россия милләтләре",
+     "en": "The peoples of Russia",
+     "words": [
+      {
+       "tt": "җирле",
+       "en": "local, native"
+      },
+      {
+       "tt": "аз санлы",
+       "en": "small in number"
+      },
+      {
+       "tt": "халык санын алу",
+       "en": "census"
+      },
+      {
+       "tt": "вәкил",
+       "en": "representative"
+      },
+      {
+       "tt": "тарихи ватан",
+       "en": "historical homeland"
+      },
+      {
+       "tt": "тәшкил итә",
+       "en": "makes up, constitutes"
+      },
+      {
+       "tt": "йола",
+       "en": "rite, custom"
+      },
+      {
+       "tt": "дус-тату",
+       "en": "in friendship and harmony"
+      },
+      {
+       "tt": "ризык",
+       "en": "food"
+      },
+      {
+       "tt": "алтай",
+       "en": "Altai"
+      },
+      {
+       "tt": "хакас",
+       "en": "Khakas"
+      },
+      {
+       "tt": "әрмән",
+       "en": "Armenian"
+      },
+      {
+       "tt": "грузин",
+       "en": "Georgian"
+      },
+      {
+       "tt": "казакъ",
+       "en": "Kazakh"
+      },
+      {
+       "tt": "үзбәк",
+       "en": "Uzbek"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Безнең урамда төрле милләт кешеләре дус-тату яши.",
+       "en": "On our street people of different nations live in harmony."
+      },
+      {
+       "tt": "Һәр халыкның үз йоласы бар.",
+       "en": "Every people has its own customs."
+      },
+      {
+       "tt": "Күршебез үзбәк пылавы пешерде.",
+       "en": "Our neighbour cooked Uzbek pilaf."
+      }
+     ],
+     "rule": "Therefore: шуңа күрә (that is why), шулай итеп (in this way), шул сәбәпле (for that reason). Яңгыр яуды, шуңа күрә өйдә калдык."
+    },
+    {
+     "n": 7,
+     "tt": "Сәяхәт итәбез",
+     "en": "We travel",
+     "words": [
+      {
+       "tt": "сәфәр",
+       "en": "trip"
+      },
+      {
+       "tt": "эш сәфәре",
+       "en": "business trip"
+      },
+      {
+       "tt": "дөнья тирәли",
+       "en": "round the world"
+      },
+      {
+       "tt": "дини",
+       "en": "religious"
+      },
+      {
+       "tt": "авыл туризмы",
+       "en": "village tourism"
+      },
+      {
+       "tt": "манзара",
+       "en": "view, scenery"
+      },
+      {
+       "tt": "кыргый",
+       "en": "wild"
+      },
+      {
+       "tt": "диңгез яры",
+       "en": "seashore"
+      },
+      {
+       "tt": "биектән",
+       "en": "from on high"
+      },
+      {
+       "tt": "аркан",
+       "en": "rope"
+      },
+      {
+       "tt": "иминият",
+       "en": "insurance"
+      },
+      {
+       "tt": "югалу",
+       "en": "getting lost"
+      },
+      {
+       "tt": "истә калган",
+       "en": "remembered, memorable"
+      },
+      {
+       "tt": "сак бул",
+       "en": "be careful"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Таудан искиткеч манзара ачыла.",
+       "en": "A wonderful view opens from the mountain."
+      },
+      {
+       "tt": "Диңгез ярында кояш баеганын карадык.",
+       "en": "On the seashore we watched the sun set."
+      },
+      {
+       "tt": "Сәяхәттә сак бул!",
+       "en": "Be careful on the journey!"
+      }
+     ],
+     "rule": "While, when: -ганда/-гәндә. Барганда (while going), кайтканда (on the way back), укыганда (while reading)."
+    },
+    {
+     "n": 8,
+     "tt": "Танылган татарлар",
+     "en": "Well-known Tatars",
+     "words": [
+      {
+       "tt": "дөньякүләм",
+       "en": "worldwide, on a world scale"
+      },
+      {
+       "tt": "атказанган",
+       "en": "honoured, distinguished (title)"
+      },
+      {
+       "tt": "нигез салучы",
+       "en": "founder"
+      },
+      {
+       "tt": "сынлы сәнгать",
+       "en": "visual art"
+      },
+      {
+       "tt": "сәясәтче",
+       "en": "politician"
+      },
+      {
+       "tt": "җәмәгать эшлеклесе",
+       "en": "public figure"
+      },
+      {
+       "tt": "сынчы",
+       "en": "sculptor"
+      },
+      {
+       "tt": "хәйрия",
+       "en": "charity"
+      },
+      {
+       "tt": "иҗат",
+       "en": "creative work"
+      },
+      {
+       "tt": "чыгыш ясый",
+       "en": "performs, gives a speech"
+      },
+      {
+       "tt": "бүләкләнә",
+       "en": "is awarded"
+      },
+      {
+       "tt": "үсеп килә",
+       "en": "is growing up"
+      },
+      {
+       "tt": "таныла",
+       "en": "becomes known"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Габдулла Тукай — татар халкының яраткан шагыйре.",
+       "en": "Ğabdulla Tuqay is the beloved poet of the Tatar people."
+      },
+      {
+       "tt": "Рәссам үз иҗатын туган ягына багышлаган.",
+       "en": "The artist dedicated the work to their native land."
+      },
+      {
+       "tt": "Хәйрия концертында күп кеше катнашты.",
+       "en": "Many people took part in the charity concert."
+      }
+     ],
+     "rule": "Having done: -гач marks what came first, -ганчы what comes before. Укып бетергәч (after finishing reading), яңгыр яуганчы (before it rains)."
+    },
+    {
+     "n": 9,
+     "tt": "Өем",
+     "en": "My home",
+     "words": [
+      {
+       "tt": "түбә",
+       "en": "roof"
+      },
+      {
+       "tt": "нигез",
+       "en": "foundation"
+      },
+      {
+       "tt": "тәрәзә",
+       "en": "window"
+      },
+      {
+       "tt": "ишек",
+       "en": "door"
+      },
+      {
+       "tt": "почмак",
+       "en": "corner"
+      },
+      {
+       "tt": "баскыч",
+       "en": "stairs, ladder"
+      },
+      {
+       "tt": "хосусый йорт",
+       "en": "private house"
+      },
+      {
+       "tt": "фатир",
+       "en": "flat"
+      },
+      {
+       "tt": "агач өй",
+       "en": "wooden house"
+      },
+      {
+       "tt": "балчык",
+       "en": "clay"
+      },
+      {
+       "tt": "тәгәрмәчле өй",
+       "en": "house on wheels"
+      },
+      {
+       "tt": "ныклы",
+       "en": "solid, sturdy"
+      },
+      {
+       "tt": "сала",
+       "en": "builds; puts"
+      },
+      {
+       "tt": "урын-җир",
+       "en": "bedding"
+      },
+      {
+       "tt": "мич",
+       "en": "stove, oven"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бабам бу өйне үз куллары белән салган.",
+       "en": "My grandfather built this house with his own hands."
+      },
+      {
+       "tt": "Тәрәзәдән урман күренә.",
+       "en": "The forest can be seen from the window."
+      },
+      {
+       "tt": "Өйнең түбәсе яшел, ишеге зәңгәр.",
+       "en": "The house has a green roof and a blue door."
+      }
+     ],
+     "rule": "Its door, its roof: parts belong to the house. Өйнең ишеге (the door of the house), бүлмәнең почмагы (the corner of the room). Почмак → почмагы, ишек → ишеге: к softens to г."
+    },
+    {
+     "n": 10,
+     "tt": "Мин нинди?",
+     "en": "What am I like?",
+     "words": [
+      {
+       "tt": "кичереш",
+       "en": "feeling, experience"
+      },
+      {
+       "tt": "ишарә",
+       "en": "gesture, sign"
+      },
+      {
+       "tt": "йөз",
+       "en": "face; hundred"
+      },
+      {
+       "tt": "тән теле",
+       "en": "body language"
+      },
+      {
+       "tt": "гамәл",
+       "en": "deed, action"
+      },
+      {
+       "tt": "идарә итә",
+       "en": "manages, controls"
+      },
+      {
+       "tt": "бәхәсләшә",
+       "en": "argues"
+      },
+      {
+       "tt": "уртак",
+       "en": "shared, common"
+      },
+      {
+       "tt": "капма-каршы",
+       "en": "opposite"
+      },
+      {
+       "tt": "үзгәреш",
+       "en": "change"
+      },
+      {
+       "tt": "ашыга",
+       "en": "hurries"
+      },
+      {
+       "tt": "вазгыять",
+       "en": "situation"
+      },
+      {
+       "tt": "чагыштыра",
+       "en": "compares"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Йөзе елмая, ләкин күзләре моңсу.",
+       "en": "The face is smiling but the eyes are sad."
+      },
+      {
+       "tt": "Без бәхәсләштек, аннан уртак фикер таптык.",
+       "en": "We argued, then found common ground."
+      },
+      {
+       "tt": "Сүз түгел, гамәл мөһим.",
+       "en": "Not words but deeds matter."
+      }
+     ],
+     "rule": "Even though: -са да/-сә дә. Арысам да эшлим (even though I am tired, I work); шулай да (even so) and шуңа карамастан (in spite of that) join two sentences."
+    },
+    {
+     "n": 11,
+     "tt": "Дуслар белән аралашам",
+     "en": "Spending time with friends",
+     "words": [
+      {
+       "tt": "дуслаша",
+       "en": "becomes friends"
+      },
+      {
+       "tt": "чын дус",
+       "en": "true friend"
+      },
+      {
+       "tt": "сер саклый",
+       "en": "keeps a secret"
+      },
+      {
+       "tt": "кайгы уртаклаша",
+       "en": "shares sorrow"
+      },
+      {
+       "tt": "тәнкыйтьли",
+       "en": "criticises"
+      },
+      {
+       "tt": "ярдәмчел",
+       "en": "helpful"
+      },
+      {
+       "tt": "гаепле",
+       "en": "guilty, at fault"
+      },
+      {
+       "tt": "гафу үтенә",
+       "en": "apologises"
+      },
+      {
+       "tt": "тыңлый белә",
+       "en": "is a good listener"
+      },
+      {
+       "tt": "кадерен белә",
+       "en": "values"
+      },
+      {
+       "tt": "мөстәкыйль",
+       "en": "independent"
+      },
+      {
+       "tt": "күрешә",
+       "en": "meets; shakes hands"
+      },
+      {
+       "tt": "сагына",
+       "en": "misses, longs for"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Чын дус авыр вакытта беленә.",
+       "en": "A true friend is known in hard times."
+      },
+      {
+       "tt": "Гаепле булсаң, гафу үтен.",
+       "en": "If you are at fault, apologise."
+      },
+      {
+       "tt": "Мин дустымны бик сагындым.",
+       "en": "I have missed my friend very much."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You see your friend again after a long summer.",
+       "tt": "Мин сине сагындым!"
+      },
+      {
+       "en": "You broke your friend's cup.",
+       "tt": "Гафу ит, мин гаепле."
+      }
+     ],
+     "rule": "Said that: direct words with дип. \"Киләм\", — дип әйтте (said \"I'm coming\"). For reported facts: килүен әйтте (said that he was coming)."
+    },
+    {
+     "n": 12,
+     "tt": "Эш",
+     "en": "Work",
+     "words": [
+      {
+       "tt": "эш хакы",
+       "en": "wages"
+      },
+      {
+       "tt": "эшкә урнаша",
+       "en": "gets a job"
+      },
+      {
+       "tt": "әңгәмә",
+       "en": "conversation, interview"
+      },
+      {
+       "tt": "оешма",
+       "en": "organisation"
+      },
+      {
+       "tt": "ширкәт",
+       "en": "company"
+      },
+      {
+       "tt": "җитәкче",
+       "en": "leader, manager"
+      },
+      {
+       "tt": "хезмәткәр",
+       "en": "employee"
+      },
+      {
+       "tt": "гариза",
+       "en": "application (written)"
+      },
+      {
+       "tt": "таныклык",
+       "en": "certificate, licence"
+      },
+      {
+       "tt": "эшсезлек",
+       "en": "unemployment"
+      },
+      {
+       "tt": "абруйлы",
+       "en": "respected, prestigious"
+      },
+      {
+       "tt": "шәхси вакыт",
+       "en": "personal time"
+      },
+      {
+       "tt": "рәсми",
+       "en": "official"
+      },
+      {
+       "tt": "остаз",
+       "en": "mentor, teacher"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Иртәгә эш турында әңгәмәм бар.",
+       "en": "Tomorrow I have a job interview."
+      },
+      {
+       "tt": "Җитәкче хезмәткәрләрне игътибар белән тыңлый.",
+       "en": "The manager listens to the staff carefully."
+      },
+      {
+       "tt": "Остазым миңа күп нәрсә өйрәтте.",
+       "en": "My mentor taught me a great deal."
+      }
+     ],
+     "rule": "Working as: булып. Табиб булып эшли (works as a doctor), остаз булып калды (remained a mentor)."
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "title": "Module 10.1",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Яңа уку елы",
+     "en": "A new school year",
+     "words": [
+      {
+       "tt": "уку елы",
+       "en": "school year"
+      },
+      {
+       "tt": "уңыш",
+       "en": "success; harvest"
+      },
+      {
+       "tt": "дулкынлана",
+       "en": "is excited, nervous"
+      },
+      {
+       "tt": "горурлана",
+       "en": "is proud"
+      },
+      {
+       "tt": "чыгарылыш",
+       "en": "graduation; issue"
+      },
+      {
+       "tt": "таләп",
+       "en": "demand, requirement"
+      },
+      {
+       "tt": "билгеләмә",
+       "en": "definition"
+      },
+      {
+       "tt": "фикер",
+       "en": "thought, opinion"
+      },
+      {
+       "tt": "югары уку йорты",
+       "en": "university, higher school"
+      },
+      {
+       "tt": "белгеч",
+       "en": "specialist"
+      },
+      {
+       "tt": "шаулый",
+       "en": "makes noise"
+      },
+      {
+       "tt": "комачаулый",
+       "en": "disturbs, hinders"
+      },
+      {
+       "tt": "теләр-теләмәс",
+       "en": "reluctantly"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Яңа уку елында сиңа уңышлар телим!",
+       "en": "I wish you success in the new school year!"
+      },
+      {
+       "tt": "Беренче көнне мин бик дулкынландым.",
+       "en": "I was very nervous on the first day."
+      },
+      {
+       "tt": "Әти-әнием минем белән горурлана.",
+       "en": "My parents are proud of me."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend begins at a new school tomorrow.",
+       "tt": "Уңышлар телим!"
+      }
+     ],
+     "rule": "How someone does it: the -п form answers \"how?\". Шатланып каршы ала (welcomes gladly), дулкынланып сөйли (speaks nervously), ашыгып китә (leaves in a hurry)."
+    },
+    {
+     "n": 2,
+     "tt": "Шәхси сыйфатлар. Яшәү стиле",
+     "en": "Personal qualities and lifestyle",
+     "words": [
+      {
+       "tt": "сыйфат",
+       "en": "quality"
+      },
+      {
+       "tt": "аралашучан",
+       "en": "sociable"
+      },
+      {
+       "tt": "җаваплы",
+       "en": "responsible"
+      },
+      {
+       "tt": "игелекле",
+       "en": "kind, good-hearted"
+      },
+      {
+       "tt": "тынгысыз",
+       "en": "restless"
+      },
+      {
+       "tt": "тыйнак",
+       "en": "modest"
+      },
+      {
+       "tt": "юмарт",
+       "en": "generous"
+      },
+      {
+       "tt": "үҗәт",
+       "en": "stubborn, persistent"
+      },
+      {
+       "tt": "ихтыяр көче",
+       "en": "willpower"
+      },
+      {
+       "tt": "чик",
+       "en": "border, limit"
+      },
+      {
+       "tt": "ирек",
+       "en": "freedom"
+      },
+      {
+       "tt": "әдәпле",
+       "en": "polite, well-mannered"
+      },
+      {
+       "tt": "тәвәккәл",
+       "en": "daring, resolute"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Тыйнак кеше үзен мактамый.",
+       "en": "A modest person does not praise themselves."
+      },
+      {
+       "tt": "Һәркемнең шәхси чикләре бар.",
+       "en": "Everyone has personal limits."
+      },
+      {
+       "tt": "Әдәпле итеп \"юк\" дип әйтергә була.",
+       "en": "It is possible to say \"no\" politely."
+      }
+     ],
+     "rule": "Tending to: -чан/-чән makes a quality from a verb or noun. Аралашу → аралашучан (sociable), эш → эшчән (hard-working), уй → уйчан (thoughtful)."
+    },
+    {
+     "n": 3,
+     "tt": "Әйләнә-тирә дөнья",
+     "en": "The world around us",
+     "words": [
+      {
+       "tt": "сизү",
+       "en": "sense, feeling"
+      },
+      {
+       "tt": "күрү",
+       "en": "sight"
+      },
+      {
+       "tt": "ишетү",
+       "en": "hearing"
+      },
+      {
+       "tt": "ис",
+       "en": "smell"
+      },
+      {
+       "tt": "тәм",
+       "en": "taste"
+      },
+      {
+       "tt": "кагыла",
+       "en": "touches"
+      },
+      {
+       "tt": "төньяк",
+       "en": "north"
+      },
+      {
+       "tt": "көньяк",
+       "en": "south"
+      },
+      {
+       "tt": "көнчыгыш",
+       "en": "east"
+      },
+      {
+       "tt": "көнбатыш",
+       "en": "west"
+      },
+      {
+       "tt": "шарлавык",
+       "en": "waterfall"
+      },
+      {
+       "tt": "акчарлак",
+       "en": "seagull"
+      },
+      {
+       "tt": "кыяфәт",
+       "en": "appearance"
+      },
+      {
+       "tt": "үзенчәлек",
+       "en": "special feature"
+      },
+      {
+       "tt": "хуҗа",
+       "en": "host, owner"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Кояш көнчыгыштан чыга, көнбатышка бата.",
+       "en": "The sun rises in the east and sets in the west."
+      },
+      {
+       "tt": "Яңгырдан соң җир исе килә.",
+       "en": "After the rain there is a smell of earth."
+      },
+      {
+       "tt": "Шарлавык тавышы ерактан ишетелә.",
+       "en": "The sound of the waterfall is heard from afar."
+      }
+     ],
+     "rule": "Senses that come to you: ис килә (a smell comes), тавыш ишетелә (a sound is heard), тау күренә (a mountain is seen). The thing is the subject; you simply notice it."
+    },
+    {
+     "n": 4,
+     "tt": "Яңа трендлар",
+     "en": "New trends",
+     "words": [
+      {
+       "tt": "ясалма интеллект",
+       "en": "artificial intelligence"
+      },
+      {
+       "tt": "гамәли сәнгать",
+       "en": "applied art"
+      },
+      {
+       "tt": "чимал",
+       "en": "raw material"
+      },
+      {
+       "tt": "икенчел чимал",
+       "en": "recyclable material"
+      },
+      {
+       "tt": "бәйсезлек",
+       "en": "independence"
+      },
+      {
+       "tt": "чүлмәк",
+       "en": "clay pot"
+      },
+      {
+       "tt": "чигү",
+       "en": "embroidery"
+      },
+      {
+       "tt": "күн",
+       "en": "leather"
+      },
+      {
+       "tt": "осталык",
+       "en": "skill, mastery"
+      },
+      {
+       "tt": "кул эше",
+       "en": "handicraft"
+      },
+      {
+       "tt": "шаккатыргыч",
+       "en": "astonishing"
+      },
+      {
+       "tt": "тармак",
+       "en": "branch, field"
+      },
+      {
+       "tt": "чыганак",
+       "en": "source; spring"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Әбием чигү серләрен миңа өйрәтте.",
+       "en": "My grandmother taught me the secrets of embroidery."
+      },
+      {
+       "tt": "Чүлмәкне балчыктан ясыйлар.",
+       "en": "A clay pot is made from clay."
+      },
+      {
+       "tt": "Кул эшендә осталык һәм сабырлык кирәк.",
+       "en": "Handicraft needs skill and patience."
+      }
+     ],
+     "rule": "Instead of and more than: урынына (in place of), караганда (compared with). Пластик урынына пыяла (glass instead of plastic), кичәгегә караганда җылырак (warmer than yesterday)."
+    },
+    {
+     "n": 5,
+     "tt": "Сәламәт яшәү рәвеше",
+     "en": "A healthy way of life",
+     "words": [
+      {
+       "tt": "чыныгу",
+       "en": "toughening up (cold water, fresh air)"
+      },
+      {
+       "tt": "көн тәртибе",
+       "en": "daily routine"
+      },
+      {
+       "tt": "зарарлы",
+       "en": "harmful"
+      },
+      {
+       "tt": "хәрәкәт",
+       "en": "movement"
+      },
+      {
+       "tt": "ихтыяҗ",
+       "en": "need"
+      },
+      {
+       "tt": "даими",
+       "en": "constant, regular"
+      },
+      {
+       "tt": "орлык",
+       "en": "seed"
+      },
+      {
+       "tt": "җәмгыять",
+       "en": "society"
+      },
+      {
+       "tt": "мәҗбүри",
+       "en": "compulsory"
+      },
+      {
+       "tt": "лаеклы",
+       "en": "worthy"
+      },
+      {
+       "tt": "омтыла",
+       "en": "strives"
+      },
+      {
+       "tt": "аксым",
+       "en": "protein"
+      },
+      {
+       "tt": "бәрәкәт",
+       "en": "abundance, blessing"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Хәрәкәттә — бәрәкәт.",
+       "en": "In movement there is blessing."
+      },
+      {
+       "tt": "Даими йокы сәламәтлекне саклый.",
+       "en": "Regular sleep protects health."
+      },
+      {
+       "tt": "Кечкенә орлыктан зур агач үсә.",
+       "en": "From a small seed grows a big tree."
+      }
+     ],
+     "rule": "Give up something: -дан/-дән баш тарта. Шикәрдән баш тарттым (I gave up sugar). Care about: турында кайгырта (looks after)."
+    },
+    {
+     "n": 6,
+     "tt": "Кызыксынулар һәм мавыгулар",
+     "en": "Interests and hobbies",
+     "words": [
+      {
+       "tt": "мавыгу",
+       "en": "hobby, passion"
+      },
+      {
+       "tt": "мавыга",
+       "en": "is keen on"
+      },
+      {
+       "tt": "рәхәтлек",
+       "en": "pleasure, comfort"
+      },
+      {
+       "tt": "мизгел",
+       "en": "moment, instant"
+      },
+      {
+       "tt": "хис",
+       "en": "feeling"
+      },
+      {
+       "tt": "канат",
+       "en": "wing"
+      },
+      {
+       "tt": "җитез",
+       "en": "nimble, quick"
+      },
+      {
+       "tt": "үрмәли",
+       "en": "climbs, crawls"
+      },
+      {
+       "tt": "башваткыч",
+       "en": "puzzle"
+      },
+      {
+       "tt": "бакчачылык",
+       "en": "gardening"
+      },
+      {
+       "tt": "тоела",
+       "en": "seems, is felt"
+      },
+      {
+       "tt": "бәйли",
+       "en": "ties; knits"
+      },
+      {
+       "tt": "чүкеч",
+       "en": "hammer"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Апам бәйләү белән мавыга.",
+       "en": "My sister is keen on knitting."
+      },
+      {
+       "tt": "Бакчачылык миңа рәхәтлек бирә.",
+       "en": "Gardening gives me pleasure."
+      },
+      {
+       "tt": "Бу мизгел миңа төш кебек тоелды.",
+       "en": "This moment felt like a dream to me."
+      }
+     ],
+     "rule": "Keen on, busy with: белән. Мавыга, шөгыльләнә and кызыксына all take белән: шахмат белән мавыгам, спорт белән шөгыльләнәм, тарих белән кызыксынам."
+    },
+    {
+     "n": 7,
+     "tt": "Кичәге һәм бүгенге татарлар",
+     "en": "Tatars of yesterday and today",
+     "words": [
+      {
+       "tt": "кичәге",
+       "en": "yesterday's"
+      },
+      {
+       "tt": "бүгенге",
+       "en": "today's"
+      },
+      {
+       "tt": "ихтыяри",
+       "en": "voluntary"
+      },
+      {
+       "tt": "даирә",
+       "en": "circle, milieu"
+      },
+      {
+       "tt": "туплый",
+       "en": "gathers, collects"
+      },
+      {
+       "tt": "бастыра",
+       "en": "prints, publishes"
+      },
+      {
+       "tt": "мирас",
+       "en": "heritage"
+      },
+      {
+       "tt": "дәүләт",
+       "en": "state"
+      },
+      {
+       "tt": "каһарман",
+       "en": "hero"
+      },
+      {
+       "tt": "шул уңайдан",
+       "en": "on this occasion"
+      },
+      {
+       "tt": "хәлбуки",
+       "en": "although, whereas"
+      },
+      {
+       "tt": "чакыру",
+       "en": "invitation"
+      },
+      {
+       "tt": "өметле",
+       "en": "hopeful, promising"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Чакыруың өчен рәхмәт, килермен!",
+       "en": "Thank you for the invitation, I will come!"
+      },
+      {
+       "tt": "Халык җырлары — безнең мирас.",
+       "en": "Folk songs are our heritage."
+      },
+      {
+       "tt": "Бүгенге яшьләр туган телдә блог яза.",
+       "en": "Today's young people write blogs in their mother tongue."
+      }
+     ],
+     "situations": [
+      {
+       "en": "A friend asks you to come for tea on Saturday.",
+       "tt": "Чакыруың өчен рәхмәт, килермен!"
+      }
+     ],
+     "rule": "Feel like: буласы килә, ашыйсы килә. The wish comes to you: минем чәй эчәсем килә (I feel like drinking tea). With телим you decide: мин чәй эчәргә телим."
+    },
+    {
+     "n": 8,
+     "tt": "Бәйрәм итәбезме?",
+     "en": "Shall we celebrate?",
+     "words": [
+      {
+       "tt": "никах",
+       "en": "wedding ceremony, marriage"
+      },
+      {
+       "tt": "мәһәр",
+       "en": "mahr, bridal gift"
+      },
+      {
+       "tt": "исем кушу",
+       "en": "naming a baby"
+      },
+      {
+       "tt": "чыршы",
+       "en": "fir tree, New Year tree"
+      },
+      {
+       "tt": "көрәш",
+       "en": "wrestling"
+      },
+      {
+       "tt": "чабыш",
+       "en": "race"
+      },
+      {
+       "tt": "чөгендер",
+       "en": "beetroot"
+      },
+      {
+       "tt": "кишер",
+       "en": "carrot"
+      },
+      {
+       "tt": "шулпа",
+       "en": "broth"
+      },
+      {
+       "tt": "токмач",
+       "en": "noodles"
+      },
+      {
+       "tt": "мәҗлес",
+       "en": "gathering, feast"
+      },
+      {
+       "tt": "кайнар",
+       "en": "hot, boiling"
+      },
+      {
+       "tt": "котлый",
+       "en": "congratulates"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Сабантуйда көрәш һәм ат чабышы була.",
+       "en": "At Sabantuy there is wrestling and horse racing."
+      },
+      {
+       "tt": "Әбием токмачны үзе кисә.",
+       "en": "My grandmother cuts the noodles herself."
+      },
+      {
+       "tt": "Мәҗлес кайнар шулпа белән башланды.",
+       "en": "The feast began with hot broth."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend is one year older today.",
+       "tt": "Туган көнең белән!"
+      }
+     ],
+     "rule": "Which is held: the same торган form names a feast by what happens. Җәй көне уза торган бәйрәм (a holiday that takes place in summer)."
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "title": "Module 10.2",
+   "lessons": [
+    {
+     "n": 1,
+     "tt": "Гаилә хәлләре",
+     "en": "Family matters",
+     "words": [
+      {
+       "tt": "тугрылык",
+       "en": "faithfulness"
+      },
+      {
+       "tt": "кыйммәт",
+       "en": "value; expensive"
+      },
+      {
+       "tt": "тәрбияли",
+       "en": "brings up, educates"
+      },
+      {
+       "tt": "тәрбия",
+       "en": "upbringing"
+      },
+      {
+       "tt": "якыннар",
+       "en": "loved ones"
+      },
+      {
+       "tt": "өлкәннәр",
+       "en": "elders"
+      },
+      {
+       "tt": "кирәк-ярак",
+       "en": "necessary things"
+      },
+      {
+       "tt": "муен",
+       "en": "neck"
+      },
+      {
+       "tt": "кесә акчасы",
+       "en": "pocket money"
+      },
+      {
+       "tt": "үзара аңлашу",
+       "en": "mutual understanding"
+      },
+      {
+       "tt": "җыештыра",
+       "en": "tidies up"
+      },
+      {
+       "tt": "ныгыта",
+       "en": "strengthens"
+      },
+      {
+       "tt": "учак",
+       "en": "hearth, bonfire"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Гаилә учагы һәрвакыт җылы булсын.",
+       "en": "May the family hearth always be warm."
+      },
+      {
+       "tt": "Өлкәннәрне хөрмәт итәргә өйрәнәбез.",
+       "en": "We learn to respect our elders."
+      },
+      {
+       "tt": "Бергә ашау гаиләне ныгыта.",
+       "en": "Eating together strengthens a family."
+      }
+     ],
+     "rule": "Each other: бер-берсе with endings. Бер-беребезне яратабыз (we love each other), бер-берегезгә булышыгыз (help each other)."
+    },
+    {
+     "n": 2,
+     "tt": "Хисләрем һәм тойгыларым",
+     "en": "My feelings and emotions",
+     "words": [
+      {
+       "tt": "тойгы",
+       "en": "feeling, sensation"
+      },
+      {
+       "tt": "шатлык",
+       "en": "joy"
+      },
+      {
+       "tt": "ачу",
+       "en": "anger"
+      },
+      {
+       "tt": "үпкә",
+       "en": "lung; offence"
+      },
+      {
+       "tt": "ышаныч",
+       "en": "trust, confidence"
+      },
+      {
+       "tt": "уңай",
+       "en": "positive"
+      },
+      {
+       "tt": "тискәре",
+       "en": "negative"
+      },
+      {
+       "tt": "хурлык",
+       "en": "shame"
+      },
+      {
+       "tt": "моң",
+       "en": "melody, deep feeling"
+      },
+      {
+       "tt": "моңсу",
+       "en": "wistful, sad"
+      },
+      {
+       "tt": "болын",
+       "en": "meadow"
+      },
+      {
+       "tt": "кинәт",
+       "en": "suddenly"
+      },
+      {
+       "tt": "йомшара",
+       "en": "softens"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Шатлыкны бүлешсәң, ул арта.",
+       "en": "Joy grows when you share it."
+      },
+      {
+       "tt": "Җырны тыңлагач, күңелем йомшарды.",
+       "en": "After I listened to the song, my heart softened."
+      },
+      {
+       "tt": "Ачу килә һәм китә, дуслык кала.",
+       "en": "Anger comes and goes, friendship stays."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Your friend tells you some very good news.",
+       "tt": "Синең өчен шатмын!"
+      }
+     ],
+     "rule": "Not only but also: генә түгел ... да. Акыл белән генә түгел, йөрәк белән дә (not only with the mind but with the heart too)."
+    },
+    {
+     "n": 3,
+     "tt": "Төрледән төрле",
+     "en": "All kinds of things",
+     "words": [
+      {
+       "tt": "киресенчә",
+       "en": "on the contrary"
+      },
+      {
+       "tt": "һичшиксез",
+       "en": "without doubt"
+      },
+      {
+       "tt": "чынлап",
+       "en": "really"
+      },
+      {
+       "tt": "килешә",
+       "en": "agrees; suits"
+      },
+      {
+       "tt": "кире кага",
+       "en": "rejects"
+      },
+      {
+       "tt": "дөньяви",
+       "en": "secular, worldly"
+      },
+      {
+       "tt": "хәләл",
+       "en": "halal, permitted"
+      },
+      {
+       "tt": "канун",
+       "en": "law"
+      },
+      {
+       "tt": "ышану",
+       "en": "belief"
+      },
+      {
+       "tt": "тамчы",
+       "en": "drop"
+      },
+      {
+       "tt": "мөселман",
+       "en": "Muslim"
+      },
+      {
+       "tt": "руханилык",
+       "en": "spirituality"
+      },
+      {
+       "tt": "ияләшә",
+       "en": "gets used to"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Тамчы тама-тама таш тишә.",
+       "en": "Drop by drop, water wears through stone."
+      },
+      {
+       "tt": "Мин синең белән килешәм.",
+       "en": "I agree with you."
+      },
+      {
+       "tt": "Яңа шәһәргә тиз ияләштем.",
+       "en": "I quickly got used to the new city."
+      }
+     ],
+     "situations": [
+      {
+       "en": "Someone gives an opinion and you see it another way, politely.",
+       "tt": "Мин башкача уйлыйм."
+      }
+     ],
+     "rule": "Agree, disagree, wonder: килешәм (I agree), киресенчә (on the contrary), чынлапмы? (really?). Add -чә to say whose view it is: минемчә (I think), синеңчә (you think)."
+    },
+    {
+     "n": 4,
+     "tt": "Фәнни эзләнүләр",
+     "en": "Scientific research",
+     "words": [
+      {
+       "tt": "тәҗрибә",
+       "en": "experience, experiment"
+      },
+      {
+       "tt": "тәҗрибәханә",
+       "en": "laboratory"
+      },
+      {
+       "tt": "вазифа",
+       "en": "duty, post"
+      },
+      {
+       "tt": "йогынты",
+       "en": "influence"
+      },
+      {
+       "tt": "казаныш",
+       "en": "achievement"
+      },
+      {
+       "tt": "галәм",
+       "en": "universe"
+      },
+      {
+       "tt": "боҗра",
+       "en": "ring"
+      },
+      {
+       "tt": "тизлек",
+       "en": "speed"
+      },
+      {
+       "tt": "авырлык көче",
+       "en": "gravity"
+      },
+      {
+       "tt": "дәлил",
+       "en": "proof, evidence"
+      },
+      {
+       "tt": "дәлилли",
+       "en": "proves"
+      },
+      {
+       "tt": "сынау",
+       "en": "test, trial"
+      },
+      {
+       "tt": "фаразлый",
+       "en": "supposes, predicts"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бу тәҗрибә уңышлы үтте.",
+       "en": "This experiment went well."
+      },
+      {
+       "tt": "Галәмдә йолдызлар санап бетергесез.",
+       "en": "The stars in the universe cannot be counted."
+      },
+      {
+       "tt": "Галимгә дәлил кирәк, сүз генә җитми.",
+       "en": "A scientist needs proof, words alone are not enough."
+      }
+     ],
+     "rule": "By whom: тарафыннан. Галим тарафыннан ачылган йолдыз (a star discovered by a scientist). In everyday talk the active is simpler: галим ачкан йолдыз."
+    },
+    {
+     "n": 5,
+     "tt": "Сәнгать. Иҗат",
+     "en": "Art and creative work",
+     "words": [
+      {
+       "tt": "тамаша",
+       "en": "show, performance"
+      },
+      {
+       "tt": "тамашачы",
+       "en": "spectator"
+      },
+      {
+       "tt": "курчак театры",
+       "en": "puppet theatre"
+      },
+      {
+       "tt": "күргәзмә",
+       "en": "exhibition"
+      },
+      {
+       "tt": "сурәт",
+       "en": "image, picture"
+      },
+      {
+       "tt": "буяу",
+       "en": "paint"
+      },
+      {
+       "tt": "һәйкәл",
+       "en": "monument"
+      },
+      {
+       "tt": "әсәр",
+       "en": "work (of art, literature)"
+      },
+      {
+       "tt": "көй",
+       "en": "tune"
+      },
+      {
+       "tt": "сәхнә",
+       "en": "stage"
+      },
+      {
+       "tt": "алкышлый",
+       "en": "applauds"
+      },
+      {
+       "tt": "пәрдә",
+       "en": "curtain; act"
+      },
+      {
+       "tt": "аккош",
+       "en": "swan"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Пәрдә ачылды, тамаша башланды.",
+       "en": "The curtain opened and the show began."
+      },
+      {
+       "tt": "Тамашачылар озак алкышлады.",
+       "en": "The audience applauded for a long time."
+      },
+      {
+       "tt": "Бу көй мине балачакка кайтара.",
+       "en": "This tune takes me back to childhood."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You have two tickets for tomorrow's show and you ask a friend along.",
+       "tt": "Әйдә, театрга барабыз!"
+      }
+     ],
+     "rule": "The doer, again: -чы/-че. Тамаша → тамашачы (spectator), җыр → җырчы (singer), бию → биюче (dancer), язу → язучы (writer)."
+    },
+    {
+     "n": 6,
+     "tt": "Заманча һөнәрләр",
+     "en": "Modern professions",
+     "words": [
+      {
+       "tt": "һөнәр",
+       "en": "profession, craft"
+      },
+      {
+       "tt": "тимерче",
+       "en": "blacksmith"
+      },
+      {
+       "tt": "чүлмәкче",
+       "en": "potter"
+      },
+      {
+       "tt": "тәрҗемәче",
+       "en": "translator"
+      },
+      {
+       "tt": "тәрбияче",
+       "en": "kindergarten teacher, carer"
+      },
+      {
+       "tt": "тел белгече",
+       "en": "linguist"
+      },
+      {
+       "tt": "ялгыз",
+       "en": "alone, single"
+      },
+      {
+       "tt": "юнәлеш",
+       "en": "direction"
+      },
+      {
+       "tt": "адым",
+       "en": "step"
+      },
+      {
+       "tt": "ялгыша",
+       "en": "makes a mistake"
+      },
+      {
+       "tt": "мәшгуль",
+       "en": "busy"
+      },
+      {
+       "tt": "яллый",
+       "en": "hires"
+      },
+      {
+       "tt": "затлы",
+       "en": "noble, fine"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Тимерче кызган тимерне суга.",
+       "en": "The blacksmith strikes the red-hot iron."
+      },
+      {
+       "tt": "Тәрҗемәче ике телне дә яхшы белә.",
+       "en": "A translator knows both languages well."
+      },
+      {
+       "tt": "Зур юл беренче адымнан башлана.",
+       "en": "A long road begins with the first step."
+      }
+     ],
+     "rule": "Keep on doing: -а/-ә тора or бара. Яза тора (keeps writing for now), үсә бара (grows more and more), яхшыра бара (gets better and better)."
+    },
+    {
+     "n": 7,
+     "tt": "Кечкенә шәһәрләр. Авыллар",
+     "en": "Small towns and villages",
+     "words": [
+      {
+       "tt": "мәгарә",
+       "en": "cave"
+      },
+      {
+       "tt": "калкулык",
+       "en": "hill"
+      },
+      {
+       "tt": "кыя",
+       "en": "cliff, rock"
+      },
+      {
+       "tt": "тамыр",
+       "en": "root; vein"
+      },
+      {
+       "tt": "шифалы",
+       "en": "healing"
+      },
+      {
+       "tt": "чишмә",
+       "en": "spring (water)"
+      },
+      {
+       "tt": "төзелгән",
+       "en": "built"
+      },
+      {
+       "tt": "чуар",
+       "en": "motley, many-coloured"
+      },
+      {
+       "tt": "чисталык",
+       "en": "cleanliness"
+      },
+      {
+       "tt": "очсыз",
+       "en": "cheap, inexpensive"
+      },
+      {
+       "tt": "күпер",
+       "en": "bridge"
+      },
+      {
+       "tt": "биеклек",
+       "en": "height"
+      },
+      {
+       "tt": "халык саны",
+       "en": "population number"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Авыл янында шифалы чишмә бар.",
+       "en": "Near the village there is a healing spring."
+      },
+      {
+       "tt": "Калкулыктан бөтен шәһәр күренә.",
+       "en": "The whole town is visible from the hill."
+      },
+      {
+       "tt": "Кечкенә шәһәрдә кешеләр бер-берсен белә.",
+       "en": "In a small town people know each other."
+      }
+     ],
+     "rule": "How high, how long: a measure word with -лыгы/-леге. Тауның биеклеге (the height of the mountain), юлның озынлыгы (the length of the road), күлнең тирәнлеге (the depth of the lake)."
+    },
+    {
+     "n": 8,
+     "tt": "Бәйрәмнәр котлы булсын!",
+     "en": "Happy holidays!",
+     "words": [
+      {
+       "tt": "котлы",
+       "en": "happy, blessed"
+      },
+      {
+       "tt": "мөбарәк",
+       "en": "blessed"
+      },
+      {
+       "tt": "дога",
+       "en": "prayer"
+      },
+      {
+       "tt": "карачкы",
+       "en": "scarecrow"
+      },
+      {
+       "tt": "язгы",
+       "en": "spring (adj.)"
+      },
+      {
+       "tt": "чәчү",
+       "en": "sowing"
+      },
+      {
+       "tt": "солы",
+       "en": "oats"
+      },
+      {
+       "tt": "кесәл",
+       "en": "kissel, oat jelly"
+      },
+      {
+       "tt": "күмәч",
+       "en": "white bread, loaf"
+      },
+      {
+       "tt": "йомгак",
+       "en": "ball of yarn; conclusion"
+      },
+      {
+       "tt": "хәтерләтә",
+       "en": "reminds of"
+      },
+      {
+       "tt": "тигезлек",
+       "en": "equality"
+      }
+     ],
+     "frames": [
+      {
+       "tt": "Бәйрәмегез котлы булсын!",
+       "en": "Happy holiday to you!"
+      },
+      {
+       "tt": "Нәүрүз яз килүен хәтерләтә.",
+       "en": "Nawruz reminds us that spring has come."
+      },
+      {
+       "tt": "Йомгакны песи тәгәрәтеп йөри.",
+       "en": "The cat rolls the ball of yarn around."
+      }
+     ],
+     "situations": [
+      {
+       "en": "You meet your neighbours on the morning of a holiday.",
+       "tt": "Бәйрәмегез котлы булсын!"
+      }
+     ],
+     "rule": "Would like to: теләр идем (I would like), барыр идем (I would go). The -р form with идем makes a wish soft and polite: сезнең белән сөйләшер идем."
     }
    ]
   }

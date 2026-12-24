@@ -42,6 +42,9 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+from say_numbers import misread, say_numbers  # noqa: E402
+
 DATA = ROOT / "app" / "data" / "tatar"
 OUT = ROOT / "palaces" / "tatar" / "audio_tat"
 MODEL = "facebook/mms-tts-tat"
@@ -78,8 +81,8 @@ def key(text: str) -> str:
 
 
 def speakable(text: str, vocab: set[str] | None) -> str:
-    """Lower-case, swap the four letters the voice spells differently, drop what it does not know."""
-    t = norm(text).lower()
+    """Numbers in words, lower-case, swap the four letters the voice spells differently, drop what it does not know."""
+    t = say_numbers(norm(text), "tat").lower()
     for a, b in SWAP.items():
         t = t.replace(a, b)
     if vocab:
@@ -111,7 +114,7 @@ def crisp(text: str) -> str:
     voice lacks ('-' or '.') become spaces later, which still separates the beats."""
     sys.path.insert(0, str(ROOT / "tools"))
     from build_explorer import beats
-    t = norm(text)
+    t = say_numbers(norm(text), "tat")      # the voice has no digits: "21 яшь" -> "егерме бер яшь"
     if " " not in t:
         t = beats(t)
     return t.rstrip(".!?,") + "."
@@ -255,6 +258,8 @@ def main(argv=None):
     ap.add_argument("--gaps", nargs="*", metavar="AREA",
                     help="also record every text the apps can play that has no clip yet (tools/audio_gaps.py); "
                          "no AREA = palace walk, Streamlit rooms, verbs, grammar; or name areas, e.g. dictionary")
+    ap.add_argument("--numbers", action="store_true",
+                    help="only re-record clips whose text has digits and was read before numbers were spelled out")
     a = ap.parse_args(argv)
     texts = collect(verbs=a.verbs)
     if a.gaps is not None:
@@ -264,7 +269,9 @@ def main(argv=None):
     index = json.loads(idx_f.read_text(encoding="utf-8")) if idx_f.exists() else {}
     # done = the mp3 exists AND the index knows its text (the browser page finds clips by text);
     # an mp3 left without an index entry (window closed mid-chunk) is simply made again
-    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index)]
+    todo = [t for t in texts if not ((OUT / f"{key(t)}.mp3").exists() and key(t) in index) or misread(index[key(t)])]
+    if a.numbers:
+        todo = [e["text"] for e in index.values() if misread(e)]
     print(f"{len(texts)} Tatar texts, {len(texts) - len(todo)} already recorded, {len(todo)} to go")
     russian = set() if a.no_russian else russian_words() | guide_loans()
     if a.list:
@@ -328,6 +335,8 @@ def main(argv=None):
                     c.mux(p)
             index[key(t)] = {"text": t, "said": say, "voice": a.model if v == "tat" else RUS_MODEL,
                              "crisp": not a.no_crisp}
+            if re.search(r"[\d½¼¾]", t):
+                index[key(t)]["numbers"] = True
             made += 1
         if n % 25 == 0:
             print(f"  {n}/{len(todo)}  {t}")

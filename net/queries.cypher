@@ -45,3 +45,13 @@ RETURN a.text AS imperfective, b.text AS perfective, a.gloss AS meaning ORDER BY
 MATCH (w:Word {lang: 'ba', palace: true})
 WHERE NOT (w)-[:TWIN|COGNATE|TRANSLATION]-()
 RETURN w.text AS bashkir, w.gloss AS meaning LIMIT 100;
+
+// 10. One Old Slavic word and all its Russian children in your palaces.
+MATCH (w:Word {lang: 'ru', palace: true})-[:ORIGIN]->(s:Etymon {lang: 'sla-pro'})
+RETURN s.text AS old_slavic, s.gloss AS meaning, collect(w.text) AS russian
+ORDER BY size(russian) DESC LIMIT 50;
+
+// 11. The Russian book words with a partner in all three Turkic Minds (two dictionaries agree on each).
+MATCH (r:Word {lang: 'ru'})-[a:TRANSLATION {verified: true}]->(ba:Word {lang: 'ba'}),
+      (r)-[b:TRANSLATION {verified: true}]->(tt:Word {lang: 'tt'}), (r)-[c:TRANSLATION {verified: true}]->(tr:Word {lang: 'tr'})
+RETURN r.text AS russian, r.gloss AS meaning, ba.text AS bashkir, tt.text AS tatar, tr.text AS turkish LIMIT 100;

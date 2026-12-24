@@ -1,506 +1,562 @@
 [
-  {
-    "id": "brics",
-    "name": "BRICS summit hall, Kazan",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "city",
-          "flag"
-        ],
-        "prompt": "View from above of a river city with a huge modern exhibition hall and a long row of colourful national flags"
-      },
-      {
-        "words": [
-          "official",
-          "document"
-        ],
-        "prompt": "At the entrance an official checks a document and hands a guest a badge on a lanyard"
-      },
-      {
-        "words": [
-          "language",
-          "information"
-        ],
-        "prompt": "A corridor of information screens showing greetings in many languages and alphabets"
-      },
-      {
-        "words": [
-          "conference",
-          "agreement"
-        ],
-        "prompt": "A round conference table with many chairs, people from many countries shaking hands over an agreement"
-      },
-      {
-        "words": [
-          "currency",
-          "trade"
-        ],
-        "prompt": "Close-up of coins and banknotes of many countries beside a small model cargo ship, a symbol of trade"
-      },
-      {
-        "words": [
-          "sound",
-          "ear"
-        ],
-        "prompt": "An interpreter in a glass booth with headphones over each ear, listening to every sound"
-      },
-      {
-        "words": [
-          "respect",
-          "tolerance"
-        ],
-        "prompt": "Evening on the embankment, people of many nations walking together and bowing politely to each other"
-      }
-    ]
-  },
-  {
-    "id": "novgorod",
-    "name": "Veliky Novgorod: birch bark and Sadko",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "dome",
-          "cross"
-        ],
-        "prompt": "View from above of an old red brick kremlin on a river, golden domes with crosses rising inside"
-      },
-      {
-        "words": [
-          "brick",
-          "heritage"
-        ],
-        "prompt": "A tall gate tower of old red brick, a family walking in under the arch"
-      },
-      {
-        "words": [
-          "text",
-          "century"
-        ],
-        "prompt": "A museum case with small rolled pieces of birch bark scratched with old letters"
-      },
-      {
-        "words": [
-          "sea",
-          "pearl"
-        ],
-        "prompt": "A merchant with a wooden harp on the sea floor among fish, an underwater palace full of pearls, folk tale picture"
-      },
-      {
-        "words": [
-          "gold",
-          "silver"
-        ],
-        "prompt": "Close-up of a merchant's chest full of gold and silver coins and rings"
-      },
-      {
-        "words": [
-          "poet",
-          "word"
-        ],
-        "prompt": "An old storyteller with a long beard sings a legend word by word with a wooden harp, children listening"
-      },
-      {
-        "words": [
-          "nature",
-          "green"
-        ],
-        "prompt": "Sunset over a wide quiet lake, green reeds and a small boat by the shore"
-      }
-    ]
-  },
-  {
-    "id": "omsk",
-    "name": "Omsk: the Vrubel art museum",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "region",
-          "center"
-        ],
-        "prompt": "View from above of a Siberian city where two rivers meet, a grand old building in the centre"
-      },
-      {
-        "words": [
-          "art",
-          "culture"
-        ],
-        "prompt": "The doors of a grand art museum open in the morning, visitors in winter coats walk in"
-      },
-      {
-        "words": [
-          "painter",
-          "angel"
-        ],
-        "prompt": "A long gallery of paintings, a large shimmering picture of an angel with dark wings"
-      },
-      {
-        "words": [
-          "emerald",
-          "diamond"
-        ],
-        "prompt": "A glittering painting in emerald green and diamond blue colours, like broken crystal"
-      },
-      {
-        "words": [
-          "needle",
-          "thread"
-        ],
-        "prompt": "Close-up of an old embroidered Siberian towel in a museum case, a needle and red thread"
-      },
-      {
-        "words": [
-          "time",
-          "hour"
-        ],
-        "prompt": "A tall old clock in the quiet museum hall strikes the hour"
-      },
-      {
-        "words": [
-          "spring",
-          "dove"
-        ],
-        "prompt": "Spring on the river embankment, white doves flying over the water and the city"
-      }
-    ]
-  },
-  {
-    "id": "tomsk",
-    "name": "Tomsk: the first university of Siberia",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "university",
-          "student"
-        ],
-        "prompt": "View from above of a white university building with columns in a park of tall trees, students walking"
-      },
-      {
-        "words": [
-          "teacher",
-          "schoolchild"
-        ],
-        "prompt": "At the gate a teacher shows a group of schoolchildren the old university"
-      },
-      {
-        "words": [
-          "science",
-          "technology"
-        ],
-        "prompt": "A hallway with old science instruments and modern computers side by side"
-      },
-      {
-        "words": [
-          "idea",
-          "philosophy"
-        ],
-        "prompt": "A lecture hall, a professor writes a big idea on the blackboard, students thinking"
-      },
-      {
-        "words": [
-          "carpenter",
-          "saw"
-        ],
-        "prompt": "Close-up of a carpenter with a saw cutting wooden lace for the window of an old wooden house"
-      },
-      {
-        "words": [
-          "oriole",
-          "poplar"
-        ],
-        "prompt": "A yellow oriole singing in a tall poplar in the university grove"
-      },
-      {
-        "words": [
-          "wise",
-          "young"
-        ],
-        "prompt": "Evening, an old wise professor and a young student walk together under the lamps"
-      }
-    ]
-  },
-  {
-    "id": "volga",
-    "name": "The Volga in songs and pictures",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "water",
-          "sand"
-        ],
-        "prompt": "View from above of the wide Volga river with long sandbanks and green islands"
-      },
-      {
-        "words": [
-          "raft",
-          "sail"
-        ],
-        "prompt": "A wooden raft with a white sail floating past a riverside village"
-      },
-      {
-        "words": [
-          "current",
-          "foam"
-        ],
-        "prompt": "A strong river current with white foam around a stone on the shore"
-      },
-      {
-        "words": [
-          "mother",
-          "beautiful"
-        ],
-        "prompt": "A folk picture of the Volga as a beautiful kind mother in a long blue dress, the river flowing from her hands"
-      },
-      {
-        "words": [
-          "pike",
-          "heron"
-        ],
-        "prompt": "Close-up of a grey heron standing in shallow water, a pike moving under the surface"
-      },
-      {
-        "words": [
-          "rhythm",
-          "shoulder"
-        ],
-        "prompt": "A painting of barge haulers pulling a boat on a rope along the shore, step by step to the rhythm of their song"
-      },
-      {
-        "words": [
-          "freedom",
-          "hope"
-        ],
-        "prompt": "Sunset over the wide Volga, a boat sailing toward the horizon, golden sky"
-      }
-    ]
-  },
-  {
-    "id": "forum",
-    "name": "A youth forum on the future",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "youth",
-          "future"
-        ],
-        "prompt": "View from above of a big bright hall full of young people from many regions, a banner with a rising sun"
-      },
-      {
-        "words": [
-          "list",
-          "contact"
-        ],
-        "prompt": "At the door a volunteer finds a name on the list and swaps contact cards with a new friend"
-      },
-      {
-        "words": [
-          "profession",
-          "specialist"
-        ],
-        "prompt": "Stands about professions, a specialist shows young people a robot arm"
-      },
-      {
-        "words": [
-          "winner",
-          "athlete"
-        ],
-        "prompt": "A student sports race, the winner and the other athletes lifting a cup together"
-      },
-      {
-        "words": [
-          "engine",
-          "energy"
-        ],
-        "prompt": "Close-up of a small model engine built by students, glowing with solar energy"
-      },
-      {
-        "words": [
-          "signal",
-          "second"
-        ],
-        "prompt": "A countdown on a big screen, the last second before the signal to launch a small rocket"
-      },
-      {
-        "words": [
-          "neighbor",
-          "help"
-        ],
-        "prompt": "Evening, young people from different regions help each other carry chairs, laughing like good neighbours"
-      }
-    ]
-  },
-  {
-    "id": "concert",
-    "name": "Rishat Tukhvatullin on tour",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "street",
-          "white"
-        ],
-        "prompt": "A snowy evening street, a big white concert hall glowing, a poster of a smiling singer"
-      },
-      {
-        "words": [
-          "pay",
-          "corner"
-        ],
-        "prompt": "At the box office in the corner of the lobby people pay for their tickets"
-      },
-      {
-        "words": [
-          "dress",
-          "bracelet"
-        ],
-        "prompt": "The audience in festive dresses and silver bracelets walk into the hall"
-      },
-      {
-        "words": [
-          "heart",
-          "sense"
-        ],
-        "prompt": "A young tenor singing on stage with his hand on his heart, the audience feeling every note"
-      },
-      {
-        "words": [
-          "finger",
-          "metal"
-        ],
-        "prompt": "Close-up of fingers holding a silver metal microphone in a spotlight"
-      },
-      {
-        "words": [
-          "dancer",
-          "dance"
-        ],
-        "prompt": "Folk dancers in Tatar and Bashkir dress dance around the singer on stage"
-      },
-      {
-        "words": [
-          "good",
-          "warm"
-        ],
-        "prompt": "The whole hall sings along, lights waving, a warm and good evening"
-      }
-    ]
-  },
-  {
-    "id": "stars",
-    "name": "Stars of the Urals and the Volga",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "big",
-          "day"
-        ],
-        "prompt": "A big festival day, crowds of people at an open-air stage by a wide river"
-      },
-      {
-        "words": [
-          "mirror",
-          "comb"
-        ],
-        "prompt": "Backstage: musicians getting ready in front of a mirror, one with a comb, guitars on the wall"
-      },
-      {
-        "words": [
-          "road",
-          "journey"
-        ],
-        "prompt": "A boy with a guitar on his back walking a long country road at dawn, starting his journey"
-      },
-      {
-        "words": [
-          "bird",
-          "ray"
-        ],
-        "prompt": "A golden magic bird with wide wings in rays of light above a stage, a kurai player and a girl singer below, Bashkir folk patterns"
-      },
-      {
-        "words": [
-          "black",
-          "red"
-        ],
-        "prompt": "Close-up of a black vinyl record of Tatar rap with a red label spinning on a record player, headphones beside it"
-      },
-      {
-        "words": [
-          "autumn",
-          "cold"
-        ],
-        "prompt": "Autumn rain on a window, a singer with a guitar sings softly to the cold rain"
-      },
-      {
-        "words": [
-          "new",
-          "year"
-        ],
-        "prompt": "New Year night, fireworks over the city square, the crowd singing together"
-      }
-    ]
-  },
-  {
-    "id": "classics",
-    "name": "Classics of Tatar and Bashkir music",
-    "walk": "russia",
-    "rooms": [
-      {
-        "words": [
-          "east",
-          "west"
-        ],
-        "prompt": "An old opera house at sunset where music of the East and the West meet, a long poster of a folk opera"
-      },
-      {
-        "words": [
-          "present",
-          "flower"
-        ],
-        "prompt": "At the stage door fans bring flowers as a present for an old beloved singer"
-      },
-      {
-        "words": [
-          "literature",
-          "write"
-        ],
-        "prompt": "A composer at a wooden desk in the 1930s writes a score by lamplight, books of poems and literature around him"
-      },
-      {
-        "words": [
-          "knight",
-          "saddle"
-        ],
-        "prompt": "An opera stage: a young hero in a fur hat on horseback with a leather saddle, a choir behind him"
-      },
-      {
-        "words": [
-          "maple",
-          "stem"
-        ],
-        "prompt": "Close-up of a nightingale singing on the stem of a maple branch"
-      },
-      {
-        "words": [
-          "yesterday",
-          "today"
-        ],
-        "prompt": "An old radio plays a song from yesterday while a phone plays a song of today, side by side on a table"
-      },
-      {
-        "words": [
-          "humanity",
-          "universe"
-        ],
-        "prompt": "A starry sky over the Volga at night, music rising up into the universe for all humanity"
-      }
-    ]
-  }
+ {
+  "id": "brics",
+  "name": "BRICS summit hall, Kazan",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "city",
+     "flag"
+    ],
+    "prompt": "View from above of a river city with a huge modern exhibition hall and a long row of colourful national flags"
+   },
+   {
+    "words": [
+     "official",
+     "document"
+    ],
+    "prompt": "At the entrance an official checks a document and hands a guest a badge on a lanyard"
+   },
+   {
+    "words": [
+     "language",
+     "information"
+    ],
+    "prompt": "A corridor of information screens showing greetings in many languages and alphabets"
+   },
+   {
+    "words": [
+     "conference",
+     "agreement"
+    ],
+    "prompt": "A round conference table with many chairs, people from many countries shaking hands over an agreement"
+   },
+   {
+    "words": [
+     "currency",
+     "trade"
+    ],
+    "prompt": "Close-up of coins and banknotes of many countries beside a small model cargo ship, a symbol of trade"
+   },
+   {
+    "words": [
+     "sound",
+     "ear"
+    ],
+    "prompt": "An interpreter in a glass booth with headphones over each ear, listening to every sound"
+   },
+   {
+    "words": [
+     "respect",
+     "tolerance"
+    ],
+    "prompt": "Evening on the embankment, people of many nations walking together and bowing politely to each other"
+   }
+  ]
+ },
+ {
+  "id": "novgorod",
+  "name": "Veliky Novgorod: birch bark and Sadko",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "dome",
+     "cross"
+    ],
+    "prompt": "View from above of an old red brick kremlin on a river, golden domes with crosses rising inside"
+   },
+   {
+    "words": [
+     "brick",
+     "heritage"
+    ],
+    "prompt": "A tall gate tower of old red brick, a family walking in under the arch"
+   },
+   {
+    "words": [
+     "text",
+     "century"
+    ],
+    "prompt": "A museum case with small rolled pieces of birch bark scratched with old letters"
+   },
+   {
+    "words": [
+     "sea",
+     "pearl"
+    ],
+    "prompt": "A merchant with a wooden harp on the sea floor among fish, an underwater palace full of pearls, folk tale picture"
+   },
+   {
+    "words": [
+     "gold",
+     "silver"
+    ],
+    "prompt": "Close-up of a merchant's chest full of gold and silver coins and rings"
+   },
+   {
+    "words": [
+     "poet",
+     "word"
+    ],
+    "prompt": "An old storyteller with a long beard sings a legend word by word with a wooden harp, children listening"
+   },
+   {
+    "words": [
+     "nature",
+     "green"
+    ],
+    "prompt": "Sunset over a wide quiet lake, green reeds and a small boat by the shore"
+   }
+  ]
+ },
+ {
+  "id": "omsk",
+  "name": "Omsk: the Vrubel art museum",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "region",
+     "center"
+    ],
+    "prompt": "View from above of a Siberian city where two rivers meet, a grand old building in the centre"
+   },
+   {
+    "words": [
+     "art",
+     "culture"
+    ],
+    "prompt": "The doors of a grand art museum open in the morning, visitors in winter coats walk in"
+   },
+   {
+    "words": [
+     "painter",
+     "angel"
+    ],
+    "prompt": "A long gallery of paintings, a large shimmering picture of an angel with dark wings"
+   },
+   {
+    "words": [
+     "emerald",
+     "diamond"
+    ],
+    "prompt": "A glittering painting in emerald green and diamond blue colours, like broken crystal"
+   },
+   {
+    "words": [
+     "needle",
+     "thread"
+    ],
+    "prompt": "Close-up of an old embroidered Siberian towel in a museum case, a needle and red thread"
+   },
+   {
+    "words": [
+     "time",
+     "hour"
+    ],
+    "prompt": "A tall old clock in the quiet museum hall strikes the hour"
+   },
+   {
+    "words": [
+     "spring",
+     "dove"
+    ],
+    "prompt": "Spring on the river embankment, white doves flying over the water and the city"
+   }
+  ]
+ },
+ {
+  "id": "tomsk",
+  "name": "Tomsk: the first university of Siberia",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "university",
+     "student"
+    ],
+    "prompt": "View from above of a white university building with columns in a park of tall trees, students walking"
+   },
+   {
+    "words": [
+     "teacher",
+     "schoolchild"
+    ],
+    "prompt": "At the gate a teacher shows a group of schoolchildren the old university"
+   },
+   {
+    "words": [
+     "science",
+     "technology"
+    ],
+    "prompt": "A hallway with old science instruments and modern computers side by side"
+   },
+   {
+    "words": [
+     "idea",
+     "philosophy"
+    ],
+    "prompt": "A lecture hall, a professor writes a big idea on the blackboard, students thinking"
+   },
+   {
+    "words": [
+     "carpenter",
+     "saw"
+    ],
+    "prompt": "Close-up of a carpenter with a saw cutting wooden lace for the window of an old wooden house"
+   },
+   {
+    "words": [
+     "oriole",
+     "poplar"
+    ],
+    "prompt": "A yellow oriole singing in a tall poplar in the university grove"
+   },
+   {
+    "words": [
+     "wise",
+     "young"
+    ],
+    "prompt": "Evening, an old wise professor and a young student walk together under the lamps"
+   }
+  ]
+ },
+ {
+  "id": "volga",
+  "name": "The Volga in songs and pictures",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "water",
+     "sand"
+    ],
+    "prompt": "View from above of the wide Volga river with long sandbanks and green islands"
+   },
+   {
+    "words": [
+     "raft",
+     "sail"
+    ],
+    "prompt": "A wooden raft with a white sail floating past a riverside village"
+   },
+   {
+    "words": [
+     "current",
+     "foam"
+    ],
+    "prompt": "A strong river current with white foam around a stone on the shore"
+   },
+   {
+    "words": [
+     "mother",
+     "beautiful"
+    ],
+    "prompt": "A folk picture of the Volga as a beautiful kind mother in a long blue dress, the river flowing from her hands"
+   },
+   {
+    "words": [
+     "pike",
+     "heron"
+    ],
+    "prompt": "Close-up of a grey heron standing in shallow water, a pike moving under the surface"
+   },
+   {
+    "words": [
+     "rhythm",
+     "shoulder"
+    ],
+    "prompt": "A painting of barge haulers pulling a boat on a rope along the shore, step by step to the rhythm of their song"
+   },
+   {
+    "words": [
+     "freedom",
+     "hope"
+    ],
+    "prompt": "Sunset over the wide Volga, a boat sailing toward the horizon, golden sky"
+   }
+  ]
+ },
+ {
+  "id": "forum",
+  "name": "A youth forum on the future",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "youth",
+     "future"
+    ],
+    "prompt": "View from above of a big bright hall full of young people from many regions, a banner with a rising sun"
+   },
+   {
+    "words": [
+     "list",
+     "contact"
+    ],
+    "prompt": "At the door a volunteer finds a name on the list and swaps contact cards with a new friend"
+   },
+   {
+    "words": [
+     "profession",
+     "specialist"
+    ],
+    "prompt": "Stands about professions, a specialist shows young people a robot arm"
+   },
+   {
+    "words": [
+     "winner",
+     "athlete"
+    ],
+    "prompt": "A student sports race, the winner and the other athletes lifting a cup together"
+   },
+   {
+    "words": [
+     "engine",
+     "energy"
+    ],
+    "prompt": "Close-up of a small model engine built by students, glowing with solar energy"
+   },
+   {
+    "words": [
+     "signal",
+     "second"
+    ],
+    "prompt": "A countdown on a big screen, the last second before the signal to launch a small rocket"
+   },
+   {
+    "words": [
+     "neighbor",
+     "help"
+    ],
+    "prompt": "Evening, young people from different regions help each other carry chairs, laughing like good neighbours"
+   }
+  ]
+ },
+ {
+  "id": "energy_week",
+  "name": "Russian Energy Week, Youth Day (Moscow)",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "week",
+     "prospect"
+    ],
+    "prompt": "View from above of a wide square in central Moscow on a rainy October day, a long white pavilion with a big banner, a pale yellow classical building beside it"
+   },
+   {
+    "words": [
+     "name",
+     "reporter"
+    ],
+    "prompt": "Close view of a green name badge on a pink ribbon lying on wet stone steps beside a reporter's microphone and camera, tall glass doors of a white pavilion behind"
+   },
+   {
+    "words": [
+     "career",
+     "education"
+    ],
+    "prompt": "Inside a bright exhibition hall, university stands and career booths, students in rain jackets reading posters about engineering studies"
+   },
+   {
+    "words": [
+     "expert",
+     "answer"
+    ],
+    "prompt": "A stage with two teams at long desks, older experts on one side and students on the other, a quiz scoreboard glowing blue between them"
+   },
+   {
+    "words": [
+     "hydrogen",
+     "fuel"
+    ],
+    "prompt": "Close-up of a small transparent hydrogen fuel cell model on a stand, tiny bubbles in water, a toy car beside it, soft blue light"
+   },
+   {
+    "words": [
+     "economy",
+     "production"
+    ],
+    "prompt": "Listeners in rows of chairs with headphones, a speaker pointing at a big screen with a simple chart of factories and power lines"
+   },
+   {
+    "words": [
+     "way",
+     "motion"
+    ],
+    "prompt": "Evening after the rain, people with badges and backpacks streaming out of the pavilion past red exit signs, city lights reflected on the wet square"
+   }
+  ]
+ },
+ {
+  "id": "concert",
+  "name": "Rishat Tukhvatullin on tour",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "street",
+     "white"
+    ],
+    "prompt": "A snowy evening street, a big white concert hall glowing, a poster of a smiling singer"
+   },
+   {
+    "words": [
+     "pay",
+     "corner"
+    ],
+    "prompt": "At the box office in the corner of the lobby people pay for their tickets"
+   },
+   {
+    "words": [
+     "dress",
+     "bracelet"
+    ],
+    "prompt": "The audience in festive dresses and silver bracelets walk into the hall"
+   },
+   {
+    "words": [
+     "heart",
+     "sense"
+    ],
+    "prompt": "A young tenor singing on stage with his hand on his heart, the audience feeling every note"
+   },
+   {
+    "words": [
+     "finger",
+     "metal"
+    ],
+    "prompt": "Close-up of fingers holding a silver metal microphone in a spotlight"
+   },
+   {
+    "words": [
+     "dancer",
+     "dance"
+    ],
+    "prompt": "Folk dancers in Tatar and Bashkir dress dance around the singer on stage"
+   },
+   {
+    "words": [
+     "good",
+     "warm"
+    ],
+    "prompt": "The whole hall sings along, lights waving, a warm and good evening"
+   }
+  ]
+ },
+ {
+  "id": "stars",
+  "name": "Stars of the Urals and the Volga",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "big",
+     "day"
+    ],
+    "prompt": "A big festival day, crowds of people at an open-air stage by a wide river"
+   },
+   {
+    "words": [
+     "mirror",
+     "comb"
+    ],
+    "prompt": "Backstage: musicians getting ready in front of a mirror, one with a comb, guitars on the wall"
+   },
+   {
+    "words": [
+     "road",
+     "journey"
+    ],
+    "prompt": "A boy with a guitar on his back walking a long country road at dawn, starting his journey"
+   },
+   {
+    "words": [
+     "bird",
+     "ray"
+    ],
+    "prompt": "A golden magic bird with wide wings in rays of light above a stage, a kurai player and a girl singer below, Bashkir folk patterns"
+   },
+   {
+    "words": [
+     "black",
+     "red"
+    ],
+    "prompt": "Close-up of a black vinyl record of Tatar rap with a red label spinning on a record player, headphones beside it"
+   },
+   {
+    "words": [
+     "autumn",
+     "cold"
+    ],
+    "prompt": "Autumn rain on a window, a singer with a guitar sings softly to the cold rain"
+   },
+   {
+    "words": [
+     "new",
+     "year"
+    ],
+    "prompt": "New Year night, fireworks over the city square, the crowd singing together"
+   }
+  ]
+ },
+ {
+  "id": "classics",
+  "name": "Classics of Tatar and Bashkir music",
+  "walk": "russia",
+  "rooms": [
+   {
+    "words": [
+     "east",
+     "west"
+    ],
+    "prompt": "An old opera house at sunset where music of the East and the West meet, a long poster of a folk opera"
+   },
+   {
+    "words": [
+     "present",
+     "flower"
+    ],
+    "prompt": "At the stage door fans bring flowers as a present for an old beloved singer"
+   },
+   {
+    "words": [
+     "literature",
+     "write"
+    ],
+    "prompt": "A composer at a wooden desk in the 1930s writes a score by lamplight, books of poems and literature around him"
+   },
+   {
+    "words": [
+     "knight",
+     "saddle"
+    ],
+    "prompt": "An opera stage: a young hero in a fur hat on horseback with a leather saddle, a choir behind him"
+   },
+   {
+    "words": [
+     "maple",
+     "stem"
+    ],
+    "prompt": "Close-up of a nightingale singing on the stem of a maple branch"
+   },
+   {
+    "words": [
+     "yesterday",
+     "today"
+    ],
+    "prompt": "An old radio plays a song from yesterday while a phone plays a song of today, side by side on a table"
+   },
+   {
+    "words": [
+     "humanity",
+     "universe"
+    ],
+    "prompt": "A starry sky over the Volga at night, music rising up into the universe for all humanity"
+   }
+  ]
+ }
 ]
