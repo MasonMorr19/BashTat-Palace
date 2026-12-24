@@ -62,5 +62,28 @@ class ReviewAndPerches(unittest.TestCase):
             self.assertGreater(len(whole), 300, p["id"])
 
 
+    def test_every_road_has_its_perches(self):
+        """🥾 Walk-through: each stop must exist in every Mind the road is offered in."""
+        roads = json.loads((ROOT / "app/data/shared/perch_routes.json").read_text(encoding="utf-8"))["routes"]
+        self.assertEqual(DATA["rooms"]["routes"], roads)
+        self.assertEqual(len({r["id"] for r in roads}), len(roads))
+        for p in DATA["palaces"]:
+            rooms = {("walk-" + w["id"] + "-" if w.get("illustrated") else "place-") + x["id"]: {r["zoom"] for r in x["rooms"]}
+                     for w in p["wings"] for x in w.get("pook") or []}
+            mine = [r for r in roads if p["id"] in r["minds"]]
+            self.assertGreaterEqual(len(mine), 3, p["id"])
+            for r in mine:
+                for key, line in r["stops"]:
+                    self.assertTrue(line.strip(), (r["id"], key))
+                    self.assertLessEqual({"gate", "heart", "lookout"}, rooms.get(key, set()), (p["id"], r["id"], key))
+
+    def test_your_own_perch_stays_in_the_browser(self):
+        js = (ROOT / "explorer" / "app.js").read_text(encoding="utf-8")
+        own = js[js.index("✍️ Your own Perch: kept"):js.index("🥾 Walk-through mode: Perches")]
+        self.assertIn("localStorage", own)
+        for way_out in ("fetch(", "XMLHttpRequest", "sendBeacon", "WebSocket"):
+            self.assertNotIn(way_out, own)
+
+
 if __name__ == "__main__":
     unittest.main()

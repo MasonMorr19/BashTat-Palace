@@ -447,3 +447,15 @@ main .pfchips .chip { text-transform:none; letter-spacing:0; font-size:.95rem; p
 .triopick { display:flex; gap:8px; align-items:center; margin:10px 0; }
 .triopick select { font:inherit; flex:1 1 0; min-width:0; max-width:520px; padding:8px; border-radius:10px; }
 @media (max-width:600px) { .triowrap { padding:4px 6px; } .trio th, .trio td { padding:7px 4px; font-size:.95rem; } .trio thead th { font-size:1rem; } }
+/* 🥾 Walk-through and ✍️ Your own Perch */
+.wkcard { padding-bottom:12px; } .wkcard .row { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.wkroad { display:flex; align-items:center; margin:4px 8px 14px; } .wkroad i { flex:1; height:4px; background:var(--line); font-style:normal; position:relative; margin:0 2px; border-radius:2px; }
+.wkroad i.on, .wkroad i.here { background:var(--accent); } .wkroad i.here { height:auto; flex:0 0 auto; background:none; font-size:1.5rem; }
+.wksay { font-size:1.15rem; max-width:34em; margin:0 auto 14px; }
+.wk .pfstage img { max-width:620px; } .wk .pfstage .picbox { max-width:620px; }
+.ownblank { display:grid; place-items:center; font-size:3rem; min-height:140px; background:var(--line); border-radius:14px; }
+.ownroom label { display:block; margin:6px 0; } .ownroom .btn { display:inline-block; }
+.ownroom input:not([type=file]) { font:inherit; width:100%; box-sizing:border-box; padding:8px 10px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:inherit; }
+.ownws { display:grid; grid-template-columns:1fr 1fr; gap:12px; } .ownws small { display:block; min-height:1.3em; color:var(--soft); }
+.ownthumb { height:56px; border-radius:8px; vertical-align:middle; }
+@media (max-width:520px) { .ownws { grid-template-columns:1fr; gap:0; } }
