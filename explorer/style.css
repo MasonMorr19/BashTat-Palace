@@ -406,3 +406,31 @@ main code, main a, main td { overflow-wrap:anywhere; }
 
 .peers { margin-top:10px; }
 .peers > small { color:var(--soft); }
+
+/* 🔄 Review rounds and 🦅 the Perch finder */
+.linkish { font:inherit; font-size:.95rem; border:0; background:none; color:var(--accent); text-decoration:underline; cursor:pointer; padding:4px 0; text-align:left; }
+.rvboxes { display:flex; height:14px; border-radius:7px; overflow:hidden; gap:2px; margin-bottom:10px; } .rvboxes i { min-width:3px; background:var(--line); }
+.rvboxes .b1 { background:color-mix(in srgb,var(--accent) 25%,#fff); } .rvboxes .b2 { background:color-mix(in srgb,var(--accent) 42%,#fff); } .rvboxes .b3 { background:color-mix(in srgb,var(--accent) 62%,#fff); }
+.rvboxes .b4 { background:color-mix(in srgb,var(--accent) 82%,#fff); } .rvboxes .b5 { background:var(--accent); }
+.rvscope { display:block; margin:10px 0; } .rvscope select { font:inherit; padding:8px 10px; border-radius:8px; border:1px solid var(--line); max-width:100%; }
+.rvbar { display:block; height:8px; border-radius:4px; background:var(--line); overflow:hidden; } .rvbar i { display:block; height:100%; background:var(--accent); }
+.rvq { text-align:center; } .rvq .big { font-size:1.6rem; } .rvgap u { text-decoration:none; border-bottom:3px solid var(--accent); }
+.rvpic img, .pfstage img { width:100%; max-width:420px; height:auto; border-radius:14px; }
+.rvopts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin:14px 0; } .rvpairs { display:grid; grid-template-columns:1fr 1fr; gap:12px; } .rvpairs > div { display:grid; gap:10px; align-content:start; }
+main .rvopt { font:inherit; font-size:1.15rem; min-height:52px; padding:10px 14px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; overflow-wrap:anywhere; } .rvopt small { color:var(--soft); }
+.rvopt:hover:not([disabled]), .rvopt.on { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent); }
+main .rvopt.yes { background:#dff3e6; border-color:#2b8a55; color:#14532d; } main .rvopt.no { background:#fde8e4; border-color:#c2553d; color:#7a2413; }
+.rvres { margin-top:12px; } .rvres > b { font-size:1.15rem; } .rvword { padding:10px 0; border-bottom:1px solid var(--line); } .rvword > b { font-size:1.25rem; } .rvword .linkish { display:block; margin:0 auto; } details .rvword .linkish, .rvend .rvword .linkish { margin:0; }
+.rvkeys .btn { min-width:44px; margin:3px; } .rvpeace { font-size:1.3rem; }
+.rvplaces { display:grid; gap:6px; margin-top:10px; } main .rvplace { display:grid; grid-template-columns:minmax(0,1fr) 120px 74px; gap:12px; align-items:center; text-align:left; font:inherit; background:none; border:0; border-bottom:1px solid var(--line); padding:8px 4px; cursor:pointer; color:var(--ink); }
+.pfgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:14px; margin:12px 0; }
+main .pfcard { display:flex; flex-direction:column; gap:4px; align-items:stretch; text-align:left; font:inherit; padding:0 0 12px; border:1px solid var(--line); border-radius:14px; background:var(--card); color:var(--ink); cursor:pointer; overflow:hidden; } .pfcard:hover { border-color:var(--accent); }
+.pfcard > * { margin:0 12px; } .pfcard .picbox { margin:0 0 6px; } .pfcard img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; margin:0; border-radius:0; } .pfcard small { color:var(--soft); } .pfhit { color:var(--accent); }
+.pfdots { display:flex; gap:4px; margin-top:auto !important; padding-top:6px; } .pfdots i { width:9px; height:9px; border-radius:50%; background:var(--line); } .pfdots i.on { background:var(--accent); }
+.pfone { text-align:center; } .pfzoom { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:10px 0; } main .pfzoom button { font-size:1.3rem; width:46px; height:46px; padding:0; border-radius:50%; border:2px solid var(--line); background:var(--card); cursor:pointer; }
+main .pfzoom button.seen { border-color:var(--accent); } main .pfzoom button.on { border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 35%,transparent); }
+.pfwords { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:12px 0; } .pfword { display:flex; align-items:center; gap:10px; border:1px solid var(--line); border-radius:12px; padding:8px 14px; } .pfword b { font-size:1.35rem; }
+@media (prefers-reduced-motion:no-preference) { .pfstage img { animation:pfin .5s ease-out; } @keyframes pfin { from { transform:scale(.9); opacity:.4; } to { transform:none; opacity:1; } } }
+@media (max-width:520px) { .pfgrid { grid-template-columns:1fr 1fr; gap:10px; } main .rvplace { grid-template-columns:minmax(0,1fr) 70px; } .rvplace small { grid-column:2; } }
+main .pfchips .chip { text-transform:none; letter-spacing:0; font-size:.95rem; padding:8px 14px; background:var(--card); color:var(--ink); border:1px solid var(--line); } main .pfchips .chip.on { background:var(--accent); color:#fff; border-color:var(--accent); } main .pfchips .chip:hover { border-color:var(--accent); } .pfchips > .meta { align-self:center; }
+.rvpic .picbox, .pfstage .picbox { max-width:420px; } .pfcard .picbox { max-width:none; width:100%; }

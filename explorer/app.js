@@ -386,9 +386,9 @@
   function today() { return Math.floor(Date.now() / 86400000); }
   function cardKey(p, x) { return p.id + ":" + x.w; }
   var recent = []; // the last two cards graded this visit: shown again only if nothing else is ready
-  function nextCard(p) {
+  function nextCard(p, sc) {
     var r = rstore(), t = today(), ready = [];
-    allWords(p).forEach(function (x) {
+    (sc && sc !== "all" ? scopeWords(p, sc) : allWords(p)).forEach(function (x) {
       var c = r[cardKey(p, x)];
       if (!c || c.next <= t) ready.push({ x: x, c: c });
     });
@@ -398,29 +398,247 @@
     var pick = seen.length ? seen[0] : pool[0]; // shaky cards first, then new ones in walk order
     return pick && pick.x;
   }
+  // ---- 🔄 Review: rounds of ten in nine ways. Every answer about a word moves its Leitner box (grade by the
+  // same rule as the cards), so all the ways share one memory. Verb rounds are practice only. ----
+  var RVM = [["cards", "🃏 Cards", "Think of the answer, then turn the card."], ["mix", "🎲 Mix", "A little of everything."],
+    ["listen", "👂 Listen", "Hear the word, pick what it means."], ["pick", "🎯 Pick", "Read the English, pick the word."],
+    ["picture", "🖼️ Picture", "Which word lives in this picture?"], ["gap", "🧱 Gap", "A real sentence with one word missing."],
+    ["type", "✍️ Type", "Write the word from memory."], ["pairs", "🧩 Pairs", "Match five words with their meanings."],
+    ["verbs", "📇 Verb forms", "Pick the right form from the verb sheet."]];
+  var RVL = { bashkir: "әөүғҡҙҫһң", tatar: "әөүҗңһ", turkish: "çğıöşü", russian: "ёйщъэ" };
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = rnd(i + 1), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  var homes = {};  // palace -> word -> where it lives
+  function homeOf(p, w) {
+    if (!homes[p.id]) { var H = homes[p.id] = {}; p.wings.forEach(function (g) { g.stations.forEach(function (s) {
+      s.words.forEach(function (x) { if (!H[x.w]) H[x.w] = { wing: g, st: s }; }); }); }); }
+    return homes[p.id][w];
+  }
+  function scopeWords(p, sc) {
+    var r = rstore(), t = today();
+    return allWords(p).filter(function (x) {
+      var c = r[cardKey(p, x)], h;
+      if (sc === "all") return true;
+      if (sc === "due") return c && c.next <= t;
+      if (sc === "shaky") return c && c.box < 3;
+      if (sc === "new") return !c;
+      h = homeOf(p, x.w); return h && h.wing.id === sc;
+    });
+  }
+  // Shaky and rested words first, then new ones, then the ones still resting.
+  function rvOrder(p, words) {
+    var r = rstore(), t = today();
+    return shuffle(words).map(function (x) { var c = r[cardKey(p, x)]; return { x: x, k: !c ? 10 : c.next <= t ? c.box : 20 + c.box }; })
+      .sort(function (a, b) { return a.k - b.k; }).map(function (o) { return o.x; });
+  }
+  function toks(s) { return String(s).toLowerCase().split(/[^\p{L}\p{M}'’-]+/u).filter(Boolean); }
+  var gapIx = {};  // palace -> word form -> short sentences that hold it
+  function gapsFor(p) {
+    if (!gapIx[p.id]) {
+      var G = gapIx[p.id] = {}; allWords(p).forEach(function (x) { if (/^\S+$/.test(x.w)) G[x.w.toLowerCase()] = []; });
+      (((D.open || {})[p.id] || {}).sentences || []).forEach(function (s) {
+        var t = toks(s[0]); if (t.length < 3 || t.length > 9) return;
+        t.forEach(function (k) { if (Object.prototype.hasOwnProperty.call(G, k) && G[k].length < 12) G[k].push(s); });
+      });
+    }
+    return gapIx[p.id];
+  }
+  function picRooms(p) {  // [picture maker, words of the room]
+    var out = [];
+    p.wings.forEach(function (w) {
+      w.stations.forEach(function (s) { (s.rooms || []).forEach(function (r) { out.push({ pal: p, pic: s.id + "-" + r.zoom, words: r.words, wing: w.id }); }); });
+      if (w.illustrated) (w.pook || []).forEach(function (pl) { pl.rooms.forEach(function (r) {
+        out.push({ pal: D.palaces.find(function (x) { return x.id === "russian"; }), pic: r.id, words: r.words.map(function (en) { return D.nature[en][p.id]; }), wing: w.id }); }); });
+    });
+    return out;
+  }
+  function others(p, x, pool, field) {
+    var got = [], seen = {}; seen[String(x[field]).toLowerCase()] = 1; seen["w" + x.w] = 1;
+    [pool, allWords(p)].forEach(function (src) {
+      shuffle(src).forEach(function (y) {
+        var k = String(y[field]).toLowerCase(); if (got.length >= 3 || seen[k] || seen["w" + y.w] || y.en === x.en) return;
+        seen[k] = 1; got.push(y[field]); });
+    });
+    return got;
+  }
+  function verbTable(p) {
+    if (p.id === "tatar") return null;
+    return ((D.rooms || {})[p.id === "bashkir" ? "baVerbs" : "trVerbs"] || {}).verbs || [];
+  }
+  function verbQ(p) {
+    var form, head, wrong = [], n = Math.random() < 0.3;
+    if (p.id === "tatar") {
+      var v = pickVerb(), t = E.TENSES[rnd(E.TENSES.length)], ps = personsFor(t[0]), q = ps[rnd(ps.length)];
+      form = E.form(v, t[0], q, n).form; head = [v.inf, v.en, t[1], E.PERSONS[q][0]];
+      personsFor(t[0]).forEach(function (o) { wrong.push(E.form(v, t[0], o, n).form); });
+      E.TENSES.forEach(function (o) { if (personsFor(o[0]).indexOf(q) >= 0) wrong.push(E.form(v, o[0], q, n).form); });
+    } else {
+      var V = verbTable(p), vb = V[rnd(V.length)], tn = vb.tenses[rnd(vb.tenses.length)], row = tn.rows[rnd(tn.rows.length)], col = n ? 2 : 1;
+      form = row[col]; head = [vb.infinitive, vb.english, tn.tr + " · " + tn.en, row[0]];
+      tn.rows.forEach(function (o) { wrong.push(o[col]); });
+      vb.tenses.forEach(function (o) { o.rows.forEach(function (z) { if (z[0] === row[0]) wrong.push(z[col]); }); });
+    }
+    wrong = shuffle(wrong.filter(function (f, i) { return f && !/^[…—–-]*$/.test(f) && f !== form && wrong.indexOf(f) === i; })).slice(0, 3);
+    if (!form || /^[…—–-]*$/.test(form) || wrong.length < 3) return null;
+    return { kind: "verbs", head: head, neg: n, ans: form, opts: shuffle([form].concat(wrong)) };
+  }
+  function rvQuestion(p, kind, x, pool) {
+    var q = { kind: kind, x: x }, o;
+    if (kind === "listen") { if (!x.clip) return null; o = others(p, x, pool, "en"); q.ans = x.en; }
+    else if (kind === "pick") { o = others(p, x, pool, "w"); q.ans = x.w; }
+    else if (kind === "picture") {
+      var R = picRooms(p).filter(function (r) { return r.words.indexOf(x.w) >= 0; }); if (!R.length) return null;
+      q.room = R[rnd(R.length)]; o = others(p, x, pool, "w").filter(function (w) { return q.room.words.indexOf(w) < 0; }); q.ans = x.w;
+    } else if (kind === "gap") {
+      var g = gapsFor(p)[x.w.toLowerCase()] || []; if (!g.length) return null;
+      q.s = g[rnd(g.length)]; o = others(p, x, pool.filter(function (y) { return /^\S+$/.test(y.w); }), "w"); q.ans = x.w;
+    } else if (kind === "type") { q.ans = x.w; return q; }
+    if (!o || o.length < 2) return null;
+    q.opts = shuffle([q.ans].concat(o)); return q;
+  }
+  function rvStart(p, mode, scope, only) {
+    var pool = only || scopeWords(p, scope), qs = [], used = {}, tries;
+    if (mode === "verbs") { for (tries = 0; tries < 80 && qs.length < 10; tries++) { var vq = verbQ(p); if (vq) qs.push(vq); } }
+    else if (mode === "pairs") {
+      var five = [], en = {}; rvOrder(p, pool).forEach(function (x) { if (five.length < 5 && !en[x.en]) { en[x.en] = 1; five.push(x); } });
+      if (five.length > 1) qs = [{ kind: "pairs", xs: five, left: shuffle(five), right: shuffle(five), done: {}, slip: {} }];
+    } else {
+      var kinds = ["listen", "pick", "picture", "gap", "type"];
+      rvOrder(p, pool).forEach(function (x) {
+        if (qs.length >= 10 || used[x.w]) return;
+        var q = null, ks = mode === "mix" ? kinds.slice(qs.length % 5).concat(kinds.slice(0, qs.length % 5)) : [mode];
+        ks.some(function (k) { q = rvQuestion(p, k, x, pool); return q; });
+        if (q) { used[x.w] = 1; qs.push(q); }
+      });
+    }
+    state.rv = { pal: p.id, mode: mode, scope: scope, qs: qs, i: 0, right: 0, missed: [], picked: null };
+  }
+  function gradeWord(p, x, good) {
+    var r = rstore(), k = cardKey(p, x), c = r[k] || { box: 0 };
+    c.box = good ? Math.min(5, c.box + 1) : 1; c.next = today() + (good ? DAYS[c.box] : 0);
+    r[k] = c; rsave(r); var jg = jstore(); jg.reviews++; jg.days[isoDay()] = 1; jsave(jg);
+  }
+  function plain(s) { return tidy(s).toLowerCase().replace(/[.,!?;:«»"“”()]/g, "").replace(/ё/g, "е").trim(); }
+  function rvAnswer(p, val) {
+    var R = state.rv, q = R && R.qs[R.i]; if (!q || R.picked != null) return;
+    var ok = q.kind === "type" ? plain(val) === plain(q.ans) : val === q.ans;
+    R.picked = val; R.ok = ok; if (ok) R.right++; else if (q.x) R.missed.push(q.x);
+    if (q.x) gradeWord(p, q.x, ok); else { var jg = jstore(); jg.days[isoDay()] = 1; jsave(jg); }
+    render(); rvSound(p, q);
+  }
+  function rvSound(p, q) { if (q.x && q.x.clip) play(p, q.x.clip); else if (q.kind === "verbs") { var k = ((D.clips || {})[p.id] || {})[tidy(q.ans)]; if (k) play(p, k); } }
+  function rvNext(p) {
+    var R = state.rv; R.i++; R.picked = null; render();
+    var q = R.qs[R.i]; if (q && q.kind === "listen") rvSound(p, q);
+    var b = document.getElementById("rvtype"); if (b) b.focus();
+  }
+  function rvPair(p, side, i) {
+    var R = state.rv, q = R.qs[0], x = q[side][i]; if (q.done[x.w]) return;
+    if (!q.sel || q.sel[0] === side) { q.sel = [side, i]; render(); if (side === "left" && x.clip) play(p, x.clip); return; }
+    var y = q[q.sel[0]][q.sel[1]]; q.sel = null;
+    if (x === y) { q.done[x.w] = 1; if (!q.slip[x.w]) R.right++; else R.missed.push(x); gradeWord(p, x, !q.slip[x.w]); if (x.clip) play(p, x.clip); }
+    else { q.slip[(side === "left" ? x : y).w] = 1; toast("Not a pair. Listen again and try another."); }
+    if (Object.keys(q.done).length === q.xs.length) R.i = 1;
+    render();
+  }
+  function whereLine(p, x) {
+    var h = homeOf(p, x.w); if (!h) return "";
+    return '<button class="linkish" data-rv="go|' + esc(h.wing.id) + "|" + esc(h.st.id) + '">📍 ' + esc(h.st.title) + "</button>";
+  }
+  function rvCard(p, x) {
+    return '<div class="rvword"><b lang="' + L(p).code + '">' + esc(x.w) + "</b> · " + esc(x.en) + (x.beats && x.beats !== x.w ? ' <span class="beats">' + esc(x.beats) + "</span>" : "") +
+      (x.clip ? ' <button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : "") +
+      (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + whereLine(p, x) + "</div>";
+  }
+  function rvRound(p) {
+    var R = state.rv, code = L(p).code, q = R.qs[R.i], done = R.i >= R.qs.length, m = RVM.filter(function (z) { return z[0] === R.mode; })[0];
+    if (!R.qs.length) return '<div class="panel">Nothing to ask here in “' + esc(m[1]) + "” yet. Pick another place or another way.</div>";
+    if (done) {
+      var total = R.mode === "pairs" ? R.qs[0].xs.length : R.qs.length, seen = {}, miss = R.missed.filter(function (x) { if (seen[x.w]) return false; seen[x.w] = 1; return true; });
+      var door = (((D.rooms || {}).peace || {}).doors || []).filter(function (d) { return d.palace === p.id; })[0];
+      return '<div class="panel rvend"><h3>🏮 Round walked: ' + R.right + " of " + total + "</h3>" +
+        (miss.length ? "<p>These come back first next time:</p>" + miss.map(function (x) { return rvCard(p, x); }).join("") : "<p>Every one of them. They can rest now.</p>") +
+        (door ? '<p class="rvpeace">🕊️ <button class="cell" data-say="' + esc(door.w) + '" lang="' + code + '">' + esc(door.w) + "</button> · peace</p>" : "") +
+        '<div class="row"><button class="btn good" data-rv="again">Another round</button>' + (miss.length > 1 && R.mode !== "verbs" ? ' <button class="btn" data-rv="missed">Only the missed ones</button>' : "") + "</div></div>";
+    }
+    var h = '<div class="rvbar" role="img" aria-label="Question ' + (R.i + 1) + " of " + R.qs.length + '"><i style="width:' + 100 * R.i / R.qs.length + '%"></i></div>';
+    if (q.kind === "pairs") return '<div class="panel rvq"><p class="meta">Tap a word, then its meaning.</p><div class="rvpairs">' + ["left", "right"].map(function (side) {
+      return "<div>" + q[side].map(function (x, i) {
+        var on = q.sel && q.sel[0] === side && q.sel[1] === i;
+        return '<button class="rvopt' + (q.done[x.w] ? " yes" : on ? " on" : "") + '"' + (q.done[x.w] ? " disabled" : "") + (side === "left" ? ' lang="' + code + '"' : "") + ' data-rv="pair|' + side + "|" + i + '">' + esc(side === "left" ? x.w : x.en) + "</button>"; }).join("") + "</div>"; }).join("") + "</div></div>";
+    var shown = R.picked != null, big = "";
+    if (q.kind === "listen") big = '<button class="btn play rvear" data-clip="' + esc(q.x.clip) + '">👂 Hear it again</button><p class="meta">What does it mean?</p>';
+    if (q.kind === "pick") big = '<div class="big">' + esc(q.x.en) + "</div>";
+    if (q.kind === "picture") big = '<div class="rvpic">' + picture(q.room.pal, q.room.pic) + '</div><p class="meta">Which word lives here?</p>';
+    if (q.kind === "gap") big = '<div class="big rvgap" lang="' + code + '">' + (shown ? '<button class="cell" data-say="' + esc(q.s[0]) + '">' + esc(q.s[0]) + "</button>" :
+      esc(q.s[0]).split(/([\p{L}\p{M}'’-]+)/u).map(function (t) { return t.toLowerCase() === q.x.w.toLowerCase() ? "<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>" : t; }).join("")) + '</div><p class="en">' + esc(q.s[1]) + "</p>";
+    if (q.kind === "type") big = '<div class="big">' + esc(q.x.en) + "</div>" + (q.x.clip ? '<button class="btn play" data-clip="' + esc(q.x.clip) + '">▶ A hint: hear it</button>' : "");
+    if (q.kind === "verbs") big = '<div class="big"><b lang="' + code + '">' + esc(q.head[0]) + "</b> · " + esc(q.head[1]) + "</div><p><b lang=\"" + code + '">' + esc(q.head[3]) + "</b> · " + esc(q.head[2]) + (q.neg ? " · <b>not</b>" : "") + "</p>";
+    h += '<div class="panel rvq">' + big;
+    if (q.kind === "type") h += '<div class="row"><input id="rvtype" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" lang="' + code + '" aria-label="Write the word"' + (shown ? ' disabled value="' + esc(R.picked) + '"' : "") + "></div>" +
+      (shown ? "" : '<div class="rvkeys">' + RVL[p.id].split("").map(function (c) { return '<button class="btn" data-rv="key|' + c + '">' + c + "</button>"; }).join("") + '</div><div class="row"><button class="btn good" data-rv="check">Check</button> <button class="btn" data-rv="skip">I don’t know yet</button></div>');
+    else h += '<div class="rvopts">' + q.opts.map(function (o, i) {
+      return '<button class="rvopt' + (shown ? (o === q.ans ? " yes" : o === R.picked ? " no" : "") : "") + '"' + (shown ? " disabled" : "") + (q.kind === "listen" ? "" : ' lang="' + code + '"') + ' data-rv="ans|' + i + '"><small>' + (i + 1) + "</small> " + esc(o) + "</button>"; }).join("") + "</div>";
+    if (shown) h += '<div class="rvres ' + (R.ok ? "yes" : "no") + '"><b>' + (R.ok ? "✓ Yes" : "It was: " + esc(q.ans)) + "</b>" + (q.x ? rvCard(p, q.x) : "") + '<button class="btn good" data-rv="next">' + (R.i + 1 < R.qs.length ? "Next →" : "Finish") + "</button></div>";
+    return h + '<p class="meta">Keys: 1–4 answer · Enter next</p></div>';
+  }
   function viewReview(p) {
-    if (!state.flip || !state.card) state.card = nextCard(p);
-    var x = state.card, r = rstore(), words = allWords(p);
-    var boxes = [0, 0, 0, 0, 0, 0];
-    words.forEach(function (w) { var c = r[cardKey(p, w)]; boxes[c ? c.box : 0]++; });
-    var h = '<div class="panel"><h4>Review · ' + esc(p.name) + "</h4>" +
-      "<div>New " + boxes[0] + " · Box 1: " + boxes[1] + " · 2: " + boxes[2] + " · 3: " + boxes[3] + " · 4: " + boxes[4] +
-      " · 5: " + boxes[5] + "</div>" +
-      '<label><input type="checkbox" id="revToggle"' + (state.rev ? " checked" : "") + "> Start from English</label></div>";
-    if (!x) return h + '<div class="panel big">Every card is resting. 🏮 Come back tomorrow, or walk the palace.</div>';
+    var mode = state.rvmode || "cards", sc = state.rvscope || "all", r = rstore(), words = allWords(p), t = today(), boxes = [0, 0, 0, 0, 0, 0], due = 0, shaky = [];
+    if (mode === "verbs" && p.id === "russian") mode = "cards";
+    if (!/^(all|due|shaky|new)$/.test(sc) && !p.wings.some(function (w) { return w.id === sc; })) sc = "all";
+    words.forEach(function (w) { var c = r[cardKey(p, w)]; boxes[c ? c.box : 0]++; if (c && c.next <= t) due++; if (c && c.box < 3) shaky.push([c.box, w]); });
+    var ways = RVM.filter(function (m) { return m[0] !== "verbs" || p.id !== "russian"; }), known = boxes[3] + boxes[4] + boxes[5];
+    var h = '<div class="panel rvtop"><div class="rvboxes" role="img" aria-label="New ' + boxes[0] + ", boxes 1 to 5: " + boxes.slice(1).join(", ") + '">' + boxes.map(function (n, i) {
+      return n ? '<i class="b' + i + '" style="flex:' + n + '"></i>' : ""; }).join("") + "</div><div><b>" + known.toLocaleString() + "</b> of " + words.length.toLocaleString() + " words known well · " + shaky.length + " still shaky · " + boxes[0].toLocaleString() + " new" +
+      '</div><details><summary>The five boxes</summary><p class="meta">New ' + boxes[0] + " · Box 1: " + boxes[1] + " · 2: " + boxes[2] + " · 3: " + boxes[3] + " · 4: " + boxes[4] + " · 5: " + boxes[5] +
+      ". A word you know moves up a box and rests 1, 2, 4, 8, then 16 days. A miss brings it back to box 1.</p></details></div>";
+    h += '<div class="chips pfchips">' + ways.map(function (m) { return '<button class="chip' + (m[0] === mode ? " on" : "") + '" aria-pressed="' + (m[0] === mode) + '" data-rv="mode|' + m[0] + '">' + m[1] + "</button>"; }).join("") + "</div>";
+    h += '<p class="meta">' + ways.filter(function (m) { return m[0] === mode; })[0][2] + "</p>";
+    if (mode !== "verbs") h += '<label class="rvscope">Which words <select id="rvscope">' + [["all", "The whole palace"], ["due", "Ready to come back (" + due + ")"], ["shaky", "Still shaky (" + shaky.length + ")"], ["new", "New words (" + boxes[0] + ")"]]
+      .concat(p.wings.map(function (w) { return [w.id, (w.symbol + " " + w.name).trim()]; })).map(function (o) { return '<option value="' + esc(o[0]) + '"' + (o[0] === sc ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select></label>";
+    if (mode === "cards") h += reviewCard(p, sc);
+    else {
+      if (!state.rv || state.rv.pal !== p.id || state.rv.mode !== mode || state.rv.scope !== sc) rvStart(p, mode, sc);
+      h += rvRound(p);
+    }
+    shaky.sort(function (a, b) { return a[0] - b[0]; });
+    if (shaky.length) h += '<details class="panel"><summary>🌱 Words still shaky (' + shaky.length + ")</summary>" + shaky.slice(0, 20).map(function (o) { return rvCard(p, o[1]); }).join("") + "</details>";
+    h += '<details class="panel"' + (state.rvplaces ? " open" : "") + '><summary>🗺️ Place by place</summary><div class="rvplaces">' + p.wings.map(function (w) {
+      var ws = scopeWords(p, w.id), k = ws.filter(function (x) { var c = r[cardKey(p, x)]; return c && c.box >= 3; }).length;
+      return ws.length ? '<button class="rvplace" data-rv="scope|' + esc(w.id) + '"><span>' + esc((w.symbol + " " + w.name).trim()) + '</span><span class="rvbar"><i style="width:' + 100 * k / ws.length + '%"></i></span><small>' + k + " of " + ws.length + "</small></button>" : ""; }).join("") + "</div></details>";
+    return h;
+  }
+  function reviewCard(p, sc) {
+    if (!state.flip || !state.card) state.card = nextCard(p, sc);
+    var x = state.card;
+    var h = '<label class="rvscope"><input type="checkbox" id="revToggle"' + (state.rev ? " checked" : "") + "> Start from English</label>";
+    if (!x) return h + '<div class="panel big">Every card here is resting. 🏮 Come back tomorrow, pick another place, or walk the palace.</div>';
     var front = state.rev ? '<div class="en big">' + esc(x.en) + "</div>" : '<div class="w">' + esc(x.w) + "</div>" +
       (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "");
     h += '<div class="word card">' + front;
     if (state.flip) {
       h += "<hr>" + (state.rev ? '<div class="w">' + esc(x.w) + "</div>" + (x.beats && x.beats !== x.w ? '<div class="beats">' + esc(x.beats) + "</div>" : "")
                                 : '<div class="en big">' + esc(x.en) + "</div>") +
-        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") +
+        (x.note ? '<div class="note">' + esc(x.note) + "</div>" : "") + whereLine(p, x) +
         '<div class="row"><button class="btn" data-grade="again">↺ Again</button><button class="btn good" data-grade="good">✓ Knew it</button></div>';
     } else {
       h += '<div class="row"><button class="btn" id="flip">Show answer</button></div>';
     }
-    if (x.clip) h += '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>';
+    if (x.clip && (!state.rev || state.flip)) h += '<button class="btn play" data-clip="' + esc(x.clip) + '">▶ Listen</button>';
     return h + "</div>";
+  }
+  function rvDo(p, cmd) {
+    var a = cmd.split("|"), R = state.rv, q = R && R.qs[R.i], box;
+    if (a[0] === "mode") { state.rvmode = a[1]; state.rv = null; state.flip = false; render(); q = state.rv && state.rv.qs[0]; if (q && q.kind === "listen") rvSound(p, q); }
+    else if (a[0] === "scope") { state.rvscope = a[1]; state.rv = null; state.flip = false; state.card = null; render(); window.scrollTo(0, 0); }
+    else if (a[0] === "ans" && q) rvAnswer(p, q.opts[+a[1]]);
+    else if (a[0] === "pair") rvPair(p, a[1], +a[2]);
+    else if (a[0] === "next") rvNext(p);
+    else if (a[0] === "again") { rvStart(p, R.mode, R.scope); R = state.rv; render(); if (R.qs[0] && R.qs[0].kind === "listen") rvSound(p, R.qs[0]); }
+    else if (a[0] === "missed") { rvStart(p, R.mode, R.scope, R.missed); render(); }
+    else if (a[0] === "check") { box = document.getElementById("rvtype"); if (box && box.value.trim()) rvAnswer(p, box.value); }
+    else if (a[0] === "skip") rvAnswer(p, "");
+    else if (a[0] === "key") { box = document.getElementById("rvtype"); var at = box.selectionStart; box.value = box.value.slice(0, at) + a[1] + box.value.slice(box.selectionEnd); box.focus(); box.setSelectionRange(at + 1, at + 1); }
+    else if (a[0] === "go") { state.tab = "palace"; state.wing = a[1]; state.station = a[2]; state.q = ""; render(); window.scrollTo(0, 0); }
   }
   function grade(p, how) {
     var x = state.card; if (!x) return;
@@ -1103,15 +1321,194 @@
   }
 
   // ---- 🦅 Perches (small places, once called pook): every small real place in this palace, wing by wing ----
-  function viewPookAll(p) {
-    var h = "", n = 0;
-    p.wings.forEach(function (w) { if (w.pook && w.pook.length) {
-      n += w.pook.length;
-      h = w.illustrated ? viewPook(p, w) + h : h + viewPook(p, w);
-    } });
-    return '<p class="meta">' + n + " Perches within the loci, seven rooms each, zooming in from the eagle's eye to the lookout: the scene, the words and the lines to say there.</p>" +
-      (h || '<div class="panel">No pook places in this palace yet.</div>');
+  // ---- 🦅 Perches: a finder over every seven-picture place of the palace, and a zoom-in walk through one.
+  // Three kinds: real places with facts (pook), the illustrated walks, and stations with seven pictures. ----
+  var PFKEY = "bashtat-perch-v1", PFZ = ["eagle", "gate", "path", "heart", "close", "listen", "lookout"];
+  var PFZN = { eagle: "🦅 Eagle's eye", gate: "🚪 Gate", path: "🛤️ Path", heart: "❤️ Heart", close: "✋ Close-up", listen: "👂 Listen", lookout: "🔭 Lookout" };
+  var PFT = [["all", "All"], ["place", "🏛️ Real places"], ["walk", "🌲 Illustrated walks"], ["station", "🏮 Stations"]];
+  function pfStore() { try { return JSON.parse(localStorage.getItem(PFKEY) || "{}"); } catch (e) { return {}; } }
+  function pfSave(o) { try { localStorage.setItem(PFKEY, JSON.stringify(o)); } catch (e) { /* private mode */ } }
+  var perchIx = {};
+  function perches(p) {
+    if (perchIx[p.id]) return perchIx[p.id];
+    var out = [], clips = (D.clips || {})[p.id] || {}, art = D.palaces.find(function (x) { return x.id === "russian"; });
+    p.wings.forEach(function (w) {
+      (w.pook || []).forEach(function (x) {
+        if (w.illustrated) out.push({ key: "walk-" + w.id + "-" + x.id, type: "walk", name: x.name, en: w.name, kind: "walk", wing: w, x: x, rooms: x.rooms.map(function (r) {
+          return { zoom: r.zoom, pal: art, pic: r.id, scene: r.prompt, words: r.words.map(function (en) { var t = D.nature[en][p.id]; return { w: t, en: en, clip: clips[t] }; }), lines: [] }; }) });
+        else out.push({ key: "place-" + x.id, type: "place", name: x.name, en: x.en, kind: x.kind || "place", wing: w, x: x, rooms: x.rooms.map(function (r) {
+          return { zoom: r.zoom, pal: p, pic: "pk-" + x.id + "-" + (r.pic || String(r.room_en || r.room).toLowerCase()), title: r.room, scene: [r.imago, r.statue, r.action].filter(Boolean).join(" · "),
+            words: r.words_en && r.words_en.length ? r.words_en : [{ w: r.word, en: r.en, clip: r.clip }],
+            lines: r.sentences && r.sentences.length ? r.sentences : r.sentence ? [{ t: r.sentence, en: r.sentence_en }] : [] }; }) });
+      });
+      w.stations.forEach(function (s) { if (!s.rooms || !s.rooms.length) return;
+        var by = {}; (s.words || []).concat(s.more || []).forEach(function (x) { if (!by[x.w]) by[x.w] = x; });
+        out.push({ key: "station-" + s.id, type: "station", name: s.title, en: w.name.split(" – ")[0], kind: "station", wing: w, st: s, rooms: s.rooms.map(function (r) {
+          return { zoom: r.zoom, pal: p, pic: s.id + "-" + r.zoom, scene: "", words: r.words.map(function (t) { return by[t] || { w: t, en: "", clip: clips[t] }; }), lines: [] }; }) });
+      });
+    });
+    out.forEach(function (o) { o.hay = (o.name + " " + o.en + " " + o.kind + " " + o.wing.name).toLowerCase(); });
+    return perchIx[p.id] = out;
   }
+  function pfFind(p, key) { return perches(p).filter(function (o) { return o.key === key; })[0]; }
+  function pf() { return state.pf || (state.pf = { q: "", type: "all", see: "all", n: 24 }); }
+  // Rooms whose words match: whole word first, then the start of a word.
+  function pfRooms(o, q) {
+    var hit = [];
+    o.rooms.forEach(function (r, i) { r.words.forEach(function (x) {
+      var a = String(x.w).toLowerCase(), b = String(x.en || "").toLowerCase(), all = toks(a).concat(toks(b));
+      var k = a === q || b === q || all.indexOf(q) >= 0 ? 0 : all.some(function (t) { return t.indexOf(q) === 0; }) || a.indexOf(q) === 0 || b.indexOf(q) === 0 ? 1 : -1;
+      if (k >= 0) hit.push({ i: i, x: x, k: k }); }); });
+    return hit.sort(function (a, b) { return a.k - b.k; });
+  }
+  function pfList(p) {
+    var F = pf(), q = F.q.trim().toLowerCase(), V = pfStore()[p.id] || {};
+    return perches(p).map(function (o) {
+      var seen = (V[o.key] || []).length, hits = q ? pfRooms(o, q) : [], named = q && o.hay.indexOf(q) >= 0;
+      return { o: o, hits: hits, seen: seen, k: !q ? 0 : hits.length ? hits[0].k : named ? 2 : 9 };
+    }).filter(function (m) {
+      return m.k < 9 && (F.type === "all" || m.o.type === F.type) && (F.see === "all" || (F.see === "new" ? !m.seen : m.seen >= m.o.rooms.length));
+    }).sort(function (a, b) { return a.k - b.k; });
+  }
+  function pfCard(p, m) {
+    var o = m.o, h = m.hits[0], r = o.rooms[h ? h.i : 0];
+    return '<button class="pfcard" data-pf="open|' + esc(o.key) + "|" + (h ? h.i : 0) + '">' + picture(r.pal, r.pic).replace(/<button[^]*?<\/button>/, "") + "<b>" + esc(o.name) + "</b><small>" + esc(o.en) + "</small>" +
+      (h ? '<span class="pfhit">' + PFZN[r.zoom].split(" ")[0] + " <b lang=\"" + L(p).code + '">' + esc(h.x.w) + "</b> · " + esc(h.x.en) + "</span>" : "") +
+      '<span class="pfdots" role="img" aria-label="' + m.seen + " of " + o.rooms.length + ' rooms visited">' + o.rooms.map(function (_, i) { return '<i class="' + (((pfStore()[p.id] || {})[o.key] || []).indexOf(i) >= 0 ? "on" : "") + '"></i>'; }).join("") + "</span></button>";
+  }
+  function pfResults(p) {
+    var F = pf(), M = pfList(p), q = F.q.trim().toLowerCase(), h = "";
+    h += '<p class="meta">' + M.length + (M.length === 1 ? " Perch" : " Perches") + (q ? " for “" + esc(F.q.trim()) + "”. A card with a word opens right at its picture." : "") + "</p>";
+    if (q) {  // the same idea in the other Minds
+      var peers = D.palaces.filter(function (o) { return o.id !== p.id; }).map(function (o) {
+        var n = perches(o).filter(function (x) { return pfRooms(x, q).length || x.hay.indexOf(q) >= 0; }).length;
+        return n ? '<button class="chip" data-pf="mind|' + o.id + '">' + esc(lname(o)) + " · " + n + "</button>" : ""; }).join("");
+      if (peers) h += '<div class="chips pfchips"><b class="meta">Also in</b> ' + peers + "</div>";
+    }
+    if (!M.length) return h + '<div class="panel">No Perch here yet. Try an English word like “river” or “bread”, or clear the filters.</div>';
+    return h + '<div class="pfgrid">' + M.slice(0, F.n).map(function (m) { return pfCard(p, m); }).join("") + "</div>" + (M.length > F.n ? '<button class="btn" data-pf="more">Show more</button>' : "");
+  }
+  function pfVisit(p, key, i) {
+    var S = pfStore(), P1 = S[p.id] = S[p.id] || {}, a = P1[key] = P1[key] || [];
+    if (a.indexOf(i) < 0) { a.push(i); pfSave(S); var j = jstore(); j.days[isoDay()] = 1; jsave(j); }
+  }
+  function pfNear(p, o) {  // Perches that share a word: fly on through the vocabulary
+    var mine = {}, out = []; o.rooms.forEach(function (r) { r.words.forEach(function (x) { mine[x.w] = 1; }); });
+    perches(p).forEach(function (z) { if (z.key === o.key) return;
+      z.rooms.some(function (r, i) { return r.words.some(function (x) { if (!mine[x.w]) return false; out.push({ o: z, i: i, x: x }); return true; }); }); });
+    return out;
+  }
+  function viewPerch(p, o) {
+    var F = pf(), i = Math.max(0, Math.min(o.rooms.length - 1, F.room || 0)), r = o.rooms[i], code = L(p).code, V = (pfStore()[p.id] || {})[o.key] || [];
+    var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ' + esc(o.wing.name.split(" – ")[0]) + "</div>";
+    h += '<div class="panel pfone"><h3>' + esc(o.name) + ' <small class="meta">' + esc(o.en) + '</small></h3><div class="pfzoom">' + o.rooms.map(function (z, n) {
+      return '<button class="' + (n === i ? "on" : V.indexOf(n) >= 0 ? "seen" : "") + '" aria-pressed="' + (n === i) + '" title="' + esc(PFZN[z.zoom] || z.zoom) + '" data-pf="room|' + n + '">' + (PFZN[z.zoom] || "•").split(" ")[0] + "</button>"; }).join("") + "</div>";
+    h += '<div class="pfstage z' + PFZ.indexOf(r.zoom) + '">' + picture(r.pal, r.pic) + "</div>" +
+      "<h4>" + esc(PFZN[r.zoom] || r.zoom) + (r.title ? ' <span class="meta" lang="' + code + '">' + esc(r.title) + "</span>" : "") + "</h4>" + (r.scene ? '<p class="scene">' + esc(r.scene) + "</p>" : "");
+    h += '<div class="pfwords">' + r.words.map(function (x, n) {
+      var hid = F.cover && !(F.shown || {})[n];
+      return '<div class="pfword">' + (hid ? '<button class="btn" data-pf="show|' + n + '">🙈 ' + esc(x.en || "?") + "</button>" : '<b lang="' + code + '">' + esc(x.w) + "</b><span>" + esc(x.en || "") + "</span>" +
+        (x.clip ? '<button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : '<button class="btn play" data-say="' + esc(x.w) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>')) + "</div>"; }).join("") + "</div>";
+    if (r.lines.length && !F.cover) h += "<div>" + r.lines.map(function (s) { return '<p><button class="cell" data-say="' + esc(s.t) + '" lang="' + code + '">' + esc(s.t) + '</button> <span class="en">' + esc(s.en) + "</span></p>"; }).join("") + "</div>";
+    h += '<div class="row pfnav"><button class="btn" data-pf="room|' + (i - 1) + '"' + (i ? "" : " disabled") + '>← Back out</button> <button class="btn good" data-pf="' + (i + 1 < o.rooms.length ? "room|" + (i + 1) : "done") + '">' + (i + 1 < o.rooms.length ? "Zoom in →" : "🕊️ Finish") + "</button> " +
+      '<button class="btn" data-pf="tour">' + (F.tour ? "⏹ Stop" : "▶ Walk it for me") + '</button> <button class="btn" data-pf="cover">' + (F.cover ? "👁 Show the words" : "🙈 Cover the words") + "</button></div></div>";
+    if (F.done) {
+      var door = (((D.rooms || {}).peace || {}).doors || []).filter(function (d) { return d.palace === p.id; })[0];
+      h += '<div class="panel rvend"><h3>🏮 You walked all of ' + esc(o.name) + "</h3>" + (door ? '<p class="rvpeace">🕊️ <button class="cell" data-say="' + esc(door.w) + '" lang="' + code + '">' + esc(door.w) + "</button> · peace</p>" : "") + '<button class="btn good" data-pf="surprise">Another Perch</button></div>';
+    }
+    var near = shuffleOnce(o, pfNear(p, o));
+    if (near.length) h += "<h3>Fly on by a shared word</h3><div class=\"chips pfchips\">" + near.slice(0, 6).map(function (n) { return '<button class="chip" data-pf="open|' + esc(n.o.key) + "|" + n.i + '"><b lang="' + code + '">' + esc(n.x.w) + "</b> → " + esc(n.o.name) + "</button>"; }).join("") + "</div>";
+    if (o.type === "walk") h += '<h3>The same Perch in another Mind</h3><div class="chips pfchips">' + D.palaces.filter(function (z) { return z.id !== p.id; }).map(function (z) { return '<button class="chip" data-pf="mind|' + z.id + '">' + esc(lname(z)) + "</button>"; }).join("") + "</div>";
+    if (o.type === "station") h += '<button class="btn" data-rv="go|' + esc(o.wing.id) + "|" + esc(o.st.id) + '">🏮 Open this station</button>';
+    if (o.type === "place") h += '<details class="panel"><summary>Facts, sources and the whole table</summary>' + viewPook(p, { name: o.wing.name, pook: [o.x] }) + "</details>";
+    if (o.type === "walk") h += '<details class="panel"><summary>All seven pictures, with questions and four voices</summary>' + natureRooms(p, o.x) + "</details>";
+    return h;
+  }
+  var nearKept = {};
+  function shuffleOnce(o, a) { return nearKept[o.key] || (nearKept[o.key] = shuffle(a)); }
+  // Which Perch is this? One picture, four names.
+  function pfQuiz(p) {
+    var all = perches(p), o = all[rnd(all.length)], names = {}; names[o.name] = 1;
+    var wrong = shuffle(all).filter(function (z) { if (names[z.name]) return false; names[z.name] = 1; return true; }).slice(0, 3);
+    var old = pf().quiz || { right: 0, n: 0 };
+    pf().quiz = { o: o, r: rnd(o.rooms.length), opts: shuffle([o].concat(wrong)), pick: null, right: old.right, n: old.n };
+  }
+  function viewPfQuiz(p) {
+    var Q = pf().quiz, r = Q.o.rooms[Q.r];
+    return '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › Where am I?</div><div class="panel rvq"><div class="rvpic">' + picture(r.pal, r.pic) + '</div><p class="meta">Where in the palace are you?' + (Q.n ? " · " + Q.right + " of " + Q.n : "") + '</p><div class="rvopts">' + Q.opts.map(function (o, i) {
+      return '<button class="rvopt' + (Q.pick == null ? "" : o === Q.o ? " yes" : i === Q.pick ? " no" : "") + '"' + (Q.pick == null ? "" : " disabled") + ' data-pf="guess|' + i + '">' + esc(o.name) + "</button>"; }).join("") + "</div>" +
+      (Q.pick == null ? "" : '<div class="rvres ' + (Q.opts[Q.pick] === Q.o ? "yes" : "no") + '"><b>' + (Q.opts[Q.pick] === Q.o ? "✓ Yes, you are there" : "It was: " + esc(Q.o.name)) + "</b><p>" + r.words.map(function (x) { return '<button class="cell" data-say="' + esc(x.w) + '" lang="' + L(p).code + '">' + esc(x.w) + "</button> " + esc(x.en || ""); }).join(" · ") +
+        '</p><button class="btn" data-pf="open|' + esc(Q.o.key) + "|" + Q.r + '">Go there</button> <button class="btn good" data-pf="quiz">Next →</button></div>') + "</div>";
+  }
+  function viewPookAll(p) {
+    var F = pf(), all = perches(p), open = F.open && pfFind(p, F.open);
+    if (F.quiz && F.quiz.o && all.indexOf(F.quiz.o) >= 0) return viewPfQuiz(p);
+    if (open) return viewPerch(p, open);
+    var V = pfStore()[p.id] || {}, rooms = 0, seen = 0; all.forEach(function (o) { rooms += o.rooms.length; seen += (V[o.key] || []).length; });
+    var day = all[today() % all.length];
+    var n = {}; all.forEach(function (o) { n[o.type] = (n[o.type] || 0) + 1; });
+    var h = '<p class="meta">' + all.length + " Perches, " + rooms.toLocaleString() + " pictures. Each zooms in from the eagle's eye to the lookout." + (seen ? " 🏮 You have been in " + seen.toLocaleString() + " of them." : "") + "</p>" +
+      '<div class="row"><input id="pfq" class="search" type="search" aria-label="Find a Perch" placeholder="Find a place or a word: river, bread, ' + esc(all[0].rooms[0].words[0].w) + '…" value="' + esc(F.q) + '"></div>' +
+      '<div class="chips pfchips">' + PFT.filter(function (t) { return t[0] === "all" || n[t[0]]; }).map(function (t) { return '<button class="chip' + (F.type === t[0] ? " on" : "") + '" aria-pressed="' + (F.type === t[0]) + '" data-pf="type|' + t[0] + '">' + t[1] + (n[t[0]] ? " · " + n[t[0]] : "") + "</button>"; }).join("") +
+      [["new", "Not visited yet"], ["full", "🏮 Fully walked"]].map(function (t) { return '<button class="chip' + (F.see === t[0] ? " on" : "") + '" aria-pressed="' + (F.see === t[0]) + '" data-pf="see|' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div>" +
+      '<div class="row"><button class="btn" data-pf="open|' + esc(day.key) + '|0">🌅 Perch of the day: ' + esc(day.name) + '</button> <button class="btn" data-pf="surprise">🎲 Surprise me</button> <button class="btn" data-pf="quiz">📍 Where am I?</button></div>';
+    return h + '<div id="pfres">' + pfResults(p) + "</div>";
+  }
+  var tourRun = null;
+  function pfStop() { tourRun = null; if (state.pf) state.pf.tour = false; }
+  function pfTour(p, o) {
+    var run = tourRun = {}, F = pf(); F.tour = true; F.cover = false;
+    (function room(i) {
+      if (tourRun !== run || state.tab !== "pook" || F.open !== o.key) return;
+      if (i >= o.rooms.length) { pfStop(); F.done = true; render(); return; }
+      F.room = i; pfVisit(p, o.key, i); render();
+      var ws = o.rooms[i].words.slice();
+      (function word() {
+        if (tourRun !== run) return;
+        if (!ws.length) { setTimeout(function () { if (tourRun === run) room(i + 1); }, 1200); return; }
+        var x = ws.shift(), once = false, go = function () { if (!once) { once = true; setTimeout(word, 700); } };
+        if (x.clip) { play(p, x.clip, go); setTimeout(go, 6000); } else setTimeout(go, 900);
+      })();
+    })(F.room && F.room < o.rooms.length - 1 ? F.room : 0);
+  }
+  function pfDo(p, cmd) {
+    var a = cmd.split("|"), F = pf(), o = F.open && pfFind(p, F.open), wasTour = F.tour, top = false;
+    if (a[0] !== "tour" || wasTour) { pfStop(); if (wasTour) hush(); }
+    if (a[0] === "tour") { if (!wasTour) { F.done = false; pfTour(p, o); return; } }
+    else if (a[0] === "open") { F.quiz = null; F.open = a[1]; F.room = +a[2]; F.done = false; F.shown = {}; pfVisit(p, a[1], F.room); top = true; }
+    else if (a[0] === "surprise") { var all = perches(p), V = pfStore()[p.id] || {}, un = all.filter(function (z) { return !V[z.key]; }), z = (un.length ? un : all); z = z[rnd(z.length)]; return pfDo(p, "open|" + z.key + "|0"); }
+    else if (a[0] === "room") { F.room = +a[1]; F.shown = {}; F.done = false; pfVisit(p, F.open, F.room); }
+    else if (a[0] === "done") F.done = true;
+    else if (a[0] === "close") { F.open = null; F.quiz = null; top = true; }
+    else if (a[0] === "type") { F.type = a[1]; F.n = 24; }
+    else if (a[0] === "see") { F.see = F.see === a[1] ? "all" : a[1]; F.n = 24; }
+    else if (a[0] === "more") F.n += 24;
+    else if (a[0] === "cover") { F.cover = !F.cover; F.shown = {}; }
+    else if (a[0] === "show") { F.shown = F.shown || {}; F.shown[a[1]] = 1; var x = o.rooms[F.room || 0].words[+a[1]]; render(); if (x.clip) play(p, x.clip); return; }
+    else if (a[0] === "mind") { state.palace = a[1]; if (F.open && !pfFind(palace(), F.open)) F.open = null; }
+    else if (a[0] === "quiz") pfQuiz(p);
+    else if (a[0] === "guess" && F.quiz.pick == null) { F.quiz.pick = +a[1]; F.quiz.n++; if (F.quiz.opts[+a[1]] === F.quiz.o) F.quiz.right++; }
+    render(); if (top) window.scrollTo(0, 0);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-rv],[data-pf]"); if (!b || b.disabled) return;
+    if (b.dataset.rv) rvDo(palace(), b.dataset.rv); else pfDo(palace(), b.dataset.pf);
+  });
+  document.addEventListener("change", function (e) { if (e.target.id === "rvscope") rvDo(palace(), "scope|" + e.target.value); });
+  document.addEventListener("input", function (e) { if (e.target.id === "pfq") { pf().q = e.target.value; pf().n = 24; document.getElementById("pfres").innerHTML = pfResults(palace()); } });
+  document.addEventListener("keydown", function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var typing = /^(input|textarea|select)$/i.test(e.target.tagName || ""), R = state.rv;
+    if (state.tab === "review" && (state.rvmode || "cards") !== "cards" && R && R.qs[R.i]) {
+      if (e.key === "Enter" && !/^(button|summary|select|a)$/i.test(e.target.tagName || "")) { e.preventDefault(); rvDo(palace(), R.picked != null ? "next" : "check"); }
+      else if (!typing && R.picked == null && R.qs[R.i].opts && /^[1-4]$/.test(e.key) && R.qs[R.i].opts[e.key - 1] != null) rvDo(palace(), "ans|" + (e.key - 1));
+    }
+    if (state.tab === "pook" && !typing && state.pf && state.pf.open && !state.pf.quiz) {
+      var o = pfFind(palace(), state.pf.open), i = state.pf.room || 0;
+      if (o && e.key === "ArrowRight" && i < o.rooms.length - 1) rvKey(e, "room|" + (i + 1)); else if (o && e.key === "ArrowLeft" && i > 0) rvKey(e, "room|" + (i - 1));
+    }
+  });
+  function rvKey(e, cmd) { e.preventDefault(); pfDo(palace(), cmd); }
 
   // ---- ➕ Add word: the word inbox. On BashTat.bat (localhost) a word goes straight into inbox/<palace>.tsv;
   // opened as a plain file it waits in this browser (localStorage "bashtat-inbox-v1") until you download it.

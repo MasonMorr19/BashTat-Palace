@@ -359,6 +359,13 @@ def browser_room(tab: str, palace: str):
     components.html(html, height=900, scrolling=True)
 
 
+def new_room_first(tab: str, older: str):
+    """The browser app's room on top; the older Streamlit page stays one click away."""
+    if st.radio("Room", ["✨ New room", older], horizontal=True, key=f"which_{tab}", label_visibility="collapsed") != older:
+        browser_room(tab, current_palace())
+        st.stop()
+
+
 def current_palace() -> str:
     return st.session_state.get("palace", "bashkir")
 
@@ -2864,6 +2871,7 @@ elif "Audio Dictionary" in selected_page:
 
 # === PAGE: REVIEW (Fixed ZeroDivisionError) ===
 elif "Review" in selected_page:
+    new_room_first("review", "🗂️ Older review list (SM-2)")
     st.title("🔄 Spaced Repetition Review")
     st.markdown("*Review learned words using the SM-2 algorithm for optimal retention.*")
 
@@ -4276,6 +4284,7 @@ elif "Şiir ve Şarkı" in selected_page:
 
 # === PAGE: POOK PLACES (Turkish Mind) ===
 elif "Perches" in selected_page:
+    new_room_first("pook", "📜 Older list")
     st.title("🦅 Perches · zoom in room by room")
     entries, places = nature_walk.load()
     st.subheader("🌲 Nature walk · 🏠 Everyday life")
