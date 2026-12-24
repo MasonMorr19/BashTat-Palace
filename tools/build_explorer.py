@@ -233,6 +233,7 @@ def rooms():
     ba_verbs = read_opt(ROOT / "app" / "data" / "bashkir" / "verbs.json")  # tools/bashkir_verbs.py
     return {"trVerbs": {"filled": tr_verbs.get("filled", 0), "verbs": tr_verbs.get("verbs", [])},
             "baVerbs": {"filled": ba_verbs.get("filled", 0), "verbs": ba_verbs.get("verbs", [])},
+            "trios": read_opt(ROOT / "app" / "data" / "shared" / "verb_trios.json").get("trios", []),  # ↔️ Side by side
             "songs": songs.get("songs", []),
             "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")},
             "golden": gl.get("golden_light", {}), "independence": gl.get("independence", {}),

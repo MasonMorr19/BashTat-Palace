@@ -434,3 +434,16 @@ main .pfzoom button.seen { border-color:var(--accent); } main .pfzoom button.on 
 @media (max-width:520px) { .pfgrid { grid-template-columns:1fr 1fr; gap:10px; } main .rvplace { grid-template-columns:minmax(0,1fr) 70px; } .rvplace small { grid-column:2; } }
 main .pfchips .chip { text-transform:none; letter-spacing:0; font-size:.95rem; padding:8px 14px; background:var(--card); color:var(--ink); border:1px solid var(--line); } main .pfchips .chip.on { background:var(--accent); color:#fff; border-color:var(--accent); } main .pfchips .chip:hover { border-color:var(--accent); } .pfchips > .meta { align-self:center; }
 .rvpic .picbox, .pfstage .picbox { max-width:420px; } .pfcard .picbox { max-width:none; width:100%; }
+/* ↔️ Side by side */
+.triowrap { overflow-x:auto; background:var(--card); border-radius:14px; padding:6px 14px; margin:12px 0; box-shadow:var(--shadow); }
+.trio { width:100%; border-collapse:collapse; }
+.trio th, .trio td { padding:8px 10px; text-align:left; border-bottom:1px solid var(--wline); vertical-align:top; overflow-wrap:anywhere; }
+.trio tbody tr:last-child > * { border-bottom:0; }
+.trio thead th { font-size:1.15rem; }
+.trio small { display:block; font-weight:400; font-size:.8rem; opacity:.75; }
+.trio tbody th { font-weight:400; opacity:.75; white-space:nowrap; }
+.trio .cell { font:inherit; color:var(--accent); background:none; border:0; padding:0; text-align:left; cursor:pointer; overflow-wrap:anywhere; }
+.trio .cell:hover { text-decoration:underline; }
+.triopick { display:flex; gap:8px; align-items:center; margin:10px 0; }
+.triopick select { font:inherit; flex:1 1 0; min-width:0; max-width:520px; padding:8px; border-radius:10px; }
+@media (max-width:600px) { .triowrap { padding:4px 6px; } .trio th, .trio td { padding:7px 4px; font-size:.95rem; } .trio thead th { font-size:1rem; } }
