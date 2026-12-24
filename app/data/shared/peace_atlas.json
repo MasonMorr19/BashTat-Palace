@@ -52,6 +52,8 @@
     {"id": "omsk", "name": "Omsk", "native": "Омск", "lat": 54.9885, "lon": 73.3242, "src": "Wikipedia (Omsk)",
      "walks": [["*", "russia", "omsk"]]},
     {"id": "tomsk", "name": "Tomsk", "native": "Томск", "lat": 56.4847, "lon": 84.9482, "src": "Wikipedia (Tomsk)",
-     "walks": [["*", "russia", "tomsk"]]}
+     "walks": [["*", "russia", "tomsk"]]},
+    {"id": "moscow", "name": "Moscow, the Manege", "native": "Москва", "lat": 55.7536, "lon": 37.6123, "src": "Wikipedia (Manege, Moscow); TASS (Russian Energy Week 2026 at the Manege)",
+     "walks": [["*", "russia", "energy_week"]]}
   ]
 }

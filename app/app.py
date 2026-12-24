@@ -337,7 +337,8 @@ TATAR_ONLY = ("Verb Lab", "Tatar Grammar", "Сәлам course", "Lectures & Book
 BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "grammar", "🕊️ Peace Gate": "peace", "☮️ Peace atlas": "atlas",
                  "➕ Add word": "addword", "📚 Text hunt": "hunt",
                  "📐 Russian Grammar": "rugrammar"}
-TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı")
+TURKISH_ONLY = ("Şiir ve Şarkı",)
+VERB_SHEET = ("Verb Sheet",)  # Bashkort and Turkish (Tatar has the fuller Verb Lab)
 RUSSIAN_ONLY = ("Russian Grammar",)
 NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet", "russian": "RusNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
@@ -356,6 +357,13 @@ def browser_room(tab: str, palace: str):
     start = "<script>window.BASHTAT_START = " + json.dumps({"tab": tab, "palace": palace}) + ";</script>"
     html = explorer_page(hosted=True).replace('<script>\nwindow.BASHTAT_HOSTED', start + '<script>\nwindow.BASHTAT_HOSTED', 1)
     components.html(html, height=900, scrolling=True)
+
+
+def new_room_first(tab: str, older: str):
+    """The browser app's room on top; the older Streamlit page stays one click away."""
+    if st.radio("Room", ["✨ New room", older], horizontal=True, key=f"which_{tab}", label_visibility="collapsed") != older:
+        browser_room(tab, current_palace())
+        st.stop()
 
 
 def current_palace() -> str:
@@ -1136,11 +1144,11 @@ elif current_palace() == "russian":
     pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Peace atlas", "Russian Grammar", "Net Explorer"))]
     pages = [p.replace("BashkortNet", NET_NAME["russian"]) for p in pages]
 else:
-    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
+    hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY + VERB_SHEET)
     pages = [p for p in pages if not any(t in p for t in hidden + RUSSIAN_ONLY)]
     pages = [p.replace("BashkortNet", NET_NAME[current_palace()]) for p in pages]
     st.sidebar.caption(f"Coming to {P()['name']} as its {P()['lang']} content is written: "
-                       + ", ".join(h for h in hidden if h not in TURKISH_ONLY) + ".")
+                       + ", ".join(h for h in hidden if h not in TURKISH_ONLY + VERB_SHEET) + ".")
 
 selected_page = st.sidebar.radio("Navigate", pages, label_visibility="collapsed")
 LANG = P()["lang"]  # "Bashkir" or "Tatar": the shared rooms speak of the palace you are in
@@ -2864,6 +2872,7 @@ elif "Audio Dictionary" in selected_page:
 
 # === PAGE: REVIEW (Fixed ZeroDivisionError) ===
 elif "Review" in selected_page:
+    new_room_first("review", "🗂️ Older review list (SM-2)")
     st.title("🔄 Spaced Repetition Review")
     st.markdown("*Review learned words using the SM-2 algorithm for optimal retention.*")
 
@@ -4248,36 +4257,9 @@ elif "Tatarstan map" in selected_page:
 
 # === PAGE: VERB SHEET (Turkish Mind) ===
 elif "Verb Sheet" in selected_page:
-    st.title("📇 Fiil tablosu · Turkish verb sheet")
-    data = _load_json("turkish", "verbs.json", {"verbs": [], "filled": 0})
-    total = sum(len(t["rows"]) * 2 for v in data["verbs"] for t in v["tenses"])
-    st.markdown("*One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in "
-                "Obsidian (Türkiye Vault → verbs/), then run **build_turkish.bat**. … = not filled in yet.*")
-    st.caption(f"🏮 {data['filled']} of {total} forms filled in")
-    q = st.text_input("Search a verb (Turkish or English)", key="tr_verb_search").strip().lower()
-    verbs = [v for v in data["verbs"] if not q or q in v["infinitive"].lower() or q in v["english"].lower()]
-    ncol = 3  # desktop rule: three equal columns (Streamlit stacks them on a phone)
-    for i in range(0, len(verbs), ncol):
-        cols = st.columns(ncol)
-        for col, v in zip(cols, verbs[i:i + ncol]):
-            with col.container(border=True):
-                st.markdown(f"<div style='font-size:1.7em;font-weight:700'>{v['infinitive']}</div>"
-                            f"<div style='color:#666'>{v['english']} · {v['station']}</div>", unsafe_allow_html=True)
-                if st.button("🔊", key=f"trv_say_{v['infinitive']}"):
-                    play_audio(v["infinitive"])
-                tabs = st.tabs([t["en"] for t in v["tenses"]])
-                for tab, t in zip(tabs, v["tenses"]):
-                    with tab:
-                        rows = "".join(
-                            f"<tr><td style='color:#777'>{p}</td>"
-                            f"<td style='background:#eaf4ec;font-size:1.15em'>{yes}</td>"
-                            f"<td style='background:#f9ebe6;color:#9a3b2b;font-size:1.15em'>{no}</td></tr>"
-                            for p, yes, no in t["rows"])
-                        st.markdown(f"<div style='color:#777;font-size:.9em'>{t['tr']} · {t['suffix']}</div>"
-                                    "<table style='width:100%;border-collapse:collapse'>"
-                                    "<tr><th></th><th style='background:#cfe3d2'>+ yes</th>"
-                                    f"<th style='background:#f0d2cb'>− no</th></tr>{rows}</table>",
-                                    unsafe_allow_html=True)
+    # The browser app's own sheet (Tatar worksheet layout), so the PC app and Streamlit match
+    st.title("🧩 Bashkort verb sheet" if current_palace() == "bashkir" else "📇 Fiil tablosu · Turkish verb sheet")
+    browser_room("baverbs" if current_palace() == "bashkir" else "trverbs", current_palace())
 
 # === PAGE: ŞİİR VE ŞARKI (Turkish Mind) ===
 elif "Şiir ve Şarkı" in selected_page:
@@ -4303,6 +4285,7 @@ elif "Şiir ve Şarkı" in selected_page:
 
 # === PAGE: POOK PLACES (Turkish Mind) ===
 elif "Perches" in selected_page:
+    new_room_first("pook", "📜 Older list")
     st.title("🦅 Perches · zoom in room by room")
     entries, places = nature_walk.load()
     st.subheader("🌲 Nature walk · 🏠 Everyday life")
