@@ -1340,11 +1340,11 @@
   // Three kinds: real places with facts (pook), the illustrated walks, and stations with seven pictures. ----
   var PFKEY = "bashtat-perch-v1", PFZ = ["eagle", "gate", "path", "heart", "close", "listen", "lookout"];
   var PFZN = { eagle: "🦅 Eagle's eye", gate: "🚪 Gate", path: "🛤️ Path", heart: "❤️ Heart", close: "✋ Close-up", listen: "👂 Listen", lookout: "🔭 Lookout" };
-  var PFT = [["all", "All"], ["place", "🏛️ Real places"], ["walk", "🌲 Illustrated walks"], ["station", "🏮 Stations"]];
+  var PFT = [["all", "All"], ["place", "🏛️ Real places"], ["walk", "🌲 Illustrated walks"], ["station", "🏮 Stations"], ["own", "✍️ Yours"]];
   function pfStore() { try { return JSON.parse(localStorage.getItem(PFKEY) || "{}"); } catch (e) { return {}; } }
   function pfSave(o) { try { localStorage.setItem(PFKEY, JSON.stringify(o)); } catch (e) { /* private mode */ } }
   var perchIx = {};
-  function perches(p) {
+  function perchBase(p) {
     if (perchIx[p.id]) return perchIx[p.id];
     var out = [], clips = (D.clips || {})[p.id] || {}, art = D.palaces.find(function (x) { return x.id === "russian"; });
     p.wings.forEach(function (w) {
@@ -1364,6 +1364,140 @@
     });
     out.forEach(function (o) { o.hay = (o.name + " " + o.en + " " + o.kind + " " + o.wing.name).toLowerCase(); });
     return perchIx[p.id] = out;
+  }
+
+  // ---- ✍️ Your own Perch: kept in this browser only (localStorage), in the same shape as the others. ----
+  var OWNKEY = "bashtat-own-perch-v1", ownIx = {}, OWNW = { name: "✍️ Your own" };
+  function ownStore() { try { var o = JSON.parse(localStorage.getItem(OWNKEY) || "{}"); return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } }
+  function ownSave(o) { ownIx = {}; try { localStorage.setItem(OWNKEY, JSON.stringify(o)); return true; } catch (e) { return false; } }
+  function ownList(pid) { var a = ownStore()[pid]; return Array.isArray(a) ? a : []; }
+  // Every word of this Mind that has an English meaning, with the first picture it is seen in.
+  var ownWix = {};
+  function ownWords(p) {
+    if (ownWix[p.id]) return ownWix[p.id];
+    var M = {}, clips = (D.clips || {})[p.id] || {};
+    perchBase(p).forEach(function (o) { o.rooms.forEach(function (r) { r.words.forEach(function (x) { var k = String(x.w).toLowerCase(); if (x.en && !M[k]) M[k] = { w: x.w, en: x.en, clip: x.clip || clips[x.w], pal: r.pal, pic: r.pic }; }); }); });
+    allWords(p).forEach(function (x) { var k = x.w.toLowerCase(); if (!M[k]) M[k] = { w: x.w, en: x.en, clip: x.clip }; });
+    return ownWix[p.id] = M;
+  }
+  function ownPerches(p) {
+    if (ownIx[p.id]) return ownIx[p.id];
+    var W = ownWords(p);
+    return ownIx[p.id] = ownList(p.id).map(function (o) {
+      var rooms = (o.rooms || []).map(function (r, i) {
+        var ws = (r.words || []).map(function (w) { return W[String(w).toLowerCase()] || { w: String(w), en: "" }; }), seen = ws.filter(function (x) { return x.pic; })[0];
+        return { zoom: PFZ[i], pal: seen && seen.pal, pic: seen && seen.pic, img: /^data:image\/jpeg;base64,/.test(r.img || "") ? r.img : "", title: "", scene: r.scene || "", words: ws, lines: [] };
+      }).filter(function (r) { return r.scene || r.words.length || r.img; });
+      return { key: "own-" + o.id, type: "own", name: o.name, en: "Only on this device", kind: "own", wing: OWNW, rooms: rooms, own: o.id, hay: (o.name + " own").toLowerCase() };
+    }).filter(function (o) { return o.rooms.length; });
+  }
+  function perches(p) { var own = ownPerches(p); return own.length ? own.concat(perchBase(p)) : perchBase(p); }
+  function roomPic(r) {
+    if (r.img) return '<span class="picbox"><img class="pic" alt="" src="' + esc(r.img) + '"></span>';
+    return r.pic ? picture(r.pal, r.pic) : '<span class="ownblank">' + (PFZN[r.zoom] || "✍️").split(" ")[0] + "</span>";
+  }
+  function viewOwn(p) {
+    var O = pf().own, code = L(p).code, W = ownWords(p);
+    var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ✍️ Your own</div><div class="panel"><p class="meta">Pick a place you know by heart: your street, a classroom, a kitchen. Walk through it in your mind and leave a word in each spot. It stays in this browser; nothing is sent anywhere.</p>' +
+      '<label class="ownroom">Name of the place <input data-own="name" maxlength="80" value="' + esc(O.name) + '" placeholder="My grandmother\'s kitchen"></label></div>' +
+      '<datalist id="ownwords">' + Object.keys(W).map(function (k) { return '<option value="' + esc(W[k].w) + '">' + esc(W[k].en) + "</option>"; }).join("") + "</datalist>";
+    h += PFZ.map(function (z, i) {
+      var r = O.rooms[i];
+      return '<div class="panel ownroom"><h4>' + PFZN[z] + '</h4><label>What do you see? <input data-own="scene|' + i + '" maxlength="200" value="' + esc(r.scene) + '" placeholder="' + esc(OWNHINT[i]) + '"></label><div class="ownws">' + [0, 1].map(function (n) {
+        var x = W[String(r.words[n] || "").toLowerCase()];
+        return '<label>Word ' + (n + 1) + ' <input list="ownwords" lang="' + code + '" data-own="word|' + i + "|" + n + '" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" value="' + esc(r.words[n] || "") + '" placeholder="Type it, or its English"><small data-ownen="' + i + "|" + n + '">' + (x ? esc(x.en) + (x.clip ? " · ▶ recorded" : "") : "") + "</small></label>"; }).join("") + "</div>" +
+        '<div class="row"><label class="btn">📷 ' + (r.img ? "Another photo" : "Add a photo") + ' <input type="file" accept="image/*" data-ownimg="' + i + '" hidden></label>' + (r.img ? ' <img class="ownthumb" alt="Your photo" src="' + esc(r.img) + '"> <button class="btn" data-pf="ownnoimg|' + i + '">Take it out</button>' : "") + "</div></div>"; }).join("");
+    return h + (O.msg ? '<p class="note" role="status">' + esc(O.msg) + "</p>" : "") + '<div class="row"><button class="btn good" data-pf="ownsave">🏮 Save my Perch</button> <button class="btn" data-pf="close">Leave without saving</button></div>';
+  }
+  var OWNHINT = ["The whole place from above", "The door, the first thing you touch", "The way in", "The middle, where people sit", "One small thing in your hand", "What do you hear?", "The view when you turn round"];
+  function ownEdit(p, id) {
+    var o = ownList(p.id).filter(function (x) { return x.id === id; })[0] || { id: "", name: "", rooms: [] };
+    pf().own = { pal: p.id, id: o.id, name: o.name, rooms: PFZ.map(function (_, i) { var r = (o.rooms || [])[i] || {}; return { scene: r.scene || "", words: (r.words || []).slice(0, 2), img: r.img || "" }; }) };
+  }
+  // An English word typed in a word box becomes the word of this Mind.
+  function ownWord(p, t) {
+    t = tidy(t); var W = ownWords(p), k = t.toLowerCase(); if (!t || W[k]) return t && W[k].w || "";
+    var ks = Object.keys(W), hit = ks.filter(function (x) { return W[x].en.toLowerCase() === k; })[0] || ks.filter(function (x) { return W[x].en.toLowerCase().split(/[,;\/(]\s*/).some(function (e) { return e.trim() === k; }); })[0];
+    return hit ? W[hit].w : t;
+  }
+  function ownKeep(p) {
+    var O = pf().own, S = ownStore(), a = ownList(p.id).slice();
+    var rec = { id: O.id || String(Date.now()), name: tidy(O.name), rooms: O.rooms.map(function (r) { return { scene: r.scene.trim(), words: r.words.map(function (w) { return ownWord(p, w || ""); }).filter(Boolean), img: r.img }; }) };
+    if (!rec.name) { O.msg = "Give the place a name first."; return; }
+    if (!rec.rooms.some(function (r) { return r.scene || r.words.length || r.img; })) { O.msg = "Leave a word, a line or a photo in at least one spot."; return; }
+    var at = a.map(function (x) { return x.id; }).indexOf(rec.id); if (at < 0) a.unshift(rec); else a[at] = rec;
+    S[p.id] = a;
+    if (!ownSave(S)) { O.msg = "This browser has no room left. Take out a photo and save again."; return; }
+    pf().own = null; pf().open = "own-" + rec.id; pf().room = 0; pf().done = false;
+  }
+  document.addEventListener("input", function (e) {
+    var k = e.target.dataset && e.target.dataset.own, O = pf().own; if (!k || !O) return;
+    var a = k.split("|"), v = e.target.value;
+    if (a[0] === "name") O.name = v; else if (a[0] === "scene") O.rooms[+a[1]].scene = v;
+    else { O.rooms[+a[1]].words[+a[2]] = v; var x = ownWords(palace())[ownWord(palace(), v).toLowerCase()], el = document.querySelector('[data-ownen="' + a[1] + "|" + a[2] + '"]');
+      el.textContent = x ? x.w + " · " + x.en + (x.clip ? " · ▶ recorded" : "") : v.trim() ? "Not in this palace yet: kept as you typed it" : ""; }
+  });
+  document.addEventListener("change", function (e) {
+    var i = e.target.dataset && e.target.dataset.ownimg, f = e.target.files && e.target.files[0], O = pf().own; if (i == null || !f || !O) return;
+    var url = URL.createObjectURL(f), im = new Image();
+    im.onload = function () {  // small and stripped of its place and date
+      var s = Math.min(1, 640 / Math.max(im.width, im.height)), c = document.createElement("canvas"); c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+      c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); O.rooms[+i].img = c.toDataURL("image/jpeg", 0.75); O.msg = ""; URL.revokeObjectURL(url); render(); };
+    im.onerror = function () { O.msg = "That file could not be opened as a picture."; URL.revokeObjectURL(url); render(); };
+    im.src = url;
+  });
+
+  // ---- 🥾 Walk-through mode: Perches joined into one road (app/data/shared/perch_routes.json). ----
+  function wkRoutes(p) { return ((D.rooms || {}).routes || []).filter(function (r) { return r.minds.indexOf(p.id) >= 0; }); }
+  function wkSteps(p, r, full) {
+    var out = []; r.stops.forEach(function (s, n) {
+      var o = pfFind(p, s[0]); if (!o) return;
+      o.rooms.forEach(function (z, i) { if (full || ["gate", "heart", "lookout"].indexOf(z.zoom) >= 0) out.push({ o: o, i: i, stop: n, say: s[1], first: !out.length || out[out.length - 1].stop !== n }); }); });
+    return out;
+  }
+  function wkMenu(p) {
+    return '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › 🥾 Walk-through</div><p class="meta">Several Perches joined into one road, seen through your own eyes. Step on when you have heard the words, or let it walk for you.</p>' +
+      '<div class="pfgrid">' + wkRoutes(p).map(function (r) {
+        var S = wkSteps(p, r, false), z = S[0].o.rooms[S[0].i];
+        return '<div class="pfcard wkcard">' + roomPic(z).replace(/<button[^]*?<\/button>/, "") + "<b>" + r.icon + " " + esc(r.name) + "</b><small>" + r.stops.length + " places, " + esc(r.how) + '</small><span class="row"><button class="btn good" data-pf="wkgo|' + r.id + '|0">' + S.length + ' steps</button> <button class="btn" data-pf="wkgo|' + r.id + '|1">Every picture · ' + wkSteps(p, r, true).length + "</button></span></div>"; }).join("") + "</div>";
+  }
+  function viewWk(p) {
+    var K = pf().wk, code = L(p).code;
+    if (!K.id) return wkMenu(p);
+    var r = wkRoutes(p).filter(function (x) { return x.id === K.id; })[0]; if (!r) { K.id = null; return wkMenu(p); }
+    var S = wkSteps(p, r, K.full);
+    if (K.at >= S.length) {
+      var door = (((D.rooms || {}).peace || {}).doors || []).filter(function (d) { return d.palace === p.id; })[0], seen = {};
+      return '<div class="crumbs"><button class="linkish" data-pf="walks">🥾 All roads</button></div><div class="panel rvend"><h3>🏮 You walked: ' + r.icon + " " + esc(r.name) + "</h3>" +
+        (door ? '<p class="rvpeace">🕊️ <button class="cell" data-say="' + esc(door.w) + '" lang="' + code + '">' + esc(door.w) + "</button> · peace</p>" : "") + "<p>What did you pass? Say it, then tap to check.</p><p>" + S.map(function (s) { return s.o.rooms[s.i].words[0]; }).filter(function (x) { if (!x || !x.en || seen[x.w]) return false; seen[x.w] = 1; return true; }).map(function (x) {
+          return '<button class="btn" data-wkw="' + esc(x.w) + '" lang="' + code + '">' + esc(x.en) + "</button>"; }).join(" ") + '</p><button class="btn good" data-pf="walks">Another road</button></div>';
+    }
+    var s = S[K.at], z = s.o.rooms[s.i];
+    return '<div class="crumbs"><button class="linkish" data-pf="walks">🥾 All roads</button> › ' + r.icon + " " + esc(r.name) + '</div><div class="panel pfone wk">' +
+      '<div class="wkroad" role="img" aria-label="Place ' + (s.stop + 1) + " of " + r.stops.length + '">' + r.stops.map(function (_, n) { return '<i class="' + (n < s.stop ? "on" : n === s.stop ? "here" : "") + '">' + (n === s.stop ? r.icon : "") + "</i>"; }).join("") + "</div>" +
+      (s.first ? '<p class="wksay">' + esc(s.say) + "</p>" : "") + '<div class="pfstage">' + roomPic(z) + "</div><h4>" + esc(s.o.name) + ' <span class="meta">' + esc(PFZN[z.zoom] || "") + "</span></h4>" +
+      '<div class="pfwords">' + z.words.map(function (x) { return '<div class="pfword"><b lang="' + code + '">' + esc(x.w) + "</b><span>" + esc(x.en || "") + "</span>" + (x.clip ? '<button class="btn play" data-clip="' + esc(x.clip) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>' : '<button class="btn play" data-say="' + esc(x.w) + '" aria-label="Listen: ' + esc(x.w) + '">▶</button>') + "</div>"; }).join("") + "</div>" +
+      '<div class="row pfnav"><button class="btn" data-pf="wkat|' + (K.at - 1) + '"' + (K.at ? "" : " disabled") + '>← Back</button> <button class="btn good" data-pf="wkat|' + (K.at + 1) + '">' + (K.at + 1 < S.length ? "Step on →" : "🕊️ Arrive") + '</button> <button class="btn" data-pf="wkauto">' + (K.auto ? "⏹ Stop" : "▶ Walk it for me") + '</button></div><p class="meta">Step ' + (K.at + 1) + " of " + S.length + "</p></div>";
+  }
+  function wkSee(p) { var K = pf().wk, r = wkRoutes(p).filter(function (x) { return x.id === K.id; })[0], s = r && wkSteps(p, r, K.full)[K.at]; if (s) pfVisit(p, s.o.key, s.i); return s; }
+  function wkAuto(p) {
+    var run = tourRun = {}, K = pf().wk; K.auto = true;
+    (function step() {
+      if (tourRun !== run || state.tab !== "pook" || pf().wk !== K || state.palace !== p.id) return;
+      var s = wkSee(p); if (!s) { pfStop(); render(); return; }
+      render();
+      sayAll(p, s.o.rooms[s.i].words, function () { return tourRun === run; }, function () { K.at++; step(); }, s.first ? 2500 : 600);
+    })();
+  }
+  // Say the words one after another, then go on; a missing or stuck sound never holds up the walk.
+  function sayAll(p, words, alive, then, wait) {
+    var ws = words.slice();
+    setTimeout(function word() {
+      if (!alive()) return;
+      if (!ws.length) { setTimeout(function () { if (alive()) then(); }, 1200); return; }
+      var x = ws.shift(), once = false, go = function () { if (!once) { once = true; setTimeout(word, 700); } };
+      if (x.clip) { play(p, x.clip, go); setTimeout(go, 6000); } else setTimeout(go, 900);
+    }, wait);
   }
   function pfFind(p, key) { return perches(p).filter(function (o) { return o.key === key; })[0]; }
   function pf() { return state.pf || (state.pf = { q: "", type: "all", see: "all", n: 24 }); }
@@ -1387,7 +1521,7 @@
   }
   function pfCard(p, m) {
     var o = m.o, h = m.hits[0], r = o.rooms[h ? h.i : 0];
-    return '<button class="pfcard" data-pf="open|' + esc(o.key) + "|" + (h ? h.i : 0) + '">' + picture(r.pal, r.pic).replace(/<button[^]*?<\/button>/, "") + "<b>" + esc(o.name) + "</b><small>" + esc(o.en) + "</small>" +
+    return '<button class="pfcard" data-pf="open|' + esc(o.key) + "|" + (h ? h.i : 0) + '">' + roomPic(r).replace(/<button[^]*?<\/button>/, "") + "<b>" + esc(o.name) + "</b><small>" + esc(o.en) + "</small>" +
       (h ? '<span class="pfhit">' + PFZN[r.zoom].split(" ")[0] + " <b lang=\"" + L(p).code + '">' + esc(h.x.w) + "</b> · " + esc(h.x.en) + "</span>" : "") +
       '<span class="pfdots" role="img" aria-label="' + m.seen + " of " + o.rooms.length + ' rooms visited">' + o.rooms.map(function (_, i) { return '<i class="' + (((pfStore()[p.id] || {})[o.key] || []).indexOf(i) >= 0 ? "on" : "") + '"></i>'; }).join("") + "</span></button>";
   }
@@ -1418,7 +1552,7 @@
     var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ' + esc(o.wing.name.split(" – ")[0]) + "</div>";
     h += '<div class="panel pfone"><h3>' + esc(o.name) + ' <small class="meta">' + esc(o.en) + '</small></h3><div class="pfzoom">' + o.rooms.map(function (z, n) {
       return '<button class="' + (n === i ? "on" : V.indexOf(n) >= 0 ? "seen" : "") + '" aria-pressed="' + (n === i) + '" title="' + esc(PFZN[z.zoom] || z.zoom) + '" data-pf="room|' + n + '">' + (PFZN[z.zoom] || "•").split(" ")[0] + "</button>"; }).join("") + "</div>";
-    h += '<div class="pfstage z' + PFZ.indexOf(r.zoom) + '">' + picture(r.pal, r.pic) + "</div>" +
+    h += '<div class="pfstage z' + PFZ.indexOf(r.zoom) + '">' + roomPic(r) + "</div>" +
       "<h4>" + esc(PFZN[r.zoom] || r.zoom) + (r.title ? ' <span class="meta" lang="' + code + '">' + esc(r.title) + "</span>" : "") + "</h4>" + (r.scene ? '<p class="scene">' + esc(r.scene) + "</p>" : "");
     h += '<div class="pfwords">' + r.words.map(function (x, n) {
       var hid = F.cover && !(F.shown || {})[n];
@@ -1433,6 +1567,7 @@
     }
     var near = shuffleOnce(o, pfNear(p, o));
     if (near.length) h += "<h3>Fly on by a shared word</h3><div class=\"chips pfchips\">" + near.slice(0, 6).map(function (n) { return '<button class="chip" data-pf="open|' + esc(n.o.key) + "|" + n.i + '"><b lang="' + code + '">' + esc(n.x.w) + "</b> → " + esc(n.o.name) + "</button>"; }).join("") + "</div>";
+    if (o.type === "own") h += '<div class="row"><button class="btn" data-pf="ownedit|' + esc(o.own) + '">✍️ Change it</button> <button class="btn" data-pf="owndel|' + esc(o.own) + '">' + (F.del === o.own ? "Yes, remove it for good" : "Remove") + "</button></div>";
     if (o.type === "walk") h += '<h3>The same Perch in another Mind</h3><div class="chips pfchips">' + D.palaces.filter(function (z) { return z.id !== p.id; }).map(function (z) { return '<button class="chip" data-pf="mind|' + z.id + '">' + esc(lname(z)) + "</button>"; }).join("") + "</div>";
     if (o.type === "station") h += '<button class="btn" data-rv="go|' + esc(o.wing.id) + "|" + esc(o.st.id) + '">🏮 Open this station</button>';
     if (o.type === "place") h += '<details class="panel"><summary>Facts, sources and the whole table</summary>' + viewPook(p, { name: o.wing.name, pook: [o.x] }) + "</details>";
@@ -1443,7 +1578,7 @@
   function shuffleOnce(o, a) { return nearKept[o.key] || (nearKept[o.key] = shuffle(a)); }
   // Which Perch is this? One picture, four names.
   function pfQuiz(p) {
-    var all = perches(p), o = all[rnd(all.length)], names = {}; names[o.name] = 1;
+    var all = perchBase(p), o = all[rnd(all.length)], names = {}; names[o.name] = 1;
     var wrong = shuffle(all).filter(function (z) { if (names[z.name]) return false; names[z.name] = 1; return true; }).slice(0, 3);
     var old = pf().quiz || { right: 0, n: 0 };
     pf().quiz = { o: o, r: rnd(o.rooms.length), opts: shuffle([o].concat(wrong)), pick: null, right: old.right, n: old.n };
@@ -1458,43 +1593,49 @@
   function viewPookAll(p) {
     var F = pf(), all = perches(p), open = F.open && pfFind(p, F.open);
     if (F.quiz && F.quiz.o && all.indexOf(F.quiz.o) >= 0) return viewPfQuiz(p);
+    if (F.own && F.own.pal !== p.id) F.own = null;  // you changed Mind while writing: its words belong to the other one
+    if (F.own) return viewOwn(p);
+    if (F.wk) return viewWk(p);
     if (open) return viewPerch(p, open);
     var V = pfStore()[p.id] || {}, rooms = 0, seen = 0; all.forEach(function (o) { rooms += o.rooms.length; seen += (V[o.key] || []).length; });
-    var day = all[today() % all.length];
+    var base = perchBase(p), day = base[today() % base.length];
     var n = {}; all.forEach(function (o) { n[o.type] = (n[o.type] || 0) + 1; });
     var h = '<p class="meta">' + all.length + " Perches, " + rooms.toLocaleString() + " pictures. Each zooms in from the eagle's eye to the lookout." + (seen ? " 🏮 You have been in " + seen.toLocaleString() + " of them." : "") + "</p>" +
-      '<div class="row"><input id="pfq" class="search" type="search" aria-label="Find a Perch" placeholder="Find a place or a word: river, bread, ' + esc(all[0].rooms[0].words[0].w) + '…" value="' + esc(F.q) + '"></div>' +
+      '<div class="row"><input id="pfq" class="search" type="search" aria-label="Find a Perch" placeholder="Find a place or a word: river, bread, ' + esc(base[0].rooms[0].words[0].w) + '…" value="' + esc(F.q) + '"></div>' +
       '<div class="chips pfchips">' + PFT.filter(function (t) { return t[0] === "all" || n[t[0]]; }).map(function (t) { return '<button class="chip' + (F.type === t[0] ? " on" : "") + '" aria-pressed="' + (F.type === t[0]) + '" data-pf="type|' + t[0] + '">' + t[1] + (n[t[0]] ? " · " + n[t[0]] : "") + "</button>"; }).join("") +
       [["new", "Not visited yet"], ["full", "🏮 Fully walked"]].map(function (t) { return '<button class="chip' + (F.see === t[0] ? " on" : "") + '" aria-pressed="' + (F.see === t[0]) + '" data-pf="see|' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div>" +
-      '<div class="row"><button class="btn" data-pf="open|' + esc(day.key) + '|0">🌅 Perch of the day: ' + esc(day.name) + '</button> <button class="btn" data-pf="surprise">🎲 Surprise me</button> <button class="btn" data-pf="quiz">📍 Where am I?</button></div>';
+      '<div class="row"><button class="btn" data-pf="open|' + esc(day.key) + '|0">🌅 Perch of the day: ' + esc(day.name) + '</button> <button class="btn" data-pf="surprise">🎲 Surprise me</button> <button class="btn" data-pf="quiz">📍 Where am I?</button> <button class="btn" data-pf="walks">🥾 Walk-through</button> <button class="btn" data-pf="ownedit|">✍️ Make your own Perch</button></div>';
     return h + '<div id="pfres">' + pfResults(p) + "</div>";
   }
   var tourRun = null;
-  function pfStop() { tourRun = null; if (state.pf) state.pf.tour = false; }
+  function pfStop() { tourRun = null; if (state.pf) { state.pf.tour = false; if (state.pf.wk) state.pf.wk.auto = false; } }
   function pfTour(p, o) {
     var run = tourRun = {}, F = pf(); F.tour = true; F.cover = false;
     (function room(i) {
       if (tourRun !== run || state.tab !== "pook" || F.open !== o.key) return;
       if (i >= o.rooms.length) { pfStop(); F.done = true; render(); return; }
       F.room = i; pfVisit(p, o.key, i); render();
-      var ws = o.rooms[i].words.slice();
-      (function word() {
-        if (tourRun !== run) return;
-        if (!ws.length) { setTimeout(function () { if (tourRun === run) room(i + 1); }, 1200); return; }
-        var x = ws.shift(), once = false, go = function () { if (!once) { once = true; setTimeout(word, 700); } };
-        if (x.clip) { play(p, x.clip, go); setTimeout(go, 6000); } else setTimeout(go, 900);
-      })();
+      sayAll(p, o.rooms[i].words, function () { return tourRun === run; }, function () { room(i + 1); }, 0);
     })(F.room && F.room < o.rooms.length - 1 ? F.room : 0);
   }
   function pfDo(p, cmd) {
-    var a = cmd.split("|"), F = pf(), o = F.open && pfFind(p, F.open), wasTour = F.tour, top = false;
-    if (a[0] !== "tour" || wasTour) { pfStop(); if (wasTour) hush(); }
+    var a = cmd.split("|"), F = pf(), o = F.open && pfFind(p, F.open), wasTour = F.tour, wasAuto = F.wk && F.wk.auto, top = false;
+    if (a[0] !== "tour" || wasTour) { pfStop(); if (wasTour || wasAuto) hush(); }
+    if (a[0] !== "owndel") F.del = null;
     if (a[0] === "tour") { if (!wasTour) { F.done = false; pfTour(p, o); return; } }
-    else if (a[0] === "open") { F.quiz = null; F.open = a[1]; F.room = +a[2]; F.done = false; F.shown = {}; pfVisit(p, a[1], F.room); top = true; }
+    else if (a[0] === "walks") { F.wk = { id: null }; F.open = null; F.own = null; top = true; }
+    else if (a[0] === "wkgo") { F.wk = { id: a[1], full: a[2] === "1", at: 0 }; wkSee(p); top = true; }
+    else if (a[0] === "wkat") { F.wk.at = Math.max(0, +a[1]); wkSee(p); }
+    else if (a[0] === "wkauto") { if (!wasAuto) { wkAuto(p); return; } }
+    else if (a[0] === "ownedit") { ownEdit(p, a[1]); F.wk = null; top = true; }
+    else if (a[0] === "ownnoimg") F.own.rooms[+a[1]].img = "";
+    else if (a[0] === "ownsave") { ownKeep(p); top = !F.own; if (!F.own) pfVisit(p, F.open, 0); }
+    else if (a[0] === "owndel") { if (F.del !== a[1]) F.del = a[1]; else { var OS = ownStore(); OS[p.id] = ownList(p.id).filter(function (x) { return x.id !== a[1]; }); ownSave(OS); F.del = null; F.open = null; } }
+    else if (a[0] === "open") { F.quiz = null; F.wk = null; F.own = null; F.open = a[1]; F.room = +a[2]; F.done = false; F.shown = {}; pfVisit(p, a[1], F.room); top = true; }
     else if (a[0] === "surprise") { var all = perches(p), V = pfStore()[p.id] || {}, un = all.filter(function (z) { return !V[z.key]; }), z = (un.length ? un : all); z = z[rnd(z.length)]; return pfDo(p, "open|" + z.key + "|0"); }
     else if (a[0] === "room") { F.room = +a[1]; F.shown = {}; F.done = false; pfVisit(p, F.open, F.room); }
     else if (a[0] === "done") F.done = true;
-    else if (a[0] === "close") { F.open = null; F.quiz = null; top = true; }
+    else if (a[0] === "close") { F.open = null; F.quiz = null; F.wk = null; F.own = null; top = true; }
     else if (a[0] === "type") { F.type = a[1]; F.n = 24; }
     else if (a[0] === "see") { F.see = F.see === a[1] ? "all" : a[1]; F.n = 24; }
     else if (a[0] === "more") F.n += 24;
@@ -1509,6 +1650,9 @@
     var b = e.target.closest("[data-rv],[data-pf],[data-vd]"); if (!b || b.disabled) return;
     if (b.dataset.vd) { vdDo(palace(), b.dataset.vd); return; }
     if (b.dataset.rv) rvDo(palace(), b.dataset.rv); else pfDo(palace(), b.dataset.pf);
+  });
+  document.addEventListener("click", function (e) {  // the end of a road: English turns into the word
+    var b = e.target.closest("[data-wkw]"); if (b) { b.textContent = b.dataset.wkw; b.classList.add("good"); say(b.dataset.wkw); }
   });
   document.addEventListener("change", function (e) { if (e.target.id === "rvscope") rvDo(palace(), "scope|" + e.target.value); });
   document.addEventListener("input", function (e) { if (e.target.id === "pfq") { pf().q = e.target.value; pf().n = 24; document.getElementById("pfres").innerHTML = pfResults(palace()); } });
@@ -2735,7 +2879,7 @@
     if (e.target.id === "ccw") { state.ccw = e.target.value; render(); }
     if (e.target.id === "spw") { state.spw = e.target.value; render(); }
     if (e.target.id === "srate") { var st0 = settings(); st0.rate = +e.target.value; try { localStorage.setItem(SKEY, JSON.stringify(st0)); } catch (er) { /* private mode */ } render(); }
-    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
+    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); ownIx = {}; state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
     if (e.target.id === "selm") { state.selm = +e.target.value; state.sell = 0; render(); }
     if (e.target.id === "sell") { state.sell = +e.target.value; render(); }
     if (e.target.id === "ccode") { state.ccode = e.target.value; render(); }
