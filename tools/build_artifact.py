@@ -73,7 +73,8 @@ def news_only():
     sys.path.insert(0, str(ROOT / "tools"))
     from build_explorer import clip_key
     s = (EX / "data.js").read_text(encoding="utf-8")
-    walk = json.loads(s[s.index("{"):s.rindex("}") + 1])["palaces"]
+    d = json.loads(s[s.index("{"):s.rindex("}") + 1])
+    walk = [d["palaces"], d["rooms"].get("talks", [])]
     said = set()
 
     def strings(x):
@@ -122,7 +123,8 @@ def said_keys():
         elif isinstance(x, list):
             for v in x:
                 strings(v)
-    strings(_walk_and_open()[0])
+    s = (EX / "data.js").read_text(encoding="utf-8")
+    strings([_walk_and_open()[0], json.loads(s[s.index("{"):s.rindex("}") + 1])["rooms"].get("talks", [])])
     return said
 
 
