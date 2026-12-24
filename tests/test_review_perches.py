@@ -108,6 +108,35 @@ class ReviewAndPerches(unittest.TestCase):
                     self.assertTrue(clip(q["id"], x[q["id"]]), f"no recording: {x[q['id']]}")
         self.assertIn("peace", talks[-1]["lines"][-1]["en"].lower())  # the last word is peace
 
+    def test_every_pin_belongs_to_a_perch(self):
+        """📍 Perch map: a pin for each Perch that stands somewhere, inside the map, and none left over."""
+        pins = DATA["rooms"]["pins"]["pins"]
+        own = {x["id"]: x for p in DATA["palaces"] for w in p["wings"] for x in w.get("pook") or []}
+        self.assertEqual([k for k in pins if k not in own], [])
+        self.assertEqual([k for k in pins if own[k].get("lat") is not None], [], "has its own lat/lon already")
+        for k, at in pins.items():
+            self.assertTrue(35 <= at[0] <= 62 and 24 <= at[1] <= 90, (k, at))
+        real = {x["id"] for p in DATA["palaces"] for w in p["wings"] if not w.get("illustrated") for x in w.get("pook") or []}
+        self.assertEqual(sorted(k for k in real if k not in pins and own[k].get("lat") is None), ["sabantuy_field", "yamantau_uraltau"])
+
+    def test_seasons_have_perches_in_every_mind(self):
+        def words(p):
+            for w in p["wings"]:
+                for x in w.get("pook") or []:
+                    for r in x["rooms"]:
+                        yield from (r["words"] if w.get("illustrated") else [y.get("en") or "" for y in r.get("words_en") or [r]])
+                for s in w["stations"]:
+                    by = {y["w"]: y.get("en") or "" for y in s["words"] + (s.get("more") or [])}
+                    for r in s.get("rooms") or []:
+                        yield from (by.get(t, "") for t in r["words"])
+        head = lambda en: re.split(r"[,;(]", en.lower())[0].strip()
+        self.assertEqual(sorted(m for s in DATA["rooms"]["seasons"] for m in s["months"]), list(range(1, 13)))
+        for s in DATA["rooms"]["seasons"]:
+            self.assertNotIn(head("spring/source/wellspring"), s["words"])   # шишмә is water, not a season
+            self.assertNotIn(head("nut (for a bolt)"), s["words"])           # гайка does not grow on a tree
+            for p in DATA["palaces"]:
+                self.assertGreaterEqual(sum(head(e) in s["words"] for e in words(p)), 3, (s["id"], p["id"]))
+
     def test_your_own_perch_stays_in_the_browser(self):
         js = (ROOT / "explorer" / "app.js").read_text(encoding="utf-8")
         own = js[js.index("✍️ Your own Perch: kept"):js.index("🥾 Walk-through mode: Perches")]

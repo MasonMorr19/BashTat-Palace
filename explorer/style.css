@@ -473,3 +473,11 @@ main .pfchips .chip { text-transform:none; letter-spacing:0; font-size:.95rem; p
 .say small { color:var(--soft); } .say b { font-size:1.15rem; } .say .cell { font:inherit; font-weight:600; background:none; border:0; padding:0; text-align:left; color:var(--accent); cursor:pointer; } .say .linkish { text-align:left; } .say .also { display:flex; gap:8px; align-items:baseline; } .say .also small { min-width:4.6em; } .say.wait { border-style:dashed; gap:8px; }
 /* 🛶 The River Road: the language of the place */
 .wklang { margin:0 0 8px; } .wklang b { display:inline-block; padding:3px 12px; border-radius:999px; border:1px solid var(--line); font-weight:600; } .wklang .turn { background:var(--accent); color:#fff; border-color:transparent; }
+/* 🗺️ Perch map and 🧭 Near a town */
+.perchmap { height:min(62vh, 560px); border-radius:14px; border:1px solid var(--line); z-index:0; }
+main .pinline, .mpop .pinline { display:block; width:100%; text-align:left; font:inherit; background:none; border:0; box-shadow:none; padding:6px 4px; color:var(--accent); cursor:pointer; }
+.pinline:hover b { text-decoration:underline; } .pinline small { display:block; color:var(--soft); }
+.mpop { max-height:220px; overflow-y:auto; }
+.pinkey { display:flex; flex-wrap:wrap; gap:14px; } .pinkey i { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:6px; }
+.nearlist > div { display:grid; grid-template-columns:150px 1fr; gap:10px; align-items:center; border-bottom:1px solid var(--line); padding:4px 0; } .nearkm { color:var(--soft); }
+@media (max-width:520px) { .nearlist > div { grid-template-columns:96px 1fr; } }

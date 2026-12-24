@@ -1447,6 +1447,65 @@
     im.src = url;
   });
 
+  // ---- 🍂 Season filter: a room belongs to a season by the words it teaches, or its Perch by its feast (shared/seasons.json). ----
+  var seaIx = {};
+  function seasons() { return (D.rooms || {}).seasons || []; }
+  function season(id) { return seasons().filter(function (s) { return s.id === id; })[0]; }
+  function seaNow() { var m = new Date().getMonth() + 1; return (seasons().filter(function (s) { return s.months.indexOf(m) >= 0; })[0] || {}).id; }
+  function seaRooms(o, id) {
+    var k = o.type === "own" ? "" : o.key + "|" + id + "|" + state.palace; if (k && seaIx[k]) return seaIx[k];
+    var S = season(id), hit = [];
+    o.rooms.forEach(function (r, i) { r.words.forEach(function (x) { if (S.words.indexOf(String(x.en || "").toLowerCase().split(/[,;(]/)[0].trim()) >= 0) hit.push({ i: i, x: x, k: 0 }); }); });
+    if (k) seaIx[k] = hit;
+    return hit;
+  }
+  function seaWhy(o, id) { return (season(id).perches.filter(function (x) { return x[0] === o.key; })[0] || [])[1] || ""; }
+
+  // ---- 📍 Perch map and Near me: every Mind's Perches that stand somewhere real (shared/perch_pins.json). ----
+  function pinOf(o) {
+    var x = o.x || {}, q = ((D.rooms || {}).pins || {}).pins || {};
+    return x.lat != null ? [x.lat, x.lon] : o.type === "station" || o.type === "own" ? null : q[x.id] || null;
+  }
+  function pinned() {  // a shared walk counts once, in the Mind you are in
+    var out = [], seen = {}, order = D.palaces.slice().sort(function (a, b) { return (b.id === state.palace) - (a.id === state.palace); });
+    order.forEach(function (q) { perchBase(q).forEach(function (o) { var at = pinOf(o); if (at && !seen[o.key]) { seen[o.key] = 1; out.push({ p: q, o: o, at: at }); } }); });
+    return out;
+  }
+  var PINC = { bashkir: "#1f7a4d", tatar: "#b0372b", turkish: "#b8325a", russian: "#2f5d9b" };
+  function pinLine(x) { return '<button class="pinline" data-pf="fly|' + x.p.id + "|" + esc(x.o.key) + '"><b lang="' + (x.o.type === "walk" ? "en" : LANGS[x.p.id].code) + '">' + esc(x.o.name) + "</b><small>" + esc(x.o.type === "walk" ? "Illustrated walk, four languages" : lname(x.p) + " · " + x.o.en) + (x.at[2] ? " · set in " + esc(x.at[2]) : "") + "</small></button>"; }
+  function pinGroups() {
+    var by = {}, out = [];
+    pinned().forEach(function (x) { var k = x.at[0].toFixed(3) + "," + x.at[1].toFixed(3); if (!by[k]) out.push(by[k] = { at: x.at, xs: [] }); by[k].xs.push(x); });
+    return out;
+  }
+  function viewPMap(p) {
+    var n = pinned().length;
+    return '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › 🗺️ Perch map</div><p class="meta">' + n + " Perches of all four Minds stand somewhere real. Tap a dot, then its name. The map works without internet.</p>" +
+      '<div id="perchmap" class="perchmap"></div><p class="pinkey">' + D.palaces.filter(function (q) { return q.id !== "russian"; }).map(function (q) { return '<span><i style="background:' + PINC[q.id] + '"></i>' + esc(lname(q)) + "</span>"; }).join("") + '<span><i style="background:' + PINC.russian + '"></i>Illustrated walks</span></p><button class="btn" data-pf="near">🧭 Near a town</button>';
+  }
+  function drawPMap() {
+    var el = document.getElementById("perchmap"); if (!el || !window.BashTatMap || !window.BashTatMap.drawAtlas) return;
+    window.BashTatMap.drawAtlas(el, { pins: pinGroups().map(function (g) {
+      var x = g.xs[0]; return { lat: g.at[0], lon: g.at[1], big: g.xs.length > 1, label: g.xs.length > 1 ? (g.at[2] || x.o.name) + " · " + g.xs.length : x.o.name, color: x.o.type === "walk" ? PINC.russian : PINC[x.p.id], html: g.xs.map(pinLine).join("") }; }) });
+  }
+  function kmFar(a, b) {
+    var r = Math.PI / 180, s = Math.pow(Math.sin((a[0] - b[0]) * r / 2), 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.pow(Math.sin((a[1] - b[1]) * r / 2), 2);
+    return 12742 * Math.asin(Math.sqrt(s));
+  }
+  function wayTo(a, b) {
+    var r = Math.PI / 180, y = Math.sin((b[1] - a[1]) * r) * Math.cos(b[0] * r), x = Math.cos(a[0] * r) * Math.sin(b[0] * r) - Math.sin(a[0] * r) * Math.cos(b[0] * r) * Math.cos((b[1] - a[1]) * r);
+    return ["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"][Math.round(((Math.atan2(y, x) / r + 360) % 360) / 45) % 8];
+  }
+  function viewNear() {
+    var T = (((D.rooms || {}).pins || {}).towns || []), F = pf(), i = Math.min(T.length - 1, F.town || 0), at = [T[i][1], T[i][2]];
+    var L1 = pinned().map(function (x) { return { x: x, km: kmFar(at, x.at) }; }).sort(function (a, b) { return a.km - b.km; });
+    return '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › 🧭 Near a town</div><div class="triopick"><label for="pftown">I am in</label> <select id="pftown">' + T.map(function (t, n) { return '<option value="' + n + '"' + (n === i ? " selected" : "") + ">" + esc(t[0]) + "</option>"; }).join("") + "</select></div>" +
+      '<p class="meta">Straight-line distances. Your own position is never asked for.</p><div class="nearlist">' + L1.slice(0, F.nearN || 12).map(function (y) {
+        return '<div><span class="nearkm">' + (y.km < 3 ? "here" : Math.round(y.km).toLocaleString() + " km " + wayTo(at, y.x.at)) + "</span>" + pinLine(y.x) + "</div>"; }).join("") + "</div>" +
+      (L1.length > (F.nearN || 12) ? '<button class="btn" data-pf="nearmore">Show more</button> ' : "") + '<button class="btn" data-pf="map">🗺️ Show the map</button>';
+  }
+  document.addEventListener("change", function (e) { if (e.target.id === "pftown") { pf().town = +e.target.value; pf().nearN = 12; render(); } });
+
   // ---- 🥾 Walk-through mode: Perches joined into one road (app/data/shared/perch_routes.json). ----
   function wkRoutes(p) { return ((D.rooms || {}).routes || []).filter(function (r) { return r.minds.indexOf(p.id) >= 0; }); }
   function wkSteps(p, r, full) {
@@ -1519,16 +1578,17 @@
   function pfList(p) {
     var F = pf(), q = F.q.trim().toLowerCase(), V = pfStore()[p.id] || {};
     return perches(p).map(function (o) {
-      var seen = (V[o.key] || []).length, hits = q ? pfRooms(o, q) : [], named = q && o.hay.indexOf(q) >= 0;
-      return { o: o, hits: hits, seen: seen, k: !q ? 0 : hits.length ? hits[0].k : named ? 2 : 9 };
+      var seen = (V[o.key] || []).length, sea = F.season ? seaRooms(o, F.season) : [], hits = q ? pfRooms(o, q) : sea, named = q && o.hay.indexOf(q) >= 0;
+      return { o: o, hits: hits, seen: seen, sea: !F.season || sea.length || seaWhy(o, F.season), k: !q ? 0 : hits.length ? hits[0].k : named ? 2 : 9 };
     }).filter(function (m) {
-      return m.k < 9 && (F.type === "all" || m.o.type === F.type) && (F.see === "all" || (F.see === "new" ? !m.seen : m.seen >= m.o.rooms.length));
+      return m.k < 9 && m.sea && (F.type === "all" || m.o.type === F.type) && (F.see === "all" || (F.see === "new" ? !m.seen : m.seen >= m.o.rooms.length));
     }).sort(function (a, b) { return a.k - b.k; });
   }
   function pfCard(p, m) {
     var o = m.o, h = m.hits[0], r = o.rooms[h ? h.i : 0];
     return '<button class="pfcard" data-pf="open|' + esc(o.key) + "|" + (h ? h.i : 0) + '">' + roomPic(r).replace(/<button[^]*?<\/button>/, "") + "<b>" + esc(o.name) + "</b><small>" + esc(o.en) + "</small>" +
       (h ? '<span class="pfhit">' + PFZN[r.zoom].split(" ")[0] + " <b lang=\"" + L(p).code + '">' + esc(h.x.w) + "</b> · " + esc(h.x.en) + "</span>" : "") +
+      (pf().season && seaWhy(o, pf().season) ? '<span class="pfhit">' + season(pf().season).icon + " " + esc(seaWhy(o, pf().season)) + "</span>" : "") +
       '<span class="pfdots" role="img" aria-label="' + m.seen + " of " + o.rooms.length + ' rooms visited">' + o.rooms.map(function (_, i) { return '<i class="' + (((pfStore()[p.id] || {})[o.key] || []).indexOf(i) >= 0 ? "on" : "") + '"></i>'; }).join("") + "</span></button>";
   }
   function pfResults(p) {
@@ -1555,7 +1615,7 @@
   }
   function viewPerch(p, o) {
     var F = pf(), i = Math.max(0, Math.min(o.rooms.length - 1, F.room || 0)), r = o.rooms[i], code = L(p).code, V = (pfStore()[p.id] || {})[o.key] || [];
-    var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ' + esc(o.wing.name.split(" – ")[0]) + "</div>";
+    var h = '<div class="crumbs"><button class="linkish" data-pf="close">🦅 All Perches</button> › ' + (F.from ? '<button class="linkish" data-pf="back">' + (F.from === "map" ? "🗺️ Perch map" : "🧭 Near a town") + "</button> › " : "") + esc(o.wing.name.split(" – ")[0]) + "</div>";
     h += '<div class="panel pfone"><h3>' + esc(o.name) + ' <small class="meta">' + esc(o.en) + '</small></h3><div class="pfzoom">' + o.rooms.map(function (z, n) {
       return '<button class="' + (n === i ? "on" : V.indexOf(n) >= 0 ? "seen" : "") + '" aria-pressed="' + (n === i) + '" title="' + esc(PFZN[z.zoom] || z.zoom) + '" data-pf="room|' + n + '">' + (PFZN[z.zoom] || "•").split(" ")[0] + "</button>"; }).join("") + "</div>";
     h += '<div class="pfstage z' + PFZ.indexOf(r.zoom) + '">' + roomPic(r) + "</div>" +
@@ -1602,6 +1662,8 @@
     if (F.own && F.own.pal !== p.id) F.own = null;  // you changed Mind while writing: its words belong to the other one
     if (F.own) return viewOwn(p);
     if (F.wk) return viewWk(p);
+    if (F.view === "map") return viewPMap(p);
+    if (F.view === "near") return viewNear();
     if (open) return viewPerch(p, open);
     var V = pfStore()[p.id] || {}, rooms = 0, seen = 0; all.forEach(function (o) { rooms += o.rooms.length; seen += (V[o.key] || []).length; });
     var base = perchBase(p), day = base[today() % base.length];
@@ -1610,7 +1672,8 @@
       '<div class="row"><input id="pfq" class="search" type="search" aria-label="Find a Perch" placeholder="Find a place or a word: river, bread, ' + esc(base[0].rooms[0].words[0].w) + '…" value="' + esc(F.q) + '"></div>' +
       '<div class="chips pfchips">' + PFT.filter(function (t) { return t[0] === "all" || n[t[0]]; }).map(function (t) { return '<button class="chip' + (F.type === t[0] ? " on" : "") + '" aria-pressed="' + (F.type === t[0]) + '" data-pf="type|' + t[0] + '">' + t[1] + (n[t[0]] ? " · " + n[t[0]] : "") + "</button>"; }).join("") +
       [["new", "Not visited yet"], ["full", "🏮 Fully walked"]].map(function (t) { return '<button class="chip' + (F.see === t[0] ? " on" : "") + '" aria-pressed="' + (F.see === t[0]) + '" data-pf="see|' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div>" +
-      '<div class="row"><button class="btn" data-pf="open|' + esc(day.key) + '|0">🌅 Perch of the day: ' + esc(day.name) + '</button> <button class="btn" data-pf="surprise">🎲 Surprise me</button> <button class="btn" data-pf="quiz">📍 Where am I?</button> <button class="btn" data-pf="walks">🥾 Walk-through</button> <button class="btn" data-pf="ownedit|">✍️ Make your own Perch</button></div>';
+      '<div class="chips pfchips" role="group" aria-label="Season">' + seasons().map(function (s) { return '<button class="chip' + (F.season === s.id ? " on" : "") + '" aria-pressed="' + (F.season === s.id) + '" data-pf="season|' + s.id + '">' + s.icon + " " + s.name + (s.id === seaNow() ? " · now" : "") + "</button>"; }).join("") + "</div>" +
+      '<div class="row"><button class="btn" data-pf="open|' + esc(day.key) + '|0">🌅 Perch of the day: ' + esc(day.name) + '</button> <button class="btn" data-pf="surprise">🎲 Surprise me</button> <button class="btn" data-pf="quiz">📍 Where am I?</button> <button class="btn" data-pf="walks">🥾 Walk-through</button> <button class="btn" data-pf="map">🗺️ Perch map</button> <button class="btn" data-pf="near">🧭 Near a town</button> <button class="btn" data-pf="ownedit|">✍️ Make your own Perch</button></div>';
     return h + '<div id="pfres">' + pfResults(p) + "</div>";
   }
   var tourRun = null;
@@ -1629,11 +1692,15 @@
     if (a[0] !== "tour" || wasTour) { pfStop(); if (wasTour || wasAuto) hush(); }
     if (a[0] !== "owndel") F.del = null;
     if (a[0] === "tour") { if (!wasTour) { F.done = false; pfTour(p, o); return; } }
-    else if (a[0] === "walks") { F.wk = { id: null }; F.open = null; F.own = null; top = true; }
+    else if (a[0] === "map" || a[0] === "near") { F.view = a[0]; F.nearN = 12; top = true; }
+    else if (a[0] === "nearmore") F.nearN = (F.nearN || 12) + 20;
+    else if (a[0] === "season") { F.season = F.season === a[1] ? "" : a[1]; F.n = 24; }
+    else if (a[0] === "fly") { F.from = F.view; F.view = null; state.palace = a[1]; return pfDo(palace(), "open|" + a[2] + "|0"); }
+    else if (a[0] === "walks") { F.view = null; F.wk = { id: null }; F.open = null; F.own = null; top = true; }
     else if (a[0] === "wkgo") { F.wk = { id: a[1], full: a[2] === "1", at: 0 }; wkSee(p); top = true; }
     else if (a[0] === "wkat") { F.wk.at = Math.max(0, +a[1]); wkSee(p); }
     else if (a[0] === "wkauto") { if (!wasAuto) { wkAuto(p); return; } }
-    else if (a[0] === "ownedit") { ownEdit(p, a[1]); F.wk = null; top = true; }
+    else if (a[0] === "ownedit") { F.view = null; ownEdit(p, a[1]); F.wk = null; top = true; }
     else if (a[0] === "ownnoimg") F.own.rooms[+a[1]].img = "";
     else if (a[0] === "ownsave") { ownKeep(p); top = !F.own; if (!F.own) pfVisit(p, F.open, 0); }
     else if (a[0] === "owndel") { if (F.del !== a[1]) F.del = a[1]; else { var OS = ownStore(); OS[p.id] = ownList(p.id).filter(function (x) { return x.id !== a[1]; }); ownSave(OS); F.del = null; F.open = null; } }
@@ -1641,7 +1708,8 @@
     else if (a[0] === "surprise") { var all = perches(p), V = pfStore()[p.id] || {}, un = all.filter(function (z) { return !V[z.key]; }), z = (un.length ? un : all); z = z[rnd(z.length)]; return pfDo(p, "open|" + z.key + "|0"); }
     else if (a[0] === "room") { F.room = +a[1]; F.shown = {}; F.done = false; pfVisit(p, F.open, F.room); }
     else if (a[0] === "done") F.done = true;
-    else if (a[0] === "close") { F.open = null; F.quiz = null; F.wk = null; F.own = null; top = true; }
+    else if (a[0] === "back") { F.view = F.from; F.from = null; F.open = null; top = true; }
+    else if (a[0] === "close") { F.view = null; F.from = null; F.open = null; F.quiz = null; F.wk = null; F.own = null; top = true; }
     else if (a[0] === "type") { F.type = a[1]; F.n = 24; }
     else if (a[0] === "see") { F.see = F.see === a[1] ? "all" : a[1]; F.n = 24; }
     else if (a[0] === "more") F.n += 24;
@@ -2793,6 +2861,7 @@
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "baverbs" ? viewBaVerbs(p) : state.tab === "songs" ? viewSongs(p) : state.tab === "talk" ? viewTalks(p) :
       state.tab === "atlas" ? viewAtlas(p) : state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
+    if (state.tab === "pook") drawPMap();
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
     if (state.tab === "atlas" && window.BashTatMap && window.BashTatMap.drawAtlas) window.BashTatMap.drawAtlas(document.getElementById("atlasmap"), {
       pins: (state.atpins || []).map(function (x) {

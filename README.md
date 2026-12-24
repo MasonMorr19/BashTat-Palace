@@ -60,11 +60,11 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Different words in the walks | 626 | 915 | 1,049 | 553 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
 | Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
-| Voice clips | 9,454 | 26,526 | 60,313 | 16,446 |
+| Voice clips | 9,493 | 26,562 | 60,358 | 16,497 |
 | Pictures | 221 | 502 | 705 | 305 |
 
 **Shared by all four:** 3 illustrated walks, 23 places, 322 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 11,215 nodes, 20,785 links. **All together:** 112,739 voice clips and 1,733 pictures.
+**BashTat Net:** 11,215 nodes, 20,785 links. **All together:** 112,910 voice clips and 1,733 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -476,6 +476,7 @@ Everything is written once and built into three versions. New places, words, voi
 - **↔️ Side by side** (Verb Sheet and Verb Lab, all three Turkic Minds): one verb in Bashkort, Tatar and Turkish, the same tense open in each, + and −. The 36 partners in `app/data/shared/verb_trios.json` were picked by hand; notes say where meanings part (Turkish *oturmak* is to sit and to live at an address).
 - **🥾 Walk-through mode** (Perches): several Perches joined into one road, seen in the first person: *From a spring to the Volga* by river, *A day in town* on foot and *The railway east* in every Mind; *Ufa to the high Ural* (Bashkort), *Down the Volga, up the Kama* (Tatar), *Istanbul to Ankara* and *The Black Sea to Ararat* (Turkish). Three pictures a place or all seven, step by step or by itself with the words spoken, and a look back at the end. Roads are in `app/data/shared/perch_routes.json`.
 - **🛶 The River Road** (Perches → Walk-through, every Mind): one walk down the Ағиҙел, the Kama and the Volga, eight places. The language changes as you go: Bashkort upstream, Tatar on the Kama and at Kazan and Bolgar, Russian on the wide Volga. A 🔔 marks the change, and at each bend three words stand side by side in all four languages. The order follows the map; the lines are ours (`app/data/shared/perch_routes.json`).
+- **🗺️ Perch map, 🧭 Near a town, 🍂 seasons** (Perches): 63 Perches of all four Minds on one offline map, from Troy to Tomsk; the nearest ones to a town you pick, with distance and direction (your own position is never asked for); and a season filter that opens each Perch at its snow, tulip, watermelon or mushroom. Positions are in `app/data/shared/perch_pins.json`, checked against OpenStreetMap and Wikidata or Wikipedia; a scene without an address sits on its town and says so. Season words are in `app/data/shared/seasons.json`.
 - **✍️ Your own Perch** (Perches): a place you know by heart, seven spots, up to two words and a line in each, with your own photo if you like. Type a word or its English and it finds the recording. It is kept in your browser only and never sent anywhere; *Save my progress* in Settings takes it along.
 - **🃏 Four-language card:** the back of a Review card shows the word in the other Minds, each with its recording, whenever the word is in the illustrated walks' checked list (318 to 322 words a Mind) or a book station.
 - **Even volume:** the voices were recorded at different levels, so `tools/loudness.py` measures 200 clips per language and writes `app/data/shared/loudness.json` (Tatar +9.2 dB, Turkish +4.9 dB, Bashkir and Russian as recorded). The browser app, Streamlit and the web copy add that gain when a clip plays, through a limiter, so quiet languages match the loud ones. The recordings themselves are unchanged. Run it again after a big recording run.
