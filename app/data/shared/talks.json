@@ -1,0 +1,72 @@
+{
+ "about": "👥 Conversations: eight short talks, the same in every Mind. src = the number of the Tatoeba sentence (CC BY 2.0) a line repeats word for word; a line without one is our own draft, not yet read by a speaker, and the room says so. After a change run tools/record_talks.py, then tools/build_explorer.py.",
+ "talks": [
+  {"id": "meet", "icon": "👋", "name": "Meeting someone", "lines": [
+    {"who": "A", "en": "Hello!", "bashkir": "Һаумыһығыҙ!", "tatar": "Исәнмесез!", "turkish": "Merhaba!", "russian": "Здравствуйте!", "src": {"bashkir": "2839364", "tatar": "12965837", "turkish": "483496", "russian": "402127"}},
+    {"who": "B", "en": "Good morning!", "bashkir": "Хәйерле иртә!", "tatar": "Хәерле иртә!", "turkish": "Günaydın!", "russian": "Доброе утро!", "src": {"bashkir": "2839367", "tatar": "397329", "turkish": "474019", "russian": "329715"}},
+    {"who": "A", "en": "What is your name?", "bashkir": "Исемегеҙ нисек?", "tatar": "Исемегез ничек?", "turkish": "Adınız ne?", "russian": "Как вас зовут?", "src": {"tatar": "2843842", "turkish": "12996483", "russian": "370373"}},
+    {"who": "B", "en": "My name is Aygul.", "bashkir": "Минең исемем Айгөл.", "tatar": "Минем исемем Айгөл.", "turkish": "Benim adım Aygül.", "russian": "Меня зовут Айгуль."},
+    {"who": "A", "en": "Where do you live?", "bashkir": "Һеҙ ҡайҙа йәшәйһегеҙ?", "tatar": "Сез кайда яшисез?", "turkish": "Nerede yaşıyorsunuz?", "russian": "Где вы живёте?", "src": {"tatar": "13861447", "turkish": "2673658", "russian": "788314"}},
+    {"who": "B", "en": "We live in a beautiful city.", "bashkir": "Беҙ матур ҡалала йәшәйбеҙ.", "tatar": "Без матур шәһәрдә яшибез.", "turkish": "Güzel bir şehirde yaşıyoruz.", "russian": "Мы живём в красивом городе.", "src": {"bashkir": "8203741", "tatar": "8203737", "turkish": "8307450"}},
+    {"who": "A", "en": "Thank you. Goodbye!", "bashkir": "Рәхмәт. Һау булығыҙ!", "tatar": "Рәхмәт. Сау булыгыз!", "turkish": "Teşekkürler. Hoşça kalın!", "russian": "Спасибо. До свидания!", "src": {"russian": "2784925"}}
+  ]},
+  {"id": "shop", "icon": "🛒", "name": "At the shop", "lines": [
+    {"who": "A", "en": "What time does the store close?", "bashkir": "Магазин сәғәт нисәлә ябыла?", "tatar": "Кибет сәгать ничәдә ябыла?", "turkish": "Dükkân saat kaçta kapanıyor?", "russian": "Во сколько закрывается магазин?", "src": {"bashkir": "14125470", "tatar": "14106736", "turkish": "14110947", "russian": "1777873"}},
+    {"who": "B", "en": "At eight o'clock.", "bashkir": "Сәғәт һигеҙҙә.", "tatar": "Сәгать сигездә.", "turkish": "Saat sekizde.", "russian": "В восемь часов."},
+    {"who": "A", "en": "How much is this bread?", "bashkir": "Был икмәк күпме тора?", "tatar": "Бу икмәк күпме тора?", "turkish": "Bu ekmek ne kadar?", "russian": "Сколько стоит этот хлеб?"},
+    {"who": "B", "en": "Fifty rubles.", "bashkir": "Илле һум.", "tatar": "Илле сум.", "turkish": "Elli ruble.", "russian": "Пятьдесят рублей."},
+    {"who": "A", "en": "Is there any milk?", "bashkir": "Һөт бармы?", "tatar": "Сөт бармы?", "turkish": "Süt var mı?", "russian": "Молоко есть?", "src": {"tatar": "13237817", "turkish": "3676839", "russian": "3568892"}},
+    {"who": "B", "en": "Yes, there is.", "bashkir": "Эйе, бар.", "tatar": "Әйе, бар.", "turkish": "Evet, var.", "russian": "Да, есть."},
+    {"who": "A", "en": "I'll take it.", "bashkir": "Мин алам.", "tatar": "Мин алам.", "turkish": "Alıyorum.", "russian": "Я возьму.", "src": {"turkish": "5580445", "russian": "3257117"}}
+  ]},
+  {"id": "road", "icon": "🚆", "name": "On the road", "lines": [
+    {"who": "A", "en": "Where is the station?", "bashkir": "Вокзал ҡайҙа?", "tatar": "Вокзал кайда?", "turkish": "İstasyon nerede?", "russian": "Где вокзал?", "src": {"turkish": "1267414", "russian": "538825"}},
+    {"who": "B", "en": "Go straight, then left.", "bashkir": "Тура барығыҙ, унан һулға.", "tatar": "Туры барыгыз, аннары сулга.", "turkish": "Düz gidin, sonra sola.", "russian": "Идите прямо, потом налево."},
+    {"who": "A", "en": "Is it far?", "bashkir": "Алыҫмы?", "tatar": "Еракмы?", "turkish": "Uzak mı?", "russian": "Это далеко?", "src": {"turkish": "12996561", "russian": "1997818"}},
+    {"who": "B", "en": "No, it is near.", "bashkir": "Юҡ, яҡын.", "tatar": "Юк, якын.", "turkish": "Hayır, yakın.", "russian": "Нет, близко."},
+    {"who": "A", "en": "We're in a hurry.", "bashkir": "Беҙ ашығабыҙ.", "tatar": "Без ашыгабыз.", "turkish": "Acelemiz var.", "russian": "Мы спешим.", "src": {"bashkir": "11579661", "tatar": "11579659", "turkish": "2577362", "russian": "1112081"}},
+    {"who": "B", "en": "Don't rush. There is time.", "bashkir": "Ашыҡмағыҙ. Ваҡыт бар.", "tatar": "Ашыкмагыз. Вакыт бар.", "turkish": "Acele etmeyin. Vakit var.", "russian": "Не спешите. Время есть."}
+  ]},
+  {"id": "snow", "icon": "❄️", "name": "Snow and tea", "lines": [
+    {"who": "A", "en": "It snowed today.", "bashkir": "Бөгөн ҡар яуҙы.", "tatar": "Бүген кар яуды.", "turkish": "Bugün kar yağdı.", "russian": "Сегодня шёл снег.", "src": {"bashkir": "11605559", "tatar": "4795704", "turkish": "7695464", "russian": "11605542"}},
+    {"who": "B", "en": "Yes, it is cold.", "bashkir": "Эйе, һыуыҡ.", "tatar": "Әйе, суык.", "turkish": "Evet, hava soğuk.", "russian": "Да, холодно."},
+    {"who": "A", "en": "Come, let's drink tea.", "bashkir": "Әйҙә, сәй эсәйек.", "tatar": "Әйдә, чәй эчик.", "turkish": "Hadi, çay içelim.", "russian": "Давай попьём чаю.", "src": {"russian": "13491872"}},
+    {"who": "B", "en": "Very good!", "bashkir": "Бик яҡшы!", "tatar": "Бик яхшы!", "turkish": "Çok iyi!", "russian": "Очень хорошо!", "src": {"tatar": "12968341", "turkish": "2600392", "russian": "599843"}},
+    {"who": "A", "en": "With honey or with sugar?", "bashkir": "Бал менәнме, шәкәр менәнме?", "tatar": "Бал беләнме, шикәр беләнме?", "turkish": "Ballı mı, şekerli mi?", "russian": "С мёдом или с сахаром?"},
+    {"who": "B", "en": "With honey, thank you.", "bashkir": "Бал менән, рәхмәт.", "tatar": "Бал белән, рәхмәт.", "turkish": "Ballı, teşekkürler.", "russian": "С мёдом, спасибо."}
+  ]},
+  {"id": "work", "icon": "💼", "name": "Work and family", "lines": [
+    {"who": "A", "en": "Where does your father work?", "bashkir": "Атайың ҡайҙа эшләй?", "tatar": "Әтиең кайда эшли?", "turkish": "Baban nerede çalışıyor?", "russian": "Где работает твой отец?", "src": {"bashkir": "12379040", "tatar": "12379028", "russian": "5238959"}},
+    {"who": "B", "en": "He works at a school.", "bashkir": "Ул мәктәптә эшләй.", "tatar": "Ул мәктәптә эшли.", "turkish": "Bir okulda çalışıyor.", "russian": "Он работает в школе.", "src": {"russian": "8075246"}},
+    {"who": "A", "en": "And you?", "bashkir": "Ә һин?", "tatar": "Ә син?", "turkish": "Ya sen?", "russian": "А ты?", "src": {"turkish": "524262", "russian": "1038677"}},
+    {"who": "B", "en": "I work as a cook.", "bashkir": "Ашнаҡсы булып эшләйем.", "tatar": "Пешекче булып эшлим.", "turkish": "Aşçı olarak çalışıyorum.", "russian": "Я работаю поваром.", "src": {"bashkir": "12896890", "tatar": "12896888", "turkish": "6980017", "russian": "13443233"}},
+    {"who": "A", "en": "Do you like your work?", "bashkir": "Эшең оҡшаймы?", "tatar": "Эшең ошыймы?", "turkish": "İşini seviyor musun?", "russian": "Тебе нравится твоя работа?", "src": {"russian": "3079813"}},
+    {"who": "B", "en": "Yes, very much.", "bashkir": "Эйе, бик оҡшай.", "tatar": "Әйе, бик ошый.", "turkish": "Evet, çok seviyorum.", "russian": "Да, очень."}
+  ]},
+  {"id": "book", "icon": "📖", "name": "A book for a friend", "lines": [
+    {"who": "A", "en": "What do you like to do?", "bashkir": "Нимә эшләргә яратаһың?", "tatar": "Нәрсә эшләргә яратасың?", "turkish": "Ne yapmayı seversin?", "russian": "Что ты любишь делать?", "src": {"turkish": "3570091", "russian": "1520314"}},
+    {"who": "B", "en": "I like to read books.", "bashkir": "Мин китап уҡырға яратам.", "tatar": "Мин китап укырга яратам.", "turkish": "Kitap okumayı severim.", "russian": "Я люблю читать книги.", "src": {"bashkir": "10875888", "tatar": "10874378", "turkish": "2652379", "russian": "1369341"}},
+    {"who": "A", "en": "What kind of books?", "bashkir": "Ниндәй китаптар?", "tatar": "Нинди китаплар?", "turkish": "Ne tür kitaplar?", "russian": "Какие книги?"},
+    {"who": "B", "en": "Books about history.", "bashkir": "Тарих тураһында китаптар.", "tatar": "Тарих турында китаплар.", "turkish": "Tarih hakkında kitaplar.", "russian": "Книги об истории."},
+    {"who": "A", "en": "Give me one too.", "bashkir": "Миңә лә бер китап бир.", "tatar": "Миңа да бер китап бир.", "turkish": "Bana da bir kitap ver.", "russian": "Дай и мне одну книгу."},
+    {"who": "B", "en": "Yes. Take it.", "bashkir": "Эйе. Ал.", "tatar": "Әйе. Ал.", "turkish": "Evet. Al.", "russian": "Да. Бери."}
+  ]},
+  {"id": "well", "icon": "🩺", "name": "Not feeling well", "lines": [
+    {"who": "A", "en": "What hurts?", "bashkir": "Ҡайһы ерең ауырта?", "tatar": "Кайсы җирең авырта?", "turkish": "Neren ağrıyor?", "russian": "Что у тебя болит?", "src": {"turkish": "1276591", "russian": "1936051"}},
+    {"who": "B", "en": "My head hurts.", "bashkir": "Башым ауырта.", "tatar": "Башым авырта.", "turkish": "Başım ağrıyor.", "russian": "У меня болит голова.", "src": {"tatar": "12985763", "turkish": "461560", "russian": "426566"}},
+    {"who": "A", "en": "Do you have medicine?", "bashkir": "Дарыуың бармы?", "tatar": "Даруың бармы?", "turkish": "İlacın var mı?", "russian": "У тебя есть лекарство?"},
+    {"who": "B", "en": "No, I don't.", "bashkir": "Юҡ.", "tatar": "Юк.", "turkish": "Yok.", "russian": "Нет.", "src": {"tatar": "477082", "turkish": "1287489", "russian": "478893"}},
+    {"who": "A", "en": "I'm not a doctor.", "bashkir": "Табип түгелмен.", "tatar": "Табиб түгелмен.", "turkish": "Doktor değilim.", "russian": "Я не врач.", "src": {"bashkir": "2769701", "tatar": "2769698", "turkish": "3497478", "russian": "1533500"}},
+    {"who": "A", "en": "But I will help you.", "bashkir": "Ләкин мин һиңә ярҙам итәм.", "tatar": "Ләкин мин сиңа ярдәм итәм.", "turkish": "Ama sana yardım ederim.", "russian": "Но я тебе помогу."},
+    {"who": "B", "en": "Thank you!", "bashkir": "Рәхмәт!", "tatar": "Рәхмәт!", "turkish": "Teşekkürler!", "russian": "Спасибо!", "src": {"bashkir": "2312106", "tatar": "397317", "turkish": "473723", "russian": "374869"}}
+  ]},
+  {"id": "feast", "icon": "🎉", "name": "A guest at the feast", "lines": [
+    {"who": "A", "en": "Congratulations!", "bashkir": "Ҡотлайым!", "tatar": "Котлыйм!", "turkish": "Tebrikler!", "russian": "Поздравляю!", "src": {"bashkir": "3865150", "tatar": "3871157", "turkish": "5384152", "russian": "889116"}},
+    {"who": "B", "en": "Thank you! Come in!", "bashkir": "Рәхмәт! Инегеҙ!", "tatar": "Рәхмәт! Керегез!", "turkish": "Teşekkürler! Buyurun, girin!", "russian": "Спасибо! Заходите!"},
+    {"who": "A", "en": "This is a gift for you.", "bashkir": "Был һеҙгә бүләк.", "tatar": "Бу сезгә бүләк.", "turkish": "Bu size bir hediye.", "russian": "Это вам подарок.", "src": {"russian": "5482165"}},
+    {"who": "B", "en": "How beautiful!", "bashkir": "Ниндәй матур!", "tatar": "Нинди матур!", "turkish": "Ne kadar güzel!", "russian": "Как красиво!", "src": {"turkish": "2000397", "russian": "2771296"}},
+    {"who": "B", "en": "Sit down, drink tea.", "bashkir": "Ултырығыҙ, сәй эсегеҙ.", "tatar": "Утырыгыз, чәй эчегез.", "turkish": "Oturun, çay için.", "russian": "Садитесь, пейте чай."},
+    {"who": "A", "en": "Peace to your home!", "bashkir": "Өйөгөҙгә тыныслыҡ!", "tatar": "Өегезгә тынычлык!", "turkish": "Evinize barış ve huzur!", "russian": "Мир вашему дому!", "src": {"russian": "11023699"}}
+  ]}
+ ]
+}

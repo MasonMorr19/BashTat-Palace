@@ -235,6 +235,7 @@ def rooms():
             "baVerbs": {"filled": ba_verbs.get("filled", 0), "verbs": ba_verbs.get("verbs", [])},
             "trios": read_opt(ROOT / "app" / "data" / "shared" / "verb_trios.json").get("trios", []),  # ↔️ Side by side
             "routes": read_opt(ROOT / "app" / "data" / "shared" / "perch_routes.json").get("routes", []),  # 🥾 Walk-through
+            "talks": read_opt(ROOT / "app" / "data" / "shared" / "talks.json").get("talks", []),  # 👥 Conversations
             "songs": songs.get("songs", []),
             "alphabet": {k: abc.get(k) for k in ("description", "full_alphabet", "special_letters")},
             "golden": gl.get("golden_light", {}), "independence": gl.get("independence", {}),

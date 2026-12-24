@@ -465,3 +465,11 @@ main .pfchips .chip { text-transform:none; letter-spacing:0; font-size:.95rem; p
 .atlasgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
 .atline { margin: 4px 0; line-height: 1.7; }
 .atlasgrid .card { text-align: left; }
+/* 👥 Conversations */
+.talkgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:14px; } main .talkcard { display:flex; flex-direction:column; gap:6px; align-items:flex-start; text-align:left; font:inherit; border-radius:14px; cursor:pointer; } .talkcard small { color:var(--soft); }
+.talk { display:flex; flex-direction:column; gap:10px; max-width:640px; margin:16px 0; }
+.say { align-self:flex-start; max-width:82%; padding:10px 16px; border:1px solid var(--line); border-radius:16px 16px 16px 4px; background:var(--card); display:flex; flex-direction:column; gap:3px; align-items:flex-start; }
+.say.B { align-self:flex-end; border-radius:16px 16px 4px 16px; background:color-mix(in srgb,var(--accent) 10%,var(--card)); } .say.now { box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 40%,transparent); }
+.say small { color:var(--soft); } .say b { font-size:1.15rem; } .say .cell { font:inherit; font-weight:600; background:none; border:0; padding:0; text-align:left; color:var(--accent); cursor:pointer; } .say .linkish { text-align:left; } .say .also { display:flex; gap:8px; align-items:baseline; } .say .also small { min-width:4.6em; } .say.wait { border-style:dashed; gap:8px; }
+/* 🛶 The River Road: the language of the place */
+.wklang { margin:0 0 8px; } .wklang b { display:inline-block; padding:3px 12px; border-radius:999px; border:1px solid var(--line); font-weight:600; } .wklang .turn { background:var(--accent); color:#fff; border-color:transparent; }
