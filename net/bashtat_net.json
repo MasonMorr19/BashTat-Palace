@@ -1,26 +1,26 @@
 {
  "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
  "counts": {
-  "nodes": 11173,
-  "edges": 20669,
+  "nodes": 11215,
+  "edges": 20785,
   "by_kind": {
    "aspect": 5,
    "at": 2192,
    "cognate": 599,
    "in": 204,
-   "origin": 5494,
-   "perch": 2281,
+   "origin": 5504,
+   "perch": 2337,
    "rel": 906,
    "root": 5,
-   "theme": 5388,
-   "translation": 1411,
+   "theme": 5396,
+   "translation": 1453,
    "twin": 2184
   },
   "ocm_floor": {
-   "Bashkir": "494/616",
-   "Tatar": "895/905",
-   "Turkish": "1038/1038",
-   "Russian": "539/539"
+   "Bashkir": "495/626",
+   "Tatar": "896/914",
+   "Turkish": "1039/1049",
+   "Russian": "541/553"
   }
  },
  "nodes": [
@@ -781,6 +781,15 @@
    "lang_name": "Arabic"
   },
   {
+   "id": "ar:تحصيل",
+   "kind": "word",
+   "lang": "ar",
+   "text": "تحصيل",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Arabic"
+  },
+  {
    "id": "ar:ترجمة",
    "kind": "word",
    "lang": "ar",
@@ -1020,6 +1029,15 @@
    "lang": "ar",
    "text": "جهنم",
    "gloss": "hell",
+   "palace": false,
+   "lang_name": "Arabic"
+  },
+  {
+   "id": "ar:جواب",
+   "kind": "word",
+   "lang": "ar",
+   "text": "جواب",
+   "gloss": "answer, reply",
    "palace": false,
    "lang_name": "Arabic"
   },
@@ -3292,6 +3310,15 @@
    "lang_name": "Arabic"
   },
   {
+   "id": "ar:مخابر",
+   "kind": "word",
+   "lang": "ar",
+   "text": "مخابر",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Arabic"
+  },
+  {
    "id": "ar:مخصوص",
    "kind": "word",
    "lang": "ar",
@@ -5184,8 +5211,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "аҙна",
-   "gloss": "",
-   "palace": false
+   "gloss": "week",
+   "palace": true
   },
   {
    "id": "ba:аҙым",
@@ -7202,8 +7229,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "водород",
-   "gloss": "",
-   "palace": false
+   "gloss": "hydrogen",
+   "palace": true
   },
   {
    "id": "ba:вокзал",
@@ -8134,6 +8161,14 @@
    "palace": false
   },
   {
+   "id": "ba:етештереү",
+   "kind": "word",
+   "lang": "ba",
+   "text": "етештереү",
+   "gloss": "production",
+   "palace": true
+  },
+  {
    "id": "ba:етәксе",
    "kind": "word",
    "lang": "ba",
@@ -8842,8 +8877,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "исем",
-   "gloss": "",
-   "palace": false
+   "gloss": "name",
+   "palace": true
   },
   {
    "id": "ba:исемлек",
@@ -9002,8 +9037,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "иҡтисад",
-   "gloss": "",
-   "palace": false
+   "gloss": "economy",
+   "palace": true
   },
   {
    "id": "ba:иң яҡшы",
@@ -9916,6 +9951,14 @@
    "text": "каруан",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "ba:карьера",
+   "kind": "word",
+   "lang": "ba",
+   "text": "карьера",
+   "gloss": "career",
+   "palace": true
   },
   {
    "id": "ba:каса",
@@ -12940,6 +12983,14 @@
    "text": "пейзаж",
    "gloss": "landscape",
    "palace": false
+  },
+  {
+   "id": "ba:перспектива",
+   "kind": "word",
+   "lang": "ba",
+   "text": "перспектива",
+   "gloss": "prospect",
+   "palace": true
   },
   {
    "id": "ba:планета",
@@ -17574,6 +17625,14 @@
    "palace": false
   },
   {
+   "id": "ba:хәбәрсе",
+   "kind": "word",
+   "lang": "ba",
+   "text": "хәбәрсе",
+   "gloss": "reporter",
+   "palace": true
+  },
+  {
    "id": "ba:хәд",
    "kind": "word",
    "lang": "ba",
@@ -19098,8 +19157,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "яуап",
-   "gloss": "",
-   "palace": false
+   "gloss": "answer",
+   "palace": true
   },
   {
    "id": "ba:яугүл",
@@ -19171,7 +19230,7 @@
    "lang": "ba",
    "text": "яғыулыҡ",
    "gloss": "fuel",
-   "palace": false
+   "palace": true
   },
   {
    "id": "ba:яҙ",
@@ -24009,6 +24068,15 @@
    "lang_name": "Persian"
   },
   {
+   "id": "fa:اسم",
+   "kind": "word",
+   "lang": "fa",
+   "text": "اسم",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Persian"
+  },
+  {
    "id": "fa:افسانه",
    "kind": "word",
    "lang": "fa",
@@ -24428,6 +24496,15 @@
    "lang": "fa",
    "text": "جمعه",
    "gloss": "Friday",
+   "palace": false,
+   "lang_name": "Persian"
+  },
+  {
+   "id": "fa:جواب",
+   "kind": "word",
+   "lang": "fa",
+   "text": "جواب",
+   "gloss": "",
    "palace": false,
    "lang_name": "Persian"
   },
@@ -29122,6 +29199,15 @@
    "lang_name": "Ottoman Turkish"
   },
   {
+   "id": "ota:آد",
+   "kind": "word",
+   "lang": "ota",
+   "text": "آد",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Ottoman Turkish"
+  },
+  {
    "id": "ota:آداش",
    "kind": "word",
    "lang": "ota",
@@ -29711,6 +29797,15 @@
    "kind": "word",
    "lang": "ota",
    "text": "اقربا",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Ottoman Turkish"
+  },
+  {
+   "id": "ota:اقونومی",
+   "kind": "word",
+   "lang": "ota",
+   "text": "اقونومی",
    "gloss": "",
    "palace": false,
    "lang_name": "Ottoman Turkish"
@@ -30994,6 +31089,15 @@
    "lang_name": "Ottoman Turkish"
   },
   {
+   "id": "ota:تحصیل",
+   "kind": "word",
+   "lang": "ota",
+   "text": "تحصیل",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Ottoman Turkish"
+  },
+  {
    "id": "ota:تخت",
    "kind": "word",
    "lang": "ota",
@@ -31331,6 +31435,15 @@
    "kind": "word",
    "lang": "ota",
    "text": "حرف",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Ottoman Turkish"
+  },
+  {
+   "id": "ota:حركت",
+   "kind": "word",
+   "lang": "ota",
+   "text": "حركت",
    "gloss": "",
    "palace": false,
    "lang_name": "Ottoman Turkish"
@@ -35053,6 +35166,15 @@
    "lang_name": "Ottoman Turkish"
   },
   {
+   "id": "ota:مخابر",
+   "kind": "word",
+   "lang": "ota",
+   "text": "مخابر",
+   "gloss": "",
+   "palace": false,
+   "lang_name": "Ottoman Turkish"
+  },
+  {
    "id": "ota:مدیر",
    "kind": "word",
    "lang": "ota",
@@ -36957,6 +37079,11 @@
    "text": "Rishat Tukhvatullin on tour"
   },
   {
+   "id": "perch:russia:energy_week",
+   "kind": "perch",
+   "text": "Russian Energy Week, Youth Day (Moscow)"
+  },
+  {
    "id": "perch:russia:forum",
    "kind": "perch",
    "text": "A youth forum on the future"
@@ -38404,8 +38531,8 @@
    "kind": "word",
    "lang": "ru",
    "text": "водород",
-   "gloss": "",
-   "palace": false,
+   "gloss": "hydrogen",
+   "palace": true,
    "lang_name": "Russian"
   },
   {
@@ -38797,6 +38924,14 @@
    "gloss": "engine",
    "palace": true,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:движение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "движение",
+   "gloss": "motion",
+   "palace": true
   },
   {
    "id": "ru:двор",
@@ -39502,6 +39637,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:имя",
+   "kind": "word",
+   "lang": "ru",
+   "text": "имя",
+   "gloss": "name",
+   "palace": true
+  },
+  {
    "id": "ru:инвестор",
    "kind": "word",
    "lang": "ru",
@@ -39855,6 +39998,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:карьера",
+   "kind": "word",
+   "lang": "ru",
+   "text": "карьера",
+   "gloss": "career",
+   "palace": true
+  },
+  {
    "id": "ru:кастрюля",
    "kind": "word",
    "lang": "ru",
@@ -40165,6 +40316,14 @@
    "gloss": "",
    "palace": false,
    "lang_name": "Russian"
+  },
+  {
+   "id": "ru:корреспондент",
+   "kind": "word",
+   "lang": "ru",
+   "text": "корреспондент",
+   "gloss": "reporter",
+   "palace": true
   },
   {
    "id": "ru:корсак",
@@ -41343,6 +41502,14 @@
    "palace": true
   },
   {
+   "id": "ru:неделя",
+   "kind": "word",
+   "lang": "ru",
+   "text": "неделя",
+   "gloss": "week",
+   "palace": true
+  },
+  {
    "id": "ru:нефть",
    "kind": "word",
    "lang": "ru",
@@ -41645,6 +41812,14 @@
    "palace": true
   },
   {
+   "id": "ru:ответ",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ответ",
+   "gloss": "answer",
+   "palace": true
+  },
+  {
    "id": "ru:отец",
    "kind": "word",
    "lang": "ru",
@@ -41885,6 +42060,14 @@
    "lang": "ru",
    "text": "перечень",
    "gloss": "list",
+   "palace": true
+  },
+  {
+   "id": "ru:перспектива",
+   "kind": "word",
+   "lang": "ru",
+   "text": "перспектива",
+   "gloss": "prospect",
    "palace": true
   },
   {
@@ -42437,6 +42620,14 @@
    "lang_name": "Russian"
   },
   {
+   "id": "ru:производство",
+   "kind": "word",
+   "lang": "ru",
+   "text": "производство",
+   "gloss": "production",
+   "palace": true
+  },
+  {
    "id": "ru:пролив",
    "kind": "word",
    "lang": "ru",
@@ -42482,6 +42673,14 @@
    "lang": "ru",
    "text": "просьба",
    "gloss": "request",
+   "palace": true
+  },
+  {
+   "id": "ru:профессионал",
+   "kind": "word",
+   "lang": "ru",
+   "text": "профессионал",
+   "gloss": "expert",
    "palace": true
   },
   {
@@ -42564,6 +42763,14 @@
    "lang": "ru",
    "text": "путник",
    "gloss": "traveller",
+   "palace": true
+  },
+  {
+   "id": "ru:путь",
+   "kind": "word",
+   "lang": "ru",
+   "text": "путь",
+   "gloss": "way",
    "palace": true
   },
   {
@@ -43918,6 +44125,14 @@
    "palace": false
   },
   {
+   "id": "ru:топливо",
+   "kind": "word",
+   "lang": "ru",
+   "text": "топливо",
+   "gloss": "fuel",
+   "palace": true
+  },
+  {
    "id": "ru:тополь",
    "kind": "word",
    "lang": "ru",
@@ -44239,6 +44454,14 @@
    "lang": "ru",
    "text": "ухо",
    "gloss": "ear",
+   "palace": true
+  },
+  {
+   "id": "ru:учение",
+   "kind": "word",
+   "lang": "ru",
+   "text": "учение",
+   "gloss": "education",
    "palace": true
   },
   {
@@ -44999,6 +45222,14 @@
    "lang": "ru",
    "text": "щука",
    "gloss": "pike",
+   "palace": true
+  },
+  {
+   "id": "ru:экономика",
+   "kind": "word",
+   "lang": "ru",
+   "text": "экономика",
+   "gloss": "economy",
    "palace": true
   },
   {
@@ -48480,8 +48711,8 @@
    "kind": "word",
    "lang": "tr",
    "text": "ad",
-   "gloss": "",
-   "palace": false
+   "gloss": "name",
+   "palace": true
   },
   {
    "id": "tr:ada",
@@ -50455,6 +50686,14 @@
    "lang": "tr",
    "text": "beklemek",
    "gloss": "to wait",
+   "palace": true
+  },
+  {
+   "id": "tr:beklenti",
+   "kind": "word",
+   "lang": "tr",
+   "text": "beklenti",
+   "gloss": "prospect",
    "palace": true
   },
   {
@@ -53131,6 +53370,14 @@
    "palace": true
   },
   {
+   "id": "tr:ekonomi",
+   "kind": "word",
+   "lang": "tr",
+   "text": "ekonomi",
+   "gloss": "economy",
+   "palace": true
+  },
+  {
    "id": "tr:ekrem",
    "kind": "word",
    "lang": "tr",
@@ -55168,8 +55415,8 @@
    "kind": "word",
    "lang": "tr",
    "text": "hareket",
-   "gloss": "action, movement",
-   "palace": false
+   "gloss": "motion",
+   "palace": true
   },
   {
    "id": "tr:harem",
@@ -55530,6 +55777,14 @@
    "text": "hicap",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:hidrojen",
+   "kind": "word",
+   "lang": "tr",
+   "text": "hidrojen",
+   "gloss": "hydrogen",
+   "palace": true
   },
   {
    "id": "tr:hikaye",
@@ -57235,6 +57490,14 @@
    "text": "kargış",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:kariyer",
+   "kind": "word",
+   "lang": "tr",
+   "text": "kariyer",
+   "gloss": "career",
+   "palace": true
   },
   {
    "id": "tr:karmuk",
@@ -60165,6 +60428,14 @@
    "text": "muhabbet",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tr:muhabir",
+   "kind": "word",
+   "lang": "tr",
+   "text": "muhabir",
+   "gloss": "reporter",
+   "palace": true
   },
   {
    "id": "tr:muharrer",
@@ -63568,6 +63839,14 @@
    "palace": false
   },
   {
+   "id": "tr:tahsil",
+   "kind": "word",
+   "lang": "tr",
+   "text": "tahsil",
+   "gloss": "education",
+   "palace": true
+  },
+  {
    "id": "tr:taht",
    "kind": "word",
    "lang": "tr",
@@ -65210,6 +65489,14 @@
    "palace": false
   },
   {
+   "id": "tr:yakıt",
+   "kind": "word",
+   "lang": "tr",
+   "text": "yakıt",
+   "gloss": "fuel",
+   "palace": true
+  },
+  {
    "id": "tr:yakışmak",
    "kind": "word",
    "lang": "tr",
@@ -65366,8 +65653,8 @@
    "kind": "word",
    "lang": "tr",
    "text": "yanıt",
-   "gloss": "",
-   "palace": false
+   "gloss": "answer",
+   "palace": true
   },
   {
    "id": "tr:yapmak",
@@ -67521,6 +67808,14 @@
    "text": "ünlü",
    "gloss": "celebrity",
    "palace": false
+  },
+  {
+   "id": "tr:üretim",
+   "kind": "word",
+   "lang": "tr",
+   "text": "üretim",
+   "gloss": "production",
+   "palace": true
   },
   {
    "id": "tr:ürkmek",
@@ -78551,8 +78846,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "белем",
-   "gloss": "",
-   "palace": false
+   "gloss": "education",
+   "palace": true
   },
   {
    "id": "tt:белергә",
@@ -79547,6 +79842,14 @@
    "text": "велосипед",
    "gloss": "",
    "palace": false
+  },
+  {
+   "id": "tt:водород",
+   "kind": "word",
+   "lang": "tt",
+   "text": "водород",
+   "gloss": "hydrogen",
+   "palace": true
   },
   {
    "id": "tt:вокзал",
@@ -80818,8 +81121,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "икътисад",
-   "gloss": "",
-   "palace": false
+   "gloss": "economy",
+   "palace": true
   },
   {
    "id": "tt:ил",
@@ -82133,6 +82436,14 @@
    "lang": "tt",
    "text": "каршы",
    "gloss": "against; opposite, facing",
+   "palace": true
+  },
+  {
+   "id": "tt:карьера",
+   "kind": "word",
+   "lang": "tt",
+   "text": "карьера",
+   "gloss": "career",
    "palace": true
   },
   {
@@ -85249,6 +85560,14 @@
    "text": "пейзаж",
    "gloss": "landscape",
    "palace": false
+  },
+  {
+   "id": "tt:перспектива",
+   "kind": "word",
+   "lang": "tt",
+   "text": "перспектива",
+   "gloss": "prospect",
+   "palace": true
   },
   {
    "id": "tt:песи",
@@ -88739,6 +89058,14 @@
    "palace": false
   },
   {
+   "id": "tt:хәбәрче",
+   "kind": "word",
+   "lang": "tt",
+   "text": "хәбәрче",
+   "gloss": "reporter",
+   "palace": true
+  },
+  {
    "id": "tt:хәвеф",
    "kind": "word",
    "lang": "tt",
@@ -88807,8 +89134,8 @@
    "kind": "word",
    "lang": "tt",
    "text": "хәрәкәт",
-   "gloss": "",
-   "palace": false
+   "gloss": "motion",
+   "palace": true
   },
   {
    "id": "tt:хәтер",
@@ -89964,6 +90291,14 @@
    "palace": true
   },
   {
+   "id": "tt:ягулык",
+   "kind": "word",
+   "lang": "tt",
+   "text": "ягулык",
+   "gloss": "fuel",
+   "palace": true
+  },
+  {
    "id": "tt:яз",
    "kind": "word",
    "lang": "tt",
@@ -90601,6 +90936,14 @@
    "lang": "tt",
    "text": "җирән",
    "gloss": "red-haired, ginger",
+   "palace": true
+  },
+  {
+   "id": "tt:җитештерү",
+   "kind": "word",
+   "lang": "tt",
+   "text": "җитештерү",
+   "gloss": "production",
    "palace": true
   },
   {
@@ -110878,6 +111221,14 @@
    "verified": false
   },
   {
+   "a": "ba:исем",
+   "b": "fa:اسم",
+   "kind": "origin",
+   "how": "bor",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
    "a": "ba:ислам",
    "b": "ar:إسلام",
    "kind": "origin",
@@ -116802,6 +117153,22 @@
    "b": "trk-pro:yagï",
    "kind": "origin",
    "how": "inh",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "ba:яуап",
+   "b": "ar:جواب",
+   "kind": "origin",
+   "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "ba:яуап",
+   "b": "fa:جواب",
+   "kind": "origin",
+   "how": "der",
    "source": "Wiktionary etymology",
    "verified": false
   },
@@ -126430,6 +126797,14 @@
    "verified": false
   },
   {
+   "a": "tr:ad",
+   "b": "ota:آد",
+   "kind": "origin",
+   "how": "inh",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
    "a": "tr:ada",
    "b": "ota:آطه",
    "kind": "origin",
@@ -131182,6 +131557,14 @@
    "verified": false
   },
   {
+   "a": "tr:ekonomi",
+   "b": "ota:اقونومی",
+   "kind": "origin",
+   "how": "inh",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
    "a": "tr:ekrem",
    "b": "ar:أكرم",
    "kind": "origin",
@@ -133242,6 +133625,14 @@
    "b": "ar:خرج",
    "kind": "origin",
    "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "tr:hareket",
+   "b": "ota:حركت",
+   "kind": "origin",
+   "how": "inh",
    "source": "Wiktionary etymology",
    "verified": false
   },
@@ -138286,6 +138677,22 @@
    "verified": false
   },
   {
+   "a": "tr:muhabir",
+   "b": "ar:مخابر",
+   "kind": "origin",
+   "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "tr:muhabir",
+   "b": "ota:مخابر",
+   "kind": "origin",
+   "how": "inh",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
    "a": "tr:muharrer",
    "b": "ar:محرر",
    "kind": "origin",
@@ -141706,6 +142113,22 @@
    "b": "fa:خانه",
    "kind": "origin",
    "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "tr:tahsil",
+   "b": "ar:تحصيل",
+   "kind": "origin",
+   "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "tr:tahsil",
+   "b": "ota:تحصیل",
+   "kind": "origin",
+   "how": "inh",
    "source": "Wiktionary etymology",
    "verified": false
   },
@@ -151872,6 +152295,12 @@
    "room": "path"
   },
   {
+   "a": "ba:аҙна",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "ba:аҙым",
    "b": "perch:bashkir:ufa_gostiny",
    "kind": "perch",
@@ -152191,6 +152620,12 @@
   },
   {
    "a": "ba:белгес",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "ba:белгес",
    "b": "perch:russia:forum",
    "kind": "perch",
    "room": "path"
@@ -152200,6 +152635,12 @@
    "b": "perch:bashkir:ufa_bsu",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:белем",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:беләҙек",
@@ -152430,6 +152871,12 @@
    "room": "listen"
   },
   {
+   "a": "ba:водород",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ba:груша",
    "b": "perch:everyday:market",
    "kind": "perch",
@@ -152586,6 +153033,12 @@
    "room": "heart"
   },
   {
+   "a": "ba:етештереү",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
    "a": "ba:ең",
    "b": "perch:nature:winter",
    "kind": "perch",
@@ -152650,6 +153103,12 @@
    "b": "perch:bashkir:ufa_salawat",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:исем",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "ba:исемлек",
@@ -152728,6 +153187,12 @@
    "b": "perch:nature:island",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:иҡтисад",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
   },
   {
    "a": "ba:иҫ",
@@ -152974,6 +153439,12 @@
    "b": "perch:everyday:classroom",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ba:карьера",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ba:кейем",
@@ -153478,6 +153949,12 @@
    "b": "perch:bashkir:shihan_zilim",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ba:перспектива",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "ba:ритм",
@@ -154476,6 +154953,18 @@
    "room": "close"
   },
   {
+   "a": "ba:хәбәрсе",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
+   "a": "ba:хәрәкәт",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "ba:хөрмәт",
    "b": "perch:russia:brics",
    "kind": "perch",
@@ -154588,6 +155077,12 @@
    "b": "perch:bashkir:bizhbulyak_habantuy",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ba:юл",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ba:юл",
@@ -154710,10 +155205,22 @@
    "room": "lookout"
   },
   {
+   "a": "ba:яуап",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ba:яулыҡ",
    "b": "perch:bashkir:ufa_museum_silver",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ba:яғыулыҡ",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "ba:яҙ",
@@ -155898,6 +156405,12 @@
    "room": "eagle"
   },
   {
+   "a": "ru:водород",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ru:волк",
    "b": "perch:nature:mountain",
    "kind": "perch",
@@ -156022,6 +156535,12 @@
    "b": "perch:russia:forum",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "ru:движение",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ru:день",
@@ -156234,6 +156753,12 @@
    "room": "heart"
   },
   {
+   "a": "ru:имя",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "ru:индейка",
    "b": "perch:everyday:fair",
    "kind": "perch",
@@ -156298,6 +156823,12 @@
    "b": "perch:everyday:feast",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "ru:карьера",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ru:кирпич",
@@ -156388,6 +156919,12 @@
    "b": "perch:everyday:fair",
    "kind": "perch",
    "room": "listen"
+  },
+  {
+   "a": "ru:корреспондент",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "ru:кофе",
@@ -156714,6 +157251,12 @@
    "room": "lookout"
   },
   {
+   "a": "ru:неделя",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "ru:нить",
    "b": "perch:russia:omsk",
    "kind": "perch",
@@ -156822,6 +157365,12 @@
    "room": "eagle"
   },
   {
+   "a": "ru:ответ",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ru:официальный",
    "b": "perch:russia:brics",
    "kind": "perch",
@@ -156856,6 +157405,12 @@
    "b": "perch:russia:forum",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "ru:перспектива",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
   },
   {
    "a": "ru:песня",
@@ -156990,6 +157545,18 @@
    "room": "lookout"
   },
   {
+   "a": "ru:производство",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
+   "a": "ru:профессионал",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "ru:профессия",
    "b": "perch:russia:forum",
    "kind": "perch",
@@ -157006,6 +157573,12 @@
    "b": "perch:russia:stars",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "ru:путь",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "ru:пчела",
@@ -157314,6 +157887,12 @@
    "room": "lookout"
   },
   {
+   "a": "ru:топливо",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
    "a": "ru:тополь",
    "b": "perch:russia:tomsk",
    "kind": "perch",
@@ -157384,6 +157963,12 @@
    "b": "perch:russia:brics",
    "kind": "perch",
    "room": "listen"
+  },
+  {
+   "a": "ru:учение",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "ru:учитель",
@@ -157536,6 +158121,12 @@
    "room": "close"
   },
   {
+   "a": "ru:экономика",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
    "a": "ru:энергия",
    "b": "perch:russia:forum",
    "kind": "perch",
@@ -157570,6 +158161,12 @@
    "b": "perch:nature:tracks",
    "kind": "perch",
    "room": "path"
+  },
+  {
+   "a": "tr:ad",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "tr:ada",
@@ -158148,6 +158745,12 @@
    "room": "eagle"
   },
   {
+   "a": "tr:beklenti",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "tr:belge",
    "b": "perch:russia:brics",
    "kind": "perch",
@@ -158668,6 +159271,12 @@
    "b": "perch:turkish:kocaeli_1999",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tr:ekonomi",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
   },
   {
    "a": "tr:el",
@@ -159258,6 +159867,12 @@
    "room": "heart"
   },
   {
+   "a": "tr:hafta",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "tr:hafıza",
    "b": "perch:everyday:library",
    "kind": "perch",
@@ -159318,6 +159933,12 @@
    "room": "gate"
   },
   {
+   "a": "tr:hareket",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
    "a": "tr:harita",
    "b": "perch:everyday:classroom",
    "kind": "perch",
@@ -159358,6 +159979,12 @@
    "b": "perch:turkish:duzce_konuralp",
    "kind": "perch",
    "room": "heart"
+  },
+  {
+   "a": "tr:hidrojen",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tr:hindi",
@@ -159772,6 +160399,12 @@
    "b": "perch:nature:winter",
    "kind": "perch",
    "room": "listen"
+  },
+  {
+   "a": "tr:kariyer",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tr:karo",
@@ -160582,6 +161215,12 @@
    "b": "perch:russia:forum",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "tr:muhabir",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "tr:mum",
@@ -161448,6 +162087,12 @@
    "room": "lookout"
   },
   {
+   "a": "tr:tahsil",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
    "a": "tr:takvim",
    "b": "perch:everyday:classroom",
    "kind": "perch",
@@ -161743,6 +162388,12 @@
   },
   {
    "a": "tr:uzman",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tr:uzman",
    "b": "perch:russia:forum",
    "kind": "perch",
    "room": "path"
@@ -161764,6 +162415,18 @@
    "b": "perch:everyday:market",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "tr:yakıt",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tr:yanıt",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "tr:yaprak",
@@ -161864,6 +162527,12 @@
   {
    "a": "tr:yeşil",
    "b": "perch:russia:novgorod",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tr:yol",
+   "b": "perch:russia:energy_week",
    "kind": "perch",
    "room": "lookout"
   },
@@ -162232,6 +162901,12 @@
    "b": "perch:russia:tomsk",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "tr:üretim",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
   },
   {
    "a": "tr:üzüm",
@@ -162690,6 +163365,12 @@
    "room": "path"
   },
   {
+   "a": "tt:атна",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "tt:ачкыч",
    "b": "perch:everyday:home",
    "kind": "perch",
@@ -162817,7 +163498,19 @@
   },
   {
    "a": "tt:белгеч",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
+   "a": "tt:белгеч",
    "b": "perch:russia:forum",
+   "kind": "perch",
+   "room": "path"
+  },
+  {
+   "a": "tt:белем",
+   "b": "perch:russia:energy_week",
    "kind": "perch",
    "room": "path"
   },
@@ -162968,6 +163661,12 @@
   {
    "a": "tt:валюта",
    "b": "perch:russia:brics",
+   "kind": "perch",
+   "room": "close"
+  },
+  {
+   "a": "tt:водород",
+   "b": "perch:russia:energy_week",
    "kind": "perch",
    "room": "close"
   },
@@ -163182,6 +163881,12 @@
    "room": "path"
   },
   {
+   "a": "tt:икътисад",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
+  },
+  {
    "a": "tt:имза",
    "b": "perch:everyday:library",
    "kind": "perch",
@@ -163216,6 +163921,12 @@
    "b": "perch:everyday:library",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "tt:исем",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
   },
   {
    "a": "tt:исемлек",
@@ -163480,6 +164191,12 @@
    "b": "perch:everyday:classroom",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tt:карьера",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "path"
   },
   {
    "a": "tt:кашык",
@@ -164226,6 +164943,12 @@
    "room": "heart"
   },
   {
+   "a": "tt:перспектива",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "eagle"
+  },
+  {
    "a": "tt:почмак",
    "b": "perch:russia:concert",
    "kind": "perch",
@@ -164904,10 +165627,22 @@
    "room": "close"
   },
   {
+   "a": "tt:хәбәрче",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "gate"
+  },
+  {
    "a": "tt:хәреф",
    "b": "perch:tatar:kazan_shamail",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tt:хәрәкәт",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
   },
   {
    "a": "tt:хөрмәт",
@@ -165061,6 +165796,12 @@
   },
   {
    "a": "tt:юл",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "lookout"
+  },
+  {
+   "a": "tt:юл",
    "b": "perch:russia:stars",
    "kind": "perch",
    "room": "path"
@@ -165100,6 +165841,12 @@
    "b": "perch:nature:grove",
    "kind": "perch",
    "room": "listen"
+  },
+  {
+   "a": "tt:ягулык",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "close"
   },
   {
    "a": "tt:яз",
@@ -165198,6 +165945,12 @@
    "room": "close"
   },
   {
+   "a": "tt:җавап",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
+  },
+  {
    "a": "tt:җен",
    "b": "perch:tatar:tukay_shurale",
    "kind": "perch",
@@ -165250,6 +166003,12 @@
    "b": "perch:russia:volga",
    "kind": "perch",
    "room": "gate"
+  },
+  {
+   "a": "tt:җитештерү",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "listen"
   },
   {
    "a": "tt:җиң",
@@ -172422,6 +173181,18 @@
    "via": "Bashkir palace"
   },
   {
+   "a": "ba:исем",
+   "b": "ocm:231",
+   "kind": "theme",
+   "via": "partner ru:имя"
+  },
+  {
+   "a": "ba:исем",
+   "b": "ocm:541",
+   "kind": "theme",
+   "via": "partner ru:имя"
+  },
+  {
    "a": "ba:исемлек",
    "b": "ocm:623",
    "kind": "theme",
@@ -177600,6 +178371,12 @@
    "via": "perch A youth forum on the future"
   },
   {
+   "a": "ru:движение",
+   "b": "ocm:668",
+   "kind": "theme",
+   "via": "partner ba:хәрәкәт"
+  },
+  {
    "a": "ru:двор",
    "b": "ocm:815",
    "kind": "theme",
@@ -178114,6 +178891,18 @@
    "b": "ocm:543",
    "kind": "theme",
    "via": "perch Omsk: the Vrubel art museum"
+  },
+  {
+   "a": "ru:имя",
+   "b": "ocm:231",
+   "kind": "theme",
+   "via": "partner tr:ad"
+  },
+  {
+   "a": "ru:имя",
+   "b": "ocm:541",
+   "kind": "theme",
+   "via": "partner tr:ad"
   },
   {
    "a": "ru:индейка",
@@ -182152,6 +182941,18 @@
    "b": "ocm:593",
    "kind": "theme",
    "via": "station Ankara 39 · Family table"
+  },
+  {
+   "a": "tr:ad",
+   "b": "ocm:231",
+   "kind": "theme",
+   "via": "twin tt:ат"
+  },
+  {
+   "a": "tr:ad",
+   "b": "ocm:541",
+   "kind": "theme",
+   "via": "twin tt:ат"
   },
   {
    "a": "tr:ada",
@@ -201330,6 +202131,12 @@
    "via": "perch Шамаил · Shamail: calligraphy pictures"
   },
   {
+   "a": "tt:хәрәкәт",
+   "b": "ocm:668",
+   "kind": "theme",
+   "via": "twin ba:хәрәкәт"
+  },
+  {
    "a": "tt:хәтер",
    "b": "ocm:871",
    "kind": "theme",
@@ -204047,6 +204854,27 @@
    "source": "Journey across Russia · water"
   },
   {
+   "a": "ru:водород",
+   "b": "ba:водород",
+   "kind": "translation",
+   "via": "hydrogen",
+   "source": "Journey across Russia · hydrogen"
+  },
+  {
+   "a": "ru:водород",
+   "b": "tr:hidrojen",
+   "kind": "translation",
+   "via": "hydrogen",
+   "source": "Journey across Russia · hydrogen"
+  },
+  {
+   "a": "ru:водород",
+   "b": "tt:водород",
+   "kind": "translation",
+   "via": "hydrogen",
+   "source": "Journey across Russia · hydrogen"
+  },
+  {
    "a": "ru:возвращение",
    "b": "ba:ҡайтыу",
    "kind": "translation",
@@ -204670,6 +205498,27 @@
    "kind": "translation",
    "via": "engine",
    "source": "Journey across Russia · engine"
+  },
+  {
+   "a": "ru:движение",
+   "b": "ba:хәрәкәт",
+   "kind": "translation",
+   "via": "motion",
+   "source": "Journey across Russia · motion"
+  },
+  {
+   "a": "ru:движение",
+   "b": "tr:hareket",
+   "kind": "translation",
+   "via": "motion",
+   "source": "Journey across Russia · motion"
+  },
+  {
+   "a": "ru:движение",
+   "b": "tt:хәрәкәт",
+   "kind": "translation",
+   "via": "motion",
+   "source": "Journey across Russia · motion"
   },
   {
    "a": "ru:двор",
@@ -205719,6 +206568,27 @@
    "source": "Journey across Russia · emerald"
   },
   {
+   "a": "ru:имя",
+   "b": "ba:исем",
+   "kind": "translation",
+   "via": "name",
+   "source": "Journey across Russia · name"
+  },
+  {
+   "a": "ru:имя",
+   "b": "tr:ad",
+   "kind": "translation",
+   "via": "name",
+   "source": "Journey across Russia · name"
+  },
+  {
+   "a": "ru:имя",
+   "b": "tt:исем",
+   "kind": "translation",
+   "via": "name",
+   "source": "Journey across Russia · name"
+  },
+  {
    "a": "ru:индейка",
    "b": "ba:күркә",
    "kind": "translation",
@@ -206020,6 +206890,27 @@
    "kind": "translation",
    "via": "potato",
    "source": "Everyday life · potato"
+  },
+  {
+   "a": "ru:карьера",
+   "b": "ba:карьера",
+   "kind": "translation",
+   "via": "career",
+   "source": "Journey across Russia · career"
+  },
+  {
+   "a": "ru:карьера",
+   "b": "tr:kariyer",
+   "kind": "translation",
+   "via": "career",
+   "source": "Journey across Russia · career"
+  },
+  {
+   "a": "ru:карьера",
+   "b": "tt:карьера",
+   "kind": "translation",
+   "via": "career",
+   "source": "Journey across Russia · career"
   },
   {
    "a": "ru:кирпич",
@@ -206367,6 +207258,27 @@
    "kind": "translation",
    "via": "cow",
    "source": "Everyday life · cow"
+  },
+  {
+   "a": "ru:корреспондент",
+   "b": "ba:хәбәрсе",
+   "kind": "translation",
+   "via": "reporter",
+   "source": "Journey across Russia · reporter"
+  },
+  {
+   "a": "ru:корреспондент",
+   "b": "tr:muhabir",
+   "kind": "translation",
+   "via": "reporter",
+   "source": "Journey across Russia · reporter"
+  },
+  {
+   "a": "ru:корреспондент",
+   "b": "tt:хәбәрче",
+   "kind": "translation",
+   "via": "reporter",
+   "source": "Journey across Russia · reporter"
   },
   {
    "a": "ru:костёр",
@@ -208079,6 +208991,27 @@
    "verified": true
   },
   {
+   "a": "ru:неделя",
+   "b": "ba:аҙна",
+   "kind": "translation",
+   "via": "week",
+   "source": "Journey across Russia · week"
+  },
+  {
+   "a": "ru:неделя",
+   "b": "tr:hafta",
+   "kind": "translation",
+   "via": "week",
+   "source": "Journey across Russia · week"
+  },
+  {
+   "a": "ru:неделя",
+   "b": "tt:атна",
+   "kind": "translation",
+   "via": "week",
+   "source": "Journey across Russia · week"
+  },
+  {
    "a": "ru:нить",
    "b": "ba:еп",
    "kind": "translation",
@@ -208601,6 +209534,27 @@
    "source": "Nature walk · island"
   },
   {
+   "a": "ru:ответ",
+   "b": "ba:яуап",
+   "kind": "translation",
+   "via": "answer",
+   "source": "Journey across Russia · answer"
+  },
+  {
+   "a": "ru:ответ",
+   "b": "tr:yanıt",
+   "kind": "translation",
+   "via": "answer",
+   "source": "Journey across Russia · answer"
+  },
+  {
+   "a": "ru:ответ",
+   "b": "tt:җавап",
+   "kind": "translation",
+   "via": "answer",
+   "source": "Journey across Russia · answer"
+  },
+  {
    "a": "ru:отец",
    "b": "ba:атай",
    "kind": "translation",
@@ -208949,6 +209903,27 @@
    "kind": "translation",
    "via": "list",
    "source": "Journey across Russia · list"
+  },
+  {
+   "a": "ru:перспектива",
+   "b": "ba:перспектива",
+   "kind": "translation",
+   "via": "prospect",
+   "source": "Journey across Russia · prospect"
+  },
+  {
+   "a": "ru:перспектива",
+   "b": "tr:beklenti",
+   "kind": "translation",
+   "via": "prospect",
+   "source": "Journey across Russia · prospect"
+  },
+  {
+   "a": "ru:перспектива",
+   "b": "tt:перспектива",
+   "kind": "translation",
+   "via": "prospect",
+   "source": "Journey across Russia · prospect"
   },
   {
    "a": "ru:песня",
@@ -209805,6 +210780,27 @@
    "verified": true
   },
   {
+   "a": "ru:производство",
+   "b": "ba:етештереү",
+   "kind": "translation",
+   "via": "production",
+   "source": "Journey across Russia · production"
+  },
+  {
+   "a": "ru:производство",
+   "b": "tr:üretim",
+   "kind": "translation",
+   "via": "production",
+   "source": "Journey across Russia · production"
+  },
+  {
+   "a": "ru:производство",
+   "b": "tt:җитештерү",
+   "kind": "translation",
+   "via": "production",
+   "source": "Journey across Russia · production"
+  },
+  {
    "a": "ru:пролив",
    "b": "ba:боғаҙ",
    "kind": "translation",
@@ -209891,6 +210887,27 @@
    "via": "request",
    "source": "Apertium twin; ru.wiktionary ru→x",
    "verified": true
+  },
+  {
+   "a": "ru:профессионал",
+   "b": "ba:белгес",
+   "kind": "translation",
+   "via": "expert",
+   "source": "Journey across Russia · expert"
+  },
+  {
+   "a": "ru:профессионал",
+   "b": "tr:uzman",
+   "kind": "translation",
+   "via": "expert",
+   "source": "Journey across Russia · expert"
+  },
+  {
+   "a": "ru:профессионал",
+   "b": "tt:белгеч",
+   "kind": "translation",
+   "via": "expert",
+   "source": "Journey across Russia · expert"
   },
   {
    "a": "ru:профессия",
@@ -210026,6 +211043,27 @@
    "via": "traveller",
    "source": "Apertium twin; ru.wiktionary ru→x",
    "verified": true
+  },
+  {
+   "a": "ru:путь",
+   "b": "ba:юл",
+   "kind": "translation",
+   "via": "way",
+   "source": "Journey across Russia · way"
+  },
+  {
+   "a": "ru:путь",
+   "b": "tr:yol",
+   "kind": "translation",
+   "via": "way",
+   "source": "Journey across Russia · way"
+  },
+  {
+   "a": "ru:путь",
+   "b": "tt:юл",
+   "kind": "translation",
+   "via": "way",
+   "source": "Journey across Russia · way"
   },
   {
    "a": "ru:пчела",
@@ -212043,6 +213081,27 @@
    "source": "Journey across Russia · tolerance"
   },
   {
+   "a": "ru:топливо",
+   "b": "ba:яғыулыҡ",
+   "kind": "translation",
+   "via": "fuel",
+   "source": "Journey across Russia · fuel"
+  },
+  {
+   "a": "ru:топливо",
+   "b": "tr:yakıt",
+   "kind": "translation",
+   "via": "fuel",
+   "source": "Journey across Russia · fuel"
+  },
+  {
+   "a": "ru:топливо",
+   "b": "tt:ягулык",
+   "kind": "translation",
+   "via": "fuel",
+   "source": "Journey across Russia · fuel"
+  },
+  {
    "a": "ru:тополь",
    "b": "ba:тирәк",
    "kind": "translation",
@@ -212493,6 +213552,27 @@
    "kind": "translation",
    "via": "ear",
    "source": "Journey across Russia · ear"
+  },
+  {
+   "a": "ru:учение",
+   "b": "ba:белем",
+   "kind": "translation",
+   "via": "education",
+   "source": "Journey across Russia · education"
+  },
+  {
+   "a": "ru:учение",
+   "b": "tr:tahsil",
+   "kind": "translation",
+   "via": "education",
+   "source": "Journey across Russia · education"
+  },
+  {
+   "a": "ru:учение",
+   "b": "tt:белем",
+   "kind": "translation",
+   "via": "education",
+   "source": "Journey across Russia · education"
   },
   {
    "a": "ru:учитель",
@@ -213378,6 +214458,27 @@
    "kind": "translation",
    "via": "pike",
    "source": "Journey across Russia · pike"
+  },
+  {
+   "a": "ru:экономика",
+   "b": "ba:иҡтисад",
+   "kind": "translation",
+   "via": "economy",
+   "source": "Journey across Russia · economy"
+  },
+  {
+   "a": "ru:экономика",
+   "b": "tr:ekonomi",
+   "kind": "translation",
+   "via": "economy",
+   "source": "Journey across Russia · economy"
+  },
+  {
+   "a": "ru:экономика",
+   "b": "tt:икътисад",
+   "kind": "translation",
+   "via": "economy",
+   "source": "Journey across Russia · economy"
   },
   {
    "a": "ru:энергия",

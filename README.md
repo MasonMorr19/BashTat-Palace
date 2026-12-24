@@ -57,14 +57,14 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Own loci | 11 | 14 | 13 | 2 |
 | Own stations | 11 | 54 | 61 | 18 |
 | Own Perches | 19 | 10 | 31 | 0 |
-| Different words in the walks | 616 | 906 | 1,038 | 539 |
+| Different words in the walks | 626 | 915 | 1,049 | 553 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
 | Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
-| Voice clips | 9,441 | 26,513 | 60,300 | 16,420 |
-| Pictures | 221 | 502 | 705 | 298 |
+| Voice clips | 9,454 | 26,526 | 60,313 | 16,446 |
+| Pictures | 221 | 502 | 705 | 305 |
 
-**Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 11,173 nodes, 20,669 links. **All together:** 112,674 voice clips and 1,726 pictures.
+**Shared by all four:** 3 illustrated walks, 23 places, 322 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
+**BashTat Net:** 11,215 nodes, 20,785 links. **All together:** 112,739 voice clips and 1,733 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -162,7 +162,7 @@ Progress stays in your own browser. **⚙️ Settings** saves it as one JSON fil
 |---|---|---|---|---|
 | **Its walk** | Ufa to the upper Ağiҙel | Kazan and themed wings | İstanbul to Sinop | the shared walks |
 | **Master copy** | imported palace + `tools/bashkir_new_stations.json` | Obsidian Tatar Vault | Obsidian Türkiye Vault | `palaces/russian/words.tsv` (walks), `palaces/russian/books.json` (own loci) |
-| **Rooms of its own** | Golden Light, Ural-Batyr, Four Birds, Alphabet, Sentence Builder, Cultural Context and more | Verb Lab, Grammar, Сәлам course, Lectures & Books | Verb Sheet, Şiir ve Şarkı | none yet |
+| **Rooms of its own** | Golden Light, Ural-Batyr, Four Birds, Alphabet, Sentence Builder, Cultural Context, 🧩 Verb Sheet and more | Verb Lab, Grammar, Сәлам course, Lectures & Books | Verb Sheet, Şiir ve Şarkı | none yet |
 | **Voice** | Meta MMS Bashkir | Meta MMS Tatar | Meta MMS Turkish | Meta MMS Russian |
 | **More detail** | [palaces/bashkir](palaces/bashkir/README.md) | [palaces/tatar](palaces/tatar/README.md) | [palaces/turkish](palaces/turkish/README.md) | [palaces/russian](palaces/russian/README.md) |
 
@@ -322,8 +322,8 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 | 🗣️ **Words in context** | Four columns, Bashkir, Tatar, Turkish and Russian. Search in any of them or in English. *Dictionary finds* has 24 chosen comparisons; *All* adds the shared walks. *In context* adds 12 real examples when the optional FLORES+ pack is on the PC |
 | 🔊 **Audio Dictionary** | Your palace words first, then open dictionary entries, each with its source. It also finds a word hidden inside its endings (*китапларны* → *китап* "book" + plural + object); that is a guess, and is marked as one |
 | 💬 **Example Sentences** \* | Real sentences with English, 75 a page, with a page box, 🎲 a random page and the ← → keys. **Occasion** buttons (greetings, food, travel, shopping, health, holidays and 8 more, `tools/occasions.py`) show one group; ▶ Play this page plays them one after another, marks the line being read, and turns into ⏹ Stop; one voice plays at a time |
-| 🔄 **Review** | A gentle Leitner box: a card rests 1, 2, 4, 8, then 16 days. A word counts once even if the walk visits it twice |
-| 🦅 **Perches** | Every small place in the Mind, each with its seven rooms |
+| 🔄 **Review** | A gentle Leitner box: a card rests 1, 2, 4, 8, then 16 days. **Nine ways to practise** in rounds of ten: 🃏 cards, 🎲 mix, 👂 listen, 🎯 pick, 🖼️ which word lives in this picture, 🧱 the missing word of a real sentence, ✍️ type it (with the language's own letters), 🧩 pairs and 📇 verb forms. All but the verb forms move the same boxes. Choose the whole palace, one place, or only new, shaky or ready words; see your shaky words and how well you know each place |
+| 🦅 **Perches** | A **finder** over every place with seven pictures: real places, illustrated walks and stations. Type a word (river, bread) and each card opens right at its picture; see how many Perches the other Minds have for it. Inside, zoom in room by room, ▶ let it walk for you, 🙈 cover the words, or fly on to a Perch that shares a word. Also 🌅 Perch of the day, 🎲 Surprise me and 📍 Where am I? |
 | 🕸️ **Net Explorer** | The word graph: twins, themes, places and relations |
 | 🕊️ **Peace Gate** | The word for peace in Tatar, Bashkir and Turkish, with Tagalog *kapayapaan*: root, ending, a sentence, recordings and two sources |
 | 📐 **Russian Grammar** (Russian Mind) | For a learner who already speaks Russian. **Cases:** the six cases with their questions, uses and prepositions, every case of 297 nouns, and a case drill. **Adjectives:** long forms, short forms and comparative of 36 adjectives. **Verbs:** present or perfective future, past and imperative of 131 verbs, and a conjugation drill. **Aspect:** five rules with examples, aspect pairs and a drill. **Verbs of motion:** the eight pairs and twelve prefixes. **Participles:** all six kinds, and every participle of a chosen verb. **Moving stress:** nouns and verbs whose stress moves. Every form shows its stress. The tables come from Wiktionary (`tools/russian_grammar.py --src ..\open_data`, from the same `kaikki/russian.jsonl` as the dictionary); the notes and examples are hand-kept in `app/data/russian/grammar_notes.json` |
@@ -426,7 +426,7 @@ speaker has read them yet.
 
 | Room | What it does |
 |---|---|
-| 📇 **Verb Sheet** | A card for every verb in the vault, with a tab per tense, three columns on a desktop |
+| 📇 **Verb Sheet** | A card for every verb in the vault, laid out like the Tatar worksheet: tense tabs, + / − columns, a chip per locus, search, 👁 Practice (forms hidden until tapped) and 🖨 Print |
 | 🎶 **Şiir ve Şarkı** | Songs and poets: titles, words and notes, never the lyrics |
 
 ### The offline map
@@ -469,6 +469,7 @@ Everything is written once and built into three versions. New places, words, voi
 | ▶ helper buttons that start jobs on the PC | ✓ | – | – |
 
 - **PC:** the full app, offline. This is the version to study with.
+- **🧩 Bashkort Verb Sheet:** the Tatar Verb Lab's verbs in Bashkort (113 verbs, 18 compounds, 9,492 forms), in the same card layout. `tools/bashkir_verbs.py` takes each Tatar verb's Bashkir twin (`app/data/net/twins.json`), keeps it only if a Bashkir dictionary or sentence shows it, and makes the seven tenses with Apertium's Bashkir grammar (apertium-bak, GPL-3, forms generated; setup steps in the tool). It puts right two slips the generator makes (back endings on front verbs, and эшләйм where texts write эшләйем). Fix any cell in `app/data/bashkir/verb_fixes.json`. Streamlit shows the same sheet.
 - **Even volume:** the voices were recorded at different levels, so `tools/loudness.py` measures 200 clips per language and writes `app/data/shared/loudness.json` (Tatar +9.2 dB, Turkish +4.9 dB, Bashkir and Russian as recorded). The browser app, Streamlit and the web copy add that gain when a clip plays, through a limiter, so quiet languages match the loud ones. The recordings themselves are unchanged. Run it again after a big recording run.
 - **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
 - **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
