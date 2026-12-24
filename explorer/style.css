@@ -404,3 +404,9 @@ main code, main a, main td { overflow-wrap:anywhere; }
 
 .peers { margin-top:10px; }
 .peers > small { color:var(--soft); }
+/* ☮️ Peace atlas */
+#atlasmap { height: min(70vh, 600px); border: 1px solid var(--line, #d8d4c2); border-radius: 18px; background: #e3edf3; margin: 8px 0 14px; }
+.atlasgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.atline { margin: 4px 0; line-height: 1.7; }
+.linkish { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline dotted; }
+.atlasgrid .card { text-align: left; }

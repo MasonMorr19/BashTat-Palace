@@ -56,5 +56,43 @@
     });
     return map;
   }
-  window.BashTatMap = { draw: draw };
+  // ☮️ Peace atlas: Türkiye to Siberia (window.BASHTAT_WORLD from map/world-map.js), one pin a place.
+  // opt.pins = [{lat, lon, label, color, html}]; a button with data-atpin="<i>" flies to pin i.
+  function drawAtlas(el, opt) {
+    var G = window.BASHTAT_WORLD, L = window.L;
+    if (live) { try { live.remove(); } catch (e) { /* its element was already replaced */ } live = null; }
+    if (!G || !L || !el) { if (el) el.textContent = "The map files are missing."; return null; }
+    var map = live = L.map(el, { zoomSnap: 0.25, attributionControl: true });
+    map.attributionControl.setPrefix(false).addAttribution("Outlines: Natural Earth (public domain) · offline, no web tiles");
+    var b = G.box, HOME = { russian: "#2f5d9b", turkish: "#b8325a" };
+    map.fitBounds([[b[1], b[0]], [b[3], b[2]]]);
+    L.geoJSON({ type: "FeatureCollection", features: G.countries }, {
+      style: function (f) {
+        var h = f.properties.home;
+        return h ? { color: HOME[h], weight: 1.5, fillColor: HOME[h], fillOpacity: 0.08 } : { color: "#9aa39b", weight: 0.8, fillColor: "#f4f1e6", fillOpacity: 1 };
+      }
+    }).addTo(map);
+    L.geoJSON({ type: "FeatureCollection", features: G.lakes }, { style: { color: "#5b8fb9", weight: 0.8, fillColor: "#a9c9e2", fillOpacity: 1 } }).addTo(map);
+    L.geoJSON({ type: "FeatureCollection", features: G.rivers }, {
+      style: { color: "#3f7fb5", weight: 1.6, opacity: 0.85 },
+      onEachFeature: function (f, layer) { layer.bindTooltip(esc(f.properties.name), { sticky: true }); }
+    }).addTo(map);
+    var marks = [];
+    (opt.pins || []).forEach(function (pin, i) {
+      var m = L.circleMarker([pin.lat, pin.lon], { radius: pin.big ? 8 : 6, color: "#fff", weight: 1.5, fillColor: pin.color, fillOpacity: 1 }).addTo(map);
+      m.bindPopup('<div class="mpop">' + pin.html + "</div>", { maxWidth: 320 });
+      m.bindTooltip(esc(pin.label), { direction: "right", offset: [6, 0] });
+      marks.push(m);
+    });
+    map.setMaxBounds([[b[1] - 6, b[0] - 10], [b[3] + 6, b[2] + 10]]);
+    map.setMinZoom(map.getZoom() - 1);
+    document.querySelectorAll("[data-atpin]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var m = marks[+btn.dataset.atpin]; if (!m) return;
+        map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 6), { duration: 0.6 }); m.openPopup();
+      });
+    });
+    return map;
+  }
+  window.BashTatMap = { draw: draw, drawAtlas: drawAtlas };
 })();

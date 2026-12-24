@@ -105,7 +105,7 @@ BashTat-Palace/
 │   ├── app.py, modules/       the Streamlit rooms
 │   └── data/
 │       ├── bashkir/ tatar/ turkish/ russian/   words, loci, Perches, dictionary, sentences (mostly generated)
-│       ├── shared/            Peace Gate, word endings, practice lists, the mind map plan
+│       ├── shared/            Peace Gate, Peace atlas, word endings, practice lists, the mind map plan
 │       ├── paint/             picture prompts and hand-written scenes
 │       └── net/, world/       Tatar–Bashkir twins; TV channels and media found
 ├── explorer/                  the browser app: index.html, app.js, style.css, data.js (generated), offline map
@@ -326,6 +326,7 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 | 🦅 **Perches** | Every small place in the Mind, each with its seven rooms |
 | 🕸️ **Net Explorer** | The word graph: twins, themes, places and relations |
 | 🕊️ **Peace Gate** | The word for peace in Tatar, Bashkir and Turkish, with Tagalog *kapayapaan*: root, ending, a sentence, recordings and two sources |
+| ☮️ **Peace atlas** | Every walk's closing peace word on one offline map, from Istanbul to Tomsk: the last peace word each walk teaches (friend, hope, dove, rose...), or the Peace Gate's word where it teaches none. All four Minds, with ▶ for each word and *Hear every closing word*. Places in `app/data/shared/peace_atlas.json`; outlines from Natural Earth by `tools/build_world_map.py` |
 | 📐 **Russian Grammar** (Russian Mind) | For a learner who already speaks Russian. **Cases:** the six cases with their questions, uses and prepositions, every case of 297 nouns, and a case drill. **Adjectives:** long forms, short forms and comparative of 36 adjectives. **Verbs:** present or perfective future, past and imperative of 131 verbs, and a conjugation drill. **Aspect:** five rules with examples, aspect pairs and a drill. **Verbs of motion:** the eight pairs and twelve prefixes. **Participles:** all six kinds, and every participle of a chosen verb. **Moving stress:** nouns and verbs whose stress moves. Every form shows its stress. The tables come from Wiktionary (`tools/russian_grammar.py --src ..\open_data`, from the same `kaikki/russian.jsonl` as the dictionary); the notes and examples are hand-kept in `app/data/russian/grammar_notes.json` |
 | 📈 **Your Journey** | Lanterns, days, milestones and a private reflection journal, all kept in your browser |
 | 📺 **TV & World TV**, 📻 **Radio & podcasts** \* | Channels and shows that were found playing when last checked |
@@ -462,14 +463,14 @@ Everything is written once and built into three versions. New places, words, voi
 | Dictionary example sentences | text and recordings | text and recordings | text; browser voice |
 | Sacred Practice, Radio & podcasts, TV & World TV | ✓ | ✓ | left out |
 | Eleven Pillars, Study files, Independence, Truth Unveiled | ✓ | ✓ | left out |
-| Words in context, Peace Gate | ✓ | ✓ | ✓ |
+| Words in context, Peace Gate, Peace atlas | ✓ | ✓ | ✓ |
 | Tatar Grammar room, Russian Grammar room | ✓ | ✓ | ✓ |
 | Add word, Text hunt | ✓ | ✓ (kept in the browser until you download) | left out |
 | Zır · songs | ✓ (songs on this PC) | left out | left out |
 | ▶ helper buttons that start jobs on the PC | ✓ | – | – |
 
 - **PC:** the full app, offline. This is the version to study with.
-- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
+- **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Peace atlas, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
 - **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
 
 ### The web version

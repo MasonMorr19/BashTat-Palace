@@ -238,6 +238,7 @@ def rooms():
             "practice": read_opt(ROOT / "app" / "data" / "shared" / "practice.json"),
             "selam": selam(),
             "peace": peace_gate(),
+            "atlas": peace_atlas(),
             "builder": builder(),
             "lectures": read_opt(ROOT / "app" / "data" / "tatar" / "media.json") or [],
             "culture": culture(),
@@ -311,6 +312,21 @@ def peace_gate():
             x["rootclip"] = m.get(norm(x["root"]), "")
     assert not d or len(d["doors"]) == 4, "the Peace Gate has four doors"
     return d
+
+
+def peace_atlas():
+    """☮️ Peace atlas (app/data/shared/peace_atlas.json): the places, the peace-word family and each
+    language's word for peace with its clip (the Peace Gate's doors; Russian from the atlas file).
+    The page finds each walk's closing word itself, from the walks in this file."""
+    a = read_opt(ROOT / "app" / "data" / "shared" / "peace_atlas.json")
+    if not a:
+        return {}
+    gate = {d["palace"]: d for d in peace_gate().get("doors", []) if d.get("palace")}
+    words = {p: {"w": d["w"], "en": "peace", "clip": d.get("clip", "")} for p, d in gate.items()}
+    ru = a["russian_peace"]
+    words["russian"] = {"w": ru["w"], "en": ru["en"], "clip": clip_map("russian").get(norm(ru["w"]), "")}
+    assert all(x["clip"] for x in words.values()), "every language's word for peace needs a recording"
+    return {"about": a["about"], "family": a["family"], "peace": words, "places": a["places"]}
 
 
 def selam():
@@ -538,6 +554,7 @@ def inline_page(hosted=True):
         '<link rel="stylesheet" href="vendor/leaflet/leaflet.css">': "<style>\n" + (here / "vendor" / "leaflet" / "leaflet.css").read_text(encoding="utf-8") + "\n</style>",
         '<script src="vendor/leaflet/leaflet.js"></script>': "<script>\n" + (here / "vendor" / "leaflet" / "leaflet.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="map/volga-map.js"></script>': "<script>\n" + (here / "map" / "volga-map.js").read_text(encoding="utf-8") + "\n</script>",
+        '<script src="map/world-map.js"></script>': "<script>\n" + (here / "map" / "world-map.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="map.js"></script>': "<script>\n" + (here / "map.js").read_text(encoding="utf-8") + "\n</script>",
         '<script src="app.js"></script>': "<script>\n" + (here / "app.js").read_text(encoding="utf-8") + "\n</script>",
     }
