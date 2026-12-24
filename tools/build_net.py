@@ -366,7 +366,12 @@ def cypher(g):
 
 def viewer(g):
     tpl = (ROOT / "net" / "viewer.html").read_text(encoding="utf-8")
-    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"]},
+    ff = load(ROOT / "app" / "data" / "net" / "false_friends.json")
+    ids = {n["id"] for n in g["nodes"]}
+    for x in ff["pairs"]:
+        for k in (f"{x[0]}:{x[1]}", f"{x[3]}:{x[4]}"):
+            assert k in ids, f"false friend {k} is not in the Net"
+    payload = json.dumps({"nodes": g["nodes"], "edges": g["edges"], "counts": g["counts"], "falseFriends": ff},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return tpl.replace("/*NET_DATA*/null", payload)
 

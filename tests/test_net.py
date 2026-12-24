@@ -243,6 +243,13 @@ class RussianInTheNet(unittest.TestCase):
         for mode in ("['ladder', '🪜 Word ladder']", "['thread', '🧵 Daily thread']", "['islands', '🏝️ Theme islands']",
                      "📡 Cognate radar", "bashtat-net-trail-v1"):
             self.assertIn(mode, page)
+        self.assertIn("['false', '🪞 False friends']", page)
+        ff = json.loads((ROOT / "app/data/net/false_friends.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(ff["pairs"]), 15)
+        for x in ff["pairs"]:  # both words in the Net, two different meanings
+            self.assertIn(f"{x[0]}:{x[1]}", self.n)
+            self.assertIn(f"{x[3]}:{x[4]}", self.n)
+            self.assertNotEqual(x[2], x[5])
         self.assertIn("bashtatSay", (ROOT / "explorer/app.js").read_text(encoding="utf-8"))  # the app plays the Net's words
         # the Daily thread has a family for well over a year of days
         came = {}

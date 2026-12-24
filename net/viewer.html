@@ -39,6 +39,7 @@
   .say { cursor:pointer; background:none; border:0; color:var(--gold); font-size:1rem; }
   .grid4 { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
   .grid4 .panel { padding:10px; }
+  .ff { border-left:4px solid #e05f5f; padding-left:10px; }
 </style>
 </head>
 <body>
@@ -92,7 +93,7 @@ function show(id) {
   const groups = {};
   (adj.get(id) || []).forEach((x) => { const k = x.e.rel ? 'rel · ' + x.e.rel : x.e.kind === 'origin' && x.e.b === id ? 'origin of' : x.e.kind; (groups[k] = groups[k] || []).push(x); });
   document.getElementById('info').innerHTML = `<p class="k">${esc(n.kind === 'word' ? LANG[n.lang] || n.lang : n.kind)}${n.palace ? ' · in a palace' : ''}</p>
-    <h2 style="margin:4px 0">${esc(labelOf(n))}${typeof sayBtn === 'function' ? sayBtn(n) : ''}</h2><p class="muted">${esc(n.gloss || '')}</p>` + (typeof radar === 'function' ? radar(n) : '')
+    <h2 style="margin:4px 0">${esc(labelOf(n))}${typeof sayBtn === 'function' ? sayBtn(n) : ''}</h2><p class="muted">${esc(n.gloss || '')}</p>` + (typeof ffNote === 'function' ? ffNote(n) : '') + (typeof radar === 'function' ? radar(n) : '')
     + Object.entries(groups).map(([k, xs]) => `<p class="k">${esc(EDGE[k] || k)} (${xs.length})</p>` + xs.map((x) => {
       const m = byId.get(x.to);
       const note = x.e.via ? ` · via ${x.e.via}` : (x.e.source ? ` · ${x.e.source}` : '');
@@ -263,9 +264,30 @@ function toolIslands() {
 }
 function isleStep(i) { const ws = islandWords(isle.id); if (!ws.length) return; isle.at = (i + ws.length) % ws.length; const m = ws[isle.at]; show(m.id); say(m.lang, m.text); drawTool(); }
 
+
+// 🪞 False friends: the same old word, two meanings now (app/data/net/false_friends.json), flagged in red.
+const FF = (NET.falseFriends || { pairs: [] }).pairs;
+const ffOf = (id) => FF.filter((x) => `${x[0]}:${x[1]}` === id || `${x[3]}:${x[4]}` === id);
+function ffNote(n) {
+  return ffOf(n.id).map((x) => { const mine = `${x[0]}:${x[1]}` === n.id, o = mine ? [x[3], x[4], x[5]] : [x[0], x[1], x[2]];
+    return `<p class="ff">🪞 <b>False friend.</b> In ${esc(LANG[o[0]])}, <span class="chip" data-id="${esc(o[0] + ':' + o[1])}">${esc(o[1])}</span> means <i>${esc(o[2])}</i>.${x[6] ? ' <span class="muted">' + esc(x[6]) + '</span>' : ''}</p>`; }).join('');
+}
+let ffq = { i: 0, said: null, right: 0, asked: 0 };
+function toolFalse() {
+  if (!FF.length) return '<p>No false friends yet.</p>';
+  const x = FF[ffq.i % FF.length], a = byId.get(`${x[0]}:${x[1]}`), b = byId.get(`${x[3]}:${x[4]}`);
+  const opts = [x[2], x[5]].sort();
+  let h = `<h2 style="margin:0 0 6px">🪞 False friends</h2><p class="muted">${esc(NET.falseFriends.about)}</p>`
+    + `<p style="font-size:1.3rem">${esc(LANG[x[0]])} <span class="chip" data-id="${esc(a.id)}">${esc(x[1])}</span>${sayBtn(a)} and ${esc(LANG[x[3]])} <span class="chip" data-id="${esc(b.id)}">${esc(x[4])}</span>${sayBtn(b)} look alike. What does the ${esc(LANG[x[0]])} word mean?</p><p>`
+    + opts.map((o) => `<button class="chip${ffq.said && o === x[2] ? ' now' : ''}" data-ffa="${esc(o)}">${esc(o)}</button>`).join(' ') + '</p>';
+  if (ffq.said) h += `<p>${ffq.said === x[2] ? '✅ Yes.' : '❌ Not quite.'} ${esc(x[1])} is <i>${esc(x[2])}</i>; ${esc(x[4])} is <i>${esc(x[5])}</i>.${x[6] ? ' ' + esc(x[6]) : ''}</p>`;
+  h += `<p><button class="chip" id="ffnext">Next pair ›</button> <span class="muted">${ffq.right} of ${ffq.asked} right · pair ${ffq.i % FF.length + 1} of ${FF.length}</span></p>`
+    + '<details><summary class="muted">See all pairs</summary>' + FF.map((y) => `<div>${esc(y[1])} <small class="muted">${esc(y[2])}</small> · ${esc(y[4])} <small class="muted">${esc(y[5])}</small></div>`).join('') + `<p class="muted">Sources: ${esc(NET.falseFriends.src)}</p></details>`;
+  return h;
+}
 function drawTool() {
   const el = document.getElementById('tool');
-  el.innerHTML = mode === 'ladder' ? toolLadder() : mode === 'thread' ? toolThread() : mode === 'islands' ? toolIslands() : '';
+  el.innerHTML = mode === 'false' ? toolFalse() : mode === 'ladder' ? toolLadder() : mode === 'thread' ? toolThread() : mode === 'islands' ? toolIslands() : '';
   el.querySelectorAll('[data-id]').forEach((c) => { c.onclick = () => show(c.dataset.id); });
   const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
   on('lgo', () => { lad.from = document.getElementById('lfrom').value; lad.to = document.getElementById('lto').value; runLadder(); });
@@ -278,9 +300,11 @@ function drawTool() {
   el.querySelectorAll('[data-isle]').forEach((c) => { c.onclick = () => { isle = { id: c.dataset.isle, at: 0 }; isleStep(0); }; });
   el.querySelectorAll('[data-iw]').forEach((c) => { c.onclick = () => isleStep(+c.dataset.iw); });
   on('inext', () => isleStep(isle.at + 1));
+  el.querySelectorAll('[data-ffa]').forEach((c) => { c.onclick = () => { if (ffq.said) return; const x = FF[ffq.i % FF.length]; ffq.said = c.dataset.ffa; ffq.asked++; if (ffq.said === x[2]) ffq.right++; drawTool(); }; });
+  on('ffnext', () => { ffq.i++; ffq.said = null; drawTool(); });
   on('iback', () => isleStep(isle.at - 1));
 }
-const MODES = [['explore', '🧭 Explore'], ['ladder', '🪜 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands']];
+const MODES = [['explore', '🧭 Explore'], ['ladder', '🪜 Word ladder'], ['thread', '🧵 Daily thread'], ['islands', '🏝️ Theme islands'], ['false', '🪞 False friends']];
 function drawBar() {
   document.getElementById('bar').innerHTML = MODES.map(([k, l]) => `<button class="chip" data-mode="${k}" aria-pressed="${k === mode}">${l}</button>`).join('');
   document.querySelectorAll('[data-mode]').forEach((b) => { b.onclick = () => { mode = b.dataset.mode; drawBar(); drawTool(); }; });
