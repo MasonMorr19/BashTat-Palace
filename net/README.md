@@ -1,12 +1,12 @@
 # BashTat Net
 
-One offline graph over every Mind (Bashkort, Tatar, Turkish, and the Russian of the shared walks), built by `tools/build_net.py` and never edited by hand.
+One offline graph over every Mind (Bashkort, Tatar, Turkish, and Russian), built by `tools/build_net.py` and never edited by hand.
 
 | File | What it is |
 |---|---|
 | `bashtat_net.json` | **the master**: nodes and edges, made from the palace data |
 | `bashtat_net.cypher` | the same graph as Cypher `MERGE` statements, for Neo4j if you ever want it |
-| `queries.cypher` | nine questions ready to paste into Neo4j |
+| `queries.cypher` | eleven questions ready to paste into Neo4j |
 | `../web/net.html` | a one-file offline viewer: search a word, click to walk its neighbours |
 | `roots.json` | hand-kept roots shared across languages, each word with its source (first: **S-L-M**, peace) |
 | `station_ocm.json` | hand-kept OCM themes for each Tatar and Turkish station |
@@ -20,7 +20,7 @@ One offline graph over every Mind (Bashkort, Tatar, Turkish, and the Russian of 
 - `twin`: Tatar–Bashkir and Turkish–Tatar equivalents from Apertium. These are machine data, so they always carry `verified: false`.
 - `theme`: an OCM code. Bashkir codes come from the palace itself. A Tatar or Turkish word inherits a theme from a twin, else from an identical English gloss, else from its station, and `via` says which.
 - `root`: a hand-kept root shared across languages.
-- `translation`: a Russian word of the shared walks and its Bashkir, Tatar and Turkish word.
+- `translation`: a Russian word of the shared walks or the book stations and its Bashkir, Tatar and Turkish partner (`source` names the dictionaries; `verified: true` when at least two agree).
 - `origin`: the older word a word comes from, from Wiktionary etymologies (`app/data/net/etymology.json`, made by `tools/etymology.py`). One source, so always `verified: false`.
 - `cognate`: the same old word alive in two Minds (Wiktionary, `verified: false`). `aspect`: a Russian verb and its perfective partner.
 - `rel`: the BashkortNet relations (ISA, HAS_PART …) from the Bashkir palace.

@@ -273,7 +273,7 @@ BROWSER_ROOMS = {"🗣️ Words in context": "contexts", "📚 Tatar Grammar": "
                  "📐 Russian Grammar": "rugrammar"}
 TURKISH_ONLY = ("Verb Sheet", "Şiir ve Şarkı")
 RUSSIAN_ONLY = ("Russian Grammar",)
-NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet"}
+NET_NAME = {"bashkir": "BashkortNet", "tatar": "TatarNet", "turkish": "TürkNet", "russian": "RusNet"}
 PROGRESS_KEYS = ("learned_words", "review_queue", "srs_data", "saved_sentences", "builder_sentence")
 
 
@@ -1062,7 +1062,8 @@ pages = [
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY + RUSSIAN_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Russian Grammar"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Russian Grammar", "Net Explorer"))]
+    pages = [p.replace("BashkortNet", NET_NAME["russian"]) for p in pages]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY)
     pages = [p for p in pages if not any(t in p for t in hidden + RUSSIAN_ONLY)]
@@ -3033,12 +3034,12 @@ elif any(n in selected_page for n in NET_NAME.values()):
     with st.expander("🌐 BashTat Net: one graph for every Mind (Bashkort, Tatar, Turkish, Russian)", expanded=True):
         st.markdown("Search any word to see its twins in the other languages, its palace station, its OCM themes "
                     "and roots shared across the Minds, such as **S-L-M** (*сәлам*, *сәләм*, *selam*, *salamat*). "
-                    "Older words that ours came from (Arabic, Persian, Ottoman, old Turkic) have their own colours. "
+                    "Older words that ours came from (Arabic, Persian, Ottoman, old Turkic, old Slavic) have their own colours. "
                     "Dashed lines rest on one source (Apertium twins, Wiktionary histories): likely, not checked twice. "
                     "Everything works offline; Neo4j is optional.")
         if net_page.is_file():
             import streamlit.components.v1 as components
-            components.html(net_page.read_text(encoding="utf-8"), height=760, scrolling=True)
+            components.html(net_page.read_text(encoding="utf-8").replace("const START = '';", f"const START = '{current_palace()}';"), height=760, scrolling=True)
             c1, c2, c3 = st.columns(3)
             c1.download_button("⬇️ Offline viewer (net.html)", net_page.read_bytes(), "bashtat_net.html", "text/html")
             for col, name, mime in ((c2, "bashtat_net.json", "application/json"), (c3, "bashtat_net.cypher", "text/plain")):
@@ -3058,7 +3059,7 @@ elif any(n in selected_page for n in NET_NAME.values()):
     st.markdown("### 🗄️ Neo4j and 💎 Obsidian")
     st.markdown("**Neo4j** answers questions, such as *which Arabic words live in three of our languages?* Load "
                 "`bashtat_net.cypher`, then paste a question from the file below. **Obsidian** is for wandering: every word "
-                "is a note you can walk from, with five graphs already drawn. Both work with no internet.")
+                "is a note you can walk from, with seven graphs already drawn. Both work with no internet.")
     q_file = ROOT_DIR / "net" / "queries.cypher"
     c1, c2 = st.columns(2)
     if q_file.is_file():

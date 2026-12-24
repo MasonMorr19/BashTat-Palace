@@ -11,8 +11,8 @@ rather than edit it. Your own notes go in a "## My notes" section, which a rebui
     python3 tools/net_obsidian.py --only origins       just the origin hubs and the words they join
     python3 tools/net_obsidian.py --only palace        just your palace words and what they touch
 
-Graphs/ holds five graphs already drawn, as Obsidian canvases: peace, the Arabic bridge, the Persian bridge,
-old Turkic cousins, and Russian words from the East.
+Graphs/ holds seven graphs already drawn, as Obsidian canvases: peace, the Arabic bridge, the Persian bridge,
+old Turkic cousins, Russian words from the East, Old Slavic roots, and one meaning in four Minds.
 
 Folders: Words/<Language>, Origins/<Language>, Places (stations, Perches, loci), Themes (OCM), Roots.
 Tags (lang/ba, kind/origin ...) let Obsidian's graph view colour each group: Graph view > Groups > tag:#lang/ar.
@@ -28,7 +28,8 @@ NET = ROOT / "net" / "bashtat_net.json"
 OUT = ROOT / "obsidian" / "BashTat Net"
 LANG = {"ba": "Bashkir", "tt": "Tatar", "tr": "Turkish", "ru": "Russian", "tl": "Tagalog", "ar": "Arabic",
         "fa": "Persian", "ota": "Ottoman Turkish", "trk-pro": "Proto-Turkic", "trk-oat": "Old Anatolian Turkish",
-        "chg": "Chagatai", "trk": "Turkic"}
+        "chg": "Chagatai", "trk": "Turkic", "sla-pro": "Proto-Slavic", "orv": "Old East Slavic",
+        "cu": "Old Church Slavonic", "grc": "Ancient Greek", "la": "Latin", "fr": "French", "de": "German"}
 OURS = {"ba", "tt", "tr", "ru", "tl"}
 VERB = {"at": "lives at", "in": "is in", "twin": "twin", "theme": "theme", "root": "root", "rel": "related",
         "perch": "in the Perch", "translation": "translation", "origin": "comes from",
@@ -87,6 +88,11 @@ def drawn(g: dict) -> dict:
         return sorted((r for r in rows if minds(r[1]) >= least), key=lambda r: (-minds(r[1]), -len(r[1]), r[0]))[:most]
 
     east = [(o, sorted(w for w in ws if nodes[w]["lang"] == "ru")) for o, ws in came.items() if nodes[o].get("lang") in EAST]
+    slav = [(o, sorted(w for w in ws if nodes[w].get("palace"))) for o, ws in came.items() if nodes[o].get("lang") == "sla-pro"]
+    book = defaultdict(set)     # a Russian book word and its partners in the other Minds
+    for e in g["edges"]:
+        if e["kind"] == "translation" and nodes[e["a"]].get("lang") == "ru":
+            book[e["a"]].add(e["b"])
     peace = [(o, sorted(ws)) for o, ws in root.items()]
     peace += [(o, sorted(w for w in came[o])) for o in ("ar:سلام", "ar:سلامة", "ar:إسلام", "ar:تسليم") if came.get(o)]
     return {"1 Peace": ("the S-L-M root, the heart of the net", peace),
@@ -94,7 +100,11 @@ def drawn(g: dict) -> dict:
             "3 The Persian bridge": ("Persian words living in two or more of your palaces", bridge("fa", 2)),
             "4 Old Turkic cousins": ("one Proto-Turkic word and its Bashkir, Tatar and Turkish children", bridge("trk-pro", 3)),
             "5 Russian words from the East": ("Russian words that came from Arabic, Persian or a Turkic language",
-                                              sorted((r for r in east if r[1]), key=lambda r: (EAST.index(nodes[r[0]]["lang"]), r[0]))[:120])}
+                                              sorted((r for r in east if r[1]), key=lambda r: (EAST.index(nodes[r[0]]["lang"]), r[0]))[:120]),
+            "6 Old Slavic roots": ("Proto-Slavic words and the Russian palace words that grew from them",
+                                   sorted((r for r in slav if r[1]), key=lambda r: (-len(r[1]), r[0]))[:120]),
+            "7 One meaning, four Minds": ("a Russian word with its Bashkir, Tatar and Turkish partners",
+                                          sorted(((o, sorted(ws)) for o, ws in book.items() if minds(ws) == 3), key=lambda r: r[0])[:120])}
 
 
 def canvas(rows: list, names: dict, nodes: dict) -> str:
