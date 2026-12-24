@@ -82,14 +82,18 @@
       g.connect(mix.lim);
     } catch (e) { /* plays as recorded */ }
   }
+  var now = null;  // one voice at a time: a new clip stops the one before it
+  function hush() { if (now) { var a = now; now = null; a.pause(); } if (window.speechSynthesis) speechSynthesis.cancel(); }
   function play(p, clip, done) {
+    hush();
     var urls = clipUrls(p, clip), i = 0;
     (function next() {
       if (i >= urls.length) { if (done) done(); return; }
       var a = new Audio(urls[i++]), failed = false;
+      now = a;
       louder(a, p);
       // A missing file can fire both an error event and a rejected play promise.
-      function retry() { if (!failed) { failed = true; next(); } }
+      function retry() { if (!failed && now === a) { failed = true; next(); } }
       if (done) a.onended = done;
       a.onerror = retry;
       a.play().catch(retry);
@@ -988,11 +992,24 @@
   }
 
   // ▶ Play this page (an occasion group): each sentence's clip in turn, the browser voice where none.
+  // The same button stops it; so does leaving the page or tapping another sentence.
+  var pageRun = null;
+  function stopPage() {
+    var b = document.getElementById("dplayall");
+    pageRun = null;
+    if (b) b.textContent = "▶ Play this page";
+    [].forEach.call(document.querySelectorAll(".drow.now"), function (r) { r.classList.remove("now"); });
+  }
   function playPage() {
-    var p = palace(), map = (D.clips || {})[p.id] || {};
-    var lines = [].slice.call(document.querySelectorAll(".drow [data-say]")).map(function (b) { return b.dataset.say; });
+    if (pageRun) { stopPage(); hush(); return; }
+    var p = palace(), map = (D.clips || {})[p.id] || {}, run = pageRun = {};
+    var cells = [].slice.call(document.querySelectorAll(".drow [data-say]")), lines = cells.map(function (b) { return b.dataset.say; });
+    document.getElementById("dplayall").textContent = "⏹ Stop";
     (function next(i) {
-      if (i >= lines.length || state.tab !== "sents") return;
+      if (pageRun !== run) return;
+      if (i >= lines.length || !document.contains(cells[i])) { stopPage(); return; }
+      [].forEach.call(document.querySelectorAll(".drow.now"), function (r) { r.classList.remove("now"); });
+      var row = cells[i].closest(".drow"); row.classList.add("now"); row.scrollIntoView({ block: "nearest" });
       var k = map[tidy(lines[i])];
       if (k) play(p, k, function () { setTimeout(function () { next(i + 1); }, 600); });
       else if (window.speechSynthesis) {
@@ -1027,7 +1044,7 @@
       (D.occasionNames || []).filter(function (x) { return o.occasions[x[0]]; }).map(function (x) {
         var k = x[0];
         return '<button class="pill" data-docc="' + k + '" aria-pressed="' + (state.docc === k) + '">' + esc(x[1]) + " · " + o.occasions[k].length.toLocaleString() + "</button>";
-      }).join(" ") + "</div>" + (state.docc ? '<p class="meta">Sorted by words in the English line, so a few may sit in an odd group. <button class="btn" id="dplayall">▶ Play this page</button></p>' : "");
+      }).join(" ") + "</div>" + '<p class="meta">' + (state.docc ? "Sorted by words in the English line, so a few may sit in an odd group. " : "") + '<button class="btn" id="dplayall">▶ Play this page</button></p>';
     if (!o.entries.length && !o.sentences.length) h += '<div class="panel">No open entries yet for this palace. They are added on the laptop with tools/import_open.py.</div>';
     var form = q && !S && !ent.some(function (e) { return String(e[0]).toLowerCase() === q; }) ? findForm(p, q) : null;
     if (form) h += '<div class="panel"><b>' + esc(state.dq.trim()) + '</b> = <button class="cell" data-say="' + esc(form.stem) + '">' + esc(form.stem) + "</button>" +
@@ -1961,6 +1978,7 @@
     if (r) { rotate(r); return; }
     var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
+    if (pageRun && t.id !== "dplayall") { stopPage(); hush(); }  // anything else you tap ends the page playing
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
       if (v) { pf.first[t.dataset.pfirst] = v; var one = {}; one[t.dataset.pfirst] = v; savePicPrefs(pf, { first: one }); } return;
