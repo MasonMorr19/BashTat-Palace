@@ -57,14 +57,14 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Own loci | 11 | 14 | 13 | 2 |
 | Own stations | 11 | 54 | 61 | 18 |
 | Own Perches | 19 | 10 | 31 | 0 |
-| Different words in the walks | 616 | 906 | 1,038 | 539 |
+| Different words in the walks | 626 | 916 | 1,049 | 553 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
 | Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
-| Voice clips | 9,441 | 26,513 | 60,300 | 16,420 |
-| Pictures | 221 | 502 | 705 | 298 |
+| Voice clips | 9,453 | 26,525 | 60,312 | 16,445 |
+| Pictures | 221 | 502 | 705 | 305 |
 
-**Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 11,173 nodes, 20,669 links. **All together:** 112,674 voice clips and 1,726 pictures.
+**Shared by all four:** 3 illustrated walks, 23 places, 322 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
+**BashTat Net:** 11,217 nodes, 20,784 links. **All together:** 112,735 voice clips and 1,733 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -162,7 +162,7 @@ Progress stays in your own browser. **⚙️ Settings** saves it as one JSON fil
 |---|---|---|---|---|
 | **Its walk** | Ufa to the upper Ağiҙel | Kazan and themed wings | İstanbul to Sinop | the shared walks |
 | **Master copy** | imported palace + `tools/bashkir_new_stations.json` | Obsidian Tatar Vault | Obsidian Türkiye Vault | `palaces/russian/words.tsv` (walks), `palaces/russian/books.json` (own loci) |
-| **Rooms of its own** | Golden Light, Ural-Batyr, Four Birds, Alphabet, Sentence Builder, Cultural Context and more | Verb Lab, Grammar, Сәлам course, Lectures & Books | Verb Sheet, Şiir ve Şarkı | none yet |
+| **Rooms of its own** | Golden Light, Ural-Batyr, Four Birds, Alphabet, Sentence Builder, Cultural Context, 🧩 Verb Sheet and more | Verb Lab, Grammar, Сәлам course, Lectures & Books | Verb Sheet, Şiir ve Şarkı | none yet |
 | **Voice** | Meta MMS Bashkir | Meta MMS Tatar | Meta MMS Turkish | Meta MMS Russian |
 | **More detail** | [palaces/bashkir](palaces/bashkir/README.md) | [palaces/tatar](palaces/tatar/README.md) | [palaces/turkish](palaces/turkish/README.md) | [palaces/russian](palaces/russian/README.md) |
 
@@ -426,7 +426,7 @@ speaker has read them yet.
 
 | Room | What it does |
 |---|---|
-| 📇 **Verb Sheet** | A card for every verb in the vault, with a tab per tense, three columns on a desktop |
+| 📇 **Verb Sheet** | A card for every verb in the vault, laid out like the Tatar worksheet: tense tabs, + / − columns, a chip per locus, search, 👁 Practice (forms hidden until tapped) and 🖨 Print |
 | 🎶 **Şiir ve Şarkı** | Songs and poets: titles, words and notes, never the lyrics |
 
 ### The offline map
@@ -469,6 +469,7 @@ Everything is written once and built into three versions. New places, words, voi
 | ▶ helper buttons that start jobs on the PC | ✓ | – | – |
 
 - **PC:** the full app, offline. This is the version to study with.
+- **🧩 Bashkort Verb Sheet:** the Tatar Verb Lab's verbs in Bashkort (113 verbs, 18 compounds, 9,492 forms), in the same card layout. `tools/bashkir_verbs.py` takes each Tatar verb's Bashkir twin (`app/data/net/twins.json`), keeps it only if a Bashkir dictionary or sentence shows it, and makes the seven tenses with Apertium's Bashkir grammar (apertium-bak, GPL-3, forms generated; setup steps in the tool). It puts right two slips the generator makes (back endings on front verbs, and эшләйм where texts write эшләйем). Fix any cell in `app/data/bashkir/verb_fixes.json`. Streamlit shows the same sheet.
 - **Even volume:** the voices were recorded at different levels, so `tools/loudness.py` measures 200 clips per language and writes `app/data/shared/loudness.json` (Tatar +9.2 dB, Turkish +4.9 dB, Bashkir and Russian as recorded). The browser app, Streamlit and the web copy add that gain when a clip plays, through a limiter, so quiet languages match the loud ones. The recordings themselves are unchanged. Run it again after a big recording run.
 - **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
 - **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
