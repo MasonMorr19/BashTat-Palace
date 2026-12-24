@@ -22,3 +22,11 @@ def test_walk_rules_only_in_journey():
     assert rules["rules"][0]["name"].startswith("Ricci's rule")
     db = (ROOT / "palaces" / "tatar" / "tatar_db.json").read_text(encoding="utf-8")
     assert "Ricci" not in db
+
+
+def test_bashkir_verb_sheet():
+    import subprocess, sys
+    out = subprocess.run([sys.executable, str(ROOT / "tools" / "bashkir_verbs.py"), "--check"], capture_output=True, text=True)
+    assert out.returncode == 0, out.stderr
+    js = (ROOT / "explorer" / "app.js").read_text(encoding="utf-8")
+    assert '"baverbs"' in js and "viewTableSheet" in js

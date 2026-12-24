@@ -8402,6 +8402,279 @@
    }
   ]
  },
+ "russian-russia-energy_week-close": {
+  "made": "2026-12-24 03:25",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "Close-up of a small transparent hydrogen fuel cell model on a stand, tiny bubbles in water, a toy car beside it, soft blue light",
+  "refine_seconds": 26,
+  "reroll": 0,
+  "seconds": 7,
+  "seed": 153986926,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · hydrogen / fuel",
+  "versions": [
+   {
+    "made": "2026-12-24 03:25",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close-up of a small transparent hydrogen fuel cell model on a stand, tiny bubbles in water, a toy car beside it, soft blue light",
+    "seed": 153986926,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:25",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "Close-up of a small transparent hydrogen fuel cell model on a stand, tiny bubbles in water, a toy car beside it, soft blue light",
+    "seed": 153986927,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:25",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "Close-up of a small transparent hydrogen fuel cell model on a stand, tiny bubbles in water, a toy car beside it, soft blue light",
+    "seed": 153986928,
+    "v": 3
+   }
+  ]
+ },
+ "russian-russia-energy_week-eagle": {
+  "made": "2026-12-24 03:23",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "View from above of a wide square in central Moscow on a rainy October day, a long white pavilion with a big banner, a pale yellow classical building beside it",
+  "refine_seconds": 28,
+  "reroll": 0,
+  "seconds": 73,
+  "seed": 975691268,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · week / prospect",
+  "versions": [
+   {
+    "made": "2026-12-24 03:23",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "View from above of a wide square in central Moscow on a rainy October day, a long white pavilion with a big banner, a pale yellow classical building beside it",
+    "seed": 975691268,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:23",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "View from above of a wide square in central Moscow on a rainy October day, a long white pavilion with a big banner, a pale yellow classical building beside it",
+    "seed": 975691269,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:23",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "View from above of a wide square in central Moscow on a rainy October day, a long white pavilion with a big banner, a pale yellow classical building beside it",
+    "seed": 975691270,
+    "v": 3
+   }
+  ]
+ },
+ "russian-russia-energy_week-gate": {
+  "made": "2026-12-24 03:23",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "At the glass entrance a green conference badge on a lanyard, a young reporter with a camera and microphone waiting under the awning, wet stone steps",
+  "refine_seconds": 25,
+  "reroll": 0,
+  "seconds": 7,
+  "seed": 1568940625,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · name / reporter",
+  "versions": [
+   {
+    "made": "2026-12-24 03:23",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "At the glass entrance a green conference badge on a lanyard, a young reporter with a camera and microphone waiting under the awning, wet stone steps",
+    "seed": 1568940625,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:23",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "At the glass entrance a green conference badge on a lanyard, a young reporter with a camera and microphone waiting under the awning, wet stone steps",
+    "seed": 1568940626,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:24",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "At the glass entrance a green conference badge on a lanyard, a young reporter with a camera and microphone waiting under the awning, wet stone steps",
+    "seed": 1568940627,
+    "v": 3
+   }
+  ]
+ },
+ "russian-russia-energy_week-heart": {
+  "made": "2026-12-24 03:24",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "A stage with two teams at long desks, older experts on one side and students on the other, a quiz scoreboard glowing blue between them",
+  "refine_seconds": 25,
+  "reroll": 0,
+  "seconds": 6,
+  "seed": 1340823201,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · expert / competition",
+  "versions": [
+   {
+    "made": "2026-12-24 03:24",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "A stage with two teams at long desks, older experts on one side and students on the other, a quiz scoreboard glowing blue between them",
+    "seed": 1340823201,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:24",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "A stage with two teams at long desks, older experts on one side and students on the other, a quiz scoreboard glowing blue between them",
+    "seed": 1340823202,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:25",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "A stage with two teams at long desks, older experts on one side and students on the other, a quiz scoreboard glowing blue between them",
+    "seed": 1340823203,
+    "v": 3
+   }
+  ]
+ },
+ "russian-russia-energy_week-listen": {
+  "made": "2026-12-24 03:25",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "Listeners in rows of chairs with headphones, a speaker pointing at a big screen with a simple chart of factories and power lines",
+  "refine_seconds": 25,
+  "reroll": 0,
+  "seconds": 6,
+  "seed": 1233191288,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · economy / production",
+  "versions": [
+   {
+    "made": "2026-12-24 03:25",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Listeners in rows of chairs with headphones, a speaker pointing at a big screen with a simple chart of factories and power lines",
+    "seed": 1233191288,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:25",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "Listeners in rows of chairs with headphones, a speaker pointing at a big screen with a simple chart of factories and power lines",
+    "seed": 1233191289,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:26",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "Listeners in rows of chairs with headphones, a speaker pointing at a big screen with a simple chart of factories and power lines",
+    "seed": 1233191290,
+    "v": 3
+   }
+  ]
+ },
+ "russian-russia-energy_week-lookout": {
+  "made": "2026-12-24 03:26",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "Evening after the rain, people with badges and backpacks streaming out of the pavilion past red exit signs, city lights reflected on the wet square",
+  "refine_seconds": 26,
+  "reroll": 0,
+  "seconds": 6,
+  "seed": 168519274,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · way / motion",
+  "versions": [
+   {
+    "made": "2026-12-24 03:26",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Evening after the rain, people with badges and backpacks streaming out of the pavilion past red exit signs, city lights reflected on the wet square",
+    "seed": 168519274,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:26",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "Evening after the rain, people with badges and backpacks streaming out of the pavilion past red exit signs, city lights reflected on the wet square",
+    "seed": 168519275,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:26",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "Evening after the rain, people with badges and backpacks streaming out of the pavilion past red exit signs, city lights reflected on the wet square",
+    "seed": 168519276,
+    "v": 3
+   }
+  ]
+ },
+ "russian-russia-energy_week-path": {
+  "made": "2026-12-24 03:24",
+  "painter": "stabilityai/sd-turbo",
+  "passes": 3,
+  "prompt": "Inside a bright exhibition hall, university stands and career booths, students in rain jackets reading posters about engineering studies",
+  "refine_seconds": 25,
+  "reroll": 0,
+  "seconds": 7,
+  "seed": 1692899446,
+  "shown": 3,
+  "steps": 1,
+  "title": "Russian Energy Week, Youth Day (Moscow) · career / education",
+  "versions": [
+   {
+    "made": "2026-12-24 03:24",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Inside a bright exhibition hall, university stands and career booths, students in rain jackets reading posters about engineering studies",
+    "seed": 1692899446,
+    "steps": 1,
+    "v": 1
+   },
+   {
+    "made": "2026-12-24 03:24",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 2,
+    "prompt": "Inside a bright exhibition hall, university stands and career booths, students in rain jackets reading posters about engineering studies",
+    "seed": 1692899447,
+    "v": 2
+   },
+   {
+    "made": "2026-12-24 03:24",
+    "painter": "stabilityai/sd-turbo",
+    "pass": 3,
+    "prompt": "Inside a bright exhibition hall, university stands and career booths, students in rain jackets reading posters about engineering studies",
+    "seed": 1692899448,
+    "v": 3
+   }
+  ]
+ },
  "russian-russia-forum-close": {
   "made": "2026-12-23 08:46",
   "painter": "stabilityai/sd-turbo",

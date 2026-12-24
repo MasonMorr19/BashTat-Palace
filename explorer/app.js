@@ -1368,24 +1368,70 @@
 
   // ---- 📇 Verb Sheet (Turkish Mind): one card per verb, a tab per tense, + and − per person ----
   function viewTrVerbs() {
-    var V = (D.rooms || {}).trVerbs || { verbs: [] }, q = (state.tvq || "").trim().toLowerCase();
-    var total = 0; V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
-    var verbs = V.verbs.filter(function (v) { return !q || v.infinitive.toLowerCase().indexOf(q) >= 0 || v.english.toLowerCase().indexOf(q) >= 0; });
-    state.tvt = state.tvt || {};
-    return '<p class="meta">One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill the tables in Obsidian ' +
-      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in.</p>" +
-      '<input class="search" id="tvq" placeholder="Search a verb (Turkish or English)" value="' + esc(state.tvq || "") + '">' +
-      '<div class="vgrid">' + verbs.map(function (v) {
-        var cur = state.tvt[v.infinitive] || v.tenses[0].key, t = v.tenses.filter(function (x) { return x.key === cur; })[0] || v.tenses[0];
-        return '<div class="vbox"><div class="vinf"><button class="cell" data-say="' + esc(v.infinitive) + '">' + esc(v.infinitive) + "</button></div>" +
-          '<div class="meta">' + esc(v.english) + " · " + esc(v.station) + "</div>" +
-          '<div class="ttabs">' + v.tenses.map(function (x) {
-            return '<button class="pill" data-tvt="' + esc(v.infinitive) + "|" + esc(x.key) + '" aria-pressed="' + (x.key === t.key) + '">' + esc(x.en) + "</button>"; }).join("") + "</div>" +
-          '<div class="meta">' + esc(t.tr) + " · " + esc(t.suffix) + "</div>" +
-          '<table class="vt"><tr><th></th><th class="y">+ yes</th><th class="n">− no</th></tr>' + t.rows.map(function (r) {
-            return '<tr><td class="meta">' + esc(r[0]) + '</td><td class="y"><button class="cell" data-say="' + esc(r[1]) + '">' + esc(r[1]) +
-              '</button></td><td class="n"><button class="cell" data-say="' + esc(r[2]) + '">' + esc(r[2]) + "</button></td></tr>"; }).join("") + "</table></div>";
-      }).join("") + "</div>";
+    var V = (D.rooms || {}).trVerbs || { verbs: [] }, total = 0;
+    V.verbs.forEach(function (v) { v.tenses.forEach(function (t) { total += t.rows.length * 2; }); });
+    return viewTableSheet(palace(), V, "One card per verb, a tab per tense, + (yes) and − (no) for each person. Fill or fix the tables in Obsidian " +
+      "(Türkiye Vault → verbs/), then run build_turkish.bat. … = not filled in yet. 🏮 " + V.filled + " of " + total + " forms filled in.");
+  }
+
+  // ---- Verb sheets laid out like the Tatar worksheet, for tables that are already filled in:
+  // 🧩 Bashkort (forms from Apertium's Bashkir grammar, tools/bashkir_verbs.py) and 📇 Turkish
+  // (Türkiye Vault sheets, tools/turkish_verbs.py). Same card: tense tabs, + / − columns,
+  // category chips, search, practice (forms hidden until tapped) and print. ----
+  var HARM = { bashkir: [["калын", "ҡалын · back"], ["нечкә", "нәҙек · front"]], turkish: [["kalın", "kalın · back"], ["ince", "ince · front"]] };
+  function isBack(word) {
+    var m = String(word).toLowerCase().match(/[аәоөуүыеиэяюёaeıioöuü]/g) || [];
+    for (var i = m.length - 1; i >= 0; i--) { if ("аоуыяюёaıou".indexOf(m[i]) >= 0) return true; if ("әөүеиэeiöü".indexOf(m[i]) >= 0) return false; }
+    return true;
+  }
+  function tsState(pid) { state.ts = state.ts || {}; return state.ts[pid] || (state.ts[pid] = { q: "", cat: "All", prac: false, t: {} }); }
+  function tsCat(pid, v) { return v.pre ? "Compound" : pid === "turkish" ? String(v.station || "Other").replace(/\s*\d+$/, "") : (v.cat || "Other"); }
+  function tableCard(p, v, i) {
+    var w = tsState(p.id), code = L(p).code, cmp = !!v.pre;
+    var stem = v.infinitive.split(" ").pop().replace(/(mek|mak|ыу|еү|у|ү)$/, ""), b = v.back != null ? v.back : isBack(stem);
+    var cur = w.t[i] || v.tenses[0].key, hn = HARM[p.id] || HARM.turkish;
+    var h = '<article class="vcard ' + (cmp ? "cmp" : b ? "b" : "f") + '"><div class="head"><div class="hw" lang="' + code + '">' + esc(v.infinitive) +
+      ' <button class="say" data-say="' + esc(v.infinitive) + '" title="Listen">🔊</button></div><div class="en">' + esc(v.english || "") + "</div>" +
+      (v.tatar ? '<div class="gloss">Tatar twin: <span lang="tt">' + esc(v.tatar) + "</span></div>" : "") +
+      '<div class="tags"><span class="tag h ' + (b ? "b" : "f") + '">' + (b ? hn[0][1] : hn[1][1]) + "</span>" +
+      (cmp ? '<span class="tag cmp">compound</span>' : '<span class="tag">' + esc(tsCat(p.id, v)) + "</span>") + "</div></div>";
+    h += '<div class="tense-tabs">' + v.tenses.map(function (x) {
+      return '<button data-tst="' + i + ":" + esc(x.key) + '" class="' + (x.key === cur ? "on" : "") + '" title="' + esc(x.native || x.tr || "") + '">' + esc(x.en) + "</button>"; }).join("") + "</div>";
+    v.tenses.forEach(function (x) {
+      h += '<div class="tense-panel' + (x.key === cur ? " on" : "") + '"><div class="tname">' + esc(x.en) + ' · <span lang="' + code + '">' + esc(x.native || x.tr || "") + "</span>" +
+        (x.suffix && x.suffix !== "—" ? ' · <span class="meta">' + esc(x.suffix) + "</span>" : "") + "</div>" +
+        '<table><thead><tr><th></th><th>+ affirmative</th><th>− negative</th></tr></thead><tbody>' + x.rows.map(function (r) {
+          return '<tr><td class="pers" lang="' + code + '">' + esc(r[0]) + "</td>" + [1, 2].map(function (k) {
+            var f = r[k] || "…", pre = v.pre ? v.pre + " " : "", body = pre && f.indexOf(pre) === 0 ?
+              '<span class="frozen">' + esc(pre) + '</span><span class="conj">' + esc(f.slice(pre.length)) + "</span>" : esc(f);
+            return '<td class="' + (k === 2 ? "neg" : "aff") + '"><span class="reveal"' + (f === "…" ? "" : ' data-say="' + esc(f) + '"') + ' lang="' + code + '">' + body + "</span></td>";
+          }).join("") + "</tr>";
+        }).join("") + "</tbody></table></div>";
+    });
+    return h + (cmp ? '<div class="note">Only the last verb changes; <b lang="' + code + '">' + esc(v.pre) + "</b> stays frozen.</div>" : "") + "</article>";
+  }
+  function viewTableSheet(p, V, intro) {
+    var w = tsState(p.id), q = w.q.trim().toLowerCase(), all = V.verbs || [], cats = ["All"];
+    all.forEach(function (v) { var c = tsCat(p.id, v); if (cats.indexOf(c) < 0) cats.push(c); });
+    var shown = [];
+    all.forEach(function (v, i) {
+      if ((w.cat === "All" || tsCat(p.id, v) === w.cat) && (!q || (v.infinitive + " " + (v.english || "") + " " + (v.tatar || "")).toLowerCase().indexOf(q) >= 0)) shown.push(tableCard(p, v, i));
+    });
+    var hn = HARM[p.id] || HARM.turkish;
+    var h = '<p class="meta">' + intro + "</p>" +
+      '<div class="ws-controls"><div class="row"><input id="tsq" class="search" placeholder="Search a verb (' + esc(lname(p)) + ' or English)" value="' + esc(w.q) + '">' +
+      '<button id="tsprac" class="wsbtn' + (w.prac ? " on" : "") + '">' + (w.prac ? "🙈 Practice on" : "👁 Practice") + "</button>" +
+      '<button id="wsprint" class="wsbtn">🖨 Print</button></div><div class="chips">' + cats.map(function (c) {
+        return '<button class="chip' + (c === w.cat ? " on" : "") + (c === "Compound" ? " cmp" : "") + '" data-tscat="' + esc(c) + '">' + esc(c) + "</button>"; }).join("") + "</div></div>";
+    h += '<div class="ws-legend"><span><i class="dot b"></i><b>' + esc(hn[0][1]) + "</b> vowels (а о у ы / a ı o u)</span><span><i class=\"dot f\"></i><b>" + esc(hn[1][1]) + "</b> vowels (ә ө ү е и / e i ö ü)</span>" +
+      (all.some(function (v) { return v.pre; }) ? '<span><i class="dot c"></i><b>Compound</b>: frozen part grey, the changing verb in colour</span>' : "") + "<span>Tap a form to hear it</span></div>";
+    if (w.prac) h += '<p class="meta">Practice: every form is hidden. Say it aloud, then tap to check.</p>';
+    return h + '<div class="vgrid' + (w.prac ? " practice" : "") + '">' + shown.join("") + '</div><p class="count">' + shown.length + " of " + all.length + " verbs</p>";
+  }
+  function viewBaVerbs(p) {
+    var V = (D.rooms || {}).baVerbs || { verbs: [] };
+    return viewTableSheet(p, V, "The Tatar Verb Lab's verbs, in Bashkort: seven tenses, + and −, six persons, " + (V.filled || 0).toLocaleString() +
+      " forms. Made with Apertium's Bashkir grammar and put right where it slips; trust your ear and your teacher first, and fix a cell in app/data/bashkir/verb_fixes.json.");
   }
 
   // ---- 🎶 Şiir ve Şarkı (Turkish Mind): songs and poet-singers of the walk. No lyrics (they belong to their writers). ----
@@ -1900,7 +1946,7 @@
   var ROOMS = [["palace", "🗺️ Palace"], ["contexts", "🗣️ Words in context"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["review", "🔄 Review"],
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
-    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
+    ["trverbs", "📇 Verb Sheet", ["turkish"]], ["baverbs", "🧩 Verb Sheet", ["bashkir"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
     ["net", "🕸️ Net Explorer"], ["tv", "📺 TV & World TV"], ["radio", "📻 Radio & podcasts"], ["sacred", "🧘 Sacred Practice"], ["journey", "📈 Your Journey"], ["pillars", "📚 The Eleven Pillars", ["bashkir"]], ["study", "📥 Study files"], ["peace", "🕊️ Peace Gate"], ["rugrammar", "📐 Russian Grammar", ["russian"]], ["addword", "➕ Add word"], ["hunt", "📚 Text hunt"], ["zir", "🎶 Zır · songs"], ["settings", "⚙️ Settings"]];
   function render() {
     var p = palace();
@@ -1922,7 +1968,7 @@
     var room = tabs.filter(function (t) { return t[0] === state.tab; })[0];
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
-      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "songs" ? viewSongs(p) :
+      state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "baverbs" ? viewBaVerbs(p) : state.tab === "songs" ? viewSongs(p) :
       state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });
@@ -1948,7 +1994,7 @@
     if (e.target.closest("[data-home],[data-wing-back],[data-station],[data-tab]")) state.walkQuiz = null;
     var r = e.target.closest("[data-rot]");
     if (r) { rotate(r); return; }
-    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
+    var t = e.target.closest("[data-palace],[data-tab],[data-grade],#flip,[data-wing],[data-station],[data-home],[data-wing-back],[data-clip],#light,[data-vmode],[data-verb],[data-say],[data-tile],[data-opt],#tnext,#tclear,#fcheck,#wspin,#wopen,[data-gmode],[data-rgmode],#gcheck,#gnext,[data-wst],[data-wscat],#wsprac,#wsprint,[data-dpage],[data-docc],#dplayall,[data-tst],[data-tscat],#tsprac,[data-tvt],[data-gl],[data-quiz],[data-ch],[data-chtab],[data-cctab],[data-tutab],[data-sptab],#spbreath,#spsilence,#splsave,#jsave,[data-seltab],[data-mcq],[data-bcat],[data-badd],[data-bdel],#bwords,#bslow,#bsave,#bmp3,#bclear,[data-bplay],[data-bdl],[data-brm],#sexport,#sreset,[data-pg],[data-pgclip],[data-pfirst],#psend,#awsave,#awdl,#awclear,#hsave,[data-hadd],[data-run]");
     if (!t) return;
     if (t.dataset.pfirst) {
       var pf = picPrefs(), v = +t.dataset.v;
@@ -2001,6 +2047,9 @@
     if (t.dataset.gl != null) { state.gl = +t.dataset.gl; render(); return; }
     if (t.dataset.quiz) { var qa = t.dataset.quiz.split("|"); state.quiz = state.quiz || {}; state.quiz[qa[0]] = qa.slice(1).join("|"); render(); return; }
     if (t.dataset.tvt) { var kv = t.dataset.tvt.split("|"); state.tvt = state.tvt || {}; state.tvt[kv[0]] = kv[1]; render(); return; }
+    if (t.dataset.tst) { var tk = t.dataset.tst.split(":"); tsState(state.palace).t[tk[0]] = tk[1]; render(); return; }
+    if (t.dataset.tscat != null) { tsState(state.palace).cat = t.dataset.tscat; render(); return; }
+    if (t.id === "tsprac") { var tw = tsState(state.palace); tw.prac = !tw.prac; render(); return; }
     if (t.dataset.docc != null) { state.docc = t.dataset.docc; state.dpage = 0; render(); return; }
     if (t.id === "dplayall") { playPage(); return; }
     if (t.dataset.dpage != null) { state.dpage = +t.dataset.dpage; render(); window.scrollTo(0, 0); return; }
@@ -2035,6 +2084,7 @@
     if (e.target.id === "q") { state.q = e.target.value; render(); }
     if (e.target.id === "dq") { state.dq = e.target.value; state.dpage = 0; render(); var d = document.getElementById("dq"); d.focus(); d.setSelectionRange(d.value.length, d.value.length); }
     if (e.target.id === "tvq") { state.tvq = e.target.value; render(); var tq = document.getElementById("tvq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
+    if (e.target.id === "tsq") { tsState(state.palace).q = e.target.value; render(); var tq = document.getElementById("tsq"); tq.focus(); tq.setSelectionRange(tq.value.length, tq.value.length); }
     if (e.target.id === "wsq") { ws().q = e.target.value; render(); var i = document.getElementById("wsq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     if (e.target.dataset && e.target.dataset.fill && state.task) { state.task.answers[e.target.dataset.fill] = e.target.value; }
     if (e.target.id === "revToggle") { state.rev = e.target.checked; state.flip = false; render(); }
