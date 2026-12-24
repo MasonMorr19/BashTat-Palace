@@ -1,0 +1,9 @@
+{
+ "about": "🍂 Season filter (Perches). A Perch belongs to a season when one of its pictures teaches a word of that season (the English gloss up to the first comma, bracket or semicolon; a wellspring is not the season spring), or when its feast falls then (perches: key and why).",
+ "seasons": [
+  {"id": "winter", "icon": "❄️", "name": "Winter", "months": [12, 1, 2], "words": ["winter", "snow", "snowball", "snowdrift", "snowstorm", "ice", "hoarfrost", "ski track", "sledge", "sleigh runners", "fur coat", "sheepskin coat", "fur hat", "mitten", "avalanche", "cold", "january", "february", "december"], "perches": []},
+  {"id": "spring", "icon": "🌷", "name": "Spring", "months": [3, 4, 5], "words": ["spring", "flower bud", "tulip", "crocus", "violet", "dandelion", "nest", "chick", "swallow", "starling", "cuckoo", "nightingale", "flood", "petal", "calf", "may"], "perches": []},
+  {"id": "summer", "icon": "☀️", "name": "Summer", "months": [6, 7, 8], "words": ["summer", "high summer pasture", "sabantuy", "berry", "cherry", "peach", "mulberry", "watermelon", "melon", "hay", "bee", "daisy", "sunflower", "swim", "seaside", "sandy beach", "scorching heat", "sandals", "shorts", "parasol", "ice cream", "august", "wasp", "mosquito", "butterfly", "lightning", "rainbow"], "perches": [["place-bizhbulyak_habantuy", "Һабантуй is in June"], ["place-sabantuy_field", "Sabantuy is in early summer, after sowing"], ["place-ufa_folkloriada", "The Folkloriada was in July 2021"], ["place-bizhbulyak_tirma", "The yurt was the summer home"]]},
+  {"id": "autumn", "icon": "🍂", "name": "Autumn", "months": [9, 10, 11], "words": ["autumn", "autumn/fall", "mushroom", "apple", "apple tree", "grape", "pear", "hazelnut", "pomegranate", "fog", "rainy", "downpour", "raincoat", "grain", "rye", "wheat", "barley", "potato", "cabbage"], "perches": [["walk-russia-energy_week", "Russian Energy Week is in October"]]}
+ ]
+}

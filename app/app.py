@@ -1112,6 +1112,7 @@ pages = [
     "🗣️ Words in context",
     "🔊 Audio Dictionary",
     "💬 Example Sentences",
+    "👥 Conversations",
     "🔄 Review",
     "🕸️ BashkortNet Explorer",
     "📖 Cultural Context",
@@ -1141,7 +1142,7 @@ pages = [
 if current_palace() == "bashkir":
     pages = [p for p in pages if not any(t in p for t in TATAR_ONLY + TURKISH_ONLY + RUSSIAN_ONLY)]
 elif current_palace() == "russian":
-    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Peace atlas", "Russian Grammar", "Net Explorer"))]
+    pages = [p for p in pages if any(t in p for t in ("Palace", "Words in context", "Audio Dictionary", "Example Sentences", "Conversations", "Review", "Perches", "Your Journey", "Study files", "Peace Gate", "Peace atlas", "Russian Grammar", "Net Explorer"))]
     pages = [p.replace("BashkortNet", NET_NAME["russian"]) for p in pages]
 else:
     hidden = BASHKIR_ONLY + (TATAR_ONLY if current_palace() == "turkish" else TURKISH_ONLY + VERB_SHEET)
@@ -4254,6 +4255,11 @@ elif "Tatarstan map" in selected_page:
     st.title("🗺️ Татарстан — Tatarstan map")
     st.markdown("*Towns on the Volga and the Kama, next to Bashkortostan. Offline: no web map tiles. Tap a dot or a name.*")
     offline_map("tatar")
+
+# === PAGE: CONVERSATIONS (every Mind) ===
+elif "Conversations" in selected_page:
+    st.title("👥 Conversations")
+    browser_room("talk", current_palace())
 
 # === PAGE: VERB SHEET (Turkish Mind) ===
 elif "Verb Sheet" in selected_page:
