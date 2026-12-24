@@ -17,6 +17,13 @@ class Choice(unittest.TestCase):
         s = [{"t": "Я читаю книгу."}, {"t": "Дай мне книги."}, {"t": "Нет воды. Фу!"}, {"t": "Я не видел Тома."}]
         self.assertEqual(R.common_words(table, s), ["книга", "вода"])      # Тома is Tom, not a volume
 
+    def test_all_words_starts_with_the_common_ones(self):
+        ranked, every = R.choose(6000), R.choose(0, everything=True)
+        self.assertEqual(every[:len(ranked)], ranked)
+        self.assertEqual(len(every), len(set(every)))
+        self.assertGreater(len(every), 50000)
+        self.assertFalse([w for w in every if w.startswith("-") or w.endswith("-")])
+
     def test_real_choice(self):
         picked = R.choose(300)
         self.assertEqual((len(picked), len(set(picked))), (300, 300))
