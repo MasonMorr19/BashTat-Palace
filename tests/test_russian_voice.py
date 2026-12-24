@@ -38,6 +38,13 @@ class RussianVoice(unittest.TestCase):
             self.assertEqual(len(M.pieces(r["t"])), 1, r["t"])
             self.assertTrue(M.speakable(M.crisp(r["t"]), None), r["t"])
 
+    def test_dictionary_phrases_can_be_read(self):
+        rows = M.phrases()
+        self.assertGreater(len(rows), 3000)
+        self.assertEqual(len(rows), len({M.key(r["t"]) for r in rows}))
+        for r in rows:
+            self.assertTrue(M.speakable(M.crisp(r["t"]), None), r["t"])
+
     def test_clip_names_match_the_app(self):
         self.assertEqual(M.key("Я учу́сь."), bx.clip_key("Я учу́сь."))
 
