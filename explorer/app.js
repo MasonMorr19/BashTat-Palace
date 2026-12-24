@@ -1294,7 +1294,7 @@
 
   // ---- 🕸️ Net Explorer: the offline graph of every Mind (web/net.html, made by tools/build_net.py) ----
   function viewNet(p) {
-    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : "net.html");
+    var src = HOSTED ? D.raw + "web/net.html" : (CLIPROOT === "../" ? "../web/net.html" : (window.BASHTAT_BASE || "") + "net.html");
     return '<p class="meta">One graph for all four Minds: words, their twins and cousins, the older Arabic, Persian, Turkic and Slavic words behind them, the S-L-M peace root and the OCM themes. ' +
       'Works offline. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open it on its own page</a>.</p>' +
       '<iframe class="netframe" src="' + esc(src + '#mind:' + p.id) + '" title="BashTat Net"></iframe>';
