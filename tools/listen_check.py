@@ -126,6 +126,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--palace", choices=list(CLIPS))
     ap.add_argument("--letters", type=int, default=0)
+    ap.add_argument("--words", action="store_true", help="single words only, no sentences")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=2, help="each one needs about 2.5 GB of memory")
     ap.add_argument("--threads", type=int, default=2)
@@ -143,7 +144,8 @@ def main(argv=None):
     for p in palaces:
         old = scores(p)
         for k, e in json.loads((CLIPS[p][1] / "index.json").read_text(encoding="utf-8")).items():
-            if not a.letters or (letters(e["text"]) <= a.letters and " " not in e["text"].strip()):
+            word = " " not in e["text"].strip()
+            if not (a.letters or a.words) or (word and letters(e["text"]) <= (a.letters or 999)):
                 had += k in old
                 if k not in old:
                     todo.append((p, k, " ".join(text_of(e).split())))
