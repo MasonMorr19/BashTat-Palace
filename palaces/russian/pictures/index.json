@@ -8481,15 +8481,13 @@
   ]
  },
  "russian-russia-energy_week-gate": {
-  "made": "2026-12-24 03:23",
+  "made": "2026-12-23 19:52",
   "painter": "stabilityai/sd-turbo",
-  "passes": 3,
-  "prompt": "At the glass entrance a green conference badge on a lanyard, a young reporter with a camera and microphone waiting under the awning, wet stone steps",
-  "refine_seconds": 25,
-  "reroll": 0,
-  "seconds": 7,
-  "seed": 1568940625,
-  "shown": 3,
+  "prompt": "Close view of a green name badge on a pink ribbon lying on wet stone steps beside a reporter's microphone and camera, tall glass doors of a white pavilion behind",
+  "reroll": 3,
+  "seconds": 63,
+  "seed": 1568940628,
+  "shown": 4,
   "steps": 1,
   "title": "Russian Energy Week, Youth Day (Moscow) · name / reporter",
   "versions": [
@@ -8516,6 +8514,30 @@
     "prompt": "At the glass entrance a green conference badge on a lanyard, a young reporter with a camera and microphone waiting under the awning, wet stone steps",
     "seed": 1568940627,
     "v": 3
+   },
+   {
+    "made": "2026-12-23 19:50",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close view of a green name badge on a pink ribbon lying on wet stone steps beside a reporter's microphone and camera, tall glass doors of a white pavilion behind",
+    "seed": 1568940626,
+    "steps": 1,
+    "v": 4
+   },
+   {
+    "made": "2026-12-23 19:51",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close view of a green name badge on a pink ribbon lying on wet stone steps beside a reporter's microphone and camera, tall glass doors of a white pavilion behind",
+    "seed": 1568940627,
+    "steps": 1,
+    "v": 5
+   },
+   {
+    "made": "2026-12-23 19:52",
+    "painter": "stabilityai/sd-turbo",
+    "prompt": "Close view of a green name badge on a pink ribbon lying on wet stone steps beside a reporter's microphone and camera, tall glass doors of a white pavilion behind",
+    "seed": 1568940628,
+    "steps": 1,
+    "v": 6
    }
   ]
  },

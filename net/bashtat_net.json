@@ -1,14 +1,14 @@
 {
  "about": "BashTat Net: one offline graph for every Mind, made by tools/build_net.py from the palace data. Never edit by hand. Twin edges are machine data (Apertium) with verified=false.",
  "counts": {
-  "nodes": 11217,
-  "edges": 20784,
+  "nodes": 11215,
+  "edges": 20785,
   "by_kind": {
    "aspect": 5,
    "at": 2192,
    "cognate": 599,
    "in": 204,
-   "origin": 5503,
+   "origin": 5504,
    "perch": 2337,
    "rel": 906,
    "root": 5,
@@ -18,7 +18,7 @@
   },
   "ocm_floor": {
    "Bashkir": "495/626",
-   "Tatar": "896/915",
+   "Tatar": "896/914",
    "Turkish": "1039/1049",
    "Russian": "541/553"
   }
@@ -1029,6 +1029,15 @@
    "lang": "ar",
    "text": "جهنم",
    "gloss": "hell",
+   "palace": false,
+   "lang_name": "Arabic"
+  },
+  {
+   "id": "ar:جواب",
+   "kind": "word",
+   "lang": "ar",
+   "text": "جواب",
+   "gloss": "answer, reply",
    "palace": false,
    "lang_name": "Arabic"
   },
@@ -10472,14 +10481,6 @@
    "palace": true
   },
   {
-   "id": "ba:конкуренция",
-   "kind": "word",
-   "lang": "ba",
-   "text": "конкуренция",
-   "gloss": "competition",
-   "palace": true
-  },
-  {
    "id": "ba:конституция",
    "kind": "word",
    "lang": "ba",
@@ -19156,8 +19157,8 @@
    "kind": "word",
    "lang": "ba",
    "text": "яуап",
-   "gloss": "",
-   "palace": false
+   "gloss": "answer",
+   "palace": true
   },
   {
    "id": "ba:яугүл",
@@ -24495,6 +24496,15 @@
    "lang": "fa",
    "text": "جمعه",
    "gloss": "Friday",
+   "palace": false,
+   "lang_name": "Persian"
+  },
+  {
+   "id": "fa:جواب",
+   "kind": "word",
+   "lang": "fa",
+   "text": "جواب",
+   "gloss": "",
    "palace": false,
    "lang_name": "Persian"
   },
@@ -32154,15 +32164,6 @@
    "kind": "word",
    "lang": "ota",
    "text": "رعایا",
-   "gloss": "",
-   "palace": false,
-   "lang_name": "Ottoman Turkish"
-  },
-  {
-   "id": "ota:رقابت",
-   "kind": "word",
-   "lang": "ota",
-   "text": "رقابت",
    "gloss": "",
    "palace": false,
    "lang_name": "Ottoman Turkish"
@@ -40252,14 +40253,6 @@
    "palace": true
   },
   {
-   "id": "ru:конкуренция",
-   "kind": "word",
-   "lang": "ru",
-   "text": "конкуренция",
-   "gloss": "competition",
-   "palace": true
-  },
-  {
    "id": "ru:контакт",
    "kind": "word",
    "lang": "ru",
@@ -41816,6 +41809,14 @@
    "lang": "ru",
    "text": "остров",
    "gloss": "island",
+   "palace": true
+  },
+  {
+   "id": "ru:ответ",
+   "kind": "word",
+   "lang": "ru",
+   "text": "ответ",
+   "gloss": "answer",
    "palace": true
   },
   {
@@ -61981,14 +61982,6 @@
    "palace": false
   },
   {
-   "id": "tr:rekabet",
-   "kind": "word",
-   "lang": "tr",
-   "text": "rekabet",
-   "gloss": "competition",
-   "palace": true
-  },
-  {
    "id": "tr:renk",
    "kind": "word",
    "lang": "tr",
@@ -65660,8 +65653,8 @@
    "kind": "word",
    "lang": "tr",
    "text": "yanıt",
-   "gloss": "",
-   "palace": false
+   "gloss": "answer",
+   "palace": true
   },
   {
    "id": "tr:yapmak",
@@ -83213,14 +83206,6 @@
    "text": "кондыз",
    "gloss": "",
    "palace": false
-  },
-  {
-   "id": "tt:конкуренция",
-   "kind": "word",
-   "lang": "tt",
-   "text": "конкуренция",
-   "gloss": "competition",
-   "palace": true
   },
   {
    "id": "tt:конституция",
@@ -117172,6 +117157,22 @@
    "verified": false
   },
   {
+   "a": "ba:яуап",
+   "b": "ar:جواب",
+   "kind": "origin",
+   "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
+   "a": "ba:яуап",
+   "b": "fa:جواب",
+   "kind": "origin",
+   "how": "der",
+   "source": "Wiktionary etymology",
+   "verified": false
+  },
+  {
    "a": "ba:яулыҡ",
    "b": "trk-pro:yaglïk",
    "kind": "origin",
@@ -140188,14 +140189,6 @@
    "verified": false
   },
   {
-   "a": "tr:rekabet",
-   "b": "ota:رقابت",
-   "kind": "origin",
-   "how": "inh",
-   "source": "Wiktionary etymology",
-   "verified": false
-  },
-  {
    "a": "tr:resim",
    "b": "ota:رسم",
    "kind": "origin",
@@ -153574,12 +153567,6 @@
    "room": "heart"
   },
   {
-   "a": "ba:конкуренция",
-   "b": "perch:russia:energy_week",
-   "kind": "perch",
-   "room": "heart"
-  },
-  {
    "a": "ba:контакт",
    "b": "perch:russia:forum",
    "kind": "perch",
@@ -155216,6 +155203,12 @@
    "b": "perch:russia:forum",
    "kind": "perch",
    "room": "lookout"
+  },
+  {
+   "a": "ba:яуап",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ba:яулыҡ",
@@ -156898,12 +156891,6 @@
    "room": "heart"
   },
   {
-   "a": "ru:конкуренция",
-   "b": "perch:russia:energy_week",
-   "kind": "perch",
-   "room": "heart"
-  },
-  {
    "a": "ru:контакт",
    "b": "perch:russia:forum",
    "kind": "perch",
@@ -157376,6 +157363,12 @@
    "b": "perch:nature:island",
    "kind": "perch",
    "room": "eagle"
+  },
+  {
+   "a": "ru:ответ",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "ru:официальный",
@@ -161458,12 +161451,6 @@
    "room": "gate"
   },
   {
-   "a": "tr:rekabet",
-   "b": "perch:russia:energy_week",
-   "kind": "perch",
-   "room": "heart"
-  },
-  {
    "a": "tr:renk",
    "b": "perch:turkish:bursa_iznik",
    "kind": "perch",
@@ -162434,6 +162421,12 @@
    "b": "perch:russia:energy_week",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "tr:yanıt",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "tr:yaprak",
@@ -164350,12 +164343,6 @@
    "room": "heart"
   },
   {
-   "a": "tt:конкуренция",
-   "b": "perch:russia:energy_week",
-   "kind": "perch",
-   "room": "heart"
-  },
-  {
    "a": "tt:контакт",
    "b": "perch:russia:forum",
    "kind": "perch",
@@ -165956,6 +165943,12 @@
    "b": "perch:nature:island",
    "kind": "perch",
    "room": "close"
+  },
+  {
+   "a": "tt:җавап",
+   "b": "perch:russia:energy_week",
+   "kind": "perch",
+   "room": "heart"
   },
   {
    "a": "tt:җен",
@@ -207138,27 +207131,6 @@
    "source": "Everyday life · envelope"
   },
   {
-   "a": "ru:конкуренция",
-   "b": "ba:конкуренция",
-   "kind": "translation",
-   "via": "competition",
-   "source": "Journey across Russia · competition"
-  },
-  {
-   "a": "ru:конкуренция",
-   "b": "tr:rekabet",
-   "kind": "translation",
-   "via": "competition",
-   "source": "Journey across Russia · competition"
-  },
-  {
-   "a": "ru:конкуренция",
-   "b": "tt:конкуренция",
-   "kind": "translation",
-   "via": "competition",
-   "source": "Journey across Russia · competition"
-  },
-  {
    "a": "ru:контакт",
    "b": "ba:контакт",
    "kind": "translation",
@@ -209560,6 +209532,27 @@
    "kind": "translation",
    "via": "island",
    "source": "Nature walk · island"
+  },
+  {
+   "a": "ru:ответ",
+   "b": "ba:яуап",
+   "kind": "translation",
+   "via": "answer",
+   "source": "Journey across Russia · answer"
+  },
+  {
+   "a": "ru:ответ",
+   "b": "tr:yanıt",
+   "kind": "translation",
+   "via": "answer",
+   "source": "Journey across Russia · answer"
+  },
+  {
+   "a": "ru:ответ",
+   "b": "tt:җавап",
+   "kind": "translation",
+   "via": "answer",
+   "source": "Journey across Russia · answer"
   },
   {
    "a": "ru:отец",
