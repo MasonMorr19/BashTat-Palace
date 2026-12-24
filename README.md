@@ -60,11 +60,11 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 | Different words in the walks | 616 | 906 | 1,038 | 539 |
 | Dictionary entries | 7,559 | 1,362 | 46,032 | 52,379 |
 | Example sentences | 1,721 | 8,450 | 13,760 | 14,027 |
-| Voice clips | 9,441 | 25,619 | 60,296 | 16,420 |
+| Voice clips | 9,441 | 26,513 | 60,300 | 16,420 |
 | Pictures | 221 | 502 | 705 | 298 |
 
 **Shared by all four:** 3 illustrated walks, 22 places, 308 words, each in four languages. Their stations and Perches are counted here, not in the table; their words are counted in every Mind.
-**BashTat Net:** 11,173 nodes, 20,669 links. **All together:** 111,776 voice clips and 1,726 pictures.
+**BashTat Net:** 11,173 nodes, 20,669 links. **All together:** 112,674 voice clips and 1,726 pictures.
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
@@ -356,7 +356,7 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 |---|---|
 | 🧩 **Verb Lab** | 157 verbs, 7 tenses, 6 persons, yes and no, every form in coloured pieces |
 | 📚 **Grammar** | Cases, pronouns, days, numbers, comparing, linking words and sentence building |
-| 📗 **Сәлам course** | Two modules so far (17 lessons), following the order of the Сәлам school course in our own words |
+| 📗 **Сәлам course** | All ten workbook modules (118 lessons), following the order of the Сәлам school course in our own words |
 | 🎓 **Lectures & Books** | Media notes from the Tatar Vault |
 
 **The Verb Lab in detail.**  📊 a chart of any verb, 7 tenses ×
@@ -396,13 +396,31 @@ your own notes in `app/data/tatar/guide.json` (hand-kept: edit there).
 **Сәлам course in detail.** The room follows the order of the Сәлам school course
 (Tatarstan's Institute for Educational Development, [selam.tatar](https://selam.tatar/)),
 one module at a time: word cards with beats and the Tatar voice, "Say it in a
-sentence" lines, a short grammar note per lesson, and three quizzes (What do
-you say? for a moment in the day, a meaning quiz, and Кем or Нәрсә?). The data
-is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
+sentence" lines, a short grammar note per lesson, and the quizzes: What do
+you say? for a moment in the day, a meaning quiz, a sentence quiz (read the
+whole sentence, pick what it says), 🎧 Listen (the same sentences by ear),
+✏️ Fill the gap (one word is missing), and Кем or Нәрсә? (who or what?) in Module 1.
+The data is hand-kept in `app/data/tatar/selam.json` (`tests/test_selam.py` checks it).
 It holds **our own** word lists, sentences and situations only: the book's
 text, pictures and audio stay out of this public repo, and its own audio is on
 its site. Words marked unsure (the two blues, күк and зәңгәр) need a native
-speaker's check. Modules so far: 1 (10 lessons) and 2 (7 lessons).
+speaker's check. Modules 3 to 10 were compared with the Tatar dictionaries,
+the vault and the example sentences where those have the word, but no native
+speaker has read them yet.
+
+| Module | Lessons | What it covers |
+|---|---|---|
+| 1 | 10 | first words, school, home, kin, food |
+| 2 | 7 | greetings, the body, clothes, animals, weather, the day, the house |
+| 3 | 13 | where things are, shops, getting around, trades, sport, lessons, games |
+| 4 | 12 | countries, letters, relatives, the garden, cooking, looks, weather, habits |
+| 5 | 12 | meeting people, heroes, hiking, nature, Tatarstan, guests, festivals |
+| 6 | 12 | character, sport, books, music, museums, peoples, national dress, plans |
+| 7 | 12 | the living world, money, shopping, the city, having fun, films, books |
+| 8 | 12 | native land, the internet, inventions, fashion, health, the future |
+| 9 | 12 | dreams, Tatars in the world, discoveries, ecology, travel, home, friends |
+| 10.1 | 8 | the school year, character, the senses, trends, hobbies, celebrations |
+| 10.2 | 8 | family, feelings, research, art, professions, small towns, holidays |
 
 ### Turkish rooms
 
@@ -463,7 +481,7 @@ Everything is written once and built into three versions. New places, words, voi
 then upload the folder with the artifact tool's `publish_files` (slug `d11d6b04-65ad-4720-8539-e897d5ec35fe`,
 at most 256 files and 64 MiB a call, all in the default patch mode). Since V_1.15 every file but `index.html` sits in a
 folder named for the version (`v1-15/`, `window.BASHTAT_BASE`), because the server will not take back a path an earlier
-upload removed: upload `index.html` last, then remove the old version's folder with one more call. Differences from the PC app, on purpose:
+upload removed: upload `index.html` last. Old and new together pass 256 MiB, so the first call also removes the old version's files (`remove`). Differences from the PC app, on purpose:
 - One artifact version may hold at most 256 MiB and 512 files, so clips are re-encoded from 24 to 16 kbps mono
   and packed into `audio/<palace>-NN.mp3` bundles (about 1.5 MB each, fetched the first time a ▶ needs one),
   and pictures are re-saved at JPEG quality 72 and packed into `pictures/pics-NN.json`
@@ -556,12 +574,12 @@ Every 🔊 looks for a real recording of that exact text first. Only a text with
 |---|---|---|
 | Bashkort | `facebook/mms-tts-bak` | `tools/bashkir_voice/rerecord_bak.py` |
 | Tatar | `facebook/mms-tts-tat` | `tools/tatar_voice/make_audio_tat.py` |
-| Turkish | `facebook/mms-tts-tur` | `tools/turkish_voice/make_audio_tr.py`; **everything is recorded (2026-12-23): the palace, all 46,317 open-dictionary words and all 13,780 example sentences**, 60,300 clips. Numbers are spelled out first, sentences longer than 25 words go last, and a number inside a word (H5N1) stays with the browser voice. Recording again: `record_turkish_batches.bat` (saves, commits and pushes every 600, goes on where it stopped); `--all --no-sentences` does the dictionary only, and `--all --from-end` the sentences from the back, so two machines can meet in the middle |
+| Turkish | `facebook/mms-tts-tur` | `tools/turkish_voice/make_audio_tr.py`; **everything is recorded (2026-12-23): the palace, all 46,317 open-dictionary words and all 13,760 example sentences**, 60,300 clips. Numbers are spelled out first, sentences longer than 25 words go last, and codes such as H5N1 or 4x4 are spoken as words. Recording again: `record_turkish_batches.bat` (saves, commits and pushes every 600, goes on where it stopped); `--all --no-sentences` does the dictionary only, and `--all --from-end` the sentences from the back, so two machines can meet in the middle |
 | Russian | `facebook/mms-tts-rus` | `tools/nature_media.py` for the walk and book words; `tools/russian_voice/make_audio_rus.py` for the sentences; `tools/russian_voice/record_open.py` for dictionary words. **All 14,027 example sentences and the 2,000 most common dictionary words are recorded (2026-12-23).** The voice picks the stress itself, so some words may be stressed wrongly; nobody has listened to them all. "Common" is counted in our own example sentences with Wiktionary's inflection tables, so *книгу* counts for *книга* (`common_words.txt`): an estimate, not a frequency dictionary |
 
 **These are computer voices, not people.** They are good for rhythm and most sounds, and weaker on ң and ҙ (below).
 
-**Two house rules for every voice.** *Crisp endings:* a single word is spoken in beats (рәх-мәт), the line closes with a stop, and 0.3 s of silence follows, because these voices tend to swallow the last sound. *Russian voice:* single letters, Russian loanwords and texts with ц щ ё ъ are read by the Russian voice.
+**Three house rules for every voice.** *Crisp endings:* a single word is spoken in beats (рәх-мәт), the line closes with a stop, and 0.3 s of silence follows, because these voices tend to swallow the last sound. *Russian voice:* single letters, Russian loanwords and texts with ц щ ё ъ are read by the Russian voice. *Numbers in words:* these voices have no digits and skip them, so `tools/say_numbers.py` spells every number out first in the clip's own language: `1453 елда` becomes *мең дүрт йөз илле өченче елда* (a year is an ordinal), `10нан` becomes *уннан*, `8:30` becomes *сигез утыз*. Run a recorder with `--numbers` to redo clips made before this rule; `tests/test_say_numbers.py` fails if any clip still skips one.
 
 ### What is recorded (2026-12-23)
 

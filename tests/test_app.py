@@ -78,12 +78,12 @@ class EveryRoom(unittest.TestCase):
         self.assertEqual(at.exception, [])
         for m in range(len(at.selectbox(key="selam_module").options)):
             at.selectbox(key="selam_module").set_value(m).run()
-            mid = ["m1", "m2"][m]
+            mid = f"m{m + 1}"
             for i in range(len(at.selectbox(key=f"selam_lesson_{mid}").options)):
                 at.selectbox(key=f"selam_lesson_{mid}").set_value(i).run()
                 self.assertEqual([e.message for e in at.exception], [], f"{mid} lesson {i}")
         # answer one situation question: the score moves
-        at.button(key=[b.key for b in at.button if b.key and b.key.startswith("selam_sit_m2_opt_")][0]).click().run()
+        at.button(key=[b.key for b in at.button if b.key and b.key.startswith(f"selam_sit_{mid}_opt_")][0]).click().run()
         self.assertEqual(at.exception, [])
         self.assertTrue(any("of 1 right" in c.value for c in at.caption))
 

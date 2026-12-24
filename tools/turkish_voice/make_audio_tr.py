@@ -252,7 +252,7 @@ def main(argv=None):
             break
         try:
             say = speakable(t if a.no_crisp else crisp(t), vocab)
-        except ValueError as e:  # e.g. "H5N1": a number inside a word stays with the browser voice
+        except ValueError as e:  # e.g. "B2B": a code say_numbers does not know stays with the browser voice
             print(f"  skipped: {e}", flush=True)
             continue
         if say:

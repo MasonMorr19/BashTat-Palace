@@ -2,7 +2,11 @@
 import json
 import pathlib
 import re
+import sys
 import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "tools"))
+import selam_gaps  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "app" / "data" / "tatar" / "selam.json").read_text(encoding="utf-8"))
@@ -30,6 +34,23 @@ class SelamData(unittest.TestCase):
         for m in DATA["modules"]:
             sits = [s["tt"] for l in m["lessons"] for s in l.get("situations", [])]
             self.assertEqual(len(sits), len(set(sits)), m["id"])
+
+    def test_sentence_quiz_has_one_right_answer(self):
+        for m in DATA["modules"]:
+            frames = [f for l in m["lessons"] for f in l.get("frames", [])]
+            self.assertGreaterEqual(len(frames), 4, m["id"])
+            self.assertEqual(len(frames), len({f["tt"] for f in frames}), m["id"])
+            self.assertEqual(len(frames), len({f["en"] for f in frames}), m["id"])
+
+    def test_gaps_can_be_filled(self):
+        for m in DATA["modules"]:
+            words = set()
+            for f in (f for l in m["lessons"] for f in l.get("frames", [])):
+                shown, word = selam_gaps.gap(f["tt"])
+                self.assertEqual(shown.count("_____"), 1)
+                self.assertEqual(shown.replace("_____", word).lower(), f["tt"].lower())
+                words.add(word)
+            self.assertGreaterEqual(len(words), 4, m["id"])
 
     def test_kem_and_narse_both_present(self):
         for m in DATA["modules"]:

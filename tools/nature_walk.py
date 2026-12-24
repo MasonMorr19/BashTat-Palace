@@ -96,5 +96,5 @@ def prompts(seed):
 def note(row):
     """Where a word comes from, shown on its card."""
     if (row.get("source") or "book") == "book":
-        return "Rus–Bash I · p. " + row["page"]
+        return "Rus–Bash I"
     return "Wiktionary ru + en · Apertium"
