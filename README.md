@@ -321,13 +321,13 @@ The browser app is the main one: a sidebar with the Minds, the rooms, your lante
 | 🗺️ **Palace** | The walk: loci, stations with their seven pictures, Perches, word cards with beats and ▶, and the lantern for each station |
 | 🗣️ **Words in context** | Four columns, Bashkir, Tatar, Turkish and Russian. Search in any of them or in English. *Dictionary finds* has 24 chosen comparisons; *All* adds the shared walks. *In context* adds 12 real examples when the optional FLORES+ pack is on the PC |
 | 🔊 **Audio Dictionary** | Your palace words first, then open dictionary entries, each with its source. It also finds a word hidden inside its endings (*китапларны* → *китап* "book" + plural + object); that is a guess, and is marked as one |
-| 💬 **Example Sentences** \* | Real sentences with English, 75 a page, with a page box, 🎲 a random page and the ← → keys |
+| 💬 **Example Sentences** \* | Real sentences with English, 75 a page, with a page box, 🎲 a random page and the ← → keys. **Occasion** buttons (greetings, food, travel, shopping, health, holidays and 8 more, `tools/occasions.py`) show one group; ▶ Play this page plays them one after another, marks the line being read, and turns into ⏹ Stop; one voice plays at a time |
 | 🔄 **Review** | A gentle Leitner box: a card rests 1, 2, 4, 8, then 16 days. A word counts once even if the walk visits it twice |
 | 🦅 **Perches** | Every small place in the Mind, each with its seven rooms |
 | 🕸️ **Net Explorer** | The word graph: twins, themes, places and relations |
 | 🕊️ **Peace Gate** | The word for peace in Tatar, Bashkir and Turkish, with Tagalog *kapayapaan*: root, ending, a sentence, recordings and two sources |
 | 📐 **Russian Grammar** (Russian Mind) | For a learner who already speaks Russian. **Cases:** the six cases with their questions, uses and prepositions, every case of 297 nouns, and a case drill. **Adjectives:** long forms, short forms and comparative of 36 adjectives. **Verbs:** present or perfective future, past and imperative of 131 verbs, and a conjugation drill. **Aspect:** five rules with examples, aspect pairs and a drill. **Verbs of motion:** the eight pairs and twelve prefixes. **Participles:** all six kinds, and every participle of a chosen verb. **Moving stress:** nouns and verbs whose stress moves. Every form shows its stress. The tables come from Wiktionary (`tools/russian_grammar.py --src ..\open_data`, from the same `kaikki/russian.jsonl` as the dictionary); the notes and examples are hand-kept in `app/data/russian/grammar_notes.json` |
-| 📈 **Your Journey** | Lanterns, days, milestones and a private reflection journal, all kept in your browser |
+| 📈 **Your Journey** | Lanterns, days, milestones and a private reflection journal, all kept in your browser. **🧭 Rules of the walk** (Ricci's rule: the same road every time, and seven more from the old memory arts) live here only (`walkRules` in `app/data/shared/practice.json`) |
 | 📺 **TV & World TV**, 📻 **Radio & podcasts** \* | Channels and shows that were found playing when last checked |
 | 🧘 **Sacred Practice** \* | Breathing and silence timers, a log of thoughts, and progress you set yourself |
 | 📥 **Study files** | Downloads: the one-file app, a zip with every clip, an Anki deck and a printable PDF whose QR codes play each word |
@@ -469,6 +469,7 @@ Everything is written once and built into three versions. New places, words, voi
 | ▶ helper buttons that start jobs on the PC | ✓ | – | – |
 
 - **PC:** the full app, offline. This is the version to study with.
+- **Even volume:** the voices were recorded at different levels, so `tools/loudness.py` measures 200 clips per language and writes `app/data/shared/loudness.json` (Tatar +9.2 dB, Turkish +4.9 dB, Bashkir and Russian as recorded). The browser app, Streamlit and the web copy add that gain when a clip plays, through a limiter, so quiet languages match the loud ones. The recordings themselves are unchanged. Run it again after a big recording run.
 - **Streamlit:** `streamlit_app.py` runs the same file on a laptop and on Streamlit Community Cloud. It has the older layout and the same rooms: Words in context, Tatar Grammar, Peace Gate, Add word and Text hunt show the browser app's own room inside Streamlit (`browser_room()` in `app/app.py`, `window.BASHTAT_START`), so the two never drift apart. It shares the same words, clips and pictures, and stays until the owner decides to retire it.
 - **One file:** `web/bashtat.html` is the browser app in a single page for any computer.
 
