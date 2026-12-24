@@ -138,6 +138,15 @@ def waiting(palace: str) -> dict[str, list[str]]:
     return {r[0]: r[1:] for r in rows if len(r) == 5}
 
 
+def push(n: int) -> str:
+    if L.git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() in ("main", "HEAD"):
+        return "not pushed: switch to a branch first"
+    L.git("add", "-f", "--", "retakes")
+    L.git("commit", "-q", "-m", f"Words said again: {n:,} [skip ci]\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
+    p = L.git("push", "-q", "origin", "HEAD")
+    return "takes pushed" if p.returncode == 0 else "push failed: " + p.stderr.strip()[-150:]
+
+
 def apply():
     for palace, (_, folder) in L.CLIPS.items():
         rows, n = waiting(palace), 0
@@ -161,6 +170,8 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--threads", type=int, default=2)
+    ap.add_argument("--minutes", type=float, default=0, help="stop after this long; run again to go on")
+    ap.add_argument("--push", action="store_true", help="put the waiting takes on the current branch every 20 minutes and at the end")
     ap.add_argument("--apply", action="store_true")
     a = ap.parse_args(argv)
     if a.apply:
@@ -172,7 +183,7 @@ def main(argv=None):
         for clip, (s, _, text) in L.scores(p).items():
             word = index.get(clip, {}).get("text", " ")
             n = L.letters(word)
-            if s < a.below and clip not in had and " " not in word.strip() and 1 < n <= (a.letters or 99) and not re.search(r"\d", word):
+            if s < a.below and clip not in had and "retake" not in index.get(clip, {}) and " " not in word.strip() and 1 < n <= (a.letters or 99) and not re.search(r"\d", word):
                 todo.append((p, clip, word, index[clip]["voice"].rsplit("-", 1)[-1], s))
     todo.sort(key=lambda j: j[4])
     todo = todo[: a.limit or None]
@@ -186,7 +197,7 @@ def main(argv=None):
         jobs.put(j)
     for w in team:
         w.start()
-    t0, good = time.time(), 0
+    t0, good, sent = time.time(), 0, time.time()
     for n in range(1, len(todo) + 1):
         palace, clip, old, new, heard, text = done.get(timeout=600)
         good += new >= old + BETTER
@@ -194,7 +205,17 @@ def main(argv=None):
             f.write(f"{clip}\t{old}\t{new}\t{heard}\t{text}\n")
         if n % 20 == 0 or n == len(todo):
             left = (time.time() - t0) / n * (len(todo) - n)
+            if a.push and time.time() - sent > 1200:
+                sent = time.time()
+                print(push(n), flush=True)
             print(f"{n:,} of {len(todo):,} · {good:,} better · about {int(left // 60)} min left · last: {text} {old} -> {new}", flush=True)
+        if a.minutes and time.time() - t0 > a.minutes * 60:
+            print("time is up", flush=True)
+            break
+    for w in team:
+        w.terminate()
+    if a.push:
+        print(push(n), flush=True)
 
 
 if __name__ == "__main__":
