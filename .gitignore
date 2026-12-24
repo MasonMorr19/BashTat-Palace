@@ -33,3 +33,7 @@ web/my_notes.js
 
 # 🎶 Zır: private songs (textbook tracks) stay on this PC
 songs/private/
+
+# clips waiting to be compared by ear (tools/retake.py)
+retakes/
+audio_check/

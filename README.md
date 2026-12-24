@@ -589,6 +589,8 @@ Every 🔊 looks for a real recording of that exact text first. Only a text with
 
 **These are computer voices, not people.** They are good for rhythm and most sounds, and weaker on ң and ҙ (below).
 
+**Finding and fixing badly said clips.** The voices learned from whole sentences, so a word of two or three letters said alone often came out as another sound (*ров* was heard as "yakh"). `tools/listen_check.py` plays every clip to a speech model and scores how well it matches its text (kept in `audio_check/`, not in git; it cannot hear wrong stress). `tools/retake.py` says a low-scoring word again inside a short sentence (*слово ров говорят*), cuts the word out where the voice itself says it starts and ends, and keeps the best of up to eight takes. New takes wait in `retakes/` until `--apply`. On 24 December 2026 all Russian, Bashkir and Tatar words were checked (about 9 in 10 were fine) and the 2,543 worst clips replaced; about 4,900 more words and most of the Turkish ones are still to do.
+
 **Three house rules for every voice.** *Crisp endings:* a single word is spoken in beats (рәх-мәт), the line closes with a stop, and 0.3 s of silence follows, because these voices tend to swallow the last sound. *Russian voice:* single letters, Russian loanwords and texts with ц щ ё ъ are read by the Russian voice. *Numbers in words:* these voices have no digits and skip them, so `tools/say_numbers.py` spells every number out first in the clip's own language: `1453 елда` becomes *мең дүрт йөз илле өченче елда* (a year is an ordinal), `10нан` becomes *уннан*, `8:30` becomes *сигез утыз*. Run a recorder with `--numbers` to redo clips made before this rule; `tests/test_say_numbers.py` fails if any clip still skips one.
 
 ### What is recorded (2026-12-23)
