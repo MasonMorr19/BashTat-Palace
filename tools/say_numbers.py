@@ -159,12 +159,23 @@ def _turkish(t: str) -> str:
     return re.sub(r"(\d+)(?:['’](?=\w))?(\w*)", lambda m: " " + c(m[1]) + m[2] + " ", t)
 
 
+# Turkish codes written as letters and numbers together, the way they are said aloud
+CODES = [(r"\bA\(H5N1\)", "a he beş ne bir"), (r"\bH5N1\b", "he beş ne bir"), (r"\b4x4\b", "dörde dört"),
+         (r"\b(\d+)\s*x\s*(\d+)\s*mm\b", r"\1 çarpı \2 milimetre")]
+
+
+def say_codes(text: str) -> str:
+    for pattern, words in CODES:
+        text = re.sub(pattern, words, text)
+    return text
+
+
 def say_numbers(text: str, lang: str) -> str:
     """The text with every number in words; text without digits comes back unchanged."""
     if not re.search(r"[\d½¼¾]", text):
         return text
     t = text.replace("\u00a0", " ").replace("\u202f", " ")
-    t = _turkish(t) if lang == "tur" else _turkic(t, lang)
+    t = _turkish(say_codes(t)) if lang == "tur" else _turkic(t, lang)
     t = re.sub(r"\s+([.,!?;:)])", r"\1", " ".join(t.split())).replace("( ", "(")
     if re.search(r"\d", t):
         raise ValueError(f"a number was left unread: {text!r} -> {t!r}")

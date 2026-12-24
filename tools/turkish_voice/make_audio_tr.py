@@ -107,19 +107,8 @@ def beats(text: str) -> str:
     return " ".join(re.sub(r"[^\W\d_]+", lambda m: _beats_word(m.group(0)), p) for p in norm(text).split())
 
 
-# codes written as letters and numbers together, the way they are said aloud
-CODES = [(r"\bA\(H5N1\)", "a he beş ne bir"), (r"\bH5N1\b", "he beş ne bir"), (r"\b4x4\b", "dörde dört"),
-         (r"\b(\d+)\s*x\s*(\d+)\s*mm\b", r"\1 çarpı \2 milimetre")]
-
-
-def say_codes(text: str) -> str:
-    for pattern, words in CODES:
-        text = re.sub(pattern, words, text)
-    return text
-
-
 def crisp(text: str) -> str:
-    t = say_numbers(say_codes(norm(text)), "tur")      # the voice has no digits: "15 dakika" -> "on beş dakika"
+    t = say_numbers(norm(text), "tur")      # the voice has no digits: "15 dakika" -> "on beş dakika"
     if " " not in t:
         t = beats(t)
     return t.rstrip(".!?,") + "."
@@ -263,7 +252,7 @@ def main(argv=None):
             break
         try:
             say = speakable(t if a.no_crisp else crisp(t), vocab)
-        except ValueError as e:  # e.g. "B2B": a code not in CODES stays with the browser voice
+        except ValueError as e:  # e.g. "B2B": a code say_numbers does not know stays with the browser voice
             print(f"  skipped: {e}", flush=True)
             continue
         if say:
