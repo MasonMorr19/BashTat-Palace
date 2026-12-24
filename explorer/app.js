@@ -1405,7 +1405,7 @@
   var OWNHINT = ["The whole place from above", "The door, the first thing you touch", "The way in", "The middle, where people sit", "One small thing in your hand", "What do you hear?", "The view when you turn round"];
   function ownEdit(p, id) {
     var o = ownList(p.id).filter(function (x) { return x.id === id; })[0] || { id: "", name: "", rooms: [] };
-    pf().own = { id: o.id, name: o.name, rooms: PFZ.map(function (_, i) { var r = (o.rooms || [])[i] || {}; return { scene: r.scene || "", words: (r.words || []).slice(0, 2), img: r.img || "" }; }) };
+    pf().own = { pal: p.id, id: o.id, name: o.name, rooms: PFZ.map(function (_, i) { var r = (o.rooms || [])[i] || {}; return { scene: r.scene || "", words: (r.words || []).slice(0, 2), img: r.img || "" }; }) };
   }
   // An English word typed in a word box becomes the word of this Mind.
   function ownWord(p, t) {
@@ -1586,6 +1586,7 @@
   function viewPookAll(p) {
     var F = pf(), all = perches(p), open = F.open && pfFind(p, F.open);
     if (F.quiz && F.quiz.o && all.indexOf(F.quiz.o) >= 0) return viewPfQuiz(p);
+    if (F.own && F.own.pal !== p.id) F.own = null;  // you changed Mind while writing: its words belong to the other one
     if (F.own) return viewOwn(p);
     if (F.wk) return viewWk(p);
     if (open) return viewPerch(p, open);
@@ -2793,7 +2794,7 @@
     if (e.target.id === "ccw") { state.ccw = e.target.value; render(); }
     if (e.target.id === "spw") { state.spw = e.target.value; render(); }
     if (e.target.id === "srate") { var st0 = settings(); st0.rate = +e.target.value; try { localStorage.setItem(SKEY, JSON.stringify(st0)); } catch (er) { /* private mode */ } render(); }
-    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
+    if (e.target.id === "simport" && e.target.files[0]) { e.target.files[0].text().then(function (txt) { try { var o = JSON.parse(txt); Object.keys(o).forEach(function (k) { if (k.indexOf("bashtat-") === 0) localStorage.setItem(k, o[k]); }); ownIx = {}; state.smsg = "Progress loaded."; } catch (er) { state.smsg = "That file is not a BashTat progress file."; } render(); }); }
     if (e.target.id === "selm") { state.selm = +e.target.value; state.sell = 0; render(); }
     if (e.target.id === "sell") { state.sell = +e.target.value; render(); }
     if (e.target.id === "ccode") { state.ccode = e.target.value; render(); }
