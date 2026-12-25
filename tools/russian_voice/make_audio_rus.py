@@ -25,7 +25,7 @@ DATA = ROOT / "app" / "data" / "russian"
 OUT = ROOT / "palaces" / "russian" / "audio_rus"
 MODEL = "facebook/mms-tts-rus"
 WORDS = Path(__file__).resolve().parent / "dictionary_words.txt"      # chosen by pick_words.py
-WHAT = os.environ.get("BASHTAT_RECORD_WHAT", "sentences")             # set by --what
+WHAT = os.environ.get("BASHTAT_RECORD_WHAT", "sentences")             # set by --what: sentences, words or phrases
 PACE = 0.85 if WHAT == "words" else 0.94      # slower than the voice's own speed, single words most of all
 SPOKEN = Path(__file__).resolve().parent / "spoken.tsv"
 SAY = {"сша": "сэ шэ а", "дтп": "дэ тэ пэ", "нло": "эн эл о", "мчс": "эм чэ эс", "чп": "чэ пэ", "рф": "эр эф",
@@ -104,6 +104,16 @@ def words() -> list[dict]:
     for e in json.loads((DATA / "lexicon.json").read_text(encoding="utf-8"))["entries"]:
         en.setdefault(e["w"], e["en"])
     return [{"t": w, "en": en.get(w, "")} for w in WORDS.read_text(encoding="utf-8").split("\n") if w]
+
+
+def phrases() -> list[dict]:
+    """Dictionary entries of several words (идиомы, "мужской род"), once each."""
+    from import_open import keep_line
+    once = {}
+    for e in json.loads((DATA / "lexicon.json").read_text(encoding="utf-8"))["entries"]:
+        if " " in e["w"].strip() and keep_line(e["w"], e["en"]):
+            once.setdefault(key(e["w"]), {"t": tidy(e["w"]), "en": e["en"]})
+    return sorted(once.values(), key=lambda r: (len(r["t"].split()), r["t"]))
 
 
 def sentences() -> list[dict]:
