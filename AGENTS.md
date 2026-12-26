@@ -28,6 +28,7 @@ python3 tools/build_tatar_mind.py --check
 python3 tools/turkish_vault.py check
 python3 tools/build_verbs.py --check
 python3 tools/build_channels.py --check
+python3 tools/build_vr_audio.py --check
 python3 tools/import_words.py --check
 python3 tools/corpus.py --check
 (cd palaces/tatar && python3 tools/vault.py check)
