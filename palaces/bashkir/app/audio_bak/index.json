@@ -93,6 +93,7 @@
  },
  "00aa1c14e92329d3590d31d14de8e2bb": {
   "crisp": true,
+  "retake": 0.014,
   "said": "ал-дау",
   "text": "алдау",
   "voice": "facebook/mms-tts-bak"
@@ -608,6 +609,7 @@
  "03b5189cb57cdd4ca8f303aa33e97838": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.008,
   "said": "мәнг-ге",
   "text": "мәңге",
   "voice": "facebook/mms-tts-bak"
@@ -661,6 +663,7 @@
  "03e8548b64a0326bfc042659db4d38e8": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.107,
   "said": "унг-ға",
   "text": "уңға",
   "voice": "facebook/mms-tts-bak"
@@ -978,6 +981,7 @@
  },
  "052f5f31c25550bb2b8868307f951c44": {
   "crisp": true,
+  "retake": -0.298,
   "said": "ҡы-ҫыу",
   "text": "ҡыҫыу",
   "voice": "facebook/mms-tts-bak"
@@ -1179,6 +1183,7 @@
  },
  "0601f9ff18df316a92696d184ead8f25": {
   "crisp": true,
+  "retake": -0.332,
   "said": "ай-гөл",
   "text": "Айгөл",
   "voice": "facebook/mms-tts-bak"
@@ -1431,6 +1436,7 @@
  },
  "07397689a38e30cb8f3c088342241b0b": {
   "crisp": true,
+  "retake": 0.055,
   "said": "а-сыҡ",
   "text": "асыҡ",
   "voice": "facebook/mms-tts-bak"
@@ -1580,6 +1586,7 @@
  "07d572ae4672e68b990880694d0f8939": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -0.086,
   "said": "анг-лау",
   "text": "аңлау",
   "voice": "facebook/mms-tts-bak"
@@ -2252,6 +2259,7 @@
  "0a7d710aec5715465acd87848aca376e": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -1.194,
   "said": "гимн-дынг",
   "text": "гимндың",
   "voice": "facebook/mms-tts-bak"
@@ -2264,6 +2272,7 @@
  },
  "0a8a2952f920810c190ac1b951d0e0b5": {
   "crisp": true,
+  "retake": 0.021,
   "said": "ө-төр",
   "text": "өтөр",
   "voice": "facebook/mms-tts-bak"
@@ -2340,6 +2349,7 @@
  },
  "0adda3f78fdbf7dfd5cc57a400e8bee2": {
   "crisp": true,
+  "retake": -0.419,
   "said": "туп-һа",
   "text": "тупһа",
   "voice": "facebook/mms-tts-bak"
@@ -2484,6 +2494,7 @@
  },
  "0b80d1c010f3d00601642a7ab897e08c": {
   "crisp": true,
+  "retake": -0.145,
   "said": "и-реү",
   "text": "иреү",
   "voice": "facebook/mms-tts-bak"
@@ -2510,6 +2521,7 @@
  },
  "0b9f93f44e1bb09a725d4014d562407a": {
   "crisp": true,
+  "retake": 0.015,
   "said": "дәрт-ле",
   "text": "дәртле",
   "voice": "facebook/mms-tts-bak"
@@ -2547,6 +2559,7 @@
  },
  "0bc2efee9e4ef7c45999fc9c12dccc9d": {
   "crisp": true,
+  "retake": 0.077,
   "said": "өй-лә",
   "text": "өйлә",
   "voice": "facebook/mms-tts-bak"
@@ -2559,6 +2572,7 @@
  },
  "0bd989c5e9e72c5593348410971edef3": {
   "crisp": true,
+  "retake": -0.498,
   "said": "а-уы-рыу",
   "text": "ауырыу",
   "voice": "facebook/mms-tts-bak"
@@ -2585,6 +2599,7 @@
  },
  "0bf28e6de35b1ff0e2a1909169bfd451": {
   "crisp": true,
+  "retake": 0.012,
   "said": "ут-рау",
   "text": "утрау",
   "voice": "facebook/mms-tts-bak"
@@ -3375,6 +3390,7 @@
  },
  "0f086a8571bca5f3a279b62ac4761738": {
   "crisp": true,
+  "retake": 0.012,
   "said": "ҡыҫ-ҡа",
   "text": "ҡыҫҡа",
   "voice": "facebook/mms-tts-bak"
@@ -3447,6 +3463,7 @@
  },
  "0f474d0c2ca1e6ea7008fb44db74b2c3": {
   "crisp": true,
+  "retake": 0.021,
   "said": "ҡа-мыр",
   "text": "ҡамыр",
   "voice": "facebook/mms-tts-bak"
@@ -4314,6 +4331,7 @@
  },
  "12d137488326da12f2a748f8323f8b26": {
   "crisp": true,
+  "retake": 0.031,
   "said": "әл-ми-рә",
   "text": "Әлмирә",
   "voice": "facebook/mms-tts-bak"
@@ -4426,6 +4444,7 @@
  },
  "13526ee2ae030a94f2561b3457eb0d39": {
   "crisp": true,
+  "retake": 0.131,
   "said": "и-рен",
   "text": "ирен",
   "voice": "facebook/mms-tts-bak"
@@ -4445,6 +4464,7 @@
  },
  "1361724fc86168900dc53a5e406f5b50": {
   "crisp": true,
+  "retake": -1.27,
   "said": "ре-гу-ляр",
   "text": "регуляр",
   "voice": "facebook/mms-tts-bak"
@@ -4812,6 +4832,7 @@
  "14c17f6e9e8679e9205b0123cf05db53": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -0.249,
   "said": "кү-нгел-сәк",
   "text": "күңелсәк",
   "voice": "facebook/mms-tts-bak"
@@ -4830,6 +4851,7 @@
  },
  "14e0dc9ffe566b948fb5c76802748791": {
   "crisp": true,
+  "retake": 0.004,
   "said": "ҡо-ром",
   "text": "ҡором",
   "voice": "facebook/mms-tts-bak"
@@ -5084,6 +5106,7 @@
  },
  "15faac40fa061185e4cb806131245722": {
   "crisp": true,
+  "retake": 0.13,
   "said": "е-теү",
   "text": "етеү",
   "voice": "facebook/mms-tts-bak"
@@ -5161,6 +5184,7 @@
  },
  "165f8a3a29f92b48665111635b26f654": {
   "crisp": true,
+  "retake": 0.028,
   "said": "ке-йек-тә",
   "text": "кейектә",
   "voice": "facebook/mms-tts-bak"
@@ -5501,6 +5525,7 @@
  "17d51ff1b791dfb5c0868947ec4a3d2c": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.057,
   "said": "һүз-зәр",
   "text": "һүҙҙәр",
   "voice": "facebook/mms-tts-bak"
@@ -5974,6 +5999,7 @@
  },
  "19e7f65f39fa575cdb14398cd7938b6c": {
   "crisp": true,
+  "retake": 0.01,
   "said": "ут-ты",
   "text": "утты",
   "voice": "facebook/mms-tts-bak"
@@ -6208,6 +6234,7 @@
  "1ae4815bfaace8c038f223920c604f7e": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.004,
   "said": "о-зон",
   "text": "оҙон",
   "voice": "facebook/mms-tts-bak"
@@ -6296,6 +6323,7 @@
  },
  "1b4ce6dce680ae3e6b9f1c69520f76cc": {
   "crisp": true,
+  "retake": 0.088,
   "said": "көр-пәк",
   "text": "көрпәк",
   "voice": "facebook/mms-tts-bak"
@@ -6506,6 +6534,7 @@
  },
  "1c18aeeb6d4209e144c15a9f162182ef": {
   "crisp": true,
+  "retake": 0.028,
   "said": "и-ҫәр",
   "text": "иҫәр",
   "voice": "facebook/mms-tts-bak"
@@ -6571,6 +6600,7 @@
  },
  "1c4c2ff63fe816ece5b9113344fed8c0": {
   "crisp": true,
+  "retake": 0.015,
   "said": "са-тыр",
   "text": "сатыр",
   "voice": "facebook/mms-tts-bak"
@@ -7458,6 +7488,7 @@
  },
  "200cbab48787835bd806eb5bf4b15c2f": {
   "crisp": true,
+  "retake": -0.168,
   "said": "тын-лык",
   "text": "тынлык",
   "voice": "facebook/mms-tts-bak"
@@ -7507,6 +7538,7 @@
  },
  "203d56126d22cacdeaaf532cf5f3a761": {
   "crisp": true,
+  "retake": 0.035,
   "said": "та-раф",
   "text": "тараф",
   "voice": "facebook/mms-tts-bak"
@@ -7666,12 +7698,14 @@
  },
  "20da12fc3d5dd9a6cfd1757c8a60edc6": {
   "crisp": true,
+  "retake": -1.276,
   "said": "а-ә-о-өу-үы-е-и",
   "text": "[аәоөуүыеи]",
   "voice": "facebook/mms-tts-bak"
  },
  "20e134c5ff5a90380ff109892efab12e": {
   "crisp": true,
+  "retake": 0.083,
   "said": "ҡыш-ҡа",
   "text": "ҡышҡа",
   "voice": "facebook/mms-tts-bak"
@@ -7986,6 +8020,7 @@
  },
  "2215bd09385d0df0956c7c1672c8434b": {
   "crisp": true,
+  "retake": 0.006,
   "said": "ре-зерв",
   "text": "резерв",
   "voice": "facebook/mms-tts-bak"
@@ -7999,6 +8034,7 @@
  },
  "221fa058fa90faefc840e4b966cbb3c5": {
   "crisp": true,
+  "retake": 0.138,
   "said": "кә-рәк",
   "text": "кәрәк",
   "voice": "facebook/mms-tts-bak"
@@ -8087,6 +8123,7 @@
  },
  "227a4c2aa188e784d929ed67d40ce9b8": {
   "crisp": true,
+  "retake": 0.047,
   "said": "йә-йен",
   "text": "йәйен",
   "voice": "facebook/mms-tts-bak"
@@ -8364,6 +8401,7 @@
  },
  "236413bc2e4a415086ae2d13937a94ca": {
   "crisp": true,
+  "retake": 0.048,
   "said": "пре-зи-дент",
   "text": "президент",
   "voice": "facebook/mms-tts-bak"
@@ -8577,6 +8615,7 @@
  "2445207042f402f38a0a2b9ca48f79ff": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -0.288,
   "said": "е-нге-леү",
   "text": "еңелеү",
   "voice": "facebook/mms-tts-bak"
@@ -8743,6 +8782,7 @@
  },
  "24e518939cd59b4ff80b317375d253db": {
   "crisp": true,
+  "retake": 0.02,
   "said": "си-фат",
   "text": "сифат",
   "voice": "facebook/mms-tts-bak"
@@ -9067,6 +9107,7 @@
  "2613e40321e60582156119433960a7e2": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.02,
   "said": "ту-зан",
   "text": "туҙан",
   "voice": "facebook/mms-tts-bak"
@@ -9258,6 +9299,7 @@
  },
  "27131b52819ba746ebc011a837e4c71d": {
   "crisp": true,
+  "retake": 0.001,
   "said": "йә-мил",
   "text": "Йәмил",
   "voice": "facebook/mms-tts-bak"
@@ -9465,6 +9507,7 @@
  },
  "27c23383399507cbece81268bee76bf1": {
   "crisp": true,
+  "retake": -0.208,
   "said": "а-рыу",
   "text": "арыу",
   "voice": "facebook/mms-tts-bak"
@@ -9745,6 +9788,7 @@
  },
  "28f3ca0a0c510d15bcf8ba7311795fa1": {
   "crisp": true,
+  "retake": -0.13,
   "said": "рә-йес",
   "text": "Рәйес",
   "voice": "facebook/mms-tts-bak"
@@ -9808,6 +9852,7 @@
  "292bac2c73208d608c87d3b67c83f7d4": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": -0.292,
   "said": "әх-мә-зи-ә",
   "text": "Әхмәҙиә",
   "voice": "facebook/mms-tts-bak"
@@ -10200,6 +10245,7 @@
  },
  "2ae144429af8f19705a6d34285dbf177": {
   "crisp": true,
+  "retake": 0.083,
   "said": "ки-лер-гә",
   "text": "килергә",
   "voice": "facebook/mms-tts-bak"
@@ -10287,6 +10333,7 @@
  },
  "2b5575476de5b1f937711fac738dac7c": {
   "crisp": true,
+  "retake": 0.095,
   "said": "баш-маҡ",
   "text": "башмаҡ",
   "voice": "facebook/mms-tts-bak"
@@ -10874,6 +10921,7 @@
  },
  "2db654c472e7f47eef660e1a0aa0d45c": {
   "crisp": true,
+  "retake": 0.018,
   "said": "ра-дий",
   "text": "Радий",
   "voice": "facebook/mms-tts-bak"
@@ -11274,6 +11322,7 @@
  },
  "2f256086c5387be136ab65c64fee9f1e": {
   "crisp": true,
+  "retake": 0.161,
   "said": "тү-бә",
   "text": "түбә",
   "voice": "facebook/mms-tts-bak"
@@ -11606,6 +11655,7 @@
  },
  "30f15a734daab00681ee928cd381811d": {
   "crisp": true,
+  "retake": 0.015,
   "said": "рек-ла-ма",
   "text": "реклама",
   "voice": "facebook/mms-tts-bak"
@@ -11657,6 +11707,7 @@
  },
  "31271bffe7f99142a6783c09d342816d": {
   "crisp": true,
+  "retake": -0.337,
   "said": "һы-йыр",
   "text": "һыйыр",
   "voice": "facebook/mms-tts-bak"
@@ -12877,6 +12928,7 @@
  "36b5046941049d8b3fa0a86e65a9e0b9": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.129,
   "said": "кү-нгел",
   "text": "күңел",
   "voice": "facebook/mms-tts-bak"
@@ -13002,6 +13054,7 @@
  },
  "3736edff578eb4e19956ac23392c1009": {
   "crisp": true,
+  "retake": 0.012,
   "said": "и-ҫәп",
   "text": "иҫәп",
   "voice": "facebook/mms-tts-bak"
@@ -13034,6 +13087,7 @@
  "3757e5c2bc5a9d253b84227b296f28d0": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": -1.506,
   "said": "а я-ә-өүғҡнгһ-зйо-а я-ә-өүғҡнгһ-зйо",
   "text": "\\b[а-яәөүғҡңһҙёА-ЯӘӨҮҒҠҢҺҘЁ]+\\b",
   "voice": "facebook/mms-tts-bak"
@@ -13127,6 +13181,7 @@
  },
  "37b99306863165c44a1c535e9b15097a": {
   "crisp": true,
+  "retake": 0.003,
   "said": "ас-ҡыс",
   "text": "асҡыс",
   "voice": "facebook/mms-tts-bak"
@@ -13230,6 +13285,7 @@
  },
  "383593f28ec5b53ca616bf51e3d88fc4": {
   "crisp": true,
+  "retake": 0.012,
   "said": "о-зон",
   "text": "озон",
   "voice": "facebook/mms-tts-bak"
@@ -13349,6 +13405,7 @@
  "38aebfb2ef1bc71ae731c45acf97efde": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.258,
   "said": "һи-мез",
   "text": "һимеҙ",
   "voice": "facebook/mms-tts-bak"
@@ -13895,6 +13952,7 @@
  "3b510dd9419d91a8063386035d1c8c99": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.009,
   "said": "боз-зо",
   "text": "боҙҙо",
   "voice": "facebook/mms-tts-bak"
@@ -14658,6 +14716,7 @@
  "3e64b0648a39053bd75db37e9479fa3e": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.022,
   "said": "ар-заҡ-лы",
   "text": "арҙаҡлы",
   "voice": "facebook/mms-tts-bak"
@@ -14709,6 +14768,7 @@
  },
  "3e966545a178fd6efa7bb8c70a254cb9": {
   "crisp": true,
+  "retake": 0.005,
   "said": "про-дукт",
   "text": "продукт",
   "voice": "facebook/mms-tts-bak"
@@ -14934,6 +14994,7 @@
  },
  "3f6bab5bd28ce62dc5f1c99b92137e31": {
   "crisp": true,
+  "retake": 0.024,
   "said": "кон-ве-йер",
   "text": "конвейер",
   "voice": "facebook/mms-tts-bak"
@@ -14952,6 +15013,7 @@
  },
  "3f8183693bd2c5bbb70e7b43e57166f4": {
   "crisp": true,
+  "retake": 0.137,
   "said": "ғә-йеп",
   "text": "ғәйеп",
   "voice": "facebook/mms-tts-bak"
@@ -15091,6 +15153,7 @@
  },
  "40520fe3f0cdaa98f41bb5da708b84a9": {
   "crisp": true,
+  "retake": 0.001,
   "said": "ҡы-тыҡ-тау",
   "text": "ҡытыҡтау",
   "voice": "facebook/mms-tts-bak"
@@ -15400,6 +15463,7 @@
  },
  "41bcf6832fd5ae8af9f9941122804e2d": {
   "crisp": true,
+  "retake": -1.375,
   "said": "прог-ресс",
   "text": "прогресс",
   "voice": "facebook/mms-tts-bak"
@@ -15686,6 +15750,7 @@
  },
  "42f4770a665d39ce872b0a3a774386f9": {
   "crisp": true,
+  "retake": -0.065,
   "said": "туҡ-тау",
   "text": "туҡтау",
   "voice": "facebook/mms-tts-bak"
@@ -16291,6 +16356,7 @@
  },
  "45d3257742afbaaa2d3056bde9e89f85": {
   "crisp": true,
+  "retake": -0.029,
   "said": "хә-биб",
   "text": "Хәбиб",
   "voice": "facebook/mms-tts-bak"
@@ -16378,6 +16444,7 @@
  },
  "46264e1289f6cf659f25b3ca9af15f1b": {
   "crisp": true,
+  "retake": -0.001,
   "said": "йү-кә",
   "text": "йүкә",
   "voice": "facebook/mms-tts-bak"
@@ -16555,6 +16622,7 @@
  },
  "4707bdf2ff287dc82e1d729bcbaa6f09": {
   "crisp": true,
+  "retake": 0.012,
   "said": "туф-ли",
   "text": "туфли",
   "voice": "facebook/mms-tts-bak"
@@ -17048,6 +17116,7 @@
  },
  "48c773818087cc7412f6dc33d18b95b5": {
   "crisp": true,
+  "retake": 0.054,
   "said": "ос-рау",
   "text": "осрау",
   "voice": "facebook/mms-tts-bak"
@@ -17194,6 +17263,7 @@
  },
  "496880a131d9495cdf267fa9d2f1a3de": {
   "crisp": true,
+  "retake": -1.646,
   "said": "ас-пект",
   "text": "аспект",
   "voice": "facebook/mms-tts-bak"
@@ -17972,6 +18042,7 @@
  "4ce5e48ec3311e6a495a52f32736cb44": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": -0.081,
   "said": "көз-зөнг",
   "text": "көҙҙөң",
   "voice": "facebook/mms-tts-bak"
@@ -17990,6 +18061,7 @@
  },
  "4cf86534509189c0e2aa37297d71fd2d": {
   "crisp": true,
+  "retake": 0.006,
   "said": "ә-гәр",
   "text": "әгәр",
   "voice": "facebook/mms-tts-bak"
@@ -18322,6 +18394,7 @@
  "4e7f0d000ce9d3c3583190b8e5778ba9": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.047,
   "said": "анг-лы",
   "text": "аңлы",
   "voice": "facebook/mms-tts-bak"
@@ -18886,6 +18959,7 @@
  "50a40990cb08cd7218b84f639e03ee57": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": -0.264,
   "said": "ү-нгәз",
   "text": "үңәҙ",
   "voice": "facebook/mms-tts-bak"
@@ -18938,6 +19012,7 @@
  },
  "50cdef5d92ff2b43f404e39e786ef08e": {
   "crisp": true,
+  "retake": -0.179,
   "said": "их-ты-я-ри",
   "text": "ихтыяри",
   "voice": "facebook/mms-tts-bak"
@@ -19320,6 +19395,7 @@
  },
  "524701240f122e183bcab2902294325c": {
   "crisp": true,
+  "retake": 0.091,
   "said": "сце-на-рий",
   "text": "сценарий",
   "voice": "facebook/mms-tts-rus"
@@ -19852,6 +19928,7 @@
  },
  "548fac9f4ffb4559de075070fc359fb1": {
   "crisp": true,
+  "retake": -2.081,
   "said": "ын-йы",
   "text": "ынйы",
   "voice": "facebook/mms-tts-bak"
@@ -19891,6 +19968,7 @@
  "54b96efa6705ef7b11767c68ae2ae42c": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.045,
   "said": "у-нгай-лы",
   "text": "уңайлы",
   "voice": "facebook/mms-tts-bak"
@@ -20123,6 +20201,7 @@
  },
  "559425be1a29f5edee12c7ba214f970f": {
   "crisp": true,
+  "retake": 0.115,
   "said": "ғә-ләй-һис-сә-ләм",
   "text": "ғәләйһиссәләм",
   "voice": "facebook/mms-tts-bak"
@@ -20239,6 +20318,7 @@
  },
  "5604929fd019651e79f4af7aedc44a42": {
   "crisp": true,
+  "retake": 0.021,
   "said": "у-йын",
   "text": "уйын",
   "voice": "facebook/mms-tts-bak"
@@ -20644,6 +20724,7 @@
  "57ac01b73dd64187bdfd62ebf8d1ebed": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.003,
   "said": "йоз-роҡ",
   "text": "йоҙроҡ",
   "voice": "facebook/mms-tts-bak"
@@ -20694,6 +20775,7 @@
  },
  "57d30a89be085f13fc470bce29039887": {
   "crisp": true,
+  "retake": 0.002,
   "said": "сеп-рәк",
   "text": "сепрәк",
   "voice": "facebook/mms-tts-bak"
@@ -20967,6 +21049,7 @@
  },
  "58ff838b34286735b900d49d1e8a756c": {
   "crisp": true,
+  "retake": -0.228,
   "said": "йы-йыу",
   "text": "йыйыу",
   "voice": "facebook/mms-tts-bak"
@@ -21247,6 +21330,7 @@
  },
  "5a56343ec3d2394b1d8bb06363dd1eef": {
   "crisp": true,
+  "retake": 0.012,
   "said": "ба-тыр",
   "text": "батыр",
   "voice": "facebook/mms-tts-bak"
@@ -21884,6 +21968,7 @@
  },
  "5caa93f6e67f00f71cee661c02378bbe": {
   "crisp": true,
+  "retake": 0.042,
   "said": "бу-ра",
   "text": "бура",
   "voice": "facebook/mms-tts-bak"
@@ -21985,6 +22070,7 @@
  "5cf37d687239d4247ea85662f6d6a3e0": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.094,
   "said": "у-нынг",
   "text": "уның",
   "voice": "facebook/mms-tts-bak"
@@ -22257,6 +22343,7 @@
  },
  "5de8d85653c38ad5caeec7023380c494": {
   "crisp": true,
+  "retake": 0.01,
   "said": "төрт-кө",
   "text": "төрткө",
   "voice": "facebook/mms-tts-bak"
@@ -22473,6 +22560,7 @@
  },
  "5ef18b8f30775dad5309447109d5dec6": {
   "crisp": true,
+  "retake": -0.308,
   "said": "и-юль",
   "text": "июль",
   "voice": "facebook/mms-tts-rus"
@@ -22712,6 +22800,7 @@
  },
  "60318b0a13d3a34dedb8caaa43162965": {
   "crisp": true,
+  "retake": 0.049,
   "said": "ер-гә",
   "text": "ергә",
   "voice": "facebook/mms-tts-bak"
@@ -22776,6 +22865,7 @@
  },
  "6077e96232ccda1783ba93fa2d98158b": {
   "crisp": true,
+  "retake": 0.031,
   "said": "ке-йер-гә",
   "text": "кейергә",
   "voice": "facebook/mms-tts-bak"
@@ -23000,6 +23090,7 @@
  },
  "61542eb197db3371dcc47ec4189a1ded": {
   "crisp": true,
+  "retake": -0.216,
   "said": "кри-те-рий",
   "text": "критерий",
   "voice": "facebook/mms-tts-bak"
@@ -23026,6 +23117,7 @@
  "616f6523e13efcca88d2813b0ac120d6": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.118,
   "said": "о-за-тыу",
   "text": "оҙатыу",
   "voice": "facebook/mms-tts-bak"
@@ -23144,6 +23236,7 @@
  "61fb76ca5e4c31ec555f01746db82403": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -0.295,
   "said": "у-нгыш-лы",
   "text": "уңышлы",
   "voice": "facebook/mms-tts-bak"
@@ -23164,6 +23257,7 @@
  "620b4178d7aa0db0539244306e535a66": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.042,
   "said": "яз-зан",
   "text": "яҙҙан",
   "voice": "facebook/mms-tts-bak"
@@ -23291,6 +23385,7 @@
  },
  "6271b7967ed12821027f4692e60397ba": {
   "crisp": true,
+  "retake": 0.001,
   "said": "ар-ба",
   "text": "арба",
   "voice": "facebook/mms-tts-bak"
@@ -24011,6 +24106,7 @@
  },
  "659273cd6b4ca44f60d9a6f7ec579019": {
   "crisp": true,
+  "retake": 0.005,
   "said": "ем-тек",
   "text": "емтек",
   "voice": "facebook/mms-tts-bak"
@@ -24112,6 +24208,7 @@
  },
  "65f24e80f44d6a9e5161c00e9b3ed96a": {
   "crisp": true,
+  "retake": 0.07,
   "said": "бу-яу",
   "text": "буяу",
   "voice": "facebook/mms-tts-bak"
@@ -24616,6 +24713,7 @@
  },
  "683a95cbcb080fa5b44d08de0f3fe30a": {
   "crisp": true,
+  "retake": 0.116,
   "said": "кү-меү",
   "text": "күмеү",
   "voice": "facebook/mms-tts-bak"
@@ -24653,6 +24751,7 @@
  },
  "685105a884af6c58db1d47456530eba9": {
   "crisp": true,
+  "retake": -0.279,
   "said": "о-фи-ци-ант",
   "text": "официант",
   "voice": "facebook/mms-tts-rus"
@@ -24751,6 +24850,7 @@
  },
  "68ba35644a3b45ceee37ef6b4c52f31a": {
   "crisp": true,
+  "retake": 0.017,
   "said": "ҡы-яр",
   "text": "ҡыяр",
   "voice": "facebook/mms-tts-bak"
@@ -25406,6 +25506,7 @@
  },
  "6bda25a5d7d251ff18ba88f7efb26d93": {
   "crisp": true,
+  "retake": 0.034,
   "said": "порт",
   "text": "порт",
   "voice": "facebook/mms-tts-bak"
@@ -25483,6 +25584,7 @@
  "6c20f6ca07b7aaa03a16cdc3feffc4ca": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.185,
   "said": "а-хыр-за",
   "text": "ахырҙа",
   "voice": "facebook/mms-tts-bak"
@@ -26047,6 +26149,7 @@
  "6e3f7e9f9f95ab6e6ca094df07c8eb0a": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.159,
   "said": "я-нгак",
   "text": "яңак",
   "voice": "facebook/mms-tts-bak"
@@ -26229,6 +26332,7 @@
  },
  "6f006c17d6abc340d758f82041326911": {
   "crisp": true,
+  "retake": 0.044,
   "said": "әл-лә",
   "text": "әллә",
   "voice": "facebook/mms-tts-bak"
@@ -26726,6 +26830,7 @@
  },
  "70bee38c9aa59d2da43c09cbd582ad24": {
   "crisp": true,
+  "retake": 0.002,
   "said": "о-ноҡ",
   "text": "оноҡ",
   "voice": "facebook/mms-tts-bak"
@@ -26861,6 +26966,7 @@
  },
  "7144f4197c5e04457107086a5deef284": {
   "crisp": true,
+  "retake": 0.059,
   "said": "кү-сеү",
   "text": "күсеү",
   "voice": "facebook/mms-tts-bak"
@@ -27056,6 +27162,7 @@
  },
  "71eae8f2b0b299bf180bc6ca92e0b591": {
   "crisp": true,
+  "retake": -0.261,
   "said": "ин-жил",
   "text": "Инжил",
   "voice": "facebook/mms-tts-bak"
@@ -27384,6 +27491,7 @@
  },
  "7378505d984d0e21fdf561b588476ec1": {
   "crisp": true,
+  "retake": 0.039,
   "said": "ҡи-ә-фәт",
   "text": "ҡиәфәт",
   "voice": "facebook/mms-tts-bak"
@@ -28080,6 +28188,7 @@
  },
  "7665ae1273af36c5048a1a0529c5ca68": {
   "crisp": true,
+  "retake": -0.699,
   "said": "бюст",
   "text": "бюст",
   "voice": "facebook/mms-tts-bak"
@@ -28262,6 +28371,7 @@
  "775fcefac1fdc0303036f2ae346246e9": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.0,
   "said": "ҡы-мыз-зан",
   "text": "ҡымыҙҙан",
   "voice": "facebook/mms-tts-bak"
@@ -28324,6 +28434,7 @@
  },
  "77886d1d21c461abbf289979501226bd": {
   "crisp": true,
+  "retake": -1.276,
   "said": "ды де ты те ны не",
   "text": "ды/-де/-ты/-те/-ны/-не",
   "voice": "facebook/mms-tts-bak"
@@ -28331,6 +28442,7 @@
  "778dc8292a498cdac20d953b612499a5": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": -0.258,
   "said": "ез-нә",
   "text": "еҙнә",
   "voice": "facebook/mms-tts-bak"
@@ -28585,6 +28697,7 @@
  },
  "787fc0a3f938473800eecdc9d1eb8a61": {
   "crisp": true,
+  "retake": 0.009,
   "said": "я-пон",
   "text": "япон",
   "voice": "facebook/mms-tts-bak"
@@ -28695,6 +28808,7 @@
  },
  "79167991e27b1ecbde69f3ee8b2d6530": {
   "crisp": true,
+  "retake": 0.087,
   "said": "ри-шат",
   "text": "Ришат",
   "voice": "facebook/mms-tts-bak"
@@ -28952,6 +29066,7 @@
  },
  "7a7c1c28a37006f1fdb17b7f0d1d9595": {
   "crisp": true,
+  "retake": -0.342,
   "said": "ке-йәү",
   "text": "кейәү",
   "voice": "facebook/mms-tts-bak"
@@ -29571,6 +29686,7 @@
  },
  "7d91bb4a2f8917719c3b24ed5334edbc": {
   "crisp": true,
+  "retake": -0.558,
   "said": "ө-фө-нө",
   "text": "Өфөнө",
   "voice": "facebook/mms-tts-bak"
@@ -29590,6 +29706,7 @@
  },
  "7d979879a16691cae6588d7b237b1d9c": {
   "crisp": true,
+  "retake": 0.006,
   "said": "а-ра-ҡы",
   "text": "араҡы",
   "voice": "facebook/mms-tts-bak"
@@ -30146,6 +30263,7 @@
  },
  "8055a678231e9b6a2d3629c28e1e4477": {
   "crisp": true,
+  "retake": 0.027,
   "said": "сә-ли-ә",
   "text": "Сәлиә",
   "voice": "facebook/mms-tts-bak"
@@ -30229,6 +30347,7 @@
  },
  "80b4c5f9b4f7d9fffe61a89b217da402": {
   "crisp": true,
+  "retake": 0.024,
   "said": "ки-нәт",
   "text": "кинәт",
   "voice": "facebook/mms-tts-bak"
@@ -30324,6 +30443,7 @@
  "811e8e28fb2f137ac4e804e27afc94b5": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": -0.205,
   "said": "өй-зөнг",
   "text": "өйҙөң",
   "voice": "facebook/mms-tts-bak"
@@ -30538,6 +30658,7 @@
  "823de969c22c3ff5851c1c233a97ee22": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": -0.205,
   "said": "һүз-мә һүз",
   "text": "һүҙмә-һүҙ",
   "voice": "facebook/mms-tts-bak"
@@ -30725,6 +30846,7 @@
  },
  "831b9d3c91ee8f40f8d09d6a658448f6": {
   "crisp": true,
+  "retake": -1.566,
   "said": "ел-пе-үес",
   "text": "елпеүес",
   "voice": "facebook/mms-tts-bak"
@@ -30799,6 +30921,7 @@
  },
  "834f7e092816df251c4bd18c5da249e2": {
   "crisp": true,
+  "retake": 0.025,
   "said": "саф-лыҡ",
   "text": "сафлыҡ",
   "voice": "facebook/mms-tts-bak"
@@ -30952,6 +31075,7 @@
  },
  "83c1f4ff0675d7e9b95b11374c56749e": {
   "crisp": true,
+  "retake": -0.024,
   "said": "мә-ға-рә",
   "text": "мәғарә",
   "voice": "facebook/mms-tts-bak"
@@ -31077,6 +31201,7 @@
  },
  "84169367d27521dbf8fbdf9584168781": {
   "crisp": true,
+  "retake": -0.095,
   "said": "и-да-ра",
   "text": "идара",
   "voice": "facebook/mms-tts-bak"
@@ -31781,6 +31906,7 @@
  "86b2711fd423482d8b93ea79c2cf3f12": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.169,
   "said": "тау-зы",
   "text": "тауҙы",
   "voice": "facebook/mms-tts-bak"
@@ -32060,6 +32186,7 @@
  "87eb99950fb9561787198f16f5e88dc3": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.002,
   "said": "әү-зем",
   "text": "әүҙем",
   "voice": "facebook/mms-tts-bak"
@@ -32717,6 +32844,7 @@
  },
  "8a98494217bf57a2b39ff655029715c3": {
   "crisp": true,
+  "retake": -0.131,
   "said": "я-быу",
   "text": "ябыу",
   "voice": "facebook/mms-tts-bak"
@@ -33074,6 +33202,7 @@
  "8c450fca7f47f51979647dc6d5c30beb": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": 0.038,
   "said": "у-нгай-зы",
   "text": "уңайҙы",
   "voice": "facebook/mms-tts-bak"
@@ -33196,6 +33325,7 @@
  "8cabec7c2018cd83dfbf888e18c6f29e": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.003,
   "said": "ҡы-зыҡ",
   "text": "ҡыҙыҡ",
   "voice": "facebook/mms-tts-bak"
@@ -33239,6 +33369,7 @@
  },
  "8cf309ef09e864060e6573b883f463c1": {
   "crisp": true,
+  "retake": -0.847,
   "said": "тсын",
   "text": "тсын",
   "voice": "facebook/mms-tts-bak"
@@ -33482,6 +33613,7 @@
  },
  "8dc741a729d416f051ca5a053425b83b": {
   "crisp": true,
+  "retake": 0.036,
   "said": "да-уам",
   "text": "дауам",
   "voice": "facebook/mms-tts-bak"
@@ -33665,6 +33797,7 @@
  },
  "8e8f4c4720b9510350cef524c58a61b7": {
   "crisp": true,
+  "retake": 0.082,
   "said": "хо-ҡуҡ-ҡа",
   "text": "хоҡуҡҡа",
   "voice": "facebook/mms-tts-bak"
@@ -34416,6 +34549,7 @@
  },
  "9193499272c42df69a5f2224f6242655": {
   "crisp": true,
+  "retake": -0.243,
   "said": "ви-де-о",
   "text": "видео",
   "voice": "facebook/mms-tts-bak"
@@ -34609,6 +34743,7 @@
  },
  "9253cbc81db45bffd50695511a5d9379": {
   "crisp": true,
+  "retake": 0.062,
   "said": "ҡыш-ҡы",
   "text": "ҡышҡы",
   "voice": "facebook/mms-tts-bak"
@@ -34628,6 +34763,7 @@
  "926c4651eaf6700cc52a86dbf1b64f1e": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": -1.463,
   "said": "ди гез",
   "text": "диÒ£геҙ",
   "voice": "facebook/mms-tts-bak"
@@ -34724,6 +34860,7 @@
  },
  "92c78a5dd8ed17f6d736c1dd5a0b7b64": {
   "crisp": true,
+  "retake": 0.045,
   "said": "ҡә-һү-ә",
   "text": "ҡәһүә",
   "voice": "facebook/mms-tts-bak"
@@ -34781,6 +34918,7 @@
  },
  "93008c9e7751effc93aa9689e81dd4c9": {
   "crisp": true,
+  "retake": -0.016,
   "said": "мил-ли-ард",
   "text": "миллиард",
   "voice": "facebook/mms-tts-bak"
@@ -34941,6 +35079,7 @@
  "93adc86fda8a28186815416248622f7e": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -0.125,
   "said": "ү-нгәс",
   "text": "үңәс",
   "voice": "facebook/mms-tts-bak"
@@ -34978,6 +35117,7 @@
  },
  "93ed5b0129c0ff50a72b5f183aab9835": {
   "crisp": true,
+  "retake": 0.172,
   "said": "ки-ле",
   "text": "киле",
   "voice": "facebook/mms-tts-bak"
@@ -35270,6 +35410,7 @@
  },
  "95517969e894469a6330582ff0e9f526": {
   "crisp": true,
+  "retake": -0.895,
   "said": "һинд",
   "text": "һинд",
   "voice": "facebook/mms-tts-bak"
@@ -35284,6 +35425,7 @@
  "956a043ea76278b036aa7e64c4980011": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": -1.604,
   "said": "эз-ләү",
   "text": "эҙләү",
   "voice": "facebook/mms-tts-bak"
@@ -35544,12 +35686,14 @@
  },
  "96c5d34ea0a7936808d98906f4cf79cd": {
   "crisp": true,
+  "retake": -0.035,
   "said": "э-ти-ка",
   "text": "этика",
   "voice": "facebook/mms-tts-bak"
  },
  "96c6ab7e612365ee425a2fa89d3ed38e": {
   "crisp": true,
+  "retake": 0.005,
   "said": "ну-ри-е-ва",
   "text": "Нуриева",
   "voice": "facebook/mms-tts-bak"
@@ -35719,6 +35863,7 @@
  },
  "97abd688923c401913aa6ffd00005d4b": {
   "crisp": true,
+  "retake": 0.031,
   "said": "э-йәр",
   "text": "эйәр",
   "voice": "facebook/mms-tts-bak"
@@ -35763,6 +35908,7 @@
  },
  "97e6b74ea37664a946731809cf0cfb8d": {
   "crisp": true,
+  "retake": 0.006,
   "said": "ө-рөк",
   "text": "өрөк",
   "voice": "facebook/mms-tts-bak"
@@ -35828,6 +35974,7 @@
  "9820fc2a68df1fd9354e03ff272f2135": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": 0.006,
   "said": "боз-зонг",
   "text": "боҙҙоң",
   "voice": "facebook/mms-tts-bak"
@@ -36256,6 +36403,7 @@
  },
  "99fb152afd3f16ab02a522d4287a8efc": {
   "crisp": true,
+  "retake": 0.156,
   "said": "мил-ли",
   "text": "милли",
   "voice": "facebook/mms-tts-bak"
@@ -36406,6 +36554,7 @@
  },
  "9aa3d49aa00bd01c71914d5d1b97ff6d": {
   "crisp": true,
+  "retake": -0.394,
   "said": "ге-ог-ра-фи-ә",
   "text": "Географиә",
   "voice": "facebook/mms-tts-bak"
@@ -36639,6 +36788,7 @@
  },
  "9b79721979b47876310ac7039f3eb93c": {
   "crisp": true,
+  "retake": -0.45,
   "said": "хә-үеф",
   "text": "хәүеф",
   "voice": "facebook/mms-tts-bak"
@@ -36763,6 +36913,7 @@
  },
  "9c2618311df0a8349942bbedf9938fca": {
   "crisp": true,
+  "retake": -0.348,
   "said": "ҡорт",
   "text": "ҡорт",
   "voice": "facebook/mms-tts-bak"
@@ -36775,6 +36926,7 @@
  },
  "9c2df9f1698e11dd22261a1a50e32230": {
   "crisp": true,
+  "retake": -0.219,
   "said": "ха-ос",
   "text": "хаос",
   "voice": "facebook/mms-tts-bak"
@@ -36855,6 +37007,7 @@
  },
  "9c7807236ac5fad1af89bd8a3725ae72": {
   "crisp": true,
+  "retake": -0.658,
   "said": "ө-фө-лән",
   "text": "Өфөлән",
   "voice": "facebook/mms-tts-bak"
@@ -37295,6 +37448,7 @@
  },
  "9e42af48f3b7e6c9bb1f5b854cc61b6b": {
   "crisp": true,
+  "retake": 0.017,
   "said": "ҡо-лаҡ-тар",
   "text": "ҡолаҡтар",
   "voice": "facebook/mms-tts-bak"
@@ -37418,6 +37572,7 @@
  },
  "9ee33deb6701cbb6e3dd2959cee20e74": {
   "crisp": true,
+  "retake": 0.155,
   "said": "ю-лай",
   "text": "Юлай",
   "voice": "facebook/mms-tts-bak"
@@ -37468,6 +37623,7 @@
  },
  "9f18402b042f1b4f62f5997059648445": {
   "crisp": true,
+  "retake": -0.295,
   "said": "а-йыр-ма",
   "text": "айырма",
   "voice": "facebook/mms-tts-bak"
@@ -37699,6 +37855,7 @@
  },
  "a02462ef1bfbb4a02f4c27d606d11196": {
   "crisp": true,
+  "retake": 0.056,
   "said": "е-рән",
   "text": "ерән",
   "voice": "facebook/mms-tts-bak"
@@ -37809,6 +37966,7 @@
  },
  "a0ac0074afdece8158897cbf69ef5435": {
   "crisp": true,
+  "retake": 0.008,
   "said": "риф-ҡәт",
   "text": "Рифҡәт",
   "voice": "facebook/mms-tts-bak"
@@ -38103,6 +38261,7 @@
  },
  "a1ac79aaf7515cffab3f9c1bd2dad7d7": {
   "crisp": true,
+  "retake": 0.016,
   "said": "ҡим-мәт-ле",
   "text": "ҡиммәтле",
   "voice": "facebook/mms-tts-bak"
@@ -38845,6 +39004,7 @@
  },
  "a46c92499cb07f2df17d04942fc2db78": {
   "crisp": true,
+  "retake": 0.004,
   "said": "бик-бу-лат",
   "text": "Бикбулат",
   "voice": "facebook/mms-tts-bak"
@@ -38999,6 +39159,7 @@
  },
  "a52354daae23951f8f3e8902e733584d": {
   "crisp": true,
+  "retake": 0.005,
   "said": "кли-мат",
   "text": "климат",
   "voice": "facebook/mms-tts-bak"
@@ -39012,6 +39173,7 @@
  },
  "a52b1378eb4361f2959636279aed2608": {
   "crisp": true,
+  "retake": 0.3,
   "said": "ни-әт",
   "text": "ниәт",
   "voice": "facebook/mms-tts-bak"
@@ -39392,6 +39554,7 @@
  },
  "a6b2bac278ddcfa00ead7e3452fea737": {
   "crisp": true,
+  "retake": -2.046,
   "said": "һһә-әүүҡҡғ-ғө-өҫҫ",
   "text": "[ҺһӘәҮүҠҡҒғӨөҪҫ]",
   "voice": "facebook/mms-tts-bak"
@@ -39597,6 +39760,7 @@
  "a791e9aa3855ded05dbcae572c400bfe": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": 0.098,
   "said": "ҡу-нгыз",
   "text": "ҡуңыҙ",
   "voice": "facebook/mms-tts-bak"
@@ -39974,6 +40138,7 @@
  },
  "a929ced1fd4d6db31086aef93cfd591a": {
   "crisp": true,
+  "retake": 0.063,
   "said": "ғир-фан",
   "text": "Ғирфан",
   "voice": "facebook/mms-tts-bak"
@@ -40216,6 +40381,7 @@
  },
  "a9f7e8d0c4cb762cfb982f6ed58b7e2a": {
   "crisp": true,
+  "retake": 0.069,
   "said": "ав-то-бус",
   "text": "автобус",
   "voice": "facebook/mms-tts-rus"
@@ -40854,6 +41020,7 @@
  "ac5c5cc09df7f4222c701c992b0a22d7": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.038,
   "said": "манг-лай",
   "text": "маңлай",
   "voice": "facebook/mms-tts-bak"
@@ -41044,6 +41211,7 @@
  },
  "ad269ae56e6adfc8b84eb3f7bc86c30f": {
   "crisp": true,
+  "retake": -0.295,
   "said": "ю-ныс",
   "text": "Юныс",
   "voice": "facebook/mms-tts-bak"
@@ -41299,6 +41467,7 @@
  },
  "ae4303e22425a4b477e1bfae72de4a92": {
   "crisp": true,
+  "retake": 0.081,
   "said": "тү-тәл",
   "text": "түтәл",
   "voice": "facebook/mms-tts-bak"
@@ -41591,6 +41760,7 @@
  },
  "afbb46bc86de29d1f3b1655fcef03037": {
   "crisp": true,
+  "retake": -0.23,
   "said": "и-неү",
   "text": "инеү",
   "voice": "facebook/mms-tts-bak"
@@ -42014,6 +42184,7 @@
  },
  "b186b2e9f9057f730becfdece9951a45": {
   "crisp": true,
+  "retake": 0.005,
   "said": "ә-рем",
   "text": "әрем",
   "voice": "facebook/mms-tts-bak"
@@ -42424,6 +42595,7 @@
  },
  "b35f0ad49450421e7493ab32e55bc020": {
   "crisp": true,
+  "retake": 0.1,
   "said": "әс-сә-лә-мә-ғә-ләй-күм",
   "text": "әссәләмәғәләйкүм",
   "voice": "facebook/mms-tts-bak"
@@ -42584,6 +42756,7 @@
  },
  "b417d09f592c96c6dc4f6320fdb2bfa1": {
   "crisp": true,
+  "retake": 0.011,
   "said": "кә-сеп",
   "text": "кәсеп",
   "voice": "facebook/mms-tts-bak"
@@ -42920,6 +43093,7 @@
  },
  "b56c89268b67f62789dffcdd78e34d21": {
   "crisp": true,
+  "retake": 0.036,
   "said": "лифт",
   "text": "лифт",
   "voice": "facebook/mms-tts-bak"
@@ -43273,6 +43447,7 @@
  },
  "b6d60c891f81f9ab58dc435aab424826": {
   "crisp": true,
+  "retake": 0.034,
   "said": "бо-рон-ғо",
   "text": "боронғо",
   "voice": "facebook/mms-tts-bak"
@@ -43336,6 +43511,7 @@
  },
  "b709a6692d3e667575886a2d6994eeb4": {
   "crisp": true,
+  "retake": 0.17,
   "said": "өй-гә",
   "text": "өйгә",
   "voice": "facebook/mms-tts-bak"
@@ -43355,6 +43531,7 @@
  "b7266ffd24eb6756d599754fa1b69d4e": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.001,
   "said": "а-быз",
   "text": "абыҙ",
   "voice": "facebook/mms-tts-bak"
@@ -43773,6 +43950,7 @@
  },
  "b8f59687f43e6f869fb4e604e150ea2c": {
   "crisp": true,
+  "retake": -0.621,
   "said": "ин-тер-вью",
   "text": "интервью",
   "voice": "facebook/mms-tts-bak"
@@ -44362,6 +44540,7 @@
  },
  "bb35dc1e392a255901ef4970fdca1a4f": {
   "crisp": true,
+  "retake": 0.03,
   "said": "йә-һүд",
   "text": "йәһүд",
   "voice": "facebook/mms-tts-bak"
@@ -44400,6 +44579,7 @@
  },
  "bb602f0bba3bbef6576ee84f9697b75b": {
   "crisp": true,
+  "retake": -0.39,
   "said": "ө-мөт",
   "text": "Өмөт",
   "voice": "facebook/mms-tts-bak"
@@ -44961,6 +45141,7 @@
  },
  "bdd78123fd1fd2462a634a2553ca9c87": {
   "crisp": true,
+  "retake": 0.135,
   "said": "и-тек",
   "text": "итек",
   "voice": "facebook/mms-tts-bak"
@@ -44975,6 +45156,7 @@
  "bddf890a6ae8e5027412a6f0ce3d1048": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.188,
   "said": "кә-нгәш-мә",
   "text": "кәңәшмә",
   "voice": "facebook/mms-tts-bak"
@@ -45118,12 +45300,14 @@
  },
  "be63faca3c465c88271d996e1dd1a4ec": {
   "crisp": true,
+  "retake": 0.04,
   "said": "ма-жа-ра",
   "text": "мажара",
   "voice": "facebook/mms-tts-bak"
  },
  "be67fce27bfc7c5f2bf519b357d0d208": {
   "crisp": true,
+  "retake": 0.029,
   "said": "ү-тек",
   "text": "үтек",
   "voice": "facebook/mms-tts-bak"
@@ -45306,6 +45490,7 @@
  },
  "bf41c387ab032f80428aec4a32d7661b": {
   "crisp": true,
+  "retake": -0.093,
   "said": "ҡәт-ғи",
   "text": "ҡәтғи",
   "voice": "facebook/mms-tts-bak"
@@ -45348,6 +45533,7 @@
  },
  "bf88b6d23ac6bda756371e5db1fa6162": {
   "crisp": true,
+  "retake": 0.005,
   "said": "кәрт",
   "text": "кәрт",
   "voice": "facebook/mms-tts-bak"
@@ -45385,6 +45571,7 @@
  },
  "bfbb6771860c6250c42ab8bbda88c452": {
   "crisp": true,
+  "retake": 0.002,
   "said": "ҡом-лоҡ",
   "text": "ҡомлоҡ",
   "voice": "facebook/mms-tts-bak"
@@ -45839,6 +46026,7 @@
  },
  "c1b431b1c8aeca9705ec48fcaa8b43b0": {
   "crisp": true,
+  "retake": -1.127,
   "said": "өл-пө",
   "text": "өлпө",
   "voice": "facebook/mms-tts-bak"
@@ -45858,6 +46046,7 @@
  "c1cf4eaefa9a8f71165dd788ac7fa067": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.021,
   "said": "ки-нгәй-теү",
   "text": "киңәйтеү",
   "voice": "facebook/mms-tts-bak"
@@ -45921,6 +46110,7 @@
  },
  "c219cb3c23bc55cf4702095a44128a63": {
   "crisp": true,
+  "retake": -0.669,
   "said": "мөь-мин",
   "text": "мөьмин",
   "voice": "facebook/mms-tts-bak"
@@ -45934,6 +46124,7 @@
  },
  "c22bb0b64c2445719a3ad57b052fc984": {
   "crisp": true,
+  "retake": -0.977,
   "said": "ак-ци-я",
   "text": "акция",
   "voice": "facebook/mms-tts-rus"
@@ -46015,6 +46206,7 @@
  },
  "c291f29f2f3b4813a3f35217e0118d64": {
   "crisp": true,
+  "retake": 0.164,
   "said": "ба-бай",
   "text": "бабай",
   "voice": "facebook/mms-tts-bak"
@@ -46239,6 +46431,7 @@
  },
  "c3632cc24e323b409f4a55377ed214a0": {
   "crisp": true,
+  "retake": -0.11,
   "said": "ҡу-йыу",
   "text": "ҡуйыу",
   "voice": "facebook/mms-tts-bak"
@@ -46857,6 +47050,7 @@
  },
  "c60c7d6b804386c62ddd59cf094641b6": {
   "crisp": true,
+  "retake": 0.009,
   "said": "кө-бәк",
   "text": "көбәк",
   "voice": "facebook/mms-tts-bak"
@@ -47342,6 +47536,7 @@
  },
  "c876293ab37a004e8649576d509808f2": {
   "crisp": true,
+  "retake": 0.013,
   "said": "сә-бәп",
   "text": "сәбәп",
   "voice": "facebook/mms-tts-bak"
@@ -47381,6 +47576,7 @@
  },
  "c8a812744eb359d932e1b494fecdbc5d": {
   "crisp": true,
+  "retake": 0.007,
   "said": "ҡы-йыу",
   "text": "ҡыйыу",
   "voice": "facebook/mms-tts-bak"
@@ -47549,6 +47745,7 @@
  },
  "c982242dc6b1513ca5e59ae224fe3e1f": {
   "crisp": true,
+  "retake": 0.198,
   "said": "у-ҫал",
   "text": "уҫал",
   "voice": "facebook/mms-tts-bak"
@@ -47676,6 +47873,7 @@
  },
  "ca002d58bdd33ce09a4cdd0d940c14b9": {
   "crisp": true,
+  "retake": 0.004,
   "said": "а-дек-ват",
   "text": "адекват",
   "voice": "facebook/mms-tts-bak"
@@ -48251,6 +48449,7 @@
  },
  "ccc672f4a0f901494f3ad1b27c311f02": {
   "crisp": true,
+  "retake": 0.062,
   "said": "ке-се",
   "text": "кесе",
   "voice": "facebook/mms-tts-bak"
@@ -48275,6 +48474,7 @@
  },
  "ccf1a6aae88795f41cf7e8b4cd23c3c7": {
   "crisp": true,
+  "retake": 0.011,
   "said": "ә-сир",
   "text": "әсир",
   "voice": "facebook/mms-tts-bak"
@@ -48331,6 +48531,7 @@
  },
  "cd3250e4e93ffee0ff046ec8501677e9": {
   "crisp": true,
+  "retake": 0.046,
   "said": "ныҡ-лы",
   "text": "ныҡлы",
   "voice": "facebook/mms-tts-bak"
@@ -49116,6 +49317,7 @@
  },
  "d09e7ba5768faa7d0791196294f8f981": {
   "crisp": true,
+  "retake": 0.016,
   "said": "ки-сен",
   "text": "кисен",
   "voice": "facebook/mms-tts-bak"
@@ -49292,6 +49494,7 @@
  },
  "d162baa5ecb176b647c6dfec6f9c7aa0": {
   "crisp": true,
+  "retake": 0.009,
   "said": "ҡы-йын",
   "text": "ҡыйын",
   "voice": "facebook/mms-tts-bak"
@@ -49355,6 +49558,7 @@
  },
  "d18d7422f62ad6c081be79e8284aee69": {
   "crisp": true,
+  "retake": -0.427,
   "said": "йо-ҡо",
   "text": "йоҡо",
   "voice": "facebook/mms-tts-bak"
@@ -50356,6 +50560,7 @@
  },
  "d5be47e10ce48ecdf792d9c1936bb549": {
   "crisp": true,
+  "retake": -2.358,
   "said": "ок-тябрь",
   "text": "октябрь",
   "voice": "facebook/mms-tts-rus"
@@ -50478,6 +50683,7 @@
  },
  "d64c0f9a5b859c690643486a1181c565": {
   "crisp": true,
+  "retake": -0.338,
   "said": "һү-теү",
   "text": "һүтеү",
   "voice": "facebook/mms-tts-bak"
@@ -50511,6 +50717,7 @@
  "d6816b74f594628ee9dcd8f855e6c143": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.071,
   "said": "һүз-лек",
   "text": "һүҙлек",
   "voice": "facebook/mms-tts-bak"
@@ -50622,6 +50829,7 @@
  },
  "d6f960510b43b71c6250dd318a20ecf1": {
   "crisp": true,
+  "retake": 0.017,
   "said": "де-серт",
   "text": "десерт",
   "voice": "facebook/mms-tts-bak"
@@ -50647,6 +50855,7 @@
  },
  "d720ec547065770faf2f449c13d17172": {
   "crisp": true,
+  "retake": -0.841,
   "said": "стресс",
   "text": "стресс",
   "voice": "facebook/mms-tts-bak"
@@ -50719,6 +50928,7 @@
  "d78292f3649470041f87616efa4c63ca": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": -0.164,
   "said": "е-нгеү",
   "text": "еңеү",
   "voice": "facebook/mms-tts-bak"
@@ -50869,6 +51079,7 @@
  },
  "d830e5f3fc26c1a2791bd707693f7a86": {
   "crisp": true,
+  "retake": -0.39,
   "said": "ө-мөт",
   "text": "өмөт",
   "voice": "facebook/mms-tts-bak"
@@ -51088,6 +51299,7 @@
  },
  "d8ee4d90b98ee514bdf9231d6f1f07e1": {
   "crisp": true,
+  "retake": -0.01,
   "said": "ға-ләм",
   "text": "ғаләм",
   "voice": "facebook/mms-tts-bak"
@@ -51290,6 +51502,7 @@
  "d9fa47b4f0b8a0749c1dd4eb33fabb14": {
   "crisp": true,
   "fix": "ң:ng",
+  "retake": 0.007,
   "said": "бә-рәнг-ге",
   "text": "бәрәңге",
   "voice": "facebook/mms-tts-bak"
@@ -51364,6 +51577,7 @@
  },
  "da4e7b977cfb59559589e40f8e2a51fa": {
   "crisp": true,
+  "retake": -0.012,
   "said": "го-наһ",
   "text": "гонаһ",
   "voice": "facebook/mms-tts-bak"
@@ -51412,6 +51626,7 @@
  },
  "dab4a1af4fb037f0c5f2fdd9fa33a46b": {
   "crisp": true,
+  "retake": -0.265,
   "said": "ки-ев",
   "text": "Киев",
   "voice": "facebook/mms-tts-bak"
@@ -51508,6 +51723,7 @@
  },
  "db3f44c20f12feb3957b9e03d5e1d774": {
   "crisp": true,
+  "retake": 0.101,
   "said": "ҡор-ған",
   "text": "ҡорған",
   "voice": "facebook/mms-tts-bak"
@@ -51640,6 +51856,7 @@
  },
  "dbe8cb6013abb47a58657d1caa09f6e1": {
   "crisp": true,
+  "retake": -1.099,
   "said": "жанр",
   "text": "жанр",
   "voice": "facebook/mms-tts-bak"
@@ -52189,6 +52406,7 @@
  },
  "de950f5afe917f0c0caaa53af592d2d0": {
   "crisp": true,
+  "retake": -2.229,
   "said": "а-ә-е-и-о-өу-үы-э-ю-я",
   "text": "аәеиоөуүыэюя",
   "voice": "facebook/mms-tts-bak"
@@ -52277,6 +52495,7 @@
  },
  "dedccdf32adfa70330df2af8d764c235": {
   "crisp": true,
+  "retake": -0.074,
   "said": "ә-нү-әр",
   "text": "Әнүәр",
   "voice": "facebook/mms-tts-bak"
@@ -52332,6 +52551,7 @@
  },
  "df2e4ac6a788c4d40e3b855f21e53a59": {
   "crisp": true,
+  "retake": 0.008,
   "said": "ар-тель",
   "text": "артель",
   "voice": "facebook/mms-tts-bak"
@@ -52364,6 +52584,7 @@
  },
  "df43d07f22e1c06dbd274168b2a8ad42": {
   "crisp": true,
+  "retake": -0.56,
   "said": "нуль",
   "text": "нуль",
   "voice": "facebook/mms-tts-bak"
@@ -52899,6 +53120,7 @@
  },
  "e1789a1fd57238853cc00f5e6d8b68e9": {
   "crisp": true,
+  "retake": 0.007,
   "said": "а-ныҡ-лыҡ",
   "text": "аныҡлыҡ",
   "voice": "facebook/mms-tts-bak"
@@ -53259,6 +53481,7 @@
  },
  "e2e233db67fc071935433b9db85259b6": {
   "crisp": true,
+  "retake": 0.015,
   "said": "ал-да",
   "text": "алда",
   "voice": "facebook/mms-tts-bak"
@@ -53608,6 +53831,7 @@
  },
  "e40bf0ef72276a51807f39296a06acbb": {
   "crisp": true,
+  "retake": 0.01,
   "said": "ке-ҫә",
   "text": "кеҫә",
   "voice": "facebook/mms-tts-bak"
@@ -53836,6 +54060,7 @@
  },
  "e4fe360bc75d902fb96452544e332c0d": {
   "crisp": true,
+  "retake": -0.633,
   "said": "йом-ро",
   "text": "йомро",
   "voice": "facebook/mms-tts-bak"
@@ -53867,6 +54092,7 @@
  },
  "e5173fd3974d5038b14b02b92b5c592e": {
   "crisp": true,
+  "retake": 0.015,
   "said": "ө-шөү",
   "text": "өшөү",
   "voice": "facebook/mms-tts-bak"
@@ -53895,6 +54121,7 @@
  "e53ad31d2c6bfd7c5777be4694003afa": {
   "crisp": true,
   "fix": "ң:ng+ҙ:z",
+  "retake": 0.018,
   "said": "ө-зәнг-ге",
   "text": "өҙәңге",
   "voice": "facebook/mms-tts-bak"
@@ -53934,6 +54161,7 @@
  },
  "e556de5e7ff57ba825e6d01294659c99": {
   "crisp": true,
+  "retake": -0.619,
   "said": "ре-мәл",
   "text": "Ð˜ремәл",
   "voice": "facebook/mms-tts-bak"
@@ -54174,6 +54402,7 @@
  },
  "e65e0e71a56f0b7fbf4c8fbbcc3c86b6": {
   "crisp": true,
+  "retake": -0.142,
   "said": "ар-ҡа",
   "text": "арҡа",
   "voice": "facebook/mms-tts-bak"
@@ -54799,6 +55028,7 @@
  },
  "e8c0dbd9212037ffba220134e5e8641b": {
   "crisp": true,
+  "retake": -0.475,
   "said": "ө-рөү",
   "text": "өрөү",
   "voice": "facebook/mms-tts-bak"
@@ -54867,6 +55097,7 @@
  },
  "e92d7e22e5bbb4da55a5b6bfaacb7733": {
   "crisp": true,
+  "retake": 0.001,
   "said": "ҡол-лоҡ",
   "text": "ҡоллоҡ",
   "voice": "facebook/mms-tts-bak"
@@ -54960,6 +55191,7 @@
  },
  "e999366ead0539b46741b423e63121f5": {
   "crisp": true,
+  "retake": 0.047,
   "said": "рә-жәп",
   "text": "Рәжәп",
   "voice": "facebook/mms-tts-bak"
@@ -55029,6 +55261,7 @@
  },
  "e9d8e3088abd46befd68378bdfed824b": {
   "crisp": true,
+  "retake": 0.031,
   "said": "ҡи-ә-мәт",
   "text": "ҡиәмәт",
   "voice": "facebook/mms-tts-bak"
@@ -55205,6 +55438,7 @@
  "ea8e4400ac7aec25d01af9abc59830d0": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.009,
   "said": "ә-зип",
   "text": "әҙип",
   "voice": "facebook/mms-tts-bak"
@@ -55334,6 +55568,7 @@
  },
  "eaf1c43845e70ea2cfd1d54584c2f105": {
   "crisp": true,
+  "retake": 0.024,
   "said": "ви-ног-рад",
   "text": "виноград",
   "voice": "facebook/mms-tts-bak"
@@ -55530,6 +55765,7 @@
  },
  "eba01fb8c72eaa0963f03a2c179e8efc": {
   "crisp": true,
+  "retake": -0.331,
   "said": "со-ци-аль",
   "text": "социаль",
   "voice": "facebook/mms-tts-rus"
@@ -55586,6 +55822,7 @@
  },
  "ebce828f4fd19ce95e31cfbe94292045": {
   "crisp": true,
+  "retake": 0.023,
   "said": "и-ген",
   "text": "иген",
   "voice": "facebook/mms-tts-bak"
@@ -55869,12 +56106,14 @@
  },
  "ed68bb5071a03414bdb07b5af5da7092": {
   "crisp": true,
+  "retake": 0.108,
   "said": "ба-жа",
   "text": "бажа",
   "voice": "facebook/mms-tts-bak"
  },
  "ed75798ebe28c660cdc43306ad69da3d": {
   "crisp": true,
+  "retake": -0.007,
   "said": "ҡы-рыҫ",
   "text": "ҡырыҫ",
   "voice": "facebook/mms-tts-bak"
@@ -56099,6 +56338,7 @@
  },
  "ee7ca5ad6d349ee99688e56635332989": {
   "crisp": true,
+  "retake": 0.053,
   "said": "көрт",
   "text": "көрт",
   "voice": "facebook/mms-tts-bak"
@@ -56366,6 +56606,7 @@
  },
  "efaa218c2eba65bbb8600e725c73fc11": {
   "crisp": true,
+  "retake": 0.004,
   "said": "ҡы-йыҡ",
   "text": "ҡыйыҡ",
   "voice": "facebook/mms-tts-bak"
@@ -56653,6 +56894,7 @@
  },
  "f0ef7668b21c7d6a02cb309af2c7a7bf": {
   "crisp": true,
+  "retake": 0.097,
   "said": "а-ғым-да-ғы",
   "text": "ағымдағы",
   "voice": "facebook/mms-tts-bak"
@@ -56678,6 +56920,7 @@
  },
  "f129a1a63613fae9e436ca42b9acd45d": {
   "crisp": true,
+  "retake": -0.155,
   "said": "зә-ғиф",
   "text": "зәғиф",
   "voice": "facebook/mms-tts-bak"
@@ -56729,6 +56972,7 @@
  },
  "f15235d7cc2d0b308c00d79b47f74993": {
   "crisp": true,
+  "retake": -0.062,
   "said": "и-рек",
   "text": "ирек",
   "voice": "facebook/mms-tts-bak"
@@ -56890,6 +57134,7 @@
  },
  "f1ea1a9b561bfc57ba7825d1cf3544c2": {
   "crisp": true,
+  "retake": 0.006,
   "said": "ал-ма",
   "text": "алма",
   "voice": "facebook/mms-tts-bak"
@@ -57087,6 +57332,7 @@
  },
  "f2995f148ca7346529bc059ec7d78923": {
   "crisp": true,
+  "retake": 0.026,
   "said": "срок",
   "text": "срок",
   "voice": "facebook/mms-tts-bak"
@@ -57709,6 +57955,7 @@
  },
  "f5a706bf9cc18b7bef24dd8d715b9c18": {
   "crisp": true,
+  "retake": 0.019,
   "said": "кү-мәк",
   "text": "күмәк",
   "voice": "facebook/mms-tts-bak"
@@ -58006,6 +58253,7 @@
  },
  "f6ccf8d7bc4b0ef0868a50674063a2dc": {
   "crisp": true,
+  "retake": 0.032,
   "said": "ев-ро-па",
   "text": "Европа",
   "voice": "facebook/mms-tts-bak"
@@ -58100,6 +58348,7 @@
  },
  "f74b54f44c5678ae0c68b579dcc1b875": {
   "crisp": true,
+  "retake": 0.054,
   "said": "ҡый-ғыр",
   "text": "ҡыйғыр",
   "voice": "facebook/mms-tts-bak"
@@ -58276,6 +58525,7 @@
  },
  "f809a8b0a25177ca36a257caffd6cd63": {
   "crisp": true,
+  "retake": 0.067,
   "said": "наг-ра-да",
   "text": "награда",
   "voice": "facebook/mms-tts-bak"
@@ -58442,6 +58692,7 @@
  },
  "f8dc0071110b7da3bed1db08237312e5": {
   "crisp": true,
+  "retake": -0.146,
   "said": "нә-ти-жә",
   "text": "нәтижә",
   "voice": "facebook/mms-tts-bak"
@@ -58591,6 +58842,7 @@
  },
  "f9c8f61a4dff61f82b66b2be1be5958c": {
   "crisp": true,
+  "retake": 0.108,
   "said": "ү-гәй",
   "text": "үгәй",
   "voice": "facebook/mms-tts-bak"
@@ -58610,6 +58862,7 @@
  },
  "f9e392a3cd6b3e617241794a94b59f48": {
   "crisp": true,
+  "retake": 0.04,
   "said": "ки-сә",
   "text": "кисә",
   "voice": "facebook/mms-tts-bak"
@@ -58817,6 +59070,7 @@
  },
  "fabf38197f11aafec8a7c263b245ea91": {
   "crisp": true,
+  "retake": -0.092,
   "said": "маль-див",
   "text": "Мальдив",
   "voice": "facebook/mms-tts-bak"
@@ -58954,6 +59208,7 @@
  "fb69051eab45204bde322e933d26b804": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.127,
   "said": "һу-зыр-ға",
   "text": "һуҙырға",
   "voice": "facebook/mms-tts-bak"
@@ -59017,6 +59272,7 @@
  },
  "fbb36d0b7c08c0fdb2b5519a19b1a8c8": {
   "crisp": true,
+  "retake": 0.012,
   "said": "ба-тыр",
   "text": "Батыр",
   "voice": "facebook/mms-tts-bak"
@@ -59205,6 +59461,7 @@
  "fc4e7533098e0fb604bbd8489ac09eae": {
   "crisp": true,
   "fix": "ҙ:z",
+  "retake": 0.006,
   "said": "ҡә-зер",
   "text": "ҡәҙер",
   "voice": "facebook/mms-tts-bak"
@@ -59280,6 +59537,7 @@
  },
  "fcb7742baa5c1acfc3ac9674edb383b1": {
   "crisp": true,
+  "retake": -0.457,
   "said": "поч-та",
   "text": "почта",
   "voice": "facebook/mms-tts-bak"
