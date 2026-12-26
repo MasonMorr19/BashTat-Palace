@@ -117,10 +117,16 @@ def worker(jobs, done, threads):
             latin, best = ear.latin(text, L.CLIPS[palace][0]), None
             for seed in (0, 1):
                 for before, after in CARRY[voice]:
-                    w = v.say(text, before, after, seed)
+                    try:
+                        w = v.say(text, before, after, seed)
+                    except ValueError as exc:       # the Bashkir voice drops the last blank when a line ends in ш
+                        problem = exc
+                        continue
                     s, heard = ear.score(w, latin)
                     if best is None or s > best[0]:
                         best = (s, heard, w)
+                if best is None:
+                    raise problem
                 if best[0] > -0.3:
                     break
             s, heard, w = best

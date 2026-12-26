@@ -2,6 +2,7 @@
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -25,6 +26,29 @@ class Retake(unittest.TestCase):
                 self.assertTrue(before or after)
                 self.assertTrue(not before or before.endswith(" "), (lang, before))      # words must not run together
                 self.assertTrue(not after or after.startswith(" "), (lang, after))
+
+    def test_one_failed_sentence_does_not_stop_a_word(self):
+        import queue
+
+        class Ear:
+            def __init__(self, threads): pass
+            def latin(self, text, lang): return text
+            def score(self, w, latin): return 0.0, "esh"
+
+        class Voice:
+            rate = 16000
+            def __init__(self, voice): pass
+            def say(self, text, before, after, seed):
+                if not after:
+                    raise ValueError("letters and sounds do not line up")
+                return None
+
+        jobs, done = queue.Queue(), queue.Queue()
+        jobs.put(("bashkir", "x", "эш", "bak", 0.0))        # nothing 0.7 better, so nothing is written
+        jobs.put(None)
+        with mock.patch.object(R.L, "Listener", Ear), mock.patch.object(R, "Voice", Voice):
+            R.worker(jobs, done, 1)
+        self.assertEqual(done.get()[2:5], (0.0, 0.0, "esh"))
 
     def test_words_are_spelled_for_their_voice(self):
         self.assertEqual(R.spell("ёж", "rus", set("ежзийк ")), "еж")
