@@ -19,6 +19,8 @@ Direct use requires a browser with WebGL; actual immersive VR requires WebXR and
 - Original illustrative café, gallery, hockey practice, garden, home and language-guide experiences.
 - Detailed instanced windows, original procedural brick, stone, and pavement, street furniture, lighting presets, Rich/Balanced/Classic graphics.
 - Two vocabulary cues per locus, browser-local learning and experience progress. Region changes preserve the same scene; regions are not one real geographically continuous city.
+- **Hear the words:** two Listen panels at every stop, and two buttons on the page, play the project's recordings (computer-made voices). A word can be heard before it is revealed. Ufa and Kazan use the clips in `palaces/`; the 13 Tagalog clips are copied from the Diwa ng Tahanan vault into `sound/words/`. After changing the words in walk-data.js, run `python3 tools/build_vr_street_audio.py` from the repository root; it stops if a word has no recording.
+- Words can be revealed from 7 m, which is where teleport lands you, and revealing them counts the stop as visited.
 - Original non-musical five-minute city ambience and an optional file picker or user-selected authorized HTTPS audio URL. No audio/video or microphone capture, upload, analytics, PC-controller bridge, personal music or recording is included.
 - No internet libraries/CDNs. A-Frame and its license are included. Geometry and facades are artistic approximations. Tahanan is an imagined set of study themes, not a surveyed route.
 
