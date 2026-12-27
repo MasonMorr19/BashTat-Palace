@@ -20,7 +20,7 @@ window.SpeechShelf=(()=>{
    const a=new Audio(clip.url);now=a;a.volume=Number($('speechVolume').value)/100;
    a.playbackRate=Number($('speechPace').value);a.preload='auto';
    let done=false;const finish=ok=>{if(done)return;done=true;if(now===a)now=null;resolve(ok)};
-   a.onended=()=>finish(true);a.onerror=()=>finish(false);a.onpause=()=>finish(false);
+   a.onended=()=>finish(true);a.onerror=()=>finish(false);a.onpause=()=>{if(!a.ended)finish(false)}; // the browser also pauses a clip when it ends
    a.play().catch(()=>finish(false));
   })
  }
@@ -58,7 +58,7 @@ window.SpeechShelf=(()=>{
  $('lookupWord').oninput=$('lookupLang').onchange=()=>{searchTicket++;selection=null;$('lookupPlay').disabled=true;$('lookupSave').disabled=true;};
  $('lookupPlay').onclick=()=>selection&&playClips([selection]);$('lookupSave').onclick=save;$('bankLang').onchange=$('bankSearch').oninput=renderBank;
  $('speechVolume').oninput=()=>{if(now)now.volume=Number($('speechVolume').value)/100};$('speechPace').onchange=()=>{if(now)now.playbackRate=Number($('speechPace').value)};
- renderBank();renderPractice();$('speechCoverage').textContent=Object.entries(data.summary.available).map(([k,n])=>langNames[k]+': '+n).join(' · ')+' bundled clips. Public checkpoint: word recordings are not distributed; add authorized local audio.';
+ renderBank();renderPractice();$('speechCoverage').textContent=Object.entries(data.summary.available).map(([k,n])=>langNames[k]+': '+n).join(' · ')+' bundled clips. Public checkpoint: only the memory-stop words are included; add authorized local audio for more.';
  return {find,exact,playStop,playWords,autoWords,autoPhrase,renderStop,stop,get active(){return !!now},get summary(){return data.summary}};
 })();
 window.QuickNav=(()=>{
