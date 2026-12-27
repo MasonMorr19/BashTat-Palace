@@ -1851,7 +1851,7 @@
     }
   });
   function viewZir(p) {
-    var h = "<h2>🎶 Zır · songs</h2><p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
+    var h = "<p class=\"lead\">Songs you learn by ear, such as textbook tracks. They stay on this PC: put them in <b>songs/private/" + p.id +
       "/</b>, with a .txt of the same name for the words you hear and your notes.</p>";
     if (!onServer()) return h + '<div class="panel">Your songs play here when you open <b>BashTat.bat</b> on your PC. This copy has none, on purpose: songs from books stay private.</div>';
     h += '<p class="meta">They are plain audio files, so you can also drag them into Ableton or any audio program. ▶ below opens the folder and can start the captions tool on whatever your speakers play.</p>' + runButtons(["zir"]);
@@ -2678,7 +2678,7 @@
     var quiz = qi > built.length ? '<p class="ok">🕊️ All four doors are open: ' + opts.map(esc).join(" · ") + '</p><button class="btn" data-pg="again">Again</button>' :
       "<p>" + ask + '</p><div class="row">' + opts.map(function (o) { return '<button class="pill" data-pg="' + esc(o) + '" data-right="' + esc(right) + '">' + esc(o) + "</button>"; }).join(" ") + "</div>" +
       (state.pgSaid ? '<p class="' + (state.pgSaid[0] ? "ok" : "warn") + '">' + (state.pgSaid[0] ? "✅ Yes." : "Not quite. It was " + esc(state.pgSaid[1]) + ".") + "</p>" : "");
-    return "<h2>🕊️ Peace Gate</h2><p>Four doors, one word for peace in each Mind. Three are built the same way: a word for <b>calm</b> plus an ending that turns a quality into a thing. One is not.</p>" +
+    return "<p>Four doors, one word for peace in each Mind. Three are built the same way: a word for <b>calm</b> plus an ending that turns a quality into a thing. One is not.</p>" +
       '<div class="three" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">' + cards + "</div><h3>The sound bridge</h3><p>" + esc(G.bridge) + "</p><h3>The counterexample</h3><p>" + esc(G.counter) + "</p>" +
       "<h3>Open the doors</h3>" + quiz + '<p class="meta">Every walk ends here, on a word for peace: ' + opts.map(esc).join(" · ") + ".</p>";
   }
