@@ -31,7 +31,7 @@ window.SpeechShelf=(()=>{
  }
  function playWords(words,language=langCity[StreetWalk.city]){let clips=words.map(w=>exact(language,typeof w==='string'?w:w.word)).filter(Boolean);return playClips(clips)}
  function playStop(){return playWords(StreetWalk.data.landmarks[StreetWalk.target].words)}
- function autoWords(words){if($('speechOnReveal').checked)return playWords(words)}
+ function autoWords(words,language){if($('speechOnReveal').checked)return playWords(words,language)}
  function autoPhrase(phrase,fallback){if(!$('speechOnReveal').checked)return;const l=langCity[StreetWalk.city],c=exact(l,phrase)||exact(l,fallback);if(c)playClips([c])}
  function renderStop(){
   const a=window.StreetWalk;if(!a?.data)return;const st=a.data.landmarks[a.target],l=langCity[a.city],el=$('stopSpeech');const signature=a.city+':'+a.target;
@@ -51,7 +51,7 @@ window.SpeechShelf=(()=>{
  function save(){const l=$('lookupLang').value,w=$('lookupWord').value.trim();if(!w)return;let r={lang:l,word:w,available:!!selection};practice=practice.filter(x=>!(x.lang===l&&norm(x.word)===norm(w)));practice.push(r);try{localStorage.setItem('palace-v42-practice',JSON.stringify(practice))}catch{}renderPractice();report((selection?'Saved for practice: ':'Saved as a recording gap: ')+w)}
  function renderBank(){
   const l=$('bankLang').value,q=norm($('bankSearch').value),el=$('bankResults');el.replaceChildren();let rows=data.bank.filter(r=>r.words[l]&&(!q||norm(r.gloss).includes(q)||norm(r.words[l]).includes(q)));
-  $('bankCount').textContent=rows.length+' vocabulary concepts; attach authorized recordings locally';
+  $('bankCount').textContent=rows.length+' vocabulary concepts; select one to hear it';
   for(const r of rows.slice(0,24)){const b=document.createElement('button');b.textContent=r.words[l]+' · '+r.gloss;b.onclick=()=>playWords([r.words[l]],l);el.append(b)}
  }
  $('speechStop').onclick=stop;$('speechReplay').onclick=playStop;$('lookupGo').onclick=lookup;$('lookupWord').onkeydown=e=>{if(e.key==='Enter')lookup()};
