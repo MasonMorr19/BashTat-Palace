@@ -688,6 +688,8 @@ Every room has a painted scene, made offline by **SD-Turbo** on the PC's NVIDIA 
 
 Working offline, the painter and useful models: [docs/offline-and-huggingface.md](docs/offline-and-huggingface.md).
 
+Building on two laptops, and which one does what: [docs/two-laptops.md](docs/two-laptops.md).
+
 ---
 
 ## BashTat Net: the word graph
