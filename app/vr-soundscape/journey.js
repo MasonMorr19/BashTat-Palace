@@ -18,11 +18,11 @@ function box(x,y,z,w,h,d,color,parent=world){return make('a-box',{position:p(x,y
 function walkingStone(e,color){e.setAttribute('material','roughness:.95;color:#c9b999');return e}
 function cyl(x,y,z,r,h,color,parent=world){return make('a-cylinder',{position:p(x,y,z),radius:r,height:h,color,'segments-radial':16},parent)}
 function sphere(x,y,z,r,color,parent=world){return make('a-sphere',{position:p(x,y,z),radius:r,color,'segments-width':16,'segments-height':12},parent)}
-function panel(x,y,z,w,h,heading,lines,action,rot=0){
+function panel(x,y,z,w,h,heading,lines,action,rot=0,large=false){
  const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=512;const ctx=canvas.getContext('2d');const tex=new THREE.CanvasTexture(canvas);tex.colorSpace=THREE.SRGBColorSpace;
  const geo=new THREE.PlaneGeometry(w,h),mat=new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false});const mesh=new THREE.Mesh(geo,mat);const ent=make('a-entity',{position:p(x,y,z),rotation:p(0,rot,0)});
  function attach(){if(ent.object3D&&!ent.getObject3D('mesh'))ent.setObject3D('mesh',mesh)}ent.addEventListener('loaded',attach,{once:true});attach();if(action){ent.classList.add('interactable');ent.addEventListener('click',action)}
- function draw(title,text){ctx.fillStyle='#132b39';ctx.fillRect(0,0,1024,512);ctx.strokeStyle='#dfbd7f';ctx.lineWidth=8;ctx.strokeRect(10,10,1004,492);ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='bold 53px Georgia';ctx.fillStyle='#f3d49b';ctx.fillText(title,512,78,950);ctx.font='43px sans-serif';ctx.fillStyle='#fff4dd';text.forEach((s,i)=>ctx.fillText(s,512,175+i*89,950));tex.needsUpdate=true;}draw(heading,lines);disposed.push(tex,geo,mat);return {draw,ent};
+ function draw(title,text){ctx.fillStyle='#132b39';ctx.fillRect(0,0,1024,512);ctx.strokeStyle='#dfbd7f';ctx.lineWidth=8;ctx.strokeRect(10,10,1004,492);ctx.textAlign='center';ctx.textBaseline='middle';ctx.font=large?'bold 170px Georgia':'bold 53px Georgia';ctx.fillStyle='#f3d49b';ctx.fillText(title,512,large?175:78,950);ctx.font=large?'82px sans-serif':'43px sans-serif';ctx.fillStyle='#fff4dd';text.forEach((s,i)=>ctx.fillText(s,512,(large?345:175)+i*89,950));tex.needsUpdate=true;}draw(heading,lines);disposed.push(tex,geo,mat);return {draw,ent};
 }
 function floorDisc(x,z,callback){const e=make('a-circle',{position:p(x,.031,z),rotation:'-90 0 0',radius:.48,color:'#d3ad64',class:'interactable',material:'shader:flat; opacity:0.87; transparent:true'});e.addEventListener('click',callback);}
 function home(){if(rig.object3D){rig.setAttribute('position','0 0 4');rig.setAttribute('rotation','0 0 0')}if(!scene.is('vr-mode'))$('camera').setAttribute('position','0 1.65 0')}
@@ -95,7 +95,7 @@ function buildExplore(data,r,c){
 function build(){
  $("depthArt").hidden=true;
  
- world.replaceChildren();disposed.forEach(x=>x.dispose());disposed=[];clockPanel=null;revealed=false;const data=PALACES[palace],r=data.rooms[stage],c=PALETTES[stage],label=STAGES[stage];home();window.LivingWorld.scene(data,stage);if(data.language==='explore'){buildExplore(data,r,c);return;}$('reveal').disabled=false;
+ world.replaceChildren();disposed.forEach(x=>x.dispose());disposed=[];clockPanel=null;revealed=false;const data=PALACES[palace],r=data.rooms[stage],c=PALETTES[stage],label=STAGES[stage];home();window.WordVoice.stop();$('sayWords').replaceChildren();$('voiceStatus').textContent='';window.LivingWorld.scene(data,stage);if(data.language==='explore'){buildExplore(data,r,c);return;}$('reveal').disabled=false;
  $('place').textContent=data.title+' | '+label;const routeList=route(data.language),ordinal=routeList.indexOf(palace)*7+stage+1;$('routeProgress').textContent=ordinal+' / '+(routeList.length*7)+' chambers · '+data.language;$('location').value=String(palace);$('description').textContent=r.scene;$('studyText').textContent='Explore at your own pace.';$('reveal').textContent='Reveal words';[...$('steps').children].forEach((b,i)=>b.setAttribute('aria-current',i===stage?'step':'false'));
  scene.setAttribute('background','color:'+c.sky);scene.setAttribute('fog','type:linear; color:'+c.sky+'; near:22; far:70');
  const photoSky=make('a-sky',{id:'photoSkySphere',radius:65,segmentsWidth:48,segmentsHeight:24,material:'src:sky/'+(stage>=5?'dusk':'day')+'.jpg;shader:flat;fog:false;side:back',visible:$('photoSky').checked});
@@ -135,11 +135,26 @@ $('ambient').setAttribute('light','type:ambient;intensity:1.15;color:'+c.light);
  const words=panel(-3.7,1.9,-3.5,2.8,1.4,'Optional study',[r.words[0].word,r.words[1].word,'Select to reveal'],toggleWords,31);
  function toggleWords(){revealed=!revealed;seen.add(palace+'-'+stage);$('studyText').textContent=revealed?r.words.map(w=>w.word+' = '+w.gloss).join('\n'):'Explore at your own pace.';$('reveal').textContent=revealed?'Hide words':'Reveal words';words.draw('Optional study',revealed?r.words.map(w=>w.word+' = '+w.gloss):[r.words[0].word,r.words[1].word,'Select to reveal'])}
  $('reveal').onclick=toggleWords;
+ hearWords(data.language,r.words);
  panel(3.7,1.9,-3.5,2.8,1.4,label+' | '+(stage+1)+'/7',[stage===6?(routeList.indexOf(palace)<routeList.length-1?'Next location':'Journey finale'):'Continues to '+STAGES[stage+1],'Select to continue'],()=>go(1),-31);
  panel(-3.5,1.6,5.5,2.6,1.3,'Previous chamber',[STAGES[(stage+6)%7],'Select to return'],()=>go(-1),145);
  panel(3.5,1.6,5.5,2.6,1.3,'Travel gate',[data.language==='bashkir'?'Kazan':'Ufa','Select to change route'],()=>changePlace(data.language==='bashkir'?1:0),-145);
  lastClock='';clockPanel=panel(-.3,3.05,6.5,2.7,1.35,'Journey pace',['No timer set','Take regular breaks'],null,180);updateClock();
  floorDisc(0,-2.3,()=>rig.setAttribute('position','0 0 -2.3'));floorDisc(-3,0,()=>rig.setAttribute('position','-3 0 0'));floorDisc(3,0,()=>rig.setAttribute('position','3 0 0'));floorDisc(0,4,home);
+}
+// One sound panel per word, side by side above the study panel, and the same buttons on the page.
+function hearWords(language,words){
+ words.forEach((w,i)=>{
+  const side=i?.72:-.72,turnY=31*Math.PI/180;
+  const board=panel(-3.7+side*Math.cos(turnY),3.0,-3.5-side*Math.sin(turnY),1.36,.68,w.word,['Select to hear'],hear,31,true);
+  const button=document.createElement('button');button.textContent='🔊 '+w.word;button.onclick=hear;$('sayWords').appendChild(button);
+  async function hear(){
+   const room=palace+'-'+stage,here=()=>button.isConnected&&room===palace+'-'+stage;
+   board.draw(w.word,['Speaking…']);$('voiceStatus').textContent='';
+   try{await window.WordVoice.say(language,w.word)}catch(e){if(here()){board.draw(w.word,['Sound unavailable','Select to try again']);$('voiceStatus').textContent=w.word+': '+e.message}return}
+   if(here())board.draw(w.word,['Select to hear again']);
+  }
+ });
 }
 function go(d){if(PALACES[palace].language==='music')return;const list=route(PALACES[palace].language),at=list.indexOf(palace);if(stage+d>6){if(at===list.length-1){$('status').textContent='Journey complete. Take a breath, pause and return when ready.';return;}palace=list[at+1];stage=0;}else if(stage+d<0){if(at===0){stage=0;return;}palace=list[at-1];stage=6;}else stage+=d;build()}function changePlace(v){palace=v;stage=0;build()}
 for(let i=0;i<7;i++){const b=document.createElement('button');b.textContent=i+1;b.title=STAGES[i];b.setAttribute('aria-label',STAGES[i]);b.onclick=()=>{stage=i;build()};$('steps').appendChild(b)}
