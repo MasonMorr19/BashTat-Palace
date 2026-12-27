@@ -1,0 +1,280 @@
+[
+  {
+    "id": "street_lamp_01",
+    "file": "models/street_lamp_01.glb",
+    "description": "Weathered cast-iron lantern, glass panels, visible base and mounting detail",
+    "source": "Poly Haven CC0",
+    "triangles": 3000,
+    "trianglesBefore": 30610,
+    "meters": {
+      "width": 0.5555,
+      "depth": 0.3026,
+      "height": 3.05
+    },
+    "bytes": 380704,
+    "radius": 0.3163,
+    "groundOffset": -0.0
+  },
+  {
+    "id": "painted_wooden_bench",
+    "file": "models/painted_wooden_bench.glb",
+    "description": "Worn painted timber bench with realistic joints",
+    "source": "Poly Haven CC0",
+    "triangles": 630,
+    "trianglesBefore": 630,
+    "meters": {
+      "width": 1.68,
+      "depth": 0.7161,
+      "height": 1.2825
+    },
+    "bytes": 116512,
+    "radius": 0.9131,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "wooden_picnic_table",
+    "file": "models/wooden_picnic_table.glb",
+    "description": "Weathered timber outdoor picnic seating",
+    "source": "Poly Haven CC0",
+    "triangles": 3199,
+    "trianglesBefore": 10210,
+    "meters": {
+      "width": 1.3347,
+      "depth": 1.8,
+      "height": 0.4443
+    },
+    "bytes": 288756,
+    "radius": 1.1204,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "bashkir_dress_display",
+    "file": "models/bashkir_dress_display.glb",
+    "description": "Illustrative embroidered dress and coin bib display; not a surveyed historic object",
+    "source": "original",
+    "triangles": 1928,
+    "trianglesBefore": 1928,
+    "meters": {
+      "width": 0.9553,
+      "depth": 0.7268,
+      "height": 1.42
+    },
+    "bytes": 78144,
+    "radius": 0.6002,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "tatar_tubeteyka_display",
+    "file": "models/tatar_tubeteyka_display.glb",
+    "description": "Illustrative embroidered velvet cap (tubeteyka), original motif",
+    "source": "original",
+    "triangles": 2284,
+    "trianglesBefore": 2284,
+    "meters": {
+      "width": 0.285,
+      "depth": 0.285,
+      "height": 0.1759
+    },
+    "bytes": 72472,
+    "radius": 0.2015,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "pina_textile_display",
+    "file": "models/pina_textile_display.glb",
+    "description": "Ivory formal-shirt teaching display inspired by Philippine piña weaving; not an artifact replica",
+    "source": "original",
+    "triangles": 1472,
+    "trianglesBefore": 1472,
+    "meters": {
+      "width": 1.0213,
+      "depth": 0.5227,
+      "height": 1.46
+    },
+    "bytes": 89868,
+    "radius": 0.5736,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "honey_jar_display",
+    "file": "models/honey_jar_display.glb",
+    "description": "Forest honey teaching jar and honeycomb cells",
+    "source": "original",
+    "triangles": 900,
+    "trianglesBefore": 900,
+    "meters": {
+      "width": 0.31,
+      "depth": 0.1955,
+      "height": 0.2368
+    },
+    "bytes": 37588,
+    "radius": 0.1833,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "chakchak_display",
+    "file": "models/chakchak_display.glb",
+    "description": "Illustrative plate of fried honey-dough pieces, chak-chak",
+    "source": "original",
+    "triangles": 2044,
+    "trianglesBefore": 2044,
+    "meters": {
+      "width": 0.31,
+      "depth": 0.31,
+      "height": 0.0877
+    },
+    "bytes": 72736,
+    "radius": 0.2192,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "rice_basket_display",
+    "file": "models/rice_basket_display.glb",
+    "description": "Illustrative woven rice basket, not a replica of a specific community design",
+    "source": "original",
+    "triangles": 3006,
+    "trianglesBefore": 3432,
+    "meters": {
+      "width": 0.26,
+      "depth": 0.26,
+      "height": 0.1628
+    },
+    "bytes": 104824,
+    "radius": 0.1838,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "tatar_kalfak_display",
+    "file": "models/tatar_kalfak_display.glb",
+    "description": "Original burgundy velvet kalfak with gold floral embroidery, pearl-like beads and tassel",
+    "source": "original",
+    "triangles": 3983,
+    "trianglesBefore": 5152,
+    "meters": {
+      "width": 0.31,
+      "depth": 0.1865,
+      "height": 0.1925
+    },
+    "bytes": 125036,
+    "radius": 0.1809,
+    "groundOffset": -0.0
+  },
+  {
+    "id": "tatar_townswoman_display",
+    "file": "models/tatar_townswoman_display.glb",
+    "description": "Original museum display inspired by historical Tatar townswomen’s long dresses and embroidered clothing",
+    "source": "original",
+    "triangles": 4552,
+    "trianglesBefore": 6056,
+    "meters": {
+      "width": 0.8841,
+      "depth": 0.6679,
+      "height": 1.48
+    },
+    "bytes": 132060,
+    "radius": 0.554,
+    "groundOffset": 0.0
+  },
+  {
+    "id": "bashkir_quray",
+    "file": "models/bashkir_quray.glb",
+    "description": "Hollow end-blown reed flute with four front and one rear finger openings",
+    "source": "original",
+    "triangles": 1396,
+    "trianglesBefore": 1396,
+    "meters": {
+      "width": 0.2722,
+      "depth": 0.0244,
+      "height": 0.6942
+    },
+    "bytes": 41652,
+    "radius": 0.1367,
+    "groundOffset": 0.00011,
+    "inspection": "handheld"
+  },
+  {
+    "id": "bashkir_selter",
+    "file": "models/bashkir_selter.glb",
+    "description": "Original beaded textile breast ornament with silver-tone coins, open mesh and fringe",
+    "source": "original",
+    "triangles": 6838,
+    "trianglesBefore": 9272,
+    "meters": {
+      "width": 0.3707,
+      "depth": 0.0888,
+      "height": 0.55
+    },
+    "bytes": 248752,
+    "radius": 0.1906,
+    "groundOffset": -0.0,
+    "inspection": "handheld"
+  },
+  {
+    "id": "kazan_samovar",
+    "file": "models/kazan_samovar.glb",
+    "description": "Original turned-brass household samovar with wooden handles and tap",
+    "source": "original",
+    "triangles": 3238,
+    "trianglesBefore": 4392,
+    "meters": {
+      "width": 0.4011,
+      "depth": 0.3515,
+      "height": 0.44
+    },
+    "bytes": 91912,
+    "radius": 0.2667,
+    "groundOffset": 0.0,
+    "inspection": "inspection"
+  },
+  {
+    "id": "tatar_chitek",
+    "file": "models/tatar_chitek.glb",
+    "description": "Pair of original stylized soft leather mosaic boots with contrast inlays and decorative stitching",
+    "source": "original",
+    "triangles": 3628,
+    "trianglesBefore": 4640,
+    "meters": {
+      "width": 0.288,
+      "depth": 0.288,
+      "height": 0.38
+    },
+    "bytes": 100792,
+    "radius": 0.2036,
+    "groundOffset": 0.0,
+    "inspection": "handheld"
+  },
+  {
+    "id": "mindanao_kulintang",
+    "file": "models/mindanao_kulintang.glb",
+    "description": "Original teaching model of an eight-gong kulintang rack, with individually modeled gongs and beaters",
+    "source": "original",
+    "triangles": 4482,
+    "trianglesBefore": 4672,
+    "meters": {
+      "width": 1.38,
+      "depth": 0.4013,
+      "height": 0.4532
+    },
+    "bytes": 130600,
+    "radius": 0.7186,
+    "groundOffset": -0.0,
+    "inspection": "inspection"
+  },
+  {
+    "id": "philippine_banig",
+    "file": "models/philippine_banig.glb",
+    "description": "Original teaching sample of woven mat with contrasting dyed strands; not a replica of an ethnic motif",
+    "source": "original",
+    "triangles": 4532,
+    "trianglesBefore": 16244,
+    "meters": {
+      "width": 0.6,
+      "depth": 0.4711,
+      "height": 0.0239
+    },
+    "bytes": 139972,
+    "radius": 0.3814,
+    "groundOffset": 0.0,
+    "inspection": "handheld"
+  }
+]
