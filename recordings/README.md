@@ -1,0 +1,28 @@
+# Recording plan: original dialogue for the Memory Palace VR app
+
+Written 2026-12-27. Every line is our own writing (the Living Dialogue Recording Kit plus new lines below). Nothing is taken from the internet. The older Conversations room (app/data/shared/talks.json) uses sentences with Tatoeba source ids; this plan does not reuse them.
+
+## What the repos already have
+- BashTat-Palace main: offline voice tools that use Meta's MMS voices (facebook/mms-tts-bak, -tat, -rus, -tur; licence CC-BY-NC-4.0, so study use only, not commercial). A Tagalog MMS voice (facebook/mms-tts-tgl) exists with the same licence but is not wired in yet.
+- tools/listen_check.py scores how well a clip matches its text (offline forced aligner). tools/loudness.py evens out volume between languages.
+- VR lab V32 (feature/vr-civic-venues-v32-20261226): the 42 residents speak text only; no dialogue audio loader yet. The streets voices branch plays word clips through a word-audio.js map, which is the pattern a dialogue loader can copy.
+- V32's README says its public edition holds no recordings or private audio. Putting a real person's voice in this public repo is the owner's choice.
+- World_Live_TV records nothing by design. Its speech models (GigaAM for Bashkort and Russian, Whisper small for Turkish and Tagalog) can double-check a take by transcribing it.
+
+## Voice options
+A. The owner records the lines in their own voice (or a native speaker who agrees in writing). Most natural and fully his. Needs a quiet room and any USB mic or phone. Bashkort and Tatar lines still need a native check first.
+B. Offline MMS voice (run record_dialogue.bat). Free, no account, rights are clear for study use. One voice per language, so the driver and the guide sound alike, and it can stress words wrongly. The voice itself runs at 16 kHz, so files are saved at 24 kHz but sound no richer. Good as a placeholder until A replaces it.
+C. Both: MMS placeholders now, each replaced by a human take later. The manifest records which voice each file has.
+
+## Files and naming
+- Masters: recordings/dialogue/<voice>/<lang>/<id>.wav, where <voice> is offline, elevenlabs or own (ba, tt, tl, tr, ru), mono, 48 kHz, 16-bit PCM, about 0.3 s silence before and after, exact filename from the manifest.
+- Game copies (later): app/vr-civic-venues/sound/dialogue/<lang>/<id>.ogg, encoded from the masters, listed in sw.js so they work offline.
+- Never overwrite vocabulary clips in palaces/*/audio_*.
+
+## Marking a take recorded
+Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:mms-tts-<code>, elevenlabs:<voice>, own, native), recorded_on, listen_score (from listen_check.py), reviewer. A line counts as reviewed only after a native speaker confirms it. The game plays recorded or reviewed takes and shows the caption with "no recording yet" for missing ones.
+
+## Order
+1. Session 1: Tatar tour-bus scene (12 kit takes) plus 3 new memory-stop lines. See session-01-script.md and session-01-manifest.json; run record_dialogue.bat.
+2. Session 2: the same scene in Bashkort.
+3. Then culture, tea, shop and practice intents; then Tagalog, Turkish and Russian.
