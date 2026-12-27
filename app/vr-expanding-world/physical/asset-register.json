@@ -1,0 +1,588 @@
+{
+  "license": "CC0 Poly Haven source assets; modifications described individually",
+  "assets": [
+    {
+      "id": "fine_grained_wood",
+      "kind": "material",
+      "source": "https://polyhaven.com/a/fine_grained_wood",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "files": [
+        {
+          "path": "materials/fine_grained_wood-color.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg",
+          "sourceMd5": "3db9decdde678e087e67ff99d30c0a73",
+          "sha256": "a8884ef8f67df6055249f4d0f559ca6af2b27cac23515dfe6085722e00a909dd",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/fine_grained_wood-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
+          "sourceMd5": "a9e33e87ea5c32945fc30553767b7046",
+          "sha256": "87420224c836dd074e91255659c5e1eb55681a0dc39a0e68bc6354366f5a1323",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/fine_grained_wood-rough.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_rough_1k.jpg",
+          "sourceMd5": "5e29204cca6747b5df219e9a7255540f",
+          "sha256": "5a1859dda5438d0bf1378e3315601781bc1247b780fbf56b84ef6a06ba5c022c",
+          "change": "resized to 512px and JPEG recompressed"
+        }
+      ]
+    },
+    {
+      "id": "painted_wooden_bench",
+      "kind": "model",
+      "source": "https://polyhaven.com/a/painted_wooden_bench",
+      "authors": {
+        "Kirill Sannikov": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFormat": "glTF 1K",
+      "sourceFiles": [
+        "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_diff_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_nor_gl_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_arm_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_bench/painted_wooden_bench.bin"
+      ],
+      "output": {
+        "id": "painted_wooden_bench",
+        "file": "models/painted_wooden_bench.glb",
+        "description": "Worn painted timber bench with realistic joints",
+        "source": "Poly Haven CC0",
+        "triangles": 630,
+        "trianglesBefore": 630,
+        "meters": {
+          "width": 1.68,
+          "depth": 0.7161,
+          "height": 1.2825
+        },
+        "bytes": 116512,
+        "radius": 0.9131,
+        "groundOffset": 0.0,
+        "sha256": "348b95cc323b5bb650de1d1a6d442563ded4354c72dd14f709b5636b60e91202",
+        "modifications": "Normalized physical size, decimated when needed, resized embedded textures"
+      }
+    },
+    {
+      "id": "street_lamp_01",
+      "kind": "model",
+      "source": "https://polyhaven.com/a/street_lamp_01",
+      "authors": {
+        "Josh Dean": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFormat": "glTF 1K",
+      "sourceFiles": [
+        "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_01/street_lamp_01_1k.gltf",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_01/street_lamp_01_arm_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_01/street_lamp_01_diff_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_01/street_lamp_01_nor_gl_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/street_lamp_01/street_lamp_01.bin"
+      ],
+      "output": {
+        "id": "street_lamp_01",
+        "file": "models/street_lamp_01.glb",
+        "description": "Weathered cast-iron lantern, glass panels, visible base and mounting detail",
+        "source": "Poly Haven CC0",
+        "triangles": 3000,
+        "trianglesBefore": 30610,
+        "meters": {
+          "width": 0.5555,
+          "depth": 0.3026,
+          "height": 3.05
+        },
+        "bytes": 380704,
+        "radius": 0.3163,
+        "groundOffset": -0.0,
+        "sha256": "1427c4261a5581c1ce0c88a90d03ac54bea4634b7dbd7aec2b275e5bb88b4fc5",
+        "modifications": "Normalized physical size, decimated when needed, resized embedded textures"
+      }
+    },
+    {
+      "id": "wooden_picnic_table",
+      "kind": "model",
+      "source": "https://polyhaven.com/a/wooden_picnic_table",
+      "authors": {
+        "Ulan Cabanilla": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFormat": "glTF 1K",
+      "sourceFiles": [
+        "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_picnic_table/wooden_picnic_table_1k.gltf",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_top_arm_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_top_nor_gl_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_picnic_table/wooden_picnic_table.bin",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_bottom_arm_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_top_diff_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_bottom_nor_gl_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_picnic_table/wooden_picnic_table_bottom_diff_1k.jpg"
+      ],
+      "output": {
+        "id": "wooden_picnic_table",
+        "file": "models/wooden_picnic_table.glb",
+        "description": "Weathered timber outdoor picnic seating",
+        "source": "Poly Haven CC0",
+        "triangles": 3199,
+        "trianglesBefore": 10210,
+        "meters": {
+          "width": 1.3347,
+          "depth": 1.8,
+          "height": 0.4443
+        },
+        "bytes": 288756,
+        "radius": 1.1204,
+        "groundOffset": 0.0,
+        "sha256": "5dab43f4221494f8819b6842c807b26cb9146f667b2fabc63ff6c3c78d32a9ff",
+        "modifications": "Normalized physical size, decimated when needed, resized embedded textures"
+      }
+    },
+    {
+      "id": "concrete_wall_009",
+      "kind": "material",
+      "source": "https://polyhaven.com/a/concrete_wall_009",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "files": [
+        {
+          "path": "materials/concrete_wall_009-color.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_009/concrete_wall_009_diff_1k.jpg",
+          "sourceMd5": "183930f83ca9b70797b1226833d64bf3",
+          "sha256": "9a20469d610870887350c0ce124c3d92609a20823d82bb6d4c313ec663c8f59d",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/concrete_wall_009-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_009/concrete_wall_009_nor_gl_1k.jpg",
+          "sourceMd5": "68c543079c71fd14e9f0b38b126eb116",
+          "sha256": "1549d613554f08dc60e471e1cc5168c2ab8f35ae594c96c458b46a46dba4207b",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/concrete_wall_009-rough.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_009/concrete_wall_009_rough_1k.jpg",
+          "sourceMd5": "4b5da97ce2a223738a67457ff9b75081",
+          "sha256": "fb9eddfd05013dd4f96b565b33f5a33eb003551692c8ce71e1709bd8a71e4419",
+          "change": "resized to 512px and JPEG recompressed"
+        }
+      ]
+    },
+    {
+      "id": "green_metal_rust",
+      "kind": "material",
+      "source": "https://polyhaven.com/a/green_metal_rust",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "files": [
+        {
+          "path": "materials/green_metal_rust-color.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_diff_1k.jpg",
+          "sourceMd5": "f69d8c507961f0629019652162090917",
+          "sha256": "e64275b7f0f893b2bedb3124aef378208e96c9b50fc4bf9a5c04d8a894473cc7",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/green_metal_rust-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_nor_gl_1k.jpg",
+          "sourceMd5": "a6cefc436aa41f73f15347dcf7a791d0",
+          "sha256": "2b1ac362b8822062959951f930c193b07b96a6c466e8173fc6b2ab0e24874d77",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/green_metal_rust-rough.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_rough_1k.jpg",
+          "sourceMd5": "22cb8ebbd84cd90667a2734114fc4732",
+          "sha256": "28f23d2b5fc88f4c2da8dbe1e22ff77d558065318d3e715746b6e1045971658d",
+          "change": "resized to 512px and JPEG recompressed"
+        }
+      ]
+    },
+    {
+      "id": "terracotta_floor_tiles",
+      "kind": "material",
+      "source": "https://polyhaven.com/a/terracotta_floor_tiles",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "files": [
+        {
+          "path": "materials/terracotta_floor_tiles-color.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terracotta_floor_tiles/terracotta_floor_tiles_diff_1k.jpg",
+          "sourceMd5": "06cc0f29e2a61115580fe147140c0201",
+          "sha256": "773bfca7ecf6ea166e5711cdb104ebd90dbf4957885862adc31d25608dd258f2",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/terracotta_floor_tiles-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terracotta_floor_tiles/terracotta_floor_tiles_nor_gl_1k.jpg",
+          "sourceMd5": "727399912c20adf49b87078c21af8071",
+          "sha256": "e576453ee2374ac816f2dd55b8d77a6b0777ccb886c14f6a6358c7cd4426073b",
+          "change": "resized to 512px and JPEG recompressed"
+        },
+        {
+          "path": "materials/terracotta_floor_tiles-rough.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terracotta_floor_tiles/terracotta_floor_tiles_rough_1k.jpg",
+          "sourceMd5": "029c0915fc7cc0e59a426cdbaeac81b3",
+          "sha256": "dac0b6f61562b99c6b79764da80a681e0036f6dfea16c87e006783455fe4a2c7",
+          "change": "resized to 512px and JPEG recompressed"
+        }
+      ]
+    },
+    {
+      "id": "bashkir_dress_display",
+      "kind": "original model",
+      "creator": "Memory Palace project — original teaching visualization",
+      "license": "User-created project asset",
+      "description": "Illustrative embroidered dress and coin bib display; not a surveyed historic object",
+      "output": {
+        "id": "bashkir_dress_display",
+        "file": "models/bashkir_dress_display.glb",
+        "description": "Illustrative embroidered dress and coin bib display; not a surveyed historic object",
+        "source": "original",
+        "triangles": 1928,
+        "trianglesBefore": 1928,
+        "meters": {
+          "width": 0.9553,
+          "depth": 0.7268,
+          "height": 1.42
+        },
+        "bytes": 78144,
+        "radius": 0.6002,
+        "groundOffset": 0.0,
+        "sha256": "048b95d47f8bc549b52a012fb4f86bb39a0e938baf89df3bcaf7d4036fd9fea8",
+        "modifications": "Original illustrative model"
+      }
+    },
+    {
+      "id": "tatar_tubeteyka_display",
+      "kind": "original model",
+      "creator": "Memory Palace project — original teaching visualization",
+      "license": "User-created project asset",
+      "description": "Illustrative embroidered velvet cap (tubeteyka), original motif",
+      "output": {
+        "id": "tatar_tubeteyka_display",
+        "file": "models/tatar_tubeteyka_display.glb",
+        "description": "Illustrative embroidered velvet cap (tubeteyka), original motif",
+        "source": "original",
+        "triangles": 2284,
+        "trianglesBefore": 2284,
+        "meters": {
+          "width": 0.285,
+          "depth": 0.285,
+          "height": 0.1759
+        },
+        "bytes": 72472,
+        "radius": 0.2015,
+        "groundOffset": 0.0,
+        "sha256": "03f87cff1d230bceffcec29baab0d06b1204db3954a52cdb1c6cb549e7028bbd",
+        "modifications": "Original illustrative model"
+      }
+    },
+    {
+      "id": "pina_textile_display",
+      "kind": "original model",
+      "creator": "Memory Palace project — original teaching visualization",
+      "license": "User-created project asset",
+      "description": "Ivory formal-shirt teaching display inspired by Philippine piña weaving; not an artifact replica",
+      "output": {
+        "id": "pina_textile_display",
+        "file": "models/pina_textile_display.glb",
+        "description": "Ivory formal-shirt teaching display inspired by Philippine piña weaving; not an artifact replica",
+        "source": "original",
+        "triangles": 1472,
+        "trianglesBefore": 1472,
+        "meters": {
+          "width": 1.0213,
+          "depth": 0.5227,
+          "height": 1.46
+        },
+        "bytes": 89868,
+        "radius": 0.5736,
+        "groundOffset": 0.0,
+        "sha256": "672b5a71a80aa30cceff4216b92063e0051f31a2d6477b71926a4bcb5acf4e43",
+        "modifications": "Original illustrative model"
+      }
+    },
+    {
+      "id": "honey_jar_display",
+      "kind": "original model",
+      "creator": "Memory Palace project — original teaching visualization",
+      "license": "User-created project asset",
+      "description": "Forest honey teaching jar and honeycomb cells",
+      "output": {
+        "id": "honey_jar_display",
+        "file": "models/honey_jar_display.glb",
+        "description": "Forest honey teaching jar and honeycomb cells",
+        "source": "original",
+        "triangles": 900,
+        "trianglesBefore": 900,
+        "meters": {
+          "width": 0.31,
+          "depth": 0.1955,
+          "height": 0.2368
+        },
+        "bytes": 37588,
+        "radius": 0.1833,
+        "groundOffset": 0.0,
+        "sha256": "2b348d140b61e79defb133f9e97c13c53c522af5d888215efb6f0233c2b32ab7",
+        "modifications": "Original illustrative model"
+      }
+    },
+    {
+      "id": "chakchak_display",
+      "kind": "original model",
+      "creator": "Memory Palace project — original teaching visualization",
+      "license": "User-created project asset",
+      "description": "Illustrative plate of fried honey-dough pieces, chak-chak",
+      "output": {
+        "id": "chakchak_display",
+        "file": "models/chakchak_display.glb",
+        "description": "Illustrative plate of fried honey-dough pieces, chak-chak",
+        "source": "original",
+        "triangles": 2044,
+        "trianglesBefore": 2044,
+        "meters": {
+          "width": 0.31,
+          "depth": 0.31,
+          "height": 0.0877
+        },
+        "bytes": 72736,
+        "radius": 0.2192,
+        "groundOffset": 0.0,
+        "sha256": "610b3768fb03cb6c18e47dac87019005d98314ffda2367e95186b9913c1d8e30",
+        "modifications": "Original illustrative model"
+      }
+    },
+    {
+      "id": "rice_basket_display",
+      "kind": "original model",
+      "creator": "Memory Palace project — original teaching visualization",
+      "license": "User-created project asset",
+      "description": "Illustrative woven rice basket, not a replica of a specific community design",
+      "output": {
+        "id": "rice_basket_display",
+        "file": "models/rice_basket_display.glb",
+        "description": "Illustrative woven rice basket, not a replica of a specific community design",
+        "source": "original",
+        "triangles": 3006,
+        "trianglesBefore": 3432,
+        "meters": {
+          "width": 0.26,
+          "depth": 0.26,
+          "height": 0.1628
+        },
+        "bytes": 104824,
+        "radius": 0.1838,
+        "groundOffset": 0.0,
+        "sha256": "0f5874559061ffa3cbd1e0838943a2884c5f995f36cfca8bdfa206df51c774a5",
+        "modifications": "Original illustrative model"
+      }
+    },
+    {
+      "id": "tatar_kalfak_display",
+      "kind": "model",
+      "source": "Original illustrative cultural teaching model",
+      "license": "Original project asset",
+      "output": {
+        "id": "tatar_kalfak_display",
+        "file": "models/tatar_kalfak_display.glb",
+        "description": "Original burgundy velvet kalfak with gold floral embroidery, pearl-like beads and tassel",
+        "source": "original",
+        "triangles": 3983,
+        "trianglesBefore": 5152,
+        "meters": {
+          "width": 0.31,
+          "depth": 0.1865,
+          "height": 0.1925
+        },
+        "bytes": 125036,
+        "radius": 0.1809,
+        "groundOffset": -0.0
+      },
+      "sha256": "47006f772ce3c53e4026d450dd2e309358b86e439a0234722996272d095b39f7"
+    },
+    {
+      "id": "tatar_townswoman_display",
+      "kind": "model",
+      "source": "Original illustrative cultural teaching model",
+      "license": "Original project asset",
+      "output": {
+        "id": "tatar_townswoman_display",
+        "file": "models/tatar_townswoman_display.glb",
+        "description": "Original museum display inspired by historical Tatar townswomen’s long dresses and embroidered clothing",
+        "source": "original",
+        "triangles": 4552,
+        "trianglesBefore": 6056,
+        "meters": {
+          "width": 0.8841,
+          "depth": 0.6679,
+          "height": 1.48
+        },
+        "bytes": 132060,
+        "radius": 0.554,
+        "groundOffset": 0.0
+      },
+      "sha256": "8f612d629cb4bc838182b4bea8b5eb02397624335eb7e0d9e16d8c09240e94c9"
+    },
+    {
+      "id": "bashkir_quray",
+      "kind": "model",
+      "source": "Original cultural teaching asset",
+      "license": "Original project asset",
+      "output": {
+        "id": "bashkir_quray",
+        "file": "models/bashkir_quray.glb",
+        "description": "Hollow end-blown reed flute with four front and one rear finger openings",
+        "source": "original",
+        "triangles": 1396,
+        "trianglesBefore": 1396,
+        "meters": {
+          "width": 0.2722,
+          "depth": 0.0244,
+          "height": 0.6942
+        },
+        "bytes": 41652,
+        "radius": 0.1367,
+        "groundOffset": 0.00011,
+        "inspection": "handheld"
+      },
+      "sha256": "815798a1c217956b3aaa6a10719ae3114fa7ed35cb7963b7cc12baa17938f75d"
+    },
+    {
+      "id": "bashkir_selter",
+      "kind": "model",
+      "source": "Original cultural teaching asset",
+      "license": "Original project asset",
+      "output": {
+        "id": "bashkir_selter",
+        "file": "models/bashkir_selter.glb",
+        "description": "Original beaded textile breast ornament with silver-tone coins, open mesh and fringe",
+        "source": "original",
+        "triangles": 6838,
+        "trianglesBefore": 9272,
+        "meters": {
+          "width": 0.3707,
+          "depth": 0.0888,
+          "height": 0.55
+        },
+        "bytes": 248752,
+        "radius": 0.1906,
+        "groundOffset": -0.0,
+        "inspection": "handheld"
+      },
+      "sha256": "2e862c1037cc688d1f0e708f341d748b63af633a334610bf1783491dd0afd98a"
+    },
+    {
+      "id": "kazan_samovar",
+      "kind": "model",
+      "source": "Original cultural teaching asset",
+      "license": "Original project asset",
+      "output": {
+        "id": "kazan_samovar",
+        "file": "models/kazan_samovar.glb",
+        "description": "Original turned-brass household samovar with wooden handles and tap",
+        "source": "original",
+        "triangles": 3238,
+        "trianglesBefore": 4392,
+        "meters": {
+          "width": 0.4011,
+          "depth": 0.3515,
+          "height": 0.44
+        },
+        "bytes": 91912,
+        "radius": 0.2667,
+        "groundOffset": 0.0,
+        "inspection": "inspection"
+      },
+      "sha256": "8135644d62a67b11b41670a59af124f6195b6c1eb2c30023e5b8e5f222857a4a"
+    },
+    {
+      "id": "tatar_chitek",
+      "kind": "model",
+      "source": "Original cultural teaching asset",
+      "license": "Original project asset",
+      "output": {
+        "id": "tatar_chitek",
+        "file": "models/tatar_chitek.glb",
+        "description": "Pair of original stylized soft leather mosaic boots with contrast inlays and decorative stitching",
+        "source": "original",
+        "triangles": 3628,
+        "trianglesBefore": 4640,
+        "meters": {
+          "width": 0.288,
+          "depth": 0.288,
+          "height": 0.38
+        },
+        "bytes": 100792,
+        "radius": 0.2036,
+        "groundOffset": 0.0,
+        "inspection": "handheld"
+      },
+      "sha256": "45b65027d6c2dee29b1971694056f3b8cc46a487bf810c6c632f13b7ce671c3d"
+    },
+    {
+      "id": "mindanao_kulintang",
+      "kind": "model",
+      "source": "Original cultural teaching asset",
+      "license": "Original project asset",
+      "output": {
+        "id": "mindanao_kulintang",
+        "file": "models/mindanao_kulintang.glb",
+        "description": "Original teaching model of an eight-gong kulintang rack, with individually modeled gongs and beaters",
+        "source": "original",
+        "triangles": 4482,
+        "trianglesBefore": 4672,
+        "meters": {
+          "width": 1.38,
+          "depth": 0.4013,
+          "height": 0.4532
+        },
+        "bytes": 130600,
+        "radius": 0.7186,
+        "groundOffset": -0.0,
+        "inspection": "inspection"
+      },
+      "sha256": "7862e032f9969bc6f5ba1d60ec8fbb1a72a859bd81d864b4bd7ea9993e7263b2"
+    },
+    {
+      "id": "philippine_banig",
+      "kind": "model",
+      "source": "Original cultural teaching asset",
+      "license": "Original project asset",
+      "output": {
+        "id": "philippine_banig",
+        "file": "models/philippine_banig.glb",
+        "description": "Original teaching sample of woven mat with contrasting dyed strands; not a replica of an ethnic motif",
+        "source": "original",
+        "triangles": 4532,
+        "trianglesBefore": 16244,
+        "meters": {
+          "width": 0.6,
+          "depth": 0.4711,
+          "height": 0.0239
+        },
+        "bytes": 139972,
+        "radius": 0.3814,
+        "groundOffset": 0.0,
+        "inspection": "handheld"
+      },
+      "sha256": "fae46da32edd07395f5867d8c6866c67d44227308a484274035fc783630d3b06"
+    }
+  ]
+}

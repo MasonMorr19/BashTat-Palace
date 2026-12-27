@@ -1,0 +1,397 @@
+{
+  "materials": [
+    {
+      "name": "worn_asphalt",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 524908,
+          "sha256": "2d9d7b3e2d507473fc59af6fc8818cf242ed196d96a004a338a878fe110d01b0"
+        },
+        "normal.png": {
+          "bytes": 374495,
+          "sha256": "f86224339e464634f64f25c82a5f55e3638618a5825ac3ff3db683b173023f43"
+        },
+        "roughness.png": {
+          "bytes": 69636,
+          "sha256": "b6a6a43a9684afe29803879483ef0860dc6b3513aeb293c92819f432ee9dfdfe"
+        },
+        "albedo.jpg": {
+          "bytes": 54008,
+          "sha256": "7c950ec8ced37d69e18edac0533ecf94b058e9d7614399d60b7d5930cb61e615"
+        }
+      }
+    },
+    {
+      "name": "asphalt_01",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 501975,
+          "sha256": "39b888f5abb0b3b0e4912ab798d85ebbebf06c45fd60746f3afbe732e17d2ca0"
+        },
+        "normal.png": {
+          "bytes": 252941,
+          "sha256": "1e89c85963f3841e7eef079ba937454d6a1c68eb4ad04dbc44b888e9bb539048"
+        },
+        "roughness.png": {
+          "bytes": 20167,
+          "sha256": "e2cb6ed68628666afc1c1fec7396dfbcd8e5a6e52dfd227d9aaf3c3890cf58ff"
+        },
+        "albedo.jpg": {
+          "bytes": 30928,
+          "sha256": "d9fae0f067f2159b4aa373b785184ecd4c2ea3a456dc65a7e5ad547163486438"
+        }
+      }
+    },
+    {
+      "name": "square_cobblestone",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 524908,
+          "sha256": "63b78f26addb4d150e5b4da15899d09a177f65f3a2fd835667efa37374a38860"
+        },
+        "normal.png": {
+          "bytes": 308568,
+          "sha256": "2548f98f1e8467ab2f524b6eae61e3c16160505425b92c382ec54d766ea772f4"
+        },
+        "roughness.png": {
+          "bytes": 19872,
+          "sha256": "fcc5ced15d4ab09e1fb2e8f01672405ed42195fb99356b107e5ac21a42d934a9"
+        },
+        "albedo.jpg": {
+          "bytes": 49222,
+          "sha256": "7e8f736d7b4f9ff9e6530b93b50683bf89211c4bdf15ebc6998a5d2ec12d45db"
+        }
+      }
+    },
+    {
+      "name": "cobblestone_square",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 491761,
+          "sha256": "0d2ec041c0b441a4fa8cf6fcdc5ecf550641daa6254737a04df5ac5654ee28b9"
+        },
+        "normal.png": {
+          "bytes": 389398,
+          "sha256": "5043e73e6c0c8121e59aaea208dbd833efe53bcac7441dccc2b6ad9a0aaaef4d"
+        },
+        "roughness.png": {
+          "bytes": 152238,
+          "sha256": "e002bcbaa876b6ff49f29e7d1d90a873f42f6dfe326bb2210af2622ba717ff17"
+        },
+        "albedo.jpg": {
+          "bytes": 79839,
+          "sha256": "d90b13d0375c4a834f0cc19681204520d6f290ac619e88848cadb6f2228331bc"
+        }
+      }
+    },
+    {
+      "name": "white_stucco",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 410618,
+          "sha256": "e19c45b7af3463d4dc1da714dc6a9192036ff394be712d26efd3c812bb8e371b"
+        },
+        "normal.png": {
+          "bytes": 202524,
+          "sha256": "b01eb22efc4145a2085bf6464f8ea6ca0f48ef3256f547b35397274d6d403e3d"
+        },
+        "roughness.png": {
+          "bytes": 69282,
+          "sha256": "a106a605b55e8ddcfe51bc76bca0f548ef0cb05866d8e1db4d15de65c41a9c05"
+        },
+        "albedo.jpg": {
+          "bytes": 50543,
+          "sha256": "0fdfc34b3c00c1c00174580d96c52ccd51896a7702ac8aca91fb8563e8787017"
+        }
+      }
+    },
+    {
+      "name": "old_stone_wall",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 492066,
+          "sha256": "beb85fa3c859e49250348e6ea0e551b8e3ac1a24b9f81313ea1f85ac58a29b7c"
+        },
+        "normal.png": {
+          "bytes": 374982,
+          "sha256": "0486da9fb0a40c8fd11be0809ea03328aefe1c833832fcb515ce44623fc5979f"
+        },
+        "roughness.png": {
+          "bytes": 49537,
+          "sha256": "a4ecd5dcdde0e0a0bf1951c0b61082b0b532356bc5a2e30f320e744971934b36"
+        },
+        "albedo.jpg": {
+          "bytes": 76713,
+          "sha256": "9ed64b661f76070893611845456538fc0bef662defb9d7329b19406c37f0016e"
+        }
+      }
+    },
+    {
+      "name": "grass_ground",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 514180,
+          "sha256": "280e3a2f57693aadcda06d27fe532fea3c7953e503179a069b16c798e6fdc108"
+        },
+        "normal.png": {
+          "bytes": 401145,
+          "sha256": "6c8a2b5040b377eff189c695bbe1207e5e8dcd4464bd5a4bd4c52db0755a6c7c"
+        },
+        "roughness.png": {
+          "bytes": 68545,
+          "sha256": "f120e06fdf4287a234aaa555421876721a4262e53e499871cea42af620cb33ad"
+        },
+        "albedo.jpg": {
+          "bytes": 123260,
+          "sha256": "830127893f7d28dac1d72ec3acdb93008d47ce45d923cd78b6a0cee50b8b923e"
+        }
+      }
+    },
+    {
+      "name": "pine_bark",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 476028,
+          "sha256": "29143fe9d07cd4ebfcd74a4effd07bb5c745f7e429fc4fbe91af8f902419003e"
+        },
+        "normal.png": {
+          "bytes": 431820,
+          "sha256": "c48f20a4be6c78bfd7ed9851db938538bf9e801035c9e92c7c878376fc8f7399"
+        },
+        "roughness.png": {
+          "bytes": 91016,
+          "sha256": "1937033ffe6574a6234f7406c9f964e02d97af41f4f9fd4434f016ccea3b369c"
+        },
+        "albedo.jpg": {
+          "bytes": 102234,
+          "sha256": "3339bd609be6a20000563a7d58c1252d2ec5ff285b275b301100ace3a74b4af5"
+        }
+      }
+    },
+    {
+      "name": "forest_floor",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 496470,
+          "sha256": "357839767e9f9ecd29d874af43e861f2dcdc7f55873aeb213b7c44d9b5736102"
+        },
+        "normal.png": {
+          "bytes": 468825,
+          "sha256": "0fc870ab6e9660ac8eec3070e98bd9ad9d8f6b821322b5313b5bfe47131f7a5c"
+        },
+        "roughness.png": {
+          "bytes": 114492,
+          "sha256": "252d22325ef215f9d7b2298ef5e7c285a4c1c12ff558cd76cb6eb4977d0dfafb"
+        },
+        "albedo.jpg": {
+          "bytes": 208254,
+          "sha256": "ed46161291757ecc32b4bceca90131542821827835ac54c45fa0e219176abea8"
+        }
+      }
+    },
+    {
+      "name": "red_plaster_weathered",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 480271,
+          "sha256": "819df54615e2a179db9cffd335cac3d316b1b532e1012f0280e3eebee47baf36"
+        },
+        "normal.png": {
+          "bytes": 204568,
+          "sha256": "efbca7f07e65ef7eff0a5c9382b2e7513bc4d70e094321f2e526425b6e89a260"
+        },
+        "roughness.png": {
+          "bytes": 117106,
+          "sha256": "7d58f2c486a0e8dbb62da9ae74a6acb008ec4c87ec7520c009ed2d069db3b595"
+        },
+        "albedo.jpg": {
+          "bytes": 44959,
+          "sha256": "5c0529f5bb2cb7e56827b15f78d3412ca3aab515182cec7d55498e74ebc9579a"
+        }
+      }
+    },
+    {
+      "name": "twill",
+      "resolution": 256,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 130735,
+          "sha256": "60017ee9c8e3d2eb4fc6acf2fed7656e7c9be50a698ce1dc4fb18ab746c25f67"
+        },
+        "normal.png": {
+          "bytes": 155085,
+          "sha256": "6997132d243908b2f5323ea816089a312ad55e74c4bcfcdc647f54238a3574e3"
+        },
+        "roughness.png": {
+          "bytes": 5228,
+          "sha256": "b6b5a40025e74c20ab670a07a5d3ebf979d0c9024c4594dc862653cdfb27cab9"
+        },
+        "albedo.jpg": {
+          "bytes": 36672,
+          "sha256": "3820e84a4379d4540a6cbb51065b6f84bf2928802b85626950a2c11032a45c75"
+        }
+      }
+    },
+    {
+      "name": "herringbone",
+      "resolution": 256,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 130171,
+          "sha256": "c9253cc18e122743fa7f46e561ec9d390a9a4f0837070085bd21300f1d603a58"
+        },
+        "normal.png": {
+          "bytes": 152719,
+          "sha256": "a7faff3a49300a549f6b6a93243e881948c194d0bf2337ca9fdcd1e0bcd09ed9"
+        },
+        "roughness.png": {
+          "bytes": 6045,
+          "sha256": "1d2c31869d5f0f758b1b67f5f4c3224a075c73fb4005f97d4b1d487db87c731c"
+        },
+        "albedo.jpg": {
+          "bytes": 30938,
+          "sha256": "e6d1afc6f360e0e3681ef8c87c63eed8c34905ff349b9b3e5e3eaab8d888db82"
+        }
+      }
+    },
+    {
+      "name": "tarred_gravel",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 489817,
+          "sha256": "9c2759cebae057df2fd5c12574fc2cea8fdb4018d88343c63034cf3a0d1ed5df"
+        },
+        "normal.png": {
+          "bytes": 201957,
+          "sha256": "c9cd666183f4d701bc7e0a5b7da1f0d43e9a5927c63b03e3821d4099e729ab10"
+        },
+        "roughness.png": {
+          "bytes": 61342,
+          "sha256": "6eafe064b5368f0d984fa8b3ea510508719f5ed59763c934cd70bdecaaf7f802"
+        },
+        "albedo.jpg": {
+          "bytes": 24765,
+          "sha256": "36a6986c6db661e918aef31c05085e2654485089271b2c0c0d37371dfc9d3398"
+        }
+      }
+    },
+    {
+      "name": "road_damaged",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 484113,
+          "sha256": "830c254590017811b2beec695c8ad1545be4cdb9b92f629dfda907b2932661db"
+        },
+        "normal.png": {
+          "bytes": 280446,
+          "sha256": "bbbc6b8ff1451acba4b8f86a818b7102eaac1e8811fc32634c0df96ea43eef7f"
+        },
+        "roughness.png": {
+          "bytes": 113177,
+          "sha256": "a412bce13c5997559da78efe34054ac19d56cc3df087be2185d2973a496fe8e5"
+        },
+        "albedo.jpg": {
+          "bytes": 56914,
+          "sha256": "019d0f3ff133313440c5f2e41699581d92f21e13626b6161b6e5b7501d1b24de"
+        }
+      }
+    },
+    {
+      "name": "worn_cracked_plaster",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 503274,
+          "sha256": "20d67f4d6c409ab5499955183230a04779a4d9c05da97253feb25b7499ec7195"
+        },
+        "normal.png": {
+          "bytes": 223091,
+          "sha256": "d96ccddba961756cf05419c9686bc4bd69bd306fe9bd5448f06b574293d4432d"
+        },
+        "roughness.png": {
+          "bytes": 109595,
+          "sha256": "4529641e076ceebc01a2a0aab21b0a7a6ffd3709f08586d6c5e1f3289efecbb7"
+        },
+        "albedo.jpg": {
+          "bytes": 66254,
+          "sha256": "3c6f398202cf2018749eb5ffb74397ebb4e3889edeba021c77ca5bcb6f118e87"
+        }
+      }
+    },
+    {
+      "name": "grass_path_2",
+      "resolution": 512,
+      "source": "MapSynth 0.1.0 provided archive, SHA256 2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+      "maps": {
+        "height.png": {
+          "bytes": 488535,
+          "sha256": "6447ac891b12859e2cdfdaf4c205fe0a62b4a41f6fede4d7aee58803b1e47038"
+        },
+        "normal.png": {
+          "bytes": 491294,
+          "sha256": "bf4c0d20e84a5a95f60368e73fab905cfead6991605d0b690e96bddc7b4eb643"
+        },
+        "roughness.png": {
+          "bytes": 72687,
+          "sha256": "03897991607e2aae5f263f5d80a4c444818b47e228acdfbd66a2d754e96cf774"
+        },
+        "albedo.jpg": {
+          "bytes": 129224,
+          "sha256": "84ffb7d239dfa364059822a345468196bdac3e2692dda19a6d27e0b46fc25902"
+        }
+      }
+    },
+    {
+      "name": "cloth_neutral",
+      "resolution": 256,
+      "source": "MapSynth herringbone output, luminance adjusted for clothing tint; exact normal and roughness",
+      "maps": {
+        "normal.png": {
+          "bytes": 152719,
+          "sha256": "a7faff3a49300a549f6b6a93243e881948c194d0bf2337ca9fdcd1e0bcd09ed9"
+        },
+        "roughness.png": {
+          "bytes": 6045,
+          "sha256": "1d2c31869d5f0f758b1b67f5f4c3224a075c73fb4005f97d4b1d487db87c731c"
+        },
+        "albedo.jpg": {
+          "bytes": 22641,
+          "sha256": "a09089a94ff1207c4d9e4b169db5ad5bce6319dd0cc7af9ebb59d2062231aa49"
+        }
+      }
+    }
+  ],
+  "generator_version": "0.1.0",
+  "toolchain": "rustc 1.95.0 locked release build; CPU-only",
+  "source": "Mason-provided Mapsynth-main.zip",
+  "upstream": "https://github.com/xirtus/mapsynth",
+  "license": "MPL-2.0 upstream source; preserve license and source archive",
+  "runtime_note": "Load albedo sRGB, normals and roughness linear, repeat wrapping. Height retained for later baking only; no live geometry displacement."
+}

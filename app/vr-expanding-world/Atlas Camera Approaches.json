@@ -1,0 +1,258 @@
+[
+  {
+    "district": "ufa-two-fountains",
+    "perch": "Ufa Art Gallery",
+    "old": [
+      -46.98,
+      35.51
+    ],
+    "new": [
+      -26.75,
+      6.51
+    ],
+    "view": 20.4,
+    "cameraClearance": 20.4,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "ufa-museum",
+    "perch": "National Museum of Bashkortostan",
+    "old": [
+      -5.27,
+      50.24
+    ],
+    "new": [
+      29.44,
+      23.34
+    ],
+    "view": 32.4,
+    "cameraClearance": 26.3,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "kazan-kremlin",
+    "perch": "Kul Sharif Mosque",
+    "old": [
+      -11.02,
+      -32.53
+    ],
+    "new": [
+      -27.06,
+      -38.44
+    ],
+    "view": 37.3,
+    "cameraClearance": 15.8,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "kazan-kremlin",
+    "perch": "Söyembikä Tower",
+    "old": [
+      6.5,
+      -262.87
+    ],
+    "new": [
+      1.89,
+      -247.79
+    ],
+    "view": 20,
+    "cameraClearance": 18.1,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "kazan-kremlin",
+    "perch": "Bauman Street study point",
+    "old": [
+      5.81,
+      90.21
+    ],
+    "new": [
+      10.7,
+      79.26
+    ],
+    "view": 14.7,
+    "cameraClearance": 14.7,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "pasig-malinao",
+    "perch": "Pasig Cathedral complex",
+    "old": [
+      -243.94,
+      17.41
+    ],
+    "new": [
+      -242.37,
+      11.96
+    ],
+    "view": 23.7,
+    "cameraClearance": 23.7,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "pasig-malinao",
+    "perch": "Pasig City Library",
+    "old": [
+      -227.44,
+      -56.44
+    ],
+    "new": [
+      -238.25,
+      -58.28
+    ],
+    "view": 15.3,
+    "cameraClearance": 15.3,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "pasig-river",
+    "perch": "Pasig river study point",
+    "old": [
+      -21.73,
+      188.38
+    ],
+    "new": [
+      -17.2,
+      188.91
+    ],
+    "view": 34.6,
+    "cameraClearance": 34.6,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "bulacan-malolos",
+    "perch": "Barasoain Church",
+    "old": [
+      26.56,
+      -237.68
+    ],
+    "new": [
+      12.2,
+      -260.73
+    ],
+    "view": 33.8,
+    "cameraClearance": 16.1,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "bulacan-malolos",
+    "perch": "Malolos Cathedral",
+    "old": [
+      -86.75,
+      208.9
+    ],
+    "new": [
+      -100.98,
+      190.66
+    ],
+    "view": 38,
+    "cameraClearance": 15.4,
+    "sightline": 13,
+    "safe": true
+  },
+  {
+    "district": "istanbul-sultanahmet",
+    "perch": "Ayasofya / Hagia Sophia",
+    "old": [
+      79.93,
+      9.73
+    ],
+    "new": [
+      -51.61,
+      -46.69
+    ],
+    "view": 57.8,
+    "cameraClearance": 16.5,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "istanbul-sultanahmet",
+    "perch": "Sultanahmet Meydanı",
+    "old": [
+      -261.44,
+      162.62
+    ],
+    "new": [
+      -255.32,
+      177.4
+    ],
+    "view": 16,
+    "cameraClearance": 16,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "istanbul-sultanahmet",
+    "perch": "Alman Çeşmesi",
+    "old": [
+      -262.83,
+      154.19
+    ],
+    "new": [
+      -246.38,
+      154.25
+    ],
+    "view": 20,
+    "cameraClearance": 19.5,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "istanbul-galata-spice",
+    "perch": "Galata Köprüsü / bridge approach",
+    "old": [
+      77.41,
+      -112.34
+    ],
+    "new": [
+      73.41,
+      -98.56
+    ],
+    "view": 14.9,
+    "cameraClearance": 14.9,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "istanbul-galata-spice",
+    "perch": "Mısır Çarşısı / Spice Bazaar",
+    "old": [
+      8.28,
+      104.79
+    ],
+    "new": [
+      29.17,
+      95.29
+    ],
+    "view": 35.3,
+    "cameraClearance": 20.1,
+    "sightline": 14.5,
+    "safe": true
+  },
+  {
+    "district": "istanbul-galata-spice",
+    "perch": "Eminönü ferry terminal",
+    "old": [
+      159.87,
+      -110.76
+    ],
+    "new": [
+      159.18,
+      -79.43
+    ],
+    "view": 26.8,
+    "cameraClearance": 21,
+    "sightline": 14.5,
+    "safe": true
+  }
+]

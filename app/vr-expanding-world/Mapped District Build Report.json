@@ -1,0 +1,178 @@
+[
+  {
+    "id": "ufa-two-fountains",
+    "buildings": 94,
+    "namedStreets": 6,
+    "roadM2": 35175.2,
+    "sidewalkM2": 25243.0,
+    "overlapM2": 0.0,
+    "waterM2": 0.0,
+    "heightMapped": 57,
+    "perches": [
+      {
+        "name": "Ufa Art Gallery",
+        "offset": 15.2,
+        "osmId": 2324541425
+      }
+    ]
+  },
+  {
+    "id": "ufa-museum",
+    "buildings": 56,
+    "namedStreets": 6,
+    "roadM2": 29671.6,
+    "sidewalkM2": 18008.8,
+    "overlapM2": 0.0,
+    "waterM2": 309.2,
+    "heightMapped": 24,
+    "perches": [
+      {
+        "name": "National Museum of Bashkortostan",
+        "offset": 0.5,
+        "osmId": 95783255
+      }
+    ]
+  },
+  {
+    "id": "kazan-kremlin",
+    "buildings": 30,
+    "namedStreets": 12,
+    "roadM2": 36743.2,
+    "sidewalkM2": 21933.1,
+    "overlapM2": 0.0,
+    "waterM2": 241.5,
+    "heightMapped": 21,
+    "perches": [
+      {
+        "name": "Kul Sharif Mosque",
+        "offset": 0.5,
+        "osmId": 230132591
+      },
+      {
+        "name": "Söyembikä Tower",
+        "offset": 4.6,
+        "osmId": 228963085
+      },
+      {
+        "name": "Bauman Street study point",
+        "offset": 3.2,
+        "osmId": null
+      }
+    ]
+  },
+  {
+    "id": "pasig-malinao",
+    "buildings": 813,
+    "namedStreets": 10,
+    "roadM2": 28274.8,
+    "sidewalkM2": 19236.1,
+    "overlapM2": 0.0,
+    "waterM2": 0.0,
+    "heightMapped": 0,
+    "perches": [
+      {
+        "name": "Pasig Cathedral complex",
+        "offset": 22.8,
+        "osmId": 940928551
+      },
+      {
+        "name": "Pasig City Library",
+        "offset": 8.6,
+        "osmId": 6503606163
+      }
+    ]
+  },
+  {
+    "id": "pasig-river",
+    "buildings": 1232,
+    "namedStreets": 16,
+    "roadM2": 24723.2,
+    "sidewalkM2": 15112.4,
+    "overlapM2": 0.0,
+    "waterM2": 3703.8,
+    "heightMapped": 2,
+    "perches": [
+      {
+        "name": "Pasig river study point",
+        "offset": 34.1,
+        "osmId": null
+      }
+    ]
+  },
+  {
+    "id": "bulacan-malolos",
+    "buildings": 372,
+    "namedStreets": 23,
+    "roadM2": 33802.4,
+    "sidewalkM2": 19107.7,
+    "overlapM2": 0.0,
+    "waterM2": 5583.5,
+    "heightMapped": 15,
+    "perches": [
+      {
+        "name": "Barasoain Church",
+        "offset": 0.5,
+        "osmId": 47686973
+      },
+      {
+        "name": "Malolos Cathedral",
+        "offset": 0.5,
+        "osmId": 112101111
+      }
+    ]
+  },
+  {
+    "id": "istanbul-sultanahmet",
+    "buildings": 259,
+    "namedStreets": 18,
+    "roadM2": 10866.9,
+    "sidewalkM2": 6284.0,
+    "overlapM2": 0.0,
+    "waterM2": 527.1,
+    "heightMapped": 19,
+    "perches": [
+      {
+        "name": "Ayasofya / Hagia Sophia",
+        "offset": 0.5,
+        "osmId": 109862851
+      },
+      {
+        "name": "Sultanahmet Meydanı",
+        "offset": 0.0,
+        "osmId": 25512790
+      },
+      {
+        "name": "Alman Çeşmesi",
+        "offset": 3.6,
+        "osmId": 109874498
+      }
+    ]
+  },
+  {
+    "id": "istanbul-galata-spice",
+    "buildings": 333,
+    "namedStreets": 16,
+    "roadM2": 24578.2,
+    "sidewalkM2": 7149.0,
+    "overlapM2": 0.0,
+    "waterM2": 48210.4,
+    "heightMapped": 2,
+    "perches": [
+      {
+        "name": "Galata Köprüsü / bridge approach",
+        "offset": 4.9,
+        "osmId": 4885624
+      },
+      {
+        "name": "Mısır Çarşısı / Spice Bazaar",
+        "offset": 0.5,
+        "osmId": 24234971
+      },
+      {
+        "name": "Eminönü ferry terminal",
+        "offset": 7.8,
+        "osmId": 194486640
+      }
+    ]
+  }
+]

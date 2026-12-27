@@ -1,0 +1,8 @@
+speech/
+dialogue/
+music/
+sound/tour/
+*.wav
+*.mp3
+.env*
+__pycache__/
