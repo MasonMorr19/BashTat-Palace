@@ -2,8 +2,8 @@
   "about": "The Peace Gate: one word for peace in each Mind, each built (or not) from a word for calm. Hand-kept; every row has two sources. The Tagalog door links to the sister palace Diwa ng Tahanan.",
   "doors": [
     {"palace": "", "lang": "Tagalog", "w": "kapayapaan", "root": "payapa", "affix": "ka- … -an", "rootmean": "calm, peaceful",
-     "ex": "Nais nating lahat ang kapayapaan.", "en": "We all wished for peace.",
-     "src": "Wiktionary kapayapaan (ka- + payapa + -an; cites KWF Diksiyonaryo) · Tatoeba 1659654"},
+     "ex": "Nais nating lahat ang kapayapaan.", "en": "We all want peace.",
+     "src": "Wiktionary kapayapaan (ka- + payapa + -an; cites KWF Diksiyonaryo) · Tatoeba 1659654 (its English says \"wished\", but nais has no tense: \"want\")"},
     {"palace": "tatar", "lang": "Tatar", "w": "тынычлык", "root": "тыныч", "affix": "-лык", "rootmean": "calm, quiet (Син бик тыныч. You're very calm.)",
      "ex": "Һәркем тотрыклы тынычлык тели.", "en": "Everyone wants a sustainable peace.",
      "src": "Tatoeba 14144654 and 13302835 · Apertium Tatar–Bashkir dictionary (тынычлык = тыныслыҡ)"},
