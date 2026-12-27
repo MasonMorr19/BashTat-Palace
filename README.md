@@ -103,6 +103,7 @@ BashTat-Palace/
 │   └── russian/               the shared walks: words.tsv, perches.json, source notes, clips in audio_rus
 ├── app/                       the Streamlit app and the data every version reads
 │   ├── app.py, modules/       the Streamlit rooms
+│   ├── vr-soundscape/         the VR preview for Quest: walk-in rooms whose words speak (see its README)
 │   └── data/
 │       ├── bashkir/ tatar/ turkish/ russian/   words, loci, Perches, dictionary, sentences (mostly generated)
 │       ├── shared/            Peace Gate, Peace atlas, word endings, practice lists, the mind map plan
