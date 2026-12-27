@@ -9,6 +9,8 @@
 
 Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tahanan), the Tagalog Mind.
 
+**Explore the 3D world:** [Memory Palace VR (V58)](#3d-memory-palace-vr) is a self-contained browser/WebXR app included in this repository. Walk the cities, tour the cultural halls and practice languages in a shared world.
+
 **The colour key.** Turkic verbs are built from pieces, and the Tatar Verb Lab colours every piece by its job. One raw word becomes a small sentence:
 
 | Raw | Coloured | Read it |
@@ -20,6 +22,8 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 ---
 
 ## Contents
+
+- [3D Memory Palace VR](#3d-memory-palace-vr)
 
 1. [At a glance](#at-a-glance)
 2. [The idea](#the-idea)
@@ -46,6 +50,44 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 20. [What is not certain yet](#what-is-not-certain-yet)
 21. [Roadmap](#roadmap)
 22. [Glossary](#glossary)
+
+---
+
+## 3D Memory Palace VR
+
+**Latest public world: V58 Expanding World.** The complete public browser app lives in [app/vr-expanding-world/](app/vr-expanding-world/README.md), alongside the existing BashTat study tools. Its 3D engine, map data, textures, models, original ambient soundtracks and dialogue scripts are bundled locally. No cloud account, API key, game-engine installation or private laptop files are needed to explore the public world.
+
+### Walk, explore and learn
+
+- Explore 21 memory stops across Ufa, Kazan and an imagined Tahanan, and eight mapped districts with 16 Perches, including Pasig, Bulacan and Istanbul. The Istanbul atlas is a new travel destination, not yet a full living-city route.
+- Ride three guided tour buses with English captions, walk mapped streets and connected sidewalks, and visit cafes, schools, arenas and three grand cultural halls with stained glass, artifacts and varied NPC attire.
+- Discover a changing day/night cycle, directional light, seasonal effects, moving traffic and street lamps.
+- Practice Bashkort, Tatar, Tagalog, Turkish and Russian with 120 draft NPC dialogue takes (three alternatives for each of eight intents per language). The dialogue [recording kit](app/vr-expanding-world/recording-kit/Dialogue-Recording-Script.md) is included for native-speaker review and recording.
+
+### Launch on a desktop or Quest
+
+From the repository root, with Python 3 installed:
+
+```sh
+cd app/vr-expanding-world
+python -m http.server 8673 --bind 127.0.0.1
+```
+
+On Linux/macOS, use `python3` if that is your Python executable. Open [http://localhost:8673/](http://localhost:8673/) in a WebGL-capable browser. Use WASD to walk, N/P to choose the next/previous target, T to teleport and E to reveal words. Open **Streets & learning** for the World atlas, guided tour bus and dialogue controls.
+
+For Meta Quest with Developer Mode, USB debugging and Android Platform Tools already set up, connect the headset via USB and run:
+
+```sh
+adb reverse tcp:8673 tcp:8673
+```
+
+Open `http://localhost:8673/` in Quest Browser, then select **Enter VR**. To prepare for offline use, choose **Prepare offline copy**, wait for it to finish, then refresh the same address once before disconnecting. Desktop browser loading, offline entry and interactions were verified; physical Quest/controller testing remains pending.
+
+### Public and personal editions
+
+The public checkpoint is self-contained for exploration, with captions and original ambient sound. Private pronunciation recordings, tour narration and personal dialogue audio are not part of V58's public distribution; audio-dependent practice is limited until authorized recordings are supplied. Mapped buildings are stylized approximations, not survey-quality recreations. See the [VR README](app/vr-expanding-world/README.md), [QA report](app/vr-expanding-world/QA.md) and [map source register](app/vr-expanding-world/MAP%20SOURCES%20V58.md) for details, licenses and limitations.
+
+Development checkpoints are published every three versions (V58, V61, V64, V67, and so on), via reviewed pull requests. Merge only when tests and privacy checks pass; preserve earlier builds and hold any unsafe or conflicting changes.
 
 ---
 
