@@ -4,6 +4,7 @@
 - The vocabulary labels/short glosses reuse the BashTat Palace and [Diwa ng Tahanan](https://github.com/MasonMorr19/Diwa-ng-Tahanan) project catalogs. The latter's seven selected study themes are laid out using wholly invented local geometry; not a geographic route linking actual locations.
 - sky/day.jpg: Poly Haven sky, CC0. Attribution and source in sky/credits.json.
 - sound/city-5min.ogg: original generated non-musical environmental effects (wind, traffic-like noise, chirps). No songs, recognizable recordings, speech or samples. Synthesis source included.
+- sound/words/: spoken Tagalog words copied from the owner's Diwa ng Tahanan project (computer-made voice, Microsoft fil-PH-BlessicaNeural). Bashkort and Tatar words play from this repository's palaces/ folders (facebook/mms-tts).
 - A-Frame: MIT license text supplied as AFRAME-LICENSE.txt.
 - Other scene geometry, textures, activity scripts and guide are illustrative original project work.
 
