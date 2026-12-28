@@ -24,7 +24,8 @@
     "child": {
       "tone": "en-br",
       "gender": "child",
-      "note": "a child"
+      "note": "a child; the take is also raised by five semitones",
+      "lift": 5
     }
   },
   "cast": {
@@ -37,10 +38,14 @@
     "patawad": "woman_a",
     "beloved": "woman_d",
     "child": "child",
-    "welgista": "woman_d"
+    "welgista": "woman_d",
+    "saksi": "woman_a",
+    "hostess": "woman_b"
   },
   "characters": {
     "chakchak": "The proud grandmother at the wedding table (session 10). Voice A; the owner's choice, 2026-12-28.",
-    "welgista": "The field worker who says walk out (session 14, Delano 1965). Voice D."
+    "welgista": "The field worker who says walk out (session 14, Delano 1965). Voice D.",
+    "saksi": "The woman who forgave the debt (session 12), now a witness at the trial (session 15). Voice A.",
+    "hostess": "The woman who opens the door to the traveller (session 16, by the Volga, 922). Voice B."
   }
 }

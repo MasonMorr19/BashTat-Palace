@@ -33,6 +33,8 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 8. Session 12: balagtasan 1, Ang Utang, in Tagalog: Laguna, the year 900. The Laguna Copperplate is history; the speakers and their words are invented. See session-12-script.md.
 9. Session 13: story 1, the flute, in Bashkort: a traveller finds an old quray and lives its maker's life. See session-13-script.md.
 10. Session 14: balagtasan 2, wait or walk out, in Tagalog: Delano, September 1965. The strike is history; the speakers and their words are invented. See session-14-script.md.
+11. Session 15: the trial, people on trial, in three languages: a stranger accuses in Tatar, a beekeeper answers in Bashkort, a witness speaks Tagalog, and a child asks the last question. See session-15-script.md.
+12. Session 16: story 2, the traveller, in Tatar: by the Volga, summer of 922. The embassy is history; the speakers and their words are invented. See session-16-script.md.
 
 **Waiting for a native speaker:** `peace-commons-lines-draft.md` has seven draft lines for the Peace Commons scene (Tatar and Bashkort), with questions. They are recorded only after the wording is approved.
 
