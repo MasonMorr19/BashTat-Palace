@@ -438,7 +438,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "бөгөн һауа бик матур"
+      "said": "бөгөн һауа бик матур",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "ba_neighbor_small_talk_2",
@@ -461,7 +463,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "хәлдәрегеҙ нисек"
+      "said": "хәлдәрегеҙ нисек",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "ba_neighbor_small_talk_3",
@@ -484,7 +488,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "һеҙҙе күреүемә шатмын"
+      "said": "һеҙҙе күреүемә шатмын",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "ba_passerby_directions_1",

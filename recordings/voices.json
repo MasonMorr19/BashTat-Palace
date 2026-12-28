@@ -1,0 +1,46 @@
+{
+  "about": "The cast: which voice each character has, so that women sound like women everywhere. Every offline MMS voice is male (108 to 140 Hz, measured 2026-12-27). The women's and the child's voices are the same takes given a voice tone that comes with OpenVoice v2 (MIT; myshell-ai/OpenVoiceV2, base_speakers/ses). They copy no real person's recording. Those takes are in dialogue/offline-timbre/<lang>/.",
+  "voices": {
+    "woman_a": {
+      "tone": "fr",
+      "gender": "woman",
+      "note": "the lowest: a grandmother, a librarian"
+    },
+    "woman_b": {
+      "tone": "en-newest",
+      "gender": "woman",
+      "note": "a teacher, a lakambini"
+    },
+    "woman_c": {
+      "tone": "jp",
+      "gender": "woman",
+      "note": "a market vendor, a neighbour"
+    },
+    "woman_d": {
+      "tone": "en-us",
+      "gender": "woman",
+      "note": "the highest: a café owner, the beloved"
+    },
+    "child": {
+      "tone": "en-br",
+      "gender": "child",
+      "note": "a child"
+    }
+  },
+  "cast": {
+    "teacher": "woman_b",
+    "shopkeeper": "woman_c",
+    "host": "woman_d",
+    "neighbor": "woman_c",
+    "chakchak": "woman_a",
+    "listener": "woman_b",
+    "patawad": "woman_a",
+    "beloved": "woman_d",
+    "child": "child",
+    "welgista": "woman_d"
+  },
+  "characters": {
+    "chakchak": "The proud grandmother at the wedding table (session 10). Voice A; the owner's choice, 2026-12-28.",
+    "welgista": "The field worker who says walk out (session 14, Delano 1965). Voice D."
+  }
+}

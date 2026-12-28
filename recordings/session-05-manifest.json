@@ -287,7 +287,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "bu kelimeyi dinleyin ve tekrar edin"
+      "said": "bu kelimeyi dinleyin ve tekrar edin",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tr_teacher_repeat_word_2",
@@ -309,7 +311,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "lütfen önce dinleyin sonra tekrar edin"
+      "said": "lütfen önce dinleyin sonra tekrar edin",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tr_teacher_repeat_word_3",
@@ -331,7 +335,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "haydi kelimeyi birlikte tekrar edelim"
+      "said": "haydi kelimeyi birlikte tekrar edelim",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tr_host_offer_tea_1",
@@ -353,7 +359,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "çay ister misiniz"
+      "said": "çay ister misiniz",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tr_host_offer_tea_2",
@@ -375,7 +383,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "size çay ikram edebilir miyim"
+      "said": "size çay ikram edebilir miyim",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tr_host_offer_tea_3",
@@ -397,7 +407,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "bir çay içmek ister misiniz"
+      "said": "bir çay içmek ister misiniz",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tr_shopkeeper_shop_help_1",
@@ -419,7 +431,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "ne aramıştınız"
+      "said": "ne aramıştınız",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tr_shopkeeper_shop_help_2",
@@ -441,7 +455,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "neye ihtiyacınız var"
+      "said": "neye ihtiyacınız var",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tr_shopkeeper_shop_help_3",
@@ -463,7 +479,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "size nasıl yardımcı olabilirim"
+      "said": "size nasıl yardımcı olabilirim",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tr_guide_farewell_1",

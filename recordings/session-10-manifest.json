@@ -384,7 +384,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "туй μстәлен нәрсә бизи алтын тμсле чәк-чәк шул"
+      "said": "туй μстәлен нәрсә бизи алтын тμсле чәк-чәк шул",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     },
     {
       "id": "tt_chakchak_eytesh1_r1_2",
@@ -410,7 +412,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "кунак килсә ишек ачык μебездә сый да мул"
+      "said": "кунак килсә ишек ачык μебездә сый да мул",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     },
     {
       "id": "tt_chakchak_eytesh1_r2_1",
@@ -436,7 +440,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "балыњ татлы дустым ләкин ялгыз гына ашала"
+      "said": "балыњ татлы дустым ләкин ялгыз гына ашала",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     },
     {
       "id": "tt_chakchak_eytesh1_r2_2",
@@ -462,7 +468,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "чәк-чәк пешсә μйгә безнењ бμтен авыл ђыела"
+      "said": "чәк-чәк пешсә μйгә безнењ бμтен авыл ђыела",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     },
     {
       "id": "tt_chakchak_eytesh1_r3_1",
@@ -488,7 +496,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "син дә хаклы бал булмаса чәк-чәк таралып китә"
+      "said": "син дә хаклы бал булмаса чәк-чәк таралып китә",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     },
     {
       "id": "tt_chakchak_eytesh1_r3_2",
@@ -514,7 +524,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "кортларыња рәхмәт дустым безне алар бер итә"
+      "said": "кортларыња рәхмәт дустым безне алар бер итә",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     },
     {
       "id": "tt_chakchak_eytesh1_peace_1",
@@ -540,7 +552,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "табында тынычлык булсын"
+      "said": "табында тынычлык булсын",
+      "timbre": "openvoice-v2:fr",
+      "cast": "woman_a"
     }
   ]
 }

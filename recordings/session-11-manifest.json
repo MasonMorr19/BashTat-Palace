@@ -415,7 +415,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "син еламыйсыњ кμлмисењ туган μењ юк синењ"
+      "said": "син еламыйсыњ кμлмисењ туган μењ юк синењ",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_listener_eytesh2_r1_2",
@@ -441,7 +443,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "әнкәњ ђырын ишетмәдењ буш яњгырый сүзләрењ"
+      "said": "әнкәњ ђырын ишетмәдењ буш яњгырый сүзләрењ",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_listener_eytesh2_r2_1",
@@ -467,7 +471,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "кабатлау ул ањлау түгел кμзге елмая алмый"
+      "said": "кабатлау ул ањлау түгел кμзге елмая алмый",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_listener_eytesh2_r2_2",
@@ -493,7 +499,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "кем сагынмый кем яратмый сагыш ђырын ђырламый"
+      "said": "кем сагынмый кем яратмый сагыш ђырын ђырламый",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_listener_eytesh2_r3_1",
@@ -519,7 +527,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "син сμйләсәњ тел яшәсә мин дә рәхмәт әйтәмен"
+      "said": "син сμйләсәњ тел яшәсә мин дә рәхмәт әйтәмен",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_listener_eytesh2_r3_2",
@@ -545,7 +555,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "ләкин ђанны үзебездән μстәргә кирәк димен"
+      "said": "ләкин ђанны үзебездән μстәргә кирәк димен",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_listener_eytesh2_peace_1",
@@ -571,7 +583,9 @@
       "listen_score": null,
       "reviewer": null,
       "model": "Kiraminev/mms-tts-tat-tatartts-120m",
-      "said": "сүз тынычлык алып килсен"
+      "said": "сүз тынычлык алып килсен",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     }
   ]
 }

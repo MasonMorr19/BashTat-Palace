@@ -159,8 +159,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "timbre": "facebook/mms-tts-tur",
-      "said": "kung ama'y pumanaw naiwan ang anak bakit ang bata pa ang siyang maghihirap"
+      "timbre": "openvoice-v2:fr",
+      "said": "kung ama'y pumanaw naiwan ang anak bakit ang bata pa ang siyang maghihirap",
+      "cast": "woman_a"
     },
     {
       "id": "tl_patawad_utang_r1_2",
@@ -185,8 +186,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "timbre": "facebook/mms-tts-tur",
-      "said": "ang gintong nawala'y muling mahahanap ngunit ang tahanan sa galit ay wasak"
+      "timbre": "openvoice-v2:fr",
+      "said": "ang gintong nawala'y muling mahahanap ngunit ang tahanan sa galit ay wasak",
+      "cast": "woman_a"
     },
     {
       "id": "tl_guide_utang_turn_1",
@@ -286,8 +288,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "timbre": "facebook/mms-tts-tur",
-      "said": "tama ka kapatid ang utang ay tunay ngunit may halagang higit pa sa bagay"
+      "timbre": "openvoice-v2:fr",
+      "said": "tama ka kapatid ang utang ay tunay ngunit may halagang higit pa sa bagay",
+      "cast": "woman_a"
     },
     {
       "id": "tl_patawad_utang_r2_2",
@@ -312,8 +315,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "timbre": "facebook/mms-tts-tur",
-      "said": "isulat sa tanso ipakitang pantay na ang patawad ay simula ng buhay"
+      "timbre": "openvoice-v2:fr",
+      "said": "isulat sa tanso ipakitang pantay na ang patawad ay simula ng buhay",
+      "cast": "woman_a"
     },
     {
       "id": "tl_guide_utang_close_1",
@@ -438,8 +442,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "timbre": "facebook/mms-tts-tur",
-      "said": "kapayapaan sa ating tahanan"
+      "timbre": "openvoice-v2:fr",
+      "said": "kapayapaan sa ating tahanan",
+      "cast": "woman_a"
     }
   ]
 }

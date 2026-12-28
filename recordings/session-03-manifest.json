@@ -89,7 +89,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "был һүҙҙе тыңлағыҙ һәм ҡабатлағыҙ"
+      "said": "был һүҙҙе тыңлағыҙ һәм ҡабатлағыҙ",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "ba_teacher_repeat_word_2",
@@ -111,7 +113,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "зинһар тыңлағыҙ ҙа ҡабатлағыҙ"
+      "said": "зинһар тыңлағыҙ ҙа ҡабатлағыҙ",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "ba_teacher_repeat_word_3",
@@ -133,7 +137,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "әйҙәгеҙ һүҙҙе бергә ҡабатлайыҡ"
+      "said": "әйҙәгеҙ һүҙҙе бергә ҡабатлайыҡ",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "ba_host_offer_tea_1",
@@ -155,7 +161,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "сәй эсәһегеҙме"
+      "said": "сәй эсәһегеҙме",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "ba_host_offer_tea_2",
@@ -177,7 +185,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "һеҙгә сәй тәҡдим итәм"
+      "said": "һеҙгә сәй тәҡдим итәм",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "ba_host_offer_tea_3",
@@ -199,7 +209,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "сәй эсергә теләйһегеҙме"
+      "said": "сәй эсергә теләйһегеҙме",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "ba_shopkeeper_shop_help_1",
@@ -221,7 +233,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "һеҙгә нимә кәрәк"
+      "said": "һеҙгә нимә кәрәк",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "ba_shopkeeper_shop_help_2",
@@ -243,7 +257,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "нимә эҙләйһегеҙ"
+      "said": "нимә эҙләйһегеҙ",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "ba_shopkeeper_shop_help_3",
@@ -265,7 +281,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "һеҙгә нисек ярҙам итә алам"
+      "said": "һеҙгә нисек ярҙам итә алам",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tt_guide_culture_1",
@@ -353,7 +371,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "бу сүзне тыњлагыз ћәм кабатлагыз"
+      "said": "бу сүзне тыњлагыз ћәм кабатлагыз",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_teacher_repeat_word_2",
@@ -375,7 +395,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "зинћар тыњлагыз да кабатлагыз"
+      "said": "зинћар тыњлагыз да кабатлагыз",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_teacher_repeat_word_3",
@@ -397,7 +419,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "әйдәгез сүзне бергә кабатлыйк"
+      "said": "әйдәгез сүзне бергә кабатлыйк",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tt_host_offer_tea_1",
@@ -420,7 +444,9 @@
       "listen_score": null,
       "reviewer": null,
       "said": "чәй эчәсезме",
-      "seed": 12
+      "seed": 12,
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tt_host_offer_tea_2",
@@ -442,7 +468,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "сезгә чәй тәкъдим итәм"
+      "said": "сезгә чәй тәкъдим итәм",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tt_host_offer_tea_3",
@@ -464,7 +492,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "чәй эчәргә теләсәгез рәхим итегез"
+      "said": "чәй эчәргә теләсәгез рәхим итегез",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tt_shopkeeper_shop_help_1",
@@ -486,7 +516,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "сезгә нәрсә кирәк"
+      "said": "сезгә нәрсә кирәк",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tt_shopkeeper_shop_help_2",
@@ -508,7 +540,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "нәрсә эзлисез"
+      "said": "нәрсә эзлисез",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tt_shopkeeper_shop_help_3",
@@ -530,7 +564,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "сезгә ничек ярдәм итә алам"
+      "said": "сезгә ничек ярдәм итә алам",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     }
   ]
 }

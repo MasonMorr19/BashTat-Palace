@@ -33,6 +33,15 @@ class RecordDialogue(unittest.TestCase):
                 self.assertEqual((w.getnchannels(), w.getframerate(), w.getsampwidth()), (1, 24000, 2))
                 self.assertTrue(1.2 < w.getnframes() / w.getframerate() < 3 + .075 * len(x["line"]))  # longer is babble
 
+    def test_every_cast_character_has_their_own_voice(self):
+        cast = json.loads((ROOT / "recordings/voices.json").read_text(encoding="utf-8"))
+        for x in entries():
+            if x["role"] in cast["cast"]:
+                with self.subTest(x["id"]):
+                    voice = cast["cast"][x["role"]]
+                    self.assertEqual(x["timbre"], "openvoice-v2:" + cast["voices"][voice]["tone"])
+                    self.assertTrue((ROOT / "recordings/dialogue/offline-timbre" / x["lang"] / x["filename"]).is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -440,7 +440,9 @@
       "reviewer": null,
       "said": "бүген ћава бик матур",
       "seed": 1,
-      "model": "Kiraminev/mms-tts-tat-tatartts-120m"
+      "model": "Kiraminev/mms-tts-tat-tatartts-120m",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tt_neighbor_small_talk_2",
@@ -465,7 +467,9 @@
       "reviewer": null,
       "said": "хәлләрегез ничек",
       "seed": 2,
-      "model": "Kiraminev/mms-tts-tat-tatartts-120m"
+      "model": "Kiraminev/mms-tts-tat-tatartts-120m",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tt_neighbor_small_talk_3",
@@ -490,7 +494,9 @@
       "reviewer": null,
       "said": "сезне күрүемә шатмын",
       "seed": 3,
-      "model": "Kiraminev/mms-tts-tat-tatartts-120m"
+      "model": "Kiraminev/mms-tts-tat-tatartts-120m",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tt_passerby_directions_1",

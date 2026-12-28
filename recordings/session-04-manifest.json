@@ -287,7 +287,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "pakinggan po ang salitang ito at ulitin ninyo"
+      "said": "pakinggan po ang salitang ito at ulitin ninyo",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tl_teacher_repeat_word_2",
@@ -309,7 +311,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "makinig po muna saka ulitin"
+      "said": "makinig po muna saka ulitin",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tl_teacher_repeat_word_3",
@@ -331,7 +335,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "sabay po nating ulitin ang salita"
+      "said": "sabay po nating ulitin ang salita",
+      "timbre": "openvoice-v2:en-newest",
+      "cast": "woman_b"
     },
     {
       "id": "tl_host_offer_tea_1",
@@ -353,7 +359,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "gusto po ba ninyo ng tsaa"
+      "said": "gusto po ba ninyo ng tsaa",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tl_host_offer_tea_2",
@@ -377,7 +385,9 @@
       "reviewer": null,
       "said": "maari ko po ba kayong alukin ng tsaa",
       "say": "Maari ko po ba kayong alukin ng tsaa?",
-      "seed": 13
+      "seed": 13,
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tl_host_offer_tea_3",
@@ -399,7 +409,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "magtsaa po muna tayo kung gusto ninyo"
+      "said": "magtsaa po muna tayo kung gusto ninyo",
+      "timbre": "openvoice-v2:en-us",
+      "cast": "woman_d"
     },
     {
       "id": "tl_shopkeeper_shop_help_1",
@@ -421,7 +433,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "ano po ang kailangan ninyo"
+      "said": "ano po ang kailangan ninyo",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tl_shopkeeper_shop_help_2",
@@ -443,7 +457,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "ano po ang hinahanap ninyo"
+      "said": "ano po ang hinahanap ninyo",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tl_shopkeeper_shop_help_3",
@@ -465,7 +481,9 @@
       "recorded_on": "2026-12-27",
       "listen_score": null,
       "reviewer": null,
-      "said": "paano ko po kayo matutulungan"
+      "said": "paano ko po kayo matutulungan",
+      "timbre": "openvoice-v2:jp",
+      "cast": "woman_c"
     },
     {
       "id": "tl_guide_farewell_1",

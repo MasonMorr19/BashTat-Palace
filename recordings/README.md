@@ -31,6 +31,10 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 6. Session 10: әйтеш 1, a verse duel, honey or chak-chak. See session-10-script.md.
 7. Session 11: әйтеш 2, the made voice: can a voice made by a machine carry a heart? See session-11-script.md.
 8. Session 12: balagtasan 1, Ang Utang, in Tagalog: Laguna, the year 900. The Laguna Copperplate is history; the speakers and their words are invented. See session-12-script.md.
+9. Session 13: story 1, the flute, in Bashkort: a traveller finds an old quray and lives its maker's life. See session-13-script.md.
+10. Session 14: balagtasan 2, wait or walk out, in Tagalog: Delano, September 1965. The strike is history; the speakers and their words are invented. See session-14-script.md.
+
+**The cast.** Every offline MMS voice is male, so `voices.json` says which voice each character has: women and the child get a tone that comes with OpenVoice v2. Look a character up there before recording, and add new ones there. Play the take in `offline-timbre/<lang>/` when there is one, else the one in `offline/<lang>/`.
 
 Finished scenes are in `offline/duets/`. `offline-timbre/<lang>/` holds takes given another tone with OpenVoice v2 (MIT), so that three speakers of a debate do not share one voice.
 

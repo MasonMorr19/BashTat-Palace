@@ -1,6 +1,6 @@
 # Session 10 script: әйтеш 1, honey or chak-chak?
 
-**Scene:** A Sabantuy table by the Ik, the river that runs along the border of Tatarstan and Bashkortostan. Two friends duel in verse and the lakandiwa keeps the peace.
+**Scene:** A Sabantuy table by the Ik, the river that runs along the border of Tatarstan and Bashkortostan. A bee-keeper and a proud grandmother duel in verse and the lakandiwa keeps the peace.
 
 Thesis: honey. Antithesis: chak-chak. Synthesis: honey is what holds chak-chak together, so neither wins. The verse has lines of 8 and 7 beats. The most famous first balagtasan (Manila, 1924) set the butterfly against the bee; here the bee's side speaks again.
 
@@ -29,7 +29,7 @@ Our own drafts: **wording and rhyme need a native Tatar and Bashkort check.**
 > *Taste one spoonful of honey: you will not forget the power of its taste.*
 >
 
-### Chak-chak (Tatar)
+### Chak-chak, the proud grandmother (Tatar)
 
 > Туй өстәлен нәрсә бизи?  
 > Алтын төсле чәк-чәк шул!  
@@ -51,7 +51,7 @@ Our own drafts: **wording and rhyme need a native Tatar and Bashkort check.**
 > *If you do not pour honey over it, it is nothing but dry dough!*
 >
 
-### Chak-chak (Tatar)
+### Chak-chak, the proud grandmother (Tatar)
 
 > Балың татлы, дустым, ләкин  
 > ялгыз гына ашала.  
@@ -80,7 +80,7 @@ Our own drafts: **wording and rhyme need a native Tatar and Bashkort check.**
 > *It is not tasty on your own: this we know well.*
 >
 
-### Chak-chak (Tatar)
+### Chak-chak, the proud grandmother (Tatar)
 
 > Син дә хаклы: бал булмаса,  
 > чәк-чәк таралып китә.  
