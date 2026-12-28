@@ -1,7 +1,7 @@
 'use strict';
 (function(root){
  function rows(c){
-  if(c.palace)return [['Next room','roomsNext'],['Previous room','roomsPrev'],['Hear words','roomsHear'],['Reveal words','roomsReveal'],['Nature sounds','roomsSound'],['Return to city','roomsEnter']];
+  if(c.palace)return [['Next room','roomsNext'],['Previous room','roomsPrev'],['Hear words','roomsHear'],['Reveal words','roomsReveal'],...(PalaceRooms.layered?[['Next layer of words','roomsLayer']]:[]),['Nature sounds','roomsSound'],['Return to city','roomsEnter']];
   if(c.bus)return [['Next stop / pause','tourNext'],['Change window seat','tourBoard'],['Replay guide','tourReplay'],['Motion mode','tourMode'],['Auto tour','tourAuto'],['Guide on / off','tourGuide'],['Get off bus','tourExit'],['Visit nearby locus','tourLocus']];
   if(c.dialogue)return [['Say selected topic','dialogueSay'],['Next conversation topic','@topic'],['Repeat recording','dialogueRepeat'],['Finish conversation','dialogueClose']];
   if(c.venue)return [['Talk to venue host','@host'],['Closest learning station','@station'],['Study local words','quickHear'],['Leave building','venueExit'],['Inspect nearby object','@inspect'],['Study object word','@hearProp'],['World audio','profileAudio']];

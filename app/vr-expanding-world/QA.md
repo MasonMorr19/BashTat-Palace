@@ -1,5 +1,6 @@
 # Public V64 draft checkpoint QA
 
+- **A Village Evening added** (place 17 of the palace rooms). Desktop Chromium: 119 of 119 rooms open with the right text and picture and return to the same spot, 14 of 14 place links, 33 of 33 village words play their clip (four of them a real speaker's, credited on screen), layers show 8, 14, 30 and 33 words, no page errors. Controllers and Quest not tested; the words need a native speaker's check.
 - Joined with the palace rooms and public word recordings (PR #166). Checked in desktop Chromium: all 112 rooms open, all 21 memory stops reveal, both words play, the action menu works inside a room, entering a room closes Peace Commons, leaving returns to the same spot, and 1,017 local assets reopen with the network disabled. Controllers and Quest not tested.
 - Staged from the public V58 snapshot and explicitly reviewed V64 code/asset additions only.
 - JavaScript syntax, cache URL existence, new GLB container metadata / embedded-buffer references, PNG dimensions, baseline audio/data integrity and public file allowlist checked locally.

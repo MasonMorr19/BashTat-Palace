@@ -38,12 +38,13 @@ class VrPublicSpeech(unittest.TestCase):
 
     def test_palace_rooms_are_complete_and_saved_offline(self):
         places = speech.rooms()
-        self.assertEqual(len(places), 16)
-        self.assertEqual(len(speech.pictures()), 84)
+        self.assertEqual(len(places), 17)
+        self.assertEqual(len(speech.pictures()), 91)
         for place in places:
             self.assertEqual(len(place["rooms"]), 7, place["station"])
             for room in place["rooms"]:
-                self.assertEqual(len(room["words"]), 2 if place["language"] in speech.ROOM_LANGS else 0)
+                if "layers" not in place:
+                    self.assertEqual(len(room["words"]), 2 if place["language"] in speech.ROOM_LANGS else 0)
         worker = (speech.VR / "sw.js").read_text(encoding="utf-8")
         page = (speech.VR / "index.html").read_text(encoding="utf-8")
         for name in ("palace-rooms-data.js", "nature-sound.js", "palace-rooms.js"):
@@ -51,6 +52,35 @@ class VrPublicSpeech(unittest.TestCase):
             self.assertIn(f'src="{name}"', page)
         self.assertLess(page.index('src="district-atlas.js"'), page.index('src="palace-rooms.js"'))
         self.assertLess(page.index('src="palace-rooms.js"'), page.index('src="street-walk.js"'))
+
+    def test_a_village_evening_has_four_layers_and_ends_with_peace(self):
+        village = next(p for p in speech.rooms() if p["station"] == "village_evening")
+        self.assertEqual(len(village["layers"]), 4)
+        words = [w for room in village["rooms"] for w in room["words"]]
+        self.assertEqual([sum(w["layer"] <= n for w in words) for n in (1, 2, 3, 4)], [8, 14, 30, 33])
+        for room in village["rooms"]:
+            self.assertTrue(any(w["layer"] == 1 for w in room["words"]), room["zoom"])
+            self.assertLessEqual(len(room["words"]), 6)  # the wall has six places
+        self.assertEqual(words[-1]["word"], "тыныслыҡ")
+
+    def test_real_speakers_are_credited_and_come_first(self):
+        import build_vr_real_speech as real
+        real.check()
+        read = lambda name: (speech.VR / name).read_text(encoding="utf-8")  # noqa: E731
+        page = read("index.html")
+        order = [page.index(f'src="{n}"') for n in ("pronunciation-data.js", "real-speech.js", "public-speech.js")]
+        self.assertEqual(order, sorted(order))
+        self.assertIn("REAL_SPEECH", read("sw.js"))
+        self.assertIn('id="roomsCredit"', page)
+        readme = read("README.md")
+        for e in real.sources():
+            self.assertIn(e["speaker"], readme)
+            self.assertIn(e["word"], readme)
+
+    def test_no_common_voice_clip_is_published(self):
+        # Common Voice does not allow its recordings to be shared again.
+        self.assertEqual([str(p) for p in speech.VR.rglob("word_[0-9]*.mp3")], [])
+        self.assertFalse((speech.VR / "real-voice").exists())
 
 
 class VrCastVoices(unittest.TestCase):

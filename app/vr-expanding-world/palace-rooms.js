@@ -15,6 +15,10 @@ window.PalaceRooms=(()=>{
  let world,scene,rig,cam,active=false,place=0,stage=0,root=null,saved=null,hidden=[],oldFog=null,assets=[],moving=[],clouds=[],birds=[],effects=null,elapsed=0,motion=true,revealed=false,recall=null,soundPanel=null,pacePanel=null,paceStart=0,paceEnd=0,paceShown='',studied=new Set();
  try{for(const k of JSON.parse(localStorage.getItem('palace-rooms-studied')||'[]'))studied.add(k)}catch{}
  const p=(x,y,z)=>x+' '+y+' '+z,data=()=>places[place],room=()=>data().rooms[stage],key=()=>data().station+'-'+room().zoom;
+ // A place with layers shows its anchor words first and adds more with each layer.
+ let layer=1;try{layer=Math.min(4,Math.max(1,Number(localStorage.getItem('palace-rooms-layer'))||1))}catch{}
+ const words=()=>data().layers?room().words.filter(w=>w.layer<=layer):room().words,layerName=()=>'Layer '+layer+' of '+data().layers.length+': '+data().layers[layer-1];
+ const lines=(text,max)=>text.split(' ').reduce((a,w)=>{if(a.length&&(a.at(-1)+' '+w).length<=max)a[a.length-1]+=' '+w;else a.push(w);return a},[]);
  const route=()=>places.map((d,i)=>d.language===data().language?i:-1).filter(i=>i>=0);
  const stageName=()=>data().language==='explore'?EXPLORE_STAGES[stage]:STAGES[stage];
 
@@ -29,7 +33,7 @@ window.PalaceRooms=(()=>{
   const geo=new T.PlaneGeometry(w,h),mat=new T.MeshBasicMaterial({map:tex,side:T.DoubleSide,toneMapped:false}),e=make('a-entity',{position:p(x,y,z),rotation:p(0,turn,0)});
   const mount=()=>e.setObject3D('mesh',new T.Mesh(geo,mat));if(e.hasLoaded)mount();else e.addEventListener('loaded',mount,{once:true});
   if(action){e.classList.add('interactable');e.addEventListener('click',action)}assets.push(tex,geo,mat);
-  function draw(title,rows){g.fillStyle='#132b39';g.fillRect(0,0,1024,512);g.strokeStyle='#dfbd7f';g.lineWidth=8;g.strokeRect(10,10,1004,492);g.textAlign='center';g.textBaseline='middle';g.font=large?'bold 170px Georgia':'bold 60px Georgia';g.fillStyle='#f3d49b';g.fillText(title,512,large?175:85,950);g.font=large?'82px sans-serif':'52px sans-serif';g.fillStyle='#fff4dd';rows.forEach((s,i)=>g.fillText(s,512,(large?345:205)+i*98,950));tex.needsUpdate=true}
+  function draw(title,rows){g.fillStyle='#132b39';g.fillRect(0,0,1024,512);g.strokeStyle='#dfbd7f';g.lineWidth=8;g.strokeRect(10,10,1004,492);g.textAlign='center';g.textBaseline='middle';g.font=large?'bold 170px Georgia':'bold 60px Georgia';g.fillStyle='#f3d49b';g.fillText(title,512,large?175:85,950);g.font=large?'82px sans-serif':'52px sans-serif';g.fillStyle='#fff4dd';rows.forEach((s,i)=>g.fillText(s,512,large?345+i*98:rows.length>3?182+i*88:205+i*98,950));tex.needsUpdate=true}
   draw(heading,lines);return {e,draw};
  }
  function drift(e,from,to,seconds){moving.push(t=>{const k=(1-Math.cos(t*Math.PI/seconds))/2;e.object3D.position.set(...from.map((v,i)=>v+(to[i]-v)*k))})}
@@ -78,7 +82,8 @@ window.PalaceRooms=(()=>{
   box(0,2.9,-6.25,5.8,5.8,.35,c.trim);box(0,2.9,-6.02,5.3,5.3,.1,'#e3d1ad');box(0,.17,-5.8,6.3,.34,1.2,c.stone);
   make('a-plane',{position:'0 2.9 -5.94',width:5.05,height:5.05,material:'shader:flat;side:double;src:url(palace-rooms/'+d.language+'-'+d.station+'-'+r.zoom+'.jpg)',class:'interactable'}).addEventListener('click',()=>go(1));
   recall=panel(-3.7,1.9,-3.5,2.8,1.4,'Recall words',[],reveal,31);
-  r.words.forEach((w,i)=>{const side=i?.72:-.72,turn=31*Math.PI/180,b=panel(-3.7+side*Math.cos(turn),3,-3.5-side*Math.sin(turn),1.36,.68,w.word,['Select to hear'],async()=>{b.draw(w.word,['Speaking…']);const ok=await SpeechShelf.playWords([w],lang);if(b.e.isConnected)b.draw(w.word,[ok?'Select to hear again':'Select to hear'])},31,true)});
+  words().forEach((w,i)=>{const side=i%2?.72:-.72,turn=31*Math.PI/180,real=SpeechShelf.exact(lang,w.word)?.real,hint=real?'Real speaker':'Select to hear',b=panel(-3.7+side*Math.cos(turn),3+Math.floor(i/2)*.74,-3.5-side*Math.sin(turn),1.36,.68,w.word,[hint],async()=>{b.draw(w.word,['Speaking…']);const ok=await SpeechShelf.playWords([w],lang);if(b.e.isConnected)b.draw(w.word,[real?hint:ok?'Select to hear again':hint])},31,true)});
+  if(d.layers){panel(3.7,4.45,-3.5,3.4,1.7,d.title,lines(r.scene,40),null,-31);panel(-4.7,1.75,-.2,2.2,1.1,layerName(),[words().length+' words here','Select for the next layer'],nextLayer,62)}
  }
  function scenicWalk(){
   const d=data(),[sky,stone,trim,floor]=WALKS[d.station];backdrop(sky,'#fae0c6','#ffd09e',1.3);skyBall(stage>=4);
@@ -120,9 +125,13 @@ window.PalaceRooms=(()=>{
  }
  const stageNameOf=i=>data().language==='explore'?EXPLORE_STAGES[i]:STAGES[i];
  function clear(){effects?.dispose();effects=null;root?.remove();root=null;for(const a of assets)a.dispose();assets=[];moving=[];clouds=[];birds=[];recall=soundPanel=pacePanel=null}
- function showWords(){if(room().words.length)recall?.draw('Recall words',revealed?room().words.map(w=>w.word+' = '+w.gloss):[...room().words.map(w=>w.word),'Select to reveal'])}
- function reveal(){if(!active||!room().words.length)return false;revealed=!revealed;if(revealed){studied.add(key());try{localStorage.setItem('palace-rooms-studied',JSON.stringify([...studied]))}catch{}SpeechShelf.autoWords(room().words,LANG[data().language])}showWords();render();return true}
- function hear(){return active&&room().words.length?SpeechShelf.playWords(room().words,LANG[data().language]):false}
+ function showWords(){
+  const w=words().map(w=>revealed?w.word+' = '+w.gloss:w.word);if(!w.length)return;
+  if(w.length>2)recall?.draw(revealed?'Recall words':'Select to reveal',[0,2,4].map(i=>w.slice(i,i+2).join(' · ')).filter(Boolean));else recall?.draw('Recall words',revealed?w:[...w,'Select to reveal']);
+ }
+ function nextLayer(){if(!data().layers)return false;layer=layer%data().layers.length+1;try{localStorage.setItem('palace-rooms-layer',layer)}catch{}if(active)build();else render();return true}
+ function reveal(){if(!active||!words().length)return false;revealed=!revealed;if(revealed){studied.add(key());try{localStorage.setItem('palace-rooms-studied',JSON.stringify([...studied]))}catch{}SpeechShelf.autoWords(words(),LANG[data().language])}showWords();render();return true}
+ function hear(){return active&&words().length?SpeechShelf.playWords(words(),LANG[data().language]):false}
  async function toggleSound(){try{if(NatureSound.on)NatureSound.stop();else{if($('sound').textContent==='Mute sound')$('sound').click();await NatureSound.start()}}catch(e){$('roomsStatus').textContent='Sound could not start: '+e.message}soundPanel?.draw('Nature sounds',[NatureSound.on?'On, select to stop':'Off, select to start']);render()}
  function startPace(){paceStart=Date.now();paceEnd=paceStart+20*60000;paceShown=''}
  function pace(){if(!paceEnd||!pacePanel)return;const left=Math.max(0,Math.ceil((paceEnd-Date.now())/60000)),line=left?left+' minutes left':'Rest your eyes and body';if(line!==paceShown){paceShown=line;pacePanel.draw('Journey pace',[line,left?'Move only if comfortable':'Select for 20 more'])}}
@@ -157,21 +166,23 @@ window.PalaceRooms=(()=>{
 
  // Page panel.
  function render(){
-  const d=data(),words=room().words;$('roomsPlace').value=String(place);$('roomsTitle').textContent=d.title+' | '+stageName();$('roomsScene').textContent=room().scene;
-  $('roomsWords').textContent=!words.length?'A quiet walk without words.':revealed?words.map(w=>w.word+' = '+w.gloss).join(' · '):words.map(w=>w.word).join(' · ');
+  const d=data(),shown=words();$('roomsPlace').value=String(place);$('roomsTitle').textContent=d.title+' | '+stageName();$('roomsScene').textContent=room().scene;
+  $('roomsWords').textContent=!shown.length?'A quiet walk without words.':revealed?shown.map(w=>w.word+' = '+w.gloss).join(' · '):shown.map(w=>w.word).join(' · ');
   $('roomsStatus').textContent=(active?'':'Select Enter room. ')+studied.size+' of '+places.filter(x=>x.language!=='explore').length*7+' learning rooms revealed.';
-  $('roomsSound').textContent=NatureSound.on?'Stop nature sounds':'Nature sounds';$('roomsEnter').textContent=active?'Return to city':'Enter room';$('roomsReveal').textContent=revealed?'Hide words':'Reveal words';$('roomsReveal').disabled=$('roomsHear').disabled=!active||!words.length;$('roomsPrev').disabled=$('roomsNext').disabled=$('roomsSound').disabled=!active;
+  $('roomsSound').textContent=NatureSound.on?'Stop nature sounds':'Nature sounds';$('roomsEnter').textContent=active?'Return to city':'Enter room';$('roomsReveal').textContent=revealed?'Hide words':'Reveal words';$('roomsReveal').disabled=$('roomsHear').disabled=!active||!shown.length;$('roomsLayer').hidden=!d.layers;$('roomsLayer').textContent=d.layers?layerName():'';$('roomsPrev').disabled=$('roomsNext').disabled=$('roomsSound').disabled=!active;
+  // Real speakers are credited where they are heard, with a link to the recording.
+  $('roomsCredit').replaceChildren(...shown.map(w=>SpeechShelf.exact(LANG[d.language],w.word)).filter(c=>c?.real).flatMap(c=>{const a=document.createElement('a');a.href=c.source;a.target='_blank';a.rel='noopener';a.textContent=c.word+' · '+c.voice+', Wikimedia Commons (trimmed, volume evened)';return [a,document.createElement('br')]}));
   [...$('roomsSteps').children].forEach((b,i)=>{b.textContent=(i+1)+(studied.has(d.station+'-'+d.rooms[i].zoom)?' ✓':'');b.title=stageNameOf(i);b.setAttribute('aria-label',stageNameOf(i));b.setAttribute('aria-current',i===stage?'step':'false')});
  }
  for(const [language,label] of Object.entries(GROUP)){const g=document.createElement('optgroup');g.label=label;places.forEach((d,i)=>{if(d.language===language){const o=document.createElement('option');o.value=i;o.textContent=d.title;g.append(o)}});$('roomsPlace').append(g)}
  for(let i=0;i<7;i++){const b=document.createElement('button');b.onclick=()=>visit(place,i);$('roomsSteps').append(b)}
  $('quickRooms').onclick=()=>{$('roomsPanel').hidden=false;render()};$('roomsClose').onclick=()=>{$('roomsPanel').hidden=true};
  $('roomsPlace').onchange=e=>{const i=Number(e.target.value);if(active)visit(i);else{place=i;stage=0;render()}};$('roomsEnter').onclick=()=>active?exit(true):visit(place,stage);
- $('roomsPrev').onclick=()=>go(-1);$('roomsNext').onclick=()=>go(1);$('roomsHear').onclick=hear;$('roomsReveal').onclick=reveal;$('roomsSound').onclick=toggleSound;render();
+ $('roomsPrev').onclick=()=>go(-1);$('roomsNext').onclick=()=>go(1);$('roomsHear').onclick=hear;$('roomsReveal').onclick=reveal;$('roomsSound').onclick=toggleSound;$('roomsLayer').onclick=nextLayer;render();
 
  // Every caller of the atlas now also reaches an open room.
  const either=(mine,name)=>(...a)=>active?mine(...a):atlas[name](...a);
  const methods={attach(args){({world,scene,rig,cam}=args);atlas.attach(args)},exit:either(exit,'exit'),land:either(home,'land'),canMove:either(canMove,'canMove'),tick:either(tick,'tick'),hear:either(hear,'hear'),cyclePerch:either(go,'cyclePerch'),applyFloor:either(()=>{const q=rig.object3D.position;rig.setAttribute('position',{x:q.x,y:floor(),z:q.z})},'applyFloor')};
  window.DistrictAtlas=Object.create(atlas,{...Object.fromEntries(Object.entries(methods).map(([k,value])=>[k,{value}])),active:{get:()=>active||atlas.active},overview:{get:()=>!active&&atlas.overview},language:{get:()=>active?LANG[data().language]:atlas.language}});
- return {visit,exit,go,reveal,hear,visitStation:s=>visit(places.findIndex(d=>d.station===s)),get active(){return active},get info(){return {place,stage,station:data().station,language:data().language,words:room().words,revealed,studied:studied.size,places:places.length}}};
+ return {visit,exit,go,reveal,hear,nextLayer,get layered(){return !!data().layers},get layer(){return layer},visitStation:s=>visit(places.findIndex(d=>d.station===s)),get active(){return active},get info(){return {place,stage,station:data().station,language:data().language,words:words(),revealed,studied:studied.size,places:places.length}}};
 })();
