@@ -45,6 +45,22 @@ Small recordings can be made on either laptop.
 
 Two laptops never push to the same branch. The general rules are in [AGENTS.md](../AGENTS.md).
 
+## How to avoid merge clashes
+
+On 27 December 2026 two sessions changed the same VR files without seeing each other (#166 and #169), and both fixed the
+same teleport bug. Six habits prevent that. They are for every tool and every laptop.
+
+1. **One session at a time in `app/vr-expanding-world`.** Claim it in the job list, or push a first commit early, before
+   changing anything.
+2. **Look before starting.** `python tools/who_else.py app/vr-expanding-world` lists every branch with work there that
+   main does not have. Build on that branch, or wait for it.
+3. **Merge small and often.** Finished, tested work should not wait in a draft while others build on the old version.
+4. **Bring main in before publishing.** Merge `origin/main` into the branch and test again, then open the pull request.
+5. **Keep lines short.** Git compares line by line, so two edits on one very long line always clash. Put new code on its
+   own lines and in its own file, and never re-wrap a file you are not otherwise changing.
+6. **When two versions must be joined, use a new branch** and keep both originals. Afterwards check in the running game
+   that nothing from either side is gone: words speak, rooms open, objects and controllers answer, and it works offline.
+
 ## Job list
 
 As of 27 December 2026. Open pull requests and branches are newer than this list, so trust them if they
@@ -54,6 +70,7 @@ disagree. Update the list in the same pull request as the job.
 |---|---|---|
 | Dialogue takes and scenes for the VR palace (`recordings/`, all five languages) | ThinkPad | done |
 | Give the women of the VR world the voices in `recordings/voices.json` | ThinkPad | next, after the VR pull requests |
+| Break up the very long lines in the VR game (`index.html`, `sw.js`) and make the offline file list with a script | either | open, after #170 |
 | Next heavy job | ThinkBook | to be chosen by the owner |
 | Russian sentences, dictionary words and phrases | ThinkBook | done |
 
