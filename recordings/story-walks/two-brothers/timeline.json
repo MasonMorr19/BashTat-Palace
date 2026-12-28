@@ -228,8 +228,8 @@
    "file": "two-brothers/sky/sun_1.mp3",
    "english_file": "two-brothers/tour/sun_1.mp3",
    "start": 70.25,
-   "end": 76.72,
-   "english_start": 74.04
+   "end": 77.05,
+   "english_start": 74.36
   },
   {
    "stop": "Sunset",
@@ -237,8 +237,8 @@
    "who": "The Sun",
    "text": "You walked all day in my light. Did you thank me?",
    "file": "two-brothers/tour/sun_2.mp3",
-   "start": 77.27,
-   "end": 80.54
+   "start": 77.6,
+   "end": 80.86
   },
   {
    "stop": "Sunset",
@@ -246,8 +246,8 @@
    "who": "Mason",
    "text": "Thank you for the light.",
    "file": "two-brothers/tour/mason_2.mp3",
-   "start": 81.09,
-   "end": 82.09
+   "start": 81.41,
+   "end": 82.41
   },
   {
    "stop": "Sunset",
@@ -255,8 +255,8 @@
    "who": "Colin",
    "text": "He's always the polite one.",
    "file": "two-brothers/tour/colin2_2.mp3",
-   "start": 82.64,
-   "end": 84.1
+   "start": 82.96,
+   "end": 84.43
   },
   {
    "stop": "Sunset",
@@ -264,8 +264,8 @@
    "who": "The Sun",
    "text": "I am not leaving. You are only turning away.",
    "file": "two-brothers/tour/sun_3.mp3",
-   "start": 84.65,
-   "end": 87.5
+   "start": 84.98,
+   "end": 87.82
   },
   {
    "stop": "The first light",
@@ -275,9 +275,9 @@
    "english": "I am Venus, the morning star.",
    "file": "two-brothers/sky/venus_1.mp3",
    "english_file": "two-brothers/tour/venus_1.mp3",
-   "start": 89.2,
-   "end": 93.89,
-   "english_start": 91.49
+   "start": 89.52,
+   "end": 94.21,
+   "english_start": 91.82
   },
   {
    "stop": "The first light",
@@ -285,8 +285,8 @@
    "text": "Сулпан",
    "english": "Venus",
    "file": "two-brothers/sky/word_venus.mp3",
-   "start": 94.44,
-   "end": 95.23
+   "start": 94.76,
+   "end": 95.55
   },
   {
    "stop": "The first light",
@@ -294,8 +294,8 @@
    "who": "Colin",
    "text": "Wait. The morning star? It's evening.",
    "file": "two-brothers/tour/colin2_3.mp3",
-   "start": 95.78,
-   "end": 98.38
+   "start": 96.1,
+   "end": 98.71
   },
   {
    "stop": "The first light",
@@ -303,8 +303,8 @@
    "who": "Venus",
    "text": "I have two jobs.",
    "file": "two-brothers/tour/venus_2.mp3",
-   "start": 98.93,
-   "end": 100.13
+   "start": 99.26,
+   "end": 100.45
   },
   {
    "stop": "The first light",
@@ -312,8 +312,8 @@
    "who": "Mason",
    "text": "People once had two names for her. One for the evening, one for the morning.",
    "file": "two-brothers/tour/mason_3.mp3",
-   "start": 100.68,
-   "end": 104.93
+   "start": 101.0,
+   "end": 105.25
   },
   {
    "stop": "The first light",
@@ -321,8 +321,8 @@
    "who": "Venus",
    "text": "And you two share one face.",
    "file": "two-brothers/tour/venus_3.mp3",
-   "start": 105.48,
-   "end": 107.48
+   "start": 105.8,
+   "end": 107.8
   },
   {
    "stop": "The first light",
@@ -330,14 +330,14 @@
    "who": "Colin",
    "text": "Oh, she's good.",
    "file": "two-brothers/tour/colin2_4.mp3",
-   "start": 108.03,
-   "end": 109.44
+   "start": 108.35,
+   "end": 109.76
   },
   {
    "stop": "Moonrise",
    "cue": "flute",
-   "start": 111.14,
-   "end": 117.34
+   "start": 111.46,
+   "end": 117.66
   },
   {
    "stop": "Moonrise",
@@ -347,9 +347,9 @@
    "english": "I am the Moon. Don't be afraid, the night is bright.",
    "file": "two-brothers/sky/moon_1.mp3",
    "english_file": "two-brothers/tour/moon_1.mp3",
-   "start": 117.89,
-   "end": 125.99,
-   "english_start": 121.53
+   "start": 118.21,
+   "end": 126.31,
+   "english_start": 121.85
   },
   {
    "stop": "Moonrise",
@@ -357,8 +357,8 @@
    "text": "ай",
    "english": "moon",
    "file": "two-brothers/sky/word_moon.mp3",
-   "start": 126.54,
-   "end": 126.85
+   "start": 126.86,
+   "end": 127.17
   },
   {
    "stop": "Moonrise",
@@ -366,8 +366,8 @@
    "who": "Mason",
    "text": "She shines with the Sun's light.",
    "file": "two-brothers/tour/mason_4.mp3",
-   "start": 127.4,
-   "end": 129.33
+   "start": 127.72,
+   "end": 129.65
   },
   {
    "stop": "Moonrise",
@@ -375,8 +375,8 @@
    "who": "The Moon",
    "text": "Borrowed light still shows the way.",
    "file": "two-brothers/tour/moon_2.mp3",
-   "start": 129.88,
-   "end": 132.05
+   "start": 130.2,
+   "end": 132.37
   },
   {
    "stop": "Moonrise",
@@ -384,8 +384,8 @@
    "who": "Colin",
    "text": "Mason borrows my jacket. It never comes back.",
    "file": "two-brothers/tour/colin2_5.mp3",
-   "start": 132.6,
-   "end": 135.6
+   "start": 132.92,
+   "end": 135.93
   },
   {
    "stop": "Moonrise",
@@ -393,8 +393,8 @@
    "who": "The Moon",
    "text": "Tell me, which of you is older?",
    "file": "two-brothers/tour/moon_3.mp3",
-   "start": 136.15,
-   "end": 138.3
+   "start": 136.48,
+   "end": 138.63
   },
   {
    "stop": "Moonrise",
@@ -402,8 +402,8 @@
    "who": "Mason",
    "text": "I am, of course.",
    "file": "two-brothers/tour/mason_5.mp3",
-   "start": 138.85,
-   "end": 140.24
+   "start": 139.18,
+   "end": 140.57
   },
   {
    "stop": "Moonrise",
@@ -411,8 +411,8 @@
    "who": "Colin",
    "text": "No, I am, of course.",
    "file": "two-brothers/tour/colin2_6.mp3",
-   "start": 140.79,
-   "end": 142.26
+   "start": 141.12,
+   "end": 142.59
   },
   {
    "stop": "Moonrise",
@@ -420,8 +420,8 @@
    "who": "The Moon",
    "text": "Some things even I have not seen.",
    "file": "two-brothers/tour/moon_4.mp3",
-   "start": 142.81,
-   "end": 144.92
+   "start": 143.14,
+   "end": 145.24
   },
   {
    "stop": "Good night",
@@ -429,8 +429,8 @@
    "who": "The Moon",
    "text": "And you, traveler? What is your name?",
    "file": "two-brothers/tour/moon_5.mp3",
-   "start": 146.62,
-   "end": 149.09
+   "start": 146.94,
+   "end": 149.41
   },
   {
    "stop": "Good night",
@@ -438,14 +438,14 @@
    "who": "Colin",
    "text": "Go on. Tell them your name.",
    "file": "two-brothers/tour/colin2_7.mp3",
-   "start": 149.64,
-   "end": 150.96
+   "start": 149.96,
+   "end": 151.29
   },
   {
    "stop": "Good night",
    "cue": "your turn",
-   "start": 151.06,
-   "end": 153.46
+   "start": 151.39,
+   "end": 153.79
   },
   {
    "stop": "Good night",
@@ -453,8 +453,8 @@
    "who": "Venus",
    "text": "Sleep well. I will wake the sky.",
    "file": "two-brothers/tour/venus_4.mp3",
-   "start": 154.01,
-   "end": 156.59
+   "start": 154.34,
+   "end": 156.92
   },
   {
    "stop": "Good night",
@@ -464,9 +464,9 @@
    "english": "We will meet tomorrow, traveler.",
    "file": "two-brothers/sky/sun_2.mp3",
    "english_file": "two-brothers/tour/sun_4.mp3",
-   "start": 157.14,
-   "end": 161.06,
-   "english_start": 159.38
+   "start": 157.47,
+   "end": 161.39,
+   "english_start": 159.71
   },
   {
    "stop": "Good night",
@@ -474,8 +474,8 @@
    "who": "Mason",
    "text": "Same path tomorrow?",
    "file": "two-brothers/tour/mason_6.mp3",
-   "start": 161.61,
-   "end": 162.61
+   "start": 161.94,
+   "end": 162.93
   },
   {
    "stop": "Good night",
@@ -483,14 +483,14 @@
    "who": "Colin",
    "text": "Same path.",
    "file": "two-brothers/tour/colin2_8.mp3",
-   "start": 163.16,
-   "end": 163.94
+   "start": 163.48,
+   "end": 164.27
   },
   {
    "stop": "Good night",
    "cue": "flute",
-   "start": 164.49,
-   "end": 173.09
+   "start": 164.82,
+   "end": 173.42
   }
  ]
 }
