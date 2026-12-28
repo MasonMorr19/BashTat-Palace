@@ -15,4 +15,5 @@ dialogue-practice/
 *.webm
 *.jpg.local
 # Computer-made clips that are already public (tools/build_vr_public_speech.py). Private recordings stay ignored.
+!public-speech/dialogue/
 !public-speech/**/*.mp3
