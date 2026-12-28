@@ -27,8 +27,9 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 
 ## Now (28 December 2026)
 
-- **Listening check:** 148,780 of 161,260 clips heard at 6:05 in the morning, Pacific time. The scores are on the
-  branch `claude/laptop2-listen-scores`, in `audio_check/`. **ThinkBook: finish this first.**
+- **Listening check:** done, all 161,260 clips heard. The scores are in `audio_check/`. Of the phrases and
+  sentences, 242 scored below -3 (Russian 57, Bashkort 19, Tatar 74, Turkish 92). Nobody has listened to them yet.
+  The single-word scores are from before the 8,103 word clips were replaced.
 - **Requested words:** 57 words are ready in two batches on the ThinkPad, waiting for review.
 - **Public game:** A Village Evening, seven rooms and 33 words, is in pull request 174.
 
@@ -53,7 +54,7 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 
 ## Next
 
-1. ThinkBook: finish the listening check, then list the worst single words, starting with the ones the VR worlds use.
+1. ThinkBook: list the worst single words, starting with the ones the VR worlds use.
 2. Record those words again, and keep a new take only if two recognizers agree that it is clearer.
 3. A Bashkort, a Tatar and a Tagalog speaker listen to the words and check the seven draft lines in
    `recordings/peace-commons-lines-draft.md`.
@@ -68,3 +69,4 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 ## Log
 
 - 2026-12-28, Claude (app session, ThinkPad): page started.
+- 2026-12-28, Claude (ThinkBook): listening check finished; scores added in `audio_check/`.

@@ -36,7 +36,9 @@ songs/private/
 
 # clips waiting to be compared by ear (tools/retake.py)
 retakes/
-audio_check/
+# listening check: only the scores are kept in git
+audio_check/*
+!audio_check/*.tsv
 
 # VR dialogue recorder log (tools/record_dialogue.py)
 recordings/record_dialogue.log
