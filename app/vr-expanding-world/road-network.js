@@ -64,11 +64,11 @@ window.RoadNetwork=(()=>{
   const surf=ROAD_SURFACES[city],st=surf.stats;
   function flat(src,h){let a=[];for(let i=0;i<src.length;i+=2)a.push(src[i],h,src[i+1]);return a}
   // Joined road polygons and sidewalk rings never overlap in plan view.
-  batch(root,flat(surf.road,.021),'#4a525c');
-  batch(root,flat(surf.dash,.034),'#e3e1d0');
-  batch(sidewalk,flat(surf.pavement,.028),'#b5b0a1');
-  batch(sidewalk,flat(surf.curb,.066),'#ddd5be');
-  batch(sidewalk,flat(surf.cross,.037),'#f3efdc');
+  batch(root,flat(surf.road,.028),'#4a525c');
+  batch(root,flat(surf.dash,.048),'#e3e1d0');
+  batch(sidewalk,flat(surf.pavement,.042),'#b5b0a1');
+  batch(sidewalk,flat(surf.curb,.078),'#ddd5be');
+  batch(sidewalk,flat(surf.cross,.058),'#f3efdc');
   const crossingCount=st.crossings,sideLen=st.sidewalkArea/st.sidewalkWidth;
   let signCount=0;for(const j of net.junctions.filter(j=>j.names[0].replace(/улица|ул\.|проспект/gi,'').trim()!==j.names[1].replace(/улица|ул\.|проспект/gi,'').trim()).sort((a,b)=>nearRoute(a.p,data)-nearRoute(b.p,data)).slice(0,18))if(makeSign(j,canMove,data))signCount++;
   generateLanes(data,canMove);makeCars();meta={ways:roads.length,named:new Set(roads.map(r=>r.name).filter(Boolean)).size,junctions:net.junctions.length,signs:signCount,crossings:crossingCount,sidewalkMeters:Math.round(sideLen),sidewalkArea:st.sidewalkArea,roadOverlapM2:st.roadOverlapM2,sidewalkCoveragePct:st.sidewalkCoveragePct,lanes:lanes.length,source:net.source};
@@ -79,3 +79,4 @@ window.RoadNetwork=(()=>{
  function setSeason(mode){root?.traverse(o=>{let m=o.material,s=m?.userData?.seasonSurface;if(!s)return;m.color.copy(s.original);if(mode==='monsoon')m.color.multiplyScalar(s.kind==='road'?.61:.8);else if(mode==='winter')m.color.lerp(new T.Color(s.kind==='road'?'#b3bdc1':'#eae9df'),s.kind==='road'?.42:.7);else if(mode==='autumn')m.color.lerp(new T.Color('#b4aa94'),.12)})}
  return {build,goJunction,nextJunction,clear,tick,motorKind,setSeason,get info(){return {...meta,vehicles:cars.length,positions:cars.map(c=>({name:c.lane.name,x:c.q?.x,z:c.q?.z,t:c.t,dir:c.lane.path.segments[0]?.dx,pause:c.pause}))}}};
 })();
+

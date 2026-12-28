@@ -6,3 +6,11 @@ sound/tour/
 *.mp3
 .env*
 __pycache__/
+
+dialogue-practice/
+*.m4a
+*.flac
+*.mkv
+*.mp4
+*.webm
+*.jpg.local

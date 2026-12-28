@@ -43,8 +43,8 @@ window.DailyLife=(()=>{
  function model(p,i,walk){
   let s=skin[i%skin.length],c=p.wardrobe.color,leg=p.wardrobe.leg,shoe=p.wardrobe.shoe,stride=walk?Math.sin(clock*5+i*1.7)*.38:0,b=(...a)=>part('box',p,...a),sp=(...a)=>part('sphere',p,...a),cy=(...a)=>part('cyl',p,...a);
   cy(c,0,1.10,0,.40,.61,.27);sp(c,0,1.31,0,.45,.19,.30);cy(s,0,1.42,0,.12,.14,.14);sp(s,0,1.61,.02,.24,.30,.24);sp('#463932',0,1.71,-.015,.245,.14,.24);
-
-
+  
+  
   for(let side of [-1,1]){const a=stride*side;cy(leg,side*.105,.43,Math.sin(a)*.16,.135,.78,.14,a);b(shoe,side*.105,.07,Math.sin(a)*.32+.07,.18,.12,.28);cy(c,side*.25,1.09,-Math.sin(a)*.11,.12,.44,.12,-a);sp(s,side*.25,.83,-Math.sin(a)*.22,.11,.14,.11)}
   NPCWardrobe.decorate((t,col,x,y,z,w,h,d,rz=0)=>part(t,p,col,x,y,z,w,h,d,0,rz),p.wardrobe,1.77,{moving:walk});if(p.type==='vendor'){}
   else if(i%3===0){b('#917a50',.35,.63,.03,.23,.26,.20);b('#d0b17f',.35,.80,.03,.03,.12,.12)}

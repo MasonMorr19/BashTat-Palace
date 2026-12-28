@@ -30,9 +30,11 @@ window.Residents=(()=>{
  function refresh(){const all=people.filter(p=>seen.has(p.key)).length;$('peopleCount').textContent=all+' / '+people.length+' residents met here. All characters are fictional adults.';}
  function talk(p){if(!$('peopleMode').checked)return false;const pos=rig.object3D.position,d=Math.hypot(pos.x-p.x,pos.z-p.z);
   if(d>5.5){$('peopleStatus').textContent='Walk closer to '+p.name+' (within 5 m).';p.panel.draw(p.name,[p.role,'Walk a little closer']);return false;}
-  if(p.step===0){p.step=1;seen.add(p.key);try{localStorage.setItem('v31-resident-meetings',JSON.stringify([...seen]));}catch(e){}p.panel.draw(p.name,[greetings[currentCity],p.role,'Select: practice words']);SpeechShelf.autoPhrase(greetings[currentCity],({ufa:'Һаумыһығыҙ',kazan:'Исәнмесез',tahanan:'kumusta'})[currentCity]);$('peopleStatus').textContent=p.name+': '+greetings[currentCity]+' '+p.prompt;SensoryTrail.pulse('action');refresh();}
-  else if(p.step===1){p.step=2;const w=p.words.slice(0,2).map(x=>x.word+' = '+x.gloss);p.panel.draw(p.name,w);SpeechShelf.autoWords(p.words.slice(0,2));$('peopleStatus').textContent=p.name+': '+p.prompt+' '+w.join(' | ');}
-  else{p.step=0;p.panel.draw(p.name,[SignLanguage.role(currentCity,p.role),p.role,'Select to greet']);$('peopleStatus').textContent='Practice complete. Meet another resident!';}
+  const role=/teacher|librarian/i.test(p.role)?'teacher':/market/i.test(p.role)?'shopkeeper':/caf|baker/i.test(p.role)?'host':/transit|bus/i.test(p.role)?'driver':'guide';
+  if(p.step===0){p.step=1;seen.add(p.key);try{localStorage.setItem('v31-resident-meetings',JSON.stringify([...seen]));}catch(e){}const take=LivingDialogue.resident(currentCity,'guide','welcome');p.panel.draw(p.name,[take?.line||greetings[currentCity],take?.english||p.role,'Select for conversation']);$('peopleStatus').textContent=p.name+': '+(take?.line||greetings[currentCity]);SensoryTrail.pulse('action');refresh();}
+  else if(p.step===1){p.step=2;const intent=({teacher:'repeat_word',shopkeeper:'shop_help',host:'offer_tea',driver:'board',guide:'culture'})[role];const take=LivingDialogue.resident(currentCity,role,intent);p.panel.draw(p.name,[take?.line||p.prompt,take?.english||'', 'Select to practice words']);$('peopleStatus').textContent=p.name+': '+(take?.line||p.prompt);}
+  else if(p.step===2){p.step=3;LivingDialogue.close();const w=p.words.slice(0,2).map(x=>x.word+' = '+x.gloss);p.panel.draw(p.name,w);SpeechShelf.autoWords(p.words.slice(0,2));$('peopleStatus').textContent=p.name+': '+p.prompt+' '+w.join(' | ');}
+  else{p.step=0;LivingDialogue.close();p.panel.draw(p.name,[SignLanguage.role(currentCity,p.role),p.role,'Select to greet']);$('peopleStatus').textContent='Practice complete. Meet another resident!';}
   return true;
  }
  function viewAngle(x,z,base,fn){

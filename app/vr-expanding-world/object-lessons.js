@@ -16,9 +16,9 @@ window.ObjectLessons=(()=>{
   clear();city=k;rig=player;enabled=$('objectEnabled').checked;
   const l=langs[city];
   function add(zone,title,word,p,condition=()=>true,dynamic=null){
-   const entry=concept(word),term=entry?.words?.[l];if(!term||!SpeechShelf.exact(l,term))return;
+   const entry=concept(word),term=entry?.words?.[l];if(!term)return;
    let a={id:city+':'+zone+':'+word,zone,title,word,term,p,condition,dynamic,panel:null,revealUntil:0,lastDraw:''};const area=zones.get(zone)||{title,items:[]};zones.set(zone,area);area.items.push(a);
-   a.panel=card({x:p.x,y:p.y,z:p.z},'Listen',[word,'Select to hear'],()=>select(a),'wayMenuObject-'+cards.length);a.panel.e.setAttribute('scale','0.21 0.21 0.21');cards.push(a);setVis(a.panel.e,false);
+   a.panel=card({x:p.x,y:p.y,z:p.z},'Study',[word,'Select to study'],()=>select(a),'wayMenuObject-'+cards.length);a.panel.e.setAttribute('scale','0.21 0.21 0.21');cards.push(a);setVis(a.panel.e,false);
   }
   for(const p of Neighborhood.info.plots){
    if(p.i<0)continue;let z='kiosk-'+p.i,name=['Tea stall','Book kiosk','Market stall','Waiting shelter','Flower garden','Water pavilion','Neighborhood porch'][p.i];
@@ -55,7 +55,7 @@ window.ObjectLessons=(()=>{
   }
   prompt=card({x:0,y:1.4,z:0},'Object challenge',['Choose an object'],()=>hearPrompt(),'wayMenuObjectPrompt');prompt.e.setAttribute('scale','0.24 0.24 0.24');setVis(prompt.e,false);
   $('objectEnabled').onchange=()=>{enabled=$('objectEnabled').checked;if(!enabled)cancel()};
-  status('Approach a marked object to hear its name. The corner menu opens a challenge.');
+  status('Approach a marked object to study its name. The corner menu opens a challenge.');
   lastStatus='';updateHud();
  }
  function areaNear(){
@@ -67,38 +67,38 @@ window.ObjectLessons=(()=>{
  function current(){return challenge?.queue[challenge.index]||null}
  function challengeText(){
   const q=current();if(!q)return '';
-  return ($('objectTextHint').checked?'Find: '+q.term:'Listen and choose')+' · '+(challenge.index+1)+'/'+challenge.queue.length+' · '+challenge.correct+' correct';
+  return (($('objectTextHint').checked||!SpeechShelf.exact(langs[city],q.term))?'Find: '+q.term:'Listen and choose')+' · '+(challenge.index+1)+'/'+challenge.queue.length+' · '+challenge.correct+' correct';
  }
  function updateHud(){
   const a=areaNear(),q=current(),key=[a?.key,seen.size,challenge?.index,challenge?.correct,challenge?.wrong,enabled,challenge?.zone].join('|');
-  if(key===lastStatus)return;lastStatus=key;$('objectCount').textContent=cards.length+' interactive objects in '+city+' · '+seen.size+' objects heard across regions · '+Object.values(scores).reduce((a,b)=>a+b,0)+' challenges completed';
+  if(key===lastStatus)return;lastStatus=key;$('objectCount').textContent=cards.length+' interactive objects in '+city+' · '+seen.size+' objects studied across regions · '+Object.values(scores).reduce((a,b)=>a+b,0)+' challenges completed';
   $('objectNearby').textContent=a?'Nearby: '+a.z.title:'Walk near a kiosk, tea house, bus shelter or venue.';
   $('objectChallenge').textContent=challenge?'Cancel challenge':'Start nearby challenge';$('objectPrompt').textContent=q?challengeText():'';
   $('objectHear').disabled=!q;
  }
  function drawPrompt(){
   if(!prompt)return;
-  let q=current();if(q)prompt.draw($('objectTextHint').checked?q.term:'Listen and choose',['Find the matching object',(challenge.index+1)+' / '+challenge.queue.length+' · '+challenge.correct+' correct','Select here to hear again']);
+  let q=current();if(q)prompt.draw(($('objectTextHint').checked||!SpeechShelf.exact(langs[city],q.term))?q.term:'Listen and choose',['Find the matching object',(challenge.index+1)+' / '+challenge.queue.length+' · '+challenge.correct+' correct','Select for the word']);
  }
- function hearPrompt(){const q=current();if(!q)return false;SpeechShelf.playWords([q.term],langs[city]);return true}
+ function hearPrompt(){const q=current();if(!q)return false;if(SpeechShelf.exact(langs[city],q.term))SpeechShelf.playWords([q.term],langs[city]);else{drawPrompt();$('objectPrompt').textContent=challengeText()}return true}
  function cancel(){challenge=null;status('Explore and select objects freely.');updateHud();return true}
  function start(){
   if(challenge)return cancel(); if(!enabled){status('Enable object learning first.');return false}
   const a=areaNear();if(!a){status('Move closer to a scene with at least two learning objects.');return false}
   const pool=[...a.live];for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
   challenge={zone:a.key,title:a.z.title,queue:pool.slice(0,Math.min(3,pool.length)),index:0,correct:0,wrong:0};
-  status('Challenge: '+challenge.title+'. Hear the word and select the physical object.');drawPrompt();updateHud();hearPrompt();return true;
+  status('Challenge: '+challenge.title+'. Study the word and select the physical object.');drawPrompt();updateHud();hearPrompt();return true;
  }
  function select(a){
   if(!enabled||!a.condition()||!rig)return false;const p=rig.object3D.position;
   if(Math.hypot(p.x-a.p.x,p.z-a.p.z)>7){status('Walk closer to the object.');return false}
   if(challenge){
    const q=current();if(a.zone!==challenge.zone){status('Stay in the current learning station.');return false}
-   if(a!==q){challenge.wrong++;status('Not that object. Listen again and try another.');hearPrompt();updateHud();return false}
+   if(a!==q){challenge.wrong++;status('Not that object. Review the word and try another.');hearPrompt();updateHud();return false}
    challenge.correct++;seen.add(a.id);a.revealUntil=performance.now()+2200;challenge.index++;
    if(challenge.index>=challenge.queue.length){const c=challenge;scores[city+':'+c.zone]=(scores[city+':'+c.zone]||0)+1;persist();challenge=null;status('Challenge complete: '+c.correct+'/'+c.queue.length+' objects found · '+c.wrong+' retry'+(c.wrong===1?'':'s')+'.');SpeechShelf.playWords([a.term],langs[city]);}
    else{persist();status('Correct! Now find the next object.');drawPrompt();hearPrompt()}
-  }else{seen.add(a.id);a.revealUntil=performance.now()+5500;persist();status(a.word+' = '+a.term+' · existing project audio');SpeechShelf.playWords([a.term],langs[city]);}
+  }else{seen.add(a.id);a.revealUntil=performance.now()+5500;persist();status(a.word+' = '+a.term+' · vocabulary caption');SpeechShelf.playWords([a.term],langs[city]);}
   updateHud();return true
  }
  function tick(head,fwd){
@@ -107,7 +107,7 @@ window.ObjectLessons=(()=>{
   // Do not keep a previous room's quiz when the learner leaves its scene.
   if(challenge&&!zones.get(challenge.zone)?.items.some(a=>a.condition()&&Math.hypot(p.x-a.p.x,p.z-a.p.z)<13)){challenge=null;status('Challenge ended because you left the station.')}
   for(const a of cards){if(a.dynamic){const q=a.dynamic();if(q){a.p.copy(q);a.panel.e.object3D.position.copy(q)}}const d=Math.hypot(p.x-a.p.x,p.z-a.p.z),show=enabled&&a.condition()&&d<7.1&&(!challenge||a.zone===challenge.zone&&!a.dynamic);setVis(a.panel.e,show);if(!show)continue;
-   const revealed=t<a.revealUntil&&!challenge,mode=challenge?'quiz':revealed?'shown':'listen';if(a.lastDraw!==mode){a.lastDraw=mode;a.panel.draw(mode==='quiz'?'?':revealed?a.term:'Listen',[mode==='quiz'?'Select object':a.word,mode==='quiz'?'':revealed?'Select to replay':'Select to hear']);}
+   const revealed=t<a.revealUntil&&!challenge,mode=challenge?'quiz':revealed?'shown':'study';if(a.lastDraw!==mode){a.lastDraw=mode;a.panel.draw(mode==='quiz'?'?':revealed?a.term:'Study',[mode==='quiz'?'Select object':a.word,mode==='quiz'?'':revealed?'Select to review':'Select to study']);}
   }
   if(prompt){let show=enabled&&!!current();setVis(prompt.e,show);if(show){let flat=new T.Vector3(fwd.x,0,fwd.z);if(flat.lengthSq()<.01)flat.set(0,0,-1);else flat.normalize();const r=new T.Vector3(-flat.z,0,flat.x);prompt.e.object3D.position.copy(head.clone().addScaledVector(flat,1.3).addScaledVector(r,-.46).add(new T.Vector3(0,.25,0)));prompt.e.object3D.lookAt(head)}}
   if(t-lastTick>250){lastTick=t;updateHud()}

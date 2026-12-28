@@ -19,11 +19,11 @@ window.CultureWalk=(()=>{
  function advance(d=1){if(!queue.length){status.textContent='Choose your own audio files first.';return false;}return selectQueue((queueIndex+d+queue.length)%queue.length,true);}
  $('musicQueue').onchange=()=>{const i=$('musicQueue').value;if(i!=='')selectQueue(Number(i),!audio.paused);};
  $('musicNext').onclick=()=>advance(1);$('musicPrev').onclick=()=>advance(-1);
- $('musicUseFolder').onclick=()=>{if(libraryEntries.length)setQueue(libraryEntries.map(v=>({name:v.name,url:v.url})));else status.textContent='No audio recordings in laptop music folder.';};
+ $('musicUseFolder').onclick=()=>{if(libraryEntries.length)setQueue(libraryEntries.map(v=>({name:v.name,url:v.url})));else status.textContent='Local server music folder is unavailable.';};
  $('musicFile').onchange=()=>{const fs=[...$('musicFile').files];if(fs.length)setQueue(fs.map(f=>({name:f.name,file:f})));};
 
  $('musicLoad').onclick=()=>{try{const u=new URL($('musicStream').value.trim());if(u.protocol!=='https:'||u.username||u.password)throw Error('Use an authorized HTTPS audio URL.');setQueue([]);choose(u.href,u.hostname,'stream');}catch(e){status.textContent=e.message;}};
- async function refresh(){try{let r=await fetch('/api/music',{cache:'no-store'});if(!r.ok)throw Error('Local library unavailable');let entries=await r.json();libraryEntries=entries;const select=$('musicLibrary'),selected=select.value;select.replaceChildren(new Option(entries.length?'Choose laptop audio':'No files in laptop music folder',''));for(let item of entries)select.add(new Option(item.name,item.url));select.value=selected; }catch(e){status.textContent='Laptop music library needs the local V19 server. Local file selection still works.';}}
+ async function refresh(){libraryEntries=[];status.textContent="Local server music library is unavailable. Choose your own authorized local audio files.";}
  $('musicRefresh').onclick=refresh;$('musicLibrary').onchange=()=>{const s=$('musicLibrary');if(s.value){setQueue(libraryEntries.map(v=>({name:v.name,url:v.url})));const i=queue.findIndex(v=>v.url===s.value);if(i>=0)selectQueue(i,false);}};
  queueSync();refresh();window.addEventListener('pagehide',()=>{audio.pause();if(blob)URL.revokeObjectURL(blob);});
  function build({entity,card,canMove,built,world,data}){

@@ -68,3 +68,4 @@ window.BlockDetails=(()=>{
  function order(){orderTime=currentTime}
  return {build,clear,blocks,tick,order,toggleAudio,get info(){return {...stats,enabled,audio:audioEnabled,audioState:audio?.state||'off',level,display:!!display,steam:steam.length}}};
 })();
+

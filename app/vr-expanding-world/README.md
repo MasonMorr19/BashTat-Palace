@@ -1,4 +1,4 @@
-# Memory Palace V58 | Expanding World
+# Memory Palace V64 | Natural World
 
 Public-safe development checkpoint. This is a separate snapshot, not a replacement for the original private build or main.
 
@@ -14,9 +14,14 @@ From this directory run `python -m http.server 8673 --bind 127.0.0.1`, then visi
 - Directional day/night cycle, moving projected shadows, street lamps and four seasons.
 - Five-language living dialogue with three shuffled alternatives per intent (120 draft script lines). Review with native speakers before recording. Recording kit included. No protected game dialogue reproduced.
 
+- Native Gamepad controller profile, analog desktop movement, optional Quest grip inspection, spatial object study and in-world action menu.
+- Twelve original Blender physical objects for market, cafe, school and arena stations; text-first vocabulary labels.
+- Three original tileable PBR material families (brick, aged concrete, wood), distance-based decoration batches, contact shadows and wet-pavement material variation.
+- Peace Commons: fictional dialogue captions and alternate peaceful outcomes; optional user-supplied local narrator file.
+
 ## Media and privacy
 
-The public build omits all regional pronunciation recordings, synthetic tour voice files, personalized dialogue audio, private source indexes, machine paths, user data, screenshots, credentials and recordings. Existing original instrumental/ambient scores and attributed visual assets are included. Public word lookup and audio-dependent exercises remain limited until authorized recordings and matching index are installed locally. Tour captions work without narration. For a private local build, restore the authorized `speech/` files and `pronunciation-data.js`, place the authorized tour MP3 files in `sound/tour/`, set `TOUR_GUIDE_AUDIO_BUNDLED=true`, add only those files to the service-worker URL list and bump the cache version. Do not commit them. Dialogue recordings can be imported locally using the supplied recording manifest.
+The public build omits all regional pronunciation recordings, synthetic tour voice files, personalized dialogue audio, private source indexes, machine paths, user data, screenshots, credentials and recordings. Existing original instrumental/ambient scores and attributed visual assets are included. Public word lookup is text-only, and object challenges show vocabulary captions when no authorized sound is supplied. Optional dialogue file imports stay in a browser session. Peace Commons NPC captions do not request missing audio. No personal library, microphone, listening lab or source-index server is included. Tour captions work without narration. For a private local build, restore the authorized `speech/` files and `pronunciation-data.js`, place the authorized tour MP3 files in `sound/tour/`, set `TOUR_GUIDE_AUDIO_BUNDLED=true`, add only those files to the service-worker URL list and bump the cache version. Do not commit them. Dialogue recordings can be imported locally using the supplied recording manifest.
 
 ## Attribution and limitations
 
@@ -27,3 +32,5 @@ NASA Blue Marble historical imagery: see `geo-sources.json`. CC0 Poly Haven asse
 ## Checkpoint cadence
 
 Publish a tested public-safe development checkpoint every three versions, starting V58, then V61, V64, V67, etc. Keep main and each local experimental build unchanged. Use a separate branch/draft pull request, verify the staged file list and public desktop/offline behavior, and report the PR URL and any missing hardware/recording tests before merging. No automatic merges or public private-media uploads.
+
+See V64 ASSET SOURCES.md for original additions and QA.md for validation limits. The private/local test does not imply that the separate public edition has passed real desktop, offline, or hardware playtests.

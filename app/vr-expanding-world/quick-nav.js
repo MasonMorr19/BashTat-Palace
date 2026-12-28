@@ -11,7 +11,7 @@ window.SpeechShelf=(()=>{
  async function find(l,w){
   const term=String(w||'').trim();if(!term||!langNames[l])return null;
   let local=exact(l,term);if(local)return local;
-  try{const r=await fetch('/api/pronunciation?lang='+encodeURIComponent(l)+'&word='+encodeURIComponent(term),{cache:'no-store'});if(!r.ok)return null;return await r.json()}catch{return null}
+  return null; // This public static edition has no private pronunciation lookup server.
  }
  function stop(){seq++;if(now){now.pause();now.removeAttribute('src');now=null;} }
  function playOne(clip,ticket){
@@ -20,11 +20,11 @@ window.SpeechShelf=(()=>{
    const a=new Audio(clip.url);now=a;a.volume=Number($('speechVolume').value)/100;
    a.playbackRate=Number($('speechPace').value);a.preload='auto';
    let done=false;const finish=ok=>{if(done)return;done=true;if(now===a)now=null;resolve(ok)};
-   a.onended=()=>finish(true);a.onerror=()=>finish(false);a.onpause=()=>finish(false);
+   a.onended=()=>finish(true);a.onerror=()=>finish(false);a.onpause=()=>finish(a.ended||Number.isFinite(a.duration)&&a.currentTime>=a.duration-.03);
    a.play().catch(()=>finish(false));
   })
  }
- async function playClips(clips){stop();let ticket=seq;
+ async function playClips(clips){window.LivingDialogue?.stopAudio();window.PeaceCommons?.stopSpeech();stop();let ticket=seq;
   if(!clips.length){report('No matching recording. Use word lookup or add it to your practice list.');return false}
   for(const c of clips){if(ticket!==seq)return false;report('Playing '+c.word+' • '+c.voice);if(!await playOne(c,ticket)){if(ticket===seq)report('Playback did not start. Select Play again.');return false}}
   if(ticket===seq)report('Finished • '+clips.map(c=>c.word).join(' / '));return true
@@ -43,22 +43,22 @@ window.SpeechShelf=(()=>{
  }
  async function lookup(){let ticket=++searchTicket,l=$('lookupLang').value,w=$('lookupWord').value.trim();selection=null;$('lookupPlay').disabled=true;$('lookupSave').disabled=!w;
   if(!w){report('Enter the exact word or phrase.');return}
-  report('Searching local source indexes…');let c=await find(l,w);if(ticket!==searchTicket)return;selection=c;
+  report('Searching the included public vocabulary…');let c=await find(l,w);if(ticket!==searchTicket)return;selection=c;
   if(c){report('Recording found: '+c.word+' • '+c.voice+(c.gloss?' • '+c.gloss:'')+(c.external?' • laptop source':' • bundled offline'));$('lookupPlay').disabled=false}
-  else report('No exact recording in available indexes for '+w+' ('+langNames[l]+'). Save as a recording gap, or check spelling.');
+  else report('No bundled recording for '+w+' ('+langNames[l]+'). Save as a recording gap, or check spelling.');
   $('lookupSave').disabled=false;
  }
  function save(){const l=$('lookupLang').value,w=$('lookupWord').value.trim();if(!w)return;let r={lang:l,word:w,available:!!selection};practice=practice.filter(x=>!(x.lang===l&&norm(x.word)===norm(w)));practice.push(r);try{localStorage.setItem('palace-v42-practice',JSON.stringify(practice))}catch{}renderPractice();report((selection?'Saved for practice: ':'Saved as a recording gap: ')+w)}
  function renderBank(){
   const l=$('bankLang').value,q=norm($('bankSearch').value),el=$('bankResults');el.replaceChildren();let rows=data.bank.filter(r=>r.words[l]&&(!q||norm(r.gloss).includes(q)||norm(r.words[l]).includes(q)));
-  $('bankCount').textContent=rows.length+' vocabulary concepts; attach authorized recordings locally';
+  $('bankCount').textContent=rows.length+' vocabulary concepts; public captions only';
   for(const r of rows.slice(0,24)){const b=document.createElement('button');b.textContent=r.words[l]+' · '+r.gloss;b.onclick=()=>playWords([r.words[l]],l);el.append(b)}
  }
  $('speechStop').onclick=stop;$('speechReplay').onclick=playStop;$('lookupGo').onclick=lookup;$('lookupWord').onkeydown=e=>{if(e.key==='Enter')lookup()};
  $('lookupWord').oninput=$('lookupLang').onchange=()=>{searchTicket++;selection=null;$('lookupPlay').disabled=true;$('lookupSave').disabled=true;};
  $('lookupPlay').onclick=()=>selection&&playClips([selection]);$('lookupSave').onclick=save;$('bankLang').onchange=$('bankSearch').oninput=renderBank;
  $('speechVolume').oninput=()=>{if(now)now.volume=Number($('speechVolume').value)/100};$('speechPace').onchange=()=>{if(now)now.playbackRate=Number($('speechPace').value)};
- renderBank();renderPractice();$('speechCoverage').textContent=Object.entries(data.summary.available).map(([k,n])=>langNames[k]+': '+n).join(' · ')+' bundled clips. Public checkpoint: word recordings are not distributed; add authorized local audio.';
+ renderBank();renderPractice();$('speechCoverage').textContent=Object.entries(data.summary.available).map(([k,n])=>langNames[k]+': '+n).join(' · ')+' bundled clips. Public checkpoint: pronunciation recordings are not distributed.';
  return {find,exact,playStop,playWords,autoWords,autoPhrase,renderStop,stop,get active(){return !!now},get summary(){return data.summary}};
 })();
 window.QuickNav=(()=>{
