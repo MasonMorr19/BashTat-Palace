@@ -1,0 +1,162 @@
+{
+  "schema": "memory-palace-character-rig/1",
+  "version": "V77 canonical baseline",
+  "date": "2026-12-28",
+  "owner": "Dot: models, rigging, animation, QA; Claude audio processing only",
+  "joints": [
+    {
+      "name": "Root",
+      "parent": null
+    },
+    {
+      "name": "Pelvis",
+      "parent": "Root"
+    },
+    {
+      "name": "Spine",
+      "parent": "Pelvis"
+    },
+    {
+      "name": "Chest",
+      "parent": "Spine"
+    },
+    {
+      "name": "Neck",
+      "parent": "Chest"
+    },
+    {
+      "name": "Head",
+      "parent": "Neck"
+    },
+    {
+      "name": "Clavicle.L",
+      "parent": "Chest"
+    },
+    {
+      "name": "UpperArm.L",
+      "parent": "Clavicle.L"
+    },
+    {
+      "name": "Forearm.L",
+      "parent": "UpperArm.L"
+    },
+    {
+      "name": "Hand.L",
+      "parent": "Forearm.L"
+    },
+    {
+      "name": "Clavicle.R",
+      "parent": "Chest"
+    },
+    {
+      "name": "UpperArm.R",
+      "parent": "Clavicle.R"
+    },
+    {
+      "name": "Forearm.R",
+      "parent": "UpperArm.R"
+    },
+    {
+      "name": "Hand.R",
+      "parent": "Forearm.R"
+    },
+    {
+      "name": "Thigh.L",
+      "parent": "Pelvis"
+    },
+    {
+      "name": "Shin.L",
+      "parent": "Thigh.L"
+    },
+    {
+      "name": "Foot.L",
+      "parent": "Shin.L"
+    },
+    {
+      "name": "Toe.L",
+      "parent": "Foot.L"
+    },
+    {
+      "name": "Thigh.R",
+      "parent": "Pelvis"
+    },
+    {
+      "name": "Shin.R",
+      "parent": "Thigh.R"
+    },
+    {
+      "name": "Foot.R",
+      "parent": "Shin.R"
+    },
+    {
+      "name": "Toe.R",
+      "parent": "Foot.R"
+    }
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "duration": 3
+    },
+    {
+      "name": "walk",
+      "duration": 0.9333333333333333
+    },
+    {
+      "name": "jog",
+      "duration": 0.6666666666666666
+    },
+    {
+      "name": "talk",
+      "duration": 2.4
+    },
+    {
+      "name": "cup_hold",
+      "duration": 2
+    },
+    {
+      "name": "greet77",
+      "duration": 2.4
+    },
+    {
+      "name": "look77",
+      "duration": 2.4
+    }
+  ],
+  "requiredMorphs": [
+    "Blink",
+    "Smile",
+    "JawOpen"
+  ],
+  "optionalMorphs": [
+    "BrowFrown"
+  ],
+  "referenceModels": [
+    {
+      "name": "palace_man_motion77.glb",
+      "path": "physical/characters/motion77/palace_man_motion77.glb",
+      "sha256": "38fe6ae5e26aebf437454906edcc39721311ce7c8ca74c7494e710c3a20aa939",
+      "bytes": 614744,
+      "origin": "Original Memory Palace V77, derived from the original V70+ guide/mediator models; no external character download."
+    },
+    {
+      "name": "palace_woman_motion77.glb",
+      "path": "physical/characters/motion77/palace_woman_motion77.glb",
+      "sha256": "63b5e445b870eb69478800010a2548cd0c690057f8af5d2fbadaa87748c5b237",
+      "bytes": 600152,
+      "origin": "Original Memory Palace V77, derived from the original V70+ guide/mediator models; no external character download."
+    }
+  ],
+  "budget": {
+    "maxBytesPerModel": 2097152,
+    "desktopNearbyAnimated": 2,
+    "vrNearbyAnimated": 1
+  },
+  "notes": [
+    "Bone hierarchy and naming must remain stable. GLTFLoader may remove punctuation; map normalized names for runtime only.",
+    "Canonical base has exactly 22 joint names; extensions need a separately reviewed compatibility mapping. Do not silently replace the reference GLBs; candidate variants must pass the same structural checks.",
+    "Pedestrian movement remains on existing sidewalk coordinates; do not replace named cast with a generic model. Preserve original actor identities, outfits, audio and interaction IDs.",
+    "Use in-place motions and a bounded nearby animated crowd; test actual browser frame-time and native import, no physical XR claim.",
+    "Private and nonredistributable media must never enter this package or public manifests."
+  ]
+}
