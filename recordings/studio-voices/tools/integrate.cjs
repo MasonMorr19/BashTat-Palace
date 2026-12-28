@@ -1,13 +1,14 @@
 // Wire the studio voices into the V80A copy. Always starts from untouched V80 files, so it can be run again.
-const fs=require('fs'),path=require('path'),R=process.env.PALACE_DIR+'/',SRC=R+'Memory Palace Living Characters V80/',DST=R+'Memory Palace Studio Voices V80A/',HERE=__dirname+'/';
+const real=require('fs'),path=require('path'),WRITE=process.argv.includes('--write'),fs={...real};let would=0;if(!WRITE)for(const k of ['writeFileSync','copyFileSync','rmSync','mkdirSync'])fs[k]=()=>{would++};
+const R=process.env.PALACE_DIR+'/',SRC=R+'Memory Palace Living Characters V80/',DST=R+'Memory Palace Studio Voices V80A/',HERE=__dirname+'/';
 if(!fs.existsSync(DST+'dist/index.html'))throw Error('V80A copy missing');
-const L=JSON.parse(fs.readFileSync(HERE+'lines.json','utf8')),BUS=JSON.parse(fs.readFileSync(HERE+'bus_local.json','utf8'));
+const L=JSON.parse(fs.readFileSync(HERE+'lines.json','utf8')).filter(b=>!b.id.startsWith('lh_')),BUS=JSON.parse(fs.readFileSync(HERE+'bus_local.json','utf8'));
 function patch(file,reps){let s=fs.readFileSync(SRC+file,'utf8');for(const [a,b,n=1] of reps){const c=s.split(a).length-1;if(c!==n)throw Error(file+': expected '+n+' found '+c+' of: '+a.slice(0,90));s=s.split(a).join(b)}fs.writeFileSync(DST+file,s)}
 // ---- clips and data
 const out=DST+'dist/studio-voices/';fs.rmSync(out,{recursive:true,force:true});
 const D={narrator:'Lauren, the Language Practice Tutor voice (ElevenLabs)',note:'English takes: ElevenLabs eleven_v4. Bashkort and Tatar bus announcements: offline MMS computer voices, CC BY-NC 4.0. All local-language announcements are draft translations; native review pending.',clips:{},people:{},words:{},stories:{},peace:{},bus:BUS};
 const files=[],missing=[];
-function add(key,voice){const f=HERE+'clips/'+key+'.mp3';if(!fs.existsSync(f)){missing.push(key);return}const rel='studio-voices/'+key+'.mp3';fs.mkdirSync(path.dirname(DST+'dist/'+rel),{recursive:true});fs.copyFileSync(f,DST+'dist/'+rel);D.clips[key]={url:rel,voice};files.push('./'+rel)}
+function add(key,voice){const f=HERE+'../clips/'+key+'.mp3';if(!fs.existsSync(f)){missing.push(key);return}const rel='studio-voices/'+key+'.mp3';fs.mkdirSync(path.dirname(DST+'dist/'+rel),{recursive:true});fs.copyFileSync(f,DST+'dist/'+rel);D.clips[key]={url:rel,voice};files.push('./'+rel)}
 for(const b of L)for(const l of b.lines){add(l.key,b.voice_name);if(b.id==='people_man')D.people[l.text]=l.key.split('/').pop();if(l.gloss)D.words[l.gloss]=l.key;if(l.room)D.stories[l.room]=l.key;if(l.caption)D.peace[l.text]=l.key}
 for(const c of ['ufa','kazan'])for(let i=0;i<4;i++)add(`tour/${c}-${i}-local`,'MMS computer voice');
 fs.writeFileSync(DST+'dist/studio-voices-data.js','window.STUDIO_VOICE_DATA='+JSON.stringify(D)+';\n');fs.copyFileSync(HERE+'studio-voices.js',DST+'dist/studio-voices.js');
@@ -48,6 +49,7 @@ patch('dist/perch-mediation.js',[
  ["cursor=0;render();if(state==='narrating')return true;","cursor=0;render();if(state==='narrating'){narrate('narratorLine');return true}"],
  ["api.save(outcome,cfg.id);render();return}","api.save(outcome,cfg.id);render();narrate(outcome);return}"],
  ["'Say the line yourself, or continue silently. Your microphone is not captured.'","'Hear your tutor say the line, then say it yourself and continue. Your microphone is not captured.'"],
+ ["latest.castAudio?'Recorded draft':'Caption only'","latest.castAudio?'Recorded draft':StudioVoices.cast(latest.id)?'English voice only, local recording missing':'Caption only'"],
  ["portraitClock=0,sequence=''","portraitClock=0,phase='',sequence=''"],
  ["voiceCount,actors:","voiceCount,voicePhase:phase,narratorSrc:narratorAudio?.getAttribute('src')||null,level:gain?.gain.value??null,actors:"],
  ["['Return to perch study','@perch-med-back','Keep room']","['English voices: '+(StudioVoices.enabled?'on':'off'),'@perch-med-english','After the local language'],['Return to perch study','@perch-med-back','Keep room']"],
@@ -79,8 +81,9 @@ patch('dist/index.html',[
  ['Narration: offline synthetic English + existing regional word recordings.','Announcements: local language first (draft, native review pending), then quieter English by your tutor voice.']]);
 const swap=s=>s.replaceAll('memory-walks-city-v80-unified-1','memory-walks-city-v80a-1').replaceAll('memory-walks-city-v80-','memory-walks-city-v80a-').replaceAll('__offline-ready-v80','__offline-ready-v80a');
 let sw=fs.readFileSync(SRC+'dist/sw.js','utf8'),m=sw.match(/URLS=(\[[\s\S]*?\]);/),urls=[...new Set(JSON.parse(m[1]).concat('./studio-voices-data.js','./studio-voices.js',files))];
-const gone=urls.filter(u=>!fs.existsSync(DST+'dist/'+decodeURI(u.slice(2))));if(gone.length)throw Error('Offline list has missing files: '+gone.slice(0,3));if(urls.some(u=>/real-voice|salauat-vc|private-voice/i.test(u)))throw Error('Private voice in offline list');
+const gone=!WRITE?[]:urls.filter(u=>!fs.existsSync(DST+'dist/'+decodeURI(u.slice(2))));if(gone.length)throw Error('Offline list has missing files: '+gone.slice(0,3));if(urls.some(u=>/real-voice|salauat-vc|private-voice/i.test(u)))throw Error('Private voice in offline list');
 fs.writeFileSync(DST+'dist/sw.js',swap(sw.replace(m[0],()=>'URLS='+JSON.stringify(urls)+';')));
 for(const f of ['offline-cache.js','offline-prep.html'])fs.writeFileSync(DST+'dist/'+f,swap(fs.readFileSync(SRC+'dist/'+f,'utf8')));
 patch('listening-server.py',[["('127.0.0.1',8702)","('127.0.0.1',8703)"]]);
+console.log(WRITE?'WRITTEN to '+DST:'PREVIEW ONLY, nothing changed ('+would+' file operations planned). Add --write to apply.');
 console.log(files.length,'clips,',urls.length,'offline files; missing:',missing.length?missing.join(' '):'none');
