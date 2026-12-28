@@ -1,4 +1,5 @@
 """The VR world (V58): every word it shows speaks, the palace rooms are complete, and it can be revealed where teleport lands."""
+import json
 import math
 import re
 import subprocess
@@ -75,6 +76,33 @@ class VrCastVoices(unittest.TestCase):
         self.assertIn("CAST_SPEECH", read("sw.js"))
         page = read("index.html")
         self.assertLess(page.index('src="cast-speech.js"'), page.index('src="quick-nav.js"'))
+
+
+class VrDialogue(unittest.TestCase):
+    """Every dialogue line speaks, in the voice of whoever says it."""
+
+    def test_every_line_has_its_recordings(self):
+        import build_vr_dialogue as dialogue
+        self.assertEqual(dialogue.OUT.read_text(encoding="utf-8"), dialogue.text(), "run tools/build_vr_dialogue.py")
+        self.assertEqual(dialogue.missing(), [])
+        self.assertEqual(len(dialogue.voices()), len(dialogue.lines()))
+        takes = {}
+        for f in (ROOT / "recordings").glob("session-*-manifest.json"):
+            takes.update({x["id"]: x["line"] for x in json.loads(f.read_text(encoding="utf-8"))["entries"]})
+        for e in dialogue.lines():  # the caption on screen is the line that was recorded
+            self.assertEqual(takes[e["id"]], e["line"])
+        for i, line in dialogue.peace().items():
+            self.assertEqual(takes[i], line["line"])
+
+    def test_the_deck_plays_the_speakers_own_voice(self):
+        read = lambda name: (speech.VR / name).read_text(encoding="utf-8")  # noqa: E731
+        self.assertIn("e.voices?.[who]||e.recorded", read("dialogue-deck.js"))
+        self.assertEqual(read("residents.js").count("castVoice(p.role,p.gender)"), 3)
+        self.assertIn("DIALOGUE_AUDIO", read("sw.js"))
+        page = read("index.html")
+        self.assertLess(page.index('src="dialogue-data.js"'), page.index('src="dialogue-audio.js"'))
+        self.assertIn('<script src="dialogue-audio.js">', page)          # runs while the page is read
+        self.assertIn('<script defer src="living-dialogue.js">', page)   # runs after it
 
 
 if __name__ == "__main__":
