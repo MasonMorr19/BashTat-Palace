@@ -80,7 +80,7 @@ Every finished scene, in the order it is spoken. Made by `tools/scene_transcript
 
 **Honey, the beekeeper (Bashkort):** When the linden is in bloom, the forest is full of the scent of honey. Taste one spoonful of honey: you will not forget the power of its taste.
 
-**Chak-chak, the grandmother (Tatar):** What adorns the wedding table? Chak-chak, the colour of gold! When a guest comes, the door is open, and our house has treats in plenty.
+**Chak-chak, the grandmother (Tatar):** What adorns the wedding table? Chak-chak, the color of gold! When a guest comes, the door is open, and our house has treats in plenty.
 
 **Honey, the beekeeper (Bashkort):** Your chak-chak is lovely, dear friend, but without honey it cannot be. If you do not pour honey over it, it is nothing but dry dough!
 
@@ -138,7 +138,7 @@ Every finished scene, in the order it is spoken. Made by `tools/scene_transcript
 
 **The one who forgives (Tagalog):** You are right, my brother, the debt is real, but there is a value greater than things. Write it on copper, show it is fair: that forgiveness is the beginning of life.
 
-**Lakandiwa (Tagalog):** You are both right, and both of you love: there is a debt of gold and a debt of honour. The first is erased, the last is sacred; peace is the interest that lasts.
+**Lakandiwa (Tagalog):** You are both right, and both of you love: there is a debt of gold and a debt of honor. The first is erased, the last is sacred; peace is the interest that lasts.
 
 **All together:** Peace in our home!
 
@@ -146,43 +146,43 @@ Every finished scene, in the order it is spoken. Made by `tools/scene_transcript
 
 *An empty village by a river, now; and the same village, a lifetime ago.*
 
-**The traveller (Bashkort):** In an empty village I found an old flute. I blew into it once, and the world changed.
+**The traveler (Bashkort):** In an empty village I found an old flute. I blew into it once, and the world changed.
 
 *(the flute plays)*
 
 **Beloved (Bashkort):** Are you home? The tea has gone cold already.
 
-**The traveller (Bashkort):** I did not know this person. But my heart did.
+**The traveler (Bashkort):** I did not know this person. But my heart did.
 
 **Beloved (Bashkort):** Play that tune. Our tune.
 
 *(the flute plays)*
 
-**The traveller (Bashkort):** The years flowed like water. We built a house, planted a tree, raised children.
+**The traveler (Bashkort):** The years flowed like water. We built a house, planted a tree, raised children.
 
 **Beloved (Bashkort):** Look, our tree is in blossom.
 
-**The traveller (Bashkort):** I was happy then.
+**The traveler (Bashkort):** I was happy then.
 
 *(the flute plays)*
 
-**The traveller (Bashkort):** Our hair turned white. The village fell silent.
+**The traveler (Bashkort):** Our hair turned white. The village fell silent.
 
 **Beloved (Bashkort):** If I go, do not forget the tune.
 
-**The traveller (Bashkort):** I will not forget.
+**The traveler (Bashkort):** I will not forget.
 
 *(the flute plays)*
 
-**The traveller (Bashkort):** I opened my eyes. Only a minute had passed. But my fingers know the tune.
+**The traveler (Bashkort):** I opened my eyes. Only a minute had passed. But my fingers know the tune.
 
 **Child (Bashkort):** What tune is this?
 
-**The traveller (Bashkort):** This is a lifetime. Come, I will teach you.
+**The traveler (Bashkort):** This is a lifetime. Come, I will teach you.
 
 *(the flute plays)*
 
-**The traveller (Bashkort):** Whoever remembers, keeps alive. Sleep in peace, my dear friend.
+**The traveler (Bashkort):** Whoever remembers, keeps alive. Sleep in peace, my dear friend.
 
 *(the flute plays)*
 
@@ -233,3 +233,45 @@ Every finished scene, in the order it is spoken. Made by `tools/scene_transcript
 **Lakandiwa (Bashkort):** Guilty and acquitted, both: a human being, still learning. If we ask, and know how to listen, peace is that person's work.
 
 **All together:** May there be peace for all!
+
+## The traveler
+
+*By the Volga, the summer of 922. A caravan from Baghdad has come to the Volga Bulgars, and one of its travelers knocks at a door.*
+
+*(the flute plays)*
+
+**The traveler (Tatar):** We have come a long way, across snows, deserts and rivers. In my heart there is one question: does a guest change the house?
+
+**Hostess (Tatar):** The door is open, traveler. Eat first, and then you will tell your story.
+
+**The traveler (Tatar):** You do not ask my name?
+
+**Hostess (Tatar):** A hungry person's name is Guest.
+
+**The traveler (Tatar):** Your nights are short, but your table is long.
+
+**Elder (Tatar):** In summer the sun sleeps little here.
+
+*(the flute plays)*
+
+**The traveler (Tatar):** Lights are playing in the sky. I am amazed, and you are calm.
+
+**Elder (Tatar):** We are used to these lights. You have given us new eyes.
+
+**The traveler (Tatar):** I am writing it down: how people live, and what makes them laugh.
+
+**Hostess (Tatar):** Write. But do not write us as savages.
+
+**The traveler (Tatar):** I will write the truth. Sometimes my own eye is wrong too.
+
+*(the flute plays)*
+
+**Elder (Tatar):** The traveler goes, the word remains.
+
+**The traveler (Tatar):** The guest has changed the house. And the house has changed the guest.
+
+**Hostess (Tatar):** The door will stay open. Go in peace.
+
+**The traveler (Tatar):** Even after a thousand years someone will read this page. You who opened a door to me: peace be with you.
+
+*(the flute plays)*

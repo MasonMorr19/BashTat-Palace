@@ -33,7 +33,7 @@ Our own drafts: **wording and rhyme need a native Tatar and Bashkort check.**
 
 > Туй өстәлен нәрсә бизи?  
 > Алтын төсле чәк-чәк шул!  
-> *What adorns the wedding table? Chak-chak, the colour of gold!*
+> *What adorns the wedding table? Chak-chak, the color of gold!*
 >
 > Кунак килсә, ишек ачык,  
 > өебездә сый да мул.  

@@ -7,7 +7,7 @@ Direction: Warm and welcoming, conversational.
 1. Һаумыһығыҙ! Рәхим итегеҙ. (Hello! Welcome.) `ba_guide_welcome_1.wav`
 2. Хәйерле көн! Рәхим итегеҙ. (Good day! Welcome.) `ba_guide_welcome_2.wav`
 3. Һаумыһығыҙ! Түрҙән уҙығыҙ. (Hello! Come on in.) `ba_guide_welcome_3.wav`
-Reviewer question: does "Түрҙән уҙығыҙ" (an invitation to the place of honour in a home) fit at a bus stop?
+Reviewer question: does "Түрҙән уҙығыҙ" (an invitation to the place of honor in a home) fit at a bus stop?
 
 ## 2. Driver invites you aboard (player: "Can I board?")
 Direction: Calm, professional driver.

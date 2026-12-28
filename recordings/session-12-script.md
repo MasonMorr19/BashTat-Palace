@@ -71,7 +71,7 @@ Our own drafts: **wording and rhyme need a native check.**
 
 > Kapwa kayong tama, kapwa nagmamahal:  
 > may utang na ginto, may utang na dangal.  
-> *You are both right, and both of you love: there is a debt of gold and a debt of honour.*
+> *You are both right, and both of you love: there is a debt of gold and a debt of honor.*
 >
 > Ang una'y binura, ang huli ay banal;  
 > kapayapaan ang tubong nagtatagal.  

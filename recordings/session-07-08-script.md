@@ -83,7 +83,7 @@ Direction: Quiet and unhurried narrator; the last word is peace, let it settle.
    - Bashkort: Һуңғы туҡталышта бер һүҙ ҡала: тыныслыҡ. `ba_guide_walk_end_3.wav`
 
 ## 7. Neighbor: small talk (player: "How are you?")
-Direction: Friendly neighbour.
+Direction: Friendly neighbor.
 
 1. The weather is lovely today.
    - Tatar: Бүген һава бик матур. `tt_neighbor_small_talk_1.wav`

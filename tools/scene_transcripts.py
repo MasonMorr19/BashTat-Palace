@@ -12,7 +12,7 @@ OUT = ROOT / "recordings/TRANSCRIPTS.md"
 NAMES = {"welgista": "Woman worker (walk out)", "manong": "Old manong (wait)", "singil": "The one who collects",
          "patawad": "The one who forgives", "chakchak": "Chak-chak, the grandmother", "honey": "Honey, the beekeeper",
          "voice": "The made voice", "saksi": "The witness", "passerby": "Passer-by"}
-GUIDE = {"story": "The traveller", "eytesh": "Lakandiwa", "balagtasan": "Lakandiwa", "trial": "Lakandiwa"}
+GUIDE = {"story": "The traveler", "eytesh": "Lakandiwa", "balagtasan": "Lakandiwa", "trial": "Lakandiwa"}
 
 
 def scenes():

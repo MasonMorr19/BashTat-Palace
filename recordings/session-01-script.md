@@ -12,7 +12,7 @@ Direction: warm, conversational, a small smile in the voice.
 1. Исәнмесез! Рәхим итегез. (Hello! Welcome.) `tt_guide_welcome_1.wav`
 2. Хәерле көн! Рәхим итегез. (Good day! Welcome.) `tt_guide_welcome_2.wav`
 3. Исәнмесез! Түрдән узыгыз. (Hello! Come on in.) `tt_guide_welcome_3.wav`
-Reviewer question: "Түрдән узыгыз" invites a guest to the place of honour in a home. Does it fit at a bus stop, or should take 3 change?
+Reviewer question: "Түрдән узыгыз" invites a guest to the place of honor in a home. Does it fit at a bus stop, or should take 3 change?
 
 ## 2. Driver invites you aboard (player: "Can I board?")
 Direction: calm, professional, a little slower than the guide.
