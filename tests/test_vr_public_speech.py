@@ -52,5 +52,30 @@ class VrPublicSpeech(unittest.TestCase):
         self.assertLess(page.index('src="palace-rooms.js"'), page.index('src="street-walk.js"'))
 
 
+class VrCastVoices(unittest.TestCase):
+    """Women speak with a woman's voice and men with a man's, in every city."""
+
+    def test_every_character_has_a_fitting_clip(self):
+        import build_vr_cast_voices as cast
+        self.assertEqual(cast.OUT.read_text(encoding="utf-8"), cast.text(), "run tools/build_vr_cast_voices.py")
+        needed = cast.needed()
+        for (who, lang), words in needed.items():
+            self.assertEqual(who == "man", lang == "tl", (who, lang))  # only where the ordinary clip is the wrong one
+            for key in words:
+                self.assertTrue((speech.VR / cast.clip(who, lang, key)).is_file(), (who, lang, key))
+        for role, gender, stop in cast.people():
+            if gender == "woman":
+                self.assertIn(role, cast.CAST["vr"])
+
+    def test_the_game_asks_for_the_character(self):
+        read = lambda name: (speech.VR / name).read_text(encoding="utf-8")  # noqa: E731
+        self.assertIn("castVoice(p.role,p.gender)", read("residents.js"))
+        self.assertIn("castVoice(v.title,v.wardrobe.gender)", read("daily-life.js"))
+        self.assertIn("castVoice('Barista','woman')", read("city-block.js"))
+        self.assertIn("CAST_SPEECH", read("sw.js"))
+        page = read("index.html")
+        self.assertLess(page.index('src="cast-speech.js"'), page.index('src="quick-nav.js"'))
+
+
 if __name__ == "__main__":
     unittest.main()

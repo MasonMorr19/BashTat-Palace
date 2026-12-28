@@ -55,7 +55,9 @@ window.DailyLife=(()=>{
  function chooseVendor(v){if(!rig||!visibleMode()||!phases[phase()].open.includes(v.k)||Math.hypot(v.x-rig.object3D.position.x,v.z-rig.object3D.position.z)>5.5)return false;
   let concept=PALACE_SPEECH.bank.find(x=>x.gloss===v.word),term=concept?.words?.[lang[city]];
   if(!term||!SpeechShelf.exact(lang[city],term)){$('dailyStatus').textContent='No exact recording yet for this vendor.';return false}
-  v.panel.draw(v.title,[term,'Select to hear again']);SpeechShelf.playWords([term],lang[city]);$('dailyStatus').textContent=v.title+': '+term+' · '+v.word;return true
+  v.panel.draw(v.title,[term,'Select to hear again']);
+  SpeechShelf.playWords([term],lang[city],castVoice(v.title,v.wardrobe.gender));
+  $('dailyStatus').textContent=v.title+': '+term+' · '+v.word;return true
  }
  function build({world,data,canMove,city:k,rig:player,card}){
   clear();city=k;rig=player;root=new T.Group();root.name='Daily street life';world.object3D.add(root);initMeshes();

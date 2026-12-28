@@ -1,5 +1,5 @@
 {
-  "about": "The cast: which voice each character has, so that women sound like women everywhere. Every offline MMS voice is male (108 to 140 Hz, measured 2026-12-27). The women's and the child's voices are the same takes given a voice tone that comes with OpenVoice v2 (MIT; myshell-ai/OpenVoiceV2, base_speakers/ses). They copy no real person's recording. Those takes are in dialogue/offline-timbre/<lang>/.",
+  "about": "The cast: which voice each character has, so that women sound like women everywhere. Every offline MMS voice is male (108 to 140 Hz, measured 2026-12-27). The women's and the child's voices are the same takes given a voice tone that comes with OpenVoice v2 (MIT; myshell-ai/OpenVoiceV2, base_speakers/ses). They copy no real person's recording. Those takes are in dialogue/offline-timbre/<lang>/. \"vr\" casts the people of app/vr-expanding-world (tools/build_vr_cast_voices.py).",
   "voices": {
     "woman_a": {
       "tone": "fr",
@@ -47,5 +47,16 @@
     "welgista": "The field worker who says walk out (session 14, Delano 1965). Voice D.",
     "saksi": "The woman who forgave the debt (session 12), now a witness at the trial (session 15). Voice A.",
     "hostess": "The woman who opens the door to the traveler (session 16, by the Volga, 922). Voice B."
+  },
+  "vr": {
+    "Café owner": "woman_d",
+    "Barista": "woman_d",
+    "Female teacher": "woman_b",
+    "Market vendor": "woman_c",
+    "Transit attendant": "woman_d",
+    "Gardener": "woman_a",
+    "Nurse": "woman_b",
+    "Librarian": "woman_a",
+    "Tea vendor": "woman_a"
   }
 }

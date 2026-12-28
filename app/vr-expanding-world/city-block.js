@@ -63,7 +63,7 @@ window.CityBlock=(()=>{
  function nearCafe(){return plan?go(plan.cafeDoor,plan.cafe):false}
  function enter(){if(!plan||!rig)return false;let p=rig.object3D.position;if(D([p.x,p.z],plan.cafeDoor)>5)return false;let w=world(0,1.95);let ok=go([w.x,w.z],plan.cafe);if(ok)inside=true;return ok}
  function leave(){if(!plan)return false;let ok=nearCafe();if(ok)inside=false;return ok}
- function order(){if(!inside)return false;cafeOrder++;actionCard?.draw('Tea is ready',[lang[city][3],'Tea, please','Order '+cafeOrder]);SceneSound.cue('cafe');SpeechShelf.autoPhrase(lang[city][3],({ufa:'сәй',kazan:'чәй',tahanan:'tsaa'})[city]);BlockDetails.order();SensoryTrail.pulse('action');return true}
+ function order(){if(!inside)return false;cafeOrder++;actionCard?.draw('Tea is ready',[lang[city][3],'Tea, please','Order '+cafeOrder]);SceneSound.cue('cafe');SpeechShelf.autoPhrase(lang[city][3],({ufa:'сәй',kazan:'чәй',tahanan:'tsaa'})[city],castVoice('Barista','woman'));BlockDetails.order();SensoryTrail.pulse('action');return true}
  function signalStop(q){if(!plan)return false;let s=plan.signal,d=plan.direction,dx=q.x-s[0],dz=q.z-s[1],along=dx*d[0]+dz*d[1],across=Math.abs(dx*d[1]-dz*d[0]);return stage!=='green'&&across<3.5&&along>=-5.5&&along<-.5&&q.dx*d[0]+q.dz*d[1]>.6}
  function busBlocks(q){if(!busPos||!bus?.visible)return false;const d=plan.direction,dx=busPos[0]-q.x,dz=busPos[1]-q.z;return Math.abs(dx*d[1]-dz*d[0])<1.65&&dx*d[0]+dz*d[1]>0&&dx*d[0]+dz*d[1]<6&&q.dx*d[0]+q.dz*d[1]>.6}
  function tick(dt,p,motion){if(!plan||!root)return;let c=local([p.x,p.z]);inside=Math.abs(c[0])<3.11&&Math.abs(c[1])<2.6&&!Venues.inside;root.visible=!Venues.inside&&(inside||Math.hypot(p.x-plan.spawn[0],p.z-plan.spawn[1])<170);

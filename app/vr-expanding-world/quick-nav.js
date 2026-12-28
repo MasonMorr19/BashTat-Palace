@@ -7,6 +7,8 @@ window.SpeechShelf=(()=>{
  let now=null,seq=0,selection=null,searchTicket=0,practice=[];
  try{practice=JSON.parse(localStorage.getItem('palace-v42-practice')||'[]');if(!Array.isArray(practice))practice=[]}catch{}
  const exact=(l,w)=>data.clips[l]?.[norm(w)]||null;
+ // A character's own recording (cast-speech.js) when there is one, else the ordinary clip.
+ const spoken=(l,w,who)=>window.CAST_SPEECH?.[who]?.[l]?.[norm(w)]||exact(l,w);
  function report(s){$('speechStatus').textContent=s}
  async function find(l,w){
   const term=String(w||'').trim();if(!term||!langNames[l])return null;
@@ -29,10 +31,17 @@ window.SpeechShelf=(()=>{
   for(const c of clips){if(ticket!==seq)return false;report('Playing '+c.word+' • '+c.voice);if(!await playOne(c,ticket)){if(ticket===seq)report('Playback did not start. Select Play again.');return false}}
   if(ticket===seq)report('Finished • '+clips.map(c=>c.word).join(' / '));return true
  }
- function playWords(words,language=langCity[StreetWalk.city]){let clips=words.map(w=>exact(language,typeof w==='string'?w:w.word)).filter(Boolean);return playClips(clips)}
+ function playWords(words,language=langCity[StreetWalk.city],who=null){
+  const clips=words.map(w=>spoken(language,typeof w==='string'?w:w.word,who)).filter(Boolean);
+  return playClips(clips)
+ }
  function playStop(){return playWords(StreetWalk.data.landmarks[StreetWalk.target].words)}
- function autoWords(words,language){if($('speechOnReveal').checked)return playWords(words,language)}
- function autoPhrase(phrase,fallback){if(!$('speechOnReveal').checked)return;const l=langCity[StreetWalk.city],c=exact(l,phrase)||exact(l,fallback);if(c)playClips([c])}
+ function autoWords(words,language,who){if($('speechOnReveal').checked)return playWords(words,language,who)}
+ function autoPhrase(phrase,fallback,who){
+  if(!$('speechOnReveal').checked)return;
+  const l=langCity[StreetWalk.city],c=exact(l,phrase)?spoken(l,phrase,who):spoken(l,fallback,who);
+  if(c)playClips([c])
+ }
  function renderStop(){
   const a=window.StreetWalk;if(!a?.data)return;const st=a.data.landmarks[a.target],l=langCity[a.city],el=$('stopSpeech');const signature=a.city+':'+a.target;
   if(el.dataset.signature===signature)return;el.dataset.signature=signature;el.replaceChildren();
