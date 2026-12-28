@@ -1,4 +1,5 @@
-/* Places and rooms of the first VR version (V14). Pictures: tools/build_vr_public_speech.py. */
+/* Places and rooms of the first VR version (V14). Pictures: tools/build_vr_public_speech.py.
+   The last place, A Village Evening, is our own story with pictures painted for it. Its words come in four layers. */
 self.PALACE_ROOMS=[
   {
     "language": "bashkir",
@@ -1425,6 +1426,226 @@ self.PALACE_ROOMS=[
         "zoom": "lookout",
         "scene": "Look toward the river and distant lights.",
         "words": []
+      }
+    ]
+  },
+  {
+    "language": "bashkir",
+    "station": "village_evening",
+    "title": "A Village Evening",
+    "layers": [
+      "Seven anchor words",
+      "And who is there",
+      "And what you see and touch",
+      "And what is happening"
+    ],
+    "rooms": [
+      {
+        "zoom": "eagle",
+        "words": [
+          {
+            "word": "йылға",
+            "gloss": "river",
+            "layer": 1
+          },
+          {
+            "word": "урман",
+            "gloss": "forest",
+            "layer": 3
+          },
+          {
+            "word": "күл",
+            "gloss": "lake",
+            "layer": 3
+          },
+          {
+            "word": "быуа",
+            "gloss": "dam",
+            "layer": 3
+          }
+        ],
+        "scene": "From above, a silver river bends around the whole village like an arm. Past it stand the forest and a round lake, held back by a small dam."
+      },
+      {
+        "zoom": "gate",
+        "words": [
+          {
+            "word": "ҡунаҡ",
+            "gloss": "guest",
+            "layer": 1
+          },
+          {
+            "word": "атай",
+            "gloss": "father",
+            "layer": 2
+          },
+          {
+            "word": "арҡан",
+            "gloss": "rope",
+            "layer": 3
+          },
+          {
+            "word": "ағас",
+            "gloss": "tree/wood",
+            "layer": 3
+          },
+          {
+            "word": "йорт",
+            "gloss": "home, house",
+            "layer": 3
+          }
+        ],
+        "scene": "A dusty traveler tugs the rope on a gate of old wood. It swings open before he can knock, and father comes out of the house."
+      },
+      {
+        "zoom": "path",
+        "words": [
+          {
+            "word": "шишмә",
+            "gloss": "spring/source/wellspring",
+            "layer": 1
+          },
+          {
+            "word": "умартасы",
+            "gloss": "beekeeper",
+            "layer": 2
+          },
+          {
+            "word": "үлән",
+            "gloss": "grass/herb",
+            "layer": 3
+          },
+          {
+            "word": "тал",
+            "gloss": "willow",
+            "layer": 3
+          },
+          {
+            "word": "бал ҡорто",
+            "gloss": "bee",
+            "layer": 3
+          }
+        ],
+        "scene": "Water leaps out of the hillside and fills your cupped hands. Under the willow the grass is tall, and the beekeeper walks by with one bee on his nose."
+      },
+      {
+        "zoom": "heart",
+        "words": [
+          {
+            "word": "икмәк",
+            "gloss": "bread",
+            "layer": 1
+          },
+          {
+            "word": "ғаилә",
+            "gloss": "family",
+            "layer": 2
+          },
+          {
+            "word": "ейән",
+            "gloss": "grandson",
+            "layer": 2
+          },
+          {
+            "word": "түр",
+            "gloss": "place of honor",
+            "layer": 3
+          },
+          {
+            "word": "киске аш",
+            "gloss": "supper",
+            "layer": 3
+          },
+          {
+            "word": "һурпа",
+            "gloss": "soup, broth",
+            "layer": 3
+          }
+        ],
+        "scene": "You are led to the place of honor. The family is at supper. The bread steams, and the grandson pushes you the bigger half and spills his broth."
+      },
+      {
+        "zoom": "close",
+        "words": [
+          {
+            "word": "бал",
+            "gloss": "honey",
+            "layer": 1
+          },
+          {
+            "word": "оҫта",
+            "gloss": "craftsman/master",
+            "layer": 2
+          },
+          {
+            "word": "тимерсе",
+            "gloss": "blacksmith",
+            "layer": 2
+          },
+          {
+            "word": "һый",
+            "gloss": "hospitality, gift",
+            "layer": 3
+          },
+          {
+            "word": "бысаҡ",
+            "gloss": "knife",
+            "layer": 3
+          },
+          {
+            "word": "балта",
+            "gloss": "axe",
+            "layer": 3
+          }
+        ],
+        "scene": "A gift for the road: honey. One golden thread stretches from the knife and will not let go. The master blacksmith made that knife, and his axe hangs behind it."
+      },
+      {
+        "zoom": "listen",
+        "words": [
+          {
+            "word": "моң",
+            "gloss": "melody/tune/musical motif",
+            "layer": 1
+          },
+          {
+            "word": "ҡурай",
+            "gloss": "kuray (traditional flute)",
+            "layer": 3
+          },
+          {
+            "word": "йырлау",
+            "gloss": "to sing",
+            "layer": 4
+          },
+          {
+            "word": "бейеү",
+            "gloss": "dance",
+            "layer": 4
+          },
+          {
+            "word": "байрам",
+            "gloss": "holiday, festival",
+            "layer": 4
+          }
+        ],
+        "scene": "A flute starts in the dark. The grandmother stops with her cup in the air. Then someone sings, someone dances, and it is a holiday."
+      },
+      {
+        "zoom": "lookout",
+        "words": [
+          {
+            "word": "йондоҙ",
+            "gloss": "star",
+            "layer": 1
+          },
+          {
+            "word": "тыныслыҡ",
+            "gloss": "peace",
+            "layer": 1
+          }
+        ],
+        "scene": "One star comes out over the river, and the village goes quiet. The last word is peace."
       }
     ]
   }

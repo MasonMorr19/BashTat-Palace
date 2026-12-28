@@ -1009,6 +1009,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ba/2d189c39d215fb669fe46b2f3fba6b5a.mp3"
   },
+  "тыныслыҡ": {
+   "word": "тыныслыҡ",
+   "gloss": "peace",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ba/2e63dfa0570cca29c968b935fa98c931.mp3"
+  },
   "тыуған көн": {
    "word": "тыуған көн",
    "gloss": "birthday",

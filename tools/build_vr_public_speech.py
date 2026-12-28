@@ -143,7 +143,10 @@ def build(diwa: Path) -> None:
         list(pool.map(lambda job: subprocess.run(job, check=True), jobs))
     (VR / "palace-rooms").mkdir(exist_ok=True)
     for url, picture in pictures().items():
-        shutil.copyfile(picture, VR / url)
+        if picture.exists():  # A Village Evening's own pictures live only in palace-rooms/
+            shutil.copyfile(picture, VR / url)
+        elif not (VR / url).exists():
+            raise SystemExit(f"Missing picture: {url}")
     OUT.write_text(HEAD + json.dumps(out, ensure_ascii=False, indent=1) + TAIL, encoding="utf-8", newline="\n")
     print(f"wrote {OUT.relative_to(ROOT)}: " + ", ".join(f"{k} {len(v)}" for k, v in out.items()))
 
