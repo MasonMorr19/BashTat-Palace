@@ -55,6 +55,8 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 
 ## 3D Memory Palace VR
 
+**Public Character Studio (V78 asset checkpoint):** [Open the studio source and rig testing guide](app/vr-expanding-world/character-rig/README.md). With the VR server running, visit its /character-studio/ page for the two original 22-joint characters and seven motions. The existing public world remains unchanged.
+
 **Latest public world: V58 Expanding World.** The complete public browser app lives in [app/vr-expanding-world/](app/vr-expanding-world/README.md), alongside the existing BashTat study tools. Its 3D engine, map data, textures, models, original ambient soundtracks and dialogue scripts are bundled locally. No cloud account, API key, game-engine installation or private laptop files are needed to explore the public world.
 
 ### Walk, explore and learn
