@@ -1,0 +1,94 @@
+{
+  "NASA": "NASA Earth Observatory / MODIS Blue Marble Next Generation, August 2004; source https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/; no Google imagery",
+  "map": "OpenStreetMap contributors / ODbL, Ufa and Kazan mapped footprints; Tahanan fictional. Heights estimated/exaggerated.",
+  "regions": {
+    "ufa": {
+      "lon": 55.926,
+      "lat": 54.7185,
+      "regional": {
+        "file": "geo/ufa-region.jpg",
+        "bounds": [
+          50,
+          51,
+          62,
+          59
+        ],
+        "description": "Southern Urals, NASA August 2004",
+        "aspect": 1.5,
+        "method": "existing V15 NASA GIBS"
+      },
+      "overview": {
+        "file": "geo/ufa-overview.jpg",
+        "bounds": [
+          55.7,
+          54.57,
+          56.15,
+          54.91
+        ],
+        "description": "Greater Ufa, historical NASA composite",
+        "aspect": 1.3235294117647058,
+        "method": "existing V15 NASA GIBS"
+      }
+    },
+    "kazan": {
+      "lon": 49.106,
+      "lat": 55.797,
+      "regional": {
+        "file": "geo/kazan-regional.jpg",
+        "bounds": [
+          45.8,
+          53.8,
+          52.4,
+          57.8
+        ],
+        "description": "Kazan region · NASA August 2004, coarse historical imagery",
+        "aspect": 1.3333333333333333,
+        "method": "NASA GIBS WMS",
+        "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=45.8%2C53.8%2C52.4%2C57.8&WIDTH=1024&HEIGHT=768&FORMAT=image%2Fjpeg&TIME=2004-08-01&TRANSPARENT=FALSE"
+      },
+      "overview": {
+        "file": "geo/kazan-overview.jpg",
+        "bounds": [
+          48.82,
+          55.57,
+          49.38,
+          56.02
+        ],
+        "description": "Kazan region · NASA August 2004, coarse historical imagery",
+        "aspect": 1.3333333333333333,
+        "method": "NASA GIBS WMS",
+        "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=48.82%2C55.57%2C49.38%2C56.02&WIDTH=1024&HEIGHT=768&FORMAT=image%2Fjpeg&TIME=2004-08-01&TRANSPARENT=FALSE"
+      }
+    },
+    "tahanan": {
+      "lon": 121.0803,
+      "lat": 14.5583,
+      "regional": {
+        "file": "geo/tahanan-regional.jpg",
+        "bounds": [
+          118.7,
+          12.8,
+          123.4,
+          16.5
+        ],
+        "description": "Luzon / Metro Manila · NASA August 2004, coarse historical imagery",
+        "aspect": 1.3333333333333333,
+        "method": "NASA GIBS WMS",
+        "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=118.7%2C12.8%2C123.4%2C16.5&WIDTH=1024&HEIGHT=768&FORMAT=image%2Fjpeg&TIME=2004-08-01&TRANSPARENT=FALSE"
+      },
+      "overview": {
+        "file": "geo/tahanan-overview.jpg",
+        "bounds": [
+          120.83,
+          14.32,
+          121.31,
+          14.8
+        ],
+        "description": "Luzon / Metro Manila · NASA August 2004, coarse historical imagery",
+        "aspect": 1.3333333333333333,
+        "method": "NASA GIBS WMS",
+        "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=120.83%2C14.32%2C121.31%2C14.8&WIDTH=1024&HEIGHT=768&FORMAT=image%2Fjpeg&TIME=2004-08-01&TRANSPARENT=FALSE"
+      }
+    }
+  }
+}

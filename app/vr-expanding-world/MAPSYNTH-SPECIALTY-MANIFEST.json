@@ -1,0 +1,223 @@
+{
+  "materials": [
+    {
+      "name": "carpet_medallion",
+      "size": [
+        768,
+        576
+      ],
+      "repeat": false,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 346775,
+          "sha256": "5b11b1caeb23e7d613e7fc3a6e7e5f3ea7c5b56052c97cb941be60e5786f5700"
+        },
+        "normal.png": {
+          "bytes": 64953,
+          "sha256": "c5478ed3dc77a5a194ed4a190b713b47af9b0d9979c54912cebfcc5ecce4975c"
+        },
+        "roughness.png": {
+          "bytes": 3430,
+          "sha256": "63e05b9bbbc6e09dac7245758015d0d280355d3736ee85a4b996c399506c0d22"
+        },
+        "albedo.jpg": {
+          "bytes": 389409,
+          "sha256": "9575aa57e7465fd333bf71593a9d6c0794c1c82b4b391fc67cbf9c96ea54d6b4"
+        }
+      }
+    },
+    {
+      "name": "carpet_star",
+      "size": [
+        768,
+        576
+      ],
+      "repeat": false,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 879778,
+          "sha256": "bd7711685ba5e55d093e86d690e3ffc698f09aa8a3fec44c2802990b50467ff8"
+        },
+        "normal.png": {
+          "bytes": 543935,
+          "sha256": "20e201334ca11120200799ef25776cdb1e3ef44230ed06c105d385c8134c72d7"
+        },
+        "roughness.png": {
+          "bytes": 3430,
+          "sha256": "63e05b9bbbc6e09dac7245758015d0d280355d3736ee85a4b996c399506c0d22"
+        },
+        "albedo.jpg": {
+          "bytes": 437580,
+          "sha256": "e388b5f4fb0649c8330b591d37b907e9846a2b3493b0c14c1f3c64309b12f88f"
+        }
+      }
+    },
+    {
+      "name": "leather_neutral",
+      "size": [
+        256,
+        256
+      ],
+      "repeat": true,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 131406,
+          "sha256": "47740b2213c5ff54aebc650e50339bd1d1f0a1b221ce0344a4845ca51b8d0861"
+        },
+        "normal.png": {
+          "bytes": 94765,
+          "sha256": "3e367e8661a75e3e46eccb52a46e2145523bd9bf1e5fef7550ad4a7d20e85779"
+        },
+        "roughness.png": {
+          "bytes": 4678,
+          "sha256": "ce98f82d2574122541bb072851a0d945cd2308adffb1125f48f18e4fbb945914"
+        },
+        "albedo.jpg": {
+          "bytes": 27078,
+          "sha256": "dd6da638b0859434627cb65bf619d9a63630e335f802f564b38d3093ea4866f0"
+        }
+      }
+    },
+    {
+      "name": "mural_gilded",
+      "size": [
+        600,
+        400
+      ],
+      "repeat": false,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 472005,
+          "sha256": "db4468d516ec0b5b76e7f8d8885709266427f51d6e07a566ea992b29ed797a54"
+        },
+        "normal.png": {
+          "bytes": 239379,
+          "sha256": "93a2cf4195aa0a5aabdd1a44a0533a7bc1e64a38af354e4f0086a41e61bcc6fb"
+        },
+        "roughness.png": {
+          "bytes": 45306,
+          "sha256": "18fd04634f0fafe6546f60efc05cd51d7cffb99a00228278c9c9429a38ae2770"
+        },
+        "albedo.jpg": {
+          "bytes": 185582,
+          "sha256": "28ccb7cccbfca8098857dd4b0333c1f047e32fab6fbc0d647c013962f44da1c3"
+        }
+      }
+    },
+    {
+      "name": "mural_vine",
+      "size": [
+        600,
+        400
+      ],
+      "repeat": false,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 466164,
+          "sha256": "2eca9c5c2d2c9eb9db93f2ee191514bb782748587914a46e168c83b9d41bff72"
+        },
+        "normal.png": {
+          "bytes": 222096,
+          "sha256": "0882791657688f88461405dab5867b76d28c8ef40d2796e6a1ed2c7aab015886"
+        },
+        "roughness.png": {
+          "bytes": 19032,
+          "sha256": "46a0558739e0c1bee115ebdde1bf9882a4a19e2ee5e4b1b8d82ec5b2a5253264"
+        },
+        "albedo.jpg": {
+          "bytes": 166132,
+          "sha256": "71d590042985475c796b1e955bc1eb7528ec00b31e1766c7f6b3e8baaf4bae23"
+        }
+      }
+    },
+    {
+      "name": "rink_ice",
+      "size": [
+        512,
+        512
+      ],
+      "repeat": true,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 460612,
+          "sha256": "b7eae995ed057af113b298cc9eba4fafc3a5517ae97aeabcb86b87acd6bbe8c8"
+        },
+        "normal.png": {
+          "bytes": 173926,
+          "sha256": "28fe175c3d85f72882c34f0d4ef85f4839dbfc05fb2e5b8bc6835b50d86a333a"
+        },
+        "roughness.png": {
+          "bytes": 86791,
+          "sha256": "6d3a03e1e24527ed0be6a51eee2528f9b1a37d908315b83b15ae5aeae6073796"
+        },
+        "albedo.jpg": {
+          "bytes": 11007,
+          "sha256": "2db0a3cc8210ae097e30b092c394ad120a10a53e76ffffa059a57442734f6b6c"
+        }
+      }
+    },
+    {
+      "name": "snow_windpack",
+      "size": [
+        512,
+        512
+      ],
+      "repeat": true,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 524908,
+          "sha256": "e3d8bc6465a1cf4d7b9254d77759c73aabd25379ce966c435c415883e1f39696"
+        },
+        "normal.png": {
+          "bytes": 737938,
+          "sha256": "33b6df72d7bc44326f792a6c67c7db5fb2ddcf3628b5a122a15680de01c938db"
+        },
+        "roughness.png": {
+          "bytes": 2422,
+          "sha256": "ce5a845c8e7a525a997e938767402fa365513db60890c2fb426f36455928cd20"
+        },
+        "albedo.jpg": {
+          "bytes": 50846,
+          "sha256": "c9b9fd2ed250acdbf2b5a5d95e12157f46ca3b27030953de1dc8a439b616ccf0"
+        }
+      }
+    },
+    {
+      "name": "velvet_neutral",
+      "size": [
+        256,
+        256
+      ],
+      "repeat": true,
+      "source": "MapSynth public CPU APIs via original Palace bake adapter",
+      "maps": {
+        "height.png": {
+          "bytes": 131406,
+          "sha256": "b94a041701333fb9be58a9ae2f232dad477dec5694ec0a67198b7968a3e7d832"
+        },
+        "normal.png": {
+          "bytes": 114151,
+          "sha256": "15de5e36a0882df10e50954945084b499a15ab07ca17f3da3b38c8a57405a0f0"
+        },
+        "roughness.png": {
+          "bytes": 20951,
+          "sha256": "4d2500d1563c73e74902fdafe63cc322f087835e078940646ac4ac2b35ba5bea"
+        },
+        "albedo.jpg": {
+          "bytes": 21232,
+          "sha256": "f697e1835f1a4dac68f7fcf482dea24b5e983aae731f7594b5fe97add2fbc704"
+        }
+      }
+    }
+  ],
+  "source_archive_sha256": "2aeee65214a67bbdbc4cf3b2e73978537d711b6e7d4e76eb493f05b2b9039241",
+  "generator": "MapSynth 0.1.0, Rust 1.95 CPU, original bake adapter",
+  "note": "Velvet and leather albedo neutral for tinting; fabric sheen is an approximate lightweight PBR treatment, not live pile shading. Carpets Turkish-style and Persian-style, murals illustrative decoration, not claims of historic local artifact provenance."
+}
