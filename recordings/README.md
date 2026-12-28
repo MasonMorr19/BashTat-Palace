@@ -26,5 +26,10 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 1. Session 1: Tatar tour-bus scene (12 kit takes) plus 3 new memory-stop lines. See session-01-script.md and session-01-manifest.json; run record_dialogue.bat.
 2. Session 2: the same scene in Bashkort (12 kit takes plus 3 new memory-stop lines). See session-02-script.md.
 3. Session 3: culture, practice, tea and shop in Bashkort and Tatar. Sessions 4, 5 and 6: all kit lines in Tagalog, Turkish and Russian.
+4. Sessions 7 and 8: the walk itself, in Tatar and Bashkort (narrator lines and three residents). See session-07-08-script.md.
+5. Session 9: duets, two voices in conversation. See session-09-script.md. `offline/duets/twin_tongues.wav` is the finished scene.
+6. Session 10: әйтеш 1, a verse duel, honey or chak-chak. See session-10-script.md.
 
-Offline takes for all six sessions (126) were made on 2026-12-27: `python tools/record_dialogue.py recordings/session-0N-manifest.json` makes the missing ones. Offline speech recognisers read them back; no native speaker has checked them yet.
+In sessions 9 and later, `duets` in the manifest gives the order of the takes; a list inside it is said by all at once. Some Tatar speakers use a second offline voice (Kiraminev/mms-tts-tat-tatartts-120m, CC-BY-NC-4.0), so that two Tatars do not sound like one.
+
+Offline takes for the first six sessions (126) were made on 2026-12-27: `python tools/record_dialogue.py recordings/session-0N-manifest.json` makes the missing ones. Offline speech recognisers read them back; no native speaker has checked them yet.

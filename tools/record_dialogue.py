@@ -7,7 +7,7 @@ Lines come only from the manifest (our own writing). Takes go to recordings/dial
 mono 24 kHz 16-bit WAV with 0.3 s of silence at each end. Later voices sit beside them in
 recordings/dialogue/elevenlabs/<lang>/ and recordings/dialogue/own/<lang>/ with the same filenames;
 each manifest entry's "voice" says which one the game should play. An entry may carry "say" (a spelling this voice
-reads better) and "seed" (another try), both chosen by ear or by a speech recogniser. No internet: the voices load from the cache.
+reads better) and "seed" (another try), both chosen by ear or by a speech recogniser, and "model" (another voice of that language). No internet: the voices load from the cache.
 """
 import json
 import datetime
@@ -59,7 +59,7 @@ def main():
     start = time.time()
     for n, x in enumerate(todo, 1):
         dst = ROOT / "recordings/dialogue/offline" / x["lang"] / x["filename"]
-        mid = MODELS[x["lang"]]
+        mid = x.get("model", MODELS[x["lang"]])
         if mid not in voices:
             voices.clear()
             voices[mid] = (AutoTokenizer.from_pretrained(mid), VitsModel.from_pretrained(mid).eval())

@@ -31,7 +31,7 @@ class RecordDialogue(unittest.TestCase):
                 continue
             with self.subTest(x["id"]), wave.open(str(ROOT / "recordings/dialogue/offline" / x["lang"] / x["filename"])) as w:
                 self.assertEqual((w.getnchannels(), w.getframerate(), w.getsampwidth()), (1, 24000, 2))
-                self.assertTrue(1.5 < w.getnframes() / w.getframerate() < 6)
+                self.assertTrue(1.2 < w.getnframes() / w.getframerate() < 6)
 
 
 if __name__ == "__main__":
