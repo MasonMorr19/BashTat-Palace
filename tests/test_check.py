@@ -51,5 +51,23 @@ class CheckTest(unittest.TestCase):
         self.assertTrue(any("cache" in p for p in check.problems(tmp)))
 
 
+class NarratorTest(unittest.TestCase):
+    def test_narrator_manifest(self):
+        folder = ROOT / "app/vr-expanding-world/narrator"
+        self.assertEqual(check.narrator_problems(folder), [])
+
+    def test_duplicate_missing_and_orphan(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = pathlib.Path(tmp)
+            (folder / "clips").mkdir()
+            (folder / "clips/orphan.mp3").touch()
+            line = dict(id="welcome", file="welcome.mp3", ready=True)
+            (folder / "lines.json").write_text(json.dumps({"lines": [line, line]}))
+            errors = check.narrator_problems(folder)
+            self.assertIn("duplicate narrator ID welcome", errors)
+            self.assertIn("missing ready clip welcome.mp3", errors)
+            self.assertIn("unlisted narrator clip orphan.mp3", errors)
+
+
 if __name__ == "__main__":
     unittest.main()

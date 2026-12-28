@@ -70,3 +70,5 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 - 2026-12-28, Claude (ThinkBook): listening check finished; scores added in `audio_check/`.
 - 2026-12-28, the owner: do not wait for native speaker checks. Still never call wording native-checked when it is not.
 - 2026-12-28, Claude (ThinkBook): the last seven Peace Commons lines recorded; every line of that scene now speaks.
+
+- 2026-12-28, Dot: public narrator captions for Palace rooms and Peace Commons. Voice selection pending.

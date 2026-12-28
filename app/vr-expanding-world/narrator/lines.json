@@ -1,0 +1,726 @@
+{
+ "schema": "palace-narrator/1",
+ "voice": "Mason - Public (generic), a designed voice",
+ "lines": [
+  {
+   "id": "hello_en",
+   "lang": "en",
+   "text": "Hello. I'm Mason, your guide. Welcome to the memory palace. Walk with me. In every room we will leave a word, and when we come back, it will be waiting.",
+   "prompt": "[Russian accent] [warmly] Hello. I'm Mason, your guide. Welcome to the memory palace. Walk with me. In every room we will leave a word, and when we come back, it will be waiting.",
+   "where": "First room of the visit",
+   "review": "English",
+   "file": "hello_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "hello_ba",
+   "lang": "ba",
+   "text": "Һаумыһығыҙ! Мин Мейсон. Әйҙәгеҙ минең менән. Һәр бүлмәлә беҙҙе бер һүҙ көтә.",
+   "prompt": "[Russian accent] [warmly] Һаумыһығыҙ! Мин Мейсон. Әйҙәгеҙ минең менән. Һәр бүлмәлә беҙҙе бер һүҙ көтә.",
+   "where": "First Bashkort room",
+   "review": "Draft: needs a native speaker",
+   "file": "hello_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "hello_tt",
+   "lang": "tt",
+   "text": "Исәнмесез! Мин Мейсон. Әйдәгез минем белән. Һәр бүлмәдә безне бер сүз көтә.",
+   "prompt": "[Russian accent] [warmly] Исәнмесез! Мин Мейсон. Әйдәгез минем белән. Һәр бүлмәдә безне бер сүз көтә.",
+   "where": "Entering Kazan",
+   "review": "Draft: needs a native speaker",
+   "file": "hello_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "hello_ru",
+   "lang": "ru",
+   "text": "Здравствуйте! Я Мейсон. Пойдёмте со мной. В каждой комнате нас ждёт слово.",
+   "prompt": "[warmly] Здравствуйте! Я Мейсон. Пойдёмте со мной. В каждой комнате нас ждёт слово.",
+   "where": "Spare: no Russian rooms yet",
+   "review": "Draft: needs a native speaker",
+   "file": "hello_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_ufa_1_eagle",
+   "lang": "en",
+   "text": "Ufa, early morning. The city stands on its high green bank, and an eagle circles over the river. Follow the eagle. He knows the way in.",
+   "prompt": "[Russian accent] [warmly] Ufa, early morning. The city stands on its high green bank, and an eagle circles over the river. Follow the eagle. He knows the way in.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_ufa_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_st_kul_sharif_eagle",
+   "lang": "en",
+   "text": "Kazan. White walls, blue domes, and the wide Volga beside them. The sun is just coming up. Come, the gate is open.",
+   "prompt": "[Russian accent] [warmly] Kazan. White walls, blue domes, and the wide Volga beside them. The sun is just coming up. Come, the gate is open.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_st_kul_sharif_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_two_fountains_1_eagle",
+   "lang": "en",
+   "text": "Two rivers meet here, one dark and one light. Neither one asks the other to change. Remember that at the last door.",
+   "prompt": "[Russian accent] [thoughtfully] Two rivers meet here, one dark and one light. Neither one asks the other to change. Remember that at the last door.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_two_fountains_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_three_shikhans_1_eagle",
+   "lang": "en",
+   "text": "Three hills stand alone on flat ground. This place was once a reef under the sea. Walk slowly. The stone remembers the water.",
+   "prompt": "[Russian accent] [softly] Three hills stand alone on flat ground. This place was once a reef under the sea. Walk slowly. The stone remembers the water.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_three_shikhans_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_shulgan_1_eagle",
+   "lang": "en",
+   "text": "Here is the cave mouth, and a blue river coming out of the dark. Lower your voice. Someone painted horses inside, a very long time ago.",
+   "prompt": "[Russian accent] [whispers] Here is the cave mouth, and a blue river coming out of the dark. Lower your voice. Someone painted horses inside, a very long time ago.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_shulgan_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_yamantau_1_eagle",
+   "lang": "en",
+   "text": "The mountain is above us, with snow on its shoulders and clouds below. One step, one word. That is how we reach the top.",
+   "prompt": "[Russian accent] [steady] The mountain is above us, with snow on its shoulders and clouds below. One step, one word. That is how we reach the top.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_yamantau_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_beloretsk_1_eagle",
+   "lang": "en",
+   "text": "An old iron town by the river. Smoke from one brick chimney. People here made strong things. Let us make our words strong too.",
+   "prompt": "[Russian accent] [calm] An old iron town by the river. Smoke from one brick chimney. People here made strong things. Let us make our words strong too.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_beloretsk_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_seven_girls_1_eagle",
+   "lang": "en",
+   "text": "Look up. Seven bright stars over a dark steppe. Count them with me before we go in.",
+   "prompt": "[Russian accent] [softly] Look up. Seven bright stars over a dark steppe. Count them with me before we go in.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_seven_girls_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_bizhbulyak_1_eagle",
+   "lang": "en",
+   "text": "Bizhbulyak. Birch trees, wooden houses, smoke from the chimneys. This is the hearth of the palace. Come in, sit down. You are a guest.",
+   "prompt": "[Russian accent] [warmly] [softly] Bizhbulyak. Birch trees, wooden houses, smoke from the chimneys. This is the hearth of the palace. Come in, sit down. You are a guest.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_bizhbulyak_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_sermenevo_1_eagle",
+   "lang": "en",
+   "text": "Sunrise in the valley. There is gold in the mist, and the village is still asleep. Good words like quiet mornings.",
+   "prompt": "[Russian accent] [softly] Sunrise in the valley. There is gold in the mist, and the village is still asleep. Good words like quiet mornings.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_sermenevo_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_starosubkhangulovo_1_eagle",
+   "lang": "en",
+   "text": "Forest everywhere, and a river bending through it. A lynx is watching us from the rock. He will not hurt us. He only wants to know if we remember the word for honey.",
+   "prompt": "[Russian accent] [playfully] Forest everywhere, and a river bending through it. A lynx is watching us from the rock. He will not hurt us. He only wants to know if we remember the word for honey.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_starosubkhangulovo_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_station_nugush_1_eagle",
+   "lang": "en",
+   "text": "August. Green hills, slow water, nowhere to hurry. Leave your heavy bag at the door.",
+   "prompt": "[Russian accent] [relaxed] August. Green hills, slow water, nowhere to hurry. Leave your heavy bag at the door.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_station_nugush_1_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_ufa-evening_eagle",
+   "lang": "en",
+   "text": "No words on this walk. Only the river, the lanterns, and the evening. Rest your eyes. I will walk beside you.",
+   "prompt": "[Russian accent] [softly] [slowly] No words on this walk. Only the river, the lanterns, and the evening. Rest your eyes. I will walk beside you.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_ufa-evening_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_kazan-courtyard_eagle",
+   "lang": "en",
+   "text": "Blue tile, a fountain, a little shade. Nothing to learn here. Just breathe.",
+   "prompt": "[Russian accent] [softly] [slowly] Blue tile, a fountain, a little shade. Nothing to learn here. Just breathe.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_kazan-courtyard_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_istanbul-waterfront_eagle",
+   "lang": "en",
+   "text": "The strait turns gold at this hour. One side is Europe, the other is Asia, and the water belongs to both.",
+   "prompt": "[Russian accent] [softly] The strait turns gold at this hour. One side is Europe, the other is Asia, and the water belongs to both.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_istanbul-waterfront_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_pasig-garden_eagle",
+   "lang": "en",
+   "text": "Warm air, palms, and lanterns by the river. This garden is imagined, but the welcome is real.",
+   "prompt": "[Russian accent] [warmly] Warm air, palms, and lanterns by the river. This garden is imagined, but the welcome is real.",
+   "where": "Opening of this place",
+   "review": "English",
+   "file": "room_pasig-garden_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_eagle",
+   "lang": "en",
+   "text": "From above, a silver river bends around the whole village like an arm. Past it stand the forest and a round lake, held back by a small dam.",
+   "prompt": "[Russian accent] [slowly] From above, a silver river bends around the whole village like an arm. Past it stand the forest and a round lake, held back by a small dam.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_eagle.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_gate",
+   "lang": "en",
+   "text": "A dusty traveler tugs the rope on a gate of old wood. It swings open before he can knock, and father comes out of the house.",
+   "prompt": "[Russian accent] [curious] A dusty traveler tugs the rope on a gate of old wood. It swings open before he can knock, and father comes out of the house.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_gate.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_path",
+   "lang": "en",
+   "text": "Water leaps out of the hillside and fills your cupped hands. Under the willow the grass is tall, and the beekeeper walks by with one bee on his nose.",
+   "prompt": "[Russian accent] [playfully] Water leaps out of the hillside and fills your cupped hands. Under the willow the grass is tall, and the beekeeper walks by with one bee on his nose.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_path.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_heart",
+   "lang": "en",
+   "text": "You are led to the place of honor. The family is at supper. The bread steams, and the grandson pushes you the bigger half and spills his broth.",
+   "prompt": "[Russian accent] [warmly] You are led to the place of honor. The family is at supper. The bread steams, and the grandson pushes you the bigger half and spills his broth.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_heart.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_close",
+   "lang": "en",
+   "text": "A gift for the road: honey. One golden thread stretches from the knife and will not let go. The master blacksmith made that knife, and his axe hangs behind it.",
+   "prompt": "[Russian accent] [slowly] A gift for the road: honey. One golden thread stretches from the knife and will not let go. The master blacksmith made that knife, and his axe hangs behind it.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_close.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_listen",
+   "lang": "en",
+   "text": "A flute starts in the dark. The grandmother stops with her cup in the air. Then someone sings, someone dances, and it is a holiday.",
+   "prompt": "[Russian accent] [whispers] A flute starts in the dark. The grandmother stops with her cup in the air. Then someone sings, someone dances, and it is a holiday.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_listen.mp3",
+   "ready": false
+  },
+  {
+   "id": "room_village_evening_lookout",
+   "lang": "en",
+   "text": "One star comes out over the river, and the village goes quiet. The last word is peace.",
+   "prompt": "[Russian accent] [softly] [slowly] One star comes out over the river, and the village goes quiet. The last word is peace.",
+   "where": "A Village Evening",
+   "review": "English",
+   "file": "room_village_evening_lookout.mp3",
+   "ready": false
+  },
+  {
+   "id": "peace_narrator_shared_space_1",
+   "lang": "en",
+   "text": "May I suggest we give both languages their own space, and also make a place to learn together?",
+   "prompt": "[Russian accent] [calm] May I suggest we give both languages their own space, and also make a place to learn together?",
+   "where": "Peace Commons: you step in",
+   "review": "English",
+   "file": "peace_narrator_shared_space_1.mp3",
+   "ready": false
+  },
+  {
+   "id": "peace_prompt",
+   "lang": "en",
+   "text": "The discussion is tense. Do you step in? Both paths can lead to peace.",
+   "prompt": "[Russian accent] [softly] The discussion is tense. Do you step in? Both paths can lead to peace.",
+   "where": "Peace Commons: the choice",
+   "review": "English",
+   "file": "peace_prompt.mp3",
+   "ready": false
+  },
+  {
+   "id": "peace_intervened",
+   "lang": "en",
+   "text": "Peace through mediation. Two dedicated language rooms, one shared practice.",
+   "prompt": "[Russian accent] [warmly] Peace through mediation. Two dedicated language rooms, one shared practice.",
+   "where": "Peace Commons: ending A",
+   "review": "English",
+   "file": "peace_intervened.mp3",
+   "ready": false
+  },
+  {
+   "id": "peace_waited",
+   "lang": "en",
+   "text": "Peace through listening. Alternate hosts, preserve each language, meet again.",
+   "prompt": "[Russian accent] [warmly] Peace through listening. Alternate hosts, preserve each language, meet again.",
+   "where": "Peace Commons: ending B",
+   "review": "English",
+   "file": "peace_waited.mp3",
+   "ready": false
+  },
+  {
+   "id": "eytesh1_honey_chakchak_narratorLine",
+   "lang": "en",
+   "text": "I hear both of you. What if we celebrated the honey and the chak-chak together at one table?",
+   "prompt": "[Russian accent] [calm] I hear both of you. What if we celebrated the honey and the chak-chak together at one table?",
+   "where": "Debate: your line (V80A only)",
+   "review": "English",
+   "file": "eytesh1_honey_chakchak_narratorLine.mp3",
+   "ready": false
+  },
+  {
+   "id": "eytesh2_made_voice_narratorLine",
+   "lang": "en",
+   "text": "I hear both sides. Can we preserve the human story and use technology only as a bridge?",
+   "prompt": "[Russian accent] [calm] I hear both sides. Can we preserve the human story and use technology only as a bridge?",
+   "where": "Debate: your line (V80A only)",
+   "review": "English",
+   "file": "eytesh2_made_voice_narratorLine.mp3",
+   "ready": false
+  },
+  {
+   "id": "trial1_people_narratorLine",
+   "lang": "en",
+   "text": "We can acknowledge mistakes and still learn. Could you ask each other what would help us change?",
+   "prompt": "[Russian accent] [calm] We can acknowledge mistakes and still learn. Could you ask each other what would help us change?",
+   "where": "Debate: your line (V80A only)",
+   "review": "English",
+   "file": "trial1_people_narratorLine.mp3",
+   "ready": false
+  },
+  {
+   "id": "balagtasan1_utang_narratorLine",
+   "lang": "en",
+   "text": "I hear your need for fairness and your concern for the family. Can we seek an agreement that honors both?",
+   "prompt": "[Russian accent] [calm] I hear your need for fairness and your concern for the family. Can we seek an agreement that honors both?",
+   "where": "Debate: your line (V80A only)",
+   "review": "English",
+   "file": "balagtasan1_utang_narratorLine.mp3",
+   "ready": false
+  },
+  {
+   "id": "balagtasan2_delano_narratorLine",
+   "lang": "en",
+   "text": "I hear your fear and your hope. Can each of you name the other person’s concern before deciding?",
+   "prompt": "[Russian accent] [calm] I hear your fear and your hope. Can each of you name the other person’s concern before deciding?",
+   "where": "Debate: your line (V80A only)",
+   "review": "English",
+   "file": "balagtasan2_delano_narratorLine.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_1_en",
+   "lang": "en",
+   "text": "Is this the road to the village?",
+   "prompt": "[Russian accent] [curious] Is this the road to the village?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_eagle_1_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_3_en",
+   "lang": "en",
+   "text": "My journey is long too. I am carrying a letter.",
+   "prompt": "[Russian accent] [tired] My journey is long too. I am carrying a letter.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_eagle_3_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_1_en",
+   "lang": "en",
+   "text": "Good evening! May I come in?",
+   "prompt": "[Russian accent] [politely] Good evening! May I come in?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_gate_1_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_3_en",
+   "lang": "en",
+   "text": "Yes, my horse is very tired.",
+   "prompt": "[Russian accent] [tired] Yes, my horse is very tired.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_gate_3_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_path_3_en",
+   "lang": "en",
+   "text": "Thank you, Grandmother. You did not ask my name.",
+   "prompt": "[Russian accent] [warmly] Thank you, Grandmother. You did not ask my name.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_path_3_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_2_en",
+   "lang": "en",
+   "text": "For your neighbor.",
+   "prompt": "[Russian accent] [softly] For your neighbor.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_heart_2_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_4_en",
+   "lang": "en",
+   "text": "I am here as a friend.",
+   "prompt": "[Russian accent] [calm] I am here as a friend.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_heart_4_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_listen_6_en",
+   "lang": "en",
+   "text": "Now I know your names.",
+   "prompt": "[Russian accent] [warmly] Now I know your names.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "English",
+   "file": "letterhome_listen_6_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_lookout_5_en",
+   "lang": "en",
+   "text": "Goodbye! Peace to your home.",
+   "prompt": "[Russian accent] [warmly] Goodbye! Peace to your home.",
+   "where": "Farewell at the last room, and The Letter Home",
+   "review": "English",
+   "file": "letterhome_lookout_5_en.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_1_ru",
+   "lang": "ru",
+   "text": "Эта дорога ведёт в деревню?",
+   "prompt": "[curious] Эта дорога ведёт в деревню?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_eagle_1_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_3_ru",
+   "lang": "ru",
+   "text": "Моё путешествие тоже долгое. Я везу письмо.",
+   "prompt": "[tired] Моё путешествие тоже долгое. Я везу письмо.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_eagle_3_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_1_ru",
+   "lang": "ru",
+   "text": "Добрый вечер! Можно войти?",
+   "prompt": "[politely] Добрый вечер! Можно войти?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_gate_1_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_3_ru",
+   "lang": "ru",
+   "text": "Да, моя лошадь очень устала.",
+   "prompt": "[tired] Да, моя лошадь очень устала.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_gate_3_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_path_3_ru",
+   "lang": "ru",
+   "text": "Спасибо, бабушка. Вы не спросили моё имя.",
+   "prompt": "[warmly] Спасибо, бабушка. Вы не спросили моё имя.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_path_3_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_2_ru",
+   "lang": "ru",
+   "text": "Вашему соседу.",
+   "prompt": "[softly] Вашему соседу.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_heart_2_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_4_ru",
+   "lang": "ru",
+   "text": "Я здесь как друг.",
+   "prompt": "[calm] Я здесь как друг.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_heart_4_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_listen_6_ru",
+   "lang": "ru",
+   "text": "Теперь я знаю ваши имена.",
+   "prompt": "[warmly] Теперь я знаю ваши имена.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_listen_6_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_lookout_5_ru",
+   "lang": "ru",
+   "text": "До свидания! Мира вашему дому!",
+   "prompt": "[warmly] До свидания! Мира вашему дому!",
+   "where": "Farewell at the last room, and The Letter Home",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_lookout_5_ru.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_1_tt",
+   "lang": "tt",
+   "text": "Бу юл авылга барамы?",
+   "prompt": "[Russian accent] [curious] Бу юл авылга барамы?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_eagle_1_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_3_tt",
+   "lang": "tt",
+   "text": "Минем сәяхәтем дә озын. Мин хат алып барам.",
+   "prompt": "[Russian accent] [tired] Минем сәяхәтем дә озын. Мин хат алып барам.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_eagle_3_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_1_tt",
+   "lang": "tt",
+   "text": "Хәерле кич! Керергә мөмкинме?",
+   "prompt": "[Russian accent] [politely] Хәерле кич! Керергә мөмкинме?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_gate_1_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_3_tt",
+   "lang": "tt",
+   "text": "Әйе, атым бик арыган.",
+   "prompt": "[Russian accent] [tired] Әйе, атым бик арыган.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_gate_3_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_path_3_tt",
+   "lang": "tt",
+   "text": "Рәхмәт, әби. Сез исемемне сорамадыгыз.",
+   "prompt": "[Russian accent] [warmly] Рәхмәт, әби. Сез исемемне сорамадыгыз.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_path_3_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_2_tt",
+   "lang": "tt",
+   "text": "Күршегезгә.",
+   "prompt": "[Russian accent] [softly] Күршегезгә.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_heart_2_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_4_tt",
+   "lang": "tt",
+   "text": "Мин монда дус буларак килдем.",
+   "prompt": "[Russian accent] [calm] Мин монда дус буларак килдем.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_heart_4_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_listen_6_tt",
+   "lang": "tt",
+   "text": "Хәзер мин сезнең исемнәрегезне беләм.",
+   "prompt": "[Russian accent] [warmly] Хәзер мин сезнең исемнәрегезне беләм.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_listen_6_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_lookout_5_tt",
+   "lang": "tt",
+   "text": "Сау булыгыз! Өегезгә тынычлык!",
+   "prompt": "[Russian accent] [warmly] Сау булыгыз! Өегезгә тынычлык!",
+   "where": "Farewell at the last room, and The Letter Home",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_lookout_5_tt.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_1_ba",
+   "lang": "ba",
+   "text": "Был юл ауылға барамы?",
+   "prompt": "[Russian accent] [curious] Был юл ауылға барамы?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_eagle_1_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_eagle_3_ba",
+   "lang": "ba",
+   "text": "Минең сәйәхәтем дә оҙон. Мин хат алып барам.",
+   "prompt": "[Russian accent] [tired] Минең сәйәхәтем дә оҙон. Мин хат алып барам.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_eagle_3_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_1_ba",
+   "lang": "ba",
+   "text": "Хәйерле кис! Инергә мөмкинме?",
+   "prompt": "[Russian accent] [politely] Хәйерле кис! Инергә мөмкинме?",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_gate_1_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_gate_3_ba",
+   "lang": "ba",
+   "text": "Эйе, атым бик арыған.",
+   "prompt": "[Russian accent] [tired] Эйе, атым бик арыған.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_gate_3_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_path_3_ba",
+   "lang": "ba",
+   "text": "Рәхмәт, өләсәй. Һеҙ исемемде һораманығыҙ.",
+   "prompt": "[Russian accent] [warmly] Рәхмәт, өләсәй. Һеҙ исемемде һораманығыҙ.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_path_3_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_2_ba",
+   "lang": "ba",
+   "text": "Күршегеҙгә.",
+   "prompt": "[Russian accent] [softly] Күршегеҙгә.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_heart_2_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_heart_4_ba",
+   "lang": "ba",
+   "text": "Мин бында дуҫ булараҡ килдем.",
+   "prompt": "[Russian accent] [calm] Мин бында дуҫ булараҡ килдем.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_heart_4_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_listen_6_ba",
+   "lang": "ba",
+   "text": "Хәҙер мин һеҙҙең исемдәрегеҙҙе беләм.",
+   "prompt": "[Russian accent] [warmly] Хәҙер мин һеҙҙең исемдәрегеҙҙе беләм.",
+   "where": "The Letter Home (rooms not built yet)",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_listen_6_ba.mp3",
+   "ready": false
+  },
+  {
+   "id": "letterhome_lookout_5_ba",
+   "lang": "ba",
+   "text": "Һау булығыҙ! Өйөгөҙгә тыныслыҡ!",
+   "prompt": "[Russian accent] [warmly] Һау булығыҙ! Өйөгөҙгә тыныслыҡ!",
+   "where": "Farewell at the last room, and The Letter Home",
+   "review": "Draft: needs a native speaker",
+   "file": "letterhome_lookout_5_ba.mp3",
+   "ready": false
+  }
+ ]
+}
