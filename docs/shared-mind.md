@@ -56,9 +56,7 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 
 1. ThinkBook: list the worst single words, starting with the ones the VR worlds use.
 2. Record those words again, and keep a new take only if two recognizers agree that it is clearer.
-3. A Bashkort, a Tatar and a Tagalog speaker listen to the words and check the seven draft lines in
-   `recordings/peace-commons-lines-draft.md`.
-4. The owner tries the VR world with the headset and the controller.
+3. The owner tries the VR world with the headset and the controller.
 
 ## Ideas, not decided
 
@@ -70,3 +68,5 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 
 - 2026-12-28, Claude (app session, ThinkPad): page started.
 - 2026-12-28, Claude (ThinkBook): listening check finished; scores added in `audio_check/`.
+- 2026-12-28, the owner: do not wait for native speaker checks. Still never call wording native-checked when it is not.
+- 2026-12-28, Claude (ThinkBook): the last seven Peace Commons lines recorded; every line of that scene now speaks.

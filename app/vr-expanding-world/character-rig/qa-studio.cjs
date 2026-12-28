@@ -29,7 +29,7 @@ function check(name,v){assert.ok(v,name);checks.push(name);console.log('PASS',na
  console.log('UI CACHE',await ev("document.getElementById('offlineState').textContent"));
 
  await until(()=>ev("navigator.serviceWorker.controller!==null"),180000);
- const saved=await ev("caches.open('memory-walks-public-v64-7').then(async c=>({count:(await c.keys()).length,ready:!!(await c.match('./__offline-ready-public-v64')),assets:(await Promise.all(['./character-studio/','./character-studio/index.html','./character-studio/studio.css','./character-studio/studio.js','./physical/characters/motion77/palace_man_motion77.glb','./physical/characters/motion77/palace_woman_motion77.glb','./physical/world-props/tea_cup.glb','./aframe.min.js'].map(p=>c.match(p)))).every(Boolean)}))");
+ const saved=await ev("caches.open('memory-walks-public-v64-8').then(async c=>({count:(await c.keys()).length,ready:!!(await c.match('./__offline-ready-public-v64')),assets:(await Promise.all(['./character-studio/','./character-studio/index.html','./character-studio/studio.css','./character-studio/studio.js','./physical/characters/motion77/palace_man_motion77.glb','./physical/characters/motion77/palace_woman_motion77.glb','./physical/world-props/tea_cup.glb','./aframe.min.js'].map(p=>c.match(p)))).every(Boolean)}))");
  check('Original full public cache complete plus studio assets',saved.ready&&saved.assets&&saved.count>1000&&await ev("document.getElementById('offlineState').textContent.startsWith('"+(saved.count-1)+" local assets saved')"));console.log('CACHED',saved.count);
  await call('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
  await call('Page.navigate',{url:base+'character-studio/'});

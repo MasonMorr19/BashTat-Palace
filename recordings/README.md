@@ -35,8 +35,9 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 10. Session 14: balagtasan 2, wait or walk out, in Tagalog: Delano, September 1965. The strike is history; the speakers and their words are invented. See session-14-script.md.
 11. Session 15: the trial, people on trial, in three languages: a stranger accuses in Tatar, a beekeeper answers in Bashkort, a witness speaks Tagalog, and a child asks the last question. See session-15-script.md.
 12. Session 16: story 2, the traveler, in Tatar: by the Volga, summer of 922. The embassy is history; the speakers and their words are invented. See session-16-script.md.
+13. Session 17: the seven Peace Commons lines that were captions, in Tatar and Bashkort. See peace-commons-lines-draft.md.
 
-**Waiting for a native speaker:** `peace-commons-lines-draft.md` has seven draft lines for the Peace Commons scene (Tatar and Bashkort), with questions. They are recorded only after the wording is approved.
+**Not checked by a native speaker:** the seven Peace Commons lines of session 17 (`peace-commons-lines-draft.md`) were recorded from the draft wording, by the owner's choice.
 
 **The cast.** Every offline MMS voice is male, so `voices.json` says which voice each character has: women and the child get a tone that comes with OpenVoice v2. Look a character up there before recording, and add new ones there. Play the take in `offline-timbre/<lang>/` when there is one, else the one in `offline/<lang>/`.
 

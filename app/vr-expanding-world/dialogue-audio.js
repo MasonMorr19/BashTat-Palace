@@ -820,7 +820,14 @@ self.DIALOGUE_AUDIO={
   "tt_guide_duet_peace_1": "public-speech/dialogue/tt/tt_guide_duet_peace_1.visitor.mp3",
   "ba_friend_duet_peace_1": "public-speech/dialogue/ba/ba_friend_duet_peace_1.visitor.mp3",
   "tt_guide_duet_together_1": "public-speech/dialogue/tt/tt_guide_duet_together_1.visitor.mp3",
-  "ba_passerby_duet_good_road_1": "public-speech/dialogue/ba/ba_passerby_duet_good_road_1.visitor.mp3"
+  "ba_passerby_duet_good_road_1": "public-speech/dialogue/ba/ba_passerby_duet_good_road_1.visitor.mp3",
+  "tt_peace_left_protect_1": "public-speech/dialogue/tt/tt_peace_left_protect_1.visitor.mp3",
+  "ba_peace_right_together_1": "public-speech/dialogue/ba/ba_peace_right_together_1.visitor.mp3",
+  "tt_peace_left_mediated_1": "public-speech/dialogue/tt/tt_peace_left_mediated_1.visitor.mp3",
+  "ba_peace_right_mediated_1": "public-speech/dialogue/ba/ba_peace_right_mediated_1.visitor.mp3",
+  "tt_peace_left_listen_1": "public-speech/dialogue/tt/tt_peace_left_listen_1.visitor.mp3",
+  "ba_peace_right_alternate_1": "public-speech/dialogue/ba/ba_peace_right_alternate_1.visitor.mp3",
+  "tt_peace_left_agree_1": "public-speech/dialogue/tt/tt_peace_left_agree_1.visitor.mp3"
  }
 };
 // e.voices has every recording of a line by voice; e.recorded is the usual one.
