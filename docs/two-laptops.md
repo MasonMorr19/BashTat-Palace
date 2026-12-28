@@ -70,6 +70,7 @@ disagree. Update the list in the same pull request as the job.
 |---|---|---|
 | Dialogue takes and scenes for the VR palace (`recordings/`, all five languages) | ThinkPad | done |
 | Give the women of the VR world the voices in `recordings/voices.json` | ThinkPad | done |
+| Let the VR game play the recorded dialogue lines (`claude/vr-dialogue-speaks`) | ThinkPad | in progress: `app/vr-expanding-world` is taken |
 | Break up the very long lines in the VR game (`index.html`, `sw.js`) and make the offline file list with a script | either | open, after #170 |
 | Next heavy job | ThinkBook | to be chosen by the owner |
 | Russian sentences, dictionary words and phrases | ThinkBook | done |
