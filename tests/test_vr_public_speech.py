@@ -32,6 +32,8 @@ class VrPublicSpeech(unittest.TestCase):
         self.assertLess(page.index('src="pronunciation-data.js"'), page.index('src="public-speech.js"'))
         self.assertIn("importScripts('public-speech.js'", worker)
         self.assertIn("PUBLIC_SPEECH", worker.split("importScripts", 1)[1])
+        cache = re.search(r"const CACHE=[\"']([^\"']+)", worker).group(1)
+        self.assertIn(f"EXPECTED='{cache}'", (speech.VR / "offline-cache.js").read_text(encoding="utf-8"))
 
     def test_palace_rooms_are_complete_and_saved_offline(self):
         places = speech.rooms()

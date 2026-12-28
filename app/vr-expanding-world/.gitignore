@@ -6,5 +6,13 @@ sound/tour/
 *.mp3
 .env*
 __pycache__/
+
+dialogue-practice/
+*.m4a
+*.flac
+*.mkv
+*.mp4
+*.webm
+*.jpg.local
 # Computer-made clips that are already public (tools/build_vr_public_speech.py). Private recordings stay ignored.
 !public-speech/**/*.mp3

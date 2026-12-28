@@ -1,6 +1,6 @@
 'use strict';
 window.StreetDetail=(()=>{
- const $=id=>document.getElementById(id);let group=null,base=null,rich=null,sceneRef=null,panel=null,lightPanel=null,matList=[],stats={facades:0,windows:0,streets:0,props:0,batches:0};let breeze=[],seasonMode="summer",groundRef=null,grassRef=null,snowRef=null,groundBaked=null;
+ const $=id=>document.getElementById(id);let group=null,base=null,rich=null,sceneRef=null,panel=null,lightPanel=null,matList=[],stats={facades:0,windows:0,streets:0,props:0,batches:0};let contactPoints=[],breeze=[],seasonMode="summer",groundRef=null,grassRef=null,snowRef=null,groundBaked=null;
  const qualityNames={rich:'Rich streets',balanced:'Balanced',classic:'Classic'};
  const lightNames={day:'Daylight',gold:'Golden hour',blue:'Blue hour'};
  function lines(){return [qualityNames[$('detailMode').value],'Select to cycle','No scene reload'];}
@@ -21,13 +21,14 @@ window.StreetDetail=(()=>{
  function cycleLight(){window.DayCycle?.manual();const a=Object.keys(lightNames),i=a.indexOf($('streetLight').value);$('streetLight').value=a[(i+1)%a.length];applyLight();}
  $('detailMode').onchange=apply;$('streetLight').onchange=e=>{if(e?.isTrusted)window.DayCycle?.manual();applyLight()};
  function segmentDist(p,a,b){let dx=b[0]-a[0],dz=b[1]-a[1],d=dx*dx+dz*dz,t=d?Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dz)/d)):0;return Math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dz)}
+ function texturedWays(data){const near=p=>Math.min(...data.route.slice(1).map((b,i)=>segmentDist(p,data.route[i],b)));return data.roadSegments.map(r=>({r,d:near([(r.points[0][0]+r.points[1][0])/2,(r.points[0][1]+r.points[1][1])/2])})).filter(v=>v.d<65).sort((a,b)=>a.d-b.d).slice(0,500).map(v=>v.r)}
  function detailedBuildings(data){
  const near=p=>Math.min(...data.route.slice(1).map((b,i)=>segmentDist(p,data.route[i],b)));
  return data.buildings.map((b,i)=>({b,i,cx:b.points.reduce((n,p)=>n+p[0],0)/b.points.length,cz:b.points.reduce((n,p)=>n+p[1],0)/b.points.length})).map(v=>({...v,d:near([v.cx,v.cz])})).filter(v=>v.d<360).sort((a,b)=>a.d-b.d).slice(0,55);
  }
  function build({world,data,built,canMove,city,experiences,scene}){
   sceneRef=scene;group=new THREE.Group();base=new THREE.Group();rich=new THREE.Group();group.add(base,rich);world.object3D.add(group);group.name='Detailed street layers';
-  matList=[];breeze=[];stats={facades:0,windows:0,streets:0,props:0,batches:0,regionalDetails:0,referenceBoards:0};let seed=1337;
+  matList=[];breeze=[];contactPoints=[];stats={facades:0,windows:0,streets:0,props:0,batches:0,regionalDetails:0,referenceBoards:0};let seed=1337;
   const rnd=()=>{seed=seed*16807%2147483647;return seed/2147483647};
   const near=p=>Math.min(...data.route.slice(1).map((b,i)=>segmentDist(p,data.route[i],b)));
   function material(color,map=null){const m=new THREE.MeshBasicMaterial({color,map,side:THREE.DoubleSide,toneMapped:false});m.userData.original=m.color.clone();built.push(m);matList.push(m);return m;}
@@ -46,7 +47,7 @@ window.StreetDetail=(()=>{
    tahanan:{walls:[['panel',['#a9a39a','#d0c2ae','#d8cdb9','#bcb4a4']],['panel',['#a5aca5','#acd0c0','#bbd0c6','#99b8b1']],['panel',['#9b9e9a','#bec1b8','#d0d1c8','#aab0a7']],['panel',['#baab95','#e0c58e','#d4b579','#dfcd9f']]],frame:'#c8c5b3',trim:'#c49b45',base:'#898b83',glass:'#325563',warm:'#f4cf86',shade:'#537982'}
   };
   const style=regions[city]||regions.ufa;
-  const wallStyles=style.walls.map(([kind,palette])=>MapSynthMaterials.enabled&&kind!=='brick'?bakedMaterial(kind==='stone'?'old_stone_wall':'white_stucco',palette[1],kind==='stone'?.42:.24):material('#ffffff',texture(kind,palette)));
+  const wallStyles=style.walls.map(([kind,palette])=>MapSynthMaterials.enabled?bakedMaterial(kind==='brick'?'brick_weathered':kind==='stone'?'old_stone_wall':'white_stucco',kind==='brick'?'#ffffff':palette[1],kind==='stone'||kind==='brick'?.42:.24):material('#ffffff',texture(kind,palette)));
   const ref=window.PALACE_REFERENCE?.[city];
   if(ref){$('referenceTitle').textContent=ref.title;$('referenceNotes').textContent=ref.notes;$('referenceCredit').textContent=ref.creator+' · '+ref.date+' · '+ref.license+(ref.image?' · resized for VR':' · source link only');$('referenceLink').href=ref.source;$('referenceLicense').href=ref.licenseUrl;$('referenceContext').href=ref.context;const img=$('referenceImage');img.hidden=!ref.image;if(ref.image)img.src=ref.image;else img.removeAttribute('src');}
   const upperWindows=(()=>{const cv=document.createElement('canvas');cv.width=cv.height=256;const ctx=cv.getContext('2d');ctx.clearRect(0,0,256,256);ctx.fillStyle='#d7c9b0';ctx.fillRect(69,64,118,126);let grad=ctx.createLinearGradient(0,68,0,175);grad.addColorStop(0,'#8ea5ab');grad.addColorStop(.48,'#4e7388');grad.addColorStop(1,'#304d61');ctx.fillStyle=grad;ctx.fillRect(77,74,102,106);ctx.fillStyle='#c1b8a2';ctx.fillRect(124,74,5,106);ctx.fillRect(77,123,102,5);ctx.fillStyle='#e3d2b2';ctx.fillRect(63,185,130,9);ctx.fillStyle='#b3c1c1';ctx.fillRect(80,78,15,94);const tx=new THREE.CanvasTexture(cv);tx.colorSpace=THREE.SRGBColorSpace;tx.wrapS=tx.wrapT=THREE.RepeatWrapping;tx.anisotropy=2;built.push(tx);const m=new THREE.MeshBasicMaterial({map:tx,alphaTest:.5,side:THREE.DoubleSide,toneMapped:false});built.push(m);return m})();
@@ -58,7 +59,7 @@ window.StreetDetail=(()=>{
   built.push(...Object.values(shapes));
   const bins=new Map(),colors=new Map();
   const col=c=>{if(!colors.has(c))colors.set(c,material(c));return colors.get(c)};
-  function item(parent,type,c,x,y,z,w,h,d,yaw=0){const trunk=MapSynthMaterials.enabled&&type==='cyl'&&h>1&&['#806341','#72513d','#866c47','#775b43'].includes(c);const barkKey='bark:'+c;if(trunk&&!colors.has(barkKey))colors.set(barkKey,bakedMaterial('pine_bark','#ffffff',.52,[1,2]));const m=trunk?colors.get(barkKey):col(c),geo=shapes[type],key=parent.uuid+type+c+(trunk?'bark':'');if(type==='leaf'&&!m.userData.seasonLeaf&&m.color.g>m.color.r*1.06&&m.color.g>m.color.b*1.06)m.userData.seasonLeaf=m.userData.original.clone();let b=bins.get(key);if(!b){b={parent,m,geo,transforms:[]};bins.set(key,b)}const obj=new THREE.Object3D();obj.position.set(x,y,z);obj.rotation.y=yaw;obj.scale.set(w,h,d);obj.updateMatrix();b.transforms.push(obj.matrix.clone());return true;}
+  function item(parent,type,c,x,y,z,w,h,d,yaw=0){const trunk=MapSynthMaterials.enabled&&type==='cyl'&&h>1&&['#806341','#72513d','#866c47','#775b43'].includes(c);const barkKey='bark:'+c;if(trunk&&!colors.has(barkKey))colors.set(barkKey,bakedMaterial('pine_bark','#ffffff',.52,[1,2]));const m=trunk?colors.get(barkKey):col(c),geo=shapes[type],key=parent.uuid+type+c+(trunk?'bark':'')+'|'+NaturalWorld.cell(x,z);if(parent===rich&&type==='cyl'&&h>.28&&y-h/2<.12)contactPoints.push({x,z,w:Math.max(.44,w+.85),d:Math.max(.44,d+.85)});if(type==='leaf'&&!m.userData.seasonLeaf&&m.color.g>m.color.r*1.06&&m.color.g>m.color.b*1.06)m.userData.seasonLeaf=m.userData.original.clone();let b=bins.get(key);if(!b){b={parent,m,geo,tier:parent===rich?'rich':'base',transforms:[]};bins.set(key,b)}const obj=new THREE.Object3D();obj.position.set(x,y,z);obj.rotation.y=yaw;obj.scale.set(w,h,d);obj.updateMatrix();b.transforms.push(obj.matrix.clone());return true;}
   const box=(parent,c,x,y,z,w,h,d,yaw=0)=>item(parent,'box',c,x,y,z,w,h,d,yaw);
   const cyl=(parent,c,x,y,z,w,h,d,yaw=0)=>item(parent,'cyl',c,x,y,z,w,h,d,yaw);
   const leaf=(parent,c,x,y,z,w,h,d,yaw=0)=>item(parent,'leaf',c,x,y,z,w,h,d,yaw);
@@ -66,10 +67,10 @@ window.StreetDetail=(()=>{
   function strip(m,a,b,offset,half,y){let dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz);if(l<.12)return;let nx=-dz/l,nz=dx/l;const p=(v,d)=>[v[0]+nx*d,y,v[1]+nz*d];quad(m,p(a,offset-half),p(b,offset-half),p(b,offset+half),p(a,offset+half),l/2,half);}
   const grass=new THREE.TextureLoader().load('materials/grass_color.jpg');grass.wrapS=grass.wrapT=THREE.RepeatWrapping;grass.colorSpace=THREE.SRGBColorSpace;built.push(grass);groundBaked=MapSynthMaterials.enabled?{grass:MapSynthMaterials.maps('grass_ground'),autumn:MapSynthMaterials.maps('forest_floor'),snow:MapSynthMaterials.maps('snow_windpack')}:null;const ground=groundBaked?bakedMaterial('grass_ground','#b6c4a7',.32):material('#b6c4a7',grass);groundRef=ground;grassRef=grass;snowRef=texture('asphalt',['#f2f3ee']);const ew=data.extentMeters[0]+12,ed=data.extentMeters[1]+12;grass.anisotropy=Math.min(4,scene.renderer?.capabilities?.getMaxAnisotropy?.()||1);quad(ground,[-ew/2,-.03,-ed/2],[ew/2,-.03,-ed/2],[ew/2,-.03,ed/2],[-ew/2,-.03,ed/2],ew/4,ed/4);
   function road(r){const [a,b]=r.points,l=Math.hypot(a[0]-b[0],a[1]-b[1]);if(l<.15)return;const isroad=/primary|secondary|tertiary|residential|service|unclassified/.test(r.kind);
-   if(!RoadNetwork.motorKind(r.kind)){strip(foot,a,b,0,.9,.018);}
+   if(!RoadNetwork.motorKind(r.kind)){strip(foot,a,b,0,.9,.006);}
    stats.streets++;
   }
-  const ways=data.roadSegments.map(r=>({r,d:near([(r.points[0][0]+r.points[1][0])/2,(r.points[0][1]+r.points[1][1])/2])})).filter(v=>v.d<65).sort((a,b)=>a.d-b.d).slice(0,500);for(const {r} of ways)road(r);
+  for(const r of texturedWays(data))road(r);
   const bs=detailedBuildings(data);
   for(const {b,i,cx,cz} of bs){const h=b.height,m=wallStyles[i%wallStyles.length];stats.facades++;
    for(let j=0;j<b.points.length;j++){const p=b.points[j],q=b.points[(j+1)%b.points.length],dx=q[0]-p[0],dz=q[1]-p[1],len=Math.hypot(dx,dz);if(len<.001)continue;
@@ -121,10 +122,10 @@ window.StreetDetail=(()=>{
     const tx=new THREE.CanvasTexture(c);tx.colorSpace=THREE.SRGBColorSpace;const mt=new THREE.MeshBasicMaterial({map:tx,side:THREE.DoubleSide,toneMapped:false}),gg=new THREE.PlaneGeometry(2.45,.32);built.push(tx,mt,gg);const plaque=new THREE.Mesh(gg,mt);plaque.position.set(p.x+ux*1.65,3.59,p.z+uz*1.65);plaque.rotation.y=photo.rotation.y;rich.add(plaque);stats.referenceBoards++;
   }
   for(const [m,b] of texBins){if(!b.p.length)continue;const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(b.p,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(b.uv,2));geo.computeVertexNormals();geo.computeBoundingSphere();built.push(geo);b.parent.add(new THREE.Mesh(geo,m));stats.batches++;}
-  for(const {parent,m,geo,transforms} of bins.values()){const a=new THREE.InstancedMesh(geo,m,transforms.length);transforms.forEach((matrix,i)=>a.setMatrixAt(i,matrix));a.instanceMatrix.needsUpdate=true;a.computeBoundingSphere();parent.add(a);stats.batches++;}
+  for(const {parent,m,geo,tier,transforms} of bins.values()){const a=new THREE.InstancedMesh(geo,m,transforms.length);transforms.forEach((matrix,i)=>a.setMatrixAt(i,matrix));a.instanceMatrix.needsUpdate=true;a.computeBoundingSphere();parent.add(a);NaturalWorld.register(a,tier,transforms.length);stats.batches++;}
   apply();applyLight();
  }
  function clear(){group?.removeFromParent();groundRef=grassRef=snowRef=null;group=base=rich=null;panel=lightPanel=null;matList=[];breeze=[];}
  function applyContinuousLight(tint,fog,skyTint){for(const m of matList)if(m.color&&m.userData.original)m.color.copy(m.userData.original).multiply(tint);if(sceneRef){sceneRef.object3D.fog?.color.copy(fog);sceneRef.querySelector("a-sky")?.getObject3D("mesh")?.material?.color?.copy(skyTint)}}
- return {build,clear,setSeason,detailedBuildings,cycle,cycleLight,lines,lightLines,applyContinuousLight,restoreLight:applyLight,tick(){},get panel(){return panel},set panel(v){panel=v},get lightPanel(){return lightPanel},set lightPanel(v){lightPanel=v},get stats(){return {...stats,season:seasonMode,quality:$('detailMode').value,light:$('streetLight').value,baseVisible:base?.visible,richVisible:rich?.visible}}};
+ return {build,clear,setSeason,detailedBuildings,texturedWays,cycle,cycleLight,lines,lightLines,applyContinuousLight,restoreLight:applyLight,tick(){},get panel(){return panel},set panel(v){panel=v},get lightPanel(){return lightPanel},set lightPanel(v){lightPanel=v},get contactPoints(){return contactPoints.slice()},get stats(){return {...stats,season:seasonMode,quality:$('detailMode').value,light:$('streetLight').value,baseVisible:base?.visible,richVisible:rich?.visible}}};
 })();

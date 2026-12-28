@@ -1,4 +1,12 @@
-# Public V58 checkpoint QA (2026-12-27)
+# Public V64 draft checkpoint QA
+
+- Joined with the palace rooms and public word recordings (PR #166). Checked in desktop Chromium: all 112 rooms open, all 21 memory stops reveal, both words play, the action menu works inside a room, entering a room closes Peace Commons, leaving returns to the same spot, and 1,017 local assets reopen with the network disabled. Controllers and Quest not tested.
+- Staged from the public V58 snapshot and explicitly reviewed V64 code/asset additions only.
+- JavaScript syntax, cache URL existence, new GLB container metadata / embedded-buffer references, PNG dimensions, baseline audio/data integrity and public file allowlist checked locally.
+- Public caption-only dialogue, bus guide, world object and Peace Commons source paths checked.
+- Original local V64 separately passed Ufa desktop browser and market interaction tests. Actual controller and Quest/headset tests remain pending. This checkpoint is prepared for a draft PR only; do not describe it as fully tested.
+
+## Earlier checks (V58, 2026-12-27)
 
 - JavaScript syntax check: all non-vendored top-level scripts pass.
 - Isolated Chromium desktop loads Ufa and seven memory stops; no JavaScript exceptions.

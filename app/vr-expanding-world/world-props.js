@@ -1,0 +1,46 @@
+'use strict';
+window.WorldProps=(()=>{
+ const T=THREE,$=id=>document.getElementById(id),languages={ufa:'ba',kazan:'tt',tahanan:'tl'},names={ba:'Bashkort',tt:'Tatar',tr:'Turkish',ru:'Russian',tl:'Tagalog'};
+ let root=null,records=[],stations=[],cards=[],rig=null,city='',selected=null,last=0,loadedCount=0,scene=null;
+ const metadata=()=>window.PALACE_WORLD_PROPS||[];
+ function element(parent,tag,attrs={}){let e=document.createElement(tag);for(let [k,v] of Object.entries(attrs))e.setAttribute(k,v);parent.appendChild(e);return e}
+ function clear(){for(const c of cards)c.release();cards=[];records=[];stations=[];root?.remove();root=null;selected=null;loadedCount=0;}
+ function status(text){if($('propsStatus'))$('propsStatus').textContent=text}
+ function getLang(){return $('propLanguage').value==='regional'?languages[city]:$('propLanguage').value}
+ function recorded(rec,lang){const word=rec.exhibit.words[lang];return word&&SpeechShelf.exact(lang,word)?word:null}
+ function label(rec){let l=getLang(),word=recorded(rec,l);return word?word+' · '+names[l]:(rec.exhibit.words[l]||rec.exhibit.title)+' · '+names[l]+' draft caption'}
+ function say(rec=selected){if(!rec)return false;let lang=getLang(),word=recorded(rec,lang),fallback=false;if(!word){lang='ru';word=recorded(rec,lang);fallback=true;}if(!word){const requested=getLang(),draft=rec.exhibit.words[requested]||rec.exhibit.title;$('propsWord').textContent=draft+' = '+rec.exhibit.title+' ['+names[requested]+', draft]';status(rec.exhibit.title+' · draft caption; recording not bundled.');return true}status(rec.exhibit.title+' · '+word+' ('+names[lang]+(fallback?' fallback; regional recording requested':'')+')');$('propsWord').textContent=word+' = '+rec.exhibit.title+' ['+names[lang]+']';SpeechShelf.playWords([word],lang);return true}
+ function choose(rec,play=true){if(!rec||!rec.loaded||!isVisible(rec))return false;selected=rec;window.ExhibitInspection?.select(rec.exhibit.id);$('propSelect').value=rec.exhibit.id;$('propsWord').textContent=label(rec)+' = '+rec.exhibit.title;if(play)say(rec);return true;}
+ function isVisible(rec){let o=rec.e.object3D;while(o){if(!o.visible)return false;o=o.parent}return true}
+ function usable(rec){return rec.loaded&&rec.e.isConnected&&isVisible(rec)}
+ function groupLocation(data,fn,plot,radius){const roads=window.ROAD_NETWORK?.[city]?.ways||ROAD_NETWORK[city]?.ways||[];function segment(x,z,a,b){let dx=b[0]-a[0],dz=b[1]-a[1],l=dx*dx+dz*dz,t=l?Math.min(1,Math.max(0,((x-a[0])*dx+(z-a[1])*dz)/l)):0;return Math.hypot(x-a[0]-dx*t,z-a[1]-dz*t)};for(let r of [4,5.5,7,9,12])for(let i=0;i<20;i++){let a=i*Math.PI/10,x=plot.x+Math.cos(a)*r,z=plot.z+Math.sin(a)*r;if(stations.some(s=>Math.hypot(s.x-x,s.z-z)<4.5)||data.landmarks.some(l=>Math.hypot(x-l.spawn[0],z-l.spawn[1])<radius+2.5)||data.route.slice(1).some((b,j)=>segment(x,z,data.route[j],b)<radius+.55)||roads.filter(w=>RoadNetwork.motorKind(w.kind)).some(w=>w.points.slice(1).some((b,i)=>segment(x,z,w.points[i],b)<(w.width||5)/2+radius+.5)))continue;if(fn(x,z)&&Array.from({length:12},(_,j)=>fn(x+radius*Math.cos(j*Math.PI/6),z+radius*Math.sin(j*Math.PI/6))).every(Boolean))return {x,z};}return null}
+ function station(name,kind,pos,models,card,venue=null){
+  if(!models.length||!pos)return;const g=element(root,'a-entity',{visible:!venue});const st={name,kind,x:pos.x,z:pos.z,venue,group:g,models:[],radius:1.4,shown:!venue};stations.push(st);
+  const w=Math.max(1.6,models.length*.66),h=.81,depth=.78;st.w=w;st.d=depth;
+  element(g,'a-box',{position:{x:pos.x,y:h-.055,z:pos.z},width:w,height:.11,depth,material:'color:#805836;roughness:0.8'});
+  for(let sides of [-1,1])element(g,'a-box',{position:{x:pos.x+sides*(w/2-.17),y:.37,z:pos.z},width:.13,height:.74,depth:.58,material:'color:#64482d;roughness:0.85'});
+  for(let i=0;i<models.length;i++){const m=models[i],x=pos.x+(i-(models.length-1)/2)*.65,z=pos.z,y=h;
+   let size=Math.max(m.meters.width,m.meters.height,m.meters.depth),displaySize=size<.20?.21/size:Math.min(1,.57/size);
+   if(m.id==='hockey_stick')displaySize=.67/size;
+   const e=element(g,'a-entity',{id:'prop-'+m.id,position:{x,y,z},scale:{x:displaySize,y:displaySize,z:displaySize},class:'interactable'});
+   let rec={id:m.id,e,x,z,meta:m,exhibit:{id:m.id,title:m.gloss,words:m.words},loaded:false,error:false,station:st,onSelect:()=>choose(rec,true),notify:status};records.push(rec);st.models.push(rec);
+   e.addEventListener('model-loaded',()=>{if(!e.isConnected)return;rec.loaded=true;rec.error=false;loadedCount++;refresh()});e.addEventListener('model-error',()=>{rec.error=true;status('Model not loaded: '+m.gloss);refresh()});e.addEventListener('click',()=>choose(rec,true));e.setAttribute('gltf-model','url('+m.file+')');
+  }
+  let c=card({x:pos.x,y:1.65,z:pos.z-.53},name,['Aim at an object · X to study','Grip or L2+R2 to inspect'],()=>nearestChoose(), 'propStation-'+kind);c.e.setAttribute('scale','.58 .58 .58');cards.push(c);st.card=c;
+ }
+ function build(args){clear();({city,rig}=args);scene=document.querySelector('a-scene');root=element(args.world,'a-entity',{id:'physical63-props'});const models=metadata(),plots=Neighborhood.info.plots.filter(p=>p.i>=0);
+  for(const [name,kind,locus] of [['Market produce','market',2],['Tea service','cafe',4]]){let m=models.filter(x=>x.group===kind),plot=plots.find(p=>p.i===locus)||plots[locus%Math.max(1,plots.length)];if(plot)station(name,kind,groupLocation(args.data,args.canMove,plot,Math.max(1.5,m.length*.4)),m,args.card);}
+  for(const [name,kind,vkind] of [['School supplies','school',2],['Hockey equipment','arena',0]]){let v=Venues.info.venues.find(v=>v.kind===vkind);if(v){let x=v.ix+(vkind===0?-6:-4.8),z=v.iz+v.id/2-(vkind===0?5:2.4);station(name,kind,{x,z},models.filter(x=>x.group===kind),args.card,v.key);}}
+  refresh();$('propSelect').onchange=()=>{let r=records.find(x=>x.exhibit.id===$('propSelect').value);if(r){if(!choose(r,true)){selected=r;say(r);}}};$('propLanguage').onchange=()=>{if(selected)$('propsWord').textContent=label(selected)+' = '+selected.exhibit.title};$('propHear').onclick=()=>say();$('propInspect').onclick=()=>{if(window.ExhibitInspection?.info.ps4Inspection)return window.ExhibitInspection.togglePad();if(!selected||!isVisible(selected))nearestChoose(false);return window.ExhibitInspection?.togglePad()};$('propNearest').onclick=()=>nearestChoose();$('propVisit').onclick=visit;status(records.length+' objects placed; public draft vocabulary captions.');}
+ function nearestChoose(play=true){const p=rig?.object3D.position;if(!p)return false;let r=records.filter(usable).filter(x=>Math.hypot(p.x-x.x,p.z-x.z)<=3.2).sort((a,b)=>Math.hypot(p.x-a.x,p.z-a.z)-Math.hypot(p.x-b.x,p.z-b.z))[0];if(!r){status('Approach a labelled equipment, school, tea or market table.');return false}return choose(r,play)}
+ function visit(){let st=stations.find(s=>s.kind===$('propStation').value)||stations[0];if(!st)return false;if(TourBus.riding)TourBus.exit(true);if(DistrictAtlas.active)DistrictAtlas.exit(true);if(CityBlock.inside)CityBlock.leave();if(InteriorWorld.info.inside)$('exitRoom').click();
+  if(st.venue){if(Venues.inside!==st.venue){if(Venues.inside)Venues.leave();let v=Venues.info.venues.find(v=>v.key===st.venue);Venues.visitKind(v.kind);status('At the venue approach; enter the doorway, then find the named table.');return true}}else if(Venues.inside)Venues.leave();
+  let y=scene.is('vr-mode')?StreetWalk.floorOffset:0;for(let off of [1.55,2.1,2.7]){let x=st.x,z=st.z+off;if(StreetWalk.canMove(x,z)){rig.setAttribute('position',{x,y,z});rig.setAttribute('rotation',{x:0,y:0,z:0});status('At '+st.name);return true}}status('Walk to '+st.name);return false}
+ function refresh(){if(!$('propSelect'))return;const sel=$('propSelect'),prev=selected?.exhibit.id;sel.replaceChildren(...records.map(r=>new Option(r.exhibit.title+(r.loaded?'':' (loading)'),r.exhibit.id)));if(prev)sel.value=prev;let opts=$('propStation');let old=opts.value;opts.replaceChildren(...stations.map(s=>new Option(s.name,s.kind)));if(stations.some(s=>s.kind===old))opts.value=old;$('propsCount').textContent=loadedCount+' / '+records.length+' GLBs loaded';}
+ function update(p){if(!root)return;let active=Venues.inside;for(const st of stations){const show=st.venue?active===st.venue:!active&&!CityBlock.inside&&!InteriorWorld.info.inside&&!TourBus.riding&&!DistrictAtlas.active; if(show!==st.shown){st.group.setAttribute('visible',show);st.shown=show}if(st.card.e.object3D){st.card.e.object3D.visible=show&&Math.hypot(p.x-st.x,p.z-st.z)<12;st.card.e.classList.toggle('interactable',st.card.e.object3D.visible)}}
+  if(performance.now()-last>350){last=performance.now();$('propInspect').disabled=!records.some(usable);$('propHear').disabled=!selected;}
+ }
+ function blocks(x,z){return stations.some(s=>s.shown&&Math.abs(x-s.x)<s.w/2+.25&&Math.abs(z-s.z)<s.d/2+.25)}
+ function reset(){selected=null;}
+ return {build,clear,update,blocks,nearestChoose,say,visit,reset,get inspectionItems(){return records.filter(r=>r.station.shown)},get info(){return{loaded:loadedCount,total:records.length,stations:stations.map(s=>({name:s.name,kind:s.kind,x:s.x,z:s.z,venue:s.venue,shown:s.shown,models:s.models.map(r=>r.id)})),selected:selected?.id||null}}};
+})();

@@ -47,7 +47,7 @@ window.PhysicalCulture=(()=>{
   const plots=Neighborhood.info.plots.filter(p=>p.i>=0);const request=[['street_lamp_01',0],['painted_wooden_bench',4],['wooden_picnic_table',2]];
   for(const [id,index] of request){let m=meta(id),plot=plots.find(p=>p.i===index)||plots[index%Math.max(1,plots.length)];if(!m||!plot)continue;let p=spot(data,canMove,plot,m.radius+.14);if(!p)continue;const q=makeModel(outdoorRoot,id,p,p.yaw);if(q)rootEntries.push(q)}
   const v=Venues.info.venues.find(v=>v.key.endsWith('-1'));legacyVenue=v||null;makeCard=card;if(v)setGalleryVenue(v,true);
-  renderPage();
+  renderPage(); 
   for(let i=0;i<4;i++){const c=card({x:0,y:0,z:0},'Cultural scenario',['Listen or select'],i===0?hear:()=>answer(i-1),'wayMenuCultureChoice49-'+i);c.e.setAttribute('scale','0.25 0.25 0.25');choiceCards.push(c)}
   hideChoices();
   refreshSelect();const select=$('culture49Select');const selectGroup=$('gallery50Group');selectGroup.replaceChildren();for(const g of ['All',...new Set(entries().map(d=>d.type))]){const o=document.createElement('option');o.value=g;o.textContent=g;selectGroup.append(o)}selectGroup.value=group;selectGroup.onchange=()=>setGroup(selectGroup.value);$('gallery50Prev').onclick=()=>changePage(-1);$('gallery50Next').onclick=()=>changePage(1);

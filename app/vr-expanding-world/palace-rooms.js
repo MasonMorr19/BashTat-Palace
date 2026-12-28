@@ -76,7 +76,7 @@ window.PalaceRooms=(()=>{
   if(stage===0||stage===6)ripples();
   // The palace picture hangs at the end of the path. Selecting it walks on.
   box(0,2.9,-6.25,5.8,5.8,.35,c.trim);box(0,2.9,-6.02,5.3,5.3,.1,'#e3d1ad');box(0,.17,-5.8,6.3,.34,1.2,c.stone);
-  make('a-image',{src:'palace-rooms/'+d.language+'-'+d.station+'-'+r.zoom+'.jpg',position:'0 2.9 -5.94',width:5.05,height:5.05,material:'shader:flat;side:double',class:'interactable'}).addEventListener('click',()=>go(1));
+  make('a-plane',{position:'0 2.9 -5.94',width:5.05,height:5.05,material:'shader:flat;side:double;src:url(palace-rooms/'+d.language+'-'+d.station+'-'+r.zoom+'.jpg)',class:'interactable'}).addEventListener('click',()=>go(1));
   recall=panel(-3.7,1.9,-3.5,2.8,1.4,'Recall words',[],reveal,31);
   r.words.forEach((w,i)=>{const side=i?.72:-.72,turn=31*Math.PI/180,b=panel(-3.7+side*Math.cos(turn),3,-3.5-side*Math.sin(turn),1.36,.68,w.word,['Select to hear'],async()=>{b.draw(w.word,['Speaking…']);const ok=await SpeechShelf.playWords([w],lang);if(b.e.isConnected)b.draw(w.word,[ok?'Select to hear again':'Select to hear'])},31,true)});
  }
@@ -136,7 +136,7 @@ window.PalaceRooms=(()=>{
   place=(i+places.length)%places.length;stage=room;build();return true;
  }
  function enter(){
-  if(atlas.active)atlas.exit(true);if(TourBus.riding)TourBus.exit(true);if(GeoJourney.active)GeoJourney.exit();if(Venues.inside)Venues.leave();if(CityBlock.inside)CityBlock.leave();if(InteriorWorld.info.inside)$('exitRoom').click();
+  window.PeaceCommons?.close();window.LivingDialogue?.close();if(atlas.active)atlas.exit(true);if(TourBus.riding)TourBus.exit(true);if(GeoJourney.active)GeoJourney.exit();if(Venues.inside)Venues.leave();if(CityBlock.inside)CityBlock.leave();if(InteriorWorld.info.inside)$('exitRoom').click();
   saved={p:rig.object3D.position.clone(),r:{...rig.getAttribute('rotation')}};oldFog={...scene.getAttribute('fog')};
   hidden=world.object3D.children.map(o=>({o,v:o.visible}));for(const h of hidden)h.o.visible=false;active=true;DayCycle.refresh?.();return true;
  }

@@ -37,6 +37,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ba/91d6d97cd4f3659c624fb1d6dabcb727.mp3"
   },
+  "алма": {
+   "word": "алма",
+   "gloss": "apple",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ba/f1ea1a9b561bfc57ba7825d1cf3544c2.mp3"
+  },
   "алтын": {
    "word": "алтын",
    "gloss": "gold",
@@ -829,6 +835,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ba/61a454a5fde2d58da6d6b8a20214079c.mp3"
   },
+  "сумка": {
+   "word": "сумка",
+   "gloss": "school bag",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ba/b9c8356e2537afb5f8c41b7905f80b03.mp3"
+  },
   "сыйырсыҡ": {
    "word": "сыйырсыҡ",
    "gloss": "starling",
@@ -846,6 +858,12 @@ self.PUBLIC_SPEECH={
    "gloss": "tea",
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ba/149d93350d2f018aeaf54eae17f28e2b.mp3"
+  },
+  "сәйнүк": {
+   "word": "сәйнүк",
+   "gloss": "teapot",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ba/8b0ca15a0d7f8441d4331dfb13f772d9.mp3"
   },
   "сәнғәт": {
    "word": "сәнғәт",
@@ -1605,6 +1623,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tt/17e2459e263989f6661222e846d07c74.mp3"
   },
+  "алма": {
+   "word": "алма",
+   "gloss": "apple",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tt/f1ea1a9b561bfc57ba7825d1cf3544c2.mp3"
+  },
   "альбом": {
    "word": "альбом",
    "gloss": "album",
@@ -2031,6 +2055,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tt/3a5bd786fc210c15b61e832c3a34f9c3.mp3"
   },
+  "кәрзин": {
+   "word": "кәрзин",
+   "gloss": "basket",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tt/2d743fc7197bd4ceb540e87c59d45695.mp3"
+  },
   "кәҗә": {
    "word": "кәҗә",
    "gloss": "goat",
@@ -2138,6 +2168,12 @@ self.PUBLIC_SPEECH={
    "gloss": "onion",
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tt/3d5d13f1b9941c4e0c865e8a43504093.mp3"
+  },
+  "сумка": {
+   "word": "сумка",
+   "gloss": "school bag",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tt/b9c8356e2537afb5f8c41b7905f80b03.mp3"
   },
   "сызгыч": {
    "word": "сызгыч",
@@ -2283,6 +2319,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tt/e054decd3fcfa25009c5e7bdd4adc91a.mp3"
   },
+  "чәйнек": {
+   "word": "чәйнек",
+   "gloss": "teapot",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tt/9155187f4861702598d44e80163ad050.mp3"
+  },
   "чәк-чәк": {
    "word": "чәк-чәк",
    "gloss": "chak-chak, honey pastry",
@@ -2398,6 +2440,12 @@ self.PUBLIC_SPEECH={
    "gloss": "study",
    "voice": "Computer voice (Blessica)",
    "url": "public-speech/tl/24da3813ee2c1234.mp3"
+  },
+  "bag": {
+   "word": "bag",
+   "gloss": "school bag",
+   "voice": "Computer voice (Blessica)",
+   "url": "public-speech/tl/358c3288eb4779bb.mp3"
   },
   "bahay": {
    "word": "bahay",
@@ -3043,6 +3091,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tr/2f69c74d48f2cf89327e78d22f2611e1.mp3"
   },
+  "elma": {
+   "word": "elma",
+   "gloss": "apple",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tr/ee10ce913a468513cb7a75e83980b506.mp3"
+  },
   "ev": {
    "word": "ev",
    "gloss": "house",
@@ -3445,6 +3499,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tr/38c53d23e6198c37433815f8b5ec156e.mp3"
   },
+  "sepet": {
+   "word": "sepet",
+   "gloss": "basket",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tr/64318b744f2dfb22fc9b93211d1bacf0.mp3"
+  },
   "sessizlik": {
    "word": "sessizlik",
    "gloss": "quiet",
@@ -3577,6 +3637,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tr/6b0d42c651486efdad0b6a1a40130f45.mp3"
   },
+  "çanta": {
+   "word": "çanta",
+   "gloss": "school bag",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tr/c0ebce5132bac86fe08713189aabb7ee.mp3"
+  },
   "çatı": {
    "word": "çatı",
    "gloss": "roof",
@@ -3588,6 +3654,12 @@ self.PUBLIC_SPEECH={
    "gloss": "tea",
    "voice": "Computer voice (MMS)",
    "url": "public-speech/tr/1c4941dc735e9534e7193ec407a19fe2.mp3"
+  },
+  "çaydanlık": {
+   "word": "çaydanlık",
+   "gloss": "teapot",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/tr/26ba6e11ea905381207868f504ae1387.mp3"
   },
   "çiçek": {
    "word": "çiçek",
@@ -3927,6 +3999,12 @@ self.PUBLIC_SPEECH={
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ru/c3657b66c60a307292aae11f07b04ae7.mp3"
   },
+  "клюшка": {
+   "word": "клюшка",
+   "gloss": "hockey stick",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/056d3be59e7b394310d38deb5610158c.mp3"
+  },
   "книга": {
    "word": "книга",
    "gloss": "book",
@@ -3962,6 +4040,12 @@ self.PUBLIC_SPEECH={
    "gloss": "root",
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ru/590f13873371c8324f9c1653ebb33b3c.mp3"
+  },
+  "корзина": {
+   "word": "корзина",
+   "gloss": "basket",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/9a867cbca321bfd604874a99c7b2e5fd.mp3"
   },
   "краска": {
    "word": "краска",
@@ -4184,6 +4268,42 @@ self.PUBLIC_SPEECH={
    "gloss": "island",
    "voice": "Computer voice (MMS)",
    "url": "public-speech/ru/cf8fc3d9b508521a261b16f059fd43ac.mp3"
+  },
+  "сумка": {
+   "word": "сумка",
+   "gloss": "school bag",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/b9c8356e2537afb5f8c41b7905f80b03.mp3"
+  },
+  "хлеб": {
+   "word": "хлеб",
+   "gloss": "bread",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/0ce2f8cee252b8b9413cf2e62b7de1b0.mp3"
+  },
+  "чайник": {
+   "word": "чайник",
+   "gloss": "teapot",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/c5252d113221c81a2776722b80c36baf.mp3"
+  },
+  "чашка": {
+   "word": "чашка",
+   "gloss": "cup",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/ef8eee7c5917454cb8108b5c75dabb7b.mp3"
+  },
+  "шайба": {
+   "word": "шайба",
+   "gloss": "puck",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/d5cca8c3dcf4c8782ac7344b06f81a81.mp3"
+  },
+  "яблоко": {
+   "word": "яблоко",
+   "gloss": "apple",
+   "voice": "Computer voice (MMS)",
+   "url": "public-speech/ru/1afa148eb41f2e7103f21410bf48346c.mp3"
   },
   "ёж": {
    "word": "ёж",

@@ -79,3 +79,4 @@ window.CityBlock=(()=>{
  }
  return {build,clear,blocks,tick,visit,nearCafe,enter,leave,order,signalStop,busBlocks,get inside(){return inside},get info(){return {available:!!plan,street:plan?.street,city,spawn:plan?.spawn,cafeDoor:plan?.cafeDoor,cafe:plan?.cafe,cafeYaw:plan?.yaw,shelter:plan?.shelter,direction:plan?.direction,bus:busPos,busStatus,dwell,arrivals,signal:stage,people:people.length,peoplePositions:people.map(p=>[p.g.position.x,p.g.position.z]),inside,orders:cafeOrder}}};
 })();
+

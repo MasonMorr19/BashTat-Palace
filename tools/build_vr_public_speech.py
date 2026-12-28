@@ -1,10 +1,10 @@
 """Give the VR world (app/vr-expanding-world) the spoken words that are already public on GitHub.
 
-Reads every word the world shows (memory stops, mapped districts, palace rooms and the word bank) and copies one
+Reads every word the world shows (memory stops, mapped districts, palace rooms, objects and the word bank) and copies one
 recording per word into public-speech/, and the palace rooms' pictures into palace-rooms/, because that page is
 served from its own folder. Quiet languages are raised with app/data/shared/loudness.json as they
 are copied. public-speech.js then fills the gaps in pronunciation-data.js; a local private recording always
-wins. A word without a public recording stops the build.
+wins. A word without a public recording stops the build, except on the objects one can pick up, which have captions.
 
     python3 tools/build_vr_public_speech.py --diwa ../diwa-ng-tahanan   # copy clips and write (needs ffmpeg)
     python3 tools/build_vr_public_speech.py --check                     # every word has its clip
@@ -92,6 +92,15 @@ def world_words() -> dict:
     return out
 
 
+def object_words() -> dict:
+    """The same shape for the objects one can pick up. They show captions, so a missing recording is allowed."""
+    out = {}
+    for prop in read_js("world-prop-data.js", "["):
+        for lang, word in prop["words"].items():
+            out.setdefault(lang, {})[norm(word)] = (word, prop["gloss"])
+    return out
+
+
 def sources(diwa: Path) -> dict:
     """language -> (voice, gain in dB, folder, key -> file name)"""
     gain = json.loads((ROOT / "app/data/shared/loudness.json").read_text(encoding="utf-8"))["gainDb"]
@@ -112,10 +121,11 @@ def sources(diwa: Path) -> dict:
 
 
 def build(diwa: Path) -> None:
-    source, out, missing, jobs = sources(diwa), {}, [], []
+    source, out, missing, jobs, objects = sources(diwa), {}, [], [], object_words()
     for lang, words in world_words().items():
         voice, gain, folder, files = source[lang]
         out[lang] = {}
+        words = {**{k: w for k, w in objects.get(lang, {}).items() if k in files}, **words}
         for key, (word, gloss) in sorted(words.items()):
             if key not in files or not (folder / files[key]).exists():
                 missing.append(f"{lang}: {word}")
@@ -140,8 +150,9 @@ def build(diwa: Path) -> None:
 
 def check() -> None:
     clips = json.JSONDecoder().raw_decode(OUT.read_text(encoding="utf-8")[len(HEAD):])[0]
+    objects = object_words()
     for lang, words in world_words().items():
-        if set(words) != set(clips.get(lang, {})):
+        if not set(words) <= set(clips.get(lang, {})) <= set(words) | set(objects.get(lang, {})):
             raise SystemExit(f"public-speech.js is out of date for {lang}: run tools/build_vr_public_speech.py")
         for clip in clips[lang].values():
             if not (VR / clip["url"]).exists():

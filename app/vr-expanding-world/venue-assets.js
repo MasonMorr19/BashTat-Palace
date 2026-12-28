@@ -27,21 +27,21 @@ window.VenueAssets=(()=>{
   for(const side of [-1,1]){B(C.dark,side*(iw/2-.20),.38,0,.15,.42,id-.3);for(const z of [-id*.30,0,id*.30]){B(C.wood,side*(iw/2-.22),1.7,z,.17,2.7,.21);B(C.gold,side*(iw/2-.38),2.88,z,.24,.34,.34);B(C.dark,side*(iw/2-.42),3.10,z,.25,.11,.45);}}
   sign(inside,0,3.1,id/2-.18,3.6,.8,'EXIT',['Return to the neighborhood'] ,Math.PI);
   if(v.kind===0){
-   const rink=city==='tahanan'?17:19,il=city==='tahanan'?10:12;
+   const rink=city==='tahanan'?40:58,il=city==='tahanan'?20:29;
    // Seated background spectators: staggered, original silhouettes in three rows.
-   for(const side of [-1,1])for(let row=0;row<3;row++)for(let j=0;j<14;j++){
+   for(const side of [-1,1])for(let row=0;row<5;row++)for(let j=0;j<30;j++){
     if((j+row+(side===1?1:0))%3===0)continue;
-    let x=side*(rink/2+1.3+row*.79),z=-il/2+.37+j*(il/14),seat=.55+row*.64,p=NPCWardrobe.record(v.key+'-fan-'+side+'-'+row+'-'+j,NPCWardrobe.profile(city,'Spectator',j+row*14+(side===1?42:0),'unspecified','spectator')),col=p.color,skin=['#c79470','#b37c59','#dfae89'][j%3];
+    let x=side*(rink/2+1.3+row*.79),z=-il/2+.46+j*(il/30),seat=.55+row*.64,p=NPCWardrobe.record(v.key+'-fan-'+side+'-'+row+'-'+j,NPCWardrobe.profile(city,'Spectator',j+row*30+(side===1?150:0),'unspecified','spectator')),col=p.color,skin=['#c79470','#b37c59','#dfae89'][j%3];
     part(inside,'box',col,x,seat+.40,z,.38,.52,.40,0,0,0,!!fabric);S(skin,x,seat+.79,z,.26,.26,.26);S(C.dark,x,seat+.90,z,.265,.11,.265);B('#43464b',x-side*.22,seat+.16,z-.12,.30,.14,.17);B('#43464b',x-side*.22,seat+.16,z+.12,.30,.14,.17);const yaw=-side*Math.PI/2;NPCWardrobe.fan((t,c,dx,y,dz,w,h,d,rz=0)=>part(inside,t,c,x+Math.cos(yaw)*dx+Math.sin(yaw)*dz,seat+y,z-Math.sin(yaw)*dx+Math.cos(yaw)*dz,w,h,d,yaw,0,rz,!!fabric),p);stats.spectators++;
    }
    // Equipment rack and puck bins along the rear wall, out of the walking lane.
    for(const side of [-1,1]){const x=side*7.3,z=-id/2+.53;B(C.dark,x,.64,z,2.7,1.27,.60);B(C.wood,x,1.32,z,2.84,.12,.71);for(let j=0;j<6;j++){const p=x-1.08+j*.43;B(C.light,p,1.88,z,.055,1.18,.055,0,0,-.10);B(C.dark,p+.12,1.33,z,.30,.06,.07);Y('#353c43',p,1.40,z+.26,.14,.07,.14);}v.colliders.push({x,z,w:2.9,d:.73,detail:true});}
    // Four original hanging banners, clear of the arena interior.
    for(const side of [-1,1]){for(const x of [-7,7]){B(C.blue,x,6.4,side*(id/2-.3),2.2,1.6,.11);B(C.gold,x,5.85,side*(id/2-.22),1.8,.11,.04);}}
-   const title=city==='tahanan'?'COURT SCORE':'PRACTICE SCORE';
-   const paint=sign(inside,0,5.75,.37,3.8,1.30,title,['00 shots','Select the practice station']);
+   staff('Arena attendant','woman',3,v.id/2-4,7,'staff');staff('Equipment attendant','man',-v.iw/2+5,-v.id/2+4,8,'staff');for(const side of [-1,1]){const x=side*(v.iw/2-3.5);for(const z of [-14,0,14]){B(C.dark,x,.52,z,3.3,1.04,2.1);B(C.wood,x,1.12,z,3.5,.15,2.3);for(let j=0;j<4;j++)B(j%2?C.gold:C.blue,x-1.25+j*.8,1.38,z,.48,.34,.44);v.colliders.push({x,z,w:3.5,d:2.3,detail:true});}}const title=city==='tahanan'?'COURT SCORE':'PRACTICE SCORE';
+   const paint=sign(inside,0,9.75,.41,7.0,2.10,title,['00 shots','Select the practice station']);
    pack.score={last:-1,paint(n){paint(title,[String(n).padStart(2,'0')+' shots','Great work — keep practicing']);}};
-   sign(inside,0,5.75,-.29,3.8,1.3,title,['Sports & language practice'],Math.PI);
+   sign(inside,0,9.75,-.41,7.0,2.1,title,['Sports & language practice'],Math.PI);
    sign(inside,-7.3,2.9,id/2-.19,2.5,.72,'TICKETS',['Admission and recall'],Math.PI);sign(inside,7.3,2.9,id/2-.19,2.5,.72,'CONCOURSE',['Follow the learning cards'],Math.PI);
    // Entrance shelves with tidy gear; all pieces above existing displays or at wall.
    for(const x of [-10.75,10.75]){for(let i=0;i<3;i++){B(C.wood,x,.48+i*.45,-id/2+.45,1.45,.08,.51);for(let j=0;j<4;j++)S(j%2?C.red:C.blue,x-.50+j*.33,.65+i*.45,-id/2+.45,.24,.23,.22);}v.colliders.push({x,z:-id/2+.45,w:1.6,d:.7,detail:true});}
