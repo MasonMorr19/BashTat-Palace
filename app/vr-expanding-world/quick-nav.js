@@ -20,7 +20,7 @@ window.SpeechShelf=(()=>{
    const a=new Audio(clip.url);now=a;a.volume=Number($('speechVolume').value)/100;
    a.playbackRate=Number($('speechPace').value);a.preload='auto';
    let done=false;const finish=ok=>{if(done)return;done=true;if(now===a)now=null;resolve(ok)};
-   a.onended=()=>finish(true);a.onerror=()=>finish(false);a.onpause=()=>finish(a.ended||Number.isFinite(a.duration)&&a.currentTime>=a.duration-.03);
+   a.onended=()=>finish(true);a.onerror=()=>finish(false);a.onpause=()=>{if(!a.ended)finish(Number.isFinite(a.duration)&&a.currentTime>=a.duration-.03)}; // the browser also pauses a clip when it ends
    a.play().catch(()=>finish(false));
   })
  }
@@ -31,7 +31,7 @@ window.SpeechShelf=(()=>{
  }
  function playWords(words,language=langCity[StreetWalk.city]){let clips=words.map(w=>exact(language,typeof w==='string'?w:w.word)).filter(Boolean);return playClips(clips)}
  function playStop(){return playWords(StreetWalk.data.landmarks[StreetWalk.target].words)}
- function autoWords(words){if($('speechOnReveal').checked)return playWords(words)}
+ function autoWords(words,language){if($('speechOnReveal').checked)return playWords(words,language)}
  function autoPhrase(phrase,fallback){if(!$('speechOnReveal').checked)return;const l=langCity[StreetWalk.city],c=exact(l,phrase)||exact(l,fallback);if(c)playClips([c])}
  function renderStop(){
   const a=window.StreetWalk;if(!a?.data)return;const st=a.data.landmarks[a.target],l=langCity[a.city],el=$('stopSpeech');const signature=a.city+':'+a.target;
@@ -51,14 +51,14 @@ window.SpeechShelf=(()=>{
  function save(){const l=$('lookupLang').value,w=$('lookupWord').value.trim();if(!w)return;let r={lang:l,word:w,available:!!selection};practice=practice.filter(x=>!(x.lang===l&&norm(x.word)===norm(w)));practice.push(r);try{localStorage.setItem('palace-v42-practice',JSON.stringify(practice))}catch{}renderPractice();report((selection?'Saved for practice: ':'Saved as a recording gap: ')+w)}
  function renderBank(){
   const l=$('bankLang').value,q=norm($('bankSearch').value),el=$('bankResults');el.replaceChildren();let rows=data.bank.filter(r=>r.words[l]&&(!q||norm(r.gloss).includes(q)||norm(r.words[l]).includes(q)));
-  $('bankCount').textContent=rows.length+' vocabulary concepts; public captions only';
+  $('bankCount').textContent=rows.length+' vocabulary concepts; select one to hear it';
   for(const r of rows.slice(0,24)){const b=document.createElement('button');b.textContent=r.words[l]+' · '+r.gloss;b.onclick=()=>playWords([r.words[l]],l);el.append(b)}
  }
  $('speechStop').onclick=stop;$('speechReplay').onclick=playStop;$('lookupGo').onclick=lookup;$('lookupWord').onkeydown=e=>{if(e.key==='Enter')lookup()};
  $('lookupWord').oninput=$('lookupLang').onchange=()=>{searchTicket++;selection=null;$('lookupPlay').disabled=true;$('lookupSave').disabled=true;};
  $('lookupPlay').onclick=()=>selection&&playClips([selection]);$('lookupSave').onclick=save;$('bankLang').onchange=$('bankSearch').oninput=renderBank;
  $('speechVolume').oninput=()=>{if(now)now.volume=Number($('speechVolume').value)/100};$('speechPace').onchange=()=>{if(now)now.playbackRate=Number($('speechPace').value)};
- renderBank();renderPractice();$('speechCoverage').textContent=Object.entries(data.summary.available).map(([k,n])=>langNames[k]+': '+n).join(' · ')+' bundled clips. Public checkpoint: pronunciation recordings are not distributed.';
+ renderBank();renderPractice();$('speechCoverage').textContent=Object.entries(data.summary.available).map(([k,n])=>langNames[k]+': '+n).join(' · ')+' bundled clips. Public checkpoint: every word shown here is included; add authorized local audio for more.';
  return {find,exact,playStop,playWords,autoWords,autoPhrase,renderStop,stop,get active(){return !!now},get summary(){return data.summary}};
 })();
 window.QuickNav=(()=>{

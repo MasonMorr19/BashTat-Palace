@@ -1,6 +1,7 @@
 'use strict';
 (function(root){
  function rows(c){
+  if(c.palace)return [['Next room','roomsNext'],['Previous room','roomsPrev'],['Hear words','roomsHear'],['Reveal words','roomsReveal'],['Nature sounds','roomsSound'],['Return to city','roomsEnter']];
   if(c.bus)return [['Next stop / pause','tourNext'],['Change window seat','tourBoard'],['Replay guide','tourReplay'],['Motion mode','tourMode'],['Auto tour','tourAuto'],['Guide on / off','tourGuide'],['Get off bus','tourExit'],['Visit nearby locus','tourLocus']];
   if(c.dialogue)return [['Say selected topic','dialogueSay'],['Next conversation topic','@topic'],['Repeat recording','dialogueRepeat'],['Finish conversation','dialogueClose']];
   if(c.venue)return [['Talk to venue host','@host'],['Closest learning station','@station'],['Study local words','quickHear'],['Leave building','venueExit'],['Inspect nearby object','@inspect'],['Study object word','@hearProp'],['World audio','profileAudio']];
@@ -12,7 +13,7 @@
  if(typeof document==='undefined')return;
  const T=THREE,$=id=>document.getElementById(id),scene=document.querySelector('a-scene'),world=$('world'),rig=$('rig');
  let open=false,selected=0,cards=[],signature='',lastPaint=0,toastUntil=0;
- function context(){return {bus:!!window.TourBus?.riding,dialogue:!!window.LivingDialogue?.info.visible,venue:!!window.Venues?.inside,room:!!window.InteriorWorld?.info.inside}}
+ function context(){return {palace:!!window.PalaceRooms?.active,bus:!!window.TourBus?.riding,dialogue:!!window.LivingDialogue?.info.visible,venue:!!window.Venues?.inside,room:!!window.InteriorWorld?.info.inside}}
  function current(){return rows(context())}
  function close(){open=false;signature='';selected=0;}
  function toggle(){open=!open;signature='';selected=0;return open}
@@ -28,7 +29,7 @@
  function toast(s){$('worldActionToast').textContent=s;toastUntil=performance.now()+2500;}
  function discard(){for(let a of cards){a.e.remove();a.geo.dispose();a.mat.dispose();a.tex.dispose()}cards=[]}
  function make(i){let c=document.createElement('canvas');c.width=720;c.height=196;let g=c.getContext('2d'),tex=new T.CanvasTexture(c);tex.colorSpace=T.SRGBColorSpace;let geo=new T.PlaneGeometry(.72,.196),mat=new T.MeshBasicMaterial({map:tex,side:T.DoubleSide,depthTest:false,toneMapped:false});let mesh=new T.Mesh(geo,mat);mesh.renderOrder=250;let e=document.createElement('a-entity');e.id='worldAction-'+i;world.append(e);let mounted=()=>e.setObject3D('mesh',mesh);if(e.hasLoaded)mounted();else e.addEventListener('loaded',mounted,{once:true});e.addEventListener('click',()=>i===0?toggle():select(i-1));return {e,geo,mat,tex,draw(title,sub,focus){g.fillStyle=focus?'#274e58':'#112b36';g.fillRect(0,0,720,196);g.strokeStyle=focus?'#ffdb81':'#86b9ba';g.lineWidth=focus?11:6;g.strokeRect(5,5,710,186);g.fillStyle='#fff0cf';g.textAlign='center';g.font='bold 45px system-ui';g.fillText(title,360,77,680);g.fillStyle='#ecf8ff';g.font='31px system-ui';g.fillText(sub||'',360,142,682);tex.needsUpdate=true}}}
- function label(c){return c.bus?'Tour bus':c.dialogue?'Conversation':c.venue?'Inside venue':c.room?'Inside room':'Explore'}
+ function label(c){return c.palace?'Palace room':c.bus?'Tour bus':c.dialogue?'Conversation':c.venue?'Inside venue':c.room?'Inside room':'Explore'}
  function tick(t,head,fwd){
   if(!window.StreetWalk)return;if(t>=toastUntil)$('worldActionToast').textContent='';
   const vr=scene.is('vr-mode'),ps4=window.PalaceControls?.current()==='ps4';

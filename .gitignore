@@ -37,3 +37,6 @@ songs/private/
 # clips waiting to be compared by ear (tools/retake.py)
 retakes/
 audio_check/
+
+# VR dialogue recorder log (tools/record_dialogue.py)
+recordings/record_dialogue.log
