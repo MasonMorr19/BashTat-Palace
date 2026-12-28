@@ -3,6 +3,8 @@
 BashTat is built on two laptops. This page says which one does what, and how work passes between
 them through GitHub. Read it before starting a job on either one.
 
+**Start with [shared-mind.md](shared-mind.md):** what is happening now, what we learned, and what is next.
+
 ## Which laptop is which
 
 | | 1st: ThinkPad E595 | 2nd: ThinkBook 14 G2 ARE |

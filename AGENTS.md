@@ -48,5 +48,5 @@ node --check explorer/app.js
 10. **Long jobs on the PC** (audio, painting, downloads) run in a visible titled window with progress and time left, logged to a file. `.bat` files keep CRLF line endings.
 11. **Git.** Work on your own branch and open a PR; never push to `main`, never force-push, never commit `corpus/private/`, `texts_private.json` or their clips.
 12. Ask before anything that can't be undone or goes public.
-13. **Two laptops.** Before a heavy job, read `docs/two-laptops.md`: which laptop does what, and how to avoid doing a job twice.
+13. **Two laptops.** Read `docs/shared-mind.md` first: what is happening now and what is next. Before a heavy job, read `docs/two-laptops.md`: which laptop does what, and how to avoid doing a job twice.
 14. **No merge clashes.** Before changing a folder, run `python tools/who_else.py <folder>`. If a branch holds unmerged work there, build on it or wait. One session at a time in `app/vr-expanding-world`. Merge `origin/main` into your branch before you open a pull request. The six habits are in `docs/two-laptops.md`.
