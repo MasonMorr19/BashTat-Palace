@@ -9,7 +9,7 @@
 
 Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tahanan), the Tagalog Mind.
 
-**Explore the 3D world:** [Memory Palace VR (V58)](#3d-memory-palace-vr) is a self-contained browser/WebXR app included in this repository. Walk the cities, tour the cultural halls and practice languages in a shared world.
+**Explore the 3D world:** [Memory Palace VR](#3d-memory-palace-vr) is a self-contained browser/WebXR app included in this repository. Walk the cities, tour the cultural halls and practice languages in a shared world.
 
 **The colour key.** Turkic verbs are built from pieces, and the Tatar Verb Lab colours every piece by its job. One raw word becomes a small sentence:
 
@@ -24,6 +24,7 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 ## Contents
 
 - [3D Memory Palace VR](#3d-memory-palace-vr)
+- [Project scope and release status](#project-scope-and-release-status)
 
 1. [At a glance](#at-a-glance)
 2. [The idea](#the-idea)
@@ -57,7 +58,7 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 
 **Public Character Studio (V78 asset checkpoint):** [Open the studio source and rig testing guide](app/vr-expanding-world/character-rig/README.md). With the VR server running, visit its /character-studio/ page for the two original 22-joint characters and seven motions. The existing public world remains unchanged.
 
-**Latest public world: V58 Expanding World.** The complete public browser app lives in [app/vr-expanding-world/](app/vr-expanding-world/README.md), alongside the existing BashTat study tools. Its 3D engine, map data, textures, models, original ambient soundtracks and dialogue scripts are bundled locally. No cloud account, API key, game-engine installation or private laptop files are needed to explore the public world.
+**Public browser world: V58 foundation, V64 Natural World and subsequent public additions.** The complete public browser app lives in [app/vr-expanding-world/](app/vr-expanding-world/README.md), alongside the existing BashTat study tools. Its 3D engine, map data, textures, models, original ambient soundtracks and dialogue scripts are bundled locally. No cloud account, API key, game-engine installation or private laptop files are needed to explore the public world.
 
 ### Walk, explore and learn
 
@@ -87,7 +88,7 @@ Open `http://localhost:8673/` in Quest Browser, then select **Enter VR**. To pre
 
 ### Public and personal editions
 
-The public checkpoint is self-contained for exploration, with captions and original ambient sound. Private pronunciation recordings, tour narration and personal dialogue audio are not part of V58's public distribution; audio-dependent practice is limited until authorized recordings are supplied. Mapped buildings are stylized approximations, not survey-quality recreations. See the [VR README](app/vr-expanding-world/README.md), [QA report](app/vr-expanding-world/QA.md) and [map source register](app/vr-expanding-world/MAP%20SOURCES%20V58.md) for details, licenses and limitations.
+The public checkpoint is self-contained for exploration, with captions, attributed public word and dialogue recordings, and original ambient sound. Personal narrator recordings, private pronunciation data and unauthorized media are excluded. Some audio remains draft or caption-only; the separate Studio Voices package is not a complete runtime update. Mapped buildings are stylized approximations, not survey-quality recreations. See the [VR README](app/vr-expanding-world/README.md), [QA report](app/vr-expanding-world/QA.md) and [map source register](app/vr-expanding-world/MAP%20SOURCES%20V58.md) for details, licenses and limitations.
 
 Development checkpoints are published every three versions (V58, V61, V64, V67, and so on), via reviewed pull requests. Merge only when tests and privacy checks pass; preserve earlier builds and hold any unsafe or conflicting changes.
 
@@ -112,6 +113,40 @@ Development checkpoints are published every three versions (V58, V61, V64, V67, 
 <!-- counts:end -->
 
 The table is written by `python tools/readme_counts.py` from the app's own data, so it can be refreshed after any change. *Own* means places that belong to one Mind.
+
+---
+
+## Project scope and release status
+
+BashTat Palace and Diwa ng Tahanan are becoming one multilingual, offline-first learning world: a place to explore, remember, listen, speak, tell stories and practice finding common ground. A picture in a gallery becomes a walkable room; a room becomes a memory location (locus); an object, voice or conversation becomes a cue for recall. The goal is understanding and connection, not a score or a streak.
+
+### One learning ecosystem
+
+| Part | Role | Current status |
+|---|---|---|
+| Knowledge and language | Bashkort, Tatar, Turkish and Russian Minds, with Tagalog in [Diwa ng Tahanan](https://github.com/MasonMorr19/Diwa-ng-Tahanan); Obsidian notes, sourced dictionaries, grammar, examples, illustrated loci and the BashTat Net word graph | Public study applications and source data; see the generated counts |
+| Immersive world | Cities, cultural halls, streets, tour buses, classrooms, markets, cafes, sports spaces, museum artifacts, memory rooms and scenic walks | Public WebXR checkpoint built on V58/V64; later local worlds expand this foundation |
+| Storytelling and peace | Oral history, fictional cultural dialogues, three alternative phrasings, role-specific voices, left/right conversations and mediation with two peaceful outcomes | Public dialogue and Peace Commons foundations; expanded rooms, theatre and choice interactions in local previews |
+| Language practice | Listening, meaning selection, dictation, replay, word lookup, grammar and suffix exploration, exact recording associations and progress | Public study/word tools; expanded offline Language Lab and Ecosystem Lab are local prototypes |
+| Character and asset workshop | Original Blender GLB objects, PBR materials, animated residents, reusable skeletons, object inspection and spatial sound | Public V64 assets and V78 Character Studio; richer interiors, character coverage and physical interactions are being developed locally |
+| Native engine experiments | Shared asset and content catalogs for Godot/OpenXR and Unity; separate engine-specific rendering/input adapters | Godot desktop runtime pilots tested locally; Unity source contracts only, not an editor/runtime release; Unreal is an exploratory option, not the primary game |
+
+### Where we are now (December 2026)
+
+- **Public GitHub:** the self-contained browser world includes the Natural World graphics/controller/object checkpoint, 119 catalogued Palace rooms including A Village Evening, and role-specific recorded draft dialogue. The V78 Character Studio adds two original skinned models, a canonical 22-joint skeleton and seven animation clips as an additive workshop. Public world code is not the complete private V81 world.
+- **Local development (V81 Studio Voices):** 143 catalog entries (31 detailed rooms and 112 legacy rooms), 24 three-artifact memory quests, expanded memory rooms and interiors, day/night lighting, regional journeys, bus guides, quiet exploration, adjustable graphics and separate desktop/PS4/VR input profiles. The local character workshop carries forward the 22-joint standard and optional compatible 26-joint helper rig. The latest preview passed desktop browser and offline re-opening checks; it is not a public release.
+- **Local learning lab:** a source-backed five-language corpus, exact recording lookup, dialogue listening and grammar exploration are connected to the world. Statistical tokenization helps find word pieces and candidate suffixes; dictionaries and reviewed linguistic sources determine meaning. Tokenizers do not invent translations or establish correctness.
+- **Voices:** the public Studio Voices package contains 516 non-commercial draft clips, including the proposed Letter Home script recordings, staged separately from runtime integration. Local V81 installs only an allowlisted, technically verified subset for preview, with optional quieter English and opt-in unreviewed bus speech. A separate caption-first public narrator and generic voice guard are in development; they are not merged runtime features at this checkpoint.
+- **Device status:** desktop Chromium and offline cache tests have been run; physical Quest 2 and DualShock 4 playtesting, sustained headset performance, pronunciation review and complete runtime regression across all new rooms remain open. A native Godot test is not proof of a working physical headset.
+
+### Design principles and development direction
+
+1. **Learn by association:** authentic source material, culturally grounded imagery, inspectable objects, repeatable stories and a return path from practice into the world.
+2. **Make rooms feel lived in:** varied clothing and characters, natural motion, materials, indoor lighting, ambient and directional sound, accessible controls and careful performance on modest hardware.
+3. **Build peace through participation:** listen to different perspectives, choose when to intervene, and explore different paths toward mutual understanding. All fictional dialogue and language drafts need appropriate review.
+4. **Keep assets reusable:** shared stable IDs for places, words, characters and audio; original Blender assets; engine-neutral content, separate WebXR, Godot and Unity adapters.
+5. **Protect privacy and offline access:** public and personal editions stay distinct. Personal narrator recordings and voice clones are private, never published or assigned to NPCs; only a separately designed, authorized generic narrator belongs in the public edition. Audio rights, review status, exact text and provenance remain explicit. No API keys or private media are committed.
+6. **Release carefully:** small development batches, preserved prior builds, versioned offline caches and progress transfer, automated checks plus real playtests. Publish public-safe checkpoints approximately every three versions after review. The longer-term aim is a coherent version 1.0, not a promise that all experiments are finished.
 
 ---
 
