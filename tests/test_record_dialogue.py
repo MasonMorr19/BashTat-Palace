@@ -42,6 +42,11 @@ class RecordDialogue(unittest.TestCase):
                     self.assertEqual(x["timbre"], "openvoice-v2:" + cast["voices"][voice]["tone"])
                     self.assertTrue((ROOT / "recordings/dialogue/offline-timbre" / x["lang"] / x["filename"]).is_file())
 
+    def test_every_scene_has_its_english_transcript(self):
+        import scene_transcripts as T
+        self.assertEqual(T.OUT.read_text(encoding="utf-8"), T.text(), "run python tools/scene_transcripts.py")
+        self.assertTrue(all(x["english"].strip() for x in entries()))
+
 
 if __name__ == "__main__":
     unittest.main()

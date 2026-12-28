@@ -40,7 +40,7 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 
 **The cast.** Every offline MMS voice is male, so `voices.json` says which voice each character has: women and the child get a tone that comes with OpenVoice v2. Look a character up there before recording, and add new ones there. Play the take in `offline-timbre/<lang>/` when there is one, else the one in `offline/<lang>/`.
 
-Finished scenes are in `offline/duets/`. `offline-timbre/<lang>/` holds takes given another tone with OpenVoice v2 (MIT), so that three speakers of a debate do not share one voice.
+Finished scenes are in `offline/duets/`, and `TRANSCRIPTS.md` has each one in English. After adding a scene, run `python tools/scene_transcripts.py`; a test checks it. `offline-timbre/<lang>/` holds takes given another tone with OpenVoice v2 (MIT), so that three speakers of a debate do not share one voice.
 
 In sessions 9 and later, `duets` in the manifest gives the order of the takes; a list inside it is said by all at once. Some Tatar speakers use a second offline voice (Kiraminev/mms-tts-tat-tatartts-120m, CC-BY-NC-4.0), so that two Tatars do not sound like one.
 
