@@ -12,7 +12,7 @@
   person(e,who){if(!e)return null;const v=who?.voice||(e.lang==='tl'?'woman_a':'man'),s=D.people[e.english];return s?url('people/'+v+'/'+s):null},
   word:g=>D.words[g]?url(D.words[g]):null,
   story:id=>D.stories[id]?url(D.stories[id]):null,
-  peace:(key,text)=>url(key?'cast/peace_'+key:D.peace[text]),
+  peace:(key,text)=>url(D.clips['cast/peace_'+key]?'cast/peace_'+key:D.peace[text]),
   phrase:k=>url('phrase/'+k),
   /* The bus always needs its English guide; switching English off leaves the local announcement only. */
   bus(city,i){const local=D.clips['tour/'+city+'-'+i+'-local'],b=D.bus[city];return {local:local?.url||null,localText:b?.lines[i]||'',english:url('tour/'+city+'-'+i)}},

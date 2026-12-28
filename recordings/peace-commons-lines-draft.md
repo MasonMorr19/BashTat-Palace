@@ -1,6 +1,6 @@
-# Peace Commons: 7 draft lines for a native speaker
+# Peace Commons: 7 lines, recorded from the draft wording
 
-**Not approved and not recorded.** These are drafts to correct, not translations to use. The recordings are made only from the wording a native speaker approves. The left visitor speaks Tatar, the right visitor Bashkort; both are fictional adults with their own offline voices.
+**Recorded on 28 December 2026 from the draft column (session 17).** The owner chose not to wait for a native speaker, so nobody has checked this wording. The questions below stay for anyone who can help; a corrected line can be recorded again. The left visitor speaks Tatar, the right visitor Bashkort; both are fictional adults with their own offline voices.
 
 The scene: two friends disagree about separate language rooms or shared learning. Nobody loses, and both endings keep both languages.
 

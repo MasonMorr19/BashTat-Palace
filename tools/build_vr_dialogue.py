@@ -112,6 +112,10 @@ def build(openvoice: Path, langs: list) -> None:
                         w.writeframes((x / np.abs(x).max() * 0.85 * 32767).astype(np.int16).tobytes())
                     mp3(Path(d) / "a.wav", target)
             print(name, voice, flush=True)
+    for name in peace():  # <lang>_peace_... takes are already in the visitor's own voice
+        target, plain = VR / url(name[:2], name, "visitor"), TAKES / "offline" / name[:2] / f"{name}.wav"
+        if name[3:].startswith("peace_") and name[:2] in langs and not target.is_file():
+            mp3(plain, target)
 
 
 def missing() -> list:

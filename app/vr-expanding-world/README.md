@@ -38,7 +38,7 @@ The palace rooms show the credit beside the words. To add another, list it in `r
 
 **Who speaks how.** Women say their words with a woman's voice and men with a man's. The ordinary clips are a man in Bashkort and Tatar and a woman in Tagalog, so `cast-speech.js` adds 48 clips where a character needs the other one: Bashkort and Tatar women get a tone from OpenVoice v2 (MIT), and Tagalog men are recorded with facebook/mms-tts-tgl (CC BY-NC 4.0). The cast is in `recordings/voices.json`; `tools/build_vr_cast_voices.py` makes the clips.
 
-**Dialogue speaks too.** All 120 lines of the dialogue panel have recordings from `recordings/`, and a resident says a line in their own voice (`dialogue-audio.js`, made by `tools/build_vr_dialogue.py`). In Peace Commons the approved lines speak with two visitors' voices; the lines still waiting for a native speaker stay captions. All wording is a draft. The voices are computer voices for non-commercial use (CC BY-NC 4.0).
+**Dialogue speaks too.** All 120 lines of the dialogue panel have recordings from `recordings/`, and a resident says a line in their own voice (`dialogue-audio.js`, made by `tools/build_vr_dialogue.py`). In Peace Commons every line of the two visitors speaks, each with a voice of their own. All wording is a draft that no native speaker has checked. The voices are computer voices for non-commercial use (CC BY-NC 4.0).
 
 ## Attribution and limitations
 
