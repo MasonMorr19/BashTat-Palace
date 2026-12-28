@@ -76,6 +76,7 @@ disagree. Update the list in the same pull request as the job.
 | Break up the very long lines in the VR game (`index.html`, `sw.js`) and make the offline file list with a script | either | open, after #170 |
 | Next heavy job | ThinkBook | to be chosen by the owner |
 | Russian sentences, dictionary words and phrases | ThinkBook | done |
+| Listening check of all 161,260 clips (scores in `audio_check/`) | ThinkBook | done |
 
 ## What to say to Claude
 
