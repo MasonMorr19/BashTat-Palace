@@ -29,6 +29,10 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 4. Sessions 7 and 8: the walk itself, in Tatar and Bashkort (narrator lines and three residents). See session-07-08-script.md.
 5. Session 9: duets, two voices in conversation. See session-09-script.md. `offline/duets/twin_tongues.wav` is the finished scene.
 6. Session 10: әйтеш 1, a verse duel, honey or chak-chak. See session-10-script.md.
+7. Session 11: әйтеш 2, the made voice: can a voice made by a machine carry a heart? See session-11-script.md.
+8. Session 12: balagtasan 1, Ang Utang, in Tagalog: Laguna, the year 900. The Laguna Copperplate is history; the speakers and their words are invented. See session-12-script.md.
+
+Finished scenes are in `offline/duets/`. `offline-timbre/<lang>/` holds takes given another tone with OpenVoice v2 (MIT), so that three speakers of a debate do not share one voice.
 
 In sessions 9 and later, `duets` in the manifest gives the order of the takes; a list inside it is said by all at once. Some Tatar speakers use a second offline voice (Kiraminev/mms-tts-tat-tatartts-120m, CC-BY-NC-4.0), so that two Tatars do not sound like one.
 
