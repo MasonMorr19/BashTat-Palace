@@ -1,0 +1,2311 @@
+[
+ {
+  "id": "tour_ufa",
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)",
+  "lines": [
+   {
+    "key": "tour/ufa-0",
+    "text": "Welcome aboard the Ufa cultural tour. The city is the capital of Bashkortostan. Our miniature streets are based on archived mapped roads, with imagined buildings and cultural scenes. Look out the window, and listen for two Bashkort words at each stop."
+   },
+   {
+    "key": "tour/ufa-1",
+    "text": "As we travel, notice the sidewalks, winter clothing and civic buildings. Bashkort musical traditions include the quray, an end-blown flute. The grand cultural hall has a quray-inspired stained-glass window and a collection of traditional dress."
+   },
+   {
+    "key": "tour/ufa-2",
+    "text": "We are approaching a cultural learning stop. You can step out onto the sidewalk, explore at your own pace, or stay aboard. The original study route is always available from the navigator."
+   },
+   {
+    "key": "tour/ufa-3",
+    "text": "We have reached the end of this short sightseeing route. The Ufa grand cultural hall, tea house and language school remain open for exploration. Thank you for joining this tour."
+   }
+  ]
+ },
+ {
+  "id": "tour_kazan",
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)",
+  "lines": [
+   {
+    "key": "tour/kazan-0",
+    "text": "Welcome aboard the Kazan cultural tour. Kazan is the capital of Tatarstan. Our miniature has archived road geometry and imagined civic interiors. Look for the blue and gold ornaments, and listen for the Tatar vocabulary at each stop."
+   },
+   {
+    "key": "tour/kazan-1",
+    "text": "Kazan is associated with its Kremlin, its diverse architectural heritage and Tatar culture. Inside our fictional grand heritage hall, you can explore the kalfak, traditional footwear and the samovar. The windows are original floral designs."
+   },
+   {
+    "key": "tour/kazan-2",
+    "text": "We are approaching a learning stop. Look at the street signs and the upper stories. You can step onto the sidewalk, explore the nearby surroundings or remain aboard for the next stop."
+   },
+   {
+    "key": "tour/kazan-3",
+    "text": "This short tour is complete. Visit the grand heritage hall for its blue and gold gallery and the Tatar collection. Thank you for travelling with us."
+   }
+  ]
+ },
+ {
+  "id": "tour_tahanan",
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)",
+  "lines": [
+   {
+    "key": "tour/tahanan-0",
+    "text": "Welcome aboard the Tahanan heritage tour. This is an imagined Filipino neighborhood, inspired by separate Philippine study stations rather than an actual connected route. Listen for Tagalog vocabulary as we travel."
+   },
+   {
+    "key": "tour/tahanan-1",
+    "text": "Notice the warm colors, street markets and shaded verandas. The heritage hall features capiz-inspired windows and a floral sun design. Its collection includes woven banig mats and the kulintang musical tradition."
+   },
+   {
+    "key": "tour/tahanan-2",
+    "text": "We are approaching a learning stop. You can step onto the sidewalk, explore the nearby neighborhood, or stay aboard. Look for the gold and blue path to the heritage hall."
+   },
+   {
+    "key": "tour/tahanan-3",
+    "text": "We have reached the final stop of our imagined neighborhood tour. The grand heritage hall, market and Tagalog language school are yours to explore. Thank you for travelling with us."
+   }
+  ]
+ },
+ {
+  "id": "narrator_scenes",
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)",
+  "lines": [
+   {
+    "key": "narrator/eytesh1_honey_chakchak_bridge",
+    "text": "Both traditions contribute: can you make space for each?"
+   },
+   {
+    "key": "narrator/eytesh1_honey_chakchak_narratorLine",
+    "text": "I hear both of you. What if we celebrated the honey and the chak-chak together at one table?"
+   },
+   {
+    "key": "narrator/eytesh1_honey_chakchak_intervened",
+    "text": "You propose sharing honey and chak-chak at one table."
+   },
+   {
+    "key": "narrator/eytesh1_honey_chakchak_waited",
+    "text": "They discover that hospitality matters more than the competition."
+   },
+   {
+    "key": "narrator/eytesh2_made_voice_bridge",
+    "text": "Can we preserve the human story while using technology as a bridge?"
+   },
+   {
+    "key": "narrator/eytesh2_made_voice_narratorLine",
+    "text": "I hear both sides. Can we preserve the human story and use technology only as a bridge?"
+   },
+   {
+    "key": "narrator/eytesh2_made_voice_intervened",
+    "text": "You ask them to honor the human speaker and use technology only as a tool."
+   },
+   {
+    "key": "narrator/eytesh2_made_voice_waited",
+    "text": "They recognize the value of both a human story and a language-learning tool."
+   },
+   {
+    "key": "narrator/trial1_people_bridge",
+    "text": "Could both acknowledge mistakes and agree to keep learning?"
+   },
+   {
+    "key": "narrator/trial1_people_narratorLine",
+    "text": "We can acknowledge mistakes and still learn. Could you ask each other what would help us change?"
+   },
+   {
+    "key": "narrator/trial1_people_intervened",
+    "text": "You ask both to acknowledge responsibility and listen."
+   },
+   {
+    "key": "narrator/trial1_people_waited",
+    "text": "They arrive at a shared understanding by hearing each other."
+   },
+   {
+    "key": "narrator/balagtasan1_utang_bridge",
+    "text": "Could both honor a promise while recognizing hardship?"
+   },
+   {
+    "key": "narrator/balagtasan1_utang_narratorLine",
+    "text": "I hear your need for fairness and your concern for the family. Can we seek an agreement that honors both?"
+   },
+   {
+    "key": "narrator/balagtasan1_utang_intervened",
+    "text": "You suggest a documented, fair agreement that recognizes hardship."
+   },
+   {
+    "key": "narrator/balagtasan1_utang_waited",
+    "text": "They find common ground between fairness and compassion."
+   },
+   {
+    "key": "narrator/balagtasan2_delano_bridge",
+    "text": "Can they discuss dignity and safety without dismissing the other person?"
+   },
+   {
+    "key": "narrator/balagtasan2_delano_narratorLine",
+    "text": "I hear your fear and your hope. Can each of you name the other person’s concern before deciding?"
+   },
+   {
+    "key": "narrator/balagtasan2_delano_intervened",
+    "text": "You ask each speaker to name the other person’s concern."
+   },
+   {
+    "key": "narrator/balagtasan2_delano_waited",
+    "text": "They acknowledge one another’s fears and hopes."
+   }
+  ]
+ },
+ {
+  "id": "narrator_peace",
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)",
+  "lines": [
+   {
+    "key": "narrator/peace_prompt",
+    "text": "The discussion is tense. Do you step in? Both paths can lead to peace."
+   },
+   {
+    "key": "narrator/peace_line",
+    "text": "May I suggest we give both languages their own space, and also make a place to learn together?"
+   },
+   {
+    "key": "narrator/peace_intervened",
+    "text": "Peace through mediation. Two dedicated language rooms, one shared practice."
+   },
+   {
+    "key": "narrator/peace_waited",
+    "text": "Peace through listening. Alternate hosts, preserve each language, meet again."
+   }
+  ]
+ },
+ {
+  "id": "honey_advocate",
+  "who": "honey_advocate",
+  "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "voice_name": "Roger",
+  "lines": [
+   {
+    "key": "cast/ba_honey_eytesh1_r1_1",
+    "text": "When the linden is in bloom, the forest is full of the scent of honey.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_honey_eytesh1_r1_2",
+    "text": "Taste one spoonful of honey: you will not forget the power of its taste.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_honey_eytesh1_r2_1",
+    "text": "Your chak-chak is lovely, dear friend, but without honey it cannot be.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_honey_eytesh1_r2_2",
+    "text": "If you do not pour honey over it, it is nothing but dry dough!",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_honey_eytesh1_r3_1",
+    "text": "Your word is true: when a guest comes, we share the honey together.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_honey_eytesh1_r3_2",
+    "text": "It is not tasty on your own: this we know well.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_honey_eytesh1_peace_1",
+    "text": "May there be peace at the table!",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "chakchak_grandmother",
+  "who": "chakchak_grandmother",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "voice_name": "Lily",
+  "lines": [
+   {
+    "key": "cast/tt_chakchak_eytesh1_r1_1",
+    "text": "What adorns the wedding table? Chak-chak, the color of gold!",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_chakchak_eytesh1_r1_2",
+    "text": "When a guest comes, the door is open, and our house has treats in plenty.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_chakchak_eytesh1_r2_1",
+    "text": "Your honey is sweet, my friend, but it is eaten all alone.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_chakchak_eytesh1_r2_2",
+    "text": "When chak-chak is made, the whole village gathers at our house.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_chakchak_eytesh1_r3_1",
+    "text": "You are right too: without honey, chak-chak falls apart.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_chakchak_eytesh1_r3_2",
+    "text": "Thank your bees, my friend: it is they who make us one.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_chakchak_eytesh1_peace_1",
+    "text": "May there be peace at the table!",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "voice_performer",
+  "who": "voice_performer",
+  "voice_id": "cjVigY5qzO86Huf0OWal",
+  "voice_name": "Eric",
+  "lines": [
+   {
+    "key": "cast/ba_voice_eytesh2_r1_1",
+    "text": "True, I have no heart, but my word comes from people.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_voice_eytesh2_r1_2",
+    "text": "People taught me song and word, from the soul.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_voice_eytesh2_r2_1",
+    "text": "Grandmother's tale I keep, and do not forget.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_voice_eytesh2_r2_2",
+    "text": "So that languages are not lost, I tell it to the children.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_voice_eytesh2_r3_1",
+    "text": "I am a mirror and I am a bridge; the heart is in you.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_voice_eytesh2_r3_2",
+    "text": "If you weep when you hear me, that heart is yours.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_voice_eytesh2_peace_1",
+    "text": "May the word bring peace!",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "human_listener",
+  "who": "human_listener",
+  "voice_id": "EXAVITQu4vr4xnSDxMaL",
+  "voice_name": "Sarah",
+  "lines": [
+   {
+    "key": "cast/tt_listener_eytesh2_r1_1",
+    "text": "You do not cry, you do not laugh, you have no home where you were born.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_listener_eytesh2_r1_2",
+    "text": "You never heard your mother's song; your words ring hollow.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_listener_eytesh2_r2_1",
+    "text": "To repeat is not to understand; a mirror cannot smile.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_listener_eytesh2_r2_2",
+    "text": "One who does not miss and does not love does not sing the song of longing.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_listener_eytesh2_r3_1",
+    "text": "If you speak and the language lives, I too say thank you.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_listener_eytesh2_r3_2",
+    "text": "But the soul, I say, we must add from ourselves.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_listener_eytesh2_peace_1",
+    "text": "May the word bring peace!",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "beekeeper",
+  "who": "beekeeper",
+  "voice_id": "iP95p4xoKVk53GoZ742B",
+  "voice_name": "Chris",
+  "lines": [
+   {
+    "key": "cast/ba_beekeeper_trial_r1_1",
+    "text": "True, we have been wrong many times; that cannot be hidden.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_beekeeper_trial_r1_2",
+    "text": "But the hand that shares bread not even a sword can defeat.",
+    "side": "left"
+   },
+   {
+    "key": "cast/ba_beekeeper_trial_peace_1",
+    "text": "May there be peace for all!",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "stranger",
+  "who": "stranger",
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+  "voice_name": "Callum",
+  "lines": [
+   {
+    "key": "cast/tt_stranger_trial_r1_1",
+    "text": "A thousand years I have watched you: still the same wars.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_stranger_trial_r1_2",
+    "text": "You swear, you forget, and the mistakes repeat.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_stranger_trial_r2_1",
+    "text": "One weeps, another laughs: which of these is your face?",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_stranger_trial_r2_2",
+    "text": "The good and the evil too: all of it is you!",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_stranger_trial_r4_1",
+    "text": "A thousand years I waited for this question; no one had ever asked it.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_stranger_trial_r4_2",
+    "text": "If a child knows how to ask, then your hope is alive.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tt_stranger_trial_peace_1",
+    "text": "May there be peace for all!",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "accountability",
+  "who": "accountability",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian",
+  "lines": [
+   {
+    "key": "cast/tl_singil_utang_r1_1",
+    "text": "A debt is a debt and must be paid; a word once given has its price.",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_singil_utang_r1_2",
+    "text": "If every fault is forgotten, who among us can still be relied on?",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_singil_utang_r2_1",
+    "text": "I am not angry, this is justice; I toiled for the gold that was borrowed.",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_singil_utang_r2_2",
+    "text": "If there is no justice in our fellowship, peace is only a name.",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_singil_utang_peace_1",
+    "text": "Peace in our home!",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "forgiveness",
+  "who": "forgiveness",
+  "voice_id": "XrExE9yKIg1WjnnlVkGX",
+  "voice_name": "Matilda",
+  "lines": [
+   {
+    "key": "cast/tl_patawad_utang_r1_1",
+    "text": "If the father has died and the child is left, why should the child be the one to suffer?",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_patawad_utang_r1_2",
+    "text": "Lost gold will be found again, but a home is broken by anger.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_patawad_utang_r2_1",
+    "text": "You are right, my brother, the debt is real, but there is a value greater than things.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_patawad_utang_r2_2",
+    "text": "Write it on copper, show it is fair: that forgiveness is the beginning of life.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_patawad_utang_peace_1",
+    "text": "Peace in our home!",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "experienced_worker",
+  "who": "experienced_worker",
+  "voice_id": "pqHfZKP75CvOlQylNhV4",
+  "voice_name": "Bill",
+  "lines": [
+   {
+    "key": "cast/tl_manong_delano_r1_1",
+    "text": "I am old now and my back is tired: thirty harvests, always on my knees.",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_manong_delano_r1_2",
+    "text": "If we lose even the wage, where will we sleep, and who will be next?",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_manong_delano_r2_1",
+    "text": "I am not afraid, I am being careful: if we are only a few, we are easily broken.",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_manong_delano_r2_2",
+    "text": "Our fellow hard workers must be with us before we leave the heavy fruit.",
+    "side": "left"
+   },
+   {
+    "key": "cast/tl_manong_delano_peace_1",
+    "text": "Peace and dignity for all!",
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "younger_worker",
+  "who": "younger_worker",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "voice_name": "Jessica",
+  "lines": [
+   {
+    "key": "cast/tl_welgista_delano_r1_1",
+    "text": "Manong, we have seen all your hardship, but the promise is always up in the clouds.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_welgista_delano_r1_2",
+    "text": "Hands did the picking and coins were all they got; how much longer shall we only dream?",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_welgista_delano_r2_1",
+    "text": "You are right, Manong, let us call them: another language, another song, but the same wind.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_welgista_delano_r2_2",
+    "text": "Let us use the open hand: no one will do harm, and no one will let go.",
+    "side": "right"
+   },
+   {
+    "key": "cast/tl_welgista_delano_peace_1",
+    "text": "Peace and dignity for all!",
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "peace_left",
+  "who": "peace_left",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "voice_name": "George",
+  "lines": [
+   {
+    "key": "cast/peace_tt_guide_duet_from_1",
+    "text": "Hello! I am from Kazan. And where are you from?",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_tt_guide_duet_kin_1",
+    "text": "Our languages are very close.",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_left_1",
+    "text": "We should preserve the unique sound of each language. I want our lessons to have their own rooms.",
+    "caption": true
+   },
+   {
+    "key": "cast/peace_left_2",
+    "text": "I hear your suggestion. We can keep separate lessons and open a shared practice room.",
+    "caption": true
+   },
+   {
+    "key": "cast/peace_tt_guide_duet_peace_1",
+    "text": "We need peace.",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_tt_guide_duet_together_1",
+    "text": "Come, let's say it together!",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_left_3",
+    "text": "I interrupted you. Please finish your thought.",
+    "caption": true
+   },
+   {
+    "key": "cast/peace_left_4",
+    "text": "Yes. Let us take turns hosting and listen to one another.",
+    "caption": true
+   }
+  ]
+ },
+ {
+  "id": "peace_right",
+  "who": "peace_right",
+  "voice_id": "bIHbv24MWmeRgasZH58o",
+  "voice_name": "Will",
+  "lines": [
+   {
+    "key": "cast/peace_ba_friend_duet_from_1",
+    "text": "Hello! I am from Ufa.",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_ba_friend_duet_kin_1",
+    "text": "Yes, our languages are kin.",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_right_1",
+    "text": "I understand, but if we always study separately, when will we meet and learn from one another?",
+    "caption": true
+   },
+   {
+    "key": "cast/peace_right_2",
+    "text": "Agreed. Let us invite learners from both communities to that room.",
+    "caption": true
+   },
+   {
+    "key": "cast/peace_ba_friend_duet_peace_1",
+    "text": "We need peace.",
+    "caption": false
+   },
+   {
+    "key": "cast/peace_right_3",
+    "text": "Thank you. Could we alternate who hosts a shared session, while keeping each language distinct?",
+    "caption": true
+   }
+  ]
+ },
+ {
+  "id": "people_man",
+  "who": "man",
+  "voice_id": "onwK4e9ZLuTAKqWW03F9",
+  "voice_name": "Daniel",
+  "lines": [
+   {
+    "key": "people/man/guide_welcome_1",
+    "text": "Hello! Welcome."
+   },
+   {
+    "key": "people/man/guide_welcome_2",
+    "text": "Good day! Welcome."
+   },
+   {
+    "key": "people/man/guide_welcome_3",
+    "text": "Hello! Come on in."
+   },
+   {
+    "key": "people/man/driver_board_1",
+    "text": "Welcome aboard. Please take a seat."
+   },
+   {
+    "key": "people/man/driver_board_2",
+    "text": "Come aboard and take a seat."
+   },
+   {
+    "key": "people/man/driver_board_3",
+    "text": "Please sit down. We'll be on our way."
+   },
+   {
+    "key": "people/man/driver_next_stop_1",
+    "text": "We’re approaching our next stop."
+   },
+   {
+    "key": "people/man/driver_next_stop_2",
+    "text": "Our next stop is coming up soon."
+   },
+   {
+    "key": "people/man/driver_next_stop_3",
+    "text": "We’ll be at the next stop shortly."
+   },
+   {
+    "key": "people/man/guide_culture_1",
+    "text": "Here you can learn about our history and culture."
+   },
+   {
+    "key": "people/man/guide_culture_2",
+    "text": "This is a place to discover our culture."
+   },
+   {
+    "key": "people/man/guide_culture_3",
+    "text": "Let’s learn about the history of this place."
+   },
+   {
+    "key": "people/man/teacher_repeat_word_1",
+    "text": "Listen to this word and repeat it."
+   },
+   {
+    "key": "people/man/teacher_repeat_word_2",
+    "text": "Please listen, then repeat."
+   },
+   {
+    "key": "people/man/teacher_repeat_word_3",
+    "text": "Let’s repeat the word together."
+   },
+   {
+    "key": "people/man/host_offer_tea_1",
+    "text": "Would you like some tea?"
+   },
+   {
+    "key": "people/man/host_offer_tea_2",
+    "text": "May I offer you tea?"
+   },
+   {
+    "key": "people/man/host_offer_tea_3",
+    "text": "Would you care to have tea?"
+   },
+   {
+    "key": "people/man/shopkeeper_shop_help_1",
+    "text": "What do you need?"
+   },
+   {
+    "key": "people/man/shopkeeper_shop_help_2",
+    "text": "What are you looking for?"
+   },
+   {
+    "key": "people/man/shopkeeper_shop_help_3",
+    "text": "How can I help you?"
+   },
+   {
+    "key": "people/man/guide_farewell_1",
+    "text": "Goodbye! Come visit again."
+   },
+   {
+    "key": "people/man/guide_farewell_2",
+    "text": "Goodbye, we’ll meet again."
+   },
+   {
+    "key": "people/man/guide_farewell_3",
+    "text": "Until next time!"
+   },
+   {
+    "key": "people/man/shopkeeper_shop_help_1_alt",
+    "text": "What were you looking for?"
+   }
+  ]
+ },
+ {
+  "id": "people_woman_a",
+  "who": "woman_a",
+  "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+  "voice_name": "Bella",
+  "lines": [
+   {
+    "key": "people/woman_a/guide_welcome_1",
+    "text": "Hello! Welcome."
+   },
+   {
+    "key": "people/woman_a/guide_welcome_2",
+    "text": "Good day! Welcome."
+   },
+   {
+    "key": "people/woman_a/guide_welcome_3",
+    "text": "Hello! Come on in."
+   },
+   {
+    "key": "people/woman_a/driver_board_1",
+    "text": "Welcome aboard. Please take a seat."
+   },
+   {
+    "key": "people/woman_a/driver_board_2",
+    "text": "Come aboard and take a seat."
+   },
+   {
+    "key": "people/woman_a/driver_board_3",
+    "text": "Please sit down. We'll be on our way."
+   },
+   {
+    "key": "people/woman_a/driver_next_stop_1",
+    "text": "We’re approaching our next stop."
+   },
+   {
+    "key": "people/woman_a/driver_next_stop_2",
+    "text": "Our next stop is coming up soon."
+   },
+   {
+    "key": "people/woman_a/driver_next_stop_3",
+    "text": "We’ll be at the next stop shortly."
+   },
+   {
+    "key": "people/woman_a/guide_culture_1",
+    "text": "Here you can learn about our history and culture."
+   },
+   {
+    "key": "people/woman_a/guide_culture_2",
+    "text": "This is a place to discover our culture."
+   },
+   {
+    "key": "people/woman_a/guide_culture_3",
+    "text": "Let’s learn about the history of this place."
+   },
+   {
+    "key": "people/woman_a/teacher_repeat_word_1",
+    "text": "Listen to this word and repeat it."
+   },
+   {
+    "key": "people/woman_a/teacher_repeat_word_2",
+    "text": "Please listen, then repeat."
+   },
+   {
+    "key": "people/woman_a/teacher_repeat_word_3",
+    "text": "Let’s repeat the word together."
+   },
+   {
+    "key": "people/woman_a/host_offer_tea_1",
+    "text": "Would you like some tea?"
+   },
+   {
+    "key": "people/woman_a/host_offer_tea_2",
+    "text": "May I offer you tea?"
+   },
+   {
+    "key": "people/woman_a/host_offer_tea_3",
+    "text": "Would you care to have tea?"
+   },
+   {
+    "key": "people/woman_a/shopkeeper_shop_help_1",
+    "text": "What do you need?"
+   },
+   {
+    "key": "people/woman_a/shopkeeper_shop_help_2",
+    "text": "What are you looking for?"
+   },
+   {
+    "key": "people/woman_a/shopkeeper_shop_help_3",
+    "text": "How can I help you?"
+   },
+   {
+    "key": "people/woman_a/guide_farewell_1",
+    "text": "Goodbye! Come visit again."
+   },
+   {
+    "key": "people/woman_a/guide_farewell_2",
+    "text": "Goodbye, we’ll meet again."
+   },
+   {
+    "key": "people/woman_a/guide_farewell_3",
+    "text": "Until next time!"
+   },
+   {
+    "key": "people/woman_a/shopkeeper_shop_help_1_alt",
+    "text": "What were you looking for?"
+   }
+  ]
+ },
+ {
+  "id": "people_woman_b",
+  "who": "woman_b",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "voice_name": "Alice",
+  "lines": [
+   {
+    "key": "people/woman_b/guide_welcome_1",
+    "text": "Hello! Welcome."
+   },
+   {
+    "key": "people/woman_b/guide_welcome_2",
+    "text": "Good day! Welcome."
+   },
+   {
+    "key": "people/woman_b/guide_welcome_3",
+    "text": "Hello! Come on in."
+   },
+   {
+    "key": "people/woman_b/driver_board_1",
+    "text": "Welcome aboard. Please take a seat."
+   },
+   {
+    "key": "people/woman_b/driver_board_2",
+    "text": "Come aboard and take a seat."
+   },
+   {
+    "key": "people/woman_b/driver_board_3",
+    "text": "Please sit down. We'll be on our way."
+   },
+   {
+    "key": "people/woman_b/driver_next_stop_1",
+    "text": "We’re approaching our next stop."
+   },
+   {
+    "key": "people/woman_b/driver_next_stop_2",
+    "text": "Our next stop is coming up soon."
+   },
+   {
+    "key": "people/woman_b/driver_next_stop_3",
+    "text": "We’ll be at the next stop shortly."
+   },
+   {
+    "key": "people/woman_b/guide_culture_1",
+    "text": "Here you can learn about our history and culture."
+   },
+   {
+    "key": "people/woman_b/guide_culture_2",
+    "text": "This is a place to discover our culture."
+   },
+   {
+    "key": "people/woman_b/guide_culture_3",
+    "text": "Let’s learn about the history of this place."
+   },
+   {
+    "key": "people/woman_b/teacher_repeat_word_1",
+    "text": "Listen to this word and repeat it."
+   },
+   {
+    "key": "people/woman_b/teacher_repeat_word_2",
+    "text": "Please listen, then repeat."
+   },
+   {
+    "key": "people/woman_b/teacher_repeat_word_3",
+    "text": "Let’s repeat the word together."
+   },
+   {
+    "key": "people/woman_b/host_offer_tea_1",
+    "text": "Would you like some tea?"
+   },
+   {
+    "key": "people/woman_b/host_offer_tea_2",
+    "text": "May I offer you tea?"
+   },
+   {
+    "key": "people/woman_b/host_offer_tea_3",
+    "text": "Would you care to have tea?"
+   },
+   {
+    "key": "people/woman_b/shopkeeper_shop_help_1",
+    "text": "What do you need?"
+   },
+   {
+    "key": "people/woman_b/shopkeeper_shop_help_2",
+    "text": "What are you looking for?"
+   },
+   {
+    "key": "people/woman_b/shopkeeper_shop_help_3",
+    "text": "How can I help you?"
+   },
+   {
+    "key": "people/woman_b/guide_farewell_1",
+    "text": "Goodbye! Come visit again."
+   },
+   {
+    "key": "people/woman_b/guide_farewell_2",
+    "text": "Goodbye, we’ll meet again."
+   },
+   {
+    "key": "people/woman_b/guide_farewell_3",
+    "text": "Until next time!"
+   },
+   {
+    "key": "people/woman_b/shopkeeper_shop_help_1_alt",
+    "text": "What were you looking for?"
+   }
+  ]
+ },
+ {
+  "id": "people_woman_c",
+  "who": "woman_c",
+  "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+  "voice_name": "Laura",
+  "lines": [
+   {
+    "key": "people/woman_c/guide_welcome_1",
+    "text": "Hello! Welcome."
+   },
+   {
+    "key": "people/woman_c/guide_welcome_2",
+    "text": "Good day! Welcome."
+   },
+   {
+    "key": "people/woman_c/guide_welcome_3",
+    "text": "Hello! Come on in."
+   },
+   {
+    "key": "people/woman_c/driver_board_1",
+    "text": "Welcome aboard. Please take a seat."
+   },
+   {
+    "key": "people/woman_c/driver_board_2",
+    "text": "Come aboard and take a seat."
+   },
+   {
+    "key": "people/woman_c/driver_board_3",
+    "text": "Please sit down. We'll be on our way."
+   },
+   {
+    "key": "people/woman_c/driver_next_stop_1",
+    "text": "We’re approaching our next stop."
+   },
+   {
+    "key": "people/woman_c/driver_next_stop_2",
+    "text": "Our next stop is coming up soon."
+   },
+   {
+    "key": "people/woman_c/driver_next_stop_3",
+    "text": "We’ll be at the next stop shortly."
+   },
+   {
+    "key": "people/woman_c/guide_culture_1",
+    "text": "Here you can learn about our history and culture."
+   },
+   {
+    "key": "people/woman_c/guide_culture_2",
+    "text": "This is a place to discover our culture."
+   },
+   {
+    "key": "people/woman_c/guide_culture_3",
+    "text": "Let’s learn about the history of this place."
+   },
+   {
+    "key": "people/woman_c/teacher_repeat_word_1",
+    "text": "Listen to this word and repeat it."
+   },
+   {
+    "key": "people/woman_c/teacher_repeat_word_2",
+    "text": "Please listen, then repeat."
+   },
+   {
+    "key": "people/woman_c/teacher_repeat_word_3",
+    "text": "Let’s repeat the word together."
+   },
+   {
+    "key": "people/woman_c/host_offer_tea_1",
+    "text": "Would you like some tea?"
+   },
+   {
+    "key": "people/woman_c/host_offer_tea_2",
+    "text": "May I offer you tea?"
+   },
+   {
+    "key": "people/woman_c/host_offer_tea_3",
+    "text": "Would you care to have tea?"
+   },
+   {
+    "key": "people/woman_c/shopkeeper_shop_help_1",
+    "text": "What do you need?"
+   },
+   {
+    "key": "people/woman_c/shopkeeper_shop_help_2",
+    "text": "What are you looking for?"
+   },
+   {
+    "key": "people/woman_c/shopkeeper_shop_help_3",
+    "text": "How can I help you?"
+   },
+   {
+    "key": "people/woman_c/guide_farewell_1",
+    "text": "Goodbye! Come visit again."
+   },
+   {
+    "key": "people/woman_c/guide_farewell_2",
+    "text": "Goodbye, we’ll meet again."
+   },
+   {
+    "key": "people/woman_c/guide_farewell_3",
+    "text": "Until next time!"
+   },
+   {
+    "key": "people/woman_c/shopkeeper_shop_help_1_alt",
+    "text": "What were you looking for?"
+   }
+  ]
+ },
+ {
+  "id": "people_woman_d",
+  "who": "woman_d",
+  "voice_id": "XrExE9yKIg1WjnnlVkGX",
+  "voice_name": "Matilda",
+  "lines": [
+   {
+    "key": "people/woman_d/guide_welcome_1",
+    "text": "Hello! Welcome."
+   },
+   {
+    "key": "people/woman_d/guide_welcome_2",
+    "text": "Good day! Welcome."
+   },
+   {
+    "key": "people/woman_d/guide_welcome_3",
+    "text": "Hello! Come on in."
+   },
+   {
+    "key": "people/woman_d/driver_board_1",
+    "text": "Welcome aboard. Please take a seat."
+   },
+   {
+    "key": "people/woman_d/driver_board_2",
+    "text": "Come aboard and take a seat."
+   },
+   {
+    "key": "people/woman_d/driver_board_3",
+    "text": "Please sit down. We'll be on our way."
+   },
+   {
+    "key": "people/woman_d/driver_next_stop_1",
+    "text": "We’re approaching our next stop."
+   },
+   {
+    "key": "people/woman_d/driver_next_stop_2",
+    "text": "Our next stop is coming up soon."
+   },
+   {
+    "key": "people/woman_d/driver_next_stop_3",
+    "text": "We’ll be at the next stop shortly."
+   },
+   {
+    "key": "people/woman_d/guide_culture_1",
+    "text": "Here you can learn about our history and culture."
+   },
+   {
+    "key": "people/woman_d/guide_culture_2",
+    "text": "This is a place to discover our culture."
+   },
+   {
+    "key": "people/woman_d/guide_culture_3",
+    "text": "Let’s learn about the history of this place."
+   },
+   {
+    "key": "people/woman_d/teacher_repeat_word_1",
+    "text": "Listen to this word and repeat it."
+   },
+   {
+    "key": "people/woman_d/teacher_repeat_word_2",
+    "text": "Please listen, then repeat."
+   },
+   {
+    "key": "people/woman_d/teacher_repeat_word_3",
+    "text": "Let’s repeat the word together."
+   },
+   {
+    "key": "people/woman_d/host_offer_tea_1",
+    "text": "Would you like some tea?"
+   },
+   {
+    "key": "people/woman_d/host_offer_tea_2",
+    "text": "May I offer you tea?"
+   },
+   {
+    "key": "people/woman_d/host_offer_tea_3",
+    "text": "Would you care to have tea?"
+   },
+   {
+    "key": "people/woman_d/shopkeeper_shop_help_1",
+    "text": "What do you need?"
+   },
+   {
+    "key": "people/woman_d/shopkeeper_shop_help_2",
+    "text": "What are you looking for?"
+   },
+   {
+    "key": "people/woman_d/shopkeeper_shop_help_3",
+    "text": "How can I help you?"
+   },
+   {
+    "key": "people/woman_d/guide_farewell_1",
+    "text": "Goodbye! Come visit again."
+   },
+   {
+    "key": "people/woman_d/guide_farewell_2",
+    "text": "Goodbye, we’ll meet again."
+   },
+   {
+    "key": "people/woman_d/guide_farewell_3",
+    "text": "Until next time!"
+   },
+   {
+    "key": "people/woman_d/shopkeeper_shop_help_1_alt",
+    "text": "What were you looking for?"
+   }
+  ]
+ },
+ {
+  "id": "word_meanings",
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)",
+  "lines": [
+   {
+    "key": "word/ufa_capital_city",
+    "text": "Ufa, the capital city.",
+    "gloss": "Ufa (capital city)"
+   },
+   {
+    "key": "word/country_land_homeland",
+    "text": "Country, or homeland.",
+    "gloss": "country/land/homeland"
+   },
+   {
+    "key": "word/parliament",
+    "text": "Parliament.",
+    "gloss": "parliament"
+   },
+   {
+    "key": "word/flag",
+    "text": "Flag.",
+    "gloss": "flag"
+   },
+   {
+    "key": "word/citizen",
+    "text": "Citizen.",
+    "gloss": "citizen"
+   },
+   {
+    "key": "word/election_choice",
+    "text": "Election, or choice.",
+    "gloss": "election/choice"
+   },
+   {
+    "key": "word/salawat_yulaev_national_hero",
+    "text": "Salawat Yulaev, the national hero.",
+    "gloss": "Salawat Yulaev (national hero)"
+   },
+   {
+    "key": "word/hero_warrior",
+    "text": "Hero, or warrior.",
+    "gloss": "hero/warrior"
+   },
+   {
+    "key": "word/constitution",
+    "text": "Constitution.",
+    "gloss": "constitution"
+   },
+   {
+    "key": "word/law",
+    "text": "Law.",
+    "gloss": "law"
+   },
+   {
+    "key": "word/anthem",
+    "text": "Anthem.",
+    "gloss": "anthem"
+   },
+   {
+    "key": "word/language_tongue",
+    "text": "Language, or tongue.",
+    "gloss": "language/tongue"
+   },
+   {
+    "key": "word/homeland_fatherland",
+    "text": "Homeland, or fatherland.",
+    "gloss": "homeland/fatherland"
+   },
+   {
+    "key": "word/people_nation",
+    "text": "People, or nation.",
+    "gloss": "people/nation"
+   },
+   {
+    "key": "word/kazan_city",
+    "text": "Kazan, the city.",
+    "gloss": "Kazan (city)"
+   },
+   {
+    "key": "word/capital_city",
+    "text": "Capital city.",
+    "gloss": "capital city"
+   },
+   {
+    "key": "word/gate",
+    "text": "Gate.",
+    "gloss": "gate"
+   },
+   {
+    "key": "word/enter_go_in",
+    "text": "Enter, go in.",
+    "gloss": "enter, go in"
+   },
+   {
+    "key": "word/square",
+    "text": "Square.",
+    "gloss": "square"
+   },
+   {
+    "key": "word/dove_pigeon",
+    "text": "Dove, or pigeon.",
+    "gloss": "dove, pigeon"
+   },
+   {
+    "key": "word/mosque",
+    "text": "Mosque.",
+    "gloss": "mosque"
+   },
+   {
+    "key": "word/turquoise",
+    "text": "Turquoise.",
+    "gloss": "turquoise"
+   },
+   {
+    "key": "word/madrasa",
+    "text": "Madrasa.",
+    "gloss": "madrasa"
+   },
+   {
+    "key": "word/religion",
+    "text": "Religion.",
+    "gloss": "religion"
+   },
+   {
+    "key": "word/adhan",
+    "text": "Adhan, the call to prayer.",
+    "gloss": "adhan"
+   },
+   {
+    "key": "word/imam",
+    "text": "Imam.",
+    "gloss": "imam"
+   },
+   {
+    "key": "word/city",
+    "text": "City.",
+    "gloss": "city"
+   },
+   {
+    "key": "word/culture",
+    "text": "Culture.",
+    "gloss": "culture"
+   },
+   {
+    "key": "word/is_here_near_me",
+    "text": "Is here, near me.",
+    "gloss": "is here, near me"
+   },
+   {
+    "key": "word/cook",
+    "text": "Cook.",
+    "gloss": "cook"
+   },
+   {
+    "key": "word/from_a_place",
+    "text": "From a place.",
+    "gloss": "from (a place)"
+   },
+   {
+    "key": "word/study",
+    "text": "Study.",
+    "gloss": "study"
+   },
+   {
+    "key": "word/lake",
+    "text": "Lake.",
+    "gloss": "lake"
+   },
+   {
+    "key": "word/bathe",
+    "text": "Bathe.",
+    "gloss": "bathe"
+   },
+   {
+    "key": "word/town_people_nation",
+    "text": "Town, people, or nation.",
+    "gloss": "town; people; nation"
+   },
+   {
+    "key": "word/sell",
+    "text": "Sell.",
+    "gloss": "sell"
+   },
+   {
+    "key": "word/cousin",
+    "text": "Cousin.",
+    "gloss": "cousin"
+   },
+   {
+    "key": "word/language",
+    "text": "Language.",
+    "gloss": "language"
+   },
+   {
+    "key": "word/ride",
+    "text": "Ride.",
+    "gloss": "ride"
+   },
+   {
+    "key": "word/market",
+    "text": "Market.",
+    "gloss": "market"
+   },
+   {
+    "key": "word/walk",
+    "text": "Walk.",
+    "gloss": "walk"
+   }
+  ]
+ },
+ {
+  "id": "stories_1",
+  "lines": [
+   {
+    "key": "story/perch-ba-village_1_eagle",
+    "text": "From above, a silver river bends around the whole village like an arm. Past it stand the forest and a round lake, held back by a small dam.",
+    "room": "perch-ba-village_1_eagle"
+   },
+   {
+    "key": "story/perch-ba-village_2_gate",
+    "text": "A dusty traveler tugs the rope on a gate of old wood. It swings open before he can knock, and father comes out of the house.",
+    "room": "perch-ba-village_2_gate"
+   },
+   {
+    "key": "story/perch-ba-village_3_path",
+    "text": "Water leaps out of the hillside and fills your cupped hands. Under the willow the grass is tall, and the beekeeper walks by with one bee on his nose.",
+    "room": "perch-ba-village_3_path"
+   },
+   {
+    "key": "story/perch-ba-village_4_heart",
+    "text": "You are led to the place of honor. The family is at supper. The bread steams, and the grandson pushes you the bigger half and spills his broth.",
+    "room": "perch-ba-village_4_heart"
+   },
+   {
+    "key": "story/perch-ba-village_5_close",
+    "text": "A gift for the road: honey. One golden thread stretches from the knife and will not let go. The master blacksmith made that knife, and his axe hangs behind it.",
+    "room": "perch-ba-village_5_close"
+   },
+   {
+    "key": "story/perch-ba-village_6_listen",
+    "text": "A flute starts in the dark. The grandmother stops with her cup in the air. Then someone sings, someone dances, and it is a holiday.",
+    "room": "perch-ba-village_6_listen"
+   },
+   {
+    "key": "story/perch-ba-village_7_lookout",
+    "text": "One star comes out over the river, and the village goes quiet. The last word is peace.",
+    "room": "perch-ba-village_7_lookout"
+   },
+   {
+    "key": "story/perch-ba-ufa_museum_silver",
+    "text": "An apprentice receives three labels for an exhibit. Imagine joining the museum team and matching each clue to a memory.",
+    "room": "perch-ba-ufa_museum_silver"
+   },
+   {
+    "key": "story/perch-ba-bizhbulyak_umarta",
+    "text": "Imagine helping a shopkeeper prepare a honey gift. Three associations turn into a practical memory of hospitality.",
+    "room": "perch-ba-bizhbulyak_umarta"
+   },
+   {
+    "key": "story/perch-ba-bizhbulyak_tirma",
+    "text": "Imagine a host welcoming travelers into a yurt. Recall the drinks and the hand that offers them.",
+    "room": "perch-ba-bizhbulyak_tirma"
+   }
+  ],
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)"
+ },
+ {
+  "id": "stories_2",
+  "lines": [
+   {
+    "key": "story/perch-tt-kazan_ichigi",
+    "text": "Imagine two apprentices studying the parts of a leather-mosaic pattern. They teach one another by connecting the materials to words.",
+    "room": "perch-tt-kazan_ichigi"
+   },
+   {
+    "key": "story/perch-tt-kazan_shamail",
+    "text": "Imagine a gallery apprentice designing an original decorative border. Connect pen, paper and hand without reproducing a sacred inscription.",
+    "room": "perch-tt-kazan_shamail"
+   },
+   {
+    "key": "story/perch-tt-kazan_tubatay",
+    "text": "Imagine working with a café host to prepare for a customer. Remember the table objects as you welcome them.",
+    "room": "perch-tt-kazan_tubatay"
+   },
+   {
+    "key": "story/perch-tr-istanbul_ebru",
+    "text": "Imagine an art workshop where two learners observe how colors meet on water. Remember the words through the imagined process.",
+    "room": "perch-tr-istanbul_ebru"
+   },
+   {
+    "key": "story/perch-tr-konya_kilim",
+    "text": "Imagine learning how a motif can be shared across generations. The textile prop is a contextual comparison, not a Turkish kilim replica.",
+    "room": "perch-tr-konya_kilim"
+   },
+   {
+    "key": "story/perch-ru-grove",
+    "text": "Imagine a ranger pairing four nature labels with memories of trees. This study room is an association with the source grove, not a surveyed grove.",
+    "room": "perch-ru-grove"
+   },
+   {
+    "key": "story/perch-ru-island",
+    "text": "Imagine a group planning a safe crossing. A bridge represents how different people can reach the same shared destination.",
+    "room": "perch-ru-island"
+   },
+   {
+    "key": "story/perch-tl-malinao",
+    "text": "Imagine neighbors planning a walk by the river. Look at a remembered sky, explain why, and ask how far they should go.",
+    "room": "perch-tl-malinao"
+   },
+   {
+    "key": "story/perch-tl-poblacion_i_marilao",
+    "text": "Imagine neighbors planning errands in town. Remember what to buy and think about what each neighbor needs.",
+    "room": "perch-tl-poblacion_i_marilao"
+   },
+   {
+    "key": "story/perch-ba-ufa_arena",
+    "text": "An usher helps a spectator recognize the entrance and ticket. Match the words to the route.",
+    "room": "perch-ba-ufa_arena"
+   }
+  ],
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)"
+ },
+ {
+  "id": "stories_3",
+  "lines": [
+   {
+    "key": "story/perch-ba-ufa_kurai",
+    "text": "A craft apprentice explores the instrument, hand position and a finger diagram. No copyrighted tune is recreated.",
+    "room": "perch-ba-ufa_kurai"
+   },
+   {
+    "key": "story/perch-ba-shulgan_cave",
+    "text": "A quiet study space inspired by the cave. Compare stone textures, shadows and an entrance. It does not replicate protected rock art.",
+    "room": "perch-ba-shulgan_cave"
+   },
+   {
+    "key": "story/perch-tt-kazan_old_quarter",
+    "text": "Trace a memory from door to house to street. Imagine two neighbors sharing directions.",
+    "room": "perch-tt-kazan_old_quarter"
+   },
+   {
+    "key": "story/perch-tt-sabantuy_field",
+    "text": "Recall the festival associations and a friendly game. A separate fictional food debate can turn a spirited disagreement into a shared table.",
+    "room": "perch-tt-sabantuy_field"
+   },
+   {
+    "key": "story/perch-tt-bolgar",
+    "text": "Imagine a historian sorting three memory cards about gates, stone and history. A fictional debate on human learning is staged here, not a historical transcript.",
+    "room": "perch-tt-bolgar"
+   },
+   {
+    "key": "story/perch-tr-istanbul_kahvehane",
+    "text": "Meet a friend in an imagined coffeehouse. Study the three source associations over a table.",
+    "room": "perch-tr-istanbul_kahvehane"
+   },
+   {
+    "key": "story/perch-tr-bursa_iznik",
+    "text": "Make an original tile-pattern association with hand, colour and glazed tile. This is a study workshop rather than a historical kiln replica.",
+    "room": "perch-tr-bursa_iznik"
+   },
+   {
+    "key": "story/perch-ru-mountain",
+    "text": "A mountain-memory study room invites travelers to identify four landscape labels before a fictional hike.",
+    "room": "perch-ru-mountain"
+   },
+   {
+    "key": "story/perch-ru-winter",
+    "text": "Study a winter landscape and locate its fence and field. Imagine a group deciding how to explore comfortably.",
+    "room": "perch-ru-winter"
+   },
+   {
+    "key": "story/perch-tl-binondo",
+    "text": "Imagine a shopkeeper discussing fragrance, a consequence and a time question. The staged Balagtasan debt debate is a separate original literary exercise, not a Binondo event.",
+    "room": "perch-tl-binondo"
+   },
+   {
+    "key": "story/perch-tl-pansol",
+    "text": "A fictional visitor notices warmth and asks why. This room also hosts a staged reading inspired by the recorded Delano oral-history debate, not a recreation of an event in Pansol.",
+    "room": "perch-tl-pansol"
+   },
+   {
+    "key": "phrase/tea_please",
+    "text": "Tea, please."
+   }
+  ],
+  "who": "narrator",
+  "voice_id": "l4Coq6695JDX9xtLqXDE",
+  "voice_name": "Lauren (Language Practice Tutor)"
+ },
+ {
+  "id": "tour_tahanan_tl",
+  "who": "bus_tl",
+  "lang": "tl",
+  "voice_id": "dnAENevCsYcH48CLVbqv",
+  "voice_name": "Trisha",
+  "lines": [
+   {
+    "key": "tour/tahanan-0-local",
+    "text": "Maligayang pagsakay sa Tahanan heritage tour. Ito ay isang kathang-isip na pamayanang Pilipino, hango sa magkakahiwalay na istasyon ng pag-aaral sa Pilipinas, at hindi sa isang tunay na ruta. Makinig sa mga salitang Tagalog habang tayo ay naglalakbay."
+   },
+   {
+    "key": "tour/tahanan-1-local",
+    "text": "Pansinin ang maiinit na kulay, ang mga palengke sa kalye, at ang malilim na mga beranda. Ang bulwagan ng pamana ay may mga bintanang hango sa capiz at disenyo ng araw na may mga bulaklak. Kasama sa koleksiyon nito ang mga hinabing banig at ang tradisyon ng musikang kulintang."
+   },
+   {
+    "key": "tour/tahanan-2-local",
+    "text": "Papalapit na tayo sa isang hintuan ng pag-aaral. Maaari kayong bumaba sa bangketa, libutin ang paligid, o manatili sa bus. Hanapin ang daang ginto at asul patungo sa bulwagan ng pamana."
+   },
+   {
+    "key": "tour/tahanan-3-local",
+    "text": "Narating na natin ang huling hintuan ng ating paglilibot. Bukas para sa inyo ang bulwagan ng pamana, ang palengke, at ang paaralan ng wikang Tagalog. Maraming salamat sa inyong pagsama sa amin."
+   }
+  ]
+ },
+ {
+  "id": "lh_tr_traveler",
+  "who": "Traveler",
+  "lang": "tr",
+  "voice_id": "SwPRH544MwrgXYu0umpd",
+  "voice_name": "Koray",
+  "lines": [
+   {
+    "key": "letterhome/tr/letterhome_eagle_1",
+    "text": "Bu yol köye gider mi?"
+   },
+   {
+    "key": "letterhome/tr/letterhome_eagle_3",
+    "text": "Benim seyahatim de uzun. Bir mektup götürüyorum."
+   },
+   {
+    "key": "letterhome/tr/letterhome_gate_1",
+    "text": "İyi akşamlar! Girebilir miyim?"
+   },
+   {
+    "key": "letterhome/tr/letterhome_gate_3",
+    "text": "Evet, atım çok yorgun."
+   },
+   {
+    "key": "letterhome/tr/letterhome_path_3",
+    "text": "Teşekkür ederim, nine. Adımı sormadınız."
+   },
+   {
+    "key": "letterhome/tr/letterhome_heart_2",
+    "text": "Komşunuza."
+   },
+   {
+    "key": "letterhome/tr/letterhome_heart_4",
+    "text": "Buraya arkadaş olarak geldim."
+   },
+   {
+    "key": "letterhome/tr/letterhome_listen_6",
+    "text": "Artık adlarınızı biliyorum."
+   },
+   {
+    "key": "letterhome/tr/letterhome_lookout_5",
+    "text": "Hoşça kalın! Evinizde huzur olsun!"
+   }
+  ]
+ },
+ {
+  "id": "lh_tr_herder",
+  "who": "Herder",
+  "lang": "tr",
+  "voice_id": "Qo6NPDqYVz8jFzjTKuI0",
+  "voice_name": "Özlüer",
+  "lines": [
+   {
+    "key": "letterhome/tr/letterhome_eagle_2",
+    "text": "Evet. Uzun bir yol."
+   },
+   {
+    "key": "letterhome/tr/letterhome_eagle_4",
+    "text": "İyi yolculuklar!"
+   }
+  ]
+ },
+ {
+  "id": "lh_tr_gatekeeper",
+  "who": "Gatekeeper",
+  "lang": "tr",
+  "voice_id": "ziMAY4m8ZekRpg0ZskkJ",
+  "voice_name": "Leal",
+  "lines": [
+   {
+    "key": "letterhome/tr/letterhome_gate_2",
+    "text": "İyi akşamlar. Atınız yorgun mu?"
+   },
+   {
+    "key": "letterhome/tr/letterhome_gate_4",
+    "text": "Onu buraya bağlayın. Buyurun, girin!"
+   }
+  ]
+ },
+ {
+  "id": "lh_tr_amina",
+  "who": "Amina",
+  "lang": "tr",
+  "voice_id": "wYp0CPYZ2iRN2TI2ufkT",
+  "voice_name": "Hatice Ercan",
+  "lines": [
+   {
+    "key": "letterhome/tr/letterhome_path_1",
+    "text": "Gelin, ateşin yanına oturun."
+   },
+   {
+    "key": "letterhome/tr/letterhome_path_2",
+    "text": "İşte ekmek ve tuz."
+   },
+   {
+    "key": "letterhome/tr/letterhome_path_4",
+    "text": "Önce yiyin. Sorular sonra."
+   },
+   {
+    "key": "letterhome/tr/letterhome_heart_1",
+    "text": "Mektup kime?"
+   },
+   {
+    "key": "letterhome/tr/letterhome_heart_3",
+    "text": "Yıllardır konuşmuyoruz."
+   },
+   {
+    "key": "letterhome/tr/letterhome_heart_5",
+    "text": "O zaman size yardım edeceğim."
+   },
+   {
+    "key": "letterhome/tr/letterhome_close_1",
+    "text": "Komşu, size bir mektup var."
+   },
+   {
+    "key": "letterhome/tr/letterhome_close_3",
+    "text": "Hangi söz?"
+   },
+   {
+    "key": "letterhome/tr/letterhome_close_5",
+    "text": "Sen de beni affet."
+   },
+   {
+    "key": "letterhome/tr/letterhome_listen_2",
+    "text": "Elbette. Onu annelerimiz söylerdi."
+   },
+   {
+    "key": "letterhome/tr/letterhome_listen_4",
+    "text": "Yolcu, benim adım Emine."
+   },
+   {
+    "key": "letterhome/tr/letterhome_lookout_2",
+    "text": "Hâlâ her konuda seninle aynı fikirde değilim."
+   },
+   {
+    "key": "letterhome/tr/letterhome_lookout_4",
+    "text": "Ben de sana saygı duyuyorum."
+   }
+  ]
+ },
+ {
+  "id": "lh_tr_yusuf",
+  "who": "Yusuf",
+  "lang": "tr",
+  "voice_id": "xaNcOz6XT53bvKHuJadT",
+  "voice_name": "Pehlevan",
+  "lines": [
+   {
+    "key": "letterhome/tr/letterhome_close_2",
+    "text": "İçinde tek bir söz var."
+   },
+   {
+    "key": "letterhome/tr/letterhome_close_4",
+    "text": "Affet."
+   },
+   {
+    "key": "letterhome/tr/letterhome_listen_1",
+    "text": "Bu şarkıyı hatırlıyor musun?"
+   },
+   {
+    "key": "letterhome/tr/letterhome_listen_3",
+    "text": "Haydi, birlikte söyleyelim!"
+   },
+   {
+    "key": "letterhome/tr/letterhome_listen_5",
+    "text": "Benim adım da Yusuf."
+   },
+   {
+    "key": "letterhome/tr/letterhome_lookout_1",
+    "text": "Artık burası ortak bahçemiz."
+   },
+   {
+    "key": "letterhome/tr/letterhome_lookout_3",
+    "text": "Biliyorum. Ama sana saygı duyuyorum."
+   }
+  ]
+ },
+ {
+  "id": "lh_ru_traveler",
+  "who": "Traveler",
+  "lang": "ru",
+  "voice_id": "ky6C7Bl2lnkeUtWzydZw",
+  "voice_name": "Kirill",
+  "lines": [
+   {
+    "key": "letterhome/ru/letterhome_eagle_1",
+    "text": "Эта дорога ведёт в деревню?"
+   },
+   {
+    "key": "letterhome/ru/letterhome_eagle_3",
+    "text": "Моё путешествие тоже долгое. Я везу письмо."
+   },
+   {
+    "key": "letterhome/ru/letterhome_gate_1",
+    "text": "Добрый вечер! Можно войти?"
+   },
+   {
+    "key": "letterhome/ru/letterhome_gate_3",
+    "text": "Да, моя лошадь очень устала."
+   },
+   {
+    "key": "letterhome/ru/letterhome_path_3",
+    "text": "Спасибо, бабушка. Вы не спросили моё имя."
+   },
+   {
+    "key": "letterhome/ru/letterhome_heart_2",
+    "text": "Вашему соседу."
+   },
+   {
+    "key": "letterhome/ru/letterhome_heart_4",
+    "text": "Я здесь как друг."
+   },
+   {
+    "key": "letterhome/ru/letterhome_listen_6",
+    "text": "Теперь я знаю ваши имена."
+   },
+   {
+    "key": "letterhome/ru/letterhome_lookout_5",
+    "text": "До свидания! Мира вашему дому!"
+   }
+  ]
+ },
+ {
+  "id": "lh_ru_herder",
+  "who": "Herder",
+  "lang": "ru",
+  "voice_id": "sLRu3pLErGLelHUOiI1Y",
+  "voice_name": "Evgeniy",
+  "lines": [
+   {
+    "key": "letterhome/ru/letterhome_eagle_2",
+    "text": "Да. Дорога длинная."
+   },
+   {
+    "key": "letterhome/ru/letterhome_eagle_4",
+    "text": "Счастливого пути!"
+   }
+  ]
+ },
+ {
+  "id": "lh_ru_gatekeeper",
+  "who": "Gatekeeper",
+  "lang": "ru",
+  "voice_id": "9Qg71AxWimygDaO45OQf",
+  "voice_name": "Nadya",
+  "lines": [
+   {
+    "key": "letterhome/ru/letterhome_gate_2",
+    "text": "Добрый вечер. Ваша лошадь устала?"
+   },
+   {
+    "key": "letterhome/ru/letterhome_gate_4",
+    "text": "Привяжите её здесь. Входите!"
+   }
+  ]
+ },
+ {
+  "id": "lh_ru_amina",
+  "who": "Amina",
+  "lang": "ru",
+  "voice_id": "Pl5UEQe3MjLMObRMNEjD",
+  "voice_name": "Vera",
+  "lines": [
+   {
+    "key": "letterhome/ru/letterhome_path_1",
+    "text": "Идите сюда, садитесь у огня."
+   },
+   {
+    "key": "letterhome/ru/letterhome_path_2",
+    "text": "Вот хлеб и соль."
+   },
+   {
+    "key": "letterhome/ru/letterhome_path_4",
+    "text": "Сначала поешьте. Вопросы потом."
+   },
+   {
+    "key": "letterhome/ru/letterhome_heart_1",
+    "text": "Кому письмо?"
+   },
+   {
+    "key": "letterhome/ru/letterhome_heart_3",
+    "text": "Мы не разговариваем уже много лет."
+   },
+   {
+    "key": "letterhome/ru/letterhome_heart_5",
+    "text": "Тогда я вам помогу."
+   },
+   {
+    "key": "letterhome/ru/letterhome_close_1",
+    "text": "Сосед, вам письмо."
+   },
+   {
+    "key": "letterhome/ru/letterhome_close_3",
+    "text": "Какое слово?"
+   },
+   {
+    "key": "letterhome/ru/letterhome_close_5",
+    "text": "И ты меня прости."
+   },
+   {
+    "key": "letterhome/ru/letterhome_listen_2",
+    "text": "Конечно. Её пели наши матери."
+   },
+   {
+    "key": "letterhome/ru/letterhome_listen_4",
+    "text": "Путник, моё имя Амина."
+   },
+   {
+    "key": "letterhome/ru/letterhome_lookout_2",
+    "text": "Я всё ещё не во всём с тобой согласна."
+   },
+   {
+    "key": "letterhome/ru/letterhome_lookout_4",
+    "text": "И я тебя уважаю."
+   }
+  ]
+ },
+ {
+  "id": "lh_ru_yusuf",
+  "who": "Yusuf",
+  "lang": "ru",
+  "voice_id": "KrWwFGoOIldlVWe5U0rQ",
+  "voice_name": "Dmitry",
+  "lines": [
+   {
+    "key": "letterhome/ru/letterhome_close_2",
+    "text": "В нём только одно слово."
+   },
+   {
+    "key": "letterhome/ru/letterhome_close_4",
+    "text": "Прости."
+   },
+   {
+    "key": "letterhome/ru/letterhome_listen_1",
+    "text": "Ты помнишь эту песню?"
+   },
+   {
+    "key": "letterhome/ru/letterhome_listen_3",
+    "text": "Давай споём вместе!"
+   },
+   {
+    "key": "letterhome/ru/letterhome_listen_5",
+    "text": "А моё имя Юсуф."
+   },
+   {
+    "key": "letterhome/ru/letterhome_lookout_1",
+    "text": "Теперь это наш общий сад."
+   },
+   {
+    "key": "letterhome/ru/letterhome_lookout_3",
+    "text": "Знаю. Но я тебя уважаю."
+   }
+  ]
+ },
+ {
+  "id": "lh_tl_traveler",
+  "who": "Traveler",
+  "lang": "tl",
+  "voice_id": "WJ8ZBxQFnmgwTE3pOdUn",
+  "voice_name": "Mond",
+  "lines": [
+   {
+    "key": "letterhome/tl/letterhome_eagle_1",
+    "text": "Ito ba ang daan papunta sa nayon?"
+   },
+   {
+    "key": "letterhome/tl/letterhome_eagle_3",
+    "text": "Mahaba rin ang aking paglalakbay. May dala akong liham."
+   },
+   {
+    "key": "letterhome/tl/letterhome_gate_1",
+    "text": "Magandang gabi po! Maaari po ba akong pumasok?"
+   },
+   {
+    "key": "letterhome/tl/letterhome_gate_3",
+    "text": "Opo, pagod na pagod na ang kabayo ko."
+   },
+   {
+    "key": "letterhome/tl/letterhome_path_3",
+    "text": "Salamat po, Lola. Hindi po ninyo tinanong ang pangalan ko."
+   },
+   {
+    "key": "letterhome/tl/letterhome_heart_2",
+    "text": "Para po sa kapitbahay ninyo."
+   },
+   {
+    "key": "letterhome/tl/letterhome_heart_4",
+    "text": "Narito po ako bilang kaibigan."
+   },
+   {
+    "key": "letterhome/tl/letterhome_listen_6",
+    "text": "Ngayon, alam ko na po ang mga pangalan ninyo."
+   },
+   {
+    "key": "letterhome/tl/letterhome_lookout_5",
+    "text": "Paalam po! Kapayapaan sa inyong tahanan!"
+   }
+  ]
+ },
+ {
+  "id": "lh_tl_herder",
+  "who": "Herder",
+  "lang": "tl",
+  "voice_id": "LM7XkOObuu8QYx8eDSzw",
+  "voice_name": "Windson Co",
+  "lines": [
+   {
+    "key": "letterhome/tl/letterhome_eagle_2",
+    "text": "Oo. Mahaba ang daan."
+   },
+   {
+    "key": "letterhome/tl/letterhome_eagle_4",
+    "text": "Maligayang paglalakbay!"
+   }
+  ]
+ },
+ {
+  "id": "lh_tl_gatekeeper",
+  "who": "Gatekeeper",
+  "lang": "tl",
+  "voice_id": "WWjStfhmh4HIKlVxkeVK",
+  "voice_name": "Bea",
+  "lines": [
+   {
+    "key": "letterhome/tl/letterhome_gate_2",
+    "text": "Magandang gabi. Pagod na ba ang kabayo mo?"
+   },
+   {
+    "key": "letterhome/tl/letterhome_gate_4",
+    "text": "Itali mo ito rito. Tuloy ka!"
+   }
+  ]
+ },
+ {
+  "id": "lh_tl_amina",
+  "who": "Amina",
+  "lang": "tl",
+  "voice_id": "Jod6zH469kvE2qsQFKvp",
+  "voice_name": "Aling Loleng",
+  "lines": [
+   {
+    "key": "letterhome/tl/letterhome_path_1",
+    "text": "Halika, maupo ka sa tabi ng apoy."
+   },
+   {
+    "key": "letterhome/tl/letterhome_path_2",
+    "text": "Heto ang tinapay at asin."
+   },
+   {
+    "key": "letterhome/tl/letterhome_path_4",
+    "text": "Kumain ka muna. Saka na ang mga tanong."
+   },
+   {
+    "key": "letterhome/tl/letterhome_heart_1",
+    "text": "Para kanino ang liham?"
+   },
+   {
+    "key": "letterhome/tl/letterhome_heart_3",
+    "text": "Maraming taon na kaming hindi nag-uusap."
+   },
+   {
+    "key": "letterhome/tl/letterhome_heart_5",
+    "text": "Kung gayon, tutulungan kita."
+   },
+   {
+    "key": "letterhome/tl/letterhome_close_1",
+    "text": "Kapitbahay, may liham para sa iyo."
+   },
+   {
+    "key": "letterhome/tl/letterhome_close_3",
+    "text": "Anong salita?"
+   },
+   {
+    "key": "letterhome/tl/letterhome_close_5",
+    "text": "Patawarin mo rin ako."
+   },
+   {
+    "key": "letterhome/tl/letterhome_listen_2",
+    "text": "Oo naman. Inaawit iyon ng mga nanay natin."
+   },
+   {
+    "key": "letterhome/tl/letterhome_listen_4",
+    "text": "Manlalakbay, Amina ang pangalan ko."
+   },
+   {
+    "key": "letterhome/tl/letterhome_lookout_2",
+    "text": "Hindi pa rin ako sang-ayon sa iyo sa lahat ng bagay."
+   },
+   {
+    "key": "letterhome/tl/letterhome_lookout_4",
+    "text": "Iginagalang din kita."
+   }
+  ]
+ },
+ {
+  "id": "lh_tl_yusuf",
+  "who": "Yusuf",
+  "lang": "tl",
+  "voice_id": "iljmMN0zl5ceRGcDsC6h",
+  "voice_name": "Lolo Tanda",
+  "lines": [
+   {
+    "key": "letterhome/tl/letterhome_close_2",
+    "text": "Iisang salita lang ang nakasulat."
+   },
+   {
+    "key": "letterhome/tl/letterhome_close_4",
+    "text": "Patawad."
+   },
+   {
+    "key": "letterhome/tl/letterhome_listen_1",
+    "text": "Naaalala mo ba ang awit na ito?"
+   },
+   {
+    "key": "letterhome/tl/letterhome_listen_3",
+    "text": "Sabay tayong umawit!"
+   },
+   {
+    "key": "letterhome/tl/letterhome_listen_5",
+    "text": "At Yusuf naman ang pangalan ko."
+   },
+   {
+    "key": "letterhome/tl/letterhome_lookout_1",
+    "text": "Ngayon, hardin na nating lahat ito."
+   },
+   {
+    "key": "letterhome/tl/letterhome_lookout_3",
+    "text": "Alam ko. Pero iginagalang kita."
+   }
+  ]
+ },
+ {
+  "id": "lh_en_traveler",
+  "who": "Traveler",
+  "lang": "en",
+  "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "voice_name": "Liam",
+  "lines": [
+   {
+    "key": "letterhome/en/letterhome_eagle_1",
+    "text": "Is this the road to the village?"
+   },
+   {
+    "key": "letterhome/en/letterhome_eagle_3",
+    "text": "My journey is long too. I am carrying a letter."
+   },
+   {
+    "key": "letterhome/en/letterhome_gate_1",
+    "text": "Good evening! May I come in?"
+   },
+   {
+    "key": "letterhome/en/letterhome_gate_3",
+    "text": "Yes, my horse is very tired."
+   },
+   {
+    "key": "letterhome/en/letterhome_path_3",
+    "text": "Thank you, Grandmother. You did not ask my name."
+   },
+   {
+    "key": "letterhome/en/letterhome_heart_2",
+    "text": "For your neighbor."
+   },
+   {
+    "key": "letterhome/en/letterhome_heart_4",
+    "text": "I am here as a friend."
+   },
+   {
+    "key": "letterhome/en/letterhome_listen_6",
+    "text": "Now I know your names."
+   },
+   {
+    "key": "letterhome/en/letterhome_lookout_5",
+    "text": "Goodbye! Peace to your home."
+   }
+  ]
+ },
+ {
+  "id": "lh_en_herder",
+  "who": "Herder",
+  "lang": "en",
+  "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "voice_name": "Roger",
+  "lines": [
+   {
+    "key": "letterhome/en/letterhome_eagle_2",
+    "text": "Yes. It is a long road."
+   },
+   {
+    "key": "letterhome/en/letterhome_eagle_4",
+    "text": "Have a good journey!"
+   }
+  ]
+ },
+ {
+  "id": "lh_en_gatekeeper",
+  "who": "Gatekeeper",
+  "lang": "en",
+  "voice_id": "EXAVITQu4vr4xnSDxMaL",
+  "voice_name": "Sarah",
+  "lines": [
+   {
+    "key": "letterhome/en/letterhome_gate_2",
+    "text": "Good evening. Is your horse tired?"
+   },
+   {
+    "key": "letterhome/en/letterhome_gate_4",
+    "text": "Tie it here. Come in!"
+   }
+  ]
+ },
+ {
+  "id": "lh_en_amina",
+  "who": "Amina",
+  "lang": "en",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "voice_name": "Lily",
+  "lines": [
+   {
+    "key": "letterhome/en/letterhome_path_1",
+    "text": "Come, sit by the fire."
+   },
+   {
+    "key": "letterhome/en/letterhome_path_2",
+    "text": "Here is bread and salt."
+   },
+   {
+    "key": "letterhome/en/letterhome_path_4",
+    "text": "First eat. Questions come later."
+   },
+   {
+    "key": "letterhome/en/letterhome_heart_1",
+    "text": "Who is the letter for?"
+   },
+   {
+    "key": "letterhome/en/letterhome_heart_3",
+    "text": "We have not spoken for many years."
+   },
+   {
+    "key": "letterhome/en/letterhome_heart_5",
+    "text": "Then I will help you."
+   },
+   {
+    "key": "letterhome/en/letterhome_close_1",
+    "text": "Neighbor, there is a letter for you."
+   },
+   {
+    "key": "letterhome/en/letterhome_close_3",
+    "text": "What word is it?"
+   },
+   {
+    "key": "letterhome/en/letterhome_close_5",
+    "text": "Forgive me too."
+   },
+   {
+    "key": "letterhome/en/letterhome_listen_2",
+    "text": "Of course. Our mothers sang it."
+   },
+   {
+    "key": "letterhome/en/letterhome_listen_4",
+    "text": "Traveler, my name is Amina."
+   },
+   {
+    "key": "letterhome/en/letterhome_lookout_2",
+    "text": "I still don’t agree with you about everything."
+   },
+   {
+    "key": "letterhome/en/letterhome_lookout_4",
+    "text": "And I respect you."
+   }
+  ]
+ },
+ {
+  "id": "lh_en_yusuf",
+  "who": "Yusuf",
+  "lang": "en",
+  "voice_id": "pqHfZKP75CvOlQylNhV4",
+  "voice_name": "Bill",
+  "lines": [
+   {
+    "key": "letterhome/en/letterhome_close_2",
+    "text": "There is only one word in it."
+   },
+   {
+    "key": "letterhome/en/letterhome_close_4",
+    "text": "Sorry."
+   },
+   {
+    "key": "letterhome/en/letterhome_listen_1",
+    "text": "Do you remember this song?"
+   },
+   {
+    "key": "letterhome/en/letterhome_listen_3",
+    "text": "Let’s sing together!"
+   },
+   {
+    "key": "letterhome/en/letterhome_listen_5",
+    "text": "And my name is Yusuf."
+   },
+   {
+    "key": "letterhome/en/letterhome_lookout_1",
+    "text": "Now this is our shared garden."
+   },
+   {
+    "key": "letterhome/en/letterhome_lookout_3",
+    "text": "I know. But I respect you."
+   }
+  ]
+ }
+]

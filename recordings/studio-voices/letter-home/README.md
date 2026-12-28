@@ -1,6 +1,6 @@
 # The Letter Home: conversations
 
-Draft. Mason has not approved the wording yet, no native speaker has checked it, and nothing is recorded.
+Draft. Mason likes the conversations, but no native speaker has checked it. Recorded as drafts in `clips/letterhome`.
 
 ## 1. Eagle's eye
 
