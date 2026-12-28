@@ -52,7 +52,8 @@ disagree. Update the list in the same pull request as the job.
 
 | Job | Laptop | State |
 |---|---|---|
-| Dialogue takes for the VR palace (`claude/vr-dialogue-offline-takes`) | ThinkPad | in progress |
+| Dialogue takes and scenes for the VR palace (`recordings/`, all five languages) | ThinkPad | done |
+| Give the women of the VR world the voices in `recordings/voices.json` | ThinkPad | next, after the VR pull requests |
 | Next heavy job | ThinkBook | to be chosen by the owner |
 | Russian sentences, dictionary words and phrases | ThinkBook | done |
 
