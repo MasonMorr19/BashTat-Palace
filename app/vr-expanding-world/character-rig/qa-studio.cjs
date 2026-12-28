@@ -20,5 +20,24 @@ function check(name,v){assert.ok(v,name);checks.push(name);console.log('PASS',na
  await ev("CharacterStudio78.setPlaying(false);CharacterStudio78.selectClip('greet77');CharacterStudio78.seek(1.08);true");
  check('Switch actual man model',await ev("CharacterStudio78.switchModel('man')"));await until(()=>ev("CharacterStudio78.info.loaded&&CharacterStudio78.info.gender==='man'"));check('Man 22-joint / seven clip parity after switch',await ev("CharacterStudio78.info.joints.length===22&&CharacterStudio78.info.available.length===7&&CharacterStudio78.info.triangleCount>10000&&CharacterStudio78.info.overlay"));await ev("document.getElementById('showSkeleton').click();CharacterStudio78.camera(-18);CharacterStudio78.selectClip('cup_hold');CharacterStudio78.seek(.55);true");await until(()=>ev("CharacterStudio78.info.cupVisible&&CharacterStudio78.info.cupDistance<.12"));check('Original GLB tea cup follows true right-hand joint',true);
  check('Cup toggle hides prop without affecting pose',await ev("document.getElementById('showCup').click();!CharacterStudio78.info.cupVisible&&CharacterStudio78.info.mode==='cup_hold'"));await ev("document.getElementById('showCup').click();CharacterStudio78.selectClip('walk');CharacterStudio78.setPlaying(true);true");check('Cup hidden during other motion clips',await ev("!CharacterStudio78.info.cupVisible"));let tr=await ev("CharacterStudio78.info.transitions");await ev("CharacterStudio78.selectClip('idle');true");check('Playing crossfade transitions counted',await ev("CharacterStudio78.info.transitions>"+tr+"&&CharacterStudio78.info.mode==='idle'"));
- check("World return link points to existing app",await ev("document.querySelector('a.back').href==="+JSON.stringify(base)));check("No uncaught browser errors",errors.length===0);check("No missing required HTTP assets",http.filter(x=>!x.includes("favicon.ico")).length===0);console.log("ALL PASSED",checks.length);
+ check("World return link points to existing app",await ev("document.querySelector('a.back').href==="+JSON.stringify(base)));if(process.argv.includes('--offline')){
+ await ev("navigator.serviceWorker.register('../sw.js',{updateViaCache:'none'}).then(()=>true)");
+ await until(()=>ev("navigator.serviceWorker.controller!==null"),180000);
+ const saved=await ev("caches.open('memory-walks-public-v64-7').then(async c=>({count:(await c.keys()).length,ready:!!(await c.match('../__offline-ready-public-v64')),assets:(await Promise.all(['./','./index.html','./studio.css','./studio.js','../physical/characters/motion77/palace_man_motion77.glb','../physical/characters/motion77/palace_woman_motion77.glb','../physical/world-props/tea_cup.glb','../aframe.min.js'].map(p=>c.match(p)))).every(Boolean)}))");
+ check('Original full public cache complete plus studio assets',saved.ready&&saved.assets&&saved.count>1000);console.log('CACHED',saved.count);
+ await call('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
+ await call('Page.navigate',{url:base+'character-studio/'});
+ await until(()=>ev("window.CharacterStudio78?.info.loaded&&CharacterStudio78.info.cupReady&&document.querySelector('a-scene').hasLoaded"));
+ check('Actual offline woman model opens',await ev("CharacterStudio78.info.gender==='woman'&&CharacterStudio78.info.joints.length===22&&CharacterStudio78.info.available.length===7"));
+ check('Offline male model switch',await ev("CharacterStudio78.switchModel('man')"));await until(()=>ev("CharacterStudio78.info.loaded&&CharacterStudio78.info.gender==='man'"));
+ check('Actual offline seven clips and 22 joints',await ev("CharacterStudio78.info.joints.length===22&&CharacterStudio78.info.available.length===7"));
+ await ev("CharacterStudio78.selectClip('cup_hold');true");await until(()=>ev("CharacterStudio78.info.cupVisible&&CharacterStudio78.info.cupDistance<.12"));
+ check('Offline tea cup attachment',true);
+ await call('Page.navigate',{url:base});
+ await until(()=>ev("window.PALACE_ROOMS&&window.DistrictAtlas&&document.querySelector('a-scene')?.hasLoaded"),90000);
+ check('Original public world actually reopens offline',await ev("document.querySelector('a-scene').hasLoaded&&!!window.DistrictAtlas&&PALACE_ROOMS.reduce((n,d)=>n+(d.rooms?.length||0),0)>=112"));
+ console.log('ORIGINAL ROOMS',await ev("PALACE_ROOMS.reduce((n,d)=>n+(d.rooms?.length||0),0)"));
+ await call('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
+ }
+ check("No uncaught browser errors",errors.length===0);check("No missing required HTTP assets",http.filter(x=>!x.includes("favicon.ico")).length===0);console.log("ALL PASSED",checks.length);
  }catch(e){console.error(e);console.log("ERRORS",errors,"HTTP",http);process.exitCode=1}finally{if(ws?.readyState===1){try{await call("Browser.close")}catch{}ws.close()}child.kill();server.close()}})();
