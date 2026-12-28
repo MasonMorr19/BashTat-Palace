@@ -1,0 +1,47 @@
+# Studio voices: bilingual speech, like a city bus
+
+For Dot, at Mason's request, 28 December 2026. **Work in progress:** 111 clips are here and 207 are still being cut and checked (see `still_coming` in `manifest.json`).
+
+## The idea
+
+Everyone in the world speaks the local language first. Then the same person says it in English, at 45% of the volume. This holds for the bus, residents, venue staff, guides, the five debates and Peace Commons.
+
+- **Narrator:** the voice of Mason's language tutor (ElevenLabs voice "Lauren"). It asks the question in a debate, models your line, tells the ending, reads the room stories and gives the English bus guide.
+- **Characters:** one ElevenLabs voice each, women for women and men for men. Residents keep their cast slot (`man`, `woman_a` to `woman_d`), so local and English voices match.
+- **Existing local recordings are not changed.** English is added after them.
+- **English on/off** is a checkbox, plus a row in the debate menu for VR and the controller.
+- **Quizzes and recall stay in the local language,** so English never gives away an answer.
+
+## What is where
+
+| Path | What |
+|---|---|
+| `clips/tour` | Bus guide. `-local` is Bashkort, Tatar or Tagalog; the other is English |
+| `clips/narrator` | Tutor lines for the debates and Peace Commons |
+| `clips/cast` | English for each debate and Peace Commons line. The file name is the existing line ID |
+| `clips/people`, `clips/word`, `clips/story` | Residents, word meanings, room stories (as they are finished) |
+| `manifest.json` | Text, voice, model, license, check and SHA-256 for every clip |
+| `letter-home/` | Draft conversations for the next walk, five languages |
+| `tools/studio-voices.js` | Small module that finds the right English clip |
+| `tools/integrate.cjs` | Every code change, as exact text replacements against V80 |
+| `tools/bus_local.json` | Draft bus announcements |
+
+## How it is wired
+
+A private copy, **V80A Studio Voices** (port 8703), has it built in. V80 is untouched. V80A is a working example for you, not a rival to V81: take the parts you want. `integrate.cjs` reads V80, checks that each piece of code appears exactly once, and writes to V80A. It needs the full clip set and stops if V80 has changed.
+
+## Tested
+
+- All five debates played in Chrome: right speaker, local line then English at 45%, tutor question, model line and ending.
+- English clips were transcribed again after cutting and compared with their text.
+
+## Not tested, not approved
+
+- Bus, residents, Peace Commons and stories in the running game.
+- Quest headset and PS4 controller. Only Mason can do that.
+- **Every local-language bus announcement and every Letter Home line is a draft by Claude.** A native speaker has to check them.
+- Seven Peace Commons lines still have no approved local wording, so they play in English only.
+
+## Rights
+
+No Common Voice clips and no recording or copy of Mason's own voice are here. Bashkort and Tatar announcements use MMS voices (CC BY-NC 4.0: study use, not commercial). English clips were made with ElevenLabs.

@@ -1,0 +1,392 @@
+{
+ "schema": "letter-home-dialogue/1",
+ "status": "Draft by Claude. Mason has not approved the wording; native review pending; nothing recorded.",
+ "rooms": [
+  {
+   "room": "eagle",
+   "title": "Eagle's eye",
+   "words": "road, journey",
+   "scene": "A herder meets the traveler on a high hill.",
+   "lines": [
+    {
+     "id": "letterhome_eagle_1",
+     "speaker": "Traveler",
+     "english": "Is this the road to the village?",
+     "ba": "Был юл ауылға барамы?",
+     "tt": "Бу юл авылга барамы?",
+     "tr": "Bu yol köye gider mi?",
+     "ru": "Эта дорога ведёт в деревню?",
+     "tl": "Ito ba ang daan papunta sa nayon?"
+    },
+    {
+     "id": "letterhome_eagle_2",
+     "speaker": "Herder",
+     "english": "Yes. It is a long road.",
+     "ba": "Эйе. Юл оҙон.",
+     "tt": "Әйе. Юл озын.",
+     "tr": "Evet. Uzun bir yol.",
+     "ru": "Да. Дорога длинная.",
+     "tl": "Oo. Mahaba ang daan."
+    },
+    {
+     "id": "letterhome_eagle_3",
+     "speaker": "Traveler",
+     "english": "My journey is long too. I am carrying a letter.",
+     "ba": "Минең сәйәхәтем дә оҙон. Мин хат алып барам.",
+     "tt": "Минем сәяхәтем дә озын. Мин хат алып барам.",
+     "tr": "Benim seyahatim de uzun. Bir mektup götürüyorum.",
+     "ru": "Моё путешествие тоже долгое. Я везу письмо.",
+     "tl": "Mahaba rin ang aking paglalakbay. May dala akong liham."
+    },
+    {
+     "id": "letterhome_eagle_4",
+     "speaker": "Herder",
+     "english": "Have a good journey!",
+     "ba": "Хәйерле юл!",
+     "tt": "Хәерле юл!",
+     "tr": "İyi yolculuklar!",
+     "ru": "Счастливого пути!",
+     "tl": "Maligayang paglalakbay!"
+    }
+   ]
+  },
+  {
+   "room": "gate",
+   "title": "The gate",
+   "words": "horse, evening",
+   "scene": "The gatekeeper does not know the traveler's name yet.",
+   "lines": [
+    {
+     "id": "letterhome_gate_1",
+     "speaker": "Traveler",
+     "english": "Good evening! May I come in?",
+     "ba": "Хәйерле кис! Инергә мөмкинме?",
+     "tt": "Хәерле кич! Керергә мөмкинме?",
+     "tr": "İyi akşamlar! Girebilir miyim?",
+     "ru": "Добрый вечер! Можно войти?",
+     "tl": "Magandang gabi po! Maaari po ba akong pumasok?"
+    },
+    {
+     "id": "letterhome_gate_2",
+     "speaker": "Gatekeeper",
+     "english": "Good evening. Is your horse tired?",
+     "ba": "Хәйерле кис. Атығыҙ арығанмы?",
+     "tt": "Хәерле кич. Атыгыз арыганмы?",
+     "tr": "İyi akşamlar. Atınız yorgun mu?",
+     "ru": "Добрый вечер. Ваша лошадь устала?",
+     "tl": "Magandang gabi. Pagod na ba ang kabayo mo?"
+    },
+    {
+     "id": "letterhome_gate_3",
+     "speaker": "Traveler",
+     "english": "Yes, my horse is very tired.",
+     "ba": "Эйе, атым бик арыған.",
+     "tt": "Әйе, атым бик арыган.",
+     "tr": "Evet, atım çok yorgun.",
+     "ru": "Да, моя лошадь очень устала.",
+     "tl": "Opo, pagod na pagod na ang kabayo ko."
+    },
+    {
+     "id": "letterhome_gate_4",
+     "speaker": "Gatekeeper",
+     "english": "Tie it here. Come in!",
+     "ba": "Уны бында бәйләгеҙ. Инегеҙ!",
+     "tt": "Аны монда бәйләгез. Керегез!",
+     "tr": "Onu buraya bağlayın. Buyurun, girin!",
+     "ru": "Привяжите её здесь. Входите!",
+     "tl": "Itali mo ito rito. Tuloy ka!"
+    }
+   ]
+  },
+  {
+   "room": "path",
+   "title": "The path",
+   "words": "fire, salt",
+   "scene": "The old woman gives bread and salt before she asks anything.",
+   "lines": [
+    {
+     "id": "letterhome_path_1",
+     "speaker": "Amina",
+     "english": "Come, sit by the fire.",
+     "ba": "Килегеҙ, ут янына ултырығыҙ.",
+     "tt": "Килегез, ут янына утырыгыз.",
+     "tr": "Gelin, ateşin yanına oturun.",
+     "ru": "Идите сюда, садитесь у огня.",
+     "tl": "Halika, maupo ka sa tabi ng apoy."
+    },
+    {
+     "id": "letterhome_path_2",
+     "speaker": "Amina",
+     "english": "Here is bread and salt.",
+     "ba": "Бына икмәк менән тоҙ.",
+     "tt": "Менә икмәк белән тоз.",
+     "tr": "İşte ekmek ve tuz.",
+     "ru": "Вот хлеб и соль.",
+     "tl": "Heto ang tinapay at asin."
+    },
+    {
+     "id": "letterhome_path_3",
+     "speaker": "Traveler",
+     "english": "Thank you, Grandmother. You did not ask my name.",
+     "ba": "Рәхмәт, өләсәй. Һеҙ исемемде һораманығыҙ.",
+     "tt": "Рәхмәт, әби. Сез исемемне сорамадыгыз.",
+     "tr": "Teşekkür ederim, nine. Adımı sormadınız.",
+     "ru": "Спасибо, бабушка. Вы не спросили моё имя.",
+     "tl": "Salamat po, Lola. Hindi po ninyo tinanong ang pangalan ko."
+    },
+    {
+     "id": "letterhome_path_4",
+     "speaker": "Amina",
+     "english": "First eat. Questions come later.",
+     "ba": "Башта ашағыҙ. Һорауҙар һуңынан.",
+     "tt": "Башта ашагыз. Сораулар соңыннан.",
+     "tr": "Önce yiyin. Sorular sonra.",
+     "ru": "Сначала поешьте. Вопросы потом.",
+     "tl": "Kumain ka muna. Saka na ang mga tanong."
+    }
+   ]
+  },
+  {
+   "room": "heart",
+   "title": "The heart",
+   "words": "friend, help",
+   "scene": "The two families stopped speaking years ago.",
+   "lines": [
+    {
+     "id": "letterhome_heart_1",
+     "speaker": "Amina",
+     "english": "Who is the letter for?",
+     "ba": "Хат кемгә?",
+     "tt": "Хат кемгә?",
+     "tr": "Mektup kime?",
+     "ru": "Кому письмо?",
+     "tl": "Para kanino ang liham?"
+    },
+    {
+     "id": "letterhome_heart_2",
+     "speaker": "Traveler",
+     "english": "For your neighbor.",
+     "ba": "Күршегеҙгә.",
+     "tt": "Күршегезгә.",
+     "tr": "Komşunuza.",
+     "ru": "Вашему соседу.",
+     "tl": "Para po sa kapitbahay ninyo."
+    },
+    {
+     "id": "letterhome_heart_3",
+     "speaker": "Amina",
+     "english": "We have not spoken for many years.",
+     "ba": "Беҙ күп йылдар һөйләшмәйбеҙ.",
+     "tt": "Без күп еллар сөйләшмибез.",
+     "tr": "Yıllardır konuşmuyoruz.",
+     "ru": "Мы не разговариваем уже много лет.",
+     "tl": "Maraming taon na kaming hindi nag-uusap."
+    },
+    {
+     "id": "letterhome_heart_4",
+     "speaker": "Traveler",
+     "english": "I am here as a friend.",
+     "ba": "Мин бында дуҫ булараҡ килдем.",
+     "tt": "Мин монда дус буларак килдем.",
+     "tr": "Buraya arkadaş olarak geldim.",
+     "ru": "Я здесь как друг.",
+     "tl": "Narito po ako bilang kaibigan."
+    },
+    {
+     "id": "letterhome_heart_5",
+     "speaker": "Amina",
+     "english": "Then I will help you.",
+     "ba": "Улайһа, мин һеҙгә ярҙам итәм.",
+     "tt": "Алайса, мин сезгә ярдәм итәм.",
+     "tr": "O zaman size yardım edeceğim.",
+     "ru": "Тогда я вам помогу.",
+     "tl": "Kung gayon, tutulungan kita."
+    }
+   ]
+  },
+  {
+   "room": "close",
+   "title": "Close up",
+   "words": "letter, word",
+   "scene": "The neighbor opens the letter. It holds one word.",
+   "lines": [
+    {
+     "id": "letterhome_close_1",
+     "speaker": "Amina",
+     "english": "Neighbor, there is a letter for you.",
+     "ba": "Күрше, һеҙгә хат бар.",
+     "tt": "Күрше, сезгә хат бар.",
+     "tr": "Komşu, size bir mektup var.",
+     "ru": "Сосед, вам письмо.",
+     "tl": "Kapitbahay, may liham para sa iyo."
+    },
+    {
+     "id": "letterhome_close_2",
+     "speaker": "Yusuf",
+     "english": "There is only one word in it.",
+     "ba": "Унда бер генә һүҙ бар.",
+     "tt": "Анда бер генә сүз бар.",
+     "tr": "İçinde tek bir söz var.",
+     "ru": "В нём только одно слово.",
+     "tl": "Iisang salita lang ang nakasulat."
+    },
+    {
+     "id": "letterhome_close_3",
+     "speaker": "Amina",
+     "english": "What word is it?",
+     "ba": "Ниндәй һүҙ?",
+     "tt": "Нинди сүз?",
+     "tr": "Hangi söz?",
+     "ru": "Какое слово?",
+     "tl": "Anong salita?"
+    },
+    {
+     "id": "letterhome_close_4",
+     "speaker": "Yusuf",
+     "english": "“Sorry.”",
+     "ba": "«Кисер».",
+     "tt": "«Кичер».",
+     "tr": "“Affet.”",
+     "ru": "«Прости».",
+     "tl": "“Patawad.”"
+    },
+    {
+     "id": "letterhome_close_5",
+     "speaker": "Amina",
+     "english": "Forgive me too.",
+     "ba": "Һин дә мине кисер.",
+     "tt": "Син дә мине кичер.",
+     "tr": "Sen de beni affet.",
+     "ru": "И ты меня прости.",
+     "tl": "Patawarin mo rin ako."
+    }
+   ]
+  },
+  {
+   "room": "listen",
+   "title": "Listen",
+   "words": "song, name",
+   "scene": "Both families know the old song.",
+   "lines": [
+    {
+     "id": "letterhome_listen_1",
+     "speaker": "Yusuf",
+     "english": "Do you remember this song?",
+     "ba": "Был йырҙы хәтерләйһеңме?",
+     "tt": "Бу җырны хәтерлисеңме?",
+     "tr": "Bu şarkıyı hatırlıyor musun?",
+     "ru": "Ты помнишь эту песню?",
+     "tl": "Naaalala mo ba ang awit na ito?"
+    },
+    {
+     "id": "letterhome_listen_2",
+     "speaker": "Amina",
+     "english": "Of course. Our mothers sang it.",
+     "ba": "Әлбиттә. Уны әсәйҙәребеҙ йырлай ине.",
+     "tt": "Әлбәттә. Аны әниләребез җырлый иде.",
+     "tr": "Elbette. Onu annelerimiz söylerdi.",
+     "ru": "Конечно. Её пели наши матери.",
+     "tl": "Oo naman. Inaawit iyon ng mga nanay natin."
+    },
+    {
+     "id": "letterhome_listen_3",
+     "speaker": "Yusuf",
+     "english": "Let’s sing together!",
+     "ba": "Әйҙә бергә йырлайыҡ!",
+     "tt": "Әйдә бергә җырлыйк!",
+     "tr": "Haydi, birlikte söyleyelim!",
+     "ru": "Давай споём вместе!",
+     "tl": "Sabay tayong umawit!"
+    },
+    {
+     "id": "letterhome_listen_4",
+     "speaker": "Amina",
+     "english": "Traveler, my name is Amina.",
+     "ba": "Юлсы, минең исемем Әминә.",
+     "tt": "Юлчы, минем исемем Әминә.",
+     "tr": "Yolcu, benim adım Emine.",
+     "ru": "Путник, моё имя Амина.",
+     "tl": "Manlalakbay, Amina ang pangalan ko."
+    },
+    {
+     "id": "letterhome_listen_5",
+     "speaker": "Yusuf",
+     "english": "And my name is Yusuf.",
+     "ba": "Ә минең исемем Йософ.",
+     "tt": "Ә минем исемем Йосыф.",
+     "tr": "Benim adım da Yusuf.",
+     "ru": "А моё имя Юсуф.",
+     "tl": "At Yusuf naman ang pangalan ko."
+    },
+    {
+     "id": "letterhome_listen_6",
+     "speaker": "Traveler",
+     "english": "Now I know your names.",
+     "ba": "Хәҙер мин һеҙҙең исемдәрегеҙҙе беләм.",
+     "tt": "Хәзер мин сезнең исемнәрегезне беләм.",
+     "tr": "Artık adlarınızı biliyorum.",
+     "ru": "Теперь я знаю ваши имена.",
+     "tl": "Ngayon, alam ko na po ang mga pangalan ninyo."
+    }
+   ]
+  },
+  {
+   "room": "lookout",
+   "title": "The lookout",
+   "words": "garden, respect",
+   "scene": "In the morning they work side by side.",
+   "lines": [
+    {
+     "id": "letterhome_lookout_1",
+     "speaker": "Yusuf",
+     "english": "Now this is our shared garden.",
+     "ba": "Хәҙер был беҙҙең уртаҡ баҡса.",
+     "tt": "Хәзер бу безнең уртак бакча.",
+     "tr": "Artık burası ortak bahçemiz.",
+     "ru": "Теперь это наш общий сад.",
+     "tl": "Ngayon, hardin na nating lahat ito."
+    },
+    {
+     "id": "letterhome_lookout_2",
+     "speaker": "Amina",
+     "english": "I still don’t agree with you about everything.",
+     "ba": "Мин һинең менән һәр нәмәлә килешмәйем әле.",
+     "tt": "Мин синең белән һәр нәрсәдә килешмим әле.",
+     "tr": "Hâlâ her konuda seninle aynı fikirde değilim.",
+     "ru": "Я всё ещё не во всём с тобой согласна.",
+     "tl": "Hindi pa rin ako sang-ayon sa iyo sa lahat ng bagay."
+    },
+    {
+     "id": "letterhome_lookout_3",
+     "speaker": "Yusuf",
+     "english": "I know. But I respect you.",
+     "ba": "Беләм. Әммә мин һине хөрмәт итәм.",
+     "tt": "Беләм. Әмма мин сине хөрмәт итәм.",
+     "tr": "Biliyorum. Ama sana saygı duyuyorum.",
+     "ru": "Знаю. Но я тебя уважаю.",
+     "tl": "Alam ko. Pero iginagalang kita."
+    },
+    {
+     "id": "letterhome_lookout_4",
+     "speaker": "Amina",
+     "english": "And I respect you.",
+     "ba": "Мин дә һине хөрмәт итәм.",
+     "tt": "Мин дә сине хөрмәт итәм.",
+     "tr": "Ben de sana saygı duyuyorum.",
+     "ru": "И я тебя уважаю.",
+     "tl": "Iginagalang din kita."
+    },
+    {
+     "id": "letterhome_lookout_5",
+     "speaker": "Traveler",
+     "english": "Goodbye! Peace to your home.",
+     "ba": "Һау булығыҙ! Өйөгөҙгә тыныслыҡ!",
+     "tt": "Сау булыгыз! Өегезгә тынычлык!",
+     "tr": "Hoşça kalın! Evinizde huzur olsun!",
+     "ru": "До свидания! Мира вашему дому!",
+     "tl": "Paalam po! Kapayapaan sa inyong tahanan!"
+    }
+   ]
+  }
+ ]
+}
