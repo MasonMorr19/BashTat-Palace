@@ -6,7 +6,8 @@
 Lines come only from the manifest (our own writing). Takes go to recordings/dialogue/offline/<lang>/<filename>,
 mono 24 kHz 16-bit WAV with 0.3 s of silence at each end. Later voices sit beside them in
 recordings/dialogue/elevenlabs/<lang>/ and recordings/dialogue/own/<lang>/ with the same filenames;
-each manifest entry's "voice" says which one the game should play. No internet: the voices load from the cache.
+each manifest entry's "voice" says which one the game should play. An entry may carry "say" (a spelling this voice
+reads better) and "seed" (another try), both chosen by ear or by a speech recogniser. No internet: the voices load from the cache.
 """
 import json
 import datetime
@@ -21,7 +22,7 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/tatar_voice"), str(ROOT / "tools/bashkir_voice"),
-                str(ROOT / "tools/turkish_voice")]
+                str(ROOT / "tools/turkish_voice"), str(ROOT / "tools/russian_voice")]
 MODELS = {"tt": "facebook/mms-tts-tat", "ba": "facebook/mms-tts-bak", "ru": "facebook/mms-tts-rus",
           "tr": "facebook/mms-tts-tur", "tl": "facebook/mms-tts-tgl"}
 PACE = {1: 1.0, 2: 0.94, 3: 1.06}  # a little difference in pace between the three takes of a line
@@ -37,6 +38,9 @@ def prepare(lang, text, vocab):
     if lang == "tr":
         import make_audio_tr as tr
         return tr.speakable(tr.crisp(text), vocab)
+    if lang == "ru":  # this voice has no ё and expects е: "ещё" would otherwise be cut to "ещ"
+        import make_audio_rus as ru
+        return ru.speakable(ru.crisp(text), vocab)
     said = text.lower()
     return " ".join("".join(c if c in vocab else " " for c in said).split())
 
@@ -60,8 +64,8 @@ def main():
             voices.clear()
             voices[mid] = (AutoTokenizer.from_pretrained(mid), VitsModel.from_pretrained(mid).eval())
         tok, model = voices[mid]
-        said = prepare(x["lang"], x["line"], set(tok.get_vocab()))
-        torch.manual_seed(x["take"])
+        said = prepare(x["lang"], x.get("say", x["line"]), set(tok.get_vocab()))
+        torch.manual_seed(x.get("seed", x["take"]))
         model.speaking_rate = PACE.get(x["take"], 1.0)
         with torch.inference_mode():
             w = model(**tok(said, return_tensors="pt")).waveform[0].numpy()

@@ -24,5 +24,7 @@ Each manifest entry gains: status (missing, recorded, reviewed), voice (offline:
 
 ## Order
 1. Session 1: Tatar tour-bus scene (12 kit takes) plus 3 new memory-stop lines. See session-01-script.md and session-01-manifest.json; run record_dialogue.bat.
-2. Session 2: the same scene in Bashkort.
-3. Then culture, tea, shop and practice intents; then Tagalog, Turkish and Russian.
+2. Session 2: the same scene in Bashkort (12 kit takes plus 3 new memory-stop lines). See session-02-script.md.
+3. Session 3: culture, practice, tea and shop in Bashkort and Tatar. Sessions 4, 5 and 6: all kit lines in Tagalog, Turkish and Russian.
+
+Offline takes for all six sessions (126) were made on 2026-12-27: `python tools/record_dialogue.py recordings/session-0N-manifest.json` makes the missing ones. Offline speech recognisers read them back; no native speaker has checked them yet.

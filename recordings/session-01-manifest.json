@@ -18,11 +18,12 @@
       "next_state": "choices",
       "direction": "Warm and welcoming, conversational",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "исәнмесез рәхим итегез"
     },
     {
       "id": "tt_guide_welcome_2",
@@ -39,11 +40,12 @@
       "next_state": "choices",
       "direction": "Warm and welcoming, conversational",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "хәерле кμн рәхим итегез"
     },
     {
       "id": "tt_guide_welcome_3",
@@ -60,11 +62,12 @@
       "next_state": "choices",
       "direction": "Warm and welcoming, conversational",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "исәнмесез түрдән узыгыз"
     },
     {
       "id": "tt_driver_board_1",
@@ -81,11 +84,12 @@
       "next_state": "seated",
       "direction": "Calm, professional driver",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "автобуска рәхим итегез утырыгыз"
     },
     {
       "id": "tt_driver_board_2",
@@ -102,11 +106,12 @@
       "next_state": "seated",
       "direction": "Calm, professional driver",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "әйдәгез автобуска утырыгыз"
     },
     {
       "id": "tt_driver_board_3",
@@ -123,11 +128,12 @@
       "next_state": "seated",
       "direction": "Calm, professional driver",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "зинћар утырыгыз юлга чыгабыз"
     },
     {
       "id": "tt_driver_next_stop_1",
@@ -144,11 +150,12 @@
       "next_state": "at_stop",
       "direction": "Clear announcement, relaxed",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "без киләсе тукталышка якынлашабыз"
     },
     {
       "id": "tt_driver_next_stop_2",
@@ -165,11 +172,12 @@
       "next_state": "at_stop",
       "direction": "Clear announcement, relaxed",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "тиздән киләсе тукталышка килеп ђитәбез"
     },
     {
       "id": "tt_driver_next_stop_3",
@@ -186,11 +194,12 @@
       "next_state": "at_stop",
       "direction": "Clear announcement, relaxed",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "киләсе тукталышка аз гына калды"
     },
     {
       "id": "tt_guide_memory_stop_1",
@@ -208,11 +217,12 @@
       "direction": "Quiet and unhurried, as if pointing at something; a small pause before the last sentence",
       "review": "New draft 2026-12-27: needs a native Tatar check before it is used",
       "new": true,
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "бу беренче тукталыш сүзне шушы урында күз алдына китерегез"
     },
     {
       "id": "tt_guide_memory_stop_2",
@@ -230,11 +240,12 @@
       "direction": "Quiet and unhurried, as if pointing at something; a small pause before the last sentence",
       "review": "New draft 2026-12-27: needs a native Tatar check before it is used",
       "new": true,
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "тукталыгыз әле бу урында бер сүз яшеренгән"
     },
     {
       "id": "tt_guide_memory_stop_3",
@@ -252,11 +263,12 @@
       "direction": "Quiet and unhurried, as if pointing at something; a small pause before the last sentence",
       "review": "New draft 2026-12-27: needs a native Tatar check before it is used",
       "new": true,
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "карагыз рәсем хәрәкәт итә сүзне аныњ белән бәйләгез"
     },
     {
       "id": "tt_guide_farewell_1",
@@ -273,11 +285,12 @@
       "next_state": "closed",
       "direction": "Warm farewell",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "сау булыгыз тагын килегез"
     },
     {
       "id": "tt_guide_farewell_2",
@@ -294,11 +307,12 @@
       "next_state": "closed",
       "direction": "Warm farewell",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "хушыгыз тагын очрашырбыз"
     },
     {
       "id": "tt_guide_farewell_3",
@@ -315,11 +329,12 @@
       "next_state": "closed",
       "direction": "Warm farewell",
       "review": "Draft: confirm natural wording and pronunciation before recording",
-      "status": "missing",
-      "voice": null,
-      "recorded_on": null,
+      "status": "recorded",
+      "voice": "offline:mms-tts-tat",
+      "recorded_on": "2026-12-27",
       "listen_score": null,
-      "reviewer": null
+      "reviewer": null,
+      "said": "күрешкәнгә кадәр"
     }
   ]
 }
