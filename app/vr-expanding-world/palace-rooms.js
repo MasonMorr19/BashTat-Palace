@@ -82,7 +82,7 @@ window.PalaceRooms=(()=>{
   box(0,2.9,-6.25,5.8,5.8,.35,c.trim);box(0,2.9,-6.02,5.3,5.3,.1,'#e3d1ad');box(0,.17,-5.8,6.3,.34,1.2,c.stone);
   make('a-plane',{position:'0 2.9 -5.94',width:5.05,height:5.05,material:'shader:flat;side:double;src:url(palace-rooms/'+d.language+'-'+d.station+'-'+r.zoom+'.jpg)',class:'interactable'}).addEventListener('click',()=>go(1));
   recall=panel(-3.7,1.9,-3.5,2.8,1.4,'Recall words',[],reveal,31);
-  words().forEach((w,i)=>{const side=i%2?.72:-.72,turn=31*Math.PI/180,b=panel(-3.7+side*Math.cos(turn),3+Math.floor(i/2)*.74,-3.5-side*Math.sin(turn),1.36,.68,w.word,['Select to hear'],async()=>{b.draw(w.word,['Speaking…']);const ok=await SpeechShelf.playWords([w],lang);if(b.e.isConnected)b.draw(w.word,[ok?'Select to hear again':'Select to hear'])},31,true)});
+  words().forEach((w,i)=>{const side=i%2?.72:-.72,turn=31*Math.PI/180,real=SpeechShelf.exact(lang,w.word)?.real,hint=real?'Real speaker':'Select to hear',b=panel(-3.7+side*Math.cos(turn),3+Math.floor(i/2)*.74,-3.5-side*Math.sin(turn),1.36,.68,w.word,[hint],async()=>{b.draw(w.word,['Speaking…']);const ok=await SpeechShelf.playWords([w],lang);if(b.e.isConnected)b.draw(w.word,[real?hint:ok?'Select to hear again':hint])},31,true)});
   if(d.layers){panel(3.7,4.45,-3.5,3.4,1.7,d.title,lines(r.scene,40),null,-31);panel(-4.7,1.75,-.2,2.2,1.1,layerName(),[words().length+' words here','Select for the next layer'],nextLayer,62)}
  }
  function scenicWalk(){
@@ -170,6 +170,8 @@ window.PalaceRooms=(()=>{
   $('roomsWords').textContent=!shown.length?'A quiet walk without words.':revealed?shown.map(w=>w.word+' = '+w.gloss).join(' · '):shown.map(w=>w.word).join(' · ');
   $('roomsStatus').textContent=(active?'':'Select Enter room. ')+studied.size+' of '+places.filter(x=>x.language!=='explore').length*7+' learning rooms revealed.';
   $('roomsSound').textContent=NatureSound.on?'Stop nature sounds':'Nature sounds';$('roomsEnter').textContent=active?'Return to city':'Enter room';$('roomsReveal').textContent=revealed?'Hide words':'Reveal words';$('roomsReveal').disabled=$('roomsHear').disabled=!active||!shown.length;$('roomsLayer').hidden=!d.layers;$('roomsLayer').textContent=d.layers?layerName():'';$('roomsPrev').disabled=$('roomsNext').disabled=$('roomsSound').disabled=!active;
+  // Real speakers are credited where they are heard, with a link to the recording.
+  $('roomsCredit').replaceChildren(...shown.map(w=>SpeechShelf.exact(LANG[d.language],w.word)).filter(c=>c?.real).flatMap(c=>{const a=document.createElement('a');a.href=c.source;a.target='_blank';a.rel='noopener';a.textContent=c.word+' · '+c.voice+', Wikimedia Commons (trimmed, volume evened)';return [a,document.createElement('br')]}));
   [...$('roomsSteps').children].forEach((b,i)=>{b.textContent=(i+1)+(studied.has(d.station+'-'+d.rooms[i].zoom)?' ✓':'');b.title=stageNameOf(i);b.setAttribute('aria-label',stageNameOf(i));b.setAttribute('aria-current',i===stage?'step':'false')});
  }
  for(const [language,label] of Object.entries(GROUP)){const g=document.createElement('optgroup');g.label=label;places.forEach((d,i)=>{if(d.language===language){const o=document.createElement('option');o.value=i;o.textContent=d.title;g.append(o)}});$('roomsPlace').append(g)}

@@ -63,6 +63,20 @@ class VrPublicSpeech(unittest.TestCase):
             self.assertLessEqual(len(room["words"]), 6)  # the wall has six places
         self.assertEqual(words[-1]["word"], "тыныслыҡ")
 
+    def test_real_speakers_are_credited_and_come_first(self):
+        import build_vr_real_speech as real
+        real.check()
+        read = lambda name: (speech.VR / name).read_text(encoding="utf-8")  # noqa: E731
+        page = read("index.html")
+        order = [page.index(f'src="{n}"') for n in ("pronunciation-data.js", "real-speech.js", "public-speech.js")]
+        self.assertEqual(order, sorted(order))
+        self.assertIn("REAL_SPEECH", read("sw.js"))
+        self.assertIn('id="roomsCredit"', page)
+        readme = read("README.md")
+        for e in real.sources():
+            self.assertIn(e["speaker"], readme)
+            self.assertIn(e["word"], readme)
+
     def test_no_common_voice_clip_is_published(self):
         # Common Voice does not allow its recordings to be shared again.
         self.assertEqual([str(p) for p in speech.VR.rglob("word_[0-9]*.mp3")], [])
