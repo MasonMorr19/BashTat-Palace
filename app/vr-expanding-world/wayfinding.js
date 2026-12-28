@@ -4,6 +4,7 @@ window.Wayfinding=(()=>{
  const controlIds=new Set(['recallPanel','nextPanel','walkPanel','soundPanel','cityPanel','teleportNext','musicPanel','localPlaylistPanel','qualityPanel','lightPanel','scenicPanel','weatherPanel','floorDownPanel','floorUpPanel']);
  const pages=[
  {name:"World atlas",items:[["Next district","@atlasNext"],["Travel district","@atlasGo"],["Sun on / off","@sunToggle"],["Advance time","@sunStep"],["Talk to guide","@dialogueWelcome"],["Next dialogue","@dialogueNext"]]},
+ {name:"Palace rooms",items:[["Bashkort rooms","@room:station_ufa_1"],["Kazan rooms","@room:st_kul_sharif"],["Ufa evening walk","@room:ufa-evening"],["Kazan courtyard","@room:kazan-courtyard"],["Bosphorus terrace","@room:istanbul-waterfront"],["Pasig garden","@room:pasig-garden"]]},
  {name:"Tour bus",items:[["Visit bus","@tourVisit"],["Board / seat","@tourBoard"],["Next / pause","@tourNext"],["Motion mode","@tourMode"],["Guide audio","@tourGuide"],["Get off safely","@tourExit"]]},
   {name:'Walk / learn',items:[['Recall words','recallPanel'],['Next stop','nextPanel'],['Teleport next','teleportNext'],['Walk speed','walkPanel'],['Raise eye','floorUpPanel'],['Lower eye','floorDownPanel']]},
   {name:'World',items:[['Travel region','cityPanel'],['Graphics','qualityPanel'],['Daylight','lightPanel'],['Weather','weatherPanel'],['Visit junction','@junction'],['Exit venue','@exit']]},
@@ -16,6 +17,7 @@ window.Wayfinding=(()=>{
  function modeNow(){return $('wayfindingMode')?.value||'calm';}
  function changeMode(){mode=modeNow();lastMode='';try{localStorage.setItem('v34-wayfinding-mode',mode);}catch{}}
  function invoke(action){
+ if(action.startsWith("@room:")){toggle();return PalaceRooms.visitStation(action.slice(6))}
  if(action==="@atlasNext")return DistrictAtlas.cycleDistrict(1);if(action==="@atlasGo")return DistrictAtlas.open();if(action==="@sunToggle")return DayCycle.toggle();if(action==="@sunStep")return DayCycle.step();if(action==="@dialogueWelcome"){LivingDialogue.open();return LivingDialogue.say("welcome")}if(action==="@dialogueNext")return LivingDialogue.cycleTopic();
  if(action==="@tourVisit")return TourBus.visit();if(action==="@tourBoard")return TourBus.board();if(action==="@tourNext")return TourBus.next();if(action==="@tourMode")return TourBus.changeMode();if(action==="@tourGuide")return TourBus.toggleGuide();if(action==="@tourExit")return TourBus.exit(true);
   if(action==='@blocksound')return BlockDetails.toggleAudio();
