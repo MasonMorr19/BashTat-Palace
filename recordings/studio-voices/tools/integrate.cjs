@@ -1,7 +1,7 @@
 // Wire the studio voices into the V80A copy. Always starts from untouched V80 files, so it can be run again.
 const fs=require('fs'),path=require('path'),R=process.env.PALACE_DIR+'/',SRC=R+'Memory Palace Living Characters V80/',DST=R+'Memory Palace Studio Voices V80A/',HERE=__dirname+'/';
 if(!fs.existsSync(DST+'dist/index.html'))throw Error('V80A copy missing');
-const L=JSON.parse(fs.readFileSync(HERE+'lines.json','utf8')),BUS=JSON.parse(fs.readFileSync(HERE+'bus_local.json','utf8'));
+const L=JSON.parse(fs.readFileSync(HERE+'lines.json','utf8')).filter(b=>!b.id.startsWith('lh_')),BUS=JSON.parse(fs.readFileSync(HERE+'bus_local.json','utf8'));
 function patch(file,reps){let s=fs.readFileSync(SRC+file,'utf8');for(const [a,b,n=1] of reps){const c=s.split(a).length-1;if(c!==n)throw Error(file+': expected '+n+' found '+c+' of: '+a.slice(0,90));s=s.split(a).join(b)}fs.writeFileSync(DST+file,s)}
 // ---- clips and data
 const out=DST+'dist/studio-voices/';fs.rmSync(out,{recursive:true,force:true});

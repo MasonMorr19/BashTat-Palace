@@ -1,6 +1,6 @@
 # Studio voices: bilingual speech, like a city bus
 
-For Dot, at Mason's request, 28 December 2026. **Work in progress:** 111 clips are here and 207 are still being cut and checked (see `still_coming` in `manifest.json`).
+For Dot, at Mason's request, 28 December 2026. **516 clips, all draft.** 
 
 ## The idea
 
@@ -19,7 +19,8 @@ Everyone in the world speaks the local language first. Then the same person says
 | `clips/tour` | Bus guide. `-local` is Bashkort, Tatar or Tagalog; the other is English |
 | `clips/narrator` | Tutor lines for the debates and Peace Commons |
 | `clips/cast` | English for each debate and Peace Commons line. The file name is the existing line ID |
-| `clips/people`, `clips/word`, `clips/story` | Residents, word meanings, room stories (as they are finished) |
+| `clips/people`, `clips/word`, `clips/story` | Residents, word meanings, room stories |
+| `clips/letterhome` | The Letter Home: 33 lines in Bashkort, Tatar, Turkish, Russian, Tagalog and English |
 | `manifest.json` | Text, voice, model, license, check and SHA-256 for every clip |
 | `letter-home/` | Draft conversations for the next walk, five languages |
 | `tools/studio-voices.js` | Small module that finds the right English clip |
@@ -32,12 +33,21 @@ A private copy, **V80A Studio Voices** (port 8703), has it built in. V80 is unto
 
 ## Tested
 
-- All five debates played in Chrome: right speaker, local line then English at 45%, tutor question, model line and ending.
+In Chrome, on V80A:
+
+- All five debates: right speaker, local line then English at 45%, tutor question, model line and ending.
+- Bus in Ufa, Kazan and Tahanan: local announcement, quieter English, then the stop words in both.
+- Two Kazan residents (a woman and a man), and the Turkish guide panel.
+- Peace Commons, both endings.
+- Room stories.
+- English switched off.
 - English clips were transcribed again after cutting and compared with their text.
 
 ## Not tested, not approved
 
-- Bus, residents, Peace Commons and stories in the running game.
+- The Letter Home in a game: the rooms do not exist yet.
+- VR mode, and a fresh offline cache.
+- One test run, with two browsers open at once, failed to load `living-dialogue.js`. It did not happen again.
 - Quest headset and PS4 controller. Only Mason can do that.
 - **Every local-language bus announcement and every Letter Home line is a draft by Claude.** A native speaker has to check them.
 - Seven Peace Commons lines still have no approved local wording, so they play in English only.
