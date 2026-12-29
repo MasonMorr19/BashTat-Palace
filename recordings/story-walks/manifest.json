@@ -1,0 +1,1349 @@
+{
+ "schema": "story-walks/1",
+ "status": "Not in any world yet. Bashkort and Tatar lines are drafts that need a native check.",
+ "clips": [
+  {
+   "file": "two-brothers/tour/colin_1.mp3",
+   "sha256": "a04d53ae9bae2e7f3d6eeeb8e82b65c02d38281aa87423c4a482197918189392",
+   "lang": "en",
+   "text": "Hey, you made it! I'm Colin. Look down there.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/words/word_ba_b9fa3396700204ed.mp3",
+   "sha256": "06948e7ae883ee3c4cd354ea0fe22dc28895984764c59db0f7923aa3ff4cfcf8",
+   "lang": "ba",
+   "text": "йылға",
+   "english": "river",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/mason_1.mp3",
+   "sha256": "194ef971568adb2e16d8f1c0971d40c7b75163da332f24bab6b0b75cc60e70c2",
+   "lang": "en",
+   "text": "And I'm Mason. I'll tell you why it matters.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/narrator_1.mp3",
+   "sha256": "38ffbb8259796df39f972fa7cd5f3bd01548c48fd1fce5eb1199527b1cbdb3b0",
+   "lang": "en",
+   "text": "The river was here before the village.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin_2.mp3",
+   "sha256": "4a3a13a682de8443110cf51dc20fe126c586806fa125f1110ae05dc174cf0635",
+   "lang": "en",
+   "text": "He always starts with the river. Say it with me.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin_3.mp3",
+   "sha256": "730174f76e2f3d8ed3318d3a467c622e6e14726c699401a40b73dce428b83e6c",
+   "lang": "en",
+   "text": "Don't knock yet. Watch the door.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/words/word_ba_cf10b79c24ba004d.mp3",
+   "sha256": "2e66dc1014b9a123dbc0e4e83e41c692068d49df566bbdb273732a573f0a9b8c",
+   "lang": "ba",
+   "text": "ҡунаҡ",
+   "english": "guest",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/colin_4.mp3",
+   "sha256": "32ac533530f9a9e37a920787d6664830afb643676fc9807df086b9fb5ca3f7a5",
+   "lang": "en",
+   "text": "That's you, by the way.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/narrator_2.mp3",
+   "sha256": "bb463969d9e0e47e796b57a7a91b3111b9677a65750664f6515ebb97c753d8ca",
+   "lang": "en",
+   "text": "Bread comes before questions here.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/words/word_ba_94df8c74a8888cc3.mp3",
+   "sha256": "7a2faffd45a0816506e17a981a0b3fa0f74f801a6c686d288e8ed9450d6646d1",
+   "lang": "ba",
+   "text": "икмәк",
+   "english": "bread",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/colin_5.mp3",
+   "sha256": "c33f0a73f2cc2042ad88ff23dc54d4accd7de86eca3ce877d7ab89be7e4f5f18",
+   "lang": "en",
+   "text": "My favorite rule in the whole village.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin_6.mp3",
+   "sha256": "a18ee1342aff6ed85a32b1c051faaee8925eabf9da7b81cbd82f0092c837814c",
+   "lang": "en",
+   "text": "Stop a second. Hear that?",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/words/word_ba_ec9051ac211c54ec.mp3",
+   "sha256": "0e09bc875272f9703f03329115865713dc27be97cefef20824ba4d5486e0b309",
+   "lang": "ba",
+   "text": "ҡурай",
+   "english": "quray, a flute",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/narrator_3.mp3",
+   "sha256": "1516ebeb9818099ec1a55553852002c2a4990d9a511b0efb2bcf282d44deafde",
+   "lang": "en",
+   "text": "It is cut from a plant that grows in these hills.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin_7.mp3",
+   "sha256": "52f236ce5945b3c15941a493bf129b09366feab96ebdcec4b1ef48a49a98e219",
+   "lang": "en",
+   "text": "See? He knows things. I just know where to stand.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin3_1.mp3",
+   "sha256": "453301c7a920e2af60831b034c7e2abe4bd8bbdd6fabe4d0dbf77605e341567e",
+   "lang": "en",
+   "text": "Top of the hill. Quiet, isn't it?",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/words/word_ba_caf27e4e441d3bac.mp3",
+   "sha256": "0e84d4370e626ca8cf586e198e6491cdd8d603cf82a71d06350d30a3c85066da",
+   "lang": "ba",
+   "text": "тыныслыҡ",
+   "english": "peace",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/narrator_4.mp3",
+   "sha256": "3b852047e55dc2a6c344b560c7e557ba5d85f1e6b900323763e6b5377537947b",
+   "lang": "en",
+   "text": "We have argued about this view since we were children.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin_9.mp3",
+   "sha256": "f840c27d7ce351097728defe6ad35fd38bc10173325bfe0982567b2b622bf0cd",
+   "lang": "en",
+   "text": "And we were both right.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_1.mp3",
+   "sha256": "67abaf3966fe851da0db483540d0ce8a848e3c56f5ab83a8ed091fb0150fa942",
+   "lang": "en",
+   "text": "Look up. She likes to talk at this time of day.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/sky/word_sun.mp3",
+   "sha256": "677e2b673fe01b36aee407d2509ff8b83f1e4cb72eae9c2477ed13c0b37906ed",
+   "lang": "ba",
+   "text": "ҡояш",
+   "english": "sun",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/sky/sun_1.mp3",
+   "sha256": "d2b91f7ee418cb5c059ea1606fd1e4d24a87ea9add55a5571cf7f214503dca6f",
+   "lang": "ba",
+   "text": "Мин Ҡояш. Һаумы, юлсы!",
+   "english": "I am the Sun. Hello, traveler!",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/sun_1.mp3",
+   "sha256": "7aae1618aba5ea94877203628ad20656d32d11a7a206629d822a924ae3ef67e0",
+   "lang": "en",
+   "text": "I am the Sun. Hello, traveler!",
+   "voice": "Bella",
+   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/sun_2.mp3",
+   "sha256": "854b77ccaf7c8d10c2b008cf131767ddb48ec06ca98b72813c05f86be26ef43d",
+   "lang": "en",
+   "text": "You walked all day in my light. Did you thank me?",
+   "voice": "Bella",
+   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/mason_2.mp3",
+   "sha256": "edb8e513367016d28633c6d4dbb127fb6dd8bebeb3e9ab056540570165a1d0cf",
+   "lang": "en",
+   "text": "Thank you for the light.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_2.mp3",
+   "sha256": "d7f22db319aed726115e6d84cdc4c227aace31004d8fb7caeb9b2e661cce1079",
+   "lang": "en",
+   "text": "He's always the polite one.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/sun_3.mp3",
+   "sha256": "255d1417b4dca500c9cf67704a25bfef590cdf386961771e6548b1c1115b91bc",
+   "lang": "en",
+   "text": "I am not leaving. You are only turning away.",
+   "voice": "Bella",
+   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/sky/venus_1.mp3",
+   "sha256": "75b5638f09942d760cc1e962fc1d7202e8aa03e6a1479353d4e8bd72684a311a",
+   "lang": "ba",
+   "text": "Мин Сулпан, таң йондоҙо.",
+   "english": "I am Venus, the morning star.",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/venus_1.mp3",
+   "sha256": "2168fa46a915d3579eeb47234f249ec97a0519328aba374b92e52e6eca381743",
+   "lang": "en",
+   "text": "I am Venus, the morning star.",
+   "voice": "Jessica",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/sky/word_venus.mp3",
+   "sha256": "9079665dc6398e464ef89217bd678bc50894cf51ca27b6128203a8be2895bd3d",
+   "lang": "ba",
+   "text": "Сулпан",
+   "english": "Venus",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/colin2_3.mp3",
+   "sha256": "3f37fe5153e84300498019921fe47479f86a3f4c74cc485fc7406197bfcb8850",
+   "lang": "en",
+   "text": "Wait. The morning star? It's evening.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/venus_2.mp3",
+   "sha256": "53221764c9f0a5dbd4d884fdd7271bbe9ef507faea7b942c494f47ec5eab3410",
+   "lang": "en",
+   "text": "I have two jobs.",
+   "voice": "Jessica",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/mason_3.mp3",
+   "sha256": "624ea7a9c036b51d4b6e029bec085087cc9e00461a8a83421c67480009e56540",
+   "lang": "en",
+   "text": "People once had two names for her. One for the evening, one for the morning.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/venus_3.mp3",
+   "sha256": "a53a68706bc14ba3c56280179554bc5b49f40f81c32969191d4811ef0a028acb",
+   "lang": "en",
+   "text": "And you two share one face.",
+   "voice": "Jessica",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_4.mp3",
+   "sha256": "7a0627d822bcbf63c499c21530163ca0303b0438aae742d6098194b5ff7cd468",
+   "lang": "en",
+   "text": "Oh, she's good.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/sky/moon_1.mp3",
+   "sha256": "7ac1ab4e2087d91449d1313227f875e1cc9ddc2fb09691c116b297c522312225",
+   "lang": "ba",
+   "text": "Мин Ай. Ҡурҡма, төн яҡты.",
+   "english": "I am the Moon. Don't be afraid, the night is bright.",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/moon_1.mp3",
+   "sha256": "84146078997a4c6c459108f005b77adb7612f5f9cc730083ace05b84df31878c",
+   "lang": "en",
+   "text": "I am the Moon. Don't be afraid, the night is bright.",
+   "voice": "Lily",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/sky/word_moon.mp3",
+   "sha256": "b5be3c57d8b35a2eed15942b6135a893d6fed706945e7da8a153217a68d49790",
+   "lang": "ba",
+   "text": "ай",
+   "english": "moon",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/mason_4.mp3",
+   "sha256": "0437c10aa1f167b17bf5008dcc11c3bc0e662c64bc6cc52bf16e6bd5fc0762a8",
+   "lang": "en",
+   "text": "She shines with the Sun's light.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/moon_2.mp3",
+   "sha256": "bd4f5b09d8f1e8176dc05bad03249f6b8104e151121e052f30cb0e5b6ba9a2f6",
+   "lang": "en",
+   "text": "Borrowed light still shows the way.",
+   "voice": "Lily",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_5.mp3",
+   "sha256": "7dc80938363f71cd8a0b849ef99ea91500aa97f1a8f5cea3d271d144553d908b",
+   "lang": "en",
+   "text": "Mason borrows my jacket. It never comes back.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/moon_3.mp3",
+   "sha256": "e6d725e92c2b632469e834f4088bf3159a779c915d254c2d7ef1feeec9e4b34b",
+   "lang": "en",
+   "text": "Tell me, which of you is older?",
+   "voice": "Lily",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/mason_5.mp3",
+   "sha256": "99980e64d54ca654b444dad113fa9aaf6a4c7d50e0ab571bb1feb05e08919c2a",
+   "lang": "en",
+   "text": "I am, of course.",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_6.mp3",
+   "sha256": "63c42617205a5499565e511e4977487ac67688e709831717c914cf5c9886b934",
+   "lang": "en",
+   "text": "No, I am, of course.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/moon_4.mp3",
+   "sha256": "689e55f74c72f894d4d6bb251a01ee29119198c9b7f0d28fa7d3076663a2c794",
+   "lang": "en",
+   "text": "Some things even I have not seen.",
+   "voice": "Lily",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/moon_5.mp3",
+   "sha256": "2666d044a84424737c9e6af8db607f66bc01ffa71d79903c537eb25ed96840e6",
+   "lang": "en",
+   "text": "And you, traveler? What is your name?",
+   "voice": "Lily",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_7.mp3",
+   "sha256": "db25764d015dafed2a2d60910e6a8628e6188065c30af19e0657570c9d69fd08",
+   "lang": "en",
+   "text": "Go on. Tell them your name.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/venus_4.mp3",
+   "sha256": "342659c07b0be1489902367b2813192f1b3b3df508b77f74c275fc10503c2b3f",
+   "lang": "en",
+   "text": "Sleep well. I will wake the sky.",
+   "voice": "Jessica",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/sky/sun_2.mp3",
+   "sha256": "7dfc14d9d4782f3750fe281146dd495f3aa5bca1576527c38ff0b1bd4d945e4f",
+   "lang": "ba",
+   "text": "Иртәгә осрашырбыҙ, юлсы.",
+   "english": "We will meet tomorrow, traveler.",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "two-brothers/tour/sun_4.mp3",
+   "sha256": "f70a41e957ce68e2103500d78b786ffd948998cdfc17e239d1bb07a9ff6c9edb",
+   "lang": "en",
+   "text": "We will meet tomorrow, traveler.",
+   "voice": "Bella",
+   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/mason_6.mp3",
+   "sha256": "a384a84c6b5719f6295074183b747c33a580d5db1ce1bed7cb1698195bc0bff0",
+   "lang": "en",
+   "text": "Same path tomorrow?",
+   "voice": "Mason - Public (generic), designed voice",
+   "voice_id": "dbNx5GVSCCHMpkEnLXs2",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour/colin2_8.mp3",
+   "sha256": "f4f11f2b5fc162f4b2d6705af112b3b1f46f6deae592e4053e0e96c1c408ce2f",
+   "lang": "en",
+   "text": "Same path.",
+   "voice": "Colin - Tour Guide, designed voice",
+   "voice_id": "aI9y4xgz0WipmkK12j3B",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "two-brothers/tour.mp3",
+   "sha256": "8ba3e26a76c8851a9aa6a80ad4638ca2ff36f0f27665bc6e19f2106cb70d34cc",
+   "lang": "en+ba",
+   "text": "The whole walk, mixed",
+   "voice": "all of the above",
+   "license": "as its parts",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_1.mp3",
+   "sha256": "3a6ffc26fa5f9215b8c1bf20865313af197ea755261c7246a263ad41ce5d5137",
+   "lang": "tt",
+   "text": "Абзый, безне аръякка чыгарыгыз әле.",
+   "english": "Uncle, please take us to the other side.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_1_en.mp3",
+   "sha256": "d526fef06c54430901be60bcb0930c84e6e813cc95a6533a7b094336d9632acd",
+   "lang": "en",
+   "text": "Uncle, please take us to the other side.",
+   "voice": "ElevenLabs Jessica",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_2.mp3",
+   "sha256": "5665c429cf0ca19c2a78065da6f9baaa35ec2453e8ab263ab5f4a99b7955646e",
+   "lang": "tt",
+   "text": "Утырыгыз. Су бүген тыныч.",
+   "english": "Sit down. The water is calm today.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_2_en.mp3",
+   "sha256": "59b5fabbf097c98032a4b416b86ff2b86b96b2fcd9d2e5bae5d76d13d923de1a",
+   "lang": "en",
+   "text": "Sit down. The water is calm today.",
+   "voice": "ElevenLabs George",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_3.mp3",
+   "sha256": "6a1e5c4271efc0113b11cf43b5dfeef07ac412688e4837afe59eccc84e382a1d",
+   "lang": "tt",
+   "text": "Акчам аз.",
+   "english": "I have little money.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_3_en.mp3",
+   "sha256": "2c1bd89860fd581c2a22a51bd2a678f3d618a8ec7006c589b1fc960d16174d55",
+   "lang": "en",
+   "text": "I have little money.",
+   "voice": "ElevenLabs Jessica",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_4.mp3",
+   "sha256": "87eac6de81c18e8ca62673387ff49414320c8e4d4bb08531f5923142525dbe1f",
+   "lang": "tt",
+   "text": "Мин акча турында сорамадым.",
+   "english": "I did not ask about money.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_4_en.mp3",
+   "sha256": "4c4151be84932d4c68532569df65a64bfd6f65ef63ec94916b21169c67eaded1",
+   "lang": "en",
+   "text": "I did not ask about money.",
+   "voice": "ElevenLabs George",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_5.mp3",
+   "sha256": "bd7b530a803e4453451e42669fb87becd85d277b4cdbab7d5a9553f60f91cece",
+   "lang": "tt",
+   "text": "Ул һәрвакыт шулай ди.",
+   "english": "He always says that.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_5_en.mp3",
+   "sha256": "9a70f29844c968b840f9d06e1d183e64dd2a3108c061b6bd7c71f82bbd776769",
+   "lang": "en",
+   "text": "He always says that.",
+   "voice": "ElevenLabs Lily",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_6.mp3",
+   "sha256": "c0ecbeb9c48c4ac000436877336f7ba76a6a1c1d9b175450eef7fad509b805aa",
+   "lang": "tt",
+   "text": "Сез аны таныйсызмы, әби?",
+   "english": "Do you know him, Grandmother?",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_6_en.mp3",
+   "sha256": "1f303e878a65e552887a15575e16b8bd7fa1a955102b48352987c083521734ca",
+   "lang": "en",
+   "text": "Do you know him, Grandmother?",
+   "voice": "ElevenLabs Jessica",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_7.mp3",
+   "sha256": "a3b90853f556e0514aba3df8e323a1fc5f5482df9fd03c4876683ea699cff1dc",
+   "lang": "tt",
+   "text": "Кырык ел элек ул мине дә чыгарды.",
+   "english": "Forty years ago he took me across too.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_7_en.mp3",
+   "sha256": "1925a4a82e630dd15ea193e61a2c877c01795ef364aaaa03f78c3e970fe0b99a",
+   "lang": "en",
+   "text": "Forty years ago he took me across too.",
+   "voice": "ElevenLabs Lily",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_8.mp3",
+   "sha256": "3b944d0f923018fc2b386d814d48335c99500efb9f9a10977807726ada01a5b1",
+   "lang": "tt",
+   "text": "Син ул чакта җырлый идең.",
+   "english": "You were singing then.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_8_en.mp3",
+   "sha256": "a150f9803fb7127b739184c6b4cb5a129f8420343b7a96812647609024ca3ae7",
+   "lang": "en",
+   "text": "You were singing then.",
+   "voice": "ElevenLabs George",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_9.mp3",
+   "sha256": "968b974bf42ca7f250425a46db08542cba34c124531b0b5c3c0a4980a89625ce",
+   "lang": "tt",
+   "text": "Мин курка идем. Шуңа җырладым.",
+   "english": "I was afraid. That is why I sang.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_9_en.mp3",
+   "sha256": "36eebad61160fbefb685031d8f63b1cb697fd908bf1b758f002f50d831a70ae1",
+   "lang": "en",
+   "text": "I was afraid. That is why I sang.",
+   "voice": "ElevenLabs Lily",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_10.mp3",
+   "sha256": "817dfdf66beda5b333961f53c22c136db3fdbb4dc2b0e501e0b0bb0f6ca753a3",
+   "lang": "tt",
+   "text": "Мин дә куркам.",
+   "english": "I am afraid too.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_10_en.mp3",
+   "sha256": "457989f490929523250b655f4d9d7c667bd563b48846694d724e5755629a06dd",
+   "lang": "en",
+   "text": "I am afraid too.",
+   "voice": "ElevenLabs Jessica",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_11.mp3",
+   "sha256": "fdda348155744ceebea390f35597cee234a0d849b4150366cb17a1cbfa53e102",
+   "lang": "tt",
+   "text": "Алайса, җырла. Су тыңлый.",
+   "english": "Then sing. The water listens.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_11_en.mp3",
+   "sha256": "39b679cda93d1b5c875f260f2832f762ff962f1aa7301c52e7c4b478fa67a219",
+   "lang": "en",
+   "text": "Then sing. The water listens.",
+   "voice": "ElevenLabs George",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_12.mp3",
+   "sha256": "43973f6dbb06518b4a54d0163aae38c1a0d6e983d91fdca2360584b970dc11e6",
+   "lang": "tt",
+   "text": "Без килеп җиттек. Сезгә ни бирим?",
+   "english": "We have arrived. What shall I give you?",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_young_ferryman_12_en.mp3",
+   "sha256": "9a504454c446fcfd36969d9724ddaca9ab4ddfc5c8e30ef84143e69be377a44e",
+   "lang": "en",
+   "text": "We have arrived. What shall I give you?",
+   "voice": "ElevenLabs Jessica",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_13.mp3",
+   "sha256": "61bd90e5b0ae48306675b694063f42fbc7bac15a16ff4992f17cccc5d14ba8b8",
+   "lang": "tt",
+   "text": "Җырың җитә.",
+   "english": "Your song is enough.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_ferryman_ferryman_13_en.mp3",
+   "sha256": "0d2ac5b97f945830e6c65ada7f520d43578e7be1215c26a6320e2a67a84691ad",
+   "lang": "en",
+   "text": "Your song is enough.",
+   "voice": "ElevenLabs George",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_14.mp3",
+   "sha256": "06569169dc9c443deb04812a154a5348b671d9f8130ede1e2903161a71ba7cdd",
+   "lang": "tt",
+   "text": "Кырык елдан соң ул сине дә хәтерләр.",
+   "english": "After forty years he will remember you too.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman/tt_grandmother_ferryman_14_en.mp3",
+   "sha256": "93f5e0229014a8d58c9a5c828c4b9ba2fee1c99bb2ccbc5dac8a966d4b299d3a",
+   "lang": "en",
+   "text": "After forty years he will remember you too.",
+   "voice": "ElevenLabs Lily",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story3_ferryman.mp3",
+   "sha256": "6ec493c89b5e63bfb52004e69611cec8dc0c75fa5fce3996541df7ad6c2d112d",
+   "lang": "ba/tt",
+   "text": "The Ferryman",
+   "voice": "mix",
+   "license": "as its parts",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story3_ferryman_with_english.mp3",
+   "sha256": "4d8bef1853ca5acd60e7cfc0b906ce5e03ecfb089e0cc3aa95013acc4ea2bea2",
+   "lang": "ba/tt+en",
+   "text": "The Ferryman",
+   "voice": "mix",
+   "license": "as its parts",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_1.mp3",
+   "sha256": "863977bfed5541e6cbdc8e77fc07f26029b9b0a3f03177aad8094143f083ec50",
+   "lang": "ba",
+   "text": "Күрше, ҡыш оҙон. Беҙҙең бал бөттө.",
+   "english": "Neighbor, the winter is long. Our honey is gone.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_1_en.mp3",
+   "sha256": "0cba50a37c4028540067efaa4d50e045d8805d8a4a64ab1664effa41e52cee15",
+   "lang": "en",
+   "text": "Neighbor, the winter is long. Our honey is gone.",
+   "voice": "ElevenLabs Will",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_2.mp3",
+   "sha256": "56bfa842b503e6cae602782af49fa5d6385517750e09f788ab3c061fbab7e538",
+   "lang": "ba",
+   "text": "Беҙҙә лә аҙ ҡалды.",
+   "english": "We have only a little left too.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_2_en.mp3",
+   "sha256": "e50b3cd6a7c8a6e22c6a9818cad1218c82589ca3f35fdbbd4d1b010981c8e985",
+   "lang": "en",
+   "text": "We have only a little left too.",
+   "voice": "ElevenLabs Chris",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_3.mp3",
+   "sha256": "5e6ccdb75073311a639121f6b2c6dd45320f765c069a544316097330b17c3644",
+   "lang": "ba",
+   "text": "Аҙ булһа ла, бар.",
+   "english": "A little is still something.",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_3_en.mp3",
+   "sha256": "03a6012df0bd67bb5eef08e0d1c5532ee3fd0bc8634da2c6ed48fed7882b0972",
+   "lang": "en",
+   "text": "A little is still something.",
+   "voice": "ElevenLabs Alice",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_4.mp3",
+   "sha256": "802dc0fe13478c14146ac709ef77e360e976b96177d9db12ba302b911cd63ccf",
+   "lang": "ba",
+   "text": "Яҙға тиклем етмәҫ.",
+   "english": "It will not last until spring.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_4_en.mp3",
+   "sha256": "1d3d5c0b095d93d43f0b17ebfb3fa03cd37a800d4bc708fcf3fc88943bc11437",
+   "lang": "en",
+   "text": "It will not last until spring.",
+   "voice": "ElevenLabs Chris",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_5.mp3",
+   "sha256": "64a6c6c897d6121d55f16c22f369bd98ffcb0dd490d2fd4ef7243ee38db68c8b",
+   "lang": "ba",
+   "text": "Бал ҡорттары нисек йәшәй?",
+   "english": "How do bees live?",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_5_en.mp3",
+   "sha256": "7efdb3b1da5eb9f37cf7662febb1d522c468560111316aa09d3c12fbcc9fc4c3",
+   "lang": "en",
+   "text": "How do bees live?",
+   "voice": "ElevenLabs Alice",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_6.mp3",
+   "sha256": "55130b3b490dacea3eba246a43f86a85a5ed29993bf354f66567d03d53029f7b",
+   "lang": "ba",
+   "text": "Бергә. Улар бер-береһен йылыта.",
+   "english": "Together. They keep each other warm.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_6_en.mp3",
+   "sha256": "494583510dbf3d877e3b162f17538274bb44136f50193c7ede9791a6907e5dc2",
+   "lang": "en",
+   "text": "Together. They keep each other warm.",
+   "voice": "ElevenLabs Chris",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_7.mp3",
+   "sha256": "5fba6899e1a16cc1b21b3e6702310bc550bd1931beadbb1855338fea58e6e8ab",
+   "lang": "ba",
+   "text": "Беҙ бал ҡорттарынан кәмме ни?",
+   "english": "Are we any less than bees?",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_7_en.mp3",
+   "sha256": "e12fc388fc32c8728b89d3659b9a97e404ca663db3380880fedfeaadaa3116a5",
+   "lang": "en",
+   "text": "Are we any less than bees?",
+   "voice": "ElevenLabs Alice",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_8.mp3",
+   "sha256": "3af1c23bf9702fea1e234cfe4c75cf2e12f352a15575a5e2bac731d46f05510c",
+   "lang": "ba",
+   "text": "Мин буш ҡул менән килмәнем. Бына он.",
+   "english": "I did not come with empty hands. Here is flour.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_8_en.mp3",
+   "sha256": "4feca02e646d46746fc7f028609ab694c71c80d1b1d67a5a021c0ad9b8b9281a",
+   "lang": "en",
+   "text": "I did not come with empty hands. Here is flour.",
+   "voice": "ElevenLabs Will",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_9.mp3",
+   "sha256": "ed9b7ad12fbd500b9e1dcc56bf838cd7857d3835f8bd9aaaecaeb219b4229d35",
+   "lang": "ba",
+   "text": "Он бар, бал бар. Тимәк, байрам бар.",
+   "english": "There is flour, there is honey. So there is a feast.",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_9_en.mp3",
+   "sha256": "186df7219630a795c16e4e433818cd5901bf319cb3f80ee4134dd727d675d02e",
+   "lang": "en",
+   "text": "There is flour, there is honey. So there is a feast.",
+   "voice": "ElevenLabs Alice",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_10.mp3",
+   "sha256": "aec946867754ba256ae224af9fda734c7da892af749cdb72ca8bce90e0fc1d99",
+   "lang": "ba",
+   "text": "Ҡыш уртаһында байраммы?",
+   "english": "A feast in the middle of winter?",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_10_en.mp3",
+   "sha256": "270a3e7dadbf48afb0e60f7cd53f9a59dbd2941669c0087094eecaf1df855075",
+   "lang": "en",
+   "text": "A feast in the middle of winter?",
+   "voice": "ElevenLabs Chris",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_11.mp3",
+   "sha256": "9d420913c1cd54b219bd713209011638aa0a81c23ff31f9668cc02a364694ce1",
+   "lang": "ba",
+   "text": "Байрам ҡыштан ҡурҡмай.",
+   "english": "A feast is not afraid of winter.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_11_en.mp3",
+   "sha256": "b8ad72867d4794a118f7bba1b83dcb6d9c8eadebc1ac04106bb9fd80a71285d6",
+   "lang": "en",
+   "text": "A feast is not afraid of winter.",
+   "voice": "ElevenLabs Will",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_12.mp3",
+   "sha256": "ce2f72b079904c3d221494ccae0004982712ea66e92eac504ccf6b793d68d133",
+   "lang": "ba",
+   "text": "Яҙ килде. Беҙ барыбыҙ ҙа бында.",
+   "english": "Spring has come. We are all here.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_12_en.mp3",
+   "sha256": "099f76958b0a26a9136704b3f016c54feace4f0cef3add6e5e3b744097901948",
+   "lang": "en",
+   "text": "Spring has come. We are all here.",
+   "voice": "ElevenLabs Chris",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_13.mp3",
+   "sha256": "1c55068d9262ca941b2f8431c383a741b3d167b3eefbc3842ebae8875e410531",
+   "lang": "ba",
+   "text": "Бал бөттө, күрше ҡалды.",
+   "english": "The honey is gone, the neighbor remains.",
+   "voice": "facebook/mms-tts-bak with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper/ba_wife_beekeeper_13_en.mp3",
+   "sha256": "543ba09631bf0f484e90d9b87b314a12d045b0ba431bcd2cfc060b9de6400d2b",
+   "lang": "en",
+   "text": "The honey is gone, the neighbor remains.",
+   "voice": "ElevenLabs Alice",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story4_beekeeper.mp3",
+   "sha256": "efb7b61542f7ea08f2243ec043e3c62f8aa5229bfb5d8bf5ce7c9792badad416",
+   "lang": "ba/tt",
+   "text": "The Beekeeper's Winter",
+   "voice": "mix",
+   "license": "as its parts",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story4_beekeeper_with_english.mp3",
+   "sha256": "890a0901f1f64408cd889d03645c2d80f85728aa43eaf590134b9af175902d99",
+   "lang": "ba/tt+en",
+   "text": "The Beekeeper's Winter",
+   "voice": "mix",
+   "license": "as its parts",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_1.mp3",
+   "sha256": "2573e63d7873a59be5a2528908e23b586079f533ff48d2de1589ff43c5e7137e",
+   "lang": "tt",
+   "text": "Бабай, сез башкортча сөйләшәсезме?",
+   "english": "Grandfather, are you speaking Bashkort?",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_1_en.mp3",
+   "sha256": "3bc1eb555cd9b2aa581ab3205aff5de58a74257810d41362a88d08b55d32fa87",
+   "lang": "en",
+   "text": "Grandfather, are you speaking Bashkort?",
+   "voice": "ElevenLabs Laura",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_2.mp3",
+   "sha256": "1bac21351dea7d028ae3193b64363d8dafb97526c48f496538667eeafe76fca8",
+   "lang": "ba",
+   "text": "Эйе, ҡыҙым. Ә һин татарса.",
+   "english": "Yes, my girl. And you are speaking Tatar.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_2_en.mp3",
+   "sha256": "b461b4b6b297f8f30bdcbeb6326a54f5107c5d1c67ee5bb2139f7d3b5cfbaa7e",
+   "lang": "en",
+   "text": "Yes, my girl. And you are speaking Tatar.",
+   "voice": "ElevenLabs Bill",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_3.mp3",
+   "sha256": "36a75579d1b04193fce59d31d2b3c4f7fd518ee5550e21ea2b626075807eab30",
+   "lang": "tt",
+   "text": "Ләкин мин сезне аңлыйм.",
+   "english": "But I understand you.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_3_en.mp3",
+   "sha256": "67dc1feb5010dd95271dba7a3a1a81f65766d5857ed6f58a7dcf547cbf084ffe",
+   "lang": "en",
+   "text": "But I understand you.",
+   "voice": "ElevenLabs Laura",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_4.mp3",
+   "sha256": "eac37bc3f89df59f9721d91a4d103983a7931291cc31ab0ec1294ea71b7e2da6",
+   "lang": "ba",
+   "text": "Мин дә һине аңлайым.",
+   "english": "I understand you too.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_4_en.mp3",
+   "sha256": "5d7423201a93a60dfeaf2569b72b80a1b66138bcbecb1d84eef6b0be304fafec",
+   "lang": "en",
+   "text": "I understand you too.",
+   "voice": "ElevenLabs Bill",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_5.mp3",
+   "sha256": "dbc48dc350283e02d0dd4bb4fedf9be922e2705f9ee90d80cf9775c2031e4bd6",
+   "lang": "tt",
+   "text": "Без су дибез.",
+   "english": "We have our word for water.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_5_en.mp3",
+   "sha256": "440e8eeb70b8676861cf1bee5b4238ee7b01d29d18a4bfc20b41e2421c81164d",
+   "lang": "en",
+   "text": "We have our word for water.",
+   "voice": "ElevenLabs Laura",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_6.mp3",
+   "sha256": "028aae92c38bcb1d0b29d2067957e4e4ead9c4f998e80fcfc42e0942fb43afc2",
+   "lang": "ba",
+   "text": "Беҙ һыу тибеҙ. Эсһәң, икеһе лә бер.",
+   "english": "We say it our own way. When you drink it, both are the same.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_6_en.mp3",
+   "sha256": "fbb48fb0bda7e1e67da31574e6378d7adf5d47eab3384da7199883bffd122b17",
+   "lang": "en",
+   "text": "We say it our own way. When you drink it, both are the same.",
+   "voice": "ElevenLabs Bill",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_conductor_listeners_7.mp3",
+   "sha256": "6f9bfd87d25249e974f22d94c362d80bd63da1488f59c3eae868d8e506d8d84c",
+   "lang": "tt",
+   "text": "Чәй кирәкме?",
+   "english": "Would you like tea?",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_conductor_listeners_7_en.mp3",
+   "sha256": "a61a50dacb5ec0b4fd3c36294dd9d98ec1c813da55e05b34f551afe2e4f3d8af",
+   "lang": "en",
+   "text": "Would you like tea?",
+   "voice": "ElevenLabs Sarah",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_8.mp3",
+   "sha256": "16397e261a664dd35f40e52473ff91c5b8cd8dade1b4f75ecc6b8142ca14e886",
+   "lang": "tt",
+   "text": "Ике чәй, зинһар.",
+   "english": "Two teas, please.",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_8_en.mp3",
+   "sha256": "0f74f6c4a5214a295ac61989a160f2a81ec050e505ec616d112c613117c9b386",
+   "lang": "en",
+   "text": "Two teas, please.",
+   "voice": "ElevenLabs Laura",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_9.mp3",
+   "sha256": "3ffd7c7f0a817c8a40544b159a959adc91447028ac0a2a23a76d1607ac65a4af",
+   "lang": "ba",
+   "text": "Сәй! Был һүҙ ҙә яҡын.",
+   "english": "Tea! That word is close too.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_9_en.mp3",
+   "sha256": "8902db0e21e1a0d6de325549fec91970a8e15ec15103900526777811338d0b7a",
+   "lang": "en",
+   "text": "Tea! That word is close too.",
+   "voice": "ElevenLabs Bill",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_10.mp3",
+   "sha256": "3962288d7d3811721b93b413e26068703f25da773df5ec22396b707572018651",
+   "lang": "tt",
+   "text": "Димәк, бу бер үк телме?",
+   "english": "So is this the same language?",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_10_en.mp3",
+   "sha256": "866fd72f0bd5e9e1b4656c9387ad3a2db61a1967c660d94226c97f7b7b570304",
+   "lang": "en",
+   "text": "So is this the same language?",
+   "voice": "ElevenLabs Laura",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_11.mp3",
+   "sha256": "209a79a6d934209d33dd5dd3a38ec5a5b79882afd6f44db480037a8e13c3d15e",
+   "lang": "ba",
+   "text": "Юҡ. Ике йорт, бер урам.",
+   "english": "No. Two houses, one street.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_11_en.mp3",
+   "sha256": "d10a88dc5a3765a9756b8f2a2ab5581b86e117aaf2910318e78b1b5634fd66c2",
+   "lang": "en",
+   "text": "No. Two houses, one street.",
+   "voice": "ElevenLabs Bill",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_12.mp3",
+   "sha256": "567bf33a65c88c45ac11854c5be84e4ef2690d3501a1144223940d191ddac753",
+   "lang": "tt",
+   "text": "Ә ишекләр?",
+   "english": "And the doors?",
+   "voice": "Kiraminev/mms-tts-tat-tatartts-120m with an OpenVoice v2 tone (MIT)",
+   "license": "CC BY-NC 4.0 (Kiraminev/mms-tts-tat-tatartts-120m), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/tt_student_listeners_12_en.mp3",
+   "sha256": "d03da2cbb1d78d72fb2eedd821c0cce611933c211ec6089c02242358f921e69e",
+   "lang": "en",
+   "text": "And the doors?",
+   "voice": "ElevenLabs Laura",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_13.mp3",
+   "sha256": "af39fe88924b0421e1d5d80fd8736f61d17ffbd992805639be0650fedccba0e3",
+   "lang": "ba",
+   "text": "Ишектәр асыҡ, ҡыҙым.",
+   "english": "The doors are open, my girl.",
+   "voice": "facebook/mms-tts-bak",
+   "license": "CC BY-NC 4.0 (facebook/mms-tts-bak), study use, not commercial",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners/ba_grandfather_listeners_13_en.mp3",
+   "sha256": "326bdb877643209051f069117827a97a1da1296473d2ac4b8e05250bc9e05185",
+   "lang": "en",
+   "text": "The doors are open, my girl.",
+   "voice": "ElevenLabs Bill",
+   "license": "ElevenLabs, made on the owner's account. Treat as non-commercial until the plan rights are verified",
+   "native_review": "not needed (English)"
+  },
+  {
+   "file": "scenes/story5_listeners.mp3",
+   "sha256": "5c214a5bac801c89c184df9083c668bf715214fd606c8f0f3962c1d2d6f139fb",
+   "lang": "ba/tt",
+   "text": "The Two Listeners",
+   "voice": "mix",
+   "license": "as its parts",
+   "native_review": "pending"
+  },
+  {
+   "file": "scenes/story5_listeners_with_english.mp3",
+   "sha256": "33dd1d9d398f4394a5fd16031fac21209f3cf144eae4ed43b892bde508370744",
+   "lang": "ba/tt+en",
+   "text": "The Two Listeners",
+   "voice": "mix",
+   "license": "as its parts",
+   "native_review": "pending"
+  }
+ ]
+}

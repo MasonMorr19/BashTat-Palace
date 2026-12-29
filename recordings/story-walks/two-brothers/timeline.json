@@ -1,0 +1,496 @@
+{
+ "schema": "walk/1",
+ "title": "The Two Brothers and the Sky",
+ "sides": {
+  "Colin": "right, close",
+  "Mason": "left, a little further off",
+  "The Sun": "all around, soft echo",
+  "The Moon": "all around, soft echo",
+  "Venus": "all around, soft echo"
+ },
+ "cues": [
+  {
+   "stop": "The river",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Hey, you made it! I'm Colin. Look down there.",
+   "file": "two-brothers/tour/colin_1.mp3",
+   "start": 2.2,
+   "end": 5.58
+  },
+  {
+   "stop": "The river",
+   "cue": "word",
+   "text": "йылға",
+   "english": "river",
+   "file": "two-brothers/words/word_ba_b9fa3396700204ed.mp3",
+   "start": 6.13,
+   "end": 6.93
+  },
+  {
+   "stop": "The river",
+   "cue": "line",
+   "who": "Mason",
+   "text": "And I'm Mason. I'll tell you why it matters.",
+   "file": "two-brothers/tour/mason_1.mp3",
+   "start": 7.48,
+   "end": 10.11
+  },
+  {
+   "stop": "The river",
+   "cue": "line",
+   "who": "Mason",
+   "text": "The river was here before the village.",
+   "file": "two-brothers/tour/narrator_1.mp3",
+   "start": 10.66,
+   "end": 12.77
+  },
+  {
+   "stop": "The river",
+   "cue": "line",
+   "who": "Colin",
+   "text": "He always starts with the river. Say it with me.",
+   "file": "two-brothers/tour/colin_2.mp3",
+   "start": 13.32,
+   "end": 16.06
+  },
+  {
+   "stop": "The river",
+   "cue": "your turn",
+   "start": 16.16,
+   "end": 18.56
+  },
+  {
+   "stop": "The river",
+   "cue": "word",
+   "text": "йылға",
+   "english": "river",
+   "file": "two-brothers/words/word_ba_b9fa3396700204ed.mp3",
+   "start": 19.11,
+   "end": 19.9
+  },
+  {
+   "stop": "The gate",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Don't knock yet. Watch the door.",
+   "file": "two-brothers/tour/colin_3.mp3",
+   "start": 21.6,
+   "end": 23.75
+  },
+  {
+   "stop": "The gate",
+   "cue": "word",
+   "text": "ҡунаҡ",
+   "english": "guest",
+   "file": "two-brothers/words/word_ba_cf10b79c24ba004d.mp3",
+   "start": 24.3,
+   "end": 24.76
+  },
+  {
+   "stop": "The gate",
+   "cue": "line",
+   "who": "Colin",
+   "text": "That's you, by the way.",
+   "file": "two-brothers/tour/colin_4.mp3",
+   "start": 25.31,
+   "end": 26.33
+  },
+  {
+   "stop": "The table",
+   "cue": "line",
+   "who": "Mason",
+   "text": "Bread comes before questions here.",
+   "file": "two-brothers/tour/narrator_2.mp3",
+   "start": 28.03,
+   "end": 30.16
+  },
+  {
+   "stop": "The table",
+   "cue": "word",
+   "text": "икмәк",
+   "english": "bread",
+   "file": "two-brothers/words/word_ba_94df8c74a8888cc3.mp3",
+   "start": 30.71,
+   "end": 31.31
+  },
+  {
+   "stop": "The table",
+   "cue": "line",
+   "who": "Colin",
+   "text": "My favorite rule in the whole village.",
+   "file": "two-brothers/tour/colin_5.mp3",
+   "start": 31.86,
+   "end": 34.25
+  },
+  {
+   "stop": "The music",
+   "cue": "flute",
+   "start": 35.95,
+   "end": 43.25
+  },
+  {
+   "stop": "The music",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Stop a second. Hear that?",
+   "file": "two-brothers/tour/colin_6.mp3",
+   "start": 43.8,
+   "end": 45.47
+  },
+  {
+   "stop": "The music",
+   "cue": "word",
+   "text": "ҡурай",
+   "english": "quray, a flute",
+   "file": "two-brothers/words/word_ba_ec9051ac211c54ec.mp3",
+   "start": 46.02,
+   "end": 46.51
+  },
+  {
+   "stop": "The music",
+   "cue": "line",
+   "who": "Mason",
+   "text": "It is cut from a plant that grows in these hills.",
+   "file": "two-brothers/tour/narrator_3.mp3",
+   "start": 47.06,
+   "end": 49.81
+  },
+  {
+   "stop": "The music",
+   "cue": "line",
+   "who": "Colin",
+   "text": "See? He knows things. I just know where to stand.",
+   "file": "two-brothers/tour/colin_7.mp3",
+   "start": 50.36,
+   "end": 53.32
+  },
+  {
+   "stop": "The lookout",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Top of the hill. Quiet, isn't it?",
+   "file": "two-brothers/tour/colin3_1.mp3",
+   "start": 55.02,
+   "end": 57.73
+  },
+  {
+   "stop": "The lookout",
+   "cue": "word",
+   "text": "тыныслыҡ",
+   "english": "peace",
+   "file": "two-brothers/words/word_ba_caf27e4e441d3bac.mp3",
+   "start": 58.28,
+   "end": 59.16
+  },
+  {
+   "stop": "The lookout",
+   "cue": "line",
+   "who": "Mason",
+   "text": "We have argued about this view since we were children.",
+   "file": "two-brothers/tour/narrator_4.mp3",
+   "start": 59.71,
+   "end": 62.42
+  },
+  {
+   "stop": "The lookout",
+   "cue": "line",
+   "who": "Colin",
+   "text": "And we were both right.",
+   "file": "two-brothers/tour/colin_9.mp3",
+   "start": 62.97,
+   "end": 64.31
+  },
+  {
+   "stop": "Sunset",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Look up. She likes to talk at this time of day.",
+   "file": "two-brothers/tour/colin2_1.mp3",
+   "start": 66.01,
+   "end": 68.64
+  },
+  {
+   "stop": "Sunset",
+   "cue": "word",
+   "text": "ҡояш",
+   "english": "sun",
+   "file": "two-brothers/sky/word_sun.mp3",
+   "start": 69.19,
+   "end": 69.7
+  },
+  {
+   "stop": "Sunset",
+   "cue": "line",
+   "who": "The Sun",
+   "text": "Мин Ҡояш. Һаумы, юлсы!",
+   "english": "I am the Sun. Hello, traveler!",
+   "file": "two-brothers/sky/sun_1.mp3",
+   "english_file": "two-brothers/tour/sun_1.mp3",
+   "start": 70.25,
+   "end": 77.05,
+   "english_start": 74.36
+  },
+  {
+   "stop": "Sunset",
+   "cue": "line",
+   "who": "The Sun",
+   "text": "You walked all day in my light. Did you thank me?",
+   "file": "two-brothers/tour/sun_2.mp3",
+   "start": 77.6,
+   "end": 80.86
+  },
+  {
+   "stop": "Sunset",
+   "cue": "line",
+   "who": "Mason",
+   "text": "Thank you for the light.",
+   "file": "two-brothers/tour/mason_2.mp3",
+   "start": 81.41,
+   "end": 82.41
+  },
+  {
+   "stop": "Sunset",
+   "cue": "line",
+   "who": "Colin",
+   "text": "He's always the polite one.",
+   "file": "two-brothers/tour/colin2_2.mp3",
+   "start": 82.96,
+   "end": 84.43
+  },
+  {
+   "stop": "Sunset",
+   "cue": "line",
+   "who": "The Sun",
+   "text": "I am not leaving. You are only turning away.",
+   "file": "two-brothers/tour/sun_3.mp3",
+   "start": 84.98,
+   "end": 87.82
+  },
+  {
+   "stop": "The first light",
+   "cue": "line",
+   "who": "Venus",
+   "text": "Мин Сулпан, таң йондоҙо.",
+   "english": "I am Venus, the morning star.",
+   "file": "two-brothers/sky/venus_1.mp3",
+   "english_file": "two-brothers/tour/venus_1.mp3",
+   "start": 89.52,
+   "end": 94.21,
+   "english_start": 91.82
+  },
+  {
+   "stop": "The first light",
+   "cue": "word",
+   "text": "Сулпан",
+   "english": "Venus",
+   "file": "two-brothers/sky/word_venus.mp3",
+   "start": 94.76,
+   "end": 95.55
+  },
+  {
+   "stop": "The first light",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Wait. The morning star? It's evening.",
+   "file": "two-brothers/tour/colin2_3.mp3",
+   "start": 96.1,
+   "end": 98.71
+  },
+  {
+   "stop": "The first light",
+   "cue": "line",
+   "who": "Venus",
+   "text": "I have two jobs.",
+   "file": "two-brothers/tour/venus_2.mp3",
+   "start": 99.26,
+   "end": 100.45
+  },
+  {
+   "stop": "The first light",
+   "cue": "line",
+   "who": "Mason",
+   "text": "People once had two names for her. One for the evening, one for the morning.",
+   "file": "two-brothers/tour/mason_3.mp3",
+   "start": 101.0,
+   "end": 105.25
+  },
+  {
+   "stop": "The first light",
+   "cue": "line",
+   "who": "Venus",
+   "text": "And you two share one face.",
+   "file": "two-brothers/tour/venus_3.mp3",
+   "start": 105.8,
+   "end": 107.8
+  },
+  {
+   "stop": "The first light",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Oh, she's good.",
+   "file": "two-brothers/tour/colin2_4.mp3",
+   "start": 108.35,
+   "end": 109.76
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "flute",
+   "start": 111.46,
+   "end": 117.66
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "The Moon",
+   "text": "Мин Ай. Ҡурҡма, төн яҡты.",
+   "english": "I am the Moon. Don't be afraid, the night is bright.",
+   "file": "two-brothers/sky/moon_1.mp3",
+   "english_file": "two-brothers/tour/moon_1.mp3",
+   "start": 118.21,
+   "end": 126.31,
+   "english_start": 121.85
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "word",
+   "text": "ай",
+   "english": "moon",
+   "file": "two-brothers/sky/word_moon.mp3",
+   "start": 126.86,
+   "end": 127.17
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "Mason",
+   "text": "She shines with the Sun's light.",
+   "file": "two-brothers/tour/mason_4.mp3",
+   "start": 127.72,
+   "end": 129.65
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "The Moon",
+   "text": "Borrowed light still shows the way.",
+   "file": "two-brothers/tour/moon_2.mp3",
+   "start": 130.2,
+   "end": 132.37
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Mason borrows my jacket. It never comes back.",
+   "file": "two-brothers/tour/colin2_5.mp3",
+   "start": 132.92,
+   "end": 135.93
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "The Moon",
+   "text": "Tell me, which of you is older?",
+   "file": "two-brothers/tour/moon_3.mp3",
+   "start": 136.48,
+   "end": 138.63
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "Mason",
+   "text": "I am, of course.",
+   "file": "two-brothers/tour/mason_5.mp3",
+   "start": 139.18,
+   "end": 140.57
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "Colin",
+   "text": "No, I am, of course.",
+   "file": "two-brothers/tour/colin2_6.mp3",
+   "start": 141.12,
+   "end": 142.59
+  },
+  {
+   "stop": "Moonrise",
+   "cue": "line",
+   "who": "The Moon",
+   "text": "Some things even I have not seen.",
+   "file": "two-brothers/tour/moon_4.mp3",
+   "start": 143.14,
+   "end": 145.24
+  },
+  {
+   "stop": "Good night",
+   "cue": "line",
+   "who": "The Moon",
+   "text": "And you, traveler? What is your name?",
+   "file": "two-brothers/tour/moon_5.mp3",
+   "start": 146.94,
+   "end": 149.41
+  },
+  {
+   "stop": "Good night",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Go on. Tell them your name.",
+   "file": "two-brothers/tour/colin2_7.mp3",
+   "start": 149.96,
+   "end": 151.29
+  },
+  {
+   "stop": "Good night",
+   "cue": "your turn",
+   "start": 151.39,
+   "end": 153.79
+  },
+  {
+   "stop": "Good night",
+   "cue": "line",
+   "who": "Venus",
+   "text": "Sleep well. I will wake the sky.",
+   "file": "two-brothers/tour/venus_4.mp3",
+   "start": 154.34,
+   "end": 156.92
+  },
+  {
+   "stop": "Good night",
+   "cue": "line",
+   "who": "The Sun",
+   "text": "Иртәгә осрашырбыҙ, юлсы.",
+   "english": "We will meet tomorrow, traveler.",
+   "file": "two-brothers/sky/sun_2.mp3",
+   "english_file": "two-brothers/tour/sun_4.mp3",
+   "start": 157.47,
+   "end": 161.39,
+   "english_start": 159.71
+  },
+  {
+   "stop": "Good night",
+   "cue": "line",
+   "who": "Mason",
+   "text": "Same path tomorrow?",
+   "file": "two-brothers/tour/mason_6.mp3",
+   "start": 161.94,
+   "end": 162.93
+  },
+  {
+   "stop": "Good night",
+   "cue": "line",
+   "who": "Colin",
+   "text": "Same path.",
+   "file": "two-brothers/tour/colin2_8.mp3",
+   "start": 163.48,
+   "end": 164.27
+  },
+  {
+   "stop": "Good night",
+   "cue": "flute",
+   "start": 164.82,
+   "end": 173.42
+  }
+ ]
+}

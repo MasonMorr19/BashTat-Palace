@@ -1,0 +1,953 @@
+{
+ "schema": "scene-pack/1",
+ "scenes": [
+  {
+   "id": "story3_ferryman",
+   "title": "The Ferryman",
+   "context": "A crossing on the Volga, before the bridges. Evening, mist on the water.",
+   "question": "What do you owe the person who carries you across?",
+   "lines": [
+    {
+     "id": "tt_young_ferryman_1",
+     "character": "Young woman",
+     "side": "l",
+     "lang": "tt",
+     "line": "Абзый, безне аръякка чыгарыгыз әле.",
+     "english": "Uncle, please take us to the other side.",
+     "file": "scenes/story3_ferryman/tt_young_ferryman_1.mp3",
+     "english_file": "scenes/story3_ferryman/tt_young_ferryman_1_en.mp3"
+    },
+    {
+     "id": "tt_ferryman_ferryman_2",
+     "character": "Ferryman",
+     "side": "c",
+     "lang": "tt",
+     "line": "Утырыгыз. Су бүген тыныч.",
+     "english": "Sit down. The water is calm today.",
+     "file": "scenes/story3_ferryman/tt_ferryman_ferryman_2.mp3",
+     "english_file": "scenes/story3_ferryman/tt_ferryman_ferryman_2_en.mp3"
+    },
+    {
+     "id": "tt_young_ferryman_3",
+     "character": "Young woman",
+     "side": "l",
+     "lang": "tt",
+     "line": "Акчам аз.",
+     "english": "I have little money.",
+     "file": "scenes/story3_ferryman/tt_young_ferryman_3.mp3",
+     "english_file": "scenes/story3_ferryman/tt_young_ferryman_3_en.mp3"
+    },
+    {
+     "id": "tt_ferryman_ferryman_4",
+     "character": "Ferryman",
+     "side": "c",
+     "lang": "tt",
+     "line": "Мин акча турында сорамадым.",
+     "english": "I did not ask about money.",
+     "file": "scenes/story3_ferryman/tt_ferryman_ferryman_4.mp3",
+     "english_file": "scenes/story3_ferryman/tt_ferryman_ferryman_4_en.mp3"
+    },
+    {
+     "id": "tt_grandmother_ferryman_5",
+     "character": "Grandmother",
+     "side": "r",
+     "lang": "tt",
+     "line": "Ул һәрвакыт шулай ди.",
+     "english": "He always says that.",
+     "file": "scenes/story3_ferryman/tt_grandmother_ferryman_5.mp3",
+     "english_file": "scenes/story3_ferryman/tt_grandmother_ferryman_5_en.mp3"
+    },
+    {
+     "id": "tt_young_ferryman_6",
+     "character": "Young woman",
+     "side": "l",
+     "lang": "tt",
+     "line": "Сез аны таныйсызмы, әби?",
+     "english": "Do you know him, Grandmother?",
+     "file": "scenes/story3_ferryman/tt_young_ferryman_6.mp3",
+     "english_file": "scenes/story3_ferryman/tt_young_ferryman_6_en.mp3"
+    },
+    {
+     "id": "tt_grandmother_ferryman_7",
+     "character": "Grandmother",
+     "side": "r",
+     "lang": "tt",
+     "line": "Кырык ел элек ул мине дә чыгарды.",
+     "english": "Forty years ago he took me across too.",
+     "file": "scenes/story3_ferryman/tt_grandmother_ferryman_7.mp3",
+     "english_file": "scenes/story3_ferryman/tt_grandmother_ferryman_7_en.mp3"
+    },
+    {
+     "id": "tt_ferryman_ferryman_8",
+     "character": "Ferryman",
+     "side": "c",
+     "lang": "tt",
+     "line": "Син ул чакта җырлый идең.",
+     "english": "You were singing then.",
+     "file": "scenes/story3_ferryman/tt_ferryman_ferryman_8.mp3",
+     "english_file": "scenes/story3_ferryman/tt_ferryman_ferryman_8_en.mp3"
+    },
+    {
+     "id": "tt_grandmother_ferryman_9",
+     "character": "Grandmother",
+     "side": "r",
+     "lang": "tt",
+     "line": "Мин курка идем. Шуңа җырладым.",
+     "english": "I was afraid. That is why I sang.",
+     "file": "scenes/story3_ferryman/tt_grandmother_ferryman_9.mp3",
+     "english_file": "scenes/story3_ferryman/tt_grandmother_ferryman_9_en.mp3"
+    },
+    {
+     "id": "tt_young_ferryman_10",
+     "character": "Young woman",
+     "side": "l",
+     "lang": "tt",
+     "line": "Мин дә куркам.",
+     "english": "I am afraid too.",
+     "file": "scenes/story3_ferryman/tt_young_ferryman_10.mp3",
+     "english_file": "scenes/story3_ferryman/tt_young_ferryman_10_en.mp3"
+    },
+    {
+     "id": "tt_ferryman_ferryman_11",
+     "character": "Ferryman",
+     "side": "c",
+     "lang": "tt",
+     "line": "Алайса, җырла. Су тыңлый.",
+     "english": "Then sing. The water listens.",
+     "file": "scenes/story3_ferryman/tt_ferryman_ferryman_11.mp3",
+     "english_file": "scenes/story3_ferryman/tt_ferryman_ferryman_11_en.mp3"
+    },
+    {
+     "id": "tt_young_ferryman_12",
+     "character": "Young woman",
+     "side": "l",
+     "lang": "tt",
+     "line": "Без килеп җиттек. Сезгә ни бирим?",
+     "english": "We have arrived. What shall I give you?",
+     "file": "scenes/story3_ferryman/tt_young_ferryman_12.mp3",
+     "english_file": "scenes/story3_ferryman/tt_young_ferryman_12_en.mp3"
+    },
+    {
+     "id": "tt_ferryman_ferryman_13",
+     "character": "Ferryman",
+     "side": "c",
+     "lang": "tt",
+     "line": "Җырың җитә.",
+     "english": "Your song is enough.",
+     "file": "scenes/story3_ferryman/tt_ferryman_ferryman_13.mp3",
+     "english_file": "scenes/story3_ferryman/tt_ferryman_ferryman_13_en.mp3"
+    },
+    {
+     "id": "tt_grandmother_ferryman_14",
+     "character": "Grandmother",
+     "side": "r",
+     "lang": "tt",
+     "line": "Кырык елдан соң ул сине дә хәтерләр.",
+     "english": "After forty years he will remember you too.",
+     "file": "scenes/story3_ferryman/tt_grandmother_ferryman_14.mp3",
+     "english_file": "scenes/story3_ferryman/tt_grandmother_ferryman_14_en.mp3"
+    }
+   ],
+   "mix": "scenes/story3_ferryman.mp3",
+   "mix_with_english": "scenes/story3_ferryman_with_english.mp3",
+   "timeline": {
+    "seconds": 76.4,
+    "timeline": [
+     {
+      "music": true,
+      "start": 1.05
+     },
+     {
+      "id": "tt_young_ferryman_1",
+      "start": 6.55,
+      "end": 10.1
+     },
+     {
+      "id": "tt_ferryman_ferryman_2",
+      "start": 11.05,
+      "end": 13.54
+     },
+     {
+      "id": "tt_young_ferryman_3",
+      "start": 14.49,
+      "end": 15.32
+     },
+     {
+      "id": "tt_ferryman_ferryman_4",
+      "start": 16.27,
+      "end": 18.23
+     },
+     {
+      "id": "tt_grandmother_ferryman_5",
+      "start": 19.18,
+      "end": 21.43
+     },
+     {
+      "id": "tt_young_ferryman_6",
+      "start": 22.38,
+      "end": 25.04
+     },
+     {
+      "id": "tt_grandmother_ferryman_7",
+      "start": 25.99,
+      "end": 28.74
+     },
+     {
+      "music": true,
+      "start": 29.28875
+     },
+     {
+      "id": "tt_ferryman_ferryman_8",
+      "start": 37.09,
+      "end": 39.16
+     },
+     {
+      "id": "tt_grandmother_ferryman_9",
+      "start": 40.11,
+      "end": 43.68
+     },
+     {
+      "id": "tt_young_ferryman_10",
+      "start": 44.63,
+      "end": 45.76
+     },
+     {
+      "id": "tt_ferryman_ferryman_11",
+      "start": 46.71,
+      "end": 49.37
+     },
+     {
+      "music": true,
+      "start": 49.916875
+     },
+     {
+      "id": "tt_young_ferryman_12",
+      "start": 56.62,
+      "end": 60.4
+     },
+     {
+      "id": "tt_ferryman_ferryman_13",
+      "start": 61.35,
+      "end": 62.31
+     },
+     {
+      "id": "tt_grandmother_ferryman_14",
+      "start": 63.26,
+      "end": 66.27
+     },
+     {
+      "music": true,
+      "start": 66.82216666666666
+     }
+    ]
+   },
+   "timeline_with_english": {
+    "seconds": 107.7,
+    "timeline": [
+     {
+      "music": true,
+      "start": 1.05
+     },
+     {
+      "id": "tt_young_ferryman_1",
+      "start": 6.55,
+      "end": 13.0
+     },
+     {
+      "id": "tt_ferryman_ferryman_2",
+      "start": 13.95,
+      "end": 19.36
+     },
+     {
+      "id": "tt_young_ferryman_3",
+      "start": 20.31,
+      "end": 22.63
+     },
+     {
+      "id": "tt_ferryman_ferryman_4",
+      "start": 23.58,
+      "end": 27.42
+     },
+     {
+      "id": "tt_grandmother_ferryman_5",
+      "start": 28.37,
+      "end": 32.47
+     },
+     {
+      "id": "tt_young_ferryman_6",
+      "start": 33.42,
+      "end": 37.73
+     },
+     {
+      "id": "tt_grandmother_ferryman_7",
+      "start": 38.68,
+      "end": 44.19
+     },
+     {
+      "music": true,
+      "start": 44.73791666666666
+     },
+     {
+      "id": "tt_ferryman_ferryman_8",
+      "start": 52.54,
+      "end": 56.05
+     },
+     {
+      "id": "tt_grandmother_ferryman_9",
+      "start": 57.0,
+      "end": 63.53
+     },
+     {
+      "id": "tt_young_ferryman_10",
+      "start": 64.48,
+      "end": 67.18
+     },
+     {
+      "id": "tt_ferryman_ferryman_11",
+      "start": 68.13,
+      "end": 73.29
+     },
+     {
+      "music": true,
+      "start": 73.83645833333334
+     },
+     {
+      "id": "tt_young_ferryman_12",
+      "start": 80.54,
+      "end": 86.88
+     },
+     {
+      "id": "tt_ferryman_ferryman_13",
+      "start": 87.83,
+      "end": 90.31
+     },
+     {
+      "id": "tt_grandmother_ferryman_14",
+      "start": 91.26,
+      "end": 97.57
+     },
+     {
+      "music": true,
+      "start": 98.12270833333334
+     }
+    ]
+   }
+  },
+  {
+   "id": "story4_beekeeper",
+   "title": "The Beekeeper's Winter",
+   "context": "A house by the forest in the southern Urals. Snow to the windows.",
+   "question": "How do you share when there is only enough for one house?",
+   "lines": [
+    {
+     "id": "ba_neighbor_beekeeper_1",
+     "character": "Neighbor",
+     "side": "r",
+     "lang": "ba",
+     "line": "Күрше, ҡыш оҙон. Беҙҙең бал бөттө.",
+     "english": "Neighbor, the winter is long. Our honey is gone.",
+     "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_1.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_1_en.mp3"
+    },
+    {
+     "id": "ba_beekeeper_beekeeper_2",
+     "character": "Beekeeper",
+     "side": "c",
+     "lang": "ba",
+     "line": "Беҙҙә лә аҙ ҡалды.",
+     "english": "We have only a little left too.",
+     "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_2.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_2_en.mp3"
+    },
+    {
+     "id": "ba_wife_beekeeper_3",
+     "character": "His wife",
+     "side": "l",
+     "lang": "ba",
+     "line": "Аҙ булһа ла, бар.",
+     "english": "A little is still something.",
+     "file": "scenes/story4_beekeeper/ba_wife_beekeeper_3.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_wife_beekeeper_3_en.mp3"
+    },
+    {
+     "id": "ba_beekeeper_beekeeper_4",
+     "character": "Beekeeper",
+     "side": "c",
+     "lang": "ba",
+     "line": "Яҙға тиклем етмәҫ.",
+     "english": "It will not last until spring.",
+     "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_4.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_4_en.mp3"
+    },
+    {
+     "id": "ba_wife_beekeeper_5",
+     "character": "His wife",
+     "side": "l",
+     "lang": "ba",
+     "line": "Бал ҡорттары нисек йәшәй?",
+     "english": "How do bees live?",
+     "file": "scenes/story4_beekeeper/ba_wife_beekeeper_5.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_wife_beekeeper_5_en.mp3"
+    },
+    {
+     "id": "ba_beekeeper_beekeeper_6",
+     "character": "Beekeeper",
+     "side": "c",
+     "lang": "ba",
+     "line": "Бергә. Улар бер-береһен йылыта.",
+     "english": "Together. They keep each other warm.",
+     "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_6.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_6_en.mp3"
+    },
+    {
+     "id": "ba_wife_beekeeper_7",
+     "character": "His wife",
+     "side": "l",
+     "lang": "ba",
+     "line": "Беҙ бал ҡорттарынан кәмме ни?",
+     "english": "Are we any less than bees?",
+     "file": "scenes/story4_beekeeper/ba_wife_beekeeper_7.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_wife_beekeeper_7_en.mp3"
+    },
+    {
+     "id": "ba_neighbor_beekeeper_8",
+     "character": "Neighbor",
+     "side": "r",
+     "lang": "ba",
+     "line": "Мин буш ҡул менән килмәнем. Бына он.",
+     "english": "I did not come with empty hands. Here is flour.",
+     "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_8.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_8_en.mp3"
+    },
+    {
+     "id": "ba_wife_beekeeper_9",
+     "character": "His wife",
+     "side": "l",
+     "lang": "ba",
+     "line": "Он бар, бал бар. Тимәк, байрам бар.",
+     "english": "There is flour, there is honey. So there is a feast.",
+     "file": "scenes/story4_beekeeper/ba_wife_beekeeper_9.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_wife_beekeeper_9_en.mp3"
+    },
+    {
+     "id": "ba_beekeeper_beekeeper_10",
+     "character": "Beekeeper",
+     "side": "c",
+     "lang": "ba",
+     "line": "Ҡыш уртаһында байраммы?",
+     "english": "A feast in the middle of winter?",
+     "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_10.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_10_en.mp3"
+    },
+    {
+     "id": "ba_neighbor_beekeeper_11",
+     "character": "Neighbor",
+     "side": "r",
+     "lang": "ba",
+     "line": "Байрам ҡыштан ҡурҡмай.",
+     "english": "A feast is not afraid of winter.",
+     "file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_11.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_neighbor_beekeeper_11_en.mp3"
+    },
+    {
+     "id": "ba_beekeeper_beekeeper_12",
+     "character": "Beekeeper",
+     "side": "c",
+     "lang": "ba",
+     "line": "Яҙ килде. Беҙ барыбыҙ ҙа бында.",
+     "english": "Spring has come. We are all here.",
+     "file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_12.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_beekeeper_beekeeper_12_en.mp3"
+    },
+    {
+     "id": "ba_wife_beekeeper_13",
+     "character": "His wife",
+     "side": "l",
+     "lang": "ba",
+     "line": "Бал бөттө, күрше ҡалды.",
+     "english": "The honey is gone, the neighbor remains.",
+     "file": "scenes/story4_beekeeper/ba_wife_beekeeper_13.mp3",
+     "english_file": "scenes/story4_beekeeper/ba_wife_beekeeper_13_en.mp3"
+    }
+   ],
+   "mix": "scenes/story4_beekeeper.mp3",
+   "mix_with_english": "scenes/story4_beekeeper_with_english.mp3",
+   "timeline": {
+    "seconds": 79.3,
+    "timeline": [
+     {
+      "music": true,
+      "start": 1.05
+     },
+     {
+      "id": "ba_neighbor_beekeeper_1",
+      "start": 10.25,
+      "end": 14.43
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_2",
+      "start": 15.38,
+      "end": 17.14
+     },
+     {
+      "id": "ba_wife_beekeeper_3",
+      "start": 18.09,
+      "end": 19.19
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_4",
+      "start": 20.14,
+      "end": 21.63
+     },
+     {
+      "id": "ba_wife_beekeeper_5",
+      "start": 22.58,
+      "end": 24.61
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_6",
+      "start": 25.56,
+      "end": 29.4
+     },
+     {
+      "id": "ba_wife_beekeeper_7",
+      "start": 30.35,
+      "end": 32.24
+     },
+     {
+      "music": true,
+      "start": 32.78729166666667
+     },
+     {
+      "id": "ba_neighbor_beekeeper_8",
+      "start": 41.19,
+      "end": 44.73
+     },
+     {
+      "id": "ba_wife_beekeeper_9",
+      "start": 45.68,
+      "end": 49.14
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_10",
+      "start": 50.09,
+      "end": 51.8
+     },
+     {
+      "id": "ba_neighbor_beekeeper_11",
+      "start": 52.75,
+      "end": 54.47
+     },
+     {
+      "music": true,
+      "start": 55.01508333333334
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_12",
+      "start": 62.77,
+      "end": 66.47
+     },
+     {
+      "id": "ba_wife_beekeeper_13",
+      "start": 67.42,
+      "end": 69.12
+     },
+     {
+      "music": true,
+      "start": 69.672875
+     }
+    ]
+   },
+   "timeline_with_english": {
+    "seconds": 113.1,
+    "timeline": [
+     {
+      "music": true,
+      "start": 1.05
+     },
+     {
+      "id": "ba_neighbor_beekeeper_1",
+      "start": 10.25,
+      "end": 18.41
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_2",
+      "start": 19.36,
+      "end": 23.11
+     },
+     {
+      "id": "ba_wife_beekeeper_3",
+      "start": 24.06,
+      "end": 27.43
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_4",
+      "start": 28.38,
+      "end": 31.85
+     },
+     {
+      "id": "ba_wife_beekeeper_5",
+      "start": 32.8,
+      "end": 36.5
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_6",
+      "start": 37.45,
+      "end": 43.84
+     },
+     {
+      "id": "ba_wife_beekeeper_7",
+      "start": 44.79,
+      "end": 48.79
+     },
+     {
+      "music": true,
+      "start": 49.33958333333333
+     },
+     {
+      "id": "ba_neighbor_beekeeper_8",
+      "start": 57.74,
+      "end": 64.75
+     },
+     {
+      "id": "ba_wife_beekeeper_9",
+      "start": 65.7,
+      "end": 73.17
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_10",
+      "start": 74.12,
+      "end": 77.76
+     },
+     {
+      "id": "ba_neighbor_beekeeper_11",
+      "start": 78.71,
+      "end": 82.87
+     },
+     {
+      "music": true,
+      "start": 83.42291666666667
+     },
+     {
+      "id": "ba_beekeeper_beekeeper_12",
+      "start": 91.17,
+      "end": 97.42
+     },
+     {
+      "id": "ba_wife_beekeeper_13",
+      "start": 98.37,
+      "end": 102.94
+     },
+     {
+      "music": true,
+      "start": 103.48766666666667
+     }
+    ]
+   }
+  },
+  {
+   "id": "story5_listeners",
+   "title": "The Two Listeners",
+   "context": "A railway carriage between Kazan and Ufa, at night.",
+   "question": "If we understand each other, whose language are we speaking?",
+   "lines": [
+    {
+     "id": "tt_student_listeners_1",
+     "character": "Student",
+     "side": "l",
+     "lang": "tt",
+     "line": "Бабай, сез башкортча сөйләшәсезме?",
+     "english": "Grandfather, are you speaking Bashkort?",
+     "file": "scenes/story5_listeners/tt_student_listeners_1.mp3",
+     "english_file": "scenes/story5_listeners/tt_student_listeners_1_en.mp3"
+    },
+    {
+     "id": "ba_grandfather_listeners_2",
+     "character": "Grandfather",
+     "side": "r",
+     "lang": "ba",
+     "line": "Эйе, ҡыҙым. Ә һин татарса.",
+     "english": "Yes, my girl. And you are speaking Tatar.",
+     "file": "scenes/story5_listeners/ba_grandfather_listeners_2.mp3",
+     "english_file": "scenes/story5_listeners/ba_grandfather_listeners_2_en.mp3"
+    },
+    {
+     "id": "tt_student_listeners_3",
+     "character": "Student",
+     "side": "l",
+     "lang": "tt",
+     "line": "Ләкин мин сезне аңлыйм.",
+     "english": "But I understand you.",
+     "file": "scenes/story5_listeners/tt_student_listeners_3.mp3",
+     "english_file": "scenes/story5_listeners/tt_student_listeners_3_en.mp3"
+    },
+    {
+     "id": "ba_grandfather_listeners_4",
+     "character": "Grandfather",
+     "side": "r",
+     "lang": "ba",
+     "line": "Мин дә һине аңлайым.",
+     "english": "I understand you too.",
+     "file": "scenes/story5_listeners/ba_grandfather_listeners_4.mp3",
+     "english_file": "scenes/story5_listeners/ba_grandfather_listeners_4_en.mp3"
+    },
+    {
+     "id": "tt_student_listeners_5",
+     "character": "Student",
+     "side": "l",
+     "lang": "tt",
+     "line": "Без су дибез.",
+     "english": "We have our word for water.",
+     "file": "scenes/story5_listeners/tt_student_listeners_5.mp3",
+     "english_file": "scenes/story5_listeners/tt_student_listeners_5_en.mp3"
+    },
+    {
+     "id": "ba_grandfather_listeners_6",
+     "character": "Grandfather",
+     "side": "r",
+     "lang": "ba",
+     "line": "Беҙ һыу тибеҙ. Эсһәң, икеһе лә бер.",
+     "english": "We say it our own way. When you drink it, both are the same.",
+     "file": "scenes/story5_listeners/ba_grandfather_listeners_6.mp3",
+     "english_file": "scenes/story5_listeners/ba_grandfather_listeners_6_en.mp3"
+    },
+    {
+     "id": "tt_conductor_listeners_7",
+     "character": "Conductor",
+     "side": "c",
+     "lang": "tt",
+     "line": "Чәй кирәкме?",
+     "english": "Would you like tea?",
+     "file": "scenes/story5_listeners/tt_conductor_listeners_7.mp3",
+     "english_file": "scenes/story5_listeners/tt_conductor_listeners_7_en.mp3"
+    },
+    {
+     "id": "tt_student_listeners_8",
+     "character": "Student",
+     "side": "l",
+     "lang": "tt",
+     "line": "Ике чәй, зинһар.",
+     "english": "Two teas, please.",
+     "file": "scenes/story5_listeners/tt_student_listeners_8.mp3",
+     "english_file": "scenes/story5_listeners/tt_student_listeners_8_en.mp3"
+    },
+    {
+     "id": "ba_grandfather_listeners_9",
+     "character": "Grandfather",
+     "side": "r",
+     "lang": "ba",
+     "line": "Сәй! Был һүҙ ҙә яҡын.",
+     "english": "Tea! That word is close too.",
+     "file": "scenes/story5_listeners/ba_grandfather_listeners_9.mp3",
+     "english_file": "scenes/story5_listeners/ba_grandfather_listeners_9_en.mp3"
+    },
+    {
+     "id": "tt_student_listeners_10",
+     "character": "Student",
+     "side": "l",
+     "lang": "tt",
+     "line": "Димәк, бу бер үк телме?",
+     "english": "So is this the same language?",
+     "file": "scenes/story5_listeners/tt_student_listeners_10.mp3",
+     "english_file": "scenes/story5_listeners/tt_student_listeners_10_en.mp3"
+    },
+    {
+     "id": "ba_grandfather_listeners_11",
+     "character": "Grandfather",
+     "side": "r",
+     "lang": "ba",
+     "line": "Юҡ. Ике йорт, бер урам.",
+     "english": "No. Two houses, one street.",
+     "file": "scenes/story5_listeners/ba_grandfather_listeners_11.mp3",
+     "english_file": "scenes/story5_listeners/ba_grandfather_listeners_11_en.mp3"
+    },
+    {
+     "id": "tt_student_listeners_12",
+     "character": "Student",
+     "side": "l",
+     "lang": "tt",
+     "line": "Ә ишекләр?",
+     "english": "And the doors?",
+     "file": "scenes/story5_listeners/tt_student_listeners_12.mp3",
+     "english_file": "scenes/story5_listeners/tt_student_listeners_12_en.mp3"
+    },
+    {
+     "id": "ba_grandfather_listeners_13",
+     "character": "Grandfather",
+     "side": "r",
+     "lang": "ba",
+     "line": "Ишектәр асыҡ, ҡыҙым.",
+     "english": "The doors are open, my girl.",
+     "file": "scenes/story5_listeners/ba_grandfather_listeners_13.mp3",
+     "english_file": "scenes/story5_listeners/ba_grandfather_listeners_13_en.mp3"
+    }
+   ],
+   "mix": "scenes/story5_listeners.mp3",
+   "mix_with_english": "scenes/story5_listeners_with_english.mp3",
+   "timeline": {
+    "seconds": 64.7,
+    "timeline": [
+     {
+      "music": true,
+      "start": 1.05
+     },
+     {
+      "id": "tt_student_listeners_1",
+      "start": 8.75,
+      "end": 11.9
+     },
+     {
+      "id": "ba_grandfather_listeners_2",
+      "start": 12.85,
+      "end": 15.96
+     },
+     {
+      "id": "tt_student_listeners_3",
+      "start": 16.91,
+      "end": 18.78
+     },
+     {
+      "id": "ba_grandfather_listeners_4",
+      "start": 19.73,
+      "end": 21.23
+     },
+     {
+      "id": "tt_student_listeners_5",
+      "start": 22.18,
+      "end": 23.19
+     },
+     {
+      "id": "ba_grandfather_listeners_6",
+      "start": 24.14,
+      "end": 28.21
+     },
+     {
+      "music": true,
+      "start": 28.75925
+     },
+     {
+      "id": "tt_conductor_listeners_7",
+      "start": 36.56,
+      "end": 37.96
+     },
+     {
+      "id": "tt_student_listeners_8",
+      "start": 38.91,
+      "end": 40.48
+     },
+     {
+      "id": "ba_grandfather_listeners_9",
+      "start": 41.43,
+      "end": 44.59
+     },
+     {
+      "id": "tt_student_listeners_10",
+      "start": 45.54,
+      "end": 47.65
+     },
+     {
+      "id": "ba_grandfather_listeners_11",
+      "start": 48.6,
+      "end": 50.13
+     },
+     {
+      "id": "tt_student_listeners_12",
+      "start": 51.08,
+      "end": 51.93
+     },
+     {
+      "id": "ba_grandfather_listeners_13",
+      "start": 52.88,
+      "end": 54.57
+     },
+     {
+      "music": true,
+      "start": 55.12016666666667
+     }
+    ]
+   },
+   "timeline_with_english": {
+    "seconds": 93.4,
+    "timeline": [
+     {
+      "music": true,
+      "start": 1.05
+     },
+     {
+      "id": "tt_student_listeners_1",
+      "start": 8.75,
+      "end": 14.43
+     },
+     {
+      "id": "ba_grandfather_listeners_2",
+      "start": 15.38,
+      "end": 21.92
+     },
+     {
+      "id": "tt_student_listeners_3",
+      "start": 22.87,
+      "end": 26.53
+     },
+     {
+      "id": "ba_grandfather_listeners_4",
+      "start": 27.48,
+      "end": 30.56
+     },
+     {
+      "id": "tt_student_listeners_5",
+      "start": 31.51,
+      "end": 34.31
+     },
+     {
+      "id": "ba_grandfather_listeners_6",
+      "start": 35.26,
+      "end": 43.59
+     },
+     {
+      "music": true,
+      "start": 44.140375
+     },
+     {
+      "id": "tt_conductor_listeners_7",
+      "start": 51.94,
+      "end": 54.68
+     },
+     {
+      "id": "tt_student_listeners_8",
+      "start": 55.63,
+      "end": 58.5
+     },
+     {
+      "id": "ba_grandfather_listeners_9",
+      "start": 59.45,
+      "end": 65.27
+     },
+     {
+      "id": "tt_student_listeners_10",
+      "start": 66.22,
+      "end": 70.62
+     },
+     {
+      "id": "ba_grandfather_listeners_11",
+      "start": 71.57,
+      "end": 75.92
+     },
+     {
+      "id": "tt_student_listeners_12",
+      "start": 76.87,
+      "end": 78.87
+     },
+     {
+      "id": "ba_grandfather_listeners_13",
+      "start": 79.82,
+      "end": 83.29
+     },
+     {
+      "music": true,
+      "start": 83.84191666666666
+     }
+    ]
+   }
+  }
+ ]
+}
