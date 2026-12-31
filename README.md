@@ -735,6 +735,8 @@ Working offline, the painter and useful models: [docs/offline-and-huggingface.md
 
 Building on two laptops, and which one does what: [docs/two-laptops.md](docs/two-laptops.md).
 
+Setting up a new computer or phone in under an hour, with Claude, ChatGPT, Obsidian, ElevenLabs, Hermes and Docker: [docs/new-device-setup.md](docs/new-device-setup.md).
+
 Talking to Claude Code from Telegram, and sharing a change with a commit, a push and a pull request: [docs/telegram-claude-bot.md](docs/telegram-claude-bot.md).
 
 The same guide explains how to restart the bot, and how knowledge reaches the separate Hermes bot:
