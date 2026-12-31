@@ -728,6 +728,8 @@ Working offline, the painter and useful models: [docs/offline-and-huggingface.md
 
 Building on two laptops, and which one does what: [docs/two-laptops.md](docs/two-laptops.md).
 
+Talking to Claude Code from Telegram, and sharing a change with a commit, a push and a pull request: [docs/telegram-claude-bot.md](docs/telegram-claude-bot.md).
+
 ---
 
 ## BashTat Net: the word graph
