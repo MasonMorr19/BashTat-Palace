@@ -141,7 +141,9 @@ docker stop peace-bot
 
 When the host remains awake, `unless-stopped` can resume a previously running
 container after the engine restarts. An explicitly stopped container stays stopped
-until you start it. Use the [Docker restart policy documentation](https://docs.docker.com/engine/containers/start-containers-automatically/)
+until you start it, so stop the bot before you quit Docker. On Windows, one script shows and stops
+Hermes, Docker and the Claude bot: see
+[Stop the bots and Docker](telegram-claude-bot.md#stop-the-bots-and-docker). Use the [Docker restart policy documentation](https://docs.docker.com/engine/containers/start-containers-automatically/)
 for details. Inspect logs privately if the bot does not reply; never paste raw logs
 or full configuration into issues or public chats.
 
