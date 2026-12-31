@@ -14,18 +14,19 @@
  box.style.cssText='pointer-events:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);max-width:min(620px,92vw);padding:10px 16px;background:#132b39ee;color:#fff4dd;border:1px solid #dfbd7f;border-radius:10px;font:16px/1.4 system-ui,sans-serif;z-index:9999;display:none';
  document.body.append(box);
  let sign=null;
- function board(text){ // the same caption inside the headset, above the room picture
+ function board(text){ // the same caption inside the headset: above the room picture, or in Peace Commons
   if(sign){
    const mesh=sign.getObject3D('mesh');
    mesh?.material.map.dispose();mesh?.material.dispose();mesh?.geometry.dispose();
    sign.remove();sign=null;
   }
-  const room=$('palaceRoom');if(!room||!text||!window.THREE)return;
+  const room=(window.PeaceCommons?.info.state!=='idle'&&$('peaceCaption'))||$('palaceRoom');
+  if(!room||!text||!window.THREE)return;
   const c=document.createElement('canvas');c.width=1400;c.height=260;const g=c.getContext('2d');
   g.fillStyle='#132b39';g.fillRect(0,0,1400,260);g.fillStyle='#fff4dd';g.font='44px sans-serif';g.textAlign='center';g.textBaseline='middle';
   const rows=[''];for(const w of text.split(' ')){const t=(rows.at(-1)+' '+w).trim();if(g.measureText(t).width<1320)rows[rows.length-1]=t;else rows.push(w)}
   rows.slice(0,5).forEach((r,i)=>g.fillText(r,700,130+(i-(Math.min(rows.length,5)-1)/2)*50));
-  const e=document.createElement('a-entity');e.setAttribute('position','0 6.5 -5.8');room.append(e);sign=e;
+  const e=document.createElement('a-entity');e.setAttribute('position',room.dataset.board||'0 6.5 -5.8');room.append(e);sign=e;
   const add=()=>{if(sign!==e)return;const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;e.setObject3D('mesh',new THREE.Mesh(new THREE.PlaneGeometry(6,1.12),new THREE.MeshBasicMaterial({map:t,toneMapped:false})))};
   if(e.hasLoaded)add();else e.addEventListener('loaded',add,{once:true});
  }
@@ -39,7 +40,7 @@
   a.onended=()=>end(true);a.onerror=()=>{caption(l.text+'  (clip did not play)');wait=setTimeout(()=>end(true),2500)};
   a.play().catch(()=>a.onerror?.());
  })}
- function say(ids,finished){
+ function say(ids,hold){ // hold keeps the headset caption up until the next line or stop()
   stop();
   const t=run;
   ids=ids.filter(id=>Object.hasOwn(LINES,id));
@@ -49,7 +50,7 @@
     if(id.startsWith('hello_'))greeted.add(id);
     if(!await one(id,t))return;
    }
-   if(t===run){caption('');finished?.()}
+   if(t===run){if(hold)box.style.display='none';else caption('')}
   },700);
  }
  function room(){
