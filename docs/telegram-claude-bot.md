@@ -125,6 +125,50 @@ Only approve a code that you asked for yourself.
 The bot for [Hermes](https://github.com/NousResearch/hermes-agent) is a different program.
 If you run both, give each one its own bot and token.
 
+## Restart the bot
+
+Restarting closes the Claude program that runs the bot and opens a new one. Do it after you change a
+setting, a plugin or the bot's instructions, because Claude reads those only when it starts.
+
+1. Wait until the bot has finished answering. A restart cuts off whatever it is doing.
+2. Close the bot window, or type `/exit` in it. This also stops the small helper program (`bun`) that
+   talks to Telegram.
+3. Start the bot again:
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File tools\telegram_bot\start_bot.ps1
+   ```
+
+4. Wait about 30 seconds, then send it a message.
+
+| What | After a restart |
+| --- | --- |
+| Bot name, token and pairing | Kept. They are saved on your PC, so you do not pair again |
+| Your files and the chat you see in Telegram | Kept |
+| What Claude remembers of the conversation | Starts empty with `start_bot.ps1`. The old one stays saved on your PC |
+| Settings, plugins and bot instructions | Read again, so changes take effect |
+
+To continue an old conversation instead, start `claude` yourself with `--resume <session id>`, the
+same `--channels` option and the same `TELEGRAM_STATE_DIR` that `start_bot.ps1` uses. The whole old
+conversation is then sent with every message, which uses more of your plan.
+
+Never start a second copy while the first is open. Two copies share the messages, and some get lost.
+
+## Pass knowledge from Claude and ChatGPT to Hermes
+
+```text
+(Claude + ChatGPT) --> you check it --> Hermes
+```
+
+Claude, ChatGPT and Hermes do not share a memory. Nothing moves between them by itself:
+
+1. Ask Claude or ChatGPT for a short note of what was decided, with the source of each fact.
+2. Read it. Take out private details, tokens and anything you are not sure of.
+3. Send the note to your Hermes bot and ask it to save it as a draft.
+
+Setting up the Hermes bot is covered in
+[pull request 186](https://github.com/MasonMorr19/BashTat-Palace/pull/186).
+
 ## Spoken answers with ElevenLabs
 
 1. In Claude's settings, open **Connectors**, add **ElevenLabs** and sign in with your own account.
