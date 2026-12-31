@@ -25,6 +25,7 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 
 - [3D Memory Palace VR](#3d-memory-palace-vr)
 - [Project scope and release status](#project-scope-and-release-status)
+- [Hermes Peace Bot companion setup](docs/hermes-peace-bot.md)
 
 1. [At a glance](#at-a-glance)
 2. [The idea](#the-idea)
@@ -55,6 +56,8 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 ---
 
 ## 3D Memory Palace VR
+
+**Optional development companion:** [Hermes Peace Bot on Windows, Debian and Fedora](docs/hermes-peace-bot.md) explains private Telegram access to a containerized Hermes agent, reviewed project handoffs and draft voice-production planning. The bot is not part of the offline VR runtime, and no private credentials or audio are required.
 
 **VR narrator.** Mason is a computer-made guide for Palace rooms and Peace Commons.
 Press **Alt+N** to turn narration off or on. Captions marked “not recorded yet” have no audio.
