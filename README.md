@@ -735,6 +735,12 @@ Working offline, the painter and useful models: [docs/offline-and-huggingface.md
 
 Building on two laptops, and which one does what: [docs/two-laptops.md](docs/two-laptops.md).
 
+Talking to Claude Code from Telegram, and sharing a change with a commit, a push and a pull request: [docs/telegram-claude-bot.md](docs/telegram-claude-bot.md).
+
+The same guide explains how to restart the bot, and how knowledge reaches the separate Hermes bot:
+**(Claude + ChatGPT) → you check it → Hermes**. The three do not share a memory, so a short note that you
+have read carries it across.
+
 ---
 
 ## BashTat Net: the word graph
