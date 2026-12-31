@@ -122,6 +122,7 @@ window.PalaceRooms=(()=>{
   paceShown='';pacePanel=panel(2.4,3,6.5,2.2,1.1,'Journey pace',['No timer set','Select for 20 minutes'],startPace,180);
   for(const [x,z] of [[0,-2.3],[-3,0],[3,0],[0,4]])make('a-circle',{position:p(x,.035,z),rotation:'-90 0 0',radius:.48,class:'interactable',material:'shader:flat;color:#d3ad64;opacity:.87;transparent:true'}).addEventListener('click',()=>stand(x,z));
   NatureSound.scene({water:watery(),night:false});animate();showWords();home();render();
+  window.PalaceNarrator?.room();
  }
  const stageNameOf=i=>data().language==='explore'?EXPLORE_STAGES[i]:STAGES[i];
  function clear(){effects?.dispose();effects=null;root?.remove();root=null;for(const a of assets)a.dispose();assets=[];moving=[];clouds=[];birds=[];recall=soundPanel=pacePanel=null}
