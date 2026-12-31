@@ -3,6 +3,7 @@
 Run:  python tools/check.py [--summary health.md]
 Checks the invariants listed in docs/PLAN.md ("Invariants").
 """
+import hashlib
 import json
 import pathlib
 import subprocess
@@ -23,6 +24,47 @@ def tracked_files(root):
     except (OSError, subprocess.CalledProcessError):
         return []
     return res.stdout.splitlines()
+
+
+# The public narrator has one designed voice. The owner's real voice never belongs in this repository.
+NARRATOR_VOICE = "dbNx5GVSCCHMpkEnLXs2"  # ElevenLabs "Mason - Public (generic)"
+PRIVATE_NAMES = ("palacenarrator/", "clip-links.json", "narrator.env", "my-voice-fingerprints.json")
+
+
+def private_narrator_files(paths):
+    """Tracked files that belong to the owner's private narrator kit."""
+    return [p for p in paths if any(("/" + p.lower()).find("/" + name) >= 0 for name in PRIVATE_NAMES)]
+
+
+def narrator_problems(folder):
+    lines = json.loads((folder / "lines.json").read_text(encoding="utf-8"))["lines"]
+    errors = []
+    seen = {}
+    ids, names = set(), set()
+    clips = {p.name for p in (folder / "clips").glob("*.mp3") if p.is_file()}
+    for line in lines:
+        key, name = line["id"], line["file"]
+        if key in ids:
+            errors.append(f"duplicate narrator ID {key}")
+        if name in names or name != key + ".mp3" or "/" in name or "\\" in name:
+            errors.append(f"invalid or repeated narrator file {name}")
+        if line["ready"] and name not in clips:
+            errors.append(f"missing ready clip {name}")
+        if name in clips:
+            if not line["ready"]:
+                errors.append(f"clip {name} exists but its line is not marked ready")
+            if line.get("voice_id") != NARRATOR_VOICE:
+                errors.append(f"clip {name} is not recorded as the public generic voice")
+            sha = hashlib.sha256((folder / "clips" / name).read_bytes()).hexdigest()
+            if line.get("sha256") != sha:
+                errors.append(f"clip {name} does not match its sha256")
+            if sha in seen:
+                errors.append(f"clips {seen[sha]} and {name} are the same sound")
+            seen.setdefault(sha, name)
+        ids.add(key)
+        names.add(name)
+    errors.extend(f"unlisted narrator clip {name}" for name in sorted(clips - names))
+    return errors
 
 
 def problems(root=ROOT):
@@ -84,6 +126,8 @@ def summary(found, root=ROOT):
 
 def main():
     found = problems()
+    found.extend(narrator_problems(ROOT / "app/vr-expanding-world/narrator"))
+    found.extend(f"private narrator file in the public repository: {p}" for p in private_narrator_files(tracked_files(ROOT)))
     if "--summary" in sys.argv:
         out = pathlib.Path(sys.argv[sys.argv.index("--summary") + 1])
         out.write_text(summary(found), encoding="utf-8")
