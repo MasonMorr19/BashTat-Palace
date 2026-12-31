@@ -25,6 +25,25 @@ def tracked_files(root):
     return res.stdout.splitlines()
 
 
+def narrator_problems(folder):
+    lines = json.loads((folder / "lines.json").read_text(encoding="utf-8"))["lines"]
+    errors = []
+    ids, names = set(), set()
+    clips = {p.name for p in (folder / "clips").glob("*.mp3") if p.is_file()}
+    for line in lines:
+        key, name = line["id"], line["file"]
+        if key in ids:
+            errors.append(f"duplicate narrator ID {key}")
+        if name in names or name != key + ".mp3" or "/" in name or "\\" in name:
+            errors.append(f"invalid or repeated narrator file {name}")
+        if line["ready"] and name not in clips:
+            errors.append(f"missing ready clip {name}")
+        ids.add(key)
+        names.add(name)
+    errors.extend(f"unlisted narrator clip {name}" for name in sorted(clips - names))
+    return errors
+
+
 def problems(root=ROOT):
     out = []
     man = load_manifest(root)
@@ -84,6 +103,7 @@ def summary(found, root=ROOT):
 
 def main():
     found = problems()
+    found.extend(narrator_problems(ROOT / "app/vr-expanding-world/narrator"))
     if "--summary" in sys.argv:
         out = pathlib.Path(sys.argv[sys.argv.index("--summary") + 1])
         out.write_text(summary(found), encoding="utf-8")

@@ -19,7 +19,7 @@ From this directory run `python -m http.server 8673 --bind 127.0.0.1`, then visi
 - Native Gamepad controller profile, analog desktop movement, optional Quest grip inspection, spatial object study and in-world action menu.
 - Twelve original Blender physical objects for market, cafe, school and arena stations; text-first vocabulary labels.
 - Three original tileable PBR material families (brick, aged concrete, wood), distance-based decoration batches, contact shadows and wet-pavement material variation.
-- Peace Commons: fictional dialogue captions and alternate peaceful outcomes; optional user-supplied local narrator file.
+- Peace Commons: fictional dialogue captions and two peaceful outcomes narrated by Mason.
 
 ## Media and privacy
 
@@ -51,3 +51,19 @@ NASA Blue Marble historical imagery: see `geo-sources.json`. CC0 Poly Haven asse
 Publish a tested public-safe development checkpoint every three versions, starting V58, then V61, V64, V67, etc. Keep main and each local experimental build unchanged. Use a separate branch/draft pull request, verify the staged file list and public desktop/offline behavior, and report the PR URL and any missing hardware/recording tests before merging. No automatic merges or public private-media uploads.
 
 See V64 ASSET SOURCES.md for original additions and QA.md for validation limits. The private/local test does not imply that the separate public edition has passed real desktop, offline, or hardware playtests.
+
+## Public narrator
+
+Mason welcomes you once per visit, introduces places and guides both endings in Peace Commons.
+Select a word, change rooms or leave to stop narration. **Alt+N** saves your preference on this device.
+A caption with “not recorded yet” is silent. The first release contains captions only.
+
+The intended computer-made voice is **Mason - Public (generic)**. Only approved, designed
+voice clips belong here. Treat all ElevenLabs audio as **non-commercial** pending rights confirmation.
+Keep language review flags until a native speaker checks the lines.
+
+Keep IDs stable in `narrator/lines.json`. The displayed words come from `text`.
+Use the exact `prompt` for Eleven v4 and the exact `file` under `narrator/clips/`.
+Mark a line ready only after its MP3 exists. Run `python tools/check.py` from the repository root.
+Bump the matching cache names in `sw.js` and `offline-cache.js` when changing the manifest or clips,
+then prepare offline access again. Use a separate origin for each installation to keep caches independent.
