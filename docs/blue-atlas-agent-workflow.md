@@ -149,6 +149,46 @@ comparison checks. Windows and Debian v3.2 UI tests, physical headset/controller
 tests and direct model/provider transport remain unverified. No pilot audio
 was generated, no production app edits or automated external calls occurred.
 
+### 3.2 Choose the right workflow (v3.3 Experiment Desk preview)
+
+An experiment does not have to run through the full six-agent process. The
+owner can choose and change the workflow per idea:
+
+- **Standalone exploration:** build or play a separate legacy prototype;
+  keep notes if useful. No automatic research or approval cycle is needed
+  for local experimentation. This is not permission to publish.
+- **Individual assistant:** select one specialist for a defined public-safe
+  goal. Save the idea and preview/copy/download the manual brief. Private
+  notes are excluded; no provider call or message is sent automatically.
+- **Coordinated Workbench candidate:** when the idea deserves collective
+  consideration, explicitly queue it for a new task scope. The existing
+  BA-PILOT-001 six-lane history remains intact; new candidates cannot inherit
+  old approvals. Additional task-specific boards are a future improvement.
+
+The v3.3 staged Experiment Desk includes editable project, title, priority,
+mode, local status, acceptance step, private notes and revision history,
+with search, mode filters, and manual brief export. It starts with 13
+planning tracks plus the separate H1 legacy prototype, in standalone
+exploration mode until the owner chooses otherwise. Ideas can move between
+modes without changing the existing pilot approvals. Full local SQLite
+backup includes the desk; the pilot text export does not. No spend,
+recording, release or production authorization follows from a mode choice.
+
+The H1 legacy journey is an independent offline illustrated prototype with
+five scenes, twelve interactive knowledge markers, eleven source records
+and the nineteen unchanged pending dialogue lines. It labels the route
+as fictional and shows heritage references separately. It can be explored
+without the Workbench; a future candidate for integration can be queued
+when the owner chooses. It is not a 3D geographic world or a language
+signoff.
+
+The v3.3 preview passed 26 core, 43 evidence/revision, 28 idea registry and
+19 Firefox checks (116 total) using isolated synthetic tests. Its copied
+database preserved all six existing pilot approvals, audit history,
+revision snapshots and original evidence exactly. It is a staging preview,
+not a live switch; Fedora v3.2 remains authoritative until owner approval.
+Windows, Debian and physical XR testing remain separate.
+
 ## 4. First pilot: from research to working staging
 
 BA-PILOT-001 is a **fictional Tagalog jeepney journey**. The Qwen research
