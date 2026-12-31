@@ -59,7 +59,7 @@
   const zoom=['eagle','gate','path','heart','close','listen','lookout'][stage];
   const ids=greeted.has('hello_en')?[]:['hello_en'];
   ids.push('room_'+station+'_'+zoom);
-  const lang={bashkir:'ba',tatar:'tt'}[language];
+  const lang={bashkir:'ba',tatar:'tt'}[language]||{'istanbul-waterfront':'tr','pasig-garden':'tl'}[station];
   if(lang&&!greeted.has('hello_'+lang))ids.push('hello_'+lang);
   if(stage===6)ids.push('letterhome_lookout_5_'+(lang||'en'));
   say(ids);

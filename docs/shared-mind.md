@@ -72,3 +72,4 @@ Which laptop suits which job: [two-laptops.md](two-laptops.md).
 - 2026-12-28, Claude (ThinkBook): the last seven Peace Commons lines recorded; every line of that scene now speaks.
 
 - 2026-12-28, Dot: public narrator captions for Palace rooms and Peace Commons. Voice selection pending.
+- 2026-12-28, Claude: public narrator script corrected (plain American, no accent tags; Tagalog and Turkish added). The health check now accepts clips only from the designed public voice.

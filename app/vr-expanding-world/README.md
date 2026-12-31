@@ -57,13 +57,16 @@ See V64 ASSET SOURCES.md for original additions and QA.md for validation limits.
 Mason welcomes you once per visit, introduces places and guides both endings in Peace Commons.
 Select a word, change rooms or leave to stop narration. **Alt+N** saves your preference on this device.
 A caption with “not recorded yet” is silent. The first release contains captions only.
+It has 92 lines in English, Russian, Tatar, Bashkort, Tagalog and Turkish; greetings follow the place.
 
-The intended computer-made voice is **Mason - Public (generic)**. Only approved, designed
-voice clips belong here. Treat all ElevenLabs audio as **non-commercial** pending rights confirmation.
+The computer-made voice is **Mason - Public (generic)** (ElevenLabs voice ID `dbNx5GVSCCHMpkEnLXs2`), a designed
+plain American voice with no accent tags. It speaks all six languages. Only its clips belong here: never a recording
+or clone of a real person. Treat all ElevenLabs audio as **non-commercial** pending rights confirmation.
 Keep language review flags until a native speaker checks the lines.
 
 Keep IDs stable in `narrator/lines.json`. The displayed words come from `text`.
 Use the exact `prompt` for Eleven v4 and the exact `file` under `narrator/clips/`.
-Mark a line ready only after its MP3 exists. Run `python tools/check.py` from the repository root.
+Mark a line ready only after its MP3 exists, and add its `voice_id` and `sha256`. The check fails on any other voice,
+a changed file, two identical clips, or a file from the owner's private narrator kit. Run `python tools/check.py` from the repository root.
 Bump the matching cache names in `sw.js` and `offline-cache.js` when changing the manifest or clips,
 then prepare offline access again. Use a separate origin for each installation to keep caches independent.
