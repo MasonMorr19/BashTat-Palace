@@ -1,5 +1,6 @@
 # Asks for the Telegram bot token (hidden), checks it with Telegram, then saves it.
-$dir = Join-Path $HOME '.claude\channels\telegram'
+# The bot has its own folder, so other Claude windows do not pick up the token and take its messages.
+$dir = Join-Path $HOME '.claude\channels\my-telegram-bot'
 while ($true) {
     $secure = Read-Host 'Paste the bot token here, then press Enter (it stays hidden)' -AsSecureString
     $token = [Net.NetworkCredential]::new('', $secure).Password.Trim()

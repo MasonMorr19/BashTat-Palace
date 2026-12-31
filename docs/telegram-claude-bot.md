@@ -1,7 +1,7 @@
 # Talk to Claude Code from Telegram (Windows)
 
 This guide connects your own Telegram bot to Claude Code on a Windows PC, using the official
-Telegram plugin. The last part shows how to share a change like this one with a commit, a push
+Telegram plugin. The bot can answer in text or, with ElevenLabs, out loud. The last part shows how to share a change like this one with a commit, a push
 and a pull request.
 
 It is an optional helper for working on the project. The palace apps do not need it and still
@@ -14,6 +14,8 @@ and about 15 minutes.
 
 - The bot answers only while the PC is awake, online, and the Claude window is open.
 - The bot reaches Claude Code on your PC. Let only your own Telegram account use it.
+- Everyone needs their own bot, their own Claude account and, for audio, their own ElevenLabs account.
+  Do not share a sign-in or a token.
 - The bot token works like a password. Never put it in a chat, a screenshot or this repository.
 
 ## 1. Make the bot
@@ -24,7 +26,19 @@ and about 15 minutes.
 
 For a bot you already have, send `/mybots`, pick the bot and choose **API Token**.
 
-## 2. Install Bun and Claude Code
+## 2. Get the project, Bun and Claude Code
+
+The helper scripts are in this repository. With the [GitHub CLI](https://cli.github.com) installed:
+
+```powershell
+gh repo clone MasonMorr19/BashTat-Palace -- --depth 1
+```
+
+```powershell
+cd BashTat-Palace
+```
+
+It is a big download, because the project holds many sound files and pictures.
 
 The plugin runs on [Bun](https://bun.sh). In PowerShell, see whether you have it:
 
@@ -54,13 +68,15 @@ Do this step first. If the plugin starts without a token it stops, and Claude Co
 From the root of this repository, run:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\save_telegram_token.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\telegram_bot\save_token.ps1
 ```
 
 Paste the token and press **Enter**. It stays hidden. The script asks Telegram whether the token
 is real, saves it only if it is, and prints **SAVED** with your bot's name.
 
-The token is saved outside the repository, in `.claude\channels\telegram\.env` in your user folder.
+The token is saved outside the repository, in `.claude\channels\my-telegram-bot\.env` in your user
+folder. The bot has a folder of its own on purpose. With the plugin's usual folder, the Claude desktop
+app can start a second copy of the bot that takes your messages and never answers.
 
 ## 4. Add the plugin and start
 
@@ -69,7 +85,7 @@ The token is saved outside the repository, in `.claude\channels\telegram\.env` i
 ```
 
 ```powershell
-& "$HOME\.local\bin\claude.exe" --channels plugin:telegram@claude-plugins-official
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\telegram_bot\start_bot.ps1
 ```
 
 Keep this window open: it is the bot. Near the top it should mention **Channels**.
@@ -82,6 +98,8 @@ Keep this window open: it is the bot. Near the top it should mention **Channels*
    ```text
    /telegram:access pair <code>
    ```
+
+   `/start` and `/status` do not give a code. Any ordinary message does.
 
 3. Lock the bot so that strangers cannot ask for a code:
 
@@ -97,9 +115,10 @@ Only approve a code that you asked for yourself.
 
 | What you see | What to do |
 | --- | --- |
-| No reply at all | Check that the Claude window is open and was started with `--channels` |
+| No reply at all | Check that the Claude window is open and was started with `start_bot.ps1` |
 | The log says `TELEGRAM_BOT_TOKEN required` | Do step 3, then close Claude and start it again |
 | It still fails just after you saved the token | Leave the Claude window open. It tries again by itself within about 15 minutes |
+| You were paired, but messages get no answer | A second copy of the bot may be taking them. Check that `.claude\channels\telegram` has no `.env` file, then restart the Claude app and the bot |
 | The log says `409 Conflict` | Another program is using the same bot. Use one program per token |
 | The token was shown to someone | In BotFather, choose **Revoke current token**, then do step 3 again |
 
@@ -108,9 +127,33 @@ If you run both, give each one its own bot and token.
 
 ## Spoken answers with ElevenLabs
 
-The plugin can receive voice messages and send audio files of up to 50 MB. Speech itself needs an
-ElevenLabs account, and every spoken answer uses credits. This part is not set up or tested in this
-guide yet.
+1. In Claude's settings, open **Connectors**, add **ElevenLabs** and sign in with your own account.
+2. Install Python and [ffmpeg](https://ffmpeg.org), then the speech-to-text package:
+
+   ```powershell
+   python -m pip install faster-whisper
+   ```
+
+3. Close the bot window and start the bot again.
+4. Hold the microphone in Telegram and speak, or type "Reply with audio" and your question.
+
+Your PC turns your voice into text by itself, for free. The first voice message is slow, because a
+speech model of about 500 MB is downloaded. It is a small model and can mishear less common languages.
+
+## Keep usage low
+
+There are two separate allowances: your Claude plan and your ElevenLabs credits.
+
+| Habit | Why it helps |
+| --- | --- |
+| Type when you do not need audio | Text answers use no ElevenLabs credits |
+| Keep the 300-character limit on speech | One spoken answer of 298 characters used about 150 credits |
+| Stay on the lighter model that `start_bot.ps1` picks | `-Model opus` uses more of your Claude plan |
+| Type `/clear` in the bot window when you change subject | Every message sends the whole conversation again |
+| Turn off connectors and plugins you do not use | They add to every message. With many turned on, a plain "Hi" carried about 98,000 tokens |
+| Ask small questions | A big job, such as "compare all my projects", uses far more than a chat |
+
+Type `/usage` in the bot window to see how much of your Claude plan is left.
 
 ## Share a change: commit, push, pull request
 
