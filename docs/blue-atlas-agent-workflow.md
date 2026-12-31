@@ -149,7 +149,7 @@ comparison checks. Windows and Debian v3.2 UI tests, physical headset/controller
 tests and direct model/provider transport remain unverified. No pilot audio
 was generated, no production app edits or automated external calls occurred.
 
-### 3.2 Choose the right workflow (v3.3 Experiment Desk preview)
+### 3.2 Choose the right workflow (v3.3 live Experiment Desk)
 
 An experiment does not have to run through the full six-agent process. The
 owner can choose and change the workflow per idea:
@@ -165,7 +165,7 @@ owner can choose and change the workflow per idea:
   BA-PILOT-001 six-lane history remains intact; new candidates cannot inherit
   old approvals. Additional task-specific boards are a future improvement.
 
-The v3.3 staged Experiment Desk includes editable project, title, priority,
+The v3.3 Experiment Desk includes editable project, title, priority,
 mode, local status, acceptance step, private notes and revision history,
 with search, mode filters, and manual brief export. It starts with 13
 planning tracks plus the separate H1 legacy prototype, in standalone
@@ -185,9 +185,8 @@ signoff.
 The v3.3 preview passed 26 core, 43 evidence/revision, 28 idea registry and
 19 Firefox checks (116 total) using isolated synthetic tests. Its copied
 database preserved all six existing pilot approvals, audit history,
-revision snapshots and original evidence exactly. It is a staging preview,
-not a live switch; Fedora v3.2 remains authoritative until owner approval.
-Windows, Debian and physical XR testing remain separate.
+revision snapshots and original evidence exactly. After owner acceptance, v3.3 was promoted to the existing Fedora authority; all six approvals, 14 idea records, original evidence, audit and revision history were preserved. The v3.2 rollback is retained privately; the duplicate preview is retired.
+The [Workbench source and its own start guide](../tools/blue-atlas-workbench/README.md) are included without live data. Windows, Debian and physical XR testing remain separate.
 
 ## 4. First pilot: from research to working staging
 
