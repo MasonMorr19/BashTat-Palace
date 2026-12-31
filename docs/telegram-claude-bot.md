@@ -180,6 +180,38 @@ Add `-WhatIf` to see what it would stop without stopping anything.
 - Stopping cuts off anything a bot is doing. Tokens, settings and saved conversations are kept.
 - Other tools that use Docker, such as Claude's Docker connection, stop working until you open it again.
 
+## Leave the Claude bot on, or turn it off?
+
+The Claude bot and a Hermes bot in Docker are separate. Closing Docker turns Hermes off, and the Claude
+bot stays on. The Claude bot does not need Docker. Without it, Claude only loses the extra tools that
+run in Docker, if you added any.
+
+| Leave it on | Turn it off |
+| --- | --- |
+| You want to message Claude from your phone | You will not use it for a while |
+| Waiting for messages uses none of your Claude plan. Messages, and the work they start, do | You want the memory back |
+| The PC has to stay awake for it to answer | You do not want it able to work on your files right now |
+
+To turn off only the Claude bot:
+
+1. Check in Telegram that it has finished its last job.
+2. Run `stop_apps.ps1` as shown above, type **1** and press Enter.
+3. Wait a few seconds. It should say `Claude Telegram bot : stopped`.
+
+It does not answer messages while it is off. To turn it back on, run `start_bot.ps1` and leave that
+window open:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\telegram_bot\start_bot.ps1
+```
+
+To turn Hermes back on, open Docker Desktop, wait until it is running, then use the name of your
+container:
+
+```powershell
+docker start peace-bot
+```
+
 ## Pass knowledge from Claude and ChatGPT to Hermes
 
 ```text
