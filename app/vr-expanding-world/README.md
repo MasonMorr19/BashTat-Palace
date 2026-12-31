@@ -1,4 +1,6 @@
-# Memory Palace V64 | Natural World
+# Memory Palace VR | Public edition, 31 December 2026
+
+**Which version is this?** The V64 Natural World with everything added to it since: Palace rooms, A Village Evening, character voices, spoken dialogue and the V78 Character Studio (its own page, `character-studio/`). Versions after V78 are private builds on the owner's computer. When you publish a checkpoint, change the date and versions here, in the page title and in the small line above the heading.
 
 Public-safe development checkpoint. This is a separate snapshot, not a replacement for the original private build or main.
 
