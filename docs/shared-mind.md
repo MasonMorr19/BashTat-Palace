@@ -23,7 +23,9 @@ Places and stories hold the words. The stories end in peace.
 | Claude, app session | ThinkPad | audio packs, research, explaining |
 | Listening check | ThinkBook | hears every BashTat clip and scores it |
 
-Which laptop suits which job: [two-laptops.md](two-laptops.md).\nFor the current shared Workbench, agent roles, separate bot transports and release gates, read\n[BLUE ATLAS operational workflow](blue-atlas-agent-workflow.md).
+Which laptop suits which job: [two-laptops.md](two-laptops.md).
+For the current shared Workbench, agent roles, separate bot transports and release gates, read
+[BLUE ATLAS operational workflow](blue-atlas-agent-workflow.md).
 
 ## Now (28 December 2026)
 
