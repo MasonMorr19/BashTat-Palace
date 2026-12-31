@@ -75,6 +75,7 @@ window.InteriorWorld=(()=>{
     box(group,walnut,2.33,.45,-.9,1.3,.12,.56);for(const x of [1.88,2.78])box(group,dark,x,.23,-.9,.09,.44,.48);bounds(r,2.33,-.9,1.3,.56);
     frameArt(group,-2.07,1.78,-2.98,1.27,.91);
    }
+   StaticMerge.bake(group,{keep:[r.lamp],built});
    const entryPos=worldPoint(r,1.38,4.1,1.62),exitPos=worldPoint(r,-1.32,2.4,1.58),actionPos=worldPoint(r,0,-1.75,1.42),soundPos=worldPoint(r,1.6,-.65,1.72);
    r.entry=card(entryPos,r.title,['Open doorway','Select to step inside','Or walk through'],()=>enter(r),'interiorDoor'+i);
    r.exit=card(exitPos,'Return outside',['Same city and VR session','Select to step out'],()=>leave(r),'interiorExit'+i);
