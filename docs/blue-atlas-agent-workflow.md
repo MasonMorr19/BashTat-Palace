@@ -114,7 +114,11 @@ interaction checks; phone and desktop layouts were inspected. The release
 guard refuses all pending review lines.
 
 This is not a reconstruction of a real route, not a pronunciation guarantee,
-and not a public Palace release. Current stage: the owner returned Barış's independent review, which passes the\ncaption-only staging boundaries but holds cultural/linguistic approval, recording and\nrelease. It flagged market-question ambiguity, safe stationary alighting, fare\nsequence, cast/register, composed lines and pronunciation uncertainty. Human fluent\nwording/stress/glottal-stop review, resolution of those review findings, rights review, explicit
+and not a public Palace release. Current stage: the owner returned Barış's independent review, which passes the
+caption-only staging boundaries but holds cultural/linguistic approval, recording and
+release. It flagged market-question ambiguity, safe stationary alighting, fare
+sequence, cast/register, composed lines and pronunciation uncertainty. Human fluent
+wording/stress/glottal-stop review, resolution of those review findings, rights review, explicit
 recording budget approval, physical controller/Quest tests and release
 approval remain separate. No new paid audio and no changes to the existing
 V89 Palace were made for this pilot. V99 Audio Review is a separate local
