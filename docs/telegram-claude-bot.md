@@ -154,6 +154,32 @@ conversation is then sent with every message, which uses more of your plan.
 
 Never start a second copy while the first is open. Two copies share the messages, and some get lost.
 
+## Stop the bots and Docker
+
+This shows what is running and asks what to stop. Press Enter to leave everything running:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\telegram_bot\stop_apps.ps1
+```
+
+Add `-WhatIf` to see what it would stop without stopping anything.
+
+| App | How to exit it by hand |
+| --- | --- |
+| Claude bot | Type `/exit` in its window. Closing the window works too |
+| Hermes chat window | Type `/quit` |
+| Hermes bot in Docker | `docker stop <name>`. `docker ps` shows the name |
+| Hermes bot on your PC | `hermes gateway stop`, or Ctrl+C in the window that runs it |
+| Docker Desktop | Right-click the whale by the clock and choose **Quit Docker Desktop**, or run `docker desktop stop` |
+
+- Closing the Docker Desktop window does not stop Docker. It keeps running by the clock.
+- Stop Hermes **before** you quit Docker. Otherwise it starts again by itself with Docker, if it was
+  set up with `--restart unless-stopped`.
+- To keep Docker from starting with Windows, open its **Settings**, then **General**, and turn off
+  **Start Docker Desktop when you sign in**.
+- Stopping cuts off anything a bot is doing. Tokens, settings and saved conversations are kept.
+- Other tools that use Docker, such as Claude's Docker connection, stop working until you open it again.
+
 ## Pass knowledge from Claude and ChatGPT to Hermes
 
 ```text
