@@ -18,3 +18,6 @@ dialogue-practice/
 !public-speech/dialogue/
 !public-speech/**/*.mp3
 !/narrator/clips/*.mp3
+# Copies of clips already public in recordings/ (tools/build_vr_story_walks.py checks each one).
+!/story-walks/**/*.mp3
+!/tour-guide/*.mp3

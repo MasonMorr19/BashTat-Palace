@@ -122,7 +122,7 @@ window.PalaceRooms=(()=>{
   paceShown='';pacePanel=panel(2.4,3,6.5,2.2,1.1,'Journey pace',['No timer set','Select for 20 minutes'],startPace,180);
   for(const [x,z] of [[0,-2.3],[-3,0],[3,0],[0,4]])make('a-circle',{position:p(x,.035,z),rotation:'-90 0 0',radius:.48,class:'interactable',material:'shader:flat;color:#d3ad64;opacity:.87;transparent:true'}).addEventListener('click',()=>stand(x,z));
   NatureSound.scene({water:watery(),night:false});animate();showWords();home();render();
-  window.PalaceNarrator?.room();
+  window.StoryWalks?.mount(panel,data().station);if(!window.StoryWalks?.speaking)window.PalaceNarrator?.room();
  }
  const stageNameOf=i=>data().language==='explore'?EXPLORE_STAGES[i]:STAGES[i];
  function clear(){effects?.dispose();effects=null;root?.remove();root=null;for(const a of assets)a.dispose();assets=[];moving=[];clouds=[];birds=[];recall=soundPanel=pacePanel=null}
@@ -185,5 +185,5 @@ window.PalaceRooms=(()=>{
  const either=(mine,name)=>(...a)=>active?mine(...a):atlas[name](...a);
  const methods={attach(args){({world,scene,rig,cam}=args);atlas.attach(args)},exit:either(exit,'exit'),land:either(home,'land'),canMove:either(canMove,'canMove'),tick:either(tick,'tick'),hear:either(hear,'hear'),cyclePerch:either(go,'cyclePerch'),applyFloor:either(()=>{const q=rig.object3D.position;rig.setAttribute('position',{x:q.x,y:floor(),z:q.z})},'applyFloor')};
  window.DistrictAtlas=Object.create(atlas,{...Object.fromEntries(Object.entries(methods).map(([k,value])=>[k,{value}])),active:{get:()=>active||atlas.active},overview:{get:()=>!active&&atlas.overview},language:{get:()=>active?LANG[data().language]:atlas.language}});
- return {visit,exit,go,reveal,hear,nextLayer,get layered(){return !!data().layers},get layer(){return layer},visitStation:s=>visit(places.findIndex(d=>d.station===s)),get active(){return active},get info(){return {place,stage,station:data().station,language:data().language,words:words(),revealed,studied:studied.size,places:places.length}}};
+ return {visit,exit,go,reveal,hear,nextLayer,get layered(){return !!data().layers},get layer(){return layer},visitStation:(s,room=0)=>visit(places.findIndex(d=>d.station===s),room),get active(){return active},get info(){return {place,stage,station:data().station,language:data().language,words:words(),revealed,studied:studied.size,places:places.length}}};
 })();
