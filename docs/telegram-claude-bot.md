@@ -214,6 +214,8 @@ docker start peace-bot
 
 ## Pass knowledge from Claude and ChatGPT to Hermes
 
+The [BLUE ATLAS Workbench](blue-atlas-agent-workflow.md) is the shared review board. Claude's role\nis dialogue, pronunciation QA, audio reuse and credit estimates. The Claude Code Telegram\nchannel is a separate transport, not a Hermes provider or gateway. Use the approved Claude\npacket and return its result as a draft, after the owner reviews the public-source content.\nThe Workbench does not automatically send to Telegram or read Claude's history; the first\npilot was manual. Do not spend ElevenLabs credits or make production changes just because a\npacket was approved for drafting.
+
 ```text
 (Claude + ChatGPT) --> you check it --> Hermes
 ```
