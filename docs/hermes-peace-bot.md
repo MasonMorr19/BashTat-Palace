@@ -5,7 +5,12 @@ using [Hermes Agent](https://github.com/NousResearch/hermes-agent) from Nous Res
 This is an optional development workflow, **not** a new runtime dependency, a public bot
 service or an automatic connection between Telegram and the VR app.
 
-See the [BLUE ATLAS operational workflow](blue-atlas-agent-workflow.md) for the shared\nWorkbench, three distinct bot roles, manual packet intake, staging and approval\ngates. Claude Bot's [direct Telegram channel](telegram-claude-bot.md) is separate\nfrom Hermes; never use its token with the Peace gateway.\n\n## 1. What it does
+See the [BLUE ATLAS operational workflow](blue-atlas-agent-workflow.md) for the shared
+Workbench, three distinct bot roles, manual packet intake, staging and approval
+gates. Claude Bot's [direct Telegram channel](telegram-claude-bot.md) is separate
+from Hermes; never use its token with the Peace gateway.
+
+## 1. What it does
 
 ```text
 Phone / Telegram DM
