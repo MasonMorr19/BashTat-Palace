@@ -24,6 +24,17 @@ class RoadToPeace(unittest.TestCase):
                              capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(run.returncode, 0, run.stdout[-3000:])
 
+    @unittest.skipUnless(shutil.which("node"), "Node is not installed")
+    def test_ps4_controller(self):
+        run = subprocess.run(["node", "--test", str(ROAD / "tests" / "gamepad.test.js")],
+                             capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(run.returncode, 0, run.stdout[-3000:])
+
+    def test_controller_file_is_offline_and_the_same_in_both_places(self):
+        pad = (ROAD / "gamepad.js").read_text(encoding="utf-8")
+        self.assertEqual(pad, (ROOT / "app/perch-stories/ufa_salawat/vr/gamepad.js").read_text(encoding="utf-8"))
+        self.assertIn("'gamepad.js'", (VR / "sw.js").read_text(encoding="utf-8"))
+
     def test_both_sides_name_the_same_rooms(self):
         world, road = rooms_in(VR / "road-gate.js"), rooms_in(ROAD / "game.js")
         self.assertEqual(len(world), 8)
