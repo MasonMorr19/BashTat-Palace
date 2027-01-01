@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Road to Peace · a BashTat Net journey</title><meta name="description" content="A playable night road through Bashkort, Tatar, Turkish and Russian words. Works offline, in the browser or in a VR headset.">
+<style>
+:root{--ink:#f5ecdc;--dim:#b9c4cf;--night:#0c1a26;--honey:#f0b64a;--word:Cambria,"Noto Serif",Georgia,serif;--ui:"Segoe UI","Noto Sans",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--night);color:var(--ink);font-family:var(--ui);overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#top{position:fixed;inset:max(10px,env(safe-area-inset-top)) 12px auto;display:flex;gap:8px;align-items:center;z-index:5;pointer-events:none}
+#top>*{pointer-events:auto}#top button{background:#0c1a26cc;border:1px solid #ffffff38;border-radius:8px;min-width:44px;min-height:44px;padding:0 13px}#top button:hover{border-color:var(--honey)}
+#dots{display:flex;gap:7px;margin:0 auto;padding:10px 12px;pointer-events:none}#dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid #ffffff90}#dots i.done{background:var(--honey);border-color:var(--honey)}#dots i.now{box-shadow:0 0 0 3px #ffffff60}
+#card{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(680px,calc(100vw - 24px));max-height:46vh;overflow:auto;z-index:4;background:#0c1a26e8;border-top:3px solid var(--tone,var(--honey));border-radius:4px 4px 14px 14px;padding:16px 20px 18px}
+#card .place{color:var(--tone,var(--honey));font-size:14px;margin:0 0 4px}#card h1,#card .word{font-family:var(--word);font-weight:600;margin:0;line-height:1.12}#card h1{font-size:clamp(28px,5vw,42px)}#card .word{font-size:clamp(30px,5.4vw,46px)}
+#card .word small{font:400 17px var(--ui);color:var(--dim);margin-left:10px}#card p{margin:7px 0 0;font-size:17px;line-height:1.45;max-width:60ch}#card .fb{font-weight:600}#card .row{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}
+#card .row button{min-height:46px;padding:0 17px;border-radius:8px;border:1px solid #ffffff4a;background:#ffffff12}#card .row button.go{background:var(--honey);color:#1b1306;border-color:var(--honey);font-weight:650}#card .row button:hover{border-color:#fff}
+#card .tiny{font-size:13.5px;color:var(--dim)}#opts{position:fixed;left:0;top:0}#opts button{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#opts button:focus{position:fixed;left:12px;top:70px;width:auto;height:auto;clip-path:none;padding:10px 14px;background:#fff;color:#111;border-radius:8px;z-index:9}
+#fail{display:none;position:fixed;inset:0;place-content:center;text-align:center;padding:24px;background:var(--night);z-index:20;font-size:18px}.a-enter-vr{display:none}
+@media (max-width:620px){#card{padding:12px 15px 14px}#card p{font-size:16px}#card .row button{padding:0 13px}#top button{padding:0 10px}#dots{gap:5px;padding:8px 2px}#dots i{width:9px;height:9px}}
+@media (max-height:480px){#card{max-height:52vh;padding:9px 15px 11px;width:min(560px,70vw)}#card p{font-size:15px;margin-top:4px}#card .word{font-size:26px}#card .row{margin-top:8px}}
+</style></head><body>
+<div id="fail">This page needs 3D graphics (WebGL), and this browser has it turned off.<br>Try Chrome, Edge or Firefox with hardware acceleration on.</div>
+<nav id="top" aria-label="Journey controls"><button id="bMenu">Menu</button><div id="dots" role="img" aria-label="Gates"></div><button id="bFace" title="Look back at the lanterns (C)" aria-label="Look back at the lanterns">Centre</button><button id="bMute" aria-pressed="false">Sound on</button><button id="bFull">Full screen</button><button id="bVR" hidden>Enter VR</button></nav>
+<div id="opts" role="group" aria-label="Lanterns"></div><section id="card" aria-live="polite"></section>
+<script>window.ROAD_WORLD=true</script><script src="../aframe.min.js"></script><script src="net-data.js"></script><script src="journey.js"></script><script src="world.js"></script><script src="sound.js"></script><script src="game.js"></script></body></html>

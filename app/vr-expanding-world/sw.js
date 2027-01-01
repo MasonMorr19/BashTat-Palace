@@ -5,6 +5,10 @@ URLS.push('./real-speech.js',...Object.values(self.REAL_SPEECH).flatMap(clips=>O
 URLS.push('./dialogue-audio.js',
  ...Object.values(self.DIALOGUE_AUDIO.lines).flatMap(l=>Object.values(l.voices).map(u=>'./'+u)),
  ...Object.values(self.DIALOGUE_AUDIO.peace).map(u=>'./'+u));
+// The Road to Peace and its door (road-gate.js): the page, and every voice its data names.
+importScripts('road-to-peace/net-data.js');
+URLS.push('./road-gate.js',...['','index.html','world.js','journey.js','sound.js','game.js','net-data.js'].map(f=>'./road-to-peace/'+f),
+ ...new Set([...Object.values(self.NET.nodes),...self.NET.jeep.flatMap(l=>l.w.flatMap(c=>[{v:c.tl},{v:c.en}]))].filter(n=>n.v).map(n=>'./road-to-peace/voices/'+n.v)));
 URLS.push('./cast-speech.js',...Object.values(self.CAST_SPEECH).flatMap(langs=>Object.values(langs).flatMap(clips=>Object.values(clips).map(c=>'./'+c.url))));
 URLS.push('./palace-rooms-data.js','./palace-rooms.js','./nature-sound.js','./sky/dusk.jpg','./models/ufa-inspired-gate.glb','./models/kazan-inspired-gate.glb',
  ...self.PALACE_ROOMS.filter(d=>d.language!=='explore').flatMap(d=>d.rooms.map(r=>'./palace-rooms/'+d.language+'-'+d.station+'-'+r.zoom+'.jpg')));
