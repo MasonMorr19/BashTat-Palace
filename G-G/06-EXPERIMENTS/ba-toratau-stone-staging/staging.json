@@ -1,0 +1,92 @@
+{
+ "level_id": "ba-toratau-stone",
+ "status": "staging",
+ "language": "ba",
+ "place": {
+  "name": "Path below Toratau",
+  "geography": "stylized, not a map"
+ },
+ "anchor": {
+  "anchor_id": "shihan_toratau:heart",
+  "net_id": "ba:таш",
+  "surface": "таш",
+  "target_sense": "stone",
+  "source": "net/bashtat_net.json; perch:bashkir:shihan_toratau, room heart",
+  "review": "fluent review pending"
+ },
+ "beats": [
+  [
+   "Arrive",
+   "gate",
+   "The hill is ahead and the gate frames it."
+  ],
+  [
+   "Notice",
+   "near",
+   "The stone on the boulder has the same outline as the hill."
+  ],
+  [
+   "Act",
+   "close",
+   "Turn the stone up on its edge. Picture and word are on the underside."
+  ],
+  [
+   "Recall",
+   "close",
+   "Lay the stone down. The word is hidden again."
+  ]
+ ],
+ "scene": {
+  "axes": "web: x right, y up, z = -Blender y, metres",
+  "eye_height": 1.62,
+  "anchor": "anchor_stone",
+  "turns": "stone",
+  "spots": {
+   "gate": [
+    0,
+    4.6,
+    [
+     2.3,
+     2.35,
+     -11
+    ]
+   ],
+   "near": [
+    0,
+    -9.3,
+    [
+     1.7,
+     1.4,
+     -15
+    ]
+   ],
+   "close": [
+    1.1,
+    -13.0,
+    [
+     1.66,
+     1.22,
+     -14.9
+    ]
+   ],
+   "last": [
+    -0.55,
+    -17.2,
+    "contrast_pine"
+   ],
+   "end": [
+    0.1,
+    -22.6,
+    "exit_sign"
+   ]
+  },
+  "stone_turned": {
+   "offset": [
+    0,
+    0.335,
+    -0.1
+   ],
+   "rotate_x_degrees": -106
+  }
+ }
+}
