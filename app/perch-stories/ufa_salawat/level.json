@@ -1,0 +1,280 @@
+{
+ "id": "ufa_salawat",
+ "title": "The Rider at the Edge",
+ "place": "Salawat Yulayev monument, Ufa",
+ "placeBa": "Салауат Юлаев һәйкәле",
+ "narrator": "andrew",
+ "music": "letter-home",
+ "rooms": [
+  {
+   "id": "eagle",
+   "name": "Eagle's eye",
+   "ba": "Бөркөт күҙе",
+   "bed": "wind",
+   "lines": [
+    {
+     "say": "You are an eagle, high above Ufa."
+    },
+    {
+     "sound": "eagle"
+    },
+    {
+     "say": "Far below, there's a city."
+    },
+    {
+     "word": "qala"
+    },
+    {
+     "say": "A wide river curls around it."
+    },
+    {
+     "word": "yilga"
+    },
+    {
+     "say": "And at the very edge of the cliff stands something that never moves."
+    },
+    {
+     "word": "haykal"
+    },
+    {
+     "say": "You circle it once. Then you dive."
+    },
+    {
+     "sound": "dive"
+    },
+    {
+     "word": "s_eagle"
+    }
+   ],
+   "ask": "From the sky, what three things did you see?"
+  },
+  {
+   "id": "gate",
+   "name": "Gate",
+   "ba": "Инеү",
+   "bed": "city",
+   "lines": [
+    {
+     "sound": "land"
+    },
+    {
+     "say": "You land in a wide stone square."
+    },
+    {
+     "word": "maydan"
+    },
+    {
+     "say": "All around you, there are people."
+    },
+    {
+     "word": "halyq"
+    },
+    {
+     "say": "A grandfather lifts the smallest child up, to see the horse."
+    },
+    {
+     "say": "In front of them, steps climb toward the sky."
+    },
+    {
+     "word": "basqys"
+    },
+    {
+     "word": "s_gate"
+    }
+   ],
+   "ask": "Where did you land? Who was there? What climbs to the sky?"
+  },
+  {
+   "id": "path",
+   "name": "Path",
+   "ba": "Юл",
+   "bed": "river",
+   "lines": [
+    {
+     "sound": "steps"
+    },
+    {
+     "say": "You take the quiet way, along the cliff."
+    },
+    {
+     "word": "huqmaq"
+    },
+    {
+     "say": "Beside it, a tree leans out over the river."
+    },
+    {
+     "word": "agas"
+    },
+    {
+     "say": "A student is reading on a bench."
+    },
+    {
+     "word": "eskamya"
+    },
+    {
+     "sound": "page"
+    },
+    {
+     "say": "Suddenly, she looks up from her book. She has heard the horse."
+    },
+    {
+     "sound": "hooves"
+    },
+    {
+     "word": "s_path"
+    }
+   ],
+   "ask": "What were you walking on? What leaned out? Where did she sit?"
+  },
+  {
+   "id": "heart",
+   "name": "Heart",
+   "ba": "Үҙәк",
+   "bed": "storm",
+   "lines": [
+    {
+     "sound": "snort"
+    },
+    {
+     "say": "There he is. A bronze horse, rearing at the edge of the world."
+    },
+    {
+     "sound": "hooves"
+    },
+    {
+     "word": "at"
+    },
+    {
+     "say": "On its back sits Salawat Yulayev: a poet, and a hero."
+    },
+    {
+     "word": "batyr"
+    },
+    {
+     "say": "His whip is raised. One more step, and they would fly."
+    },
+    {
+     "say": "But he holds the horse still. And in front of them, there is only sky."
+    },
+    {
+     "word": "irkenlek"
+    },
+    {
+     "word": "s_heart"
+    }
+   ],
+   "ask": "What was standing at the edge? Who was riding? What was in front of them?"
+  },
+  {
+   "id": "close",
+   "name": "Close-up",
+   "ba": "Яҡындан",
+   "bed": "stone",
+   "lines": [
+    {
+     "say": "Come closer. Put your hand on the base. It's cold."
+    },
+    {
+     "word": "tash"
+    },
+    {
+     "say": "Look up. The rider is almost ten meters tall. At his side hangs a sword."
+    },
+    {
+     "sound": "ring"
+    },
+    {
+     "word": "qylys"
+    },
+    {
+     "say": "And in the horse's mouth, one thin strap holds back all that strength."
+    },
+    {
+     "word": "yugan"
+    },
+    {
+     "word": "s_close"
+    }
+   ],
+   "ask": "What was cold? What hung at his side? What holds the horse back?"
+  },
+  {
+   "id": "listen",
+   "name": "Listen",
+   "ba": "Тыңла",
+   "bed": "still",
+   "lines": [
+    {
+     "say": "Now stop. Don't look. Just listen."
+    },
+    {
+     "sound": "wind"
+    },
+    {
+     "word": "yel"
+    },
+    {
+     "say": "On the steps, a boy plays the quray."
+    },
+    {
+     "sound": "quray"
+    },
+    {
+     "word": "yyr"
+    },
+    {
+     "say": "And all at once, the pigeons rise."
+    },
+    {
+     "sound": "wings"
+    },
+    {
+     "word": "qosh"
+    },
+    {
+     "word": "s_listen"
+    }
+   ],
+   "ask": "What three things did you hear?"
+  },
+  {
+   "id": "lookout",
+   "name": "Lookout",
+   "ba": "Күренеш",
+   "bed": "river",
+   "lines": [
+    {
+     "say": "Turn around, and see what the rider sees. First, all that blue."
+    },
+    {
+     "word": "kuk"
+    },
+    {
+     "say": "Then forests, rivers, a whole country."
+    },
+    {
+     "word": "il"
+    },
+    {
+     "say": "His shadow falls across the water. It isn't fighting anyone. It is only resting."
+    },
+    {
+     "word": "tynyslyq"
+    },
+    {
+     "word": "s_lookout"
+    },
+    {
+     "sound": "bell"
+    },
+    {
+     "say": "Say it once more with me."
+    },
+    {
+     "word": "tynyslyq"
+    }
+   ],
+   "ask": "What was above you? What lay below? And what word did you end on?"
+  }
+ ]
+}
