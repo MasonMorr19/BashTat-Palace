@@ -1,0 +1,55 @@
+{
+  "schema": "blue-atlas-level-draft-v1",
+  "level_id": "ba-ufa-tree-study",
+  "revision": 1,
+  "status": "draft",
+  "language": "ba",
+  "place": {
+    "name": "Ufa overlook study path",
+    "geography": "imagined-study-space"
+  },
+  "anchors": [
+    {
+      "anchor_id": "ufa_salawat:path",
+      "word_id": "agas",
+      "net_id": "ba:ағас",
+      "surface": "ағас",
+      "gloss_en": "tree, wood",
+      "target_sense": "tree",
+      "source": {
+        "repository": "MasonMorr19/BashTat-Palace",
+        "path": "net/bashtat_net.json",
+        "review": "source-backed; fluent review pending"
+      },
+      "image": {
+        "description": "Leaning tree holding a book in its branches",
+        "kind": "original mnemonic illustration",
+        "asset": "assets/level.glb",
+        "sha256": "5bdf782b1ea8ce1bb16e5195b51541ff5979b7104e897c7befce8f45a8659f4c"
+      },
+      "interaction": "inspect, reveal, hide, recall, retry",
+      "prompt": "What is the Bashkort word for tree?",
+      "audio": null
+    }
+  ],
+  "tethers": [],
+  "rehearsal": {
+    "initial_days": [
+      0,
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "progress_storage": "local-only"
+  },
+  "gates": {
+    "source": "draft",
+    "linguistic": "pending",
+    "rights": "pending",
+    "desktop": "simulated only",
+    "mobile": "simulated only",
+    "physical_quest": "pending"
+  }
+}
