@@ -42,7 +42,7 @@ window.LivingScenes=(()=>{
  if(!spot)return;
  const node=entity('a-entity',{id:'living-'+i,position:spot});const g=new THREE.Group();
  g.rotation.y=Math.atan2(p[0]-spot.x,p[1]-spot.z);node.setObject3D('mesh',g);
- const visual=create(kind,g),key=city+'-'+i;
+ const visual=create(kind,g),key=city+'-'+i;StaticMerge.bake(g,{keep:[visual.puck],built});
  const dxp=p[0]-spot.x,dzp=p[1]-spot.z,dd=Math.hypot(dxp,dzp)||1;
  const entry={id:key,title,action,caption,kind,pos:spot,landmark:i,visual,shotStart:null,card:null};
  entry.card=card({x:spot.x+dxp/dd*1.8,y:1.65,z:spot.z+dzp/dd*1.8},title,[caption,collected.has(key)?'Visited • select again':action,'Approach within 7 m'],()=>perform(entry),'experienceCard'+i);entry.card.e.setAttribute('scale','0.58 0.58 0.58');list.push(entry);

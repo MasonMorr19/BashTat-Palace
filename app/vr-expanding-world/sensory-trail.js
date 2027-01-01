@@ -57,6 +57,7 @@ window.SensoryTrail=(()=>{
   for(let i=0;i<5;i++){let m=new T.Mesh(bg,bm);group.add(m);birds.push(m);}
   const rr=new T.BufferGeometry(),positions=new Float32Array(600*3);for(let i=0;i<positions.length;i+=3){positions[i]=Math.random()*20-10;positions[i+1]=Math.random()*8;positions[i+2]=Math.random()*20-10;}rr.setAttribute('position',new T.BufferAttribute(positions,3));built.push(rr);const rm=new T.PointsMaterial({color:'#cfe2ec',transparent:true,opacity:.48,size:.044});built.push(rm);rain=new T.Points(rr,rm);rain.visible=weather===2;group.add(rain);
   for(const {m,g,a} of bins.values()){const im=new T.InstancedMesh(g,m,a.length);a.forEach((v,i)=>im.setMatrixAt(i,v));im.instanceMatrix.needsUpdate=true;im.computeBoundingSphere();group.add(im);}
+  StaticMerge.bake(group,{keep:[...birds,rain,...group.children.filter(o=>o.material?.map===water?.tex)],built});
   $('sensoryStatus').textContent=(stats.houses?stats.houses+' additional illustrated neighborhood facades • ':'')+stats.trees+' additional trees • local weather and sensory cues.';
   applyScenery();
  }

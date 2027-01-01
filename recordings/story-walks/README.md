@@ -1,6 +1,6 @@
 # Story walks
 
-New audio for the VR worlds, with every line in English. **Not in any world yet.** The scenes were approved by the owner as a learner. Every Bashkort and Tatar line still needs a native speaker.
+New audio for the VR worlds, with every line in English. **In the public VR world** since 31 December 2026, in the palace rooms (`tools/build_vr_story_walks.py`), without the flute. The scenes were approved by the owner as a learner. Every Bashkort and Tatar line still needs a native speaker.
 
 | Path | What |
 |---|---|

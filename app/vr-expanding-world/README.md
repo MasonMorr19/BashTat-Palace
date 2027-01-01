@@ -1,4 +1,6 @@
-# Memory Palace V64 | Natural World
+# Memory Palace VR | Public edition, 31 December 2026
+
+**Which version is this?** The V64 Natural World with everything added to it since: Palace rooms, A Village Evening, character voices, spoken dialogue and the V78 Character Studio (its own page, `character-studio/`). Versions after V78 are private builds on the owner's computer. When you publish a checkpoint, change the date and versions here, in the page title and in the small line above the heading.
 
 Public-safe development checkpoint. This is a separate snapshot, not a replacement for the original private build or main.
 
@@ -11,7 +13,8 @@ From this directory run `python -m http.server 8673 --bind 127.0.0.1`, then visi
 - 21 original memory stops, mapped streets and connected sidewalks, bus/cafe blocks and three cultural grand halls with wardrobes, stained glass and cultural exhibits.
 - **Palace rooms**, from the first VR version: 12 places (11 Bashkort places and Kazan) with seven rooms each, 168 words to hear, recall and reveal, and the palace pictures on the wall. Four scenic walks without words: Ufa, Kazan, the Bosphorus and the Pasig lantern garden. Wind, water and bird sounds, and an optional 20-minute pace timer. Open **Streets & learning**, then **Palace rooms**; in VR, use the menu page of the same name.
 - **A Village Evening**, a seventeenth place in Palace rooms: one short story of our own in seven rooms, from the river at dusk to the first star. Its 33 Bashkort words come in four layers (8, 14, 30, then all 33); the **Layer** button adds the next ones, and the last word is *peace*. The pictures were painted for it on a home computer with SD-Turbo. Four words are spoken by a real person (credits below); the others use the same computer voice as the other rooms. All still need a native speaker's check. Common Voice recordings are not used: they may not be shared again.
-- Three guided bus tours with English captions; select boarding, pause, next stop and safe exit.
+- **Story walks:** The Two Brothers and the Sky, The Ferryman, The Beekeeper's Winter and The Two Listeners. Open **Palace rooms** and choose **Start the story**, or select the **Story walk** panel in A Village Evening or the Blue Dome Courtyard. Lines are spoken with captions in English; in the three scenes a quieter English voice follows. You choose when to move to the next room. The rooms stand in for the scenes: there is no boat or railway carriage yet.
+- Three guided bus tours with a spoken English guide and captions; select boarding, pause, next stop and safe exit.
 - Eight mapped atlas districts, 16 Perches: Ufa, Kazan, Pasig, Bulacan and Istanbul. Turkey is an atlas destination, not yet a full legacy city.
 - Directional day/night cycle, moving projected shadows, street lamps and four seasons.
 - Five-language living dialogue with three shuffled alternatives per intent (120 draft script lines). Review with native speakers before recording. Recording kit included. No protected game dialogue reproduced.
@@ -20,6 +23,8 @@ From this directory run `python -m http.server 8673 --bind 127.0.0.1`, then visi
 - Twelve original Blender physical objects for market, cafe, school and arena stations; text-first vocabulary labels.
 - Three original tileable PBR material families (brick, aged concrete, wood), distance-based decoration batches, contact shadows and wet-pavement material variation.
 - Peace Commons: fictional dialogue captions and two peaceful outcomes narrated by Mason.
+
+**Lighter to draw.** `static-merge.js` joins the parts of a model that never move. When you add a room or street scene, call `StaticMerge.bake(group, {keep: [moving parts], built})` after building it, and list everything that moves, hides or changes in `keep`.
 
 ## Media and privacy
 
@@ -39,6 +44,8 @@ The palace rooms show the credit beside the words. To add another, list it in `r
 **Who speaks how.** Women say their words with a woman's voice and men with a man's. The ordinary clips are a man in Bashkort and Tatar and a woman in Tagalog, so `cast-speech.js` adds 48 clips where a character needs the other one: Bashkort and Tatar women get a tone from OpenVoice v2 (MIT), and Tagalog men are recorded with facebook/mms-tts-tgl (CC BY-NC 4.0). The cast is in `recordings/voices.json`; `tools/build_vr_cast_voices.py` makes the clips.
 
 **Dialogue speaks too.** All 120 lines of the dialogue panel have recordings from `recordings/`, and a resident says a line in their own voice (`dialogue-audio.js`, made by `tools/build_vr_dialogue.py`). In Peace Commons every line of the two visitors speaks, each with a voice of their own. All wording is a draft that no native speaker has checked. The voices are computer voices for non-commercial use (CC BY-NC 4.0).
+
+**Story walks and bus guide.** `tools/build_vr_story_walks.py` copies them from `recordings/story-walks` and `recordings/studio-voices` after checking each file. English voices were made with ElevenLabs, and Bashkort and Tatar with MMS (CC BY-NC 4.0), some with OpenVoice v2 tones (MIT). Treat all of it as non-commercial. The Bashkort and Tatar lines still need a native speaker's check. The draft local-language bus announcements are not used.
 
 ## Attribution and limitations
 

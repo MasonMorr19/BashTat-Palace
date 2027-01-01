@@ -15,7 +15,7 @@ window.SpeechShelf=(()=>{
   let local=exact(l,term);if(local)return local;
   return null; // This public static edition has no private pronunciation lookup server.
  }
- function stop(){window.PalaceNarrator?.stop();seq++;if(now){now.pause();now.removeAttribute('src');now=null;} }
+ function stop(){window.PalaceNarrator?.stop();window.StoryWalks?.stop();seq++;if(now){now.pause();now.removeAttribute('src');now=null;} }
  function playOne(clip,ticket){
   return new Promise(resolve=>{
    if(ticket!==seq){resolve(false);return}
