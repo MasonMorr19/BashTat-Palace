@@ -37,8 +37,8 @@ approval is **not** a GitHub merge, a native-speaker signoff or a spending appro
 | Peace Bot / Barış | Independent cultural and source review; surface disagreements | Windows gateway restored; the owner returned the independent pilot review, a staging pass with wording/recording/release hold. |
 | Memory Palace Bot | Task status, approved learning prompts, next action and handoff | Intended role and local command preview; live transport not yet verified. |
 | Claude Bot | A messaging front end to Claude for script/QA work | Existing direct Claude Code channel guide; dedicated configuration and channel process were not present on the current Windows host at this check. Automating Workbench packets is future work. |
-| Sauna | Optional independent public-source research from its WhatsApp/web companion | Existing external conversational service; manual import only; no WhatsApp automation or account connection. |
-| Kimi | Optional independent research, exploration of Kimi Code/Claw | Web account route available; agent capacity and plan limits vary. Kimi Claw is a separate OpenClaw deployment, not Hermes. No paid upgrade or API integration assumed. |
+| Sauna | Independent final cultural adaptation, local history, holidays, festivals and etiquette research | A manually submitted public-source pilot brief returned a revise decision; original report stays private. No automated WhatsApp sends or API integration. |
+| Kimi | Optional source-led geography and transport research | Pilot research accepted as reference only; real routes, sidewalks and fares remain unverified. Kimi Claw is a separate OpenClaw deployment, not Hermes. No paid upgrade or API integration assumed. |
 
 **Three bots, three distinct identities.** A bot is a messaging channel; a model
 is the service that produces responses; an agent is the process that runs tools.
@@ -93,14 +93,100 @@ There is no requirement to move all AI apps inside one container.
    stage. When approved upstream content changes, the dependent approvals
    need reconsideration. The local board uses revisions to reject stale edits.
 5. Give the next agent the complete result, the review notes and their scope.
-   Current manual handoffs require notes to be included explicitly; the
-   fuller BA-PILOT-001 Peace packet incorporated the approved revisions,
-   review notes and result hashes. Automatically embedding complete review
-   history and source references in all new packets is a proposed improvement.
+   Workbench v3.2 includes approved upstream result text, public handoff review
+   notes, revision numbers and SHA-256 hashes. JSON packet metadata includes
+   candidate source links extracted from the text and recorded audit actions;
+   these links are not independently verified by the Workbench. Select optional
+   approved research explicitly before generating the packet. Private evidence
+   files are excluded.
 6. Return the next draft and repeat. A result can be reviewed or rejected, or
    a revised packet prepared. A local status/next/handoff command preview is
    not a real Telegram send. Do not bypass an upstream gate by pasting
    random material into the next lane.
+
+### 3.1 Using the v3.2 staging desk
+
+The v3.2 upgrade makes the distinction between evidence, an editable proposal,
+and a reviewed handoff visible. The Fedora live board was migrated from a
+consistent SQLite backup: the existing five approved lanes and their 23 audit
+actions were preserved. The independent staging copy was used for testing,
+then the same authoritative board address was retained. Do not work on two
+writable copies. The previous local version is retained for rollback.
+
+| Control | What it does | What it does not do |
+|---|---|---|
+| Private evidence → Choose File | Stores original PDF, Markdown, TXT, CSV or JSON (UTF-8 text), filename, SHA-256, size and attachment revision in the local database; up to 8 MiB/file and 32 MiB total. | Does not upload to an AI service, approve a file, or automatically add it to a public handoff. |
+| Preview text / Download original | Shows locally extracted text or returns the exact original bytes. PDFs use local `pdftotext` when available, limited to the first 100 pages and 100,000 characters; scanned or failed extracts are labeled. | Does not run document scripts, execute CSV formulas, perform cloud OCR, or validate cultural claims. |
+| Assistant result / Public handoff review notes | Editable public-safe research summary, attribution, corrections and unresolved questions for the next worker. | Does not modify an app, generate audio or send a message. |
+| Staging changes & revision history → Compare proposed edits | Displays a unified before/after text comparison against the currently saved revision. | Does not save or approve unsaved edits. |
+| Save draft → Mark reviewed → Approve | Saves a new revision, records review, then approves just the downstream handoff. | Does not confer fluent-speaker, recording, financial, map or release approval. |
+| Load history → Preview revision → Load into editor | Inspects a captured snapshot and loads its text as a proposed edit; explicitly save as a new draft if desired. | Does not silently restore a previous approval. Pre-migration audit records remain, but earlier text is not reconstructed. |
+| Optional approved research references | Selects approved Kimi/Sauna research (or, for Sauna, other approved lane context) for the handoff; Get handoff lets the owner inspect it before copying. | Independent research edits do not automatically reset core approvals or trigger a new call. |
+| Verified progress / Audit log | Shows actual lane approval status, separate pending gates, and recent recorded actions. | A green research status is not release readiness; historical infrastructure checks are snapshots. |
+
+**Example:** attach an independent cultural review, preview its contents, copy
+only relevant public-safe excerpts into the result field and add review notes.
+Compare the proposed change, save a draft, mark reviewed and approve only for
+revision planning. A required upstream revision invalidates dependent
+approvals so the changes can be assessed again. An independent final review
+can be saved without erasing the existing core handoff approvals. The human
+owner decides whether a later correction merits a new downstream revision.
+
+Board text export includes lane results and notes, including drafts, but omits
+original evidence bytes; it is a private backup, not a provider packet.
+Import is only into an empty board and resets approvals to drafts. A separate
+consistent local SQLite backup retains evidence, revision snapshots and audit
+history. Never publish these databases, personal details or private recordings.
+
+**Verification:** 26 core workflow, 43 evidence/provenance/revision and 12
+actual Firefox UI checks passed (81 total) on Fedora using synthetic test
+files and an isolated temporary browser profile. Tests covered local PDF text
+extraction, exact byte retrieval, duplicate and unsafe filename rejection,
+unauthorized requests, approved reference selection, preserved core approvals,
+stale comparison rejection, revision snapshots, read-only comparisons and
+literal text rendering. The migrated database passed integrity and row
+comparison checks. Windows and Debian v3.2 UI tests, physical headset/controller
+tests and direct model/provider transport remain unverified. No pilot audio
+was generated, no production app edits or automated external calls occurred.
+
+### 3.2 Choose the right workflow (v3.3 live Experiment Desk)
+
+An experiment does not have to run through the full six-agent process. The
+owner can choose and change the workflow per idea:
+
+- **Standalone exploration:** build or play a separate legacy prototype;
+  keep notes if useful. No automatic research or approval cycle is needed
+  for local experimentation. This is not permission to publish.
+- **Individual assistant:** select one specialist for a defined public-safe
+  goal. Save the idea and preview/copy/download the manual brief. Private
+  notes are excluded; no provider call or message is sent automatically.
+- **Coordinated Workbench candidate:** when the idea deserves collective
+  consideration, explicitly queue it for a new task scope. The existing
+  BA-PILOT-001 six-lane history remains intact; new candidates cannot inherit
+  old approvals. Additional task-specific boards are a future improvement.
+
+The v3.3 Experiment Desk includes editable project, title, priority,
+mode, local status, acceptance step, private notes and revision history,
+with search, mode filters, and manual brief export. It starts with 13
+planning tracks plus the separate H1 legacy prototype, in standalone
+exploration mode until the owner chooses otherwise. Ideas can move between
+modes without changing the existing pilot approvals. Full local SQLite
+backup includes the desk; the pilot text export does not. No spend,
+recording, release or production authorization follows from a mode choice.
+
+The H1 legacy journey is an independent offline illustrated prototype with
+five scenes, twelve interactive knowledge markers, eleven source records
+and the nineteen unchanged pending dialogue lines. It labels the route
+as fictional and shows heritage references separately. It can be explored
+without the Workbench; a future candidate for integration can be queued
+when the owner chooses. It is not a 3D geographic world or a language
+signoff.
+
+The v3.3 preview passed 26 core, 43 evidence/revision, 28 idea registry and
+19 Firefox checks (116 total) using isolated synthetic tests. Its copied
+database preserved all six existing pilot approvals, audit history,
+revision snapshots and original evidence exactly. After owner acceptance, v3.3 was promoted to the existing Fedora authority; all six approvals, 14 idea records, original evidence, audit and revision history were preserved. The v3.2 rollback is retained privately; the duplicate preview is retired.
+The [Workbench source and its own start guide](../tools/blue-atlas-workbench/README.md) are included without live data. Windows, Debian and physical XR testing remain separate.
 
 ## 4. First pilot: from research to working staging
 
@@ -120,8 +206,11 @@ release. It flagged market-question ambiguity, safe stationary alighting, fare
 sequence, cast/register, composed lines and pronunciation uncertainty. Human fluent
 wording/stress/glottal-stop review, resolution of those review findings, rights review, explicit
 recording budget approval, physical controller/Quest tests and release
-approval remain separate. No new paid audio and no changes to the existing
-V89 Palace were made for this pilot. V99 Audio Review is a separate local
+approval remain separate. Kimi supplied geography research for reference; Sauna's final research brief
+recommended revising caption-only staging, with cultural approval and recording
+on hold. A reviewed independent research packet is not a final language or
+release signoff. No new paid audio and no changes to the existing V89 Palace
+were made for this pilot. V99 Audio Review is a separate local
 catalog, not a released V99 world.
 
 ## 5. Launch and verify without duplicates
