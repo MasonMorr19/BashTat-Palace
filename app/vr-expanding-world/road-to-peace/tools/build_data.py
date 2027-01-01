@@ -59,6 +59,8 @@ while True:   # no dead ends: a star with no links out is left out of free fligh
     if not dead:break
     for i in dead:E.pop(i);keep.pop(i)
     E={i:[x for x in v if x[0] not in dead] for i,v in E.items()}
+# the jeepney casts: every voice matches its character (Tagalog and English by the same person)
+CASTS=[{'passenger':['Bea','woman'],'driver':['Paolo','man'],'seatmate':['Aling Loleng','woman']},{'passenger':['Mond','man'],'driver':['Janice','woman'],'seatmate':['Ramon','man']}]
 # ---- voices ----
 V=f'{OUT}/voices';
 for l in('ba','tt','tr','ru','tl','jeepney'):os.makedirs(f'{V}/{l}',exist_ok=True)
@@ -77,7 +79,7 @@ def node(i):
     return {'t':t,'g':g,'l':x.get('lang') or x['kind'],'s':ix[i],**({'v':voice[i]} if i in voice else {})}
 nodes={i:node(i) for i in keep};nodes['tl:salamat'].update(g='thank you',l='tl');nodes['tr:toy' if 'tr:toy' in nodes else 'ba:туй']['g']='wedding'
 for i,t,g in(('tl:kapayapaan','kapayapaan','peace'),('ru:мир','мир','peace; world')):nodes[i]={'t':t,'g':g,'l':i[:2],'s':ix['ba:тыныслыҡ'],'v':voice[i]}
-bank=json.load(open(sys.argv[5],encoding='utf-8'));jeep=[{'id':l['id'],'who':l.get('speaker') or l.get('role'),'t':l['tl'],'g':l['en'],'v':f"jeepney/{l['id']}.mp3"} for s in bank['scenes'] for l in s['lines'] if l['id'].startswith('BA001-')]
+bank=json.load(open(sys.argv[5],encoding='utf-8'));jeep=[{'id':l['id'],'who':l.get('speaker') or l.get('role'),'t':l['tl'],'g':l['en'],'v':f"jeepney/{l['id']}.mp3",'w':[{'tl':f"jeepney/{l['id']}.mp3",'en':f"jeepney/cast1-en/{l['id']}.mp3"},{'tl':f"jeepney/cast2-tl/{l['id']}.mp3",'en':f"jeepney/cast2-en/{l['id']}.mp3"}]} for s in bank['scenes'] for l in s['lines'] if l['id'].startswith('BA001-')]
 ff=[{'a':'ba:'+b,'t':t,'ba':FF[(b,t)][2],'tr':FF[(b,t)][5],'note':FF[(b,t)][6]} for b,t in friends]
-open(f'{OUT}/net-data.js','w',encoding='utf-8').write('globalThis.NET='+json.dumps({'nodes':nodes,'edges':E,'sky':sky,'total':[len(d['nodes']),len(d['edges'])],'slm':SLM,'cave':CAVE,'wrong':wrongplace,'ff':ff,'jeep':jeep},ensure_ascii=False,separators=(',',':'))+';')
+open(f'{OUT}/net-data.js','w',encoding='utf-8').write('globalThis.NET='+json.dumps({'nodes':nodes,'edges':E,'sky':sky,'total':[len(d['nodes']),len(d['edges'])],'slm':SLM,'cave':CAVE,'wrong':wrongplace,'ff':ff,'jeep':jeep,'casts':CASTS},ensure_ascii=False,separators=(',',':'))+';')
 print('words',words,'hubs',len(keep)-words,'voices',len(voice),'jeepney',len(jeep),'size MB',round(sum(os.path.getsize(os.path.join(r,f)) for r,_,fs in os.walk(OUT) for f in fs)/1e6,1));print([nodes[w] for w in wrongplace+[CAVE]],[nodes[w]['g'] for w in core])

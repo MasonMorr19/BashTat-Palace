@@ -47,10 +47,11 @@ class RoadToPeace(unittest.TestCase):
     def test_every_voice_is_really_in_the_repository(self):
         # *.mp3 is ignored in this folder unless listed, so a voice can exist on one laptop and reach nobody else.
         run = subprocess.run(["git", "ls-files", str(ROAD / "voices")], cwd=ROOT, capture_output=True, text=True)
-        kept = {Path(p).name for p in run.stdout.splitlines()}
+        kept = {p.split("/voices/")[1] for p in run.stdout.splitlines()}
         text = (ROAD / "net-data.js").read_text(encoding="utf-8")
         data = json.loads(text[text.index("{"):].rstrip().rstrip(";"))
-        named = {Path(n["v"]).name for n in [*data["nodes"].values(), *data["jeep"]] if "v" in n}
+        named = {n["v"] for n in data["nodes"].values() if "v" in n}
+        named |= {f for line in data["jeep"] for cast in line["w"] for f in cast.values()}
         self.assertEqual(sorted(named - kept), [])
         self.assertEqual(len(run.stdout.splitlines()), len(list((ROAD / "voices").rglob("*.mp3"))))
 

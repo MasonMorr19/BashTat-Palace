@@ -30,7 +30,7 @@ Mouse, touch, or keys: **1–8** choose a lantern, **Enter** next, **R** hear ag
 
 Each open gate offers *See its palace room*, and the lantern in that room leads back to the gate.
 
-Then **Fly the net** (641 words, each step a real link, with a compass to peace) and **Ride the jeepney**, a 19-line Tagalog talk where you choose the passenger's replies. Words come back for review after 1, 2, 4, 8 and 16 days. Progress stays in your own browser.
+Then **Fly the net** (641 words, each step a real link, with a compass to peace) and **Ride the jeepney**, a 19-line Tagalog talk where you choose the passenger's replies. Two casts, each with women and men, speak every line in Tagalog and English. Words come back for review after 1, 2, 4, 8 and 16 days. Progress stays in your own browser.
 
 ## Files
 
