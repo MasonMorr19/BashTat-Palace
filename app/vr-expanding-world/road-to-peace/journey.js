@@ -30,6 +30,12 @@ function gates(NET){
   {type:'pick',from:F[1].a,hear:F[1].a,ask:'Bashkort эйе means yes. Its Turkish cousin is iyi. What does iyi mean?',opts:[say('yes'),say('no'),say(F[1].tr,true)]},
   {type:'pick',from:F[2].a,hear:F[2].a,ask:'Bashkort арба is a cart. What is Turkish araba today?',opts:[say(F[2].tr,true),say('horse'),say('cart only')]},
   {type:'pick',from:F[3].a,hear:F[3].a,ask:'Bashkort яҙ is spring. Turkish yaz is its cousin. Which season is yaz?',opts:[say('winter'),say(F[3].tr,true),say('spring')]}]},
+ {id:'train',name:'Ночной поезд',place:'The Night Train · words that crossed over',lang:'ru',idea:'Some everyday Russian words rode in from Turkic neighbors long ago. Listen for the cousin inside.',rounds:[
+  {type:'show',words:['ru:туман','tt:томан','tr:duman'],note:'Fog in Russian and in Tatar. In Turkish it became smoke. Look out of the window: can you tell which is which?'},
+  {type:'pick',from:'ru:деньги',ask:'деньги is money. Find its Bashkort cousin, a silver coin.',opts:['ba:балыҡ','ba:тәңкә','ba:китап'],ok:'ba:тәңкә',hide:true},
+  {type:'pick',from:'ru:кирпич',ask:'кирпич is a brick. Which Turkish word is its cousin?',opts:['tr:kitap','tr:kerpiç','tr:kuş'],ok:'tr:kerpiç',hide:true,why:'kerpiç is a brick made of mud.'},
+  {type:'show',words:['tr:kara','tr:taş'],note:'Two Turkish words: kara, black. taş, stone. Keep them for the next question.'},
+  {type:'pick',word:'ru:карандаш',hear:'ru:карандаш',ask:'Russian карандаш is thought to come from "black stone". What is it?',opts:[say('a pencil',true),say('a tunnel'),say('a winter night')]}]},
  {id:'meeting',name:'Ямантау',place:'Yamantau · walk the net',lang:'ba',idea:'Words in the net hold hands. Follow real links, and when there is no link, look for a place.',rounds:[
   {type:'pick',from:'ba:икмәк',ask:'Bread is linked to one of these in the net. Which one belongs with bread?',opts:['ba:тормош','ba:ҡош','ba:китап'],ok:'ba:тормош',why:'тормош is life. In the net, bread and life sit side by side.'},
   {type:'pick',from:'ba:йондоҙ',ask:'Star is linked to one of these. What does a star give a traveller?',opts:['ba:балыҡ','ba:өмөт','ba:һорау'],ok:'ba:өмөт',why:'өмөт is hope.'},
@@ -40,9 +46,9 @@ function gates(NET){
   {type:'all',ask:'One old root, S-L-M: peace, safety, wholeness. Four of these grew from it. Find them by ear and eye.',opts:['ba:сәләм','tt:сәлам','tr:selam','tl:salamat','ba:һыу','tr:ekmek'],ok:NET.slm,why:'A greeting in three languages, and thank you in Tagalog. All from one root about peace.'},
   {type:'circle',words:['ba:тыныслыҡ','tt:тынычлык','tr:barış','ru:мир','tl:kapayapaan'],ask:'Light the circle. Touch each lantern and say peace with it.'}]}
  ]}
-const LEARN={river:['ba:һыу','ba:йондоҙ','ba:икмәк'],kazan:['tt:су','tt:йолдыз','tt:икмәк'],istanbul:['tr:su','tr:yıldız','tr:ekmek'],sound:['ba:һүҙ','ba:һорау','tt:сорау'],mirror:['ba:ейән','ba:эйе','ba:яҙ'],meeting:['ba:тормош','ba:өмөт','ba:тыныслыҡ'],peace:['ba:сәләм','tt:тынычлык','tr:barış']};
+const LEARN={river:['ba:һыу','ba:йондоҙ','ba:икмәк'],kazan:['tt:су','tt:йолдыз','tt:икмәк'],istanbul:['tr:su','tr:yıldız','tr:ekmek'],sound:['ba:һүҙ','ba:һорау','tt:сорау'],mirror:['ba:ейән','ba:эйе','ba:яҙ'],train:['ru:туман','ru:деньги','ru:карандаш'],meeting:['ba:тормош','ba:өмөт','ba:тыныслыҡ'],peace:['ba:сәләм','tt:тынычлык','tr:barış']};
 const fresh=()=>({v:1,gate:0,done:[],cards:{},flight:0,jeep:0});
-function load(text){try{const s=JSON.parse(text);if(s&&s.v===1&&Array.isArray(s.done)&&s.cards&&typeof s.cards==='object'){s.gate=Math.max(0,Math.min(6,s.gate|0));return Object.assign(fresh(),s)}}catch(e){}return fresh()}
+function load(text){try{const s=JSON.parse(text);if(s&&s.v===1&&Array.isArray(s.done)&&s.cards&&typeof s.cards==='object'){s.gate=Math.max(0,Math.min(7,s.gate|0));/* a traveller from before the Night Train */if(s.gate>5&&!s.done.includes('train'))s.gate=5;return Object.assign(fresh(),s)}}catch(e){}return fresh()}
 const day=t=>{const d=new Date(t);return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/DAY)};
 /* A word starts at step 0. Right moves it up, wrong sends it back to tomorrow. 1, 2, 4, 8, 16 days. */
 function mark(s,id,right,now){const t=day(now),c=s.cards[id];if(!c)s.cards[id]={box:0,due:t+1};else if(!right)s.cards[id]={box:0,due:t+1};else if(c.due<=t){const b=Math.min(c.box+1,STEPS.length-1);s.cards[id]={box:b,due:t+STEPS[b]}}return s.cards[id]}
