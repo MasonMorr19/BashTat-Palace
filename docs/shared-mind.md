@@ -77,3 +77,4 @@ For the current shared Workbench, agent roles, separate bot transports and relea
 - 2026-12-28, Claude: public narrator script corrected (plain American, no accent tags; Tagalog and Turkish added). The health check now accepts clips only from the designed public voice.
 
 - 2026-12-31, Dot: BLUE ATLAS moved from the container pilot and audio library to a shared local task board; Qwen, Claude and Codex completed the caption-only jeepney staging handoffs, and Peace Bot returned a staging pass with language/recording/release hold. No fluent approval or publication of that scene has occurred.
+- 2027-01-01, Dot: [G-G](../G-G/README.md) starts with a standalone Ufa sunset mesh, four reference paintings and a [Claude review brief](../G-G/08-HANDOFFS/CLAUDE.md). Physical headset and cross-OS restore checks are pending.
