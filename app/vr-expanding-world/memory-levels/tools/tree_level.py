@@ -153,6 +153,13 @@ def picture(repo, n, word, width, samples, path):
     r.filepath = str(path); bpy.ops.render.render(write_still=True)
 
 
+def still(out):
+    """The preview picture: beat 2 without its caption strip."""
+    if not (out / "beat-2.png").is_file(): return
+    im = bpy.data.images.load(str(out / "beat-2.png")); w, h = im.size; keep = w * 3 // 2; px = list(im.pixels)[(h - keep) * w * 4:]
+    top = bpy.data.images.new("still", w, keep); top.pixels = px; top.file_format = "JPEG"; top.filepath_raw = str(out / "still.jpg"); top.save(quality=88); print("made still.jpg", flush=True)
+
+
 def main():
     a = argparse.ArgumentParser(prog="tree_level.py"); a.add_argument("--repo", type=Path, default=Path.cwd()); a.add_argument("--out", type=Path, required=True); a.add_argument("--width", type=int, default=720); a.add_argument("--samples", type=int, default=32); a.add_argument("--only", default="1,2,3,4"); a.add_argument("--no-pictures", action="store_true")
     o = a.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []); repo, out = o.repo.resolve(), o.out.resolve()
@@ -162,6 +169,7 @@ def main():
     if not w or "tree" not in w["gloss"]: raise SystemExit("ba:ағас does not mean tree in BashTat Net. Nothing was guessed.")
     out.mkdir(parents=True, exist_ok=True); build(repo, False); bpy.ops.export_scene.gltf(filepath=str(out / "level.glb"), export_format="GLB", export_apply=True, export_yup=True); print("made level.glb", (out / "level.glb").stat().st_size)
     for n in [] if o.no_pictures else map(int, o.only.split(",")): picture(repo, n, w["text"], o.width, o.samples, out / f"beat-{n}.png"); print("made beat", n, flush=True)
+    still(out)
 
 
 if __name__ == "__main__":

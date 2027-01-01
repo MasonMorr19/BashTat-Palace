@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bpy
 from mathutils import Vector, noise
 from sound_river import Mat, add, mesh, text, glow, rect, flat, rgb, ease
-from tree_level import tube, curve, box
+from tree_level import tube, curve, box, still
 
 FOG = (260, "CFE0E4", 26); WORD = "tubig"; JAR = (2.2, 12.1, .18)
 
@@ -156,6 +156,7 @@ def main():
     if not bpy.app.background or bpy.data.filepath: raise SystemExit("Use blender --background --factory-startup, never an open scene.")
     out.mkdir(parents=True, exist_ok=True); build(repo, False); bpy.ops.export_scene.gltf(filepath=str(out / "level.glb"), export_format="GLB", export_apply=True, export_yup=True); print("made level.glb", (out / "level.glb").stat().st_size)
     for n in [] if o.no_pictures else map(int, o.only.split(",")): picture(repo, n, o.width, o.samples, out / f"beat-{n}.png"); print("made beat", n, flush=True)
+    still(out)
 
 
 if __name__ == "__main__":
