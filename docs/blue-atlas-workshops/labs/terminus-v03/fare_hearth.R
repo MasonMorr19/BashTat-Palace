@@ -32,7 +32,7 @@ transition <- function(s,event) {
     if(!(s$phase %in% c("riding","traffic_stop"))) allowed <- FALSE else s$phase <- "safe_stop"
   } else if(event=="arrive_terminal") {
     if(!(s$phase %in% c("riding","traffic_stop","safe_stop")) ||
-       (s$phase=="safe_stop" && s$request)) allowed <- FALSE else {
+       s$request) allowed <- FALSE else {
       s$phase <- "terminal"; s$terminal <- TRUE
     }
   } else if(event=="exit") {
@@ -68,9 +68,9 @@ while(i<=length(states)) {
   }
   i <- i+1L
 }
-stopifnot(length(states)==27L)
+stopifnot(length(states)==25L)
 fixture <- read.csv("fare-state-fixture.csv", stringsAsFactors=FALSE)
-stopifnot(nrow(fixture)==351L, !anyDuplicated(fixture[c("state","event")]),
+stopifnot(nrow(fixture)==325L, !anyDuplicated(fixture[c("state","event")]),
           setequal(fixture$state,states), setequal(fixture$event,events))
 out <- do.call(rbind,lapply(seq_len(nrow(fixture)),function(i) {
   s <- parse_state(fixture$state[i]); e <- fixture$event[i]
@@ -82,6 +82,8 @@ out <- do.call(rbind,lapply(seq_len(nrow(fixture)),function(i) {
   n <- parse_state(t$next_state)
   if(startsWith(n$outcome,"paid_")) stopifnot(n$fare=="paid")
   if(!t$allowed) stopifnot(t$next_state==fixture$state[i])
+  # A waiting stop request is honored or canceled before the terminal, wherever the vehicle is.
+  if(e=="arrive_terminal" && s$request) stopifnot(!t$allowed)
   data.frame(state=fixture$state[i],event=e,allowed=t$allowed,next_state=t$next_state)
 }))
 # Count distinct outcome labels, independent of whether the terminal was reached before abandonment.

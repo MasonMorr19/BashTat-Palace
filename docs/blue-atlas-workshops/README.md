@@ -20,7 +20,7 @@ A public, reproducible learning workshop shared by BashTat Palace and Diwa ng Ta
 | Transport Audio | A local extended urban recording bank and five-layer cue plan | Approved voice generation, rights and pronunciation review, integrated scene audio |
 | Windows bridge | Windows pair passed: 8/8 source-bound pings, 0% loss, 1–3 ms; negotiated 1 Gbps and correct peer neighbors | Throughput and Windows/Linux proof |
 | Mind Mesh | Roles, methodology, portable archive and review receipts described | Live IPFS node, content replication, compute migration and public seeding |
-| R research | Source inventory and manual-edit plan; three standalone JS-tested synthetic models with R parity scripts | Run R on a suitable host; no runtime R result claimed |
+| R research | Source inventory and manual-edit plan; three standalone synthetic models that agree in JavaScript and R 4.5.2 (Windows) | The same run on Fedora; any analysis of real project data |
 | Java/Python/OOP | Python builders and JavaScript browser applications already exist; OOP learning plan | Small independent Java class exercise and engine adapter |
 
 Existing foundation: [BLUE ATLAS operational workflow](../blue-atlas-agent-workflow.md), [shared mind](../shared-mind.md), [two laptops](../two-laptops.md). Public code and synthetic labs are deliberately separate from private workshop state. Do not treat a draft pull request as a release or an approval to record, publish additional files, change networking or spend credits.

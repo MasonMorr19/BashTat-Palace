@@ -18,7 +18,7 @@ Choose an unused small, private IPv4 subnet with two usable peer addresses. Reco
 ## Public example receipt (fill privately)
 Pair labels, boot modes, NIC up/down, negotiated link speed, paired IP configured yes/no, no conflicting default route yes/no, peer reply count A→B and B→A, loss/latency, checksum equality, actual transfer time if tested, rollback availability, date, PASS / PARTIAL / BLOCKED. Do not publish local identifiers, MACs, IPs, adapters' secrets or actual archive file paths.
 
-Status at draft creation: Windows ↔ Windows PASS. Both endpoint addresses verified, negotiated 1 Gbps, correct peer neighbors. After the owner authorized a single peer-scoped ICMPv4 inbound rule on the wired interface, both source-bound directions passed 4/4 requests each, 0% loss, 1–3 ms. All Windows firewall profiles remained enabled. No shares or application ports exposed. Cross-OS and throughput testing remain pending. This document is a reproducible checklist, not proof that the bridge already works.
+Status at draft creation: Windows ↔ Windows PASS. Both endpoint addresses verified, negotiated 1 Gbps, correct peer neighbors. After the owner authorized a single peer-scoped ICMPv4 inbound rule on the wired interface, both source-bound directions passed 4/4 requests each, 0% loss, 1–3 ms. All Windows firewall profiles remained enabled. No shares or application ports exposed. Cross-OS and throughput testing remain pending. This page is a checklist and a summary; the original receipts stay private.
 
 
 ## First transfer principle: package → hash → transfer → verify → unpack

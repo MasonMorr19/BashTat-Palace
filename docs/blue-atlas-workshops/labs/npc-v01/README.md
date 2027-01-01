@@ -5,7 +5,7 @@ Open index.html in a browser. Select a driver persona and a situation; change th
 
 R version: inspect actions.csv (the actions, gates and weighted features), profiles.csv (fictional personality parameters), and behavior_lab.R. After installing/verifying R on the intended research machine, open a terminal in this folder and run:
     Rscript behavior_lab.R
-It uses base R, all 432 contexts and 1,296 candidate actions, independent expected.csv probabilities (generated in JavaScript), and a seeded 1,000-decision sample. R itself must be run and verified on an actual R runtime; the preliminary JavaScript fixture validation is NOT an R execution test. Run outputs are versioned in reports/.
+It uses base R, all 432 contexts and 1,296 candidate actions, independent expected.csv probabilities (generated in JavaScript), and a seeded 1,000-decision sample. The script was run on 31 December 2026 with R 4.5.2 on Windows and matches every probability. Run outputs are versioned in reports/.
 
 Game loop concept (future Godot implementation, not deployed):
   sense -> classify -> check mandatory rules -> rank allowable options -> act -> remember -> next tick.

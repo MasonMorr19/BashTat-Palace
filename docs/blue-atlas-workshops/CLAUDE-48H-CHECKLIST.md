@@ -98,9 +98,10 @@
 ## 8. R, OOP, language and social simulation
 - [x] R plan covering eleven public original non-fork repositories, source paths and seven targeted manual prompts; R is a deterministic analysis/research tool, not another chatbot.
 - [x] v0.1 synthetic NPC weighted-intentions model: nine contexts/three fictional personas; 432 context combinations / 1,296 candidate actions, JavaScript tested using a simulated DOM.
-- [x] v0.2 fare and hearth finite state machine: 25 reachable states / 275 transitions, JavaScript validated.
-- [x] v0.3 alternate fictional terminus rule: ordinary intermediate alighting eligible only with paid fictional fare; terminal always eligible, independent leave-simulation action always available. 27 states / 351 transitions passed JS validation. Not a real transport claim.
-- [ ] Run all three base-R scripts on suitable workstation after bridge tests and R availability; compare expected fixtures, sessionInfo(), output hashes. R not yet executed.
+- [x] v0.2 fare and hearth finite state machine: 23 reachable states / 253 transitions after the v0.2.1 stop-request fix, validated in JavaScript and R.
+- [x] v0.3 alternate fictional terminus rule: ordinary intermediate alighting eligible only with paid fictional fare; terminal always eligible, independent leave-simulation action always available. 25 states / 325 transitions after the v0.3.1 fix, validated in JavaScript and R. Not a real transport claim.
+- [x] Run all three base-R scripts and compare the expected fixtures: done with R 4.5.2 on the ThinkPad (Windows), every row agrees.
+- [ ] Repeat on Fedora and compare sessionInfo() and output hashes.
 - [ ] Learn from simpler objects: Driver class, Passenger instances, Vehicle, Stop, Journey, Passport; Java standalone, Python data adapter, JS browser, GDScript gameplay. No new runtime dependency or multi-engine rewrite.
 - [ ] Implement game loop as sense/raycast → read memory → enforce hard safety → rank optional choices → execute intent → update memory. Stop signs mandatory, stop button latches, exact context affects optional response. Simulated values not empirical human likelihoods.
 - [ ] Explore agent-based scenarios: ask for directions twice, miss a stop, help a newcomer, return lost property, negotiate misunderstanding and peaceful resolution. Test several assumptions and player exit always.

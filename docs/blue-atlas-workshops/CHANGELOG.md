@@ -9,3 +9,7 @@
 - Add project-scoped transfer packaging, archive and per-file checksum receipts, unpack verification, compression trade-offs and the distinction between the theoretical link ceiling and measured throughput. First synthetic transfer remains pending.
 
 - Added ten consolidated Mind Mesh principles, fourteen practical use cases, and a 104-item public-safe two-day Claude checklist (43 verified or completed within stated scope, 61 pending/proposed). The checklist is a planning and handoff artifact, not a release claim.
+
+- **First R results.** All three base-R scripts were run on 31 December 2026 with R 4.5.2 on Windows 10 (the ThinkPad, where R was already installed; nothing was installed and the bridge was not needed). Before any change, all three agreed with their JavaScript tables: 432 contexts / 1,296 candidates, 275 and 351 transitions.
+- **Labs v0.2.1 and v0.3.1.** Both fare labs could skip a waiting stop request and drive straight to the terminal, against their own written rule. The R and JavaScript versions shared the gap, so they agreed with each other while both were wrong. The tests now state the rule itself, failed in both languages, and pass after the fix. New totals: 23 states / 253 transitions and 25 states / 325 transitions.
+- Lesson: two programs that agree show that one was copied faithfully, not that the rule is right. Write the rule down as its own check.
