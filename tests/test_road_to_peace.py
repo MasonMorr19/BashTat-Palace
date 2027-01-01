@@ -43,6 +43,17 @@ class RoadToPeace(unittest.TestCase):
         missing = [(a, b) for a, near in data["edges"].items() for b, _ in near if frozenset((a, b)) not in links]
         self.assertEqual(missing, [])
 
+    @unittest.skipUnless((ROOT / ".git").exists(), "Not a Git checkout")
+    def test_every_voice_is_really_in_the_repository(self):
+        # *.mp3 is ignored in this folder unless listed, so a voice can exist on one laptop and reach nobody else.
+        run = subprocess.run(["git", "ls-files", str(ROAD / "voices")], cwd=ROOT, capture_output=True, text=True)
+        kept = {Path(p).name for p in run.stdout.splitlines()}
+        text = (ROAD / "net-data.js").read_text(encoding="utf-8")
+        data = json.loads(text[text.index("{"):].rstrip().rstrip(";"))
+        named = {Path(n["v"]).name for n in [*data["nodes"].values(), *data["jeep"]] if "v" in n}
+        self.assertEqual(sorted(named - kept), [])
+        self.assertEqual(len(run.stdout.splitlines()), len(list((ROAD / "voices").rglob("*.mp3"))))
+
     def test_the_world_loads_the_door_and_saves_the_road_offline(self):
         self.assertIn('src="road-gate.js"', (VR / "index.html").read_text(encoding="utf-8"))
         worker = (VR / "sw.js").read_text(encoding="utf-8")
