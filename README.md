@@ -66,6 +66,8 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 Press **Alt+N** to turn narration off or on. Captions marked “not recorded yet” have no audio.
 See the [narrator guide](app/vr-expanding-world/README.md#public-narrator).
 
+**Words to touch, hear and taste:** [stop at one thing, rub it, hear it, think of its taste, then recall its word](app/vr-expanding-world/memory-levels/README.md). Eleven things in five languages, and two short walks. In the palace, press **Touch and taste**.
+
 **The Road to Peace:** [a playable night road through the BashTat Net](app/vr-expanding-world/road-to-peace/README.md). Seven gates teach cousins, a sound rule, false friends and real word links, and end on peace in five languages. Open `app/vr-expanding-world/road-to-peace/index.html` on its own, or follow a lantern from seven palace rooms of the VR world. The voices are computer-made drafts, and no native speaker or real headset has checked it yet.
 
 **The Rider at the Edge (first perch story, draft):** [a seven-room story at the Salawat Yulayev monument](app/perch-stories/README.md), as pictures and as a 3D/VR walk. Every Bashkort word is a thing you can see, and its sound comes from that thing. Words you forget twice go to a curator, who offers three new ways to remember; you choose. Run `python app/perch-stories/ufa_salawat/studio.py`. Narrator recordings are not included, so its words are captions until you make them. Not native-reviewed, and not yet tested in a real headset.

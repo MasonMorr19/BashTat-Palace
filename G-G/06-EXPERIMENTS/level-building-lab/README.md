@@ -13,3 +13,5 @@ Download the respective HTML file and open it locally in a browser; no install o
 To repeat the prior Windows tests, use a disposable copy of this folder with Node providing WebSocket and Chrome installed in the standard Program Files location. Run `node "Design Lab QA.cjs"` from design-lab or `node "Pulse QA.cjs"` from pulse-of-knowledge. Tests write receipts/screenshots in the local folder. On other operating systems adjust the Chrome path first and record the environment. No paid external API, real map, new rendered movie, real vault, or physical Quest was tested. Never publish private screenshots or progress. The repository references are review candidates, not installed tools.
 
 All figures are a snapshot of the 2027-01-01 experiments, not current live CI status.
+
+Recording list for this lab: [Words to record](../../05-AUDIO/WORDS-TO-RECORD.md).

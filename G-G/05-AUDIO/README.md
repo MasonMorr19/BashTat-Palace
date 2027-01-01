@@ -11,3 +11,5 @@ The first study is silent. Test meaning with sight alone before adding any audio
 | Language | Caption first, optional generic narration later | Stop on close, navigation or mute |
 
 Leave space for recall. Compare a short pause to a longer pause before each hint. No synthesis, spending, music, downloads or voice files are part of this experiment. Record only approved generic asset references here. Keep all personal voices, clones, keys and local recording paths outside Git and outside shared snapshots.
+
+[Words to record](WORDS-TO-RECORD.md) lists the words in the game that still need a voice.

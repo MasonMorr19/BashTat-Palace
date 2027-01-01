@@ -1,0 +1,282 @@
+{
+ "level_id": "ba-ufa-tree-study",
+ "language": "ba",
+ "place": {
+  "name": "Ufa overlook study path",
+  "geography": "imagined-study-space"
+ },
+ "anchor": {
+  "anchor_id": "ufa_salawat:path",
+  "word_id": "agas",
+  "net_id": "ba:ағас",
+  "surface": "ағас",
+  "gloss_en": "tree, wood",
+  "target_sense": "tree",
+  "source": {
+   "repository": "MasonMorr19/BashTat-Palace",
+   "path": "net/bashtat_net.json",
+   "review": "source-backed; fluent review pending"
+  },
+  "image": {
+   "description": "Leaning tree holding a book in its branches",
+   "kind": "original mnemonic illustration"
+  },
+  "prompt": "What is the Bashkort word for tree?"
+ },
+ "lesson": {
+  "title": "The Tree on the Ufa Edge",
+  "search": "A short 3D memory lesson for one Bashkir word. You walk an autumn path to a leaning tree that holds a book, open the page, hide it again, and spell the word from memory. Navy, gold and ivory, with a river at dusk. A vocabulary level, memory palace room or language game.",
+  "background": "#d9a98a",
+  "alt": "A tree leans over a river and holds an open book in its branches",
+  "language": "Bashkir",
+  "go": "Go to the tree",
+  "back": "Go to the tree and try to remember the word before you look.",
+  "start": [
+   "One tree, one word",
+   "Follow the path to the tree that leans over the river. It is holding something for you."
+  ],
+  "walking": "Walking to the tree…",
+  "notice": [
+   "A tree with a book in its branches",
+   "The pages are blank. There is a wooden leaf on the trunk."
+  ],
+  "touch": "Touch the leaf",
+  "also": " It also means wood.",
+  "link": "Look at the tree and the word together. Make up your own picture if you like.",
+  "note": "The book is an invented memory picture, not a Bashkir custom. Word: BashTat Net. A fluent speaker still needs to check it.",
+  "ask": "What is the Bashkir word for this?",
+  "extra": [
+   "г",
+   "ҫ",
+   "ш"
+  ],
+  "order": [
+   3,
+   4,
+   0,
+   6,
+   1,
+   2,
+   5
+  ],
+  "slips": {
+   "ғг": "Nearly! It is ғ, the one with a bar. Try again."
+  },
+  "missed": "Say it once while you look at the tree, then try again.",
+  "meanings": [
+   "stone",
+   "tree",
+   "water"
+  ],
+  "wrong": {
+   "stone": [
+    "That is the stone across the path. Try again.",
+    "stone"
+   ],
+   "water": [
+    "That is the river below. Try again.",
+    null
+   ]
+  },
+  "last": "",
+  "scene": {
+   "anchor": "anchor_tree",
+   "spots": {
+    "gate": [
+     0,
+     4.6,
+     [
+      0.8,
+      2.3,
+      -12
+     ]
+    ],
+    "near": [
+     -0.55,
+     -8.2,
+     [
+      2.9,
+      2.5,
+      -13
+     ]
+    ],
+    "close": [
+     1.0,
+     -10.1,
+     "book"
+    ],
+    "stone": [
+     0.3,
+     -11.6,
+     "contrast_stone"
+    ],
+    "last": [
+     -0.55,
+     -8.2,
+     [
+      2.9,
+      2.5,
+      -13
+     ]
+    ],
+    "end": [
+     0.1,
+     -22.6,
+     [
+      1.7,
+      1.5,
+      -26
+     ]
+    ],
+    "touch": [
+     1.35,
+     -11.2,
+     [
+      2.75,
+      1.45,
+      -13
+     ]
+    ]
+   },
+   "near": [
+    2.75,
+    -13,
+    4.2
+   ],
+   "bounds": [
+    -1.3,
+    1.45,
+    -24.2,
+    5.2
+   ],
+   "haze": "#e0b394",
+   "fog": [
+    24,
+    150
+   ],
+   "sky": [
+    [
+     0,
+     "#4d6f93"
+    ],
+    [
+     0.28,
+     "#8fa6b8"
+    ],
+    [
+     0.42,
+     "#e9c9a4"
+    ],
+    [
+     0.5,
+     "#f0bd8c"
+    ],
+    [
+     0.53,
+     "#e0b394"
+    ],
+    [
+     1,
+     "#e0b394"
+    ]
+   ],
+   "hemi": [
+    "#cfe0f2",
+    "#8a6a48",
+    2.1
+   ],
+   "sun": [
+    "#ffc78a",
+    3.4
+   ],
+   "sun_from": [
+    -16,
+    13,
+    4
+   ],
+   "word_size": 132,
+   "picture": [
+    [
+     "box",
+     "#5b4130",
+     176,
+     270,
+     32,
+     150
+    ],
+    [
+     "dot",
+     "#c9851f",
+     192,
+     190,
+     92
+    ],
+    [
+     "dot",
+     "#c9851f",
+     130,
+     235,
+     62
+    ],
+    [
+     "dot",
+     "#c9851f",
+     254,
+     235,
+     62
+    ]
+   ]
+  },
+  "inspect": {
+   "rub": [
+    "anchor_tree"
+   ],
+   "senses": [
+    {
+     "button": "Hear the word",
+     "audio": "ba-agas.mp3",
+     "text": "A person says <b lang=\"ba\">ағас</b>. Say it back once.",
+     "credit": "Real speaker: Borovi4ok, Wikimedia Commons, CC BY 3.0."
+    },
+    {
+     "button": "Feel the bark",
+     "surface": "bark",
+     "text": "Rough and dry, with deep lines. Now rub the trunk with your finger or mouse. You will hear the bark, and some phones also buzz.",
+     "credit": "Touch a real tree when you can, and say the word."
+    },
+    {
+     "button": "Hear the wind",
+     "sound": "wind",
+     "text": "Wind moves past the tree: soft, then louder.",
+     "credit": "Real sound: toiletrolltube, Freesound, CC0."
+    }
+   ],
+   "grain": [
+    [
+     "anchor_trunk",
+     [
+      19,
+      2.6,
+      19
+     ],
+     0.62,
+     0.03
+    ],
+    [
+     "anchor_limb",
+     [
+      19,
+      4,
+      19
+     ],
+     0.5,
+     0.02
+    ]
+   ],
+   "files": {
+    "wind": "wind.mp3"
+   }
+  }
+ },
+ "revision": 1
+}

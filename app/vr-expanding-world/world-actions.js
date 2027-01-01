@@ -4,7 +4,7 @@
   if(c.palace)return [['Next room','roomsNext'],['Previous room','roomsPrev'],['Hear words','roomsHear'],['Reveal words','roomsReveal'],...(PalaceRooms.layered?[['Next layer of words','roomsLayer']]:[]),['Nature sounds','roomsSound'],['Story walk: start, stop, continue','storyPlay'],['Return to city','roomsEnter']];
   if(c.bus)return [['Next stop / pause','tourNext'],['Change window seat','tourBoard'],['Replay guide','tourReplay'],['Motion mode','tourMode'],['Auto tour','tourAuto'],['Guide on / off','tourGuide'],['Get off bus','tourExit'],['Visit nearby locus','tourLocus']];
   if(c.dialogue)return [['Say selected topic','dialogueSay'],['Next conversation topic','@topic'],['Repeat recording','dialogueRepeat'],['Finish conversation','dialogueClose']];
-  if(c.venue)return [['Talk to venue host','@host'],['Closest learning station','@station'],['Study local words','quickHear'],['Leave building','venueExit'],['Inspect nearby object','@inspect'],['Study object word','@hearProp'],['World audio','profileAudio']];
+  if(c.venue)return [['Talk to venue host','@host'],['Closest learning station','@station'],['Study local words','quickHear'],['Leave building','venueExit'],['Inspect nearby object','@inspect'],['Study object word','@hearProp'],['Feel and hear object','@senses'],['World audio','profileAudio']];
   if(c.room)return [['Interact in room','roomAction'],['Leave room','exitRoom'],['Talk to nearby resident','peopleTalk'],['World audio','profileAudio']];
   return [['Talk to closest resident','peopleTalk'],['Enter nearby building','venueEnter'],['Enter nearby room','enterRoom'],['Visit arena entrance','@arena'],['Visit tour bus','tourVisit'],['Board / change seat','tourBoard'],['Inspect nearby object','@inspect'],['Study object word','@hearProp']];
  }
@@ -19,7 +19,7 @@
  function toggle(){open=!open;signature='';selected=0;return open}
  function move(n){let r=current();selected=(selected+n+r.length)%r.length;signature=''}
  function perform(id){
-  if(id==='@inspect'){if(ExhibitInspection.info.ps4Inspection)return ExhibitInspection.togglePad();WorldProps.nearestChoose(false);return ExhibitInspection.togglePad()}if(id==='@hearProp')return WorldProps.nearestChoose(true);if(id==='@topic')return LivingDialogue.cycleTopic();
+  if(id==='@inspect'){if(ExhibitInspection.info.ps4Inspection)return ExhibitInspection.togglePad();WorldProps.nearestChoose(false);return ExhibitInspection.togglePad()}if(id==='@hearProp')return WorldProps.nearestChoose(true);if(id==='@senses')return WordSenses.nearest();if(id==='@topic')return LivingDialogue.cycleTopic();
   if(id==='@arena')return Venues.visitArena();
   if(id==='@host'){let v=Venues.info.venues.find(v=>v.key===Venues.inside);if(v)return LivingDialogue.resident(StreetWalk.city,v.kind===2?'teacher':'guide',v.kind===2?'repeat_word':'culture');return false}
   if(id==='@station'){let info=Venues.info,v=info.venues.find(v=>v.key===info.active);if(!v)return false;let p=rig.object3D.position;let s=v.stations.slice().sort((a,b)=>Math.hypot(p.x-v.ix-a.x,p.z-v.iz-a.z)-Math.hypot(p.x-v.ix-b.x,p.z-v.iz-b.z))[0];if(s)return Venues.activateStation(s.id);return false}
