@@ -4,9 +4,9 @@
 const $ = id => document.getElementById(id), THINGS = self.WORD_TABLE, LANG = self.WORD_LANGS, KEY = 'blue-atlas:word-table:r1', calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 let log = []; try { const v = JSON.parse(localStorage.getItem(KEY)); if (Array.isArray(v)) log = v.filter(x => x && THINGS.some(t => t.id === x.id) && /^(yes|hinted)$/.test(x.result)); } catch {}
 const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(log.slice(-400))); } catch {} }, known = t => log.some(x => x.id === t.id && x.result === 'yes');
-// Real people first, then the computer voice. The Tagalog clips live beside this page.
-const TL = new Set(['banig', 'tubig', 'tsaa', 'tinapay', 'bato']);
-function clip(lang, word) { if (lang === 'tl') return TL.has(word) ? { url: `voices/tl/${word}.mp3`, credit: 'Computer voice (MMS Tagalog, CC BY-NC 4.0). Not checked by a speaker.' } : null; const r = self.REAL_SPEECH?.[lang]?.[word], c = r ?? self.PUBLIC_SPEECH?.[lang]?.[word]; return c ? { url: '../' + c.url, credit: r ? r.voice + '.' : c.voice + '. Some sounds may be wrong.' } : null; }
+Senses.files = { pour: 'media/pour.mp3' };
+// Real people first, then the computer voice, then the few extra clips beside this page (voices.js).
+function clip(lang, word) { const own = self.WORD_VOICES?.[lang]?.[word]; if (own) return { url: own.url, credit: own.voice + (lang === 'tl' ? '.' : '. Some sounds may be wrong.') }; const r = self.REAL_SPEECH?.[lang]?.[word], c = r ?? self.PUBLIC_SPEECH?.[lang]?.[word]; return c ? { url: '../' + c.url, credit: r ? r.voice + '.' : c.voice + '. Some sounds may be wrong.' } : null; }
 let now = 0, feeling = null, view = null;
 const t = () => THINGS[now], esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 const NAMES = { word: 'Hear the word', feel: 'Feel it', hear: 'Hear it', taste: 'Taste it', real: 'Try it for real' };
@@ -23,7 +23,7 @@ const quiet = () => Senses.muted ? ' <b>Sound is off.</b>' : '', press = k => do
 const play = url => Senses.say(url).then(ok => { if (!ok && !Senses.muted) $('sense')?.insertAdjacentHTML('beforeend', '<p>This browser did not play the recording.</p>'); });
 function use(k) {
   const x = t(), box = $('sense'); press(k); feeling = null; Senses.stop();
-  if (k === 'word') { const c = clip(x.lang, x.word); box.innerHTML = c ? `<p>Say it back once.${quiet()}</p><small>${c.credit}</small>` : '<p>There is no recording of this word yet. A speaker needs to make one.</p>'; if (c) play(c.url); }
+  if (k === 'word') { const c = clip(x.lang, x.word); box.innerHTML = c ? `<p>Say it back once.${quiet()}</p><small>${c.credit}</small>` : '<p>There is no recording of this word yet. It is on the list of words to record.</p>'; if (c) play(c.url); }
   else if (k === 'real') box.innerHTML = `<p>${x.real}</p>`;
   else if (k === 'feel') { const [surface, text] = x.feel; feeling = surface; view?.near(); box.innerHTML = `<p>${text}${quiet()}</p><p>Now rub the picture with your finger or mouse.</p><small>Computer-made sound. Some phones also buzz.</small>`; Senses.stroke(surface); }
   else { const [sound, text, film, credit] = x[k]; box.innerHTML = `<p>${text}${quiet()}</p>${film ? `<video controls muted loop playsinline ${calm ? '' : 'autoplay'} aria-label="${esc(x.gloss)}, moving picture"><source src="media/${film}.webm" type="video/webm"><source src="media/${film}.mp4" type="video/mp4"></video>` : `<img src="media/${x.id}.jpg" alt="${esc(x.gloss)}">`}<small>${credit}</small>`; Senses.sound(sound); }

@@ -79,7 +79,7 @@ function inspect() {
   on('mute', () => { Senses.muted = !Senses.muted; $('mute').textContent = Senses.muted ? 'Turn sound on' : 'Turn sound off'; });
   on('done', () => { leaveInspect(); reveal(); });
 }
-let rubbing = null; const leaveInspect = () => { rubbing = null; Senses.stop(); world?.zoom(1); };
+Senses.files = S.inspect?.files ?? {}; let rubbing = null; const leaveInspect = () => { rubbing = null; Senses.stop(); world?.zoom(1); };
 function recall() { stage = 'recall'; typed = []; tries = 0; hinted = false; world?.page(false); world?.goTo('close'); ask(S.ask); }
 const shuffled = S.order.map(i => [...letters, ...S.extra][i]);   // never in spelling order
 function ask(line) {

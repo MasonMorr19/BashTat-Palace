@@ -236,14 +236,17 @@
      ],
      "video_alt": "Water pours into a glass",
      "text": "Small high bubbles, over and over.",
-     "credit": "Computer-made sound and picture."
+     "credit": "Real sound: justingregoire, Freesound, CC0. Computer-made picture."
     },
     {
      "button": "Taste it",
      "text": "Clean and plain, and cool in the mouth. Take a sip of your own drinking water and say the word.",
      "credit": "The jar is only in the lesson."
     }
-   ]
+   ],
+   "files": {
+    "pour": "pour.mp3"
+   }
   }
  },
  "revision": 1

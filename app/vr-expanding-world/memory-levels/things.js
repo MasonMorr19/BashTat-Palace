@@ -1,6 +1,6 @@
 /* The word table: one object per word, and what a hand, an ear or a tongue would meet.
    Words and meanings come from the BashTat Net, except Tagalog, which comes from the Diwa ng Tahanan vault and is not checked yet (tests/test_vr_memory_levels.py compares them).
-   Recordings: the page looks in real-speech.js first, then public-speech.js. Tagalog uses voices/tl. A word with no recording says so. */
+   Recordings: real-speech.js first, then public-speech.js, then voices.js (run tools/build_vr_word_voices.py after a change here). A word with no recording says so. */
 'use strict';
 self.WORD_TABLE = [
  { id: 'banig', lang: 'tl', word: 'banig', gloss: 'woven mat', model: 'models/philippine_banig.glb', tilt: 1.05, first: 'feel',
@@ -32,7 +32,7 @@ self.WORD_TABLE = [
    real: 'If honey is safe for you, taste a little and say the word. Never give honey to a baby under one year old.',
    also: [['tt', 'бал'], ['tr', 'bal'], ['ru', 'мёд']] },
  { id: 'tea', lang: 'tr', word: 'çay', gloss: 'tea', model: 'world-props/tea_cup.glb', first: 'taste',
-   taste: ['pour', 'Warm and a little bitter. Your mouth feels dry after it.', 'tea', 'Computer-made sound and picture.'],
+   taste: ['pour', 'Warm and a little bitter. Your mouth feels dry after it.', 'tea', 'Real sound of water: justingregoire, Freesound, CC0. Computer-made picture.'],
    feel: ['metal', 'A smooth, warm cup. Hold it by the handle.'],
    real: 'Make a cup of tea. Say the word before each sip.',
    also: [['ba', 'сәй'], ['tt', 'чәй'], ['ru', 'чай'], ['tl', 'tsaa']] },
@@ -46,7 +46,7 @@ self.WORD_TABLE = [
    real: 'Smell some bread first. Then say the word.',
    also: [['tt', 'икмәк'], ['tr', 'ekmek'], ['ru', 'хлеб'], ['tl', 'tinapay']] },
  { id: 'water', lang: 'tl', word: 'tubig', gloss: 'water', model: '@glass', first: 'taste',
-   taste: ['pour', 'Clean and plain, and cool in the mouth.', 'water', 'Computer-made sound and picture.'],
+   taste: ['pour', 'Clean and plain, and cool in the mouth.', 'water', 'Real sound: justingregoire, Freesound, CC0. Computer-made picture.'],
    feel: ['water', 'Cool and wet. It closes around your finger.'],
    real: 'Drink some water, and say the word.',
    also: [['ba', 'һыу'], ['tt', 'су'], ['tr', 'su'], ['ru', 'вода']] },

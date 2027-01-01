@@ -1,8 +1,10 @@
 """Words to touch, hear and taste: the words match the net, every file exists, and nothing claims to be real when it is not."""
 import json
+import os
 import re
 import shutil
 import subprocess
+import sys
 import unicodedata
 import unittest
 from pathlib import Path
@@ -29,11 +31,9 @@ class MemoryLevels(unittest.TestCase):
     @unittest.skipUnless(NODE, "Node is not installed")
     def test_table_words_files_and_sounds(self):
         data = from_node("require('./senses.js');require('./things.js');require('../public-speech.js');require('../real-speech.js');"
-                         "const has=(l,w)=>!!(REAL_SPEECH[l]?.[w]||PUBLIC_SPEECH[l]?.[w]);"
-                         "console.log(JSON.stringify({things:WORD_TABLE,kinds:Senses.kinds,surfaces:Senses.surfaces,voiced:WORD_TABLE.filter(x=>x.lang!=='tl'&&has(x.lang,x.word)).length}))")
+                         "console.log(JSON.stringify({things:WORD_TABLE,kinds:Senses.kinds,surfaces:Senses.surfaces}))")
         things = data["things"]
         self.assertEqual({x["lang"] for x in things} | {l for x in things for l, _ in x.get("also", [])}, {"ba", "tt", "tr", "ru", "tl"})
-        self.assertEqual(data["voiced"], sum(x["lang"] != "tl" for x in things))  # only kulintang still waits for a voice
         for x in things:
             with self.subTest(x["id"]):
                 self.assertTrue(unicodedata.is_normalized("NFC", x["word"]))
@@ -49,7 +49,7 @@ class MemoryLevels(unittest.TestCase):
                     if kind in x:
                         sound, words, film, credit = x[kind]
                         self.assertIn(sound, data["kinds"])
-                        self.assertIn("Computer-made", credit)
+                        self.assertRegex(credit, "Computer-made|CC0")
                         for name in ([f"{film}.mp4", f"{film}.webm"] if film else [f"{x['id']}.jpg"]):
                             self.assertTrue((LEVELS / "media" / name).is_file(), name)
 
@@ -73,8 +73,18 @@ class MemoryLevels(unittest.TestCase):
         self.assertIn(f"EXPECTED='{cache}'", (VR / "offline-cache.js").read_text(encoding="utf-8"))
         if NODE:
             line = worker[worker.index("URLS.push('./word-senses.js'"):].split("\nself.", 1)[0]
-            for url in from_node("const URLS=[];" + line + "console.log(JSON.stringify(URLS))"):
+            for url in from_node("const URLS=[];require('./voices.js');" + line + "console.log(JSON.stringify(URLS))"):
                 self.assertTrue((VR / url).exists(), url)
+
+    @unittest.skipUnless(NODE, "Node is not installed")
+    def test_every_missing_recording_is_on_the_list(self):
+        run = subprocess.run([sys.executable, "tools/build_vr_word_voices.py", "--check"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+        self.assertEqual(run.returncode, 0, run.stderr)
+        notes = (ROOT / "G-G" / "05-AUDIO" / "WORDS-TO-RECORD.md").read_text(encoding="utf-8")
+        missing = [line.strip() for line in run.stdout.split("Still to record:", 1)[1].splitlines() if ":" in line]
+        for line in missing:
+            word = line.split(": ", 1)[1].rsplit(" (", 1)[0]
+            self.assertIn(f"**{word}**", notes)
 
     @unittest.skipUnless((ROOT / ".git").exists(), "Not a Git checkout")
     def test_small_media_is_really_in_the_repository(self):

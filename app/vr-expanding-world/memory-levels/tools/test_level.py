@@ -24,7 +24,7 @@ with sync_playwright() as p:
             pg.click("#inspect"); still(); pg.wait_for_timeout(400); ok = True
             for i, x in enumerate(S["inspect"]["senses"]):
                 pg.click(f"[data-s='{i}']"); pg.wait_for_timeout(350); words = pg.inner_text("#sense"); ok &= len(words) > 30 and pg.get_attribute(f"[data-s='{i}']", "aria-pressed") == "true"
-                if x.get("sound") or x.get("surface"): ok &= pg.evaluate("Senses.playing")
+                if x.get("sound") or x.get("surface"): pg.wait_for_function("Senses.peak>.03", timeout=6000)
                 if x.get("audio"): ok &= "did not play" not in words
                 if x.get("video"): pg.wait_for_function("document.querySelector('#sense video').readyState>=2", timeout=20000); snap(7)
                 if x.get("surface"):

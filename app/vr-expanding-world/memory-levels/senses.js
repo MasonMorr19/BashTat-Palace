@@ -1,13 +1,17 @@
-/* Touch, sound and taste helpers for word lessons. No libraries, files or network: every sound here is made by the browser, so call it computer-made.
-   Senses.sound('wind')  Senses.rub('bark', 0..1)  Senses.say(url)  Senses.stop()  Senses.muted = true   Senses.level() is 0..1, for drawing the sound */
+/* Touch, sound and taste helpers for word lessons. No libraries or network. Water and wind are real recordings when Senses.files names them (see media/SOUNDS.md).
+   Every other sound is made by the browser, so call it computer-made.
+   Senses.sound('wind')  Senses.rub('bark', 0..1)  Senses.say(url)  Senses.stop()  Senses.muted = true   Senses.level() is 0..1, for drawing the sound   Senses.peak is the loudest point of the last half second, for tests */
 'use strict';
 globalThis.Senses = (() => {
-  let ctx = null, out = null, ear = null, noise = null, voice = null, live = new Set(), last = 0, buzzes = 0, muted = false; try { muted = localStorage.getItem('blue-atlas:mute') === '1'; } catch {}
-  const wave = new Uint8Array(256);
-  function wake() {
-    if (!ctx) { const A = globalThis.AudioContext || globalThis.webkitAudioContext; if (!A) return null; ctx = new A(); out = ctx.createGain(); ear = ctx.createAnalyser(); ear.fftSize = 256; out.gain.value = muted ? 0 : .8; out.connect(ear); ear.connect(ctx.destination);
+  let ctx = null, out = null, ear = null, noise = null, voice = null, live = new Set(), last = 0, buzzes = 0, muted = false, volume = 1, files = {}; try { muted = localStorage.getItem('blue-atlas:mute') === '1'; } catch {}
+  const wave = new Uint8Array(2048);
+  const loud = () => muted ? 0 : 1.9 * volume;
+  // An iPhone on silent would mute these sounds. This asks it to treat them like a video.
+  const speaker = () => { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {} };
+  function wake() { speaker();
+    if (!ctx) { const A = globalThis.AudioContext || globalThis.webkitAudioContext; if (!A) return null; ctx = new A(); out = ctx.createGain(); const even = ctx.createDynamicsCompressor(); even.threshold.value = -26; even.ratio.value = 5; ear = ctx.createAnalyser(); ear.fftSize = 2048; out.gain.value = loud(); out.connect(even); even.connect(ear); ear.connect(ctx.destination);
       noise = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate); const d = noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
-    if (ctx.state === 'suspended') ctx.resume(); return ctx;
+    if (ctx.state !== 'running') ctx.resume(); return ctx;
   }
   const hold = n => { live.add(n); n.onended = () => live.delete(n); return n; };
   function hiss(t, dur, freq, q, gain, type = 'bandpass', attack = .004) { const s = hold(ctx.createBufferSource()), f = ctx.createBiquadFilter(), g = ctx.createGain(); s.buffer = noise; s.loop = true; f.type = type; f.frequency.value = freq; f.Q.value = q; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(gain, t + attack); g.gain.exponentialRampToValueAtTime(.0004, t + dur); s.connect(f).connect(g).connect(out); s.start(t, Math.random() * 1.5); s.stop(t + dur + .02); return { f, g }; }
@@ -26,14 +30,17 @@ globalThis.Senses = (() => {
     gongs: t => { const pitch = [220, 262, 294, 349, 392, 440, 523, 587], tune = [0, 2, 4, 2, 5, 4, 2, 0, 1, 3, 5, 7, 5, 3, 1, 0]; tune.forEach((n, i) => { for (const [m, g, d] of [[1, .22, 1.3], [1.52, .08, .8], [2.03, .07, .6], [2.74, .04, .35]]) tone(t + i * .24, d, pitch[n] * m, g, 'sine', pitch[n] * m * .995, .003); hiss(t + i * .24, .03, 1500, 1, .05); }); return 5; },
   };
   // What a fingertip meets: pitch of the grain, its sharpness, loudness, and the buzz pattern for phones and controllers that can shake.
-  const SURFACES = { bark: [1000, 1.2, .42, [14, 24, 9, 30, 18]], stone: [2300, 1.1, .26, [8, 14, 8]], weave: [1700, 5, .34, [6, 26, 6, 26, 6, 26]], velvet: [3600, .5, .07, [4]], cloth: [4200, .6, .10, [5]], metal: [3000, 14, .20, [3]], wood: [1300, 2, .22, [8, 34, 8]], crust: [2000, 1.4, .34, [10, 18, 5, 26, 12]], sticky: [420, 2, .22, [26]], water: [900, 3, .16, [12, 60, 12]] };
+  const SURFACES = { bark: [1000, 1.2, .42, [14, 24, 9, 30, 18]], stone: [2300, 1.1, .26, [8, 14, 8]], weave: [1700, 3, .55, [6, 26, 6, 26, 6, 26]], velvet: [3000, .5, .16, [4]], cloth: [3600, .6, .18, [5]], metal: [3000, 9, .5, [3]], wood: [1300, 2, .36, [8, 34, 8]], crust: [2000, 1.4, .34, [10, 18, 5, 26, 12]], sticky: [520, 1.5, .5, [26]], water: [900, 2, .36, [12, 60, 12]] };
   function buzz(pattern, strength = .5) { let did = false; try { did = !!navigator.vibrate?.(pattern); } catch {} if (did) buzzes++; return did; }
   function rub(kind, strength = .5) { const s = SURFACES[kind]; if (!s) return false; const now = performance.now(); if (now - last < 34) return false; last = now; if (Math.random() < .5) buzz(s[3].slice(0, 1), strength); if (!muted && wake()) { const t = ctx.currentTime, n = kind === 'velvet' || kind === 'cloth' ? 1 : 1 + Math.round(strength * 3); for (let i = 0; i < n; i++) hiss(t + Math.random() * .03, kind === 'velvet' || kind === 'cloth' ? .09 : .02 + Math.random() * .03, s[0] * R(.7, 1.4), s[1], s[2] * (.35 + .65 * strength)); } return true; }
-  function stroke(kind) { stop(); buzz(SURFACES[kind]?.[3] || [8]); let n = 0; const id = setInterval(() => { last = 0; rub(kind, .35 + .5 * Math.sin(n / 14 * Math.PI)); if (++n > 14) clearInterval(id); }, 60); strokeId = id; return .9; }
+  function stroke(kind) { stop(); buzz(SURFACES[kind]?.[3] || [8]); let n = 0; const id = setInterval(() => { last = 0; rub(kind, .35 + .5 * Math.abs(Math.sin(n / 12 * Math.PI))); if (++n > 24) clearInterval(id); }, 60); strokeId = id; return 1.5; }
   let strokeId = 0;
   function stop() { clearInterval(strokeId); for (const n of live) try { n.stop(); } catch {} live.clear(); if (voice) { voice.pause(); voice = null; } }
-  function sound(name) { stop(); return !muted && SOUNDS[name] && wake() ? SOUNDS[name](ctx.currentTime + .04) : 0; }
-  function say(url, done) { stop(); if (muted) return Promise.resolve(false); const a = voice = new Audio(url); a.onended = () => { if (voice === a) voice = null; done?.(); }; return a.play().then(() => true, () => false); }
+  const made = name => SOUNDS[name] && wake() ? SOUNDS[name](ctx.currentTime + .04) : 0;
+  // A real recording if this page has one. If the browser cannot play it, the computer-made one steps in.
+  function sound(name) { stop(); if (muted) return 0; if (!files[name]) return made(name); const a = player(files[name]); a.play().catch(() => { if (voice === a) { voice = null; made(name); } }); return 4; }
+  function player(url) { speaker(); const a = voice = new Audio(url); a.volume = Math.min(1, volume); a.addEventListener('ended', () => { if (voice === a) voice = null; }); return a; }
+  function say(url, done) { stop(); if (muted) return Promise.resolve(false); const a = player(url); if (done) a.addEventListener('ended', done); return a.play().then(() => true, () => false); }
   // Gives a plain three.js material real-looking ridges, from its position in space: no picture file and no texture coordinates needed.
   function grain(mat, [x, y, z], dark = .5, bump = .02, kind = 'ridges') { mat.onBeforeCompile = s => {
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vGrain;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvGrain = position;');
@@ -45,5 +52,5 @@ float gR(vec3 v) { vec3 p = v * vec3(${x.toFixed(2)}, ${y.toFixed(2)}, ${z.toFix
       .replace('#include <color_fragment>', `#include <color_fragment>\nfloat gV = gR(vGrain); diffuseColor.rgb *= mix(${(1 - dark).toFixed(3)}, 1.18, gV);`)
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>\n{ vec3 dx = dFdx(-vViewPosition), dy = dFdy(-vViewPosition), r1 = cross(dy, normal), r2 = cross(normal, dx); float d = dot(dx, r1); normal = normalize(abs(d) * normal - sign(d) * ${bump.toFixed(4)} * (dFdx(gV) * r1 + dFdy(gV) * r2)); }`); }; mat.customProgramCacheKey = () => 'grain' + [x, y, z, dark, bump, kind]; mat.needsUpdate = true; return mat; }
   function level() { if (!ear || !live.size) return voice && !voice.paused ? .25 + .2 * Math.sin(performance.now() / 60) : 0; ear.getByteTimeDomainData(wave); let m = 0; for (const v of wave) m = Math.max(m, Math.abs(v - 128)); return Math.min(1, m / 60); }
-  return { sound, rub, stroke, say, stop, buzz, level, grain, kinds: Object.keys(SOUNDS), surfaces: Object.keys(SURFACES), get muted() { return muted; }, set muted(v) { muted = !!v; if (out) out.gain.value = muted ? 0 : .8; if (muted) stop(); try { localStorage.setItem('blue-atlas:mute', muted ? '1' : '0'); } catch {} }, get playing() { return live.size > 0 || !!voice; }, get buzzes() { return buzzes; } };
+  return { sound, rub, stroke, say, stop, buzz, level, grain, kinds: Object.keys(SOUNDS), surfaces: Object.keys(SURFACES), get muted() { return muted; }, set muted(v) { muted = !!v; if (out) out.gain.value = loud(); if (muted) stop(); try { localStorage.setItem('blue-atlas:mute', muted ? '1' : '0'); } catch {} }, get volume() { return volume; }, set volume(v) { volume = Math.max(0, Math.min(1, +v || 0)); if (out) out.gain.value = loud(); }, get files() { return files; }, set files(v) { files = v; }, get peak() { if (voice) return voice.paused ? 0 : voice.currentTime; if (!ear) return 0; const w = new Uint8Array(ear.fftSize = 32768); ear.getByteTimeDomainData(w); ear.fftSize = 2048; let m = 0; for (const v of w) m = Math.max(m, Math.abs(v - 128)); return m / 128; }, get playing() { return live.size > 0 || !!voice; }, get buzzes() { return buzzes; } };
 })();

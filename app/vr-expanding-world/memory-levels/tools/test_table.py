@@ -16,7 +16,12 @@ with sync_playwright() as p:
             for k in pg.evaluate("[...document.querySelectorAll('[data-k]')].map(b=>b.dataset.k)"):
                 pg.click(f"[data-k={k}]"); pg.wait_for_timeout(160); words = pg.inner_text("#sense")
                 if len(words) < 20 or "did not play" in words: bad.append((x["word"], k, words))
-                if k in ("feel", "hear", "taste") and not pg.evaluate("Senses.playing"): bad.append((x["word"], k, "silent"))
+                if k in ("feel", "hear", "taste"):
+                    heard = False   # the sound must really move, not only "play"; slow software graphics can miss a short rub, so look up to four times
+                    for _ in range(4):
+                        try: pg.wait_for_function("Senses.peak>.03", timeout=1600, polling=15); heard = True; break
+                        except Exception: pg.click(f"[data-k={k}]")
+                    if not heard: bad.append((x["word"], k, "silent"))
                 if pg.locator("#sense video").count(): pg.wait_for_function("document.querySelector('#sense video').readyState>=2", timeout=20000)
                 if pg.locator("#sense img").count(): pg.wait_for_function("document.querySelector('#sense img').naturalWidth>0", timeout=20000)
             for b in range(pg.locator("[data-l]:not(:disabled)").count()):
@@ -46,5 +51,13 @@ with sync_playwright() as p:
     try: pg.wait_for_function("WordSenses.info.sounds===1&&Senses.playing", timeout=30000)
     except Exception: heard = False
     check("palace: an object in the hand makes its own sound", heard); pg.evaluate("window.__held=[]"); pg.wait_for_function("!WordSenses.info.held.length", timeout=30000); check("palace: putting it back makes it quiet", not pg.evaluate("Senses.playing")); check(f"palace: no page errors {errs[:2]}", not errs)
+    for what, button in (("an exhibit", "culture49Senses"), ("a prop", "propSenses")):
+        if button == "culture49Senses": pg.evaluate("()=>{const s=document.querySelector('#culture49Select');const o=new Option('x','ufa-food');s.append(o);o.selected=true}")
+        else: pg.evaluate("()=>{const s=document.querySelector('#propSelect');const o=new Option('x','teapot');s.append(o);o.selected=true}")
+        pg.evaluate(f"document.querySelector('#{button}').click()")
+        try: pg.wait_for_function("Senses.peak>.03", timeout=20000); good = True
+        except Exception: good = False
+        check(f"palace: {what} can be felt and heard with one button, with words on screen", good and "ticky" in pg.evaluate("document.querySelector('#culture49InspectStatus').textContent") if button == "culture49Senses" else good and len(pg.evaluate("document.querySelector('#propsStatus').textContent")) > 10)
+    check("palace: the extra words have a voice", pg.evaluate("['ba:самауыр','tr:semaver','tt:читек','ru:чай'].every(k=>SpeechShelf.exact(...k.split(':')))"))
     pg.evaluate("document.querySelector('#quickSenses').click()"); pg.wait_for_url("**/memory-levels/", timeout=30000); check("palace: the button opens the new pages", pg.inner_text("h1") == "Words to touch, hear and taste"); pg.click("text=The Tree on the Ufa Edge"); pg.wait_for_selector("body[data-ready]", timeout=60000); check("the walk opens in 3D", pg.get_attribute("body", "data-ready") == "3d"); pg.click("#leave"); pg.wait_for_url("**/memory-levels/index.html"); check("Leave goes back to the menu", True); br.close()
 print(sum(res), "of", len(res)); sys.exit(not all(res))

@@ -22,9 +22,10 @@ async function cacheNarration(cache){
  const {lines}=await (await cache.match(path)).json();
  await cache.addAll(lines.filter(line=>line.ready).map(line=>'./narrator/clips/'+line.file));
 }
-URLS.push('./word-senses.js',...['','index.html','things.html','things.js','table.js','senses.js','ba-ufa-tree-study/index.html','ba-ufa-tree-study/still.jpg','tl-market-water-jar/index.html','tl-market-water-jar/still.jpg',
+importScripts('memory-levels/voices.js');
+URLS.push('./word-senses.js',...['','index.html','things.html','things.js','table.js','senses.js','voices.js','media/pour.mp3','ba-ufa-tree-study/index.html','ba-ufa-tree-study/still.jpg','tl-market-water-jar/index.html','tl-market-water-jar/still.jpg',
  ...['banig','kalfak','quray','kulintang','samovar','honey','tea','chakchak','bread','water'].map(n=>'media/'+n+'.jpg'),...['honey','tea','water','samovar'].flatMap(n=>['media/'+n+'.mp4','media/'+n+'.webm']),
- ...['banig','tubig','tsaa','tinapay','bato'].map(n=>'voices/tl/'+n+'.mp3')].map(f=>'./memory-levels/'+f));
+ ...Object.values(self.WORD_VOICES).flatMap(clips=>Object.values(clips).map(c=>c.url))].map(f=>'./memory-levels/'+f));
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await cacheNarration(c);for(let i=0;i<URLS.length;i+=24)await c.addAll(URLS.slice(i,i+24));await c.put('./__offline-ready-public-v64',new Response('complete'));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const n of await caches.keys())if(n.startsWith('memory-walks-public-v')&&n!==CACHE)await caches.delete(n);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{if(e.request.method==='GET'&&new URL(e.request.url).origin===self.location.origin&&!new URL(e.request.url).pathname.startsWith('/api/')&&!new URL(e.request.url).pathname.startsWith('/music/'))e.respondWith((async()=>{const c=await caches.open(CACHE);return await c.match(e.request,{ignoreSearch:true})||await fetch(e.request)})())});

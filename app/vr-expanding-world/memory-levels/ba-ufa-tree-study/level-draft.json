@@ -274,10 +274,10 @@
      "credit": "Touch a real tree when you can, and say the word."
     },
     {
-     "button": "Hear the leaves",
+     "button": "Hear the wind",
      "sound": "wind",
-     "text": "Wind moves through the leaves: soft, then louder, then soft.",
-     "credit": "Computer-made sound, not a recording."
+     "text": "Wind moves past the tree: soft, then louder.",
+     "credit": "Real sound: toiletrolltube, Freesound, CC0."
     }
    ],
    "grain": [
@@ -301,7 +301,10 @@
      0.5,
      0.02
     ]
-   ]
+   ],
+   "files": {
+    "wind": "wind.mp3"
+   }
   }
  }
 }
