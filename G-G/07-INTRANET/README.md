@@ -4,7 +4,9 @@ Use one Git branch per contributor. Give each OS a local G-G checkout or a dated
 
 ## Existing evidence
 
-The [Windows pair receipt in draft PR 202](https://github.com/MasonMorr19/BashTat-Palace/blob/bb1ceecc094d05c85e88e495279f0720c6035fac/docs/blue-atlas-workshops/reports/bridge-2027-01-01.json) records 10 GiB and 22 GB with matching SHA-256 at both ends. Treat this as historical Windows evidence. Physical Windows/Fedora, Debian and a restored G-G scene are separate tests.
+The [Windows pair receipt in merged PR 202](https://github.com/MasonMorr19/BashTat-Palace/blob/bb1ceecc094d05c85e88e495279f0720c6035fac/docs/blue-atlas-workshops/reports/bridge-2027-01-01.json) records 10 GiB and 22 GB with matching SHA-256 at both ends. Treat this as historical Windows evidence. Physical Windows/Fedora, Debian and a restored G-G scene are separate tests.
+
+See the [Claude intranet brief](../08-HANDOFFS/CLAUDE-INTRANET.md) for the offline companion proposal and acceptance tests.
 
 ## First handoff
 
