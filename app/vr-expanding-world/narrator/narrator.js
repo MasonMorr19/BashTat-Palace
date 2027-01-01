@@ -11,7 +11,7 @@
  try{on=localStorage.getItem('palace-narrator')!=='off'}catch{}
  const box=document.createElement('div');
  box.id='palaceNarrator';box.setAttribute('role','status');
- box.style.cssText='pointer-events:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);max-width:min(620px,92vw);padding:10px 16px;background:#132b39ee;color:#fff4dd;border:1px solid #dfbd7f;border-radius:10px;font:16px/1.4 system-ui,sans-serif;z-index:9999;display:none';
+ box.style.cssText='pointer-events:none;position:fixed;right:12px;top:60px;max-width:min(380px,calc(100vw - 60px));padding:10px 16px;background:#132b39ee;color:#fff4dd;border:1px solid #dfbd7f;border-radius:10px;font:16px/1.4 system-ui,sans-serif;z-index:8;display:none';
  document.body.append(box);
  let sign=null;
  function board(text){ // the same caption inside the headset: above the room picture, or in Peace Commons

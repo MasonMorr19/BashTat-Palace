@@ -55,6 +55,7 @@ window.Wayfinding=(()=>{
    r.stopPoint=point;r.stopLook=new T.Vector3(lm.point[0],1.37,lm.point[1]);
    const pole=new T.Mesh(geom,mat);pole.position.set(point.x,.575,point.z);posts.add(pole);const cap=new T.Mesh(capGeo,capMat);cap.position.set(point.x,1.18,point.z);posts.add(cap);
   }
+  StaticMerge.bake(posts,{built});
   menu=card({x:0,y:1.2,z:0},'Menu',['Select to open'],toggle,'wayMenuToggle');menu.e.setAttribute('scale','0.135 0.135 0.135');
   for(let i=0;i<8;i++){const idx=i,action=()=>{if(idx===6){page=(page+1)%pages.length;drawMenu();}else if(idx===7){toggle();}else{invoke(pages[page].items[idx][1]);if(!opened)return;drawMenu();}};const c=card({x:0,y:1,z:0},'Control',['Select'],action,'wayMenuButton'+i);c.e.setAttribute('scale','0.115 0.115 0.115');buttons.push(c);setVisible(c.e,false);}
   ready=true;drawMenu();lastMode='';
