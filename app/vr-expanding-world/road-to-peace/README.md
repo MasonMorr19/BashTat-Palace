@@ -38,6 +38,6 @@ Then **Fly the net** (641 words, each step a real link, with a compass to peace)
 
 ## Tests
 
-`node --test tests/journey.test.js` checks content and review days. `node tests/play.mjs <work folder> <port> early` (then `late`, `side`, `phone`) plays the real page in Chrome, and `node tests/world.mjs <work folder> <port>` walks between the Road and the VR world. GitHub runs the first one through `tests/test_road_to_peace.py`.
+`node --test tests/journey.test.js` checks content and review days. `node tests/play.mjs <work folder> <port> early` (then `late`, `side`, `phone`) plays the real page in Chrome, and `node tests/world.mjs <work folder> <port>` walks between the Road and the VR world. `node tests/headset.mjs <work folder> <port>` enters VR with a pretend headset and plays with its controllers; it cannot judge comfort. GitHub runs the first one through `tests/test_road_to_peace.py`.
 
 **Not done yet:** no native speaker has checked the words or voices, and nobody has tried it in a real headset. Going between the world and the Road opens a new page, so a headset may ask you to enter VR again.
