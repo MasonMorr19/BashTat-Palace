@@ -1152,6 +1152,8 @@ main .pinline, .mpop .pinline { display:block; width:100%; text-align:left; font
 .pinkey { display:flex; flex-wrap:wrap; gap:14px; } .pinkey i { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:6px; }
 .nearlist > div { display:grid; grid-template-columns:150px 1fr; gap:10px; align-items:center; border-bottom:1px solid var(--line); padding:4px 0; } .nearkm { color:var(--soft); }
 @media (max-width:520px) { .nearlist > div { grid-template-columns:96px 1fr; } }
+/* 🚪 Places to play: whole cards are links */
+a.place { display:block; color:inherit; text-decoration:none; } a.place:hover, a.place:focus-visible { border-color:var(--accent); }
 
 </style>
 </head>
@@ -4287,7 +4289,22 @@ window.BASHTAT_WORLD = {"box":[24.0,35.0,90.0,62.0],"countries":[{"type":"Featur
       quote(["“The journey made within yourself leads to yourself.” — Ibn Arabi, Secrets of Voyaging"]);
   }
 
-  var ROOMS = [["palace", "🗺️ Palace"], ["contexts", "🗣️ Words in context"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["talk", "👥 Conversations"], ["review", "🔄 Review"],
+  // 🚪 Places to play: small pages in app/places, each one a walk, a map or a talking book.
+  function viewPlaces() {
+    var at = "../app/places/", rows = [
+      ["street/index.html", "🏠 Your Street Is the Palace", "Draw a street you know. It gets seven places for seven words, and stays on your device."],
+      ["ride/index.html", "🚂 The Railway You Can Ride", "Ten cities on a real map, and one word waiting in each."],
+      ["levels/index.html", "🌳 Two words, two places", "A tree that holds a book, and a jar full of daylight."],
+      ["tea/index.html", "🍵 The Tea Map", "230 languages. Most of them say cha or te."],
+      ["index.html#books", "📖 Six talking books", "Watch, read along, or only listen."],
+      ["../vr-expanding-world/road-to-peace/index.html", "🌌 The Road to Peace", "Eight gates, a jeepney and a night train, in 3D."],
+      ["../perch-stories/ufa_salawat/index.html", "🐎 The Rider at the Edge", "Seven rooms around a horse that never came down."]];
+    return '<p>Walk somewhere. Meet a word. Hide it, and find it again. No internet is needed.</p><div class="grid">' + rows.map(function (r) {
+      return '<a class="wing place" href="' + esc(at + r[0]) + '"><h3>' + esc(r[1]) + "</h3><p>" + esc(r[2]) + "</p></a>";
+    }).join("") + '</div><p class="small">The words still need a check by native speakers. <a href="' + at + 'index.html">See all places</a></p>';
+  }
+
+  var ROOMS = [["palace", "🗺️ Palace"], ["places", "🚪 Places to play"], ["contexts", "🗣️ Words in context"], ["dict", "🔊 Audio Dictionary"], ["sents", "💬 Example Sentences"], ["talk", "👥 Conversations"], ["review", "🔄 Review"],
     ["verbs", "🧩 Verb Lab", ["tatar"]], ["grammar", "📚 Grammar", ["tatar"]], ["selam", "📗 Сәлам course", ["tatar"]], ["lectures", "🎓 Lectures & Books", ["tatar"]], ["golden", "✨ Golden Light", ["bashkir"]], ["indep", "⚖️ Independence", ["bashkir"]], ["birds", "📚 Four Birds", ["bashkir"]], ["epic", "⚔️ Ural-Batyr Epic", ["bashkir"]],
     ["map", "🗺️ Geography", ["bashkir", "tatar"]], ["abc", "🔤 Alphabet", ["bashkir"]], ["builder", "✍️ Sentence Builder", ["bashkir"]], ["culture", "📖 Cultural Context", ["bashkir"]], ["truth", "🌟 Truth Unveiled", ["bashkir"]],
     ["trverbs", "📇 Verb Sheet", ["turkish"]], ["baverbs", "🧩 Verb Sheet", ["bashkir"]], ["songs", "🎶 Şiir ve Şarkı", ["turkish"]], ["pook", "🦅 Perches"],
@@ -4302,7 +4319,8 @@ window.BASHTAT_WORLD = {"box":[24.0,35.0,90.0,62.0],"countries":[{"type":"Featur
     var HIDE = window.BASHTAT_HIDE || []; // the web copy hides rooms that only work on the PC or only explain the app
     var tabs = ROOMS.filter(function (t) {
       if (HIDE.indexOf(t[0]) >= 0) return false;
-      if (p.id === "russian") return ["palace","contexts","dict","sents","talk","rugrammar","review","pook","net","journey","study","peace","atlas","zir","settings"].includes(t[0]);
+      if (t[0] === "places" && (HOSTED || CLIPROOT !== "../")) return false; // these pages live beside the app on your computer
+      if (p.id === "russian") return ["palace","places","contexts","dict","sents","talk","rugrammar","review","pook","net","journey","study","peace","atlas","zir","settings"].includes(t[0]);
       return !t[2] || t[2].indexOf(p.id) >= 0;
     });
     if (!tabs.some(function (t) { return t[0] === state.tab; })) state.tab = "palace";
@@ -4313,7 +4331,7 @@ window.BASHTAT_WORLD = {"box":[24.0,35.0,90.0,62.0],"countries":[{"type":"Featur
     var w = state.wing && findWing(p, state.wing), s = w && state.station && findStation(w, state.station);
     document.getElementById("main").innerHTML = '<h1 class="title">' + room[1] + (state.tab === "palace" ? " · " + esc(L(p).mind) : "") + "</h1>" + (
       state.tab === "review" ? viewReview(p) : state.tab === "verbs" ? viewVerbs() : state.tab === "grammar" ? viewGrammar() : state.tab === "tv" ? viewTv(p) : (state.tab === "dict" || state.tab === "sents") ? viewDict(p) : state.tab === "map" ? viewMap(p) : state.tab === "pook" ? viewPookAll(p) : state.tab === "net" ? viewNet(p) : state.tab === "radio" ? viewRadio(p) : state.tab === "trverbs" ? viewTrVerbs() : state.tab === "baverbs" ? viewBaVerbs(p) : state.tab === "songs" ? viewSongs(p) : state.tab === "talk" ? viewTalks(p) :
-      state.tab === "atlas" ? viewAtlas(p) : state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
+      state.tab === "places" ? viewPlaces() : state.tab === "atlas" ? viewAtlas(p) : state.tab === "abc" ? viewAlphabet() : state.tab === "golden" ? viewGolden() : state.tab === "indep" ? viewIndependence() : state.tab === "birds" ? viewBirds() : state.tab === "epic" ? viewEpic() : state.tab === "culture" ? viewCulture() : state.tab === "truth" ? viewTruth() : state.tab === "sacred" ? viewSacred(p) : state.tab === "journey" ? viewJourney(p) : state.tab === "pillars" ? viewPillars() : state.tab === "selam" ? viewSelam() : state.tab === "peace" ? viewPeace() : state.tab === "rugrammar" ? viewRuGrammar() : state.tab === "addword" ? viewAddWord(p) : state.tab === "hunt" ? viewHunt(p) : state.tab === "zir" ? viewZir(p) : state.tab === "lectures" ? viewLectures() : state.tab === "builder" ? viewBuilder() : state.tab === "settings" ? viewSettings(p) : state.tab === "study" ? viewStudy() :
       state.tab === "contexts" ? useCases() : s ? viewStation(p, w, s) : w ? viewWing(p, w) : viewWings(p));
     if (state.tab === "pook") drawPMap();
     if (state.tab === "map" && window.BashTatMap) window.BashTatMap.draw(document.getElementById("map"), { palace: p.id, places: D.places });

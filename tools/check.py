@@ -28,7 +28,7 @@ def tracked_files(root):
 
 # The public narrator has one designed voice. The owner's real voice never belongs in this repository.
 NARRATOR_VOICE = "dbNx5GVSCCHMpkEnLXs2"  # ElevenLabs "Mason - Public (generic)"
-PRIVATE_NAMES = ("palacenarrator/", "clip-links.json", "narrator.env", "my-voice-fingerprints.json")
+PRIVATE_NAMES = ("app/places/local/", "palacenarrator/", "clip-links.json", "narrator.env", "my-voice-fingerprints.json")
 
 
 def private_narrator_files(paths):

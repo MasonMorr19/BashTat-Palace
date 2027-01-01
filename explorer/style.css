@@ -481,3 +481,5 @@ main .pinline, .mpop .pinline { display:block; width:100%; text-align:left; font
 .pinkey { display:flex; flex-wrap:wrap; gap:14px; } .pinkey i { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:6px; }
 .nearlist > div { display:grid; grid-template-columns:150px 1fr; gap:10px; align-items:center; border-bottom:1px solid var(--line); padding:4px 0; } .nearkm { color:var(--soft); }
 @media (max-width:520px) { .nearlist > div { grid-template-columns:96px 1fr; } }
+/* 🚪 Places to play: whole cards are links */
+a.place { display:block; color:inherit; text-decoration:none; } a.place:hover, a.place:focus-visible { border-color:var(--accent); }
