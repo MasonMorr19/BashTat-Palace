@@ -7,3 +7,5 @@
 - Add standalone Java/OOP and Python adapter learning proposal and Claude handoff. Existing application code, generated assets, vaults and private Workbench remain unchanged.
 
 - Add project-scoped transfer packaging, archive and per-file checksum receipts, unpack verification, compression trade-offs and the distinction between the theoretical link ceiling and measured throughput. First synthetic transfer remains pending.
+
+- Added ten consolidated Mind Mesh principles, fourteen practical use cases, and a 104-item public-safe two-day Claude checklist (43 verified or completed within stated scope, 61 pending/proposed). The checklist is a planning and handoff artifact, not a release claim.

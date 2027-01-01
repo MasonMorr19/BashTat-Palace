@@ -15,3 +15,6 @@ The first caption pilot and local audio work are not claimed as fluent-speaker-a
 
 ## Transfer discipline
 > Add the first Mind Mesh transfer principle: **package by project → hash → transfer → verify → unpack.** Prefer ZIP for many small text/code files, store-only or direct copy for already-compressed large assets, and never create a whole-disk ZIP. Keep source files until the archive hash, extracted file manifest and intended entry point agree. The first proof is a small original synthetic lab packet; record negotiated link speed separately from throughput. Do not create shares, open listeners or move actual user data without approval. Read the expanded Ethernet bridge lab for the precise checklist.
+
+## Consolidated two-day handoff
+Use [the Mind Mesh Principles](MIND-MESH-PRINCIPLES.md) and [the comprehensive two-day Claude checklist](CLAUDE-48H-CHECKLIST.md) as the primary context for planning. Choose one small authorized task; do not execute every unchecked item. The checklist separates limited verified milestones from untested future work.

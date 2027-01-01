@@ -2,6 +2,8 @@
 A public, reproducible learning workshop shared by BashTat Palace and Diwa ng Tahanan. This directory is standalone documentation and synthetic computer-science experiments. It does not change existing VR, language apps, generated data, source vaults, private recordings, or a live Workbench database.
 
 ## Start here
+- [Mind Mesh Principles](MIND-MESH-PRINCIPLES.md) — ten principles and fourteen use cases.
+- [Two-day Claude checklist](CLAUDE-48H-CHECKLIST.md) — 104 checked/pending tasks across the workshops, 30–31 December.
 1. [Claude handoff](CLAUDE-HANDOFF.md) — read this first for the next authorized task.
 2. [Mind Mesh methodology](MIND-MESH.md) — how roles, compute, preservation and knowledge connect.
 3. [Ethernet bridge lab](ETHERNET-BRIDGE.md) — reproduce a two-node link and document evidence, not actual private addressing.
