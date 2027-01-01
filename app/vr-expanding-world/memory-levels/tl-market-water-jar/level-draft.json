@@ -1,0 +1,278 @@
+{
+ "schema": "blue-atlas-level-draft-v1",
+ "level_id": "tl-market-water-jar",
+ "revision": 1,
+ "status": "draft",
+ "language": "tl",
+ "place": {
+  "name": "Small market stop with a Bulacan feeling",
+  "geography": "fictional"
+ },
+ "anchors": [
+  {
+   "anchor_id": "diwa:market-water:jar",
+   "word_id": "tubig",
+   "net_id": null,
+   "surface": "tubig",
+   "gloss_en": "water",
+   "target_sense": "water",
+   "source": {
+    "repository": "MasonMorr19/Diwa-ng-Tahanan",
+    "path": "TAHANAN Vault/words/tubig.md",
+    "review": "source note says verified: no; teacher review pending"
+   },
+   "image": {
+    "description": "Blue jar in the shade; a wave moves inside and a cloth sign fills",
+    "kind": "original mnemonic illustration",
+    "asset": "assets/level.glb",
+    "sha256": "41c8464b9c7230359587908fdcee5de79f780e291a8870120fa75b2fbd51d66d"
+   },
+   "prompt": "What is the Tagalog word for the water inside the jar?",
+   "interaction": "inspect, reveal, hide, recall, retry",
+   "audio": null
+  }
+ ],
+ "tethers": [],
+ "rehearsal": {
+  "initial_days": [
+   0,
+   1,
+   3,
+   7,
+   14,
+   30
+  ],
+  "progress_storage": "local-only"
+ },
+ "gates": {
+  "source": "draft",
+  "linguistic": "pending",
+  "rights": "pending",
+  "desktop": "simulated only",
+  "mobile": "simulated only",
+  "physical_quest": "pending"
+ },
+ "lesson": {
+  "title": "The Water Jar by the Market",
+  "search": "A short 3D memory lesson for one Tagalog word. You follow party flags to a market stall, touch the water in a blue jar, read the word on a cloth sign, hide it, and spell it from memory. Bright blue, ivory and palm green. A vocabulary level, memory palace room or language game.",
+  "background": "#bcd9df",
+  "alt": "A blue water jar stands under a striped market awning",
+  "language": "Tagalog",
+  "go": "Go to the jar",
+  "back": "Go to the jar and try to remember the word before you look.",
+  "start": [
+   "One jar, one word",
+   "Follow the flags to the market stall. Something blue is waiting in the shade."
+  ],
+  "walking": "Walking to the stall…",
+  "notice": [
+   "A blue jar in the shade",
+   "The cloth sign above it is blank. The water is very still."
+  ],
+  "touch": "Touch the water",
+  "also": "",
+  "link": "The word is for the water, not for the jar. Look inside, and make up your own picture if you like.",
+  "note": "This market is made up. Word: the Diwa ng Tahanan vault, which still marks it as not verified. A Tagalog speaker needs to check it.",
+  "ask": "What is the Tagalog word for the water inside?",
+  "extra": [
+   "a",
+   "o",
+   "d"
+  ],
+  "order": [
+   4,
+   5,
+   1,
+   3,
+   7,
+   0,
+   6,
+   2
+  ],
+  "slips": {
+   "uo": "Nearly! Here it is u, not o. Try again.",
+   "gd": "Nearly! The last letter is g. Try again."
+  },
+  "missed": "Say it once while you look at the water, then try again.",
+  "meanings": [
+   "jar",
+   "water",
+   "market"
+  ],
+  "wrong": {
+   "jar": [
+    "That is the jar that holds it. What is inside? Try again.",
+    "close"
+   ],
+   "market": [
+    "That is the place around you. Try again.",
+    "near"
+   ]
+  },
+  "last": "There is a glass on the table across the path. What is inside it? The same word: tubig.",
+  "scene": {
+   "anchor": "anchor_jar",
+   "water": "jar_water",
+   "spots": {
+    "gate": [
+     0,
+     4.6,
+     [
+      1.2,
+      1.75,
+      -11
+     ]
+    ],
+    "near": [
+     -0.35,
+     -8.6,
+     [
+      2.5,
+      1.35,
+      -12.6
+     ]
+    ],
+    "close": [
+     0.9,
+     -10.1,
+     [
+      2.3,
+      1.28,
+      -12.5
+     ]
+    ],
+    "last": [
+     -1.1,
+     -14.6,
+     "drinking_glass"
+    ],
+    "end": [
+     0.1,
+     -22.6,
+     [
+      1.7,
+      1.45,
+      -26
+     ]
+    ],
+    "touch": [
+     1.3,
+     -11.2,
+     [
+      2.2,
+      0.8,
+      -12.1
+     ]
+    ]
+   },
+   "near": [
+    2.2,
+    -12.1,
+    4.1
+   ],
+   "bounds": [
+    -1.3,
+    1.45,
+    -24.2,
+    5.2
+   ],
+   "haze": "#cfe3e6",
+   "fog": [
+    30,
+    170
+   ],
+   "sky": [
+    [
+     0,
+     "#3f8fc4"
+    ],
+    [
+     0.3,
+     "#84bfdd"
+    ],
+    [
+     0.45,
+     "#cfe6ea"
+    ],
+    [
+     0.5,
+     "#e6efe8"
+    ],
+    [
+     0.53,
+     "#cfe3e6"
+    ],
+    [
+     1,
+     "#cfe3e6"
+    ]
+   ],
+   "hemi": [
+    "#e8f4ff",
+    "#8f9a5a",
+    2.5
+   ],
+   "sun": [
+    "#fff0cf",
+    3.2
+   ],
+   "sun_from": [
+    -13,
+    17,
+    12
+   ],
+   "word_size": 124,
+   "picture": [
+    [
+     "drop",
+     "#2e9cc4",
+     192,
+     250,
+     92
+    ],
+    [
+     "wave",
+     "#1f5fa8",
+     72,
+     430,
+     80
+    ]
+   ]
+  },
+  "inspect": {
+   "rub": [
+    "anchor_jar"
+   ],
+   "senses": [
+    {
+     "button": "Hear the word",
+     "audio": "tl-tubig.mp3",
+     "text": "The word is <b lang=\"tl\">tubig</b>. Say it back once.",
+     "credit": "Computer voice (MMS, CC BY-NC 4.0). Not checked by a Tagalog speaker."
+    },
+    {
+     "button": "Feel the water",
+     "surface": "water",
+     "text": "Cool and wet. It closes around your finger and leaves no mark. Now stir the water with your finger or mouse.",
+     "credit": "Next time you wash your hands, say the word."
+    },
+    {
+     "button": "Hear and see it pour",
+     "sound": "pour",
+     "video": [
+      "water.webm",
+      "water.mp4"
+     ],
+     "video_alt": "Water pours into a glass",
+     "text": "Small high bubbles, over and over.",
+     "credit": "Computer-made sound and picture."
+    },
+    {
+     "button": "Taste it",
+     "text": "Clean and plain, and cool in the mouth. Take a sip of your own drinking water and say the word.",
+     "credit": "The jar is only in the lesson."
+    }
+   ]
+  }
+ }
+}

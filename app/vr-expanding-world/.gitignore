@@ -22,3 +22,7 @@ dialogue-practice/
 # Copies of clips already public in recordings/ (tools/build_vr_story_walks.py checks each one).
 !/story-walks/**/*.mp3
 !/tour-guide/*.mp3
+# Small original clips and the Tagalog computer voice for the word table.
+!/memory-levels/media/*.mp4
+!/memory-levels/media/*.webm
+!/memory-levels/voices/**/*.mp3

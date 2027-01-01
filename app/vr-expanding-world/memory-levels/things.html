@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The word table</title>
+<style>
+body{margin:0;color-scheme:light;background:#22303c;color:#1e2a36;font:17px/1.5 system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+h1,h2,.word{font-family:Georgia,"Noto Serif","Times New Roman",serif;line-height:1.15;margin:0}
+button,.btn{font:inherit;min-height:48px;border-radius:12px;border:2px solid #1e2a36;background:#fff;color:#1e2a36;padding:8px 16px;cursor:pointer;touch-action:manipulation;text-decoration:none;display:inline-flex;align-items:center}
+button.main,.btn.main{background:#1e3a52;color:#fff;border-color:#1e3a52}
+button[aria-pressed=true]{background:#ffe2a6}
+button:disabled{opacity:.45}
+:focus-visible{outline:4px solid #f0b429;outline-offset:2px}
+small{color:#4b5965;font-size:14px;display:block;margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+body{height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(190px,40dvh) 1fr}
+header{display:flex;gap:8px;padding:10px 12px;align-items:center}
+header h1{font-size:19px;color:#fbf0da;flex:1}
+#stage{position:relative;overflow:hidden}
+#view,#flat{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#flat{object-fit:contain}
+#zoom{position:absolute;right:12px;bottom:10px;display:flex;gap:8px}
+#zoom button{width:48px;padding:0;justify-content:center;font-size:24px}
+#wave{position:absolute;left:12px;bottom:14px;width:120px;height:40px;pointer-events:none}
+#card{background:#fdf6e7;border-radius:18px 18px 0 0;padding:16px 18px 24px;overflow:auto}
+#card p{margin:8px 0}
+.word{font-size:44px;font-weight:700;color:#8a5200}
+#sense video,#sense img{display:block;border-radius:12px;width:200px;height:200px;object-fit:cover;margin-top:10px}
+.also button{font-weight:600}
+.also small{margin:0 0 0 6px}
+@media(min-width:900px){body{grid-template:auto 1fr/1.25fr 1fr}header{grid-column:1/-1}#card{border-radius:18px 0 0 0}}
+@media(max-height:520px) and (orientation:landscape){body{grid-template:auto 1fr/1fr 1fr}header{grid-column:1/-1}#card{border-radius:18px 0 0 0}}
+</style>
+</head>
+<body>
+<header><h1>The word table</h1><button id="mute"></button><a class="btn" id="leave" href="index.html">Leave</a></header>
+<div id="stage"><img id="flat" alt="" hidden><canvas id="view" tabindex="0" aria-label="The object. Drag or use the arrow keys to turn it. Plus and minus bring it closer or further."></canvas><canvas id="wave" width="240" height="80" aria-hidden="true"></canvas><div id="zoom"><button id="out" aria-label="Further away">−</button><button id="in" aria-label="Closer">+</button></div></div>
+<section id="card" aria-live="polite" tabindex="-1"></section>
+<script src="../real-speech.js"></script>
+<script src="../public-speech.js"></script>
+<script src="senses.js"></script>
+<script src="things.js"></script>
+<script src="../aframe.min.js"></script>
+<script src="table.js"></script>
+</body>
+</html>
