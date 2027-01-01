@@ -1,0 +1,168 @@
+{
+ "date": "2027-01-01",
+ "environment": "Headless Chrome on Linux, software graphics, simulated phone and laptop sizes",
+ "passed": 38,
+ "total": 38,
+ "checks": [
+  [
+   "packet: one anchor, exact letters а-ғ-а-с, NFC",
+   true
+  ],
+  [
+   "phone: 3D scene opens offline",
+   true
+  ],
+  [
+   "phone: word is not shown before the leaf is touched",
+   true
+  ],
+  [
+   "phone: reaches the tree",
+   true
+  ],
+  [
+   "phone: reveal shows word and meaning",
+   true
+  ],
+  [
+   "phone: recall hides the word",
+   true
+  ],
+  [
+   "phone: letter tiles do not give the answer away (сгашғаҫ)",
+   true
+  ],
+  [
+   "phone: г for ғ gets a helpful hint and a retry",
+   true
+  ],
+  [
+   "phone: corrected answer is logged as hinted",
+   true
+  ],
+  [
+   "phone: wrong meaning can be retried",
+   true
+  ],
+  [
+   "phone: lesson ends with a next visit",
+   true
+  ],
+  [
+   "phone: clean exit to the gate",
+   true
+  ],
+  [
+   "phone: next visit asks before showing",
+   true
+  ],
+  [
+   "phone: unhinted recall is logged as independent",
+   true
+  ],
+  [
+   "phone: due date moves further out",
+   true
+  ],
+  [
+   "phone: arrow key walks forward",
+   true
+  ],
+  [
+   "phone: path edge holds the walker",
+   true
+  ],
+  [
+   "phone: buttons are at least 44 px and nothing overflows",
+   true
+  ],
+  [
+   "phone: no errors, no outside requests []",
+   true
+  ],
+  [
+   "laptop: 3D scene opens offline",
+   true
+  ],
+  [
+   "laptop: word is not shown before the leaf is touched",
+   true
+  ],
+  [
+   "laptop: reaches the tree",
+   true
+  ],
+  [
+   "laptop: reveal shows word and meaning",
+   true
+  ],
+  [
+   "laptop: recall hides the word",
+   true
+  ],
+  [
+   "laptop: letter tiles do not give the answer away (сгашғаҫ)",
+   true
+  ],
+  [
+   "laptop: г for ғ gets a helpful hint and a retry",
+   true
+  ],
+  [
+   "laptop: corrected answer is logged as hinted",
+   true
+  ],
+  [
+   "laptop: wrong meaning can be retried",
+   true
+  ],
+  [
+   "laptop: lesson ends with a next visit",
+   true
+  ],
+  [
+   "laptop: clean exit to the gate",
+   true
+  ],
+  [
+   "laptop: next visit asks before showing",
+   true
+  ],
+  [
+   "laptop: unhinted recall is logged as independent",
+   true
+  ],
+  [
+   "laptop: due date moves further out",
+   true
+  ],
+  [
+   "laptop: arrow key walks forward",
+   true
+  ],
+  [
+   "laptop: path edge holds the walker",
+   true
+  ],
+  [
+   "laptop: buttons are at least 44 px and nothing overflows",
+   true
+  ],
+  [
+   "laptop: no errors, no outside requests []",
+   true
+  ],
+  [
+   "no 3D and no storage: the lesson still works as a picture",
+   true
+  ]
+ ],
+ "not_tested": [
+  "real phone",
+  "Quest",
+  "PS4 controller",
+  "fluent speaker",
+  "screen reader",
+  "delayed recall by a learner"
+ ]
+}

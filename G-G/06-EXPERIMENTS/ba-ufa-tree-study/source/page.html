@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Tree on the Ufa Edge</title>
+<meta name="claude:search" content="A short 3D memory lesson for one Bashkir word. You walk an autumn path to a leaning tree that holds a book, open the page, hide it again, and spell the word from memory. Navy, gold and ivory, with a river at dusk. A vocabulary level, memory palace room or language game.">
+<style>
+body{margin:0;color-scheme:light;background:#d9a98a;color:#1e2a36;font:17px/1.5 system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif;height:100dvh;overflow:hidden}
+*{box-sizing:border-box;min-width:0}
+h1,h2,.word{font-family:Georgia,"Noto Serif","Times New Roman",serif;line-height:1.15;margin:0}
+button{font:inherit;min-height:48px;border-radius:12px;border:2px solid #1e2a36;background:#fff;color:#1e2a36;padding:8px 16px;cursor:pointer;touch-action:manipulation}
+button.main{background:#1e3a52;color:#fff;border-color:#1e3a52}
+button:disabled{opacity:.35}
+button:focus-visible,canvas:focus-visible{outline:4px solid #f0b429;outline-offset:2px}
+#view,#still{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#still{object-fit:cover;object-position:50% 30%}
+#top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;gap:10px;padding:12px;pointer-events:none}
+#top>*{pointer-events:auto}
+#top h1{font-size:18px;background:#13212ee0;color:#fbf0da;padding:12px 16px;border-radius:12px}
+#walk{position:absolute;right:12px;top:76px;display:grid;gap:8px}
+#walk button{background:#ffffffe6}
+#card{position:absolute;left:12px;right:12px;bottom:12px;max-width:480px;max-height:56dvh;overflow:auto;background:#fdf6e7;border-radius:16px;padding:18px;box-shadow:0 6px 30px #0006}
+#card h2{font-size:23px}
+#card p{margin:8px 0}
+#card small{color:#4b5965;font-size:14px;display:block;margin-top:10px}
+.word{font-size:52px;font-weight:700;color:#8a5200}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.slots{display:flex;gap:8px;margin:12px 0}
+.slots span{width:48px;height:56px;border-bottom:4px solid #1e3a52;display:grid;place-items:center;font:700 34px Georgia,"Noto Serif",serif}
+.tiles button{min-width:50px;font:700 26px Georgia,"Noto Serif",serif;padding:4px 10px}
+.say{font-weight:600}
+@media(min-width:900px){#card{left:24px;bottom:24px}}
+@media(max-height:520px){#card{max-width:360px;max-height:calc(100dvh - 24px);top:auto}#top h1{display:none}}
+</style>
+</head>
+<body>
+<img id="still" alt="A tree leans over a river and holds an open book in its branches" src="/*STILL*/">
+<canvas id="view" tabindex="0" aria-label="The path. Arrow keys or W A S D walk, and dragging looks around."></canvas>
+<div id="top"><h1>The Tree on the Ufa Edge</h1><button id="leave">Leave</button></div>
+<div id="walk" role="group" aria-label="Walking"><button id="fwd">Forward</button><button id="back">Back</button></div>
+<section id="card" aria-live="polite" tabindex="-1"></section>
+<script type="application/json" id="level">/*LEVEL*/</script>
+<script type="text/plain" id="glb">/*GLB*/</script>
+<script>/*AFRAME*/</script>
+<script>
+{
+const $ = id => document.getElementById(id), L = JSON.parse($('level').textContent), A = L.anchors[0], DAYS = L.rehearsal.initial_days, KEY = 'blue-atlas:' + L.level_id + ':r' + L.revision;
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, letters = [...A.surface];
+let log = []; try { const v = JSON.parse(localStorage.getItem(KEY)); if (Array.isArray(v)) log = v.filter(x => x && x.content_id === A.anchor_id && /^(independent|hinted|missed)$/.test(x.result) && Number.isFinite(x.step)); } catch {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); return true; } catch { return false; } };
+const day = n => { const d = new Date(); d.setDate(d.getDate() + n); return d.toLocaleDateString('en-CA'); }, nice = s => new Date(s + 'T12:00').toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
+let stage = 'start', typed = [], tries = 0, hinted = false, world = null;
+
+function card(html, focus = true) { $('card').innerHTML = html; if (focus) { const t = $('card').querySelector('button:not(:disabled)'); (t || $('card')).focus({ preventScroll: true }); } }
+const on = (id, f) => { const b = $(id); if (b) b.onclick = f; };
+function start() {
+  stage = 'start'; world?.page(false); const last = log.at(-1);
+  card(last ? `<h2>Welcome back</h2><p>Last time was ${nice(last.day)}. Go to the tree and try to remember the word before you look.</p><div class="row"><button class="main" id="go">Go to the tree</button></div>`
+    : `<h2>One tree, one word</h2><p>Follow the path to the tree that leans over the river. It is holding something for you.</p><div class="row"><button class="main" id="go">Go to the tree</button></div><small>Or walk with the buttons or arrow keys. Drag to look around. There is no sound.</small>`);
+  on('go', () => { stage = 'walk'; card('<h2>Walking to the tree…</h2>', false); world ? world.goTo('tree', arrive) : arrive(); });
+}
+function arrive() { if (!/start|walk/.test(stage)) return; stage = 'near'; if (log.length) return recall();
+  card(`<h2>A tree with a book in its branches</h2><p>The pages are blank. There is a wooden leaf on the trunk.</p><div class="row"><button class="main" id="touch">Touch the leaf</button></div>`); on('touch', reveal); }
+function reveal() { stage = 'reveal'; world?.page(true); world?.goTo('book');
+  card(`<div class="word" lang="ba">${A.surface}</div><p><b>${A.target_sense}</b>, in Bashkir. It also means wood.</p><p>Look at the tree and the word together. Make up your own picture if you like.</p><div class="row"><button class="main" id="hide">Hide it, I will try</button></div><small>The book is an invented memory picture, not a Bashkir custom. Word: BashTat Net. A fluent speaker still needs to check it.</small>`); on('hide', () => recall()); }
+function recall() { stage = 'recall'; typed = []; tries = 0; hinted = false; world?.page(false); world?.goTo('book'); ask('What is the Bashkir word for this?'); }
+const shuffled = [3, 4, 0, 6, 1, 2, 5].map(i => [...letters, 'г', 'ҫ', 'ш'][i]);   // never in spelling order
+function ask(line) {
+  card(`<h2>${line}</h2><div class="slots" aria-label="Your answer: ${typed.length ? typed.map(i => shuffled[i]).join(' ') : 'empty'}">${letters.map((_, i) => `<span lang="ba">${typed[i] === undefined ? '' : shuffled[typed[i]]}</span>`).join('')}</div>
+  <div class="row tiles" role="group" aria-label="Letters">${shuffled.map((c, i) => `<button lang="ba" data-i="${i}" ${typed.includes(i) ? 'disabled' : ''}>${c}</button>`).join('')}</div>
+  <div class="row"><button id="undo" ${typed.length ? '' : 'disabled'}>Undo</button><button id="show">Show me</button></div>`, false);
+  document.querySelectorAll('.tiles button').forEach(b => b.onclick = () => { if (typed.length < letters.length) typed.push(+b.dataset.i); typed.length === letters.length ? check() : ask(line); $('card').querySelector('.tiles button:not(:disabled)')?.focus({ preventScroll: true }); });
+  on('undo', () => { typed.pop(); ask(line); }); on('show', () => done('missed'));
+}
+function check() {
+  const got = typed.map(i => shuffled[i]), wrong = got.findIndex((c, i) => c !== letters[i]); tries++;
+  if (wrong < 0) return done(hinted ? 'hinted' : 'independent');
+  hinted = true; typed = typed.slice(0, wrong); const n = ['first', 'second', 'third', 'fourth'][wrong], bar = letters[wrong] === 'ғ' && got[wrong] === 'г';
+  ask(bar ? 'Nearly! It is ғ, the one with a bar. Try again.' : `Good try. Look again at the ${n} letter.`);
+}
+function done(result) {
+  stage = 'done'; world?.page(true); const prev = log.at(-1)?.step ?? 0, step = result === 'independent' ? Math.min(prev + 1, DAYS.length - 1) : result === 'hinted' ? Math.max(prev, 1) : 1, next = day(result === 'independent' ? DAYS[step] : 1);
+  log.push({ content_id: A.anchor_id, revision: L.revision, day: day(0), result, step, next }); const saved = keep();
+  card(`<h2>${{ independent: 'Yes, from memory', hinted: 'Yes, with a hint', missed: 'Here it is' }[result]}</h2><div class="word" lang="ba">${A.surface}</div><p>${result === 'missed' ? 'Say it once while you look at the tree, then try again.' : 'Now the other way round.'}</p><div class="row"><button class="main" id="next">${result === 'missed' ? 'Hide it, try again' : 'One more question'}</button></div>`);
+  on('next', () => result === 'missed' ? recall() : meaning(next, saved));
+}
+function meaning(next, saved, line = `What does <span lang="ba">${A.surface}</span> mean?`) {
+  stage = 'meaning'; world?.page(false);
+  card(`<h2>${line}</h2><div class="row">${['stone', 'tree', 'water'].map(w => `<button data-w="${w}">${w}</button>`).join('')}</div>`);
+  document.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { if (b.dataset.w === A.target_sense) return finish(next, saved); if (b.dataset.w === 'stone') world?.goTo('stone'); meaning(next, saved, b.dataset.w === 'stone' ? 'That is the stone across the path. Try again.' : 'That is the river below. Try again.'); });
+}
+function finish(next, saved) { stage = 'finish'; world?.goTo('tree');
+  card(`<h2>Well done</h2><p class="say">Come back on ${nice(next)} and try before you look.</p><div class="row"><button class="main" id="on">Walk to the end of the path</button><button id="gate">Back to the gate</button></div><small>${saved ? 'Your visits are saved only in this browser.' : 'This browser did not let me save your visit.'} <button id="forget">Forget my visits</button></small>`);
+  on('on', () => { card('<h2>The path goes on</h2><p>The next stop is not built yet. You can turn back whenever you like.</p><div class="row"><button class="main" id="gate">Back to the gate</button></div>'); on('gate', home); world?.goTo('end'); }); on('gate', home); on('forget', () => { log = []; keep(); $('forget').textContent = 'Forgotten'; $('forget').disabled = true; }); }
+function home() { world?.goTo('gate'); start(); }
+$('leave').onclick = () => { home(); card('<h2>See you next time</h2><p>You can close this page, or start again.</p><div class="row"><button class="main" id="again">Start again</button></div>'); on('again', start); };
+
+async function scene3d() {
+  const T = window.THREE, cv = $('view'), r = new T.WebGLRenderer({ canvas: cv, antialias: true }); r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.05; r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
+  const s = new T.Scene(), cam = new T.PerspectiveCamera(62, 1, .05, 400), haze = new T.Color('#e0b394'); s.fog = new T.Fog(haze, 24, 150);
+  const g = document.createElement('canvas'); g.width = 8; g.height = 512; const c = g.getContext('2d'), sky = c.createLinearGradient(0, 0, 0, 512); [[0, '#4d6f93'], [.28, '#8fa6b8'], [.42, '#e9c9a4'], [.5, '#f0bd8c'], [.53, '#e0b394'], [1, '#e0b394']].forEach(x => sky.addColorStop(...x)); c.fillStyle = sky; c.fillRect(0, 0, 8, 512);
+  const st = new T.CanvasTexture(g); st.colorSpace = T.SRGBColorSpace; s.add(new T.Mesh(new T.SphereGeometry(300, 24, 24), new T.MeshBasicMaterial({ map: st, side: T.BackSide, fog: false, toneMapped: false })));
+  s.add(new T.HemisphereLight('#cfe0f2', '#8a6a48', 2.1)); const sun = new T.DirectionalLight('#ffc78a', 3.4); sun.position.set(-16, 13, 4); sun.target.position.set(1, 0, -12); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, far: 70 }); sun.shadow.bias = -.001; sun.shadow.normalBias = .12; s.add(sun, sun.target);
+  const bin = Uint8Array.from(atob($('glb').textContent.trim()), x => x.charCodeAt(0)).buffer, gltf = await new Promise((ok, no) => new T.GLTFLoader().parse(bin, '', ok, no)); s.add(gltf.scene);
+  const part = {}; gltf.scene.traverse(o => { part[o.name] ??= o; if (o.isMesh) { o.castShadow = !/ground|river|path|far_bank|page_/.test(o.name); o.receiveShadow = true; if (/leaves/.test(o.name) || /birch|pine/.test(o.geometry.name)) [].concat(o.material).forEach(m => m.side = T.DoubleSide); } });
+  gltf.scene.updateMatrixWorld(true);
+  function paint(name, draw) { const k = document.createElement('canvas'); k.width = 384; k.height = 528; const x = k.getContext('2d'); const t = new T.CanvasTexture(k); t.flipY = false; t.colorSpace = T.SRGBColorSpace; part[name].material = new T.MeshStandardMaterial({ map: t, roughness: .8, emissive: '#fff3dc', emissiveMap: t, emissiveIntensity: .35 }); return show => { x.fillStyle = '#fff6e2'; x.fillRect(0, 0, 384, 528); if (show) draw(x); t.needsUpdate = true; }; }
+  const word = paint('page_word', x => { x.fillStyle = '#7a3b12'; x.textAlign = 'center'; x.font = '700 132px Georgia,"Noto Serif",serif'; x.fillText(A.surface, 192, 300, 350); }), pic = paint('page_picture', x => { x.fillStyle = '#5b4130'; x.fillRect(176, 270, 32, 150); x.fillStyle = '#c9851f'; for (const [a, b, q] of [[192, 190, 92], [130, 235, 62], [254, 235, 62]]) { x.beginPath(); x.arc(a, b, q, 0, 7); x.fill(); } });
+  const page = v => { word(v); pic(v); }; page(false);
+  const at = n => part[n].getWorldPosition(new T.Vector3()), book = at('book'), stone = at('contrast_stone'), me = { x: 0, z: 4.6, yaw: 0, pitch: .02 };
+  const spot = { gate: [0, 4.6, new T.Vector3(.8, 2.3, -12)], tree: [-.55, -8.2, new T.Vector3(2.9, 2.5, -13)], book: [1.0, -10.1, book], stone: [.3, -11.6, stone], end: [.1, -22.6, new T.Vector3(1.7, 1.5, -26)] };
+  const aim = (x, z, p) => { const dx = p.x - x, dz = p.z - z; return [Math.atan2(-dx, -dz), Math.atan2(p.y - 1.62, Math.hypot(dx, dz))]; };
+  let move = null, keys = new Set(), arrived = false;
+  function goTo(n, then) { const [x, z, p] = spot[n], [yaw, pitch] = aim(x, z, p), d = Math.hypot(x - me.x, z - me.z); let dy = yaw - me.yaw; dy = Math.atan2(Math.sin(dy), Math.cos(dy)); move = { a: { ...me }, x, z, dy, dp: pitch - me.pitch, t: 0, n: calm ? .001 : Math.max(.7, Math.min(4.5, d / 3.4)), then }; }
+  const near = () => Math.hypot(me.x - 2.75, me.z + 13) < 4.2;
+  const down = e => { const k = { w: 'f', arrowup: 'f', s: 'b', arrowdown: 'b', a: 'l', d: 'r', arrowleft: 'tl', arrowright: 'tr' }[e.key.toLowerCase()]; if (!k || e.ctrlKey || e.metaKey || e.altKey) return; if (e.type === 'keydown') { keys.add(k); move = null; e.preventDefault(); } else keys.delete(k); };
+  cv.addEventListener('keydown', down); addEventListener('keyup', down); addEventListener('blur', () => keys.clear());
+  for (const [id, k] of [['fwd', 'f'], ['back', 'b']]) { const b = $(id); b.onpointerdown = () => { keys.add(k); move = null; }; for (const ev of ['pointerup', 'pointercancel', 'pointerleave']) b.addEventListener(ev, () => keys.delete(k)); b.onclick = e => { if (e.detail === 0) { step(k, .5); tick(0); } }; }
+  let drag = null, ray = new T.Raycaster();
+  cv.onpointerdown = e => { drag = { x: e.clientX, y: e.clientY, yaw: me.yaw, pitch: me.pitch, far: 0 }; cv.setPointerCapture(e.pointerId); };
+  cv.onpointermove = e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.far = Math.max(drag.far, Math.hypot(dx, dy)); if (drag.far > 6) { move = null; me.yaw = drag.yaw + dx * .005; me.pitch = Math.max(-.9, Math.min(1.1, drag.pitch + dy * .005)); } };
+  cv.onpointerup = e => { const tap = drag && drag.far <= 6; drag = null; if (!tap || stage !== 'near' || log.length) return; ray.setFromCamera(new T.Vector2(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2), cam); let o = ray.intersectObjects(gltf.scene.children, true)[0]?.object; while (o && o.name !== 'anchor_tree') o = o.parent; if (o) reveal(); };
+  function step(k, d) { if (k === 'tl' || k === 'tr') { me.yaw += (k === 'tl' ? 1 : -1) * d * .5; return; } const a = me.yaw + { f: 0, b: Math.PI, l: Math.PI / 2, r: -Math.PI / 2 }[k]; me.x = Math.max(-1.3, Math.min(1.45, me.x - Math.sin(a) * d)); me.z = Math.max(-24.2, Math.min(5.2, me.z - Math.cos(a) * d)); }
+  function size() { const w = innerWidth, h = innerHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.fov = w < h ? 68 : 56; const cardH = w < 900 ? $('card').offsetHeight : 0; cam.setViewOffset(w, h, 0, Math.min(cardH * .42, h * .24), w, h); cam.updateProjectionMatrix(); }
+  new ResizeObserver(size).observe($('card')); addEventListener('resize', size);
+  function tick(dt) { if (move) { move.t = Math.min(1, move.t + dt / move.n); const q = move.t * move.t * (3 - 2 * move.t), a = move.a; me.x = a.x + (move.x - a.x) * q; me.z = a.z + (move.z - a.z) * q; me.yaw = a.yaw + move.dy * q; me.pitch = a.pitch + move.dp * q; if (move.t === 1) { const f = move.then; move = null; f?.(); } } else for (const k of keys) step(k, dt * 2.6);
+    if (!move && near() && stage === 'start' && !arrived) { arrived = true; arrive(); } if (!near()) arrived = false;
+    cam.position.set(me.x, 1.62, me.z); cam.rotation.set(me.pitch, me.yaw, 0, 'YXZ'); r.render(s, cam); }
+  let t0 = performance.now(); size(); tick(0); r.setAnimationLoop(t => { const dt = Math.min(.05, (t - t0) / 1000); t0 = t; if (!document.hidden) tick(dt); });
+  world = { page, goTo, me, info: r.info, done: () => !move }; window.level = { world, get log() { return log; } }; $('still').hidden = true;
+}
+start();
+scene3d().then(() => document.body.dataset.ready = '3d').catch(e => { console.warn('3D is not available here:', e.message); $('view').hidden = true; $('walk').hidden = true; document.body.dataset.ready = 'still'; });
+}
+</script>
+</body>
+</html>
