@@ -1,0 +1,17 @@
+const test=require('node:test'),eq=require('node:assert/strict'),fs=require('fs'),path=require('path');
+const C=require('../curator.js'),H=require('../helpers.js'),R=path.join(__dirname,'..');
+const window={};eval(fs.readFileSync(path.join(R,'story.js'),'utf8'));const S=window.STORY,W=Object.keys(S.words);
+const T=(w,s)=>[...s].map((c,i)=>({w,ok:c==='1',at:i+1}));
+const st=(s,ch)=>C.look('at',T('at',s),ch).state;
+test('one slip is not a problem',()=>{eq.equal(st('0'),'learning');eq.equal(st('1'),'learning');eq.equal(st(''),'new')});
+test('forgotten twice goes to the curator',()=>{eq.equal(st('00'),'help');eq.equal(st('010'),'help');eq.equal(st('001'),'help')});
+test('remembered twice in a row leaves the list',()=>{eq.equal(st('0011'),'settled');eq.equal(st('00110'),'help')});
+test('a kept picture gets a fresh start, and can also fail',()=>{const ch={at:2.5};eq.equal(st('00',ch),'trying');eq.equal(st('000',ch),'trying');eq.equal(st('0000',ch),'help');eq.equal(st('0011',ch),'settled')});
+test('the hardest word comes first and others are left alone',()=>{const t=[...T('at','00'),...T('yel','000'),...T('il','11')];eq.deepEqual(C.queue(W,t).map(x=>x.w),['yel','at'])});
+test('work order has hard words and ideas, but no dates or history',()=>{const t=[...T('at','00'),...T('il','11')],o=C.workOrder(S,t,{},[{room:'Heart',word:'at',text:'the horse sneezes',at:1767225600000}],H),s=JSON.stringify(o);eq.equal(o.words.length,1);eq.equal(o.words[0].room,'Heart');eq.equal(o.words[0].already_tried.length,3);eq.equal(o.ideas[0].idea,'the horse sneezes');eq.ok(!/"at":|"tries"|1767225600000/.test(s))});
+test('21 words, three in every room, each with three helper drafts',()=>{eq.equal(W.length,21);eq.equal(S.rooms.length,7);for(const r of S.rooms)eq.equal(r.words.length,3);for(const w of W)for(const h of['painter','sound','teller'])eq.ok(H[w][h].length>8,w+h)});
+test('every room has its world sound, and every word has its moment',()=>{for(const r of S.rooms){eq.ok(fs.statSync(path.join(R,'audio','andrew',r.id+'-world.mp3')).size>2e4,r.id);for(const v of Object.keys(S.narrators)){const k=r.takes[v];for(const w of r.words)eq.ok(k.cues.some(c=>c[0]===w&&c[1]<c[2]&&c[2]<k.dur),v+w);eq.ok(k.moves.every(m=>m[0]<m[1]))}}});
+test('a narrator that was made here has every room',()=>{for(const v of Object.keys(S.narrators))if(fs.existsSync(path.join(R,'audio',v,'eagle.mp3')))for(const r of S.rooms)for(const x of['','-narrator','-world'])eq.ok(fs.existsSync(path.join(R,'audio',v,r.id+x+'.mp3')),v+r.id+x)});
+test('the walk ends on peace',()=>{for(const k of Object.values(S.rooms.at(-1).takes))eq.equal(k.cues.at(-1)[0],'tynyslyq')});
+test('the music is there',()=>{for(const m of['letter-home','four-birds','palace'])eq.ok(fs.statSync(path.join(R,'music',m+'.mp3')).size>1e5)});
+test('no network addresses in the player',()=>{for(const f of['index.html','scenes.js','curator.js','helpers.js'])eq.ok(!/https?:\/\/(?!www\.w3\.org)/.test(fs.readFileSync(path.join(R,f),'utf8')),f)});

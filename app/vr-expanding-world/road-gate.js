@@ -5,9 +5,9 @@
 window.RoadGate=(()=>{
  const T=THREE,$=id=>document.getElementById(id),SAVE='btnet-road-1';
  // gate on the Road -> palace room that already teaches its idea
- const ROOMS=[['station_shulgan_1',6],['st_kul_sharif',0],['istanbul-waterfront',0],['station_two_fountains_1',0],['station_sermenevo_1',1],['station_yamantau_1',0],['village_evening',6]];
- const NAMES=['Шүлгәнташ','Казан','İstanbul','Ике Фонтан','Ağrı Dağı','Ямантау','Тыныслыҡ'];
- const opened=()=>{try{const s=JSON.parse(localStorage.getItem(SAVE));return s&&Array.isArray(s.done)?Math.min(7,s.done.length):0}catch{return 0}};
+ const ROOMS=[['station_shulgan_1',6],['st_kul_sharif',0],['istanbul-waterfront',0],['station_two_fountains_1',0],['station_sermenevo_1',1],['',0],['station_yamantau_1',0],['village_evening',6]];
+ const NAMES=['Шүлгәнташ','Казан','İstanbul','Ике Фонтан','Ağrı Dağı','Ночной поезд','Ямантау','Тыныслыҡ'];
+ const opened=()=>{try{const s=JSON.parse(localStorage.getItem(SAVE));return s&&Array.isArray(s.done)?Math.min(8,s.done.length):0}catch{return 0}};
  const walk=gate=>{window.SpeechShelf?.stop();location.href='road-to-peace/'+(gate===undefined?'':'?gate='+(gate+1))};
  function lantern(parent,id,x,y,z,turn,title,sub,action){
   const c=document.createElement('canvas');c.width=640;c.height=440;const g=c.getContext('2d'),f=g.createRadialGradient(320,220,20,320,220,420);
@@ -26,14 +26,14 @@ window.RoadGate=(()=>{
   const world=$('world'),street=window.StreetWalk;if(!world||!street?.data)return;
   const n=opened(),root=$('palaceRoom'),info=PalaceRooms.active?PalaceRooms.info:null;
   if(inRoom&&!inRoom.isConnected){drop(inRoom);inRoom=null}
-  if(info&&root&&!inRoom){const gate=ROOMS.findIndex(r=>r[0]===info.station);if(gate>=0)inRoom=lantern(root,'roadLanternRoom',4.7,1.75,-.2,-62,NAMES[gate],'Gate '+(gate+1)+' of 7',()=>walk(gate))}
+  if(info&&root&&!inRoom){const gate=ROOMS.findIndex(r=>r[0]===info.station);if(gate>=0)inRoom=lantern(root,'roadLanternRoom',4.7,1.75,-.2,-62,NAMES[gate],'Gate '+(gate+1)+' of 8',()=>walk(gate))}
   if(inCity&&(!inCity.isConnected||cityKey!==street.city)){drop(inCity);inCity=null}
   if(!info&&!DistrictAtlas.active&&!inCity){const a=street.data.landmarks[0],s=a.spawn,l=a.look,d=new T.Vector2(l[0]-s[0],l[1]-s[1]);if(d.length()<.001)d.set(0,-1);d.normalize();
    // three steps ahead and beside the path, to the right of where a walker first stands, turned to face them
-   const x=s[0]+d.x*3.1-d.y*1.3,z=s[1]+d.y*3.1+d.x*1.3;cityKey=street.city;inCity=lantern(world,'roadLanternCity',x,1.75,z,Math.atan2(s[0]-x,s[1]-z)*180/Math.PI,n===7?'Walk again':n?'Carry on':'Start here',n+' of 7 gates open',()=>walk())}
-  const b=$('quickRoad');if(b)b.textContent='Road to Peace · '+n+'/7';
+   const x=s[0]+d.x*3.1-d.y*1.3,z=s[1]+d.y*3.1+d.x*1.3;cityKey=street.city;inCity=lantern(world,'roadLanternCity',x,1.75,z,Math.atan2(s[0]-x,s[1]-z)*180/Math.PI,n===8?'Walk again':n?'Carry on':'Start here',n+' of 8 gates open',()=>walk())}
+  const b=$('quickRoad');if(b)b.textContent='Road to Peace · '+n+'/8';
  }
- const near=$('quickRooms');if(near){const b=document.createElement('button');b.id='quickRoad';b.title='Seven gates through the BashTat Net, ending on peace';b.onclick=()=>walk();near.after(b)}
+ const near=$('quickRooms');if(near){const b=document.createElement('button');b.id='quickRoad';b.title='Eight gates through the BashTat Net, ending on peace';b.onclick=()=>walk();near.after(b)}
  // Coming back from the Road, or from a link: open the named room once the city has loaded.
  const q=new URLSearchParams(location.search),want=ROOMS.some(r=>r[0]===q.get('room'))||PALACE_ROOMS.some(d=>d.station===q.get('room'))?q.get('room'):null,stage=Math.min(6,Math.max(0,Number(q.get('stage'))||0));let tries=0;
  const back=()=>{if(!want)return;const i=PALACE_ROOMS.findIndex(d=>d.station===want);let ok=false;try{ok=!!window.StreetWalk?.data&&PalaceRooms.visit(i,stage)}catch{}if(ok)history.replaceState(null,'',location.pathname);else if(tries++<80)setTimeout(back,250)};
