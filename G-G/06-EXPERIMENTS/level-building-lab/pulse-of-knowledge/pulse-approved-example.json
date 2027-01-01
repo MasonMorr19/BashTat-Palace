@@ -1,0 +1,27 @@
+{
+  "schema": "pulse-v1",
+  "events": [
+    {
+      "event_id": "evt-1",
+      "timestamp": "2027-01-01T10:00:00.000Z",
+      "kind": "anchor",
+      "anchor_id": "ufa_salawat:eagle",
+      "approved": true
+    },
+    {
+      "event_id": "evt-2",
+      "timestamp": "2027-01-01T10:07:00.000Z",
+      "kind": "anchor",
+      "anchor_id": "ufa_salawat:gate",
+      "approved": true
+    },
+    {
+      "event_id": "evt-3",
+      "timestamp": "2027-01-01T10:14:00.000Z",
+      "kind": "thread",
+      "anchor_id": "ufa_salawat:eagle",
+      "target_id": "ufa_salawat:gate",
+      "approved": true
+    }
+  ]
+}

@@ -19,6 +19,8 @@ Sister project: [**Diwa ng Tahanan**](https://github.com/MasonMorr19/Diwa-ng-Tah
 
 🟦 stem · 🟥 not · 🟨 tense · 🟩 person. The app is not only flashcards: one tested engine builds each Tatar form from these pieces, so every form in the Verb Lab chart follows the same rules.
 
+**Build a memory level:** [BLUE ATLAS · shared level-building handbook](docs/blue-atlas-level-building.md) gives BashTat and Diwa a common method for turning a sourced word into a mental image, anchor, tether, interactive scene, spaced rehearsal and portable learning material. It includes one complete Bashkort and one Tagalog exercise proposal, the offline Design Lab and Pulse experiments, graphics/TV planning and a Claude/Qwen/Codex handoff. The handbook distinguishes tested prototypes from future integration.
+
 ---
 
 ## Contents

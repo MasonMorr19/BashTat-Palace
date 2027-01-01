@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": [
+    "7 existing station IDs, 12 synthetic events",
+    "full snapshot 7 anchors, 5 threads",
+    "empty snapshot no events/anchors/threads",
+    "third event connects first two approved stations",
+    "reject unapproved events",
+    "reject private text fields",
+    "reject duplicate IDs",
+    "reject invalid date",
+    "reject unknown anchor",
+    "reject thread before endpoints",
+    "reject duplicate edge",
+    "approved fixture parsed",
+    "Chrome full demo actually renders 7 lit nodes and 5 connections",
+    "timeline can return to blank palace",
+    "step three lights two anchors and one connection",
+    "thread filter shows only five thread events",
+    "anchor selection updates details",
+    "replay advances from zero",
+    "pause stops replay",
+    "metadata import lights 2 anchors and one thread",
+    "invalid file rejected and prior state unchanged",
+    "reset restores synthetic demo",
+    "mobile width fits viewport",
+    "no external page requests or JS exceptions"
+  ],
+  "requests": [],
+  "errors": [],
+  "limits": "Synthetic/fixture data only; no real vault, Quest, audio, or public deployment."
+}
