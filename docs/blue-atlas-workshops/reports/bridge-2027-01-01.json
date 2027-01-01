@@ -1,0 +1,41 @@
+{
+  "schema": "blue-atlas-mind-bridge-receipt-summary-v1",
+  "date": "2027-01-01",
+  "direction": "Windows creative workstation to Windows compute workstation",
+  "connection": "direct gigabit Ethernet",
+  "negotiated_mbps": 1000,
+  "firewall_enabled_after": true,
+  "new_firewall_rule_for_transfer": false,
+  "listener_stopped": true,
+  "synthetic_only": true,
+  "temporary_copies_removed_after_verification": true,
+  "timer_scope": "file send/receive; excludes generation, final flush, and independent SHA-256 readback",
+  "trials": [
+    {
+      "id": "MB-WIN-010GiB",
+      "bytes": 10737418240,
+      "sender_seconds": 92.009,
+      "sender_MBps": 116.7,
+      "sender_Mbps": 933.601,
+      "receiver_seconds": 91.949,
+      "receiver_MBps": 116.776,
+      "receiver_Mbps": 934.209,
+      "source_sha256": "b4e6ef2536ef764efaa57bdb408aa11483ebeaa4b20ed074e41edddff58d7d87",
+      "receiver_sha256": "b4e6ef2536ef764efaa57bdb408aa11483ebeaa4b20ed074e41edddff58d7d87",
+      "match": true
+    },
+    {
+      "id": "MB-WIN-022GB",
+      "bytes": 22000000000,
+      "sender_seconds": 226.498,
+      "sender_MBps": 97.131,
+      "sender_Mbps": 777.05,
+      "receiver_seconds": 226.44,
+      "receiver_MBps": 97.156,
+      "receiver_Mbps": 777.249,
+      "source_sha256": "1e419a4838a42afd3fbb27acd6f5845a593ac6d5164e0780267d6c8575972b08",
+      "receiver_sha256": "1e419a4838a42afd3fbb27acd6f5845a593ac6d5164e0780267d6c8575972b08",
+      "match": true
+    }
+  ]
+}

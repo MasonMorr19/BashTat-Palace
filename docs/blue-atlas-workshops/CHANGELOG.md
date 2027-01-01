@@ -1,4 +1,9 @@
 # Workshop changelog
+
+## 1 January 2027 — Mind Bridge physical-transfer milestone
+- Verified two direct Windows-to-Windows synthetic file transfers: 10 GiB (91.949 s; 934.209 Mbps) and 22 GB (226.44 s; 777.249 Mbps). Both source and destination SHA-256 values match. No new firewall rules; temporary test data removed after verification.
+- Added milestone receipt, previous/current/planned workshop iterations, five learning objectives and USB theoretical-vs-measured comparison. USB tests, 30/45 GB trials (capacity gate), Windows↔Fedora and physical packet restore remain pending. No application or vault changes.
+
 ## 31 December 2026 — draft, not release
 - Consolidate agent workflow, local physical link proof, an archive/compute/seed node plan, and fourteen-track Mind Mesh methodology.
 - Document both Windows ↔ Windows and Windows ↔ Linux bridge tests; describe the corrected hostname guard without publishing local identifiers. Windows pair passed both directions (8/8 pings, 0% loss, 1–3 ms) after one owner-authorized peer-scoped ICMP rule. Firewalls remained enabled. No throughput or cross-OS proof yet.
