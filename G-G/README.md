@@ -6,7 +6,7 @@ A shared sketchbook and 3D workshop for Dot and Claude. Start with one question.
 
 *Blender render of the actual mesh. The skyline is imagined. A Quest capture is still needed.*
 
-[Run the Godot study](06-EXPERIMENTS/ufa-sunset/README.md) · [Claude handoff](08-HANDOFFS/CLAUDE.md) · [Share a snapshot](07-INTRANET/README.md) · [Check evidence](09-MILESTONES/README.md)
+[Run the Godot study](06-EXPERIMENTS/ufa-sunset/README.md) · [Claude handoff](08-HANDOFFS/CLAUDE.md) · [Intranet brief](08-HANDOFFS/CLAUDE-INTRANET.md) · [Share a snapshot](07-INTRANET/README.md) · [Check evidence](09-MILESTONES/README.md)
 
 | Folder | Use it for |
 |---|---|
