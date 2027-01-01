@@ -5,3 +5,5 @@
 - Add R research plan and manual prompts for all eleven public original project repositories at inventory time. Keep source data authoritative.
 - Publish synthetic independent labs v0.1 (nine contexts/three personas; 432 combinations, 1,296 candidates), v0.2 (25 states, 275 transitions) and v0.3 (27 states, 351 transitions). JavaScript model tests passed locally; R parity execution, actual live-browser/UI test and engine integration remain pending.
 - Add standalone Java/OOP and Python adapter learning proposal and Claude handoff. Existing application code, generated assets, vaults and private Workbench remain unchanged.
+
+- Add project-scoped transfer packaging, archive and per-file checksum receipts, unpack verification, compression trade-offs and the distinction between the theoretical link ceiling and measured throughput. First synthetic transfer remains pending.

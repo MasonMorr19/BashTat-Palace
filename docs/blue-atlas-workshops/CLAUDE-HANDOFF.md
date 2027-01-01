@@ -11,3 +11,7 @@ Read [index](README.md), [Mind Mesh](MIND-MESH.md), [Ethernet bridge lab](ETHERN
 > Return: short findings, evidence, commands and output, proposed small patch, changelog, blockers, next decision. End on a hearth reflection: what was learned, what changed, what still needs proof. Do not change a live Workbench, merge PRs, or perform external messaging.
 
 The first caption pilot and local audio work are not claimed as fluent-speaker-approved or public. Any proposed integration must preserve the existing Palace checkpoints, gameplay safety, separate private vs public voice policy, and actual release tests. In the fictional alternate fare variant, ensure the rule is visible before boarding and the player can always leave the simulation; never portray it as real transport law.
+
+
+## Transfer discipline
+> Add the first Mind Mesh transfer principle: **package by project → hash → transfer → verify → unpack.** Prefer ZIP for many small text/code files, store-only or direct copy for already-compressed large assets, and never create a whole-disk ZIP. Keep source files until the archive hash, extracted file manifest and intended entry point agree. The first proof is a small original synthetic lab packet; record negotiated link speed separately from throughput. Do not create shares, open listeners or move actual user data without approval. Read the expanded Ethernet bridge lab for the precise checklist.
