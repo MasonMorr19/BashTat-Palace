@@ -9,12 +9,23 @@ window.StaticMerge=(()=>{
   if(maps.some(k=>m[k])||m.vertexColors||Object.keys(m.userData).length)return m.uuid;
   return [m.type,m.roughness,m.metalness,m.emissive?.getHex(),m.emissiveIntensity,m.transparent,m.opacity,m.depthWrite,m.side,m.toneMapped,m.fog,m.flatShading,m.polygonOffset].join();
  }
+ // A joined mesh has its own sort position, layer and shadow defaults, and carries only position/normal/UV/colour.
+ // Keep special surfaces and render state on their original meshes; only ordinary opaque geometry benefits here.
+ function safe(c){
+  const m=c.material;
+  return !c.castShadow&&!c.receiveShadow&&c.layers.mask===1&&c.frustumCulled!==false&&
+   !m.transparent&&m.opacity===1&&!m.alphaTest&&!m.alphaHash&&!m.alphaToCoverage&&
+   m.depthWrite!==false&&m.depthTest!==false&&m.colorWrite!==false&&!m.stencilWrite&&
+   !m.polygonOffset&&!m.wireframe&&m.visible!==false&&!m.clippingPlanes?.length&&m.blending===T.NormalBlending&&
+   !m.vertexColors&&!m.dithering&&!m.premultipliedAlpha&&!Object.keys(m.userData).length&&
+   !maps.some(k=>k!=='map'&&m[k])&&!m.displacementMap&&!m.envMap&&(!m.map||(m.map.channel??0)===0);
+ }
  function bake(root,{keep=[],built=[]}={}){
   const skip=new Set(keep.filter(Boolean)),bins=new Map();root.updateMatrixWorld(true);
   const inverse=root.matrixWorld.clone().invert();
   (function walk(o){for(const c of o.children){if(skip.has(c)||!c.visible)continue;walk(c);
    if(!c.isMesh||c.isInstancedMesh||c.isSkinnedMesh||c.children.length||Array.isArray(c.material)||c.geometry.morphAttributes.position||c.geometry.drawRange.count!==Infinity)continue;
-   const k=kind(c.material);if(!k)continue;const key=k+'|'+c.renderOrder;if(!bins.has(key))bins.set(key,[]);bins.get(key).push(c);
+   const k=kind(c.material);if(!k||!safe(c))continue;const key=k+'|'+c.renderOrder;if(!bins.has(key))bins.set(key,[]);bins.get(key).push(c);
   }})(root);
   for(const list of bins.values()){
    if(list.length<2)continue;

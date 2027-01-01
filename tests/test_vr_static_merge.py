@@ -1,5 +1,7 @@
 """The VR world joins still parts, so a headset has far fewer pieces to draw."""
 import re
+import shutil
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -19,6 +21,12 @@ class StaticMerge(unittest.TestCase):
     def test_offline_page_expects_the_current_cache(self):
         name = re.search(r'CACHE="([^"]+)"', read("sw.js"))[1]
         self.assertIn(f"EXPECTED='{name}'", read("offline-cache.js"))
+
+    @unittest.skipUnless(shutil.which("node"), "needs Node")
+    def test_render_state_guard_behavior(self):
+        script = Path(__file__).with_name("test_vr_static_merge_behavior.cjs")
+        run = subprocess.run(["node", "--test", str(script)], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
 
     def test_moving_parts_are_left_out(self):
         for name, kept in {
