@@ -1,0 +1,56 @@
+"""The Road to Peace: its lessons match the net, its voices exist, and its door to the palace rooms is right."""
+import json
+import re
+import shutil
+import subprocess
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+VR = ROOT / "app" / "vr-expanding-world"
+ROAD = VR / "road-to-peace"
+ROOM = re.compile(r"\['([a-z0-9_-]+)',(\d)\]")
+
+
+def rooms_in(path):
+    text = path.read_text(encoding="utf-8").split("const ROOMS=", 1)[1].split("];", 1)[0]
+    return [(station, int(stage)) for station, stage in ROOM.findall(text)]
+
+
+class RoadToPeace(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "Node is not installed")
+    def test_lessons_reviews_and_jeepney(self):
+        run = subprocess.run(["node", "--test", str(ROAD / "tests" / "journey.test.js")],
+                             capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(run.returncode, 0, run.stdout[-3000:])
+
+    def test_both_sides_name_the_same_seven_rooms(self):
+        world, road = rooms_in(VR / "road-gate.js"), rooms_in(ROAD / "game.js")
+        self.assertEqual(len(world), 7)
+        self.assertEqual(world, road)
+        text = (VR / "palace-rooms-data.js").read_text(encoding="utf-8")
+        places = {p["station"]: p for p in json.JSONDecoder().raw_decode(text[text.index("["):])[0]}
+        words = [{w["word"] for w in places[s]["rooms"][n].get("words") or []} for s, n in world]
+        self.assertIn("йондоҙ", words[0])
+        self.assertIn("ейән", words[4])
+        self.assertEqual(words[6], {"йондоҙ", "тыныслыҡ"})  # star and peace, together at the end
+
+    def test_every_link_it_teaches_is_in_the_net(self):
+        text = (ROAD / "net-data.js").read_text(encoding="utf-8")
+        data = json.loads(text[text.index("{"):].rstrip().rstrip(";"))
+        net = json.loads((ROOT / "net" / "bashtat_net.json").read_text(encoding="utf-8"))
+        links = {frozenset((e["a"], e["b"])) for e in net["edges"]}
+        missing = [(a, b) for a, near in data["edges"].items() for b, _ in near if frozenset((a, b)) not in links]
+        self.assertEqual(missing, [])
+
+    def test_the_world_loads_the_door_and_saves_the_road_offline(self):
+        self.assertIn('src="road-gate.js"', (VR / "index.html").read_text(encoding="utf-8"))
+        worker = (VR / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("road-to-peace/net-data.js", worker)
+        for name in ("index.html", "world.js", "journey.js", "sound.js", "game.js"):
+            self.assertTrue((ROAD / name).is_file())
+            self.assertIn(f"'{name}'", worker)
+
+
+if __name__ == "__main__":
+    unittest.main()
