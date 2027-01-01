@@ -1,0 +1,8 @@
+# Narrator recordings are made on your own computer with: python make.py
+# They are Microsoft voices, and their right to be published is not confirmed.
+audio/*/*.mp3
+!audio/beds/*.mp3
+!audio/andrew/*-world.mp3
+voices/en/
+versions/
+work-order-*.json
