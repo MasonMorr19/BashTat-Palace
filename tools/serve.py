@@ -206,6 +206,20 @@ def private_file(local: str, raw: str, root: pathlib.Path = ROOT) -> bool:
     return rel.rsplit("/", 1)[-1].rstrip(". ") in PRIVATE_NAMES or rel.endswith("texts_private.json")
 
 
+VOICE_DIR = "app/places/local"
+
+
+def own_voice(local: str, root: pathlib.Path = ROOT) -> bool:
+    """True for the owner's private recordings. Only this app's own pages may load them: a <script> or <audio>
+    tag on another website would otherwise reach them while the app is open."""
+    real = pathlib.Path(os.path.realpath(local)).resolve()
+    base = root.resolve()
+    if base not in real.parents:
+        return False
+    rel = real.relative_to(base).as_posix().lower()
+    return rel == VOICE_DIR or rel.startswith(VOICE_DIR + "/")
+
+
 def same_site(headers, port: int) -> bool:
     """Only this page may write or start jobs: the Host must be localhost on our port, any Origin must
     match it, and the body must be JSON (a plain form or text POST from another website is refused)."""
@@ -216,6 +230,12 @@ def same_site(headers, port: int) -> bool:
     if origin is not None and origin not in {"http://" + h for h in ok}:
         return False
     return True
+
+
+class Server(http.server.ThreadingHTTPServer):
+    """Python lets only 5 connections wait in line. When a browser asks for many files at once, the sixth can be
+    refused, and a page that misses one script stays half loaded."""
+    request_queue_size = 128
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
@@ -230,6 +250,9 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         raw = urllib.parse.unquote(self.path.split("?")[0].split("#")[0])
         if private_file(self.translate_path(self.path), raw):
             self.send_error(404)
+            return True
+        if own_voice(self.translate_path(self.path)) and self.headers.get("Sec-Fetch-Site") != "same-origin":
+            self.send_error(403)
             return True
         return False
 
@@ -324,7 +347,7 @@ def main():
     port = free_port(a.port)
     url = f"http://localhost:{port}/{PAGE}"
     handler = functools.partial(Quiet, directory=str(ROOT))
-    with http.server.ThreadingHTTPServer(("127.0.0.1", port), handler) as httpd:
+    with Server(("127.0.0.1", port), handler) as httpd:
         print(f"BashTat is running at {url}\nClose this window (or press Ctrl+C) to stop it.", flush=True)
         if not a.no_browser:
             webbrowser.open(url)

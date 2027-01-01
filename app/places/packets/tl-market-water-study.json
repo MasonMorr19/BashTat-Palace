@@ -1,0 +1,66 @@
+{
+ "schema": "blue-atlas-level-draft-v1",
+ "level_id": "tl-market-water-study",
+ "revision": 1,
+ "status": "draft",
+ "language": "tl",
+ "place": {
+  "name": "Small market stop",
+  "geography": "fictional",
+  "note": "An invented small market, inspired by Bulacan. It is not a map of a real place."
+ },
+ "anchors": [
+  {
+   "anchor_id": "diwa:market-water:jar",
+   "word_id": "tubig",
+   "surface": "tubig",
+   "gloss_en": "water",
+   "source": {
+    "repository": "MasonMorr19/Diwa-ng-Tahanan",
+    "path": "TAHANAN Vault/words/tubig.md",
+    "review": "the note says verified: no; teacher review pending"
+   },
+   "image": {
+    "description": "Daylight is caught in a blue jar, and a wave rises inside",
+    "say": "Hold on to the wave. The jar only carries it.",
+    "kind": "original mnemonic illustration",
+    "asset": null
+   },
+   "interaction": "inspect, reveal, hide, recall, retry",
+   "prompt": "What is the Tagalog word for water?",
+   "audio": {
+    "file": "tubig.mp3",
+    "credit": "The public version has no recording of this word."
+   },
+   "decoys": [
+    "o",
+    "n"
+   ],
+   "other_meanings": [
+    "jar",
+    "market"
+   ],
+   "second_cue": "A drinking glass, half full, on a wooden table."
+  }
+ ],
+ "tethers": [],
+ "rehearsal": {
+  "initial_days": [
+   0,
+   1,
+   3,
+   7,
+   14,
+   30
+  ],
+  "progress_storage": "local-only"
+ },
+ "gates": {
+  "source": "draft",
+  "linguistic": "pending",
+  "rights": "pending",
+  "desktop": "pending",
+  "mobile": "pending",
+  "physical_quest": "pending"
+ }
+}

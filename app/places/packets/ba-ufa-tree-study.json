@@ -1,0 +1,74 @@
+{
+ "schema": "blue-atlas-level-draft-v1",
+ "level_id": "ba-ufa-tree-study",
+ "revision": 1,
+ "status": "draft",
+ "language": "ba",
+ "place": {
+  "name": "Ufa overlook study path",
+  "geography": "imagined-study-space",
+  "note": "An imagined path above the river in Ufa. It is not a map of a real place."
+ },
+ "anchors": [
+  {
+   "anchor_id": "ufa_salawat:path",
+   "word_id": "agas",
+   "surface": "ағас",
+   "gloss_en": "tree, wood",
+   "source": {
+    "repository": "MasonMorr19/BashTat-Palace",
+    "path": "app/vr-expanding-world/README.md",
+    "review": "source-backed; fluent review pending"
+   },
+   "image": {
+    "description": "A leaning tree holds a book in its branches",
+    "say": "A tree can become paper, and paper can become a book.",
+    "kind": "original mnemonic illustration",
+    "asset": null
+   },
+   "interaction": "inspect, reveal, hide, recall, retry",
+   "prompt": "What is the Bashkort word for tree?",
+   "audio": {
+    "file": "agas.mp3",
+    "credit": "Borovi4ok, Wikimedia Commons, Ba-ағас.ogg, CC BY 3.0 (trimmed and evened in volume)."
+   },
+   "target_sense": "tree",
+   "decoys": [
+    "г",
+    "х"
+   ],
+   "other_meanings": [
+    "stone",
+    "water"
+   ],
+   "second_cue": "A pale birch tree, alone in the snow."
+  }
+ ],
+ "tethers": [
+  {
+   "kind": "route",
+   "from": "ufa_salawat:path",
+   "to": "ufa_salawat:heart",
+   "review": "existing route"
+  }
+ ],
+ "rehearsal": {
+  "initial_days": [
+   0,
+   1,
+   3,
+   7,
+   14,
+   30
+  ],
+  "progress_storage": "local-only"
+ },
+ "gates": {
+  "source": "draft",
+  "linguistic": "pending",
+  "rights": "pending",
+  "desktop": "pending",
+  "mobile": "pending",
+  "physical_quest": "pending"
+ }
+}

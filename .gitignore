@@ -36,6 +36,8 @@ songs/private/
 
 # clips waiting to be compared by ear (tools/retake.py)
 retakes/
+# 🚪 Places to play: the owner's own recordings stay on this PC
+app/places/local/
 # listening check: only the scores are kept in git
 audio_check/*
 !audio_check/*.tsv

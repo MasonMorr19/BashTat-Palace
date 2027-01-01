@@ -1,0 +1,1 @@
+window.SOUNDS={"Bashkir": "../../../palaces/bashkir/app/audio_bak/149d93350d2f018aeaf54eae17f28e2b.mp3", "Turkish": "../../vr-expanding-world/road-to-peace/voices/tr/1df4c1431fdfb128116c89049aa5a770.mp3"};window.SAID={Bashkir:"A computer voice says: сәй.",Turkish:"A computer voice says: çay."};
