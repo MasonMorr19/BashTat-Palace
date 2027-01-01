@@ -8,8 +8,9 @@
 | GG-004 · Pasig/Bulacan | Change between a river landing and a home courtyard using a lantern | Can a visitor identify the new place and return independently? |
 | GG-005 · Pharos Ember | Carry one changing light between all four imagined spaces | Does a repeated shape help recall without merging their identities? |
 | GG-006 · Workshop | Compare the same camera pose on two machines | Does a visual change improve recognition at equal frame time? |
+| [GG-007 · Hearth & Thread](../06-EXPERIMENTS/hearth-thread/README.md) | Rehearse seven anchors, then hide the route and recall independently | Can the learner recall the words unaided after a delay? |
 
-GG-001 is a prototype. The others are pitches. The fantasy devices are original design ideas. Real routes, cultural interpretations and vocabulary need their own source checks.
+GG-001 and GG-007 are isolated prototypes. The others are pitches. The fantasy devices are original design ideas. Real routes, cultural interpretations and vocabulary need their own source checks.
 
 ## Copy this into a new file
 

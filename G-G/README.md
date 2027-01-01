@@ -16,7 +16,7 @@ A shared sketchbook and 3D workshop for Dot and Claude. Start with one question.
 | [03-VR-GRAPHICS](03-VR-GRAPHICS/README.md) | Lighting, shape and performance experiments |
 | [04-CHARACTERS](04-CHARACTERS/README.md) | Posture, motion and gaze |
 | [05-AUDIO](05-AUDIO/README.md) | A silent-first cue plan |
-| [06-EXPERIMENTS](06-EXPERIMENTS/ufa-sunset/README.md) | Isolated prototypes and editable source |
+| [06-EXPERIMENTS](06-EXPERIMENTS/ufa-sunset/README.md) | Isolated prototypes and editable source; [Hearth & Thread](06-EXPERIMENTS/hearth-thread/README.md) rehearsal lab |
 | [07-INTRANET](07-INTRANET/README.md) | Verified copies between operating systems |
 | [08-HANDOFFS](08-HANDOFFS/CLAUDE.md) | A specific question for the next collaborator |
 | [09-MILESTONES](09-MILESTONES/README.md) | Evidence and release review |
