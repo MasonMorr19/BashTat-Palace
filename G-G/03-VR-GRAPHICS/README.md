@@ -9,3 +9,11 @@ Begin at the same camera and render size. Compare the stationary scene with wate
 5. Compare real-world reference and fantasy layers. The moving ember is fictional. The street geometry and cultural details need separate validation.
 
 Keep the first trial to one change. Revert if the improvement only appears in a still image or harms comfort.
+
+## Graphics and animation workshop proposals
+
+- [Graphics integration plan](INTEGRATION-PLAN.md) — original assets, engine-neutral pipeline and measured gates.
+- [BLUE ATLAS TV](ANIMATION-TV-WORKSHOP.md) — offline animation, storyboard-to-render workflow and a private LAN viewer.
+- [Claude graphics and TV handoff](../08-HANDOFFS/CLAUDE-GRAPHICS-TV.md) and [PR #205 review record](../09-MILESTONES/PR205-DESKTOP-REVIEW.md).
+
+All four are design/review documents; no runtime, privacy, network or publication settings are changed.
