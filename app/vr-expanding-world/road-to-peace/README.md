@@ -2,12 +2,12 @@
 
 > һыу → су → su. *Water* in Bashkort, Tatar and Turkish. One sound changes, and you can read three languages.
 
-A night road through real words. Every star in the sky is one of the 11,215 entries of the BashTat Net. You walk seven gates, learn by ear, follow real links between words, and end at peace: **тыныслыҡ · тынычлык · barış · мир · kapayapaan**.
+A night road through real words. Every star in the sky is one of the 11,215 entries of the BashTat Net. You walk eight gates, learn by ear, follow real links between words, and end at peace: **тыныслыҡ · тынычлык · barış · мир · kapayapaan**.
 
 ## Play
 
 - **On its own:** double-click `index.html` in this folder. Press **F** for full screen. It works with no internet.
-- **Inside the VR world:** start the world as its README says, then choose a **Road to Peace** lantern. One stands beside the first path in each city and one in each of seven palace rooms, and there is a button in *Streets & learning*.
+- **Inside the VR world:** start the world as its README says, then choose a **Road to Peace** lantern. One stands beside the first path in each city and one in each of seven palace rooms (the Night Train has no room yet), and there is a button in *Streets & learning*.
 - **Headset:** connect it by link cable or Air Link and press **Enter VR** in Chrome or Edge. A headset's own browser opens VR pages only from `localhost` or an `https` address.
 
 Mouse, touch, or keys: **1–8** choose a lantern, **Enter** next, **R** hear again, **C** centre, **M** sound, **Esc** menu.
@@ -16,7 +16,7 @@ Mouse, touch, or keys: **1–8** choose a lantern, **Enter** next, **R** hear ag
 
 🟨 Bashkort · 🟩 Tatar · 🟥 Turkish · 🟦 Russian · 🟧 Tagalog · 🟪 a place. Each lantern also says its language in words.
 
-## The seven gates
+## The eight gates
 
 | Gate | You learn | Its palace room |
 |---|---|---|
@@ -25,12 +25,15 @@ Mouse, touch, or keys: **1–8** choose a lantern, **Enter** next, **R** hear ag
 | 3 İstanbul | their Turkish cousins | Bosphorus Terrace |
 | 4 Ике Фонтан | the sound rule һ → с → s, used on a new word | Two Fountains, Eagle |
 | 5 Ağrı Dağı | false friends: ейән is a grandson, yeğen a nephew or niece | Sermenevo, Gate: ейән |
-| 6 Ямантау | real links, and a place where two unlinked words meet | Yamantau, Eagle |
-| 7 Тыныслыҡ | recall, the S-L-M root, and peace in five languages | A Village Evening, Lookout: йондоҙ and тыныслыҡ |
+| 6 Ночной поезд, the Night Train | Russian words with Turkic cousins: туман and duman, деньги and тәңкә, кирпич and kerpiç | none yet |
+| 7 Ямантау | real links, and a place where two unlinked words meet | Yamantau, Eagle |
+| 8 Тыныслыҡ | recall, the S-L-M root, and peace in five languages | A Village Evening, Lookout: йондоҙ and тыныслыҡ |
 
 Each open gate offers *See its palace room*, and the lantern in that room leads back to the gate.
 
-Then **Fly the net** (641 words, each step a real link, with a compass to peace) and **Ride the jeepney**, a 19-line Tagalog talk where you choose the passenger's replies. Two casts, each with women and men, speak every line in Tagalog and English. Words come back for review after 1, 2, 4, 8 and 16 days. Progress stays in your own browser.
+The word histories at the Night Train come from Wiktionary through the Net. They are marked "not verified" there, and no language expert has checked them.
+
+Then **Fly the net** (about 650 words, each step a real link, with a compass to peace) and **Ride the jeepney**, a 19-line Tagalog talk where you choose the passenger's replies. Two casts, each with women and men, speak every line in Tagalog and English. Words come back for review after 1, 2, 4, 8 and 16 days. Progress stays in your own browser.
 
 ## Files
 
