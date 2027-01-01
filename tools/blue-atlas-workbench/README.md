@@ -112,6 +112,10 @@ Debian v3.3 UI, physical Quest, controller and direct assistant transports
 are separate unverified gates. The H1 legacy world can run independently
 and is not bundled with the application source.
 
+On Windows 10 the core, evidence and idea checks pass (27 + 43 + 28, 31 December
+2026). One problem was found and fixed there: the page was read without naming
+its text encoding, so · and → showed as stray symbols. The Firefox checks were not run.
+
 See the [shared BLUE ATLAS operations guide](../../docs/blue-atlas-agent-workflow.md)
 for roles, history, handoff protocol and research/release discipline. The
 public source directory deliberately contains no live database, private

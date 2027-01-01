@@ -297,7 +297,7 @@ def serve(path,port):
   def do_GET(self):
    if not self.host_ok(): return self.respond({'error':'Invalid host'},403)
    if self.path=='/':
-    b=(ROOT/'index.html').read_text().replace('__CSRF_TOKEN__',token).encode()
+    b=(ROOT/'index.html').read_text(encoding='utf-8').replace('__CSRF_TOKEN__',token).encode()
     self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(b)));self.send_header('Cache-Control','no-store');self.send_header('Content-Security-Policy',"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'");self.end_headers();self.wfile.write(b);return
    if self.path in ('/api/state','/api/export'):
     c=conn(path)

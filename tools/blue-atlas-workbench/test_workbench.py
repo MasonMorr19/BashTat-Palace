@@ -49,6 +49,7 @@ with tempfile.TemporaryDirectory() as td:
    except OSError:time.sleep(.1)
   else:raise RuntimeError('server unavailable')
   check('HTTP page rendered','Unified Agent Workbench' in page)
+  check('page text survives on every system',page.replace('\r\n','\n')==(w.ROOT/'index.html').read_bytes().decode('utf-8').replace('\r\n','\n').replace('__CSRF_TOKEN__',re.search(r'const token="([^"]+)"',page).group(1)))
   token=re.search(r'const token="([^"]+)"',page).group(1)
   def post(path,data,auth=True):
    hdr={'Content-Type':'application/json'}

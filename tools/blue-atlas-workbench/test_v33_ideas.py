@@ -37,7 +37,7 @@ with tempfile.TemporaryDirectory() as td:
  check('pilot text export excludes local ideas', 'PRIVATE RESEARCH NOTE' not in json.dumps(w.export(c)) and k not in json.dumps(w.export(c)))
  c.close();c=w.conn(db);check('persist restart',w.state(c)['ideas'][0]['rev']==5);c.close()
  b=Path(td)/'backup.sqlite';w.backup(db,b);c=w.conn(b);check('full backup contains idea history',len(w.idea_history(c,k))==5);c.close()
- c=w.conn(Path(td)/'seed.sqlite');data=json.loads(Path('idea-seeds.json').read_text());check('seeded curated 14 ideas',w.seed_ideas(c,data)==14);check('legacy H1 not review-approved',any(r['id']=='BA-PILOT-001-H1' and r['mode']=='legacy' and r['status']=='Prototype ready' for r in w.idea_rows(c)));check('seed refuses overwrite',blocked(lambda:w.seed_ideas(c,data)));c.close()
+ c=w.conn(Path(td)/'seed.sqlite');data=json.loads(Path('idea-seeds.json').read_text(encoding='utf-8'));check('seeded curated 14 ideas',w.seed_ideas(c,data)==14);check('legacy H1 not review-approved',any(r['id']=='BA-PILOT-001-H1' and r['mode']=='legacy' and r['status']=='Prototype ready' for r in w.idea_rows(c)));check('seed refuses overwrite',blocked(lambda:w.seed_ideas(c,data)));c.close()
  with socket.socket() as sk:sk.bind(('127.0.0.1',0));port=sk.getsockname()[1]
  p=subprocess.Popen([sys.executable,'coordinator.py','--db',str(Path(td)/'http.sqlite'),'--port',str(port),'serve'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
  try:
