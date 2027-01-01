@@ -1,0 +1,1172 @@
+[
+  {
+    "file": "01-concept-library/01-11-unlock-words.png",
+    "source": 1,
+    "row": 1,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      5,
+      1,
+      416,
+      382
+    ],
+    "size_px": [
+      411,
+      381
+    ],
+    "sha256": "9942414f2f0755ee7a499096c23c478f548a9586bf2835348aead2223826dfdf",
+    "id": "01-11",
+    "title": "Unlock Words",
+    "description": "A tall gold luminous doorway in a dark library, surrounded by floating letters.",
+    "intended_use": "Vocabulary discovery; the library entrance is a locus.",
+    "folder": "01-concept-library/01-11-unlock-words",
+    "picture": "01-concept-library/01-11-unlock-words/01-11-unlock-words.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. A towering golden rectangular portal between shadowy library shelves, floating abstract letterforms, warm backlight, strong centered silhouette, title “UNLOCK WORDS” in bold white at lower left. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the title and shelves steady; a thin golden line travels up the doorway, letters gently drift toward it, and light spills onto the floor. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-12-mind-architecture.png",
+    "source": 1,
+    "row": 1,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      418,
+      1,
+      814,
+      382
+    ],
+    "size_px": [
+      396,
+      381
+    ],
+    "sha256": "6d915fd777d7266b44f77b2fa11869976e1a1069ab0842663456d847e0f7826f",
+    "id": "01-12",
+    "title": "Mind Architecture",
+    "description": "A blue human profile with a golden architectural drawing inside the head against a dusk city.",
+    "intended_use": "Visualize a mental route and stable loci.",
+    "folder": "01-concept-library/01-12-mind-architecture",
+    "picture": "01-concept-library/01-12-mind-architecture/01-12-mind-architecture.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Side profile in dark cobalt, delicate golden wireframe palace inside the head, dusk skyline below, elegant gold serif title “MIND ARCHITECTURE.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the profile and title fixed. Slowly reveal the palace blueprint from its entrance outward; illuminate three windows in sequence. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-13-reality-translated.png",
+    "source": 1,
+    "row": 1,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      816,
+      1,
+      1222,
+      382
+    ],
+    "size_px": [
+      406,
+      381
+    ],
+    "sha256": "979548c9e3bb2357b4f20a3e4338a60ce18023435fcb022ab710982f057dcdc5",
+    "id": "01-13",
+    "title": "Reality Translated",
+    "description": "A hand holds a phone in a warmly illuminated market; gold particles emanate from its screen.",
+    "intended_use": "Prototype of contextual vocabulary capture, not a live translation demonstration.",
+    "folder": "01-concept-library/01-13-reality-translated",
+    "picture": "01-concept-library/01-13-reality-translated/01-13-reality-translated.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. First-person smartphone in a bustling evening market, abstract interface marks, shimmering gold particles emerging into the scene, cool shadows and amber lamps, white title “REALITY TRANSLATED” at lower left. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the phone and hands stable; softly animate the market lights and a short outward stream of gold particles. Do not generate or change readable phone text. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-14-deep-learning.png",
+    "source": 1,
+    "row": 1,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1223,
+      1,
+      1632,
+      382
+    ],
+    "size_px": [
+      409,
+      381
+    ],
+    "sha256": "02d32e0378833c078567f7e015f40584eab51742c8dd84f3e3cd87bd6decdea2",
+    "id": "01-14",
+    "title": "Deep Learning",
+    "description": "A person in a small boat on a misty lake, holding a luminous golden staff above circular ripples.",
+    "intended_use": "Quiet reflection and repeated recall; the image is a mnemonic, not a machine-learning diagram.",
+    "folder": "01-concept-library/01-14-deep-learning",
+    "picture": "01-concept-library/01-14-deep-learning/01-14-deep-learning.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Misty blue forest lake at dawn, lone seated rower and luminous gold staff, concentric ripples on water, restrained white title “DEEP LEARNING.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Let the lake ripple slowly outward from the staff. Mist glides over the water, gentle boat bob, no camera orbit or sudden movement. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-15-virtual-fluency.png",
+    "source": 1,
+    "row": 1,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1633,
+      1,
+      2043,
+      382
+    ],
+    "size_px": [
+      410,
+      381
+    ],
+    "sha256": "c7a61a459a9b36e62213dd2f8256eeec3433794204dcd1ab7aa297d921a1a52d",
+    "id": "01-15",
+    "title": "Virtual Fluency",
+    "description": "A headset wearer in a dark room; a sunny tropical beach appears in the blue visor.",
+    "intended_use": "Preview of a virtual language-learning environment.",
+    "folder": "01-concept-library/01-15-virtual-fluency",
+    "picture": "01-concept-library/01-15-virtual-fluency/01-15-virtual-fluency.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Close three-quarter view of VR headset wearer in a midnight-blue room; tropical beach and palm trees reflected in visor; yellow title “VIRTUAL FLUENCY” at lower right. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the wearer still; move only the distant palm leaves and water in the visor, with a slow change in reflected natural sunlight. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-21-secret-language.png",
+    "source": 1,
+    "row": 2,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      5,
+      384,
+      416,
+      762
+    ],
+    "size_px": [
+      411,
+      378
+    ],
+    "sha256": "c0edfb23d3417c9337b989bdc654e72ed0e5d48183a42afdb0d2042ed3d68a64",
+    "id": "01-21",
+    "title": "Secret Language",
+    "description": "A hand reaches toward a bright cobalt keyhole set in a golden-edged dark surface.",
+    "intended_use": "Cue-based active retrieval before a word is revealed.",
+    "folder": "01-concept-library/01-21-secret-language",
+    "picture": "01-concept-library/01-21-secret-language/01-21-secret-language.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Close-up hand reaching toward oversized keyhole with aged brass border and luminous blue interior; dark backdrop; yellow title “SECRET LANGUAGE.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the fingers and keyhole shape fixed, allow blue light to grow gently and trace the keyhole edge, then hold. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-22-build-your-brain.png",
+    "source": 1,
+    "row": 2,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      418,
+      384,
+      814,
+      762
+    ],
+    "size_px": [
+      396,
+      378
+    ],
+    "sha256": "ec8d5f00b8a0383d260e2c41db178b6ef9675d911e6ba18afcb133dd5cd41045",
+    "id": "01-22",
+    "title": "Build Your Brain",
+    "description": "A blue brain scan and ornate golden castle divided by a white lightning-like line.",
+    "intended_use": "A metaphor for building a memory palace, not a claim about brain changes.",
+    "folder": "01-concept-library/01-22-build-your-brain",
+    "picture": "01-concept-library/01-22-build-your-brain/01-22-build-your-brain.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Split composition: blue MRI-like illustration of a brain, gilded fantasy palace on the right, subtle bright dividing seam, bold blue and yellow title “BUILD YOUR BRAIN.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep both halves intact; run one soft pulse along the dividing seam, then gently brighten a few castle windows. Avoid flashing. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-23-code-breaker.png",
+    "source": 1,
+    "row": 2,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      816,
+      384,
+      1222,
+      762
+    ],
+    "size_px": [
+      406,
+      378
+    ],
+    "sha256": "3c5ec77333c35cac6b28c2979750dfb3cd6c2994544728a97e2ed5c08c5d4cb2",
+    "id": "01-23",
+    "title": "Code Breaker",
+    "description": "A face obscured by gold digital marks behind a fractured-glass motif.",
+    "intended_use": "Tokenization and dictionary episode; tokens are pieces, dictionary evidence supplies meaning.",
+    "folder": "01-concept-library/01-23-code-breaker",
+    "picture": "01-concept-library/01-23-code-breaker/01-23-code-breaker.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Cobalt background, portrait partially covered by golden abstract digital symbols and a fractured glass pattern, bold pixel-style title “CODE BREAKER.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the face, glass lines and headline stable. Let abstract gold symbols glow in short clusters and settle; do not alter facial features or add text. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-24-giant-concepts.png",
+    "source": 1,
+    "row": 2,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1223,
+      384,
+      1632,
+      762
+    ],
+    "size_px": [
+      409,
+      378
+    ],
+    "sha256": "f834b74da76c23e272923e93ad94aafc7798bc88f94458e559ebae8f365b789d",
+    "id": "01-24",
+    "title": "Giant Concepts",
+    "description": "A tiny human faces enormous golden spirals and suspended blue blocks in a stormy sky.",
+    "intended_use": "Make an abstract concept spatial and memorable.",
+    "folder": "01-concept-library/01-24-giant-concepts",
+    "picture": "01-concept-library/01-24-giant-concepts/01-24-giant-concepts.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Monumental golden helical sculpture and floating cobalt cubes above a small person, dramatic clouds, white title “GIANT CONCEPTS” at lower left. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Very slow upward camera tilt; the blue cubes hover a little and the spiral glows gradually. Keep the human and sculpture intact. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-25-touch-the-words.png",
+    "source": 1,
+    "row": 2,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1633,
+      384,
+      2043,
+      762
+    ],
+    "size_px": [
+      410,
+      378
+    ],
+    "sha256": "c258b6aa0f91dd1d9764a19ab2eb15b081569cd114458bd7a4946871f5373806",
+    "id": "01-25",
+    "title": "Touch the Words",
+    "description": "Hands with VR controllers reach toward oversized blue and gold letters.",
+    "intended_use": "A visual cue for grabbing or inspecting word objects in VR.",
+    "folder": "01-concept-library/01-25-touch-the-words",
+    "picture": "01-concept-library/01-25-touch-the-words/01-25-touch-the-words.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. First-person view of two VR hand controllers facing floating three-dimensional blue and gold letters, dark energetic background, headline “TOUCH THE WORDS.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the hands and controllers stable. Gently float the existing letters toward the viewer, then stop at a comfortable distance. No new letters. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-31-find-the-key.png",
+    "source": 1,
+    "row": 3,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      5,
+      763,
+      416,
+      1143
+    ],
+    "size_px": [
+      411,
+      380
+    ],
+    "sha256": "75d705ff2026193c68c634631c97b42afd47b70cb15e79c8cef90d18beef4c33",
+    "id": "01-31",
+    "title": "Find the Key",
+    "description": "A single golden key on navy, three small dots, and a short caption.",
+    "intended_use": "Simple retrieval challenge or chapter icon.",
+    "folder": "01-concept-library/01-31-find-the-key",
+    "picture": "01-concept-library/01-31-find-the-key/01-31-find-the-key.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Minimal luminous gold key centered on deep navy, three tiny white dots below, clean white caption “FIND THE KEY”; no extra decoration. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. A subtle glint travels along the key; the three existing dots brighten one by one, then return to steady light. Keep caption unchanged. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-32-memory-home.png",
+    "source": 1,
+    "row": 3,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      418,
+      763,
+      814,
+      1143
+    ],
+    "size_px": [
+      396,
+      380
+    ],
+    "sha256": "49cfe836bcdd378ccbcc7b5a121941e4a901eba8089a03052eae9191748acba7",
+    "id": "01-32",
+    "title": "Memory Home",
+    "description": "A navy outline of a brain enclosing a white house on a mustard background.",
+    "intended_use": "Memory Palace home or library navigation.",
+    "folder": "01-concept-library/01-32-memory-home",
+    "picture": "01-concept-library/01-32-memory-home/01-32-memory-home.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Flat vector-style navy brain outline containing a small white house, mustard-gold field, dark navy caption “MEMORY HOME.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold icon and caption still. Softly trace the brain outline once and allow the house window area to warm. No deformation. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-33-digital-tongue.png",
+    "source": 1,
+    "row": 3,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      816,
+      763,
+      1222,
+      1143
+    ],
+    "size_px": [
+      406,
+      380
+    ],
+    "sha256": "8863b7d17583cec1d20ce0098134878451867d04cd58433d7582f6ecacf8e3b3",
+    "id": "01-33",
+    "title": "Digital Tongue",
+    "description": "A white smartphone outline with a gold A and blue @ connected by an arrow.",
+    "intended_use": "Cross-device language-learning or vocabulary transformation icon.",
+    "folder": "01-concept-library/01-33-digital-tongue",
+    "picture": "01-concept-library/01-33-digital-tongue/01-33-digital-tongue.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Minimal flat white smartphone frame on navy, gold A, blue @ and a small arrow between, caption “DIGITAL TONGUE.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep all symbols legible; one gentle light travels along the existing arrow toward the @. Hold the final image. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-34-stay-grounded.png",
+    "source": 1,
+    "row": 3,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1223,
+      763,
+      1632,
+      1143
+    ],
+    "size_px": [
+      409,
+      380
+    ],
+    "sha256": "1ab993253913efa1785f8352add855a61d9ed05361225bdf78fcf56e0f45ee35",
+    "id": "01-34",
+    "title": "Stay Grounded",
+    "description": "A small white anchor inside a thin white circle on a blue and gold divided background.",
+    "intended_use": "Anchor/locus marker in the design system.",
+    "folder": "01-concept-library/01-34-stay-grounded",
+    "picture": "01-concept-library/01-34-stay-grounded/01-34-stay-grounded.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Simple white nautical anchor inside fine circle; horizontal cobalt and mustard color split, white caption “STAY GROUNDED.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the symbol perfectly centered; a single soft ring expands from the anchor inside the existing circle and fades. No layout changes. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "01-concept-library/01-35-see-it-speak-it.png",
+    "source": 1,
+    "row": 3,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1633,
+      763,
+      2043,
+      1143
+    ],
+    "size_px": [
+      410,
+      380
+    ],
+    "sha256": "e509ddda6023e4e939797282f5f8afd6f2a67e83a5cff2c59ad372da002a99b3",
+    "id": "01-35",
+    "title": "See It, Speak It",
+    "description": "A white VR headset outline with two golden speech bubbles on navy.",
+    "intended_use": "Speaking recall and listening practice icon.",
+    "folder": "01-concept-library/01-35-see-it-speak-it",
+    "picture": "01-concept-library/01-35-see-it-speak-it/01-35-see-it-speak-it.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Minimal white VR goggles silhouette, two gold speech bubbles inside, navy background, small white caption “SEE IT SPEAK IT.” Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep headset, bubbles and existing wording stable. Make the dots inside the bubbles light alternately, suggesting turn-taking. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-11-rider-blue-anchor.png",
+    "source": 2,
+    "row": 1,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      7,
+      5,
+      409,
+      378
+    ],
+    "size_px": [
+      402,
+      373
+    ],
+    "sha256": "aa6eb7f2ec82531925c22ab4a8bc0b4f41b630b914a348751e9065cfb72bd3fc",
+    "id": "02-11",
+    "title": "Rider and Blue Anchor",
+    "description": "Mounted silhouette overlooks a city at sunset beside a glowing blue anchor.",
+    "intended_use": "Rider at the Edge opening: a landmark becomes a memory cue.",
+    "folder": "02-anchor-edition/02-11-rider-blue-anchor",
+    "picture": "02-anchor-edition/02-11-rider-blue-anchor/02-11-rider-blue-anchor.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Wide atmospheric rider on horseback at dusk overlooking a distant old city skyline; luminous blue crystal nautical anchor beside the rider, quiet amber horizon and dark blue land. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Slow forward camera drift toward the anchor; clouds move slightly, horse breathes naturally, blue light reflects on nearby ground. Rider stays seated. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-12-language-ride-window.png",
+    "source": 2,
+    "row": 1,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      410,
+      5,
+      812,
+      378
+    ],
+    "size_px": [
+      402,
+      373
+    ],
+    "sha256": "cbea95cf9d867888c56cde643e9156902b3e0e662e330a07c959dfa356375f79",
+    "id": "02-12",
+    "title": "Language Ride Window",
+    "description": "A passenger watches a golden city through a vehicle window with a small blue speech bubble.",
+    "intended_use": "Transport-based language listening or dialogue chapter.",
+    "folder": "02-anchor-edition/02-12-language-ride-window",
+    "picture": "02-anchor-edition/02-12-language-ride-window/02-12-language-ride-window.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Backlit seated passenger looking through a rounded public-transport window, warm city skyline, small cobalt speech bubble suspended by the window, cinematic blue/amber. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the passenger and vehicle interior steady; move the distant city slowly sideways through the window and gently pulse the speech bubble. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-13-mind-bridge-blue.png",
+    "source": 2,
+    "row": 1,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      814,
+      5,
+      1223,
+      378
+    ],
+    "size_px": [
+      409,
+      373
+    ],
+    "sha256": "12e1a99e8bb215caf31b797ea4a82d1f85f7f9a1c9ca296d8cd7baadfc6dd90d",
+    "id": "02-13",
+    "title": "Blue Mind Bridge",
+    "description": "Two laptops stand on either side of an illuminated blue architectural bridge.",
+    "intended_use": "Concept of two workshop nodes syncing approved lesson packets.",
+    "folder": "02-anchor-edition/02-13-mind-bridge-blue",
+    "picture": "02-anchor-edition/02-13-mind-bridge-blue/02-13-mind-bridge-blue.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two open laptops opposite one another on a dark blue surface, joined by a delicate luminous cobalt wireframe bridge, warm gold screen light, minimalist cinematic composition. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep both laptops still; a narrow blue wave travels along existing bridge lines from left to right and softly illuminates the receiving screen. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-14-city-anchor-network.png",
+    "source": 2,
+    "row": 1,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1225,
+      5,
+      1629,
+      378
+    ],
+    "size_px": [
+      404,
+      373
+    ],
+    "sha256": "96451df6d3b6fc5a554bd7ca1a4e2ac007ae33867b7f98eaaa4c7b3e056e3d84",
+    "id": "02-14",
+    "title": "City Anchor Network",
+    "description": "A nighttime miniature city with golden nautical anchor nodes and thin linking lines.",
+    "intended_use": "An overlaid memory route, separate from geography or verification status.",
+    "folder": "02-anchor-edition/02-14-city-anchor-network",
+    "picture": "02-anchor-edition/02-14-city-anchor-network/02-14-city-anchor-network.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Isometric nighttime blue city, multiple bright golden anchor markers on rooftops, fine gold curved paths connect them, high contrast and clear spatial hierarchy. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Gentle aerial drift above the city; illuminate existing anchor markers in route order, with gold light moving only along visible connections. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-15-concept-to-character.png",
+    "source": 2,
+    "row": 1,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1632,
+      5,
+      2042,
+      378
+    ],
+    "size_px": [
+      410,
+      373
+    ],
+    "sha256": "bb2bb2cbd1218143b0687d3718e2786ea011c19cd5ff16ade582b74113ab8bd5",
+    "id": "02-15",
+    "title": "Concept to Character",
+    "description": "An illustrated blue-haired character beside a golden wireframe 3D figure.",
+    "intended_use": "Storyboarding to reusable character rig concept.",
+    "folder": "02-anchor-edition/02-15-concept-to-character",
+    "picture": "02-anchor-edition/02-15-concept-to-character/02-15-concept-to-character.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Split visual: hand-painted blue-haired traveler portrait on parchment at left; cobalt humanoid mesh with gold wireframe standing against navy at right. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the illustration static; gently trace gold mesh loops on the 3D figure from feet to shoulders. No morphing or limb movement. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-21-rider-crystal-sun.png",
+    "source": 2,
+    "row": 2,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      7,
+      383,
+      409,
+      753
+    ],
+    "size_px": [
+      402,
+      370
+    ],
+    "sha256": "d663ec9713e13b2fcc3322d1f8279be479f2824f1d7a287180f53dad86aa5e59",
+    "id": "02-21",
+    "title": "Rider Crystal Sun",
+    "description": "A mounted rider in silhouette against a huge golden sun beside a crystalline blue anchor.",
+    "intended_use": "Strong thumbnail and chapter opener for a memory encounter.",
+    "folder": "02-anchor-edition/02-21-rider-crystal-sun",
+    "picture": "02-anchor-edition/02-21-rider-crystal-sun/02-21-rider-crystal-sun.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Silhouette of rider and horse on a ridge, immense warm sun behind, bright faceted blue crystal anchor in foreground; restrained cinematic contrast, no text. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Slow cinematic push toward the rider and crystal, gentle wind and cloud movement, natural subtle horse movement, stable silhouette. No cuts or added text. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-22-language-ride-speech.png",
+    "source": 2,
+    "row": 2,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      410,
+      383,
+      812,
+      753
+    ],
+    "size_px": [
+      402,
+      370
+    ],
+    "sha256": "a6fa97e2a91df2c40c90d595a220e2f4ae5eeaf1dbf5c37517124bac7e507fc6",
+    "id": "02-22",
+    "title": "Language Ride Speech",
+    "description": "A seated passenger inside a round blue-lit vehicle with a large glowing speech bubble.",
+    "intended_use": "A speech prompt appears at a stable transportation locus.",
+    "folder": "02-anchor-edition/02-22-language-ride-speech",
+    "picture": "02-anchor-edition/02-22-language-ride-speech/02-22-language-ride-speech.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Cinematic blue circular vehicle interior with a seated traveler, large empty luminous blue speech bubble overhead, orange sunset outside the windows. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the passenger and cabin structure still. The large speech bubble gently expands a little and settles; landscape glides slowly beyond windows. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-23-mind-bridge-gold.png",
+    "source": 2,
+    "row": 2,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      814,
+      383,
+      1223,
+      753
+    ],
+    "size_px": [
+      409,
+      370
+    ],
+    "sha256": "0f1539346d32b2b4828e1e02fee4901ad2f2792c6e61f5c98a6b29fb08501a1f",
+    "id": "02-23",
+    "title": "Gold Mind Bridge",
+    "description": "Two open laptops share a bright golden point of light on a blue bridge.",
+    "intended_use": "Show a single approved knowledge packet being transferred.",
+    "folder": "02-anchor-edition/02-23-mind-bridge-gold",
+    "picture": "02-anchor-edition/02-23-mind-bridge-gold/02-23-mind-bridge-gold.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two open laptops angled toward a central glowing golden point on a luminous blue arc bridge, dark navy background, concentrated warm spark. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. A golden pulse departs the left laptop, crosses the central bridge and reaches the right laptop. Stable camera, no screen text or new objects. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-24-city-anchor-constellation.png",
+    "source": 2,
+    "row": 2,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1225,
+      383,
+      1629,
+      753
+    ],
+    "size_px": [
+      404,
+      370
+    ],
+    "sha256": "2d5119360ce2fb8df702032630689f31712270dc51843d2834a749d4157f1174",
+    "id": "02-24",
+    "title": "Anchor Constellation",
+    "description": "A blue urban model overlaid with a bright symmetrical golden anchor network.",
+    "intended_use": "Pulse of Knowledge route overview and connected loci.",
+    "folder": "02-anchor-edition/02-24-city-anchor-constellation",
+    "picture": "02-anchor-edition/02-24-city-anchor-constellation/02-24-city-anchor-constellation.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Aerial isometric cobalt city miniature under seven or so golden nautical anchor markers arranged in a connected constellation; bright symmetrical curved paths. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the existing network geometry fixed; sequentially light the outer anchors toward the center and then glow evenly, with a slight aerial push-in. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-25-character-in-motion.png",
+    "source": 2,
+    "row": 2,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1632,
+      383,
+      2042,
+      753
+    ],
+    "size_px": [
+      410,
+      370
+    ],
+    "sha256": "92f00a2bdbbaa3c08c0134f6c7c983a732dffb4e226580a6ebbade59efa2533e",
+    "id": "02-25",
+    "title": "Character in Motion",
+    "description": "Two illustrated adventurer figures, one sketch-like and one gold-edged, stride through bright energy.",
+    "intended_use": "Concept-art-to-animation transition; no rig proof.",
+    "folder": "02-anchor-edition/02-25-character-in-motion",
+    "picture": "02-anchor-edition/02-25-character-in-motion/02-25-character-in-motion.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two contrasting original illustrated adventurers moving forward side by side, one blue-haired painterly figure and one golden-lit 3D-inspired figure, painterly sparks, navy sky. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Animate only slight fabric sway and forward-moving golden particles around the stable figures; preserve faces and anatomy, no new character or full gait cycle. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-31-rider-icon.png",
+    "source": 2,
+    "row": 3,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      7,
+      755,
+      409,
+      1136
+    ],
+    "size_px": [
+      402,
+      381
+    ],
+    "sha256": "b8e4805184d3d7c912b1b64c270792ad5728aee541f33a74f7287b96242e307f",
+    "id": "02-31",
+    "title": "Rider Icon",
+    "description": "A tiny gold rider silhouette under a floating blue crystal against navy.",
+    "intended_use": "Simple Rider at the Edge chapter or marker icon.",
+    "folder": "02-anchor-edition/02-31-rider-icon",
+    "picture": "02-anchor-edition/02-31-rider-icon/02-31-rider-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Minimal gold horse-and-rider silhouette at lower center, floating angular cobalt crystal above, clean dark navy field. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep horse and rider as a fixed silhouette. The blue gem slowly pulses, facets catching a little light; no background motion. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-32-jeepney-icon.png",
+    "source": 2,
+    "row": 3,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      410,
+      755,
+      812,
+      1136
+    ],
+    "size_px": [
+      402,
+      381
+    ],
+    "sha256": "2eeca547045188498d17cc53b03858d4ace9fc5fffdd10c119d01dfd6d8d1370",
+    "id": "02-32",
+    "title": "Jeepney Icon",
+    "description": "A dark stylized jeepney side view with a glowing blue speech bubble on solid gold.",
+    "intended_use": "Diwa transport learning chapter symbol.",
+    "folder": "02-anchor-edition/02-32-jeepney-icon",
+    "picture": "02-anchor-edition/02-32-jeepney-icon/02-32-jeepney-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Flat illustrated Philippine jeepney in side profile, deep blue and gold trim, bright cobalt speech bubble in passenger section, plain mustard background. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the jeepney perfectly still; gently glow the existing speech bubble and subtly shine across the gold trim. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-33-laptop-bridge-icon.png",
+    "source": 2,
+    "row": 3,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      814,
+      755,
+      1223,
+      1136
+    ],
+    "size_px": [
+      409,
+      381
+    ],
+    "sha256": "bdcdfcb4ec9fb0378f85c87bcda399bd5eec06cb4b3e60a89ece5c6c98e5897e",
+    "id": "02-33",
+    "title": "Laptop Bridge Icon",
+    "description": "Two gold outlined laptop silhouettes connected by a thin line on navy.",
+    "intended_use": "Compact device link state icon.",
+    "folder": "02-anchor-edition/02-33-laptop-bridge-icon",
+    "picture": "02-anchor-edition/02-33-laptop-bridge-icon/02-33-laptop-bridge-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two minimalist gold laptop outlines facing inward, thin horizontal gold tether joining them, dark navy field. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Send one tiny gold light along the tether from left screen to right screen, then hold the original shape. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-34-thread-icon.png",
+    "source": 2,
+    "row": 3,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1225,
+      755,
+      1629,
+      1136
+    ],
+    "size_px": [
+      404,
+      381
+    ],
+    "sha256": "6132d0e2e5f65e814c39148f3860169b9e2b43bd2acace2d0e337111a213ee45",
+    "id": "02-34",
+    "title": "Thread Icon",
+    "description": "A delicate string of tiny gold glowing nodes against dark blue.",
+    "intended_use": "A small status/route indicator for reviewed learning events.",
+    "folder": "02-anchor-edition/02-34-thread-icon",
+    "picture": "02-anchor-edition/02-34-thread-icon/02-34-thread-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. A thin slightly undulating gold thread connecting a sequence of small golden luminous dots on deep navy, restrained minimal interface style. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Light existing dots one at a time from left to right along their existing thread; no newly generated dots or geometry. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "02-anchor-edition/02-35-character-wireframe-icon.png",
+    "source": 2,
+    "row": 3,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1632,
+      755,
+      2042,
+      1136
+    ],
+    "size_px": [
+      410,
+      381
+    ],
+    "sha256": "6b8053897c6bcfd88c19d12f54deb96f1e39dfe265f06c14055674506e102712",
+    "id": "02-35",
+    "title": "Character Wireframe Icon",
+    "description": "Two simplistic humanoid outlines on a split navy and mustard background.",
+    "intended_use": "A character pipeline marker, distinct from a tested skeleton.",
+    "folder": "02-anchor-edition/02-35-character-wireframe-icon",
+    "picture": "02-anchor-edition/02-35-character-wireframe-icon/02-35-character-wireframe-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Flat low-poly humanoid wireframe front views in gold outline on navy and dark outline on mustard, split composition, sparse geometry. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold both body silhouettes fixed; softly illuminate existing wireframe edges from bottom to top. No changes to number of limbs or topology. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-11-rider-at-dawn.png",
+    "source": 3,
+    "row": 1,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      0,
+      0,
+      409,
+      384
+    ],
+    "size_px": [
+      409,
+      384
+    ],
+    "sha256": "88339f2645bf090b26fcfb43d5f2da735383200349fb3306c705dc6773970d89",
+    "id": "03-11",
+    "title": "Rider at Dawn",
+    "description": "Mounted traveler on a hill above a dawn city with a floating gold diamond.",
+    "intended_use": "Opening of Rider at the Edge; a golden memory beacon invites exploration.",
+    "folder": "03-ember-edition/03-11-rider-at-dawn",
+    "picture": "03-ember-edition/03-11-rider-at-dawn/03-11-rider-at-dawn.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Wide rider and horse on a hillside looking over a city at sunrise, luminous angular golden diamond suspended overhead, atmospheric navy-to-amber palette. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Slow push toward the skyline; warm clouds move gradually, diamond glows softly, rider and horse remain in place. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-12-jeepney-passenger.png",
+    "source": 3,
+    "row": 1,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      412,
+      0,
+      806,
+      384
+    ],
+    "size_px": [
+      394,
+      384
+    ],
+    "sha256": "985e998c5f67443e6f4e6829e3fe6462706785cab9b054e01be3d1bcb260ce61",
+    "id": "03-12",
+    "title": "Jeepney Passenger",
+    "description": "A passenger framed by blue-painted jeepney windows and warm light, with a gold speech bubble.",
+    "intended_use": "Learning Tagalog through a journey, with a prompt at each stop.",
+    "folder": "03-ember-edition/03-12-jeepney-passenger",
+    "picture": "03-ember-edition/03-12-jeepney-passenger/03-12-jeepney-passenger.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Cinematic portrait of a traveler seated inside a blue Philippine jeepney, looking outward through an open window, warm golden empty speech bubble with three dots, evening streets. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the passenger's face and hands steady; subtly shift the exterior scenery and animate a gentle sequential glow through the three bubble dots. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-13-mind-bridge-golden-arc.png",
+    "source": 3,
+    "row": 1,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      809,
+      0,
+      1223,
+      384
+    ],
+    "size_px": [
+      414,
+      384
+    ],
+    "sha256": "c7a3e1ae461f14ccae1806cb445233f88ee887b103c70574daf408e365561be8",
+    "id": "03-13",
+    "title": "Golden Arc",
+    "description": "Two dark laptops on a table with a warm arc of light connecting their screens.",
+    "intended_use": "Mind Mesh hardware bridge; visualization only, not a sync-status claim.",
+    "folder": "03-ember-edition/03-13-mind-bridge-golden-arc",
+    "picture": "03-ember-edition/03-13-mind-bridge-golden-arc/03-13-mind-bridge-golden-arc.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two open laptops on a dark desk in a cobalt room, slender warm golden energy arc connecting screens, photographic cinematic lighting, no text. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the two laptops stationary. A single bright gold pulse follows the arch left to right, then the right screen glows gently. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-14-ember-city-network.png",
+    "source": 3,
+    "row": 1,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1225,
+      0,
+      1621,
+      384
+    ],
+    "size_px": [
+      396,
+      384
+    ],
+    "sha256": "47604c4c232c2de8e6774ef2549af87b6eb0c66da432b6e65d4107682d6122ba",
+    "id": "03-14",
+    "title": "Ember City Network",
+    "description": "A deep blue city after dark dotted with glowing diamond beacons linked by fine routes.",
+    "intended_use": "Ember Library index and verified-copy concept; real status would come from checked manifests.",
+    "folder": "03-ember-edition/03-14-ember-city-network",
+    "picture": "03-ember-edition/03-14-ember-city-network/03-14-ember-city-network.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Aerial midnight-blue city blocks with angular golden beacon diamonds on selected roofs, thin golden route threads linking them, quiet monumental composition. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Drift slowly over the city; existing golden diamonds brighten in sequence and a single light travels along their pre-existing connections. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-15-concept-and-wireframe.png",
+    "source": 3,
+    "row": 1,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1626,
+      0,
+      2048,
+      384
+    ],
+    "size_px": [
+      422,
+      384
+    ],
+    "sha256": "5297498b4dcd34cb17e1bed2df8ff900f89ed33bdd8f4dbac3a0837ffbb8d587",
+    "id": "03-15",
+    "title": "Concept and Wireframe",
+    "description": "Painted dark-haired traveler on parchment beside a blue human model with golden wireframe.",
+    "intended_use": "Compare original concept art to production mesh reference.",
+    "folder": "03-ember-edition/03-15-concept-and-wireframe",
+    "picture": "03-ember-edition/03-15-concept-and-wireframe/03-15-concept-and-wireframe.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Split canvas: hand-painted original dark-haired female traveler on cream paper, blue 3D-inspired neutral humanoid mesh with gold topology lines on navy, clear silhouettes. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Hold the left portrait static; slowly trace the gold lines of the right mesh and brighten its edges, preserving figure and posture. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-21-rider-crystal-portal.png",
+    "source": 3,
+    "row": 2,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      0,
+      386,
+      409,
+      757
+    ],
+    "size_px": [
+      409,
+      371
+    ],
+    "sha256": "2fe25e862357e53872e327d3efab212ad51a8b758d8780acd14968e82a1ada0d",
+    "id": "03-21",
+    "title": "Rider Crystal Portal",
+    "description": "A luminous gold diamond encloses a scene of a rider looking toward a dawn city.",
+    "intended_use": "A portal linking the learner's remembered scene to a reproducible locus.",
+    "folder": "03-ember-edition/03-21-rider-crystal-portal",
+    "picture": "03-ember-edition/03-21-rider-crystal-portal/03-21-rider-crystal-portal.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Large floating luminous golden diamond-shaped portal in foreground, rider and dawn city contained within its transparent geometry, dark blue blurred city beyond. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep portal and inner rider framed; slowly illuminate the diamond's edges in sequence and gently shift the background light. No teleport flash. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-22-a-language-ride.png",
+    "source": 3,
+    "row": 2,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      412,
+      386,
+      806,
+      757
+    ],
+    "size_px": [
+      394,
+      371
+    ],
+    "sha256": "3632b0e1424223d1d2fc1f1f1d009d0700adbeb5f402bac2d98585b7742bf00a",
+    "id": "03-22",
+    "title": "A Language Ride",
+    "description": "Passenger seen in profile from behind beside a golden speech bubble reading A LANGUAGE RIDE.",
+    "intended_use": "Transport episode opener for a real, source-reviewed dialogue.",
+    "folder": "03-ember-edition/03-22-a-language-ride",
+    "picture": "03-ember-edition/03-22-a-language-ride/03-22-a-language-ride.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Cinematic blue public-transport cabin, passenger profile on left, warm floating speech bubble on right reading exactly “A LANGUAGE RIDE,” evening city beyond. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep caption, bubble and passenger face unchanged. Make gold border subtly breathe and let the distant city glide slowly past. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-23-mind-bridge-packet.png",
+    "source": 3,
+    "row": 2,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      809,
+      386,
+      1223,
+      757
+    ],
+    "size_px": [
+      414,
+      371
+    ],
+    "sha256": "a330f0dc878b5279c9c141e710dfd5b1b216eeb976642a1dc4973cc7fd652e28",
+    "id": "03-23",
+    "title": "Mind Bridge Packet",
+    "description": "Two laptops with a broad golden illuminated arc between them on a navy background.",
+    "intended_use": "Existing five-second concept preview: an approved knowledge packet moves between two workshop computers.",
+    "folder": "03-ember-edition/03-23-mind-bridge-packet",
+    "picture": "03-ember-edition/03-23-mind-bridge-packet/03-23-mind-bridge-packet.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two open laptops on opposite sides of a dark desk, broad golden arc of delicate light particles linking them, cool navy room, cinematic focus, no titles. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate this image into a cinematic blue-and-gold sequence. Keep the two laptops stationary on opposite sides of the frame. A single bright golden knowledge packet travels slowly from the left laptop across the illuminated bridge to the right laptop. The receiving screen gently lights up on arrival. Subtle moving particles, stable camera, smooth motion, no flashing, no text, no new objects, no music or dialogue. Preserve the original image composition.",
+    "preview": "03-ember-edition/03-23-mind-bridge-packet/04-existing-qwen-preview.mp4"
+  },
+  {
+    "file": "03-ember-edition/03-24-ember-city-beacon.png",
+    "source": 3,
+    "row": 2,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1225,
+      386,
+      1621,
+      757
+    ],
+    "size_px": [
+      396,
+      371
+    ],
+    "sha256": "0e6922ffd42fcc352134d2790efd96243a66d815d792719e2b8699202c3761e7",
+    "id": "03-24",
+    "title": "Ember City Beacon",
+    "description": "A gold diamond glows above a tall building while a golden path curls through a blue city.",
+    "intended_use": "Hero visual for Ember Library, a warm beacon of approved and preserved knowledge.",
+    "folder": "03-ember-edition/03-24-ember-city-beacon",
+    "picture": "03-ember-edition/03-24-ember-city-beacon/03-24-ember-city-beacon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. A dark cobalt aerial city, winding illuminated golden thread leading to a tall central library-like building topped with an angular gold diamond beacon, cinematic night lighting. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Slow aerial glide above the blue city. Golden anchors illuminate one after another, connecting with thin threads of light. Finish on a warm library beacon. No flashing, no abrupt movement. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-25-concept-to-life.png",
+    "source": 3,
+    "row": 2,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1626,
+      386,
+      2048,
+      757
+    ],
+    "size_px": [
+      422,
+      371
+    ],
+    "sha256": "56037b2d7dce5943e83b6ff01431447cfbb841bdde74fda243e5cdec2010db9f",
+    "id": "03-25",
+    "title": "Concept to Life",
+    "description": "Illustrated female traveler in parchment strokes beside an animated-looking gold wireframe humanoid.",
+    "intended_use": "Show potential transition from storyboard and model to movement.",
+    "folder": "03-ember-edition/03-25-concept-to-life",
+    "picture": "03-ember-edition/03-25-concept-to-life/03-25-concept-to-life.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Dynamic split composition of a painterly original female adventurer and a gold wireframe humanoid in a ready pose, energetic paint strokes and sparks between them, navy background. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep both figures' anatomy intact; animate loose brush-style particles and a gentle glow following the mesh edges. Avoid morphing or generating extra limbs. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-31-rider-silhouette.png",
+    "source": 3,
+    "row": 3,
+    "column": 1,
+    "crop_x0_y0_x1_y1": [
+      0,
+      759,
+      409,
+      1143
+    ],
+    "size_px": [
+      409,
+      384
+    ],
+    "sha256": "809382a36e18c57c39edc15867ad1bff317a13c03dd9b08c81e3f1633dc1c256",
+    "id": "03-31",
+    "title": "Rider Silhouette",
+    "description": "A flat gold horse and rider facing forward with a single gold dot on navy.",
+    "intended_use": "Minimal memory route waypoint or chapter emblem.",
+    "folder": "03-ember-edition/03-31-rider-silhouette",
+    "picture": "03-ember-edition/03-31-rider-silhouette/03-31-rider-silhouette.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Flat gold silhouette of horse and rider on deep navy, one separate small golden dot ahead, clean negative space. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep silhouette stationary and let the small golden dot brighten and dim once, like a destination cue. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-32-steering-wheel-icon.png",
+    "source": 3,
+    "row": 3,
+    "column": 2,
+    "crop_x0_y0_x1_y1": [
+      412,
+      759,
+      806,
+      1143
+    ],
+    "size_px": [
+      394,
+      384
+    ],
+    "sha256": "9662e22f86c144561a5e31cb6147aa0392b421994cf6c50a836165f7f43f4d8c",
+    "id": "03-32",
+    "title": "Steering Wheel Icon",
+    "description": "Gold-edged steering wheel and a golden speech bubble containing three dots.",
+    "intended_use": "Hands-free transport dialogue or lesson navigation symbol.",
+    "folder": "03-ember-edition/03-32-steering-wheel-icon",
+    "picture": "03-ember-edition/03-32-steering-wheel-icon/03-32-steering-wheel-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Simple dark and gold steering wheel to left and gold speech bubble with three dots to right, navy field, clean icon composition. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Keep the wheel shape and bubble fixed. Sequentially illuminate the three speech dots and softly reflect warm light on the steering wheel. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-33-laptop-link-icon.png",
+    "source": 3,
+    "row": 3,
+    "column": 3,
+    "crop_x0_y0_x1_y1": [
+      809,
+      759,
+      1223,
+      1143
+    ],
+    "size_px": [
+      414,
+      384
+    ],
+    "sha256": "0a500702d49d0c300970f0b802b87612de7de5705faf5351b5c23ad46c0455fc",
+    "id": "03-33",
+    "title": "Laptop Link Icon",
+    "description": "Two minimal open laptops connected by a single horizontal golden line.",
+    "intended_use": "A compact representation of the LAN connection.",
+    "folder": "03-ember-edition/03-33-laptop-link-icon",
+    "picture": "03-ember-edition/03-33-laptop-link-icon/03-33-laptop-link-icon.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Two gold-trimmed open laptop icons in a symmetrical navy composition, linked by a fine straight warm-gold line, no text. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. A small gold pulse travels across the line from one laptop to the other. Hold both outlines and their positions completely steady. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-34-knowledge-graph.png",
+    "source": 3,
+    "row": 3,
+    "column": 4,
+    "crop_x0_y0_x1_y1": [
+      1225,
+      759,
+      1621,
+      1143
+    ],
+    "size_px": [
+      396,
+      384
+    ],
+    "sha256": "2174270f261474b7f40680408f384bbe169730983e52be6b3a46d4c34af526fb",
+    "id": "03-34",
+    "title": "Knowledge Graph",
+    "description": "A glowing zigzag constellation of nodes over a faint blue grid.",
+    "intended_use": "Visualize selected approved relationships between memory anchors.",
+    "folder": "03-ember-edition/03-34-knowledge-graph",
+    "picture": "03-ember-edition/03-34-knowledge-graph/03-34-knowledge-graph.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Minimal overhead blue tiled grid, gold dots linked in a clear irregular network, several isolated dots, dark navy and amber palette, no axes or numbers. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Illuminate the existing linked nodes in order with subtle light running along their paths; isolated nodes remain separate. No new connections. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  },
+  {
+    "file": "03-ember-edition/03-35-horse-wireframe.png",
+    "source": 3,
+    "row": 3,
+    "column": 5,
+    "crop_x0_y0_x1_y1": [
+      1626,
+      759,
+      2048,
+      1143
+    ],
+    "size_px": [
+      422,
+      384
+    ],
+    "sha256": "c7e0652223531ce4a72260f1938ee92857a0516224ed13a7e1ed24d31d932415",
+    "id": "03-35",
+    "title": "Horse Wireframe",
+    "description": "A golden horse-and-rider silhouette sits beside a gold wireframe version on navy.",
+    "intended_use": "Concept silhouette and mesh comparison for a future Blender asset.",
+    "folder": "03-ember-edition/03-35-horse-wireframe",
+    "picture": "03-ember-edition/03-35-horse-wireframe/03-35-horse-wireframe.png",
+    "image_prompt": "Create one standalone landscape 16:9 image, not a contact sheet. Side-by-side gold horse-and-rider silhouette and fine golden wireframe horse-and-rider mesh, deep navy background, simple divided composition. Use the BLUE ATLAS navy/cobalt and warm amber/gold art direction, strong large-scale readability, polished coherent composition. Preserve the core motif of the supplied reference. Do not imitate a real app screenshot or invent functional status. No additional captions, logos, watermarks or text beyond any title explicitly specified.",
+    "video_prompt": "Animate the supplied single image into a 5-second image-to-video shot. Maintain exact silhouettes and horse anatomy. Trace existing wireframe edges gently from hooves to head and rider. Do not morph the figures. Preserve the original composition, aspect ratio, recognizable object shapes, existing lettering and art style. Stable, smooth, restrained motion, no flashing, no cuts, no extra objects or added lettering. Silent preferred: no music, dialogue or sound effects. End on a stable frame.",
+    "preview": null
+  }
+]
