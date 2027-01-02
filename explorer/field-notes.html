@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob: data:; media-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Field notes · Blue Atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09252b;color:#fcf5df;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1110px;margin:auto;padding:24px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid #406064;padding-bottom:17px}
+small,.label{font:700 12px/1.5 monospace;letter-spacing:1.55px;text-transform:uppercase;color:#9de1c8}
+h1,h2,p{margin:0}h1{font:normal clamp(38px,6vw,67px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:21px 0 7px}
+h2{font:normal 29px/1.2 Georgia,serif;margin:8px 0 12px}
+p{color:#bed4d1;font-size:15px}button,.button,select,input,textarea{font:inherit;color:inherit;border-radius:8px;border:1px solid #46676a;background:#0b2b31;max-width:100%;min-width:0;padding:10px 13px}
+button,.button{cursor:pointer;min-height:44px;font-weight:650;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button:hover,.button:hover{border-color:#ffca67}button:focus-visible,input:focus-visible,.button:focus-within,select:focus-visible,textarea:focus-visible{outline:3px solid #ffc362;outline-offset:2px}
+.active,.primary{background:#ffca67;color:#142c2f;border-color:#ffca67}
+.grid{display:grid;grid-template-columns:minmax(305px, .82fr) minmax(0,1.32fr);align-items:start;gap:24px;margin:26px 0}
+.card{padding:20px;background:#11373d;border:1px solid #315359;border-radius:15px;min-width:0}
+.left{min-width:0}video{width:100%;max-height:64vh;background:#051820;display:block;border-radius:12px}
+nav{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}nav button{flex:1}
+[hidden]{display:none!important}.button input{position:absolute;width:1px;height:1px;opacity:0}
+#list{max-height:365px;overflow:auto;margin-top:12px}#list button{overflow-wrap:anywhere;width:100%;text-align:left;justify-content:start;padding:13px 9px;border:0;border-bottom:1px solid #36565c;border-radius:0;background:transparent;font-size:16px;font-weight:500}
+#list time{color:#ffca67;font:14px monospace;min-width:53px}
+#list button.current{background:#235151;border-radius:6px}#list button:hover{background:#1a474a}
+#caption{font-size:18px;padding:12px 0;min-height:50px;color:#fff6da;overflow-wrap:anywhere}
+#message{color:#ffca67;min-height:24px;margin-top:10px}
+input:not([type=file]),textarea,select{display:block;width:100%;margin:5px 0 12px}textarea{min-height:80px;resize:vertical}
+section>label:not(.button){display:block;margin-top:13px;color:#c3ded7;font-size:15px}
+#photo,svg{width:100%;max-height:360px;object-fit:contain;border-radius:10px;margin-top:12px}
+#word{font:normal 37px Georgia,serif;margin:8px 0}#drawing{background:#f3e7c8;border-radius:12px;overflow:hidden}
+#drawing svg{display:block;margin:0}.between{margin:15px 0}.actions{justify-content:flex-start;margin-top:12px}
+footer{padding-top:15px;border-top:1px solid #406064;color:#accccc;font-size:14px}
+#reviewText{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;background:#09252b}
+@media(max-width:740px){main{padding:16px}.grid{grid-template-columns:1fr;gap:18px;margin:16px 0}.card{padding:14px}video{max-height:49vh}nav button{padding:9px}.row{gap:6px}h1{margin-top:12px}#list{max-height:290px}}
+</style></head>
+<body><main>
+<header><small>◈ &nbsp; Blue Atlas &nbsp; / &nbsp; <span id="edition">BashTat</span></small><small>● &nbsp; Offline</small></header>
+<h1 id="title">Field notes</h1><p id="intro">Watch a clip, check a phrase and bring your edit to the next device.</p>
+<div class="grid">
+<div class="left">
+<video id="film" controls playsinline preload="metadata" hidden></video>
+<div id="drawing">
+<svg viewBox="0 0 440 275" role="img" aria-label="Illustrated bus approaching a stop on an imagined street">
+<rect width="440" height="275" fill="#ffd483"/><circle cx="318" cy="62" r="46" fill="#fff0be"/>
+<path d="M0 80L75 36 110 50 167 23 220 67 250 51 333 101 392 65 440 43V200H0" fill="#bc7350"/>
+<path d="M0 142L74 90 130 110 222 67 265 106 385 91 440 111V200H0" fill="#367365"/>
+<path d="M0 190H440V275H0" fill="#254551"/><path d="M0 248H440" stroke="#f1b654" stroke-width="4" stroke-dasharray="34 19"/>
+<path d="M355 190V91" stroke="#0c3338" stroke-width="7"/><circle cx="355" cy="89" r="21" fill="#ffbe52" stroke="#0c3338" stroke-width="6"/><circle cx="355" cy="89" r="9" fill="#144149"/>
+<g fill="#176694" stroke="#102e39" stroke-width="5"><path d="M52 198V103Q52 93 64 93H233L257 149H293Q306 149 306 167V201H52Z"/>
+<path d="M43 96V84H239V96Z" fill="#fff2ca"/><path d="M66 106H225L242 147H66Z" fill="#102e39"/>
+<path d="M102 104V151M142 104V151M182 104V151M60 166H269" stroke="#fed07b" stroke-width="6"/>
+<g fill="#142e39" stroke="#f8d38c" stroke-width="7"><circle cx="101" cy="201" r="19"/><circle cx="255" cy="201" r="19"/></g></g></svg>
+</div>
+<div id="caption" aria-live="off"></div>
+<div class="row actions"><label class="button primary">Open media<input type="file" id="media" accept="video/*,audio/*"></label>
+<label class="button">Load SRT<input type="file" id="srt" accept=".srt"></label>
+<button id="pip" hidden>Float video</button></div>
+<p id="message" role="status"></p>
+</div>
+<div class="card">
+<nav aria-label="Tools"><button id="b0" class="active">Replay</button><button id="b1">Place</button><button id="b2">Correct</button><button id="b3">Share</button></nav>
+<section id="p0">
+<small id="tag">01 / Practice</small><h2 id="heading">Find a moment</h2>
+<p id="guide">Choose local media and load its SRT. Select a line to play it again.</p>
+<label>Search cues<input type="search" id="query" placeholder="Search words or time"></label>
+<div id="list"></div>
+<div class="row actions"><button id="repeat" aria-pressed="false">Loop line · Off</button><button id="capture">Use line in edit</button></div>
+</section>
+<section id="p1" hidden>
+<small>02 / Memory walk</small><h2 id="placeHeading">Street stop</h2>
+<label>Study setting<select id="place"></select></label>
+<div id="word"></div><p id="gloss"></p>
+<svg id="map" role="img" aria-label="Route diagram" viewBox="0 0 440 192"></svg>
+<p id="mapNote"></p>
+<div class="row actions"><label class="button">Open GeoJSON<input type="file" id="geo" accept=".json,.geojson"></label><button id="reset">Reset route</button></div>
+<p class="between">Use a local GeoJSON FeatureCollection with Point or LineString features. Only the drawing appears here.</p>
+<button id="practice">Practice this word</button>
+</section>
+<section id="p2" hidden>
+<small>03 / Source check</small><h2>Check the notice</h2>
+<p id="sample">Sample paper notice &nbsp; <strong>7 PM</strong>. The scanner read <strong>1 PM</strong>. Compare, then fix the draft below.</p>
+<div class="row actions"><label class="button">View scan<input type="file" id="scan" accept="image/png,image/jpeg,image/webp"></label>
+<label class="button">Load OCR text<input type="file" id="ocr" accept=".txt"></label></div>
+<img id="photo" alt="Local reference" hidden>
+<label>Source or OCR result<textarea id="source" maxlength="2000" readonly>1 PM</textarea></label>
+<label>Proposed correction<textarea id="edit" maxlength="2000">1 PM</textarea></label>
+<label>Second language or review note<textarea id="translation" maxlength="2000" placeholder="Add wording for a speaker to check"></textarea></label>
+<button id="review" class="primary">Preview handoff</button>
+</section>
+<section id="p3" hidden>
+<small>04 / Device handoff</small><h2>Pass on the edit</h2>
+<p>Only the text below and its study setting go in the JSON. Check it for private details first. A second reader still needs to review it.</p>
+<pre id="reviewText"></pre>
+<div class="row actions"><button class="primary" id="save">Save JSON</button><label class="button">Read JSON<input type="file" id="read" accept=".json"></label></div>
+<p class="between">Move the file over your usual local connection. Open it here on the other device. Media, images and coordinates stay behind.</p>
+</section>
+</div></div>
+<footer>Blue Atlas &nbsp; · &nbsp; Session only. Save the JSON before closing. Use cleared local media and reviewed wording for publication.</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const words=[['Ufa · Bashkir','Тыныслыҡ'],['Kazan · Tatar','Тынычлык'],['Turkish','Barış'],['Russian','Мир'],['Pasig · Tagalog','Kapayapaan'],['Bulacan · Tagalog','Kapayapaan']];
+const film=$('film'), message=t=>$('message').textContent=t;
+const clock=t=>[Math.floor(t/60),Math.floor(t%60)].map(x=>String(x).padStart(2,'0')).join(':');
+let cues=[],active=-1,loop=false,mediaURL='',photoURL='',sample=true;
+function tab(i){
+ for(let n=0;n<4;n++){
+   $('p'+n).hidden=n!==i;
+   $('b'+n).classList.toggle('active',n===i);
+   $('b'+n).setAttribute('aria-pressed',n===i);
+ }
+ if(i===3)$('reviewText').textContent=JSON.stringify(packet(),null,2);
+}
+for(let n=0;n<4;n++)$('b'+n).onclick=()=>tab(n);
+function selectLine(i){
+ active=i;
+ if(i>=0)$('caption').textContent=cues[i].text;
+ else $('caption').textContent=cues.length?'':words[$('place').selectedIndex][1]+'  ·  Peace';
+ document.querySelectorAll('#list button').forEach(b=>b.classList.toggle('current',Number(b.dataset.index)===i));
+}
+function showList(){
+ const q=$('query').value.trim().toLowerCase(),list=$('list');
+ list.replaceChildren();
+ cues.forEach((cue,i)=>{
+   if(!(clock(cue.start)+' '+cue.text).toLowerCase().includes(q))return;
+   let b=document.createElement('button'),time=document.createElement('time');
+   b.dataset.index=i;time.textContent=clock(cue.start);
+   b.append(time,document.createTextNode(cue.text));b.classList.toggle('current',active===i);
+   b.onclick=()=>{
+     selectLine(i);
+     if(!film.src)return message('Open matching media to play this line.');
+     if(cue.start>=film.duration)return message('That cue starts after the media ends.');
+     film.currentTime=cue.start;film.play().catch(()=>message('Press play on the video.'));
+   };
+   list.append(b);
+ });
+ if(!list.childElementCount)list.textContent=cues.length?'No matching lines.':'No captions loaded.';
+}
+function install(rows){
+ cues=rows;loop=false;$('repeat').setAttribute('aria-pressed','false');$('repeat').textContent='Loop line · Off';
+ $('query').value='';selectLine(-1);showList();
+}
+$('query').oninput=showList;
+film.ontimeupdate=()=>{
+ const t=film.currentTime;
+ if(loop&&active>=0&&t>=cues[active].end&&!film.seeking){film.currentTime=cues[active].start;return;}
+ if(loop&&active>=0&&t<cues[active].start-0.1)$('repeat').click();
+ const i=cues.findIndex(c=>c.start<=t&&t<c.end);
+ if(active!==i)selectLine(i);
+};
+$('repeat').onclick=()=>{
+ if(!loop&&(active<0||!film.src))return message('Play a captioned line first.');
+ loop=!loop;$('repeat').setAttribute('aria-pressed',loop);$('repeat').textContent='Loop line · '+(loop?'On':'Off');
+};
+$('capture').onclick=()=>{
+ if(active<0)return message('Select a caption first.');
+ draft(cues[active].text);
+};
+function openMedia(url){
+ film.src=url;film.hidden=false;$('drawing').hidden=true;
+ $('pip').hidden=!document.pictureInPictureEnabled||!film.requestPictureInPicture;
+}
+film.onerror=()=>message('This file could not play. Try a different local format.');
+$('pip').onclick=async()=>{
+ try{if(document.pictureInPictureElement)await document.exitPictureInPicture();else await film.requestPictureInPicture();}
+ catch{message('Floating playback is unavailable for this clip.');}
+};
+function load(id,fn,limit=0){
+ $(id).onchange=async e=>{
+   const f=e.target.files[0];if(!f)return;e.target.value='';
+   try{if(limit&&f.size>limit)throw Error('File too large. Maximum '+limit+' bytes.');
+     await fn(f);
+   }catch(err){message('Could not load file. '+(err instanceof SyntaxError?'Check the file format.':err.message));}
+ };
+}
+load('media',f=>{
+ if(mediaURL)URL.revokeObjectURL(mediaURL);
+ mediaURL=URL.createObjectURL(f);openMedia(mediaURL);install([]);
+ $('heading').textContent='Local playback';$('guide').textContent='Load the matching SRT to jump to a line.';message('Local media selected.');
+});
+function parseSrt(raw){
+ function seconds(s){
+   const [h,m,t]=s.replace(',','.').split(':').map(Number);
+   if(h>999||m>=60||t>=60)throw Error('Invalid SRT timestamp.');
+   return h*3600+m*60+t;
+ }
+ let rows=raw.trim().replace(/\r/g,'').split(/\n\s*\n/).map(block=>{
+   let m=block.match(/^(?:\d+\n)?(\d+:\d\d:\d\d[,.]\d{3})\s*-->\s*(\d+:\d\d:\d\d[,.]\d{3})[^\n]*\n([\s\S]+)/);
+   if(!m||seconds(m[1])>=seconds(m[2])||m[3].length>2000)throw Error('Check SRT timing and line length.');
+   return {start:seconds(m[1]),end:seconds(m[2]),text:m[3].replace(/\n/g,' ')};
+ });
+ if(rows.length>3000)throw Error('Use at most 3,000 cues.');
+ return rows.sort((a,b)=>a.start-b.start);
+}
+load('srt',async f=>{install(parseSrt(await f.text()));message(cues.length+' captions loaded.');tab(0);},1000000);
+for(const [name] of words)$('place').add(new Option(name,name));
+function draw(lines,demo=false){
+ const svg=$('map');svg.replaceChildren();svg.style.background='#09272d';
+ function shape(tag,attrs,txt=''){
+   const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+   Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));el.textContent=txt;svg.append(el);
+ }
+ for(let i=0;i<440;i+=32)shape('path',{d:'M'+i+' 0v192 M0 '+i+'h440',stroke:'#193c41'});
+ const all=lines.flat(),x=all.map(p=>p[0]),y=all.map(p=>p[1]);
+ const xmin=Math.min(...x),xmax=Math.max(...x),ymin=Math.min(...y),ymax=Math.max(...y);
+ const scale=Math.min(360/(xmax-xmin||1e-8),106/(ymax-ymin||1e-8));
+ for(const path of lines){
+  const pts=path.map(([a,b])=>[220+(a-(xmax+xmin)/2)*scale,89-(b-(ymax+ymin)/2)*scale]);
+  if(pts.length>1)shape('polyline',{points:pts.join(' '),stroke:'#ffca67','stroke-width':5,'stroke-linejoin':'round',fill:'none'});
+  pts.forEach(([cx,cy],j)=>{
+    if(!demo&&j!==0&&j!==pts.length-1)return;
+    shape('circle',{cx,cy,r:8,stroke:'#f7e4b9','stroke-width':3,fill:'#297066'});
+    if(demo)shape('text',{x:cx,y:cy+29,fill:'#fff1ce','font-size':15,'text-anchor':'middle'},['Start','Call','Stop'][j]);
+  });
+ }
+ $('mapNote').textContent=demo?'Practice diagram only. Call before reaching the stop.':'Local sketch · '+lines.length+' features. Check against the source map before use.';
+}
+function resetMap(){
+ draw([[[0,0],[2,1],[4,1]]],true);
+ const [name,word]=words[$('place').selectedIndex];
+ $('placeHeading').textContent=name;$('word').textContent=word;$('gloss').textContent='Peace · from the project introduction';
+ if(!film.src)selectLine(-1);
+}
+$('place').onchange=resetMap;$('reset').onclick=resetMap;
+load('geo',async f=>{
+ let g=JSON.parse(await f.text()),count=0;
+ if(g?.type!=='FeatureCollection'||!Array.isArray(g.features)||!g.features.length)throw Error('Choose a FeatureCollection.');
+ let lines=g.features.map(({geometry:o})=>{
+  let pts=o?.type==='Point'?[o.coordinates]:o?.type==='LineString'?o.coordinates:null;
+  if(!Array.isArray(pts)||pts.length<(o.type==='Point'?1:2)||(count+=pts.length)>5000||
+    !pts.every(p=>Array.isArray(p)&&Number.isFinite(p[0])&&Number.isFinite(p[1])&&Math.abs(p[0])<=180&&Math.abs(p[1])<=90))
+   throw Error('Use WGS84 points or lines, up to 5,000 positions.');
+  return pts;
+ });
+ draw(lines);message('Local route drawn. It will stay on this device.');
+},500000);
+function allowDraft(){
+ return sample||confirm('Replace the current draft? Save any edits first.');
+}
+function draft(t){
+ if(!allowDraft())return;
+ sample=false;$('sample').hidden=true;$('source').value=$('edit').value=t;$('translation').value='';tab(2);message('Review the draft against the original.');
+}
+$('practice').onclick=()=>draft(words[$('place').selectedIndex][1]);
+$('edit').oninput=$('translation').oninput=()=>sample=false;
+load('scan',f=>{
+ if(!['image/png','image/jpeg','image/webp'].includes(f.type))throw Error('Use PNG, JPEG or WebP.');
+ if(photoURL)URL.revokeObjectURL(photoURL);
+ photoURL=URL.createObjectURL(f);$('photo').src=photoURL;$('photo').hidden=false;message('Compare the image with OCR text from your scanner.');
+},15000000);
+load('ocr',async f=>{
+ const t=(await f.text()).trim();
+ if(!t||t.length>2000)throw Error('Choose 1 to 2,000 characters.');
+ draft(t);
+},16000);
+function packet(){
+ return {format:'atlas-note-1',place:$('place').value,source:$('source').value,correction:$('edit').value,review:$('translation').value};
+}
+$('review').onclick=()=>tab(3);
+$('save').onclick=()=>{
+ const data=packet();
+ if(!data.correction.trim())return message('Enter a correction first.');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ a.download='Atlas-note.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);message('Download requested. Check your downloads before closing.');
+};
+load('read',async f=>{
+ const d=JSON.parse(await f.text());
+ if(d?.format!=='atlas-note-1'||!words.some(w=>w[0]===d.place)||
+    ![d.source,d.correction,d.review].every(v=>typeof v==='string'&&v.length<=2000))throw Error('Unrecognized note.');
+ if(!allowDraft())return;
+ sample=false;$('sample').hidden=true;$('place').value=d.place;resetMap();$('source').value=d.source;$('edit').value=d.correction;$('translation').value=d.review;
+ $('photo').hidden=true;tab(2);message('Draft received. Verify before using.');
+},48000);
+$('place').selectedIndex=0;
+resetMap();install([]);tab(0);
+
+</script></body></html>

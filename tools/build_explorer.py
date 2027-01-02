@@ -556,6 +556,8 @@ def inline_page(hosted=True):
     then online. Checked by tests/test_explorer.py."""
     here = ROOT / "explorer"
     html = (here / "index.html").read_text(encoding="utf-8")
+    # The companion is a sibling file only in the local Explorer.
+    html = html.replace('  <p class="small"><a href="field-notes.html" target="_blank" rel="noopener">Field notes</a> · Local media</p>\n', "")
     flag = "window.BASHTAT_HOSTED = true;" if hosted else 'window.BASHTAT_CLIPROOT = "";'
     parts = {
         '<link rel="stylesheet" href="style.css">': "<style>\n" + (here / "style.css").read_text(encoding="utf-8") + "\n</style>",
