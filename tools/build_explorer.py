@@ -558,6 +558,8 @@ def inline_page(hosted=True):
     html = (here / "index.html").read_text(encoding="utf-8")
     flag = "window.BASHTAT_HOSTED = true;" if hosted else 'window.BASHTAT_CLIPROOT = "";'
     parts = {
+        # Only local Explorer has the companion next to the index page.
+        '<script src="field-notes-link.js"></script>\n': "",
         '<link rel="stylesheet" href="style.css">': "<style>\n" + (here / "style.css").read_text(encoding="utf-8") + "\n</style>",
         '<script src="data.js"></script>': "<script>\n" + flag + "\n"
                                            + (here / "data.js").read_text(encoding="utf-8") + "\n</script>",
